@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1/2 tsp ground turmeric
@@ -54,13 +54,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 185
-    energyKj: 774
+    energyKj: 776
     protein_g: 3.7
     fat_g: 9
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 23.6
     fiber_g: 2.3
-    sugar_g: 9
+    sugar_g: 8.9
     sodium_mg: 89
     availableCarb_g: 21.3
   glycemic:
@@ -85,11 +85,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 30.1
-    lim: 7.7
+    nrf: 22.5
+    nr: 30.3
+    lim: 7.9
     penalties:
-      satFat: 5.6
+      satFat: 5.8
       freeSugar: 0
       sodium: 2.1
     coverage: 1
@@ -97,7 +97,7 @@ nutrition:
       - name: "oat milk"
         pct: 59
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "heaped tsp cocoa powder"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -110,8 +110,8 @@ nutrition:
     iron: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 41.1
-    ultraProcessedPct: 58.9
+    minimallyProcessedPct: 41.2
+    ultraProcessedPct: 58.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -122,7 +122,7 @@ nutrition:
     ratios:
       oligos: 0.559
       fructose: 0.007
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.089
@@ -136,12 +136,14 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

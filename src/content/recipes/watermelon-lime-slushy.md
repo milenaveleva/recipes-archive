@@ -46,8 +46,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 393
+    energyKcal: 104
+    energyKj: 434
     protein_g: 1.9
     fat_g: 0.5
     satFat_g: 0
@@ -71,25 +71,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 65.7
-    nr: 76.5
-    lim: 10.9
+    nrf: 59.4
+    nr: 69.2
+    lim: 9.8
     penalties:
-      satFat: 0.3
-      freeSugar: 10.5
-      sodium: 0.2
+      satFat: 0.2
+      freeSugar: 9.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "watermelon"
-        pct: 48
+        pct: 47
       - name: "watermelon cubes"
-        pct: 48
+        pct: 47
+      - name: "lime juice"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -105,11 +107,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.506
+    load: 37.906
     ratios:
       oligos: 4.592
       fructose: 35.61
-      polyols: 3.6
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.918
@@ -117,12 +119,13 @@ nutrition:
       excessFructose_g: 5.342
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.72
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

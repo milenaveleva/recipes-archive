@@ -47,9 +47,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2½ tsp dried yeast
@@ -85,11 +85,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1139
+    energyKcal: 281
+    energyKj: 1175
     protein_g: 7.8
-    fat_g: 9.5
-    satFat_g: 1.3
+    fat_g: 10.2
+    satFat_g: 1.6
     carbs_g: 42.7
     fiber_g: 6.4
     sugar_g: 5.5
@@ -105,7 +105,7 @@ nutrition:
     measuredGiPct: 3
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -117,31 +117,31 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
-    nr: 38.2
-    lim: 3.5
+    nrf: 33.6
+    nr: 37.4
+    lim: 3.8
     penalties:
-      satFat: 2.4
-      freeSugar: 0.9
+      satFat: 2.8
+      freeSugar: 0.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 62
+        pct: 60
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
       - name: "sun-dried tomatoes"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    iron: 18
     magnesium: 18
     folate: 17
+    iron: 17
     copper: 17
     thiamin: 16
+    vitE: 12
     potassium: 12
-    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -151,15 +151,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.625
+    load: 6.627
     ratios:
-      oligos: 2.225
+      oligos: 2.227
       fructose: 5.513
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.464
-      gos_g: 0.198
+      gos_g: 0.199
       excessFructose_g: 0.827
       lactose_g: 0
       sorbitol_g: 0
@@ -172,6 +172,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

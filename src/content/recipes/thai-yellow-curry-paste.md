@@ -119,16 +119,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 471
+    energyKcal: 114
+    energyKj: 477
     protein_g: 4
     fat_g: 1.4
     satFat_g: 0.2
     carbs_g: 24.5
-    fiber_g: 7
-    sugar_g: 9.2
+    fiber_g: 6.4
+    sugar_g: 8.7
     sodium_mg: 463
-    availableCarb_g: 17.5
+    availableCarb_g: 18.1
   glycemic:
     gi: 68
     gl: 12
@@ -142,7 +142,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.75
   inflammation:
     score: -1.7
     band: anti-inflammatory
@@ -151,19 +151,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.9
-    nr: 105.1
-    lim: 19.2
+    nrf: 82.8
+    nr: 101.9
+    lim: 19.1
     penalties:
       satFat: 0.9
-      freeSugar: 0.4
-      sodium: 17.9
-    coverage: 1
+      freeSugar: 0.5
+      sodium: 17.7
+    coverage: 0.75
     energySources:
       - name: "dried red chillies"
-        pct: 43
+        pct: 42
       - name: "lemongrass"
-        pct: 18
+        pct: 20
       - name: "shallot"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,24 +188,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.297
+    load: 18.279
     ratios:
-      oligos: 17.603
-      fructose: 1.082
-      polyols: 0.307
+      oligos: 17.607
+      fructose: 1.035
+      polyols: 0.308
       lactose: 0
     perServing:
       fructan_g: 3.441
-      gos_g: 0.079
-      excessFructose_g: 0.162
+      gos_g: 0.08
+      excessFructose_g: 0.155
       lactose_g: 0
-      sorbitol_g: 0.061
+      sorbitol_g: 0.062
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

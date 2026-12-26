@@ -51,8 +51,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 845
+    energyKcal: 191
+    energyKj: 798
     protein_g: 8.4
     fat_g: 1.5
     satFat_g: 0.2
@@ -76,23 +76,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
-    nr: 37.7
-    lim: 1.2
+    nrf: 38.6
+    nr: 39.9
+    lim: 1.3
     penalties:
       satFat: 0.6
-      freeSugar: 0.5
+      freeSugar: 0.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 98
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -115,9 +115,9 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.646
+    load: 2.648
     ratios:
-      oligos: 2.531
+      oligos: 2.532
       fructose: 0.231
       polyols: 0
       lactose: 0

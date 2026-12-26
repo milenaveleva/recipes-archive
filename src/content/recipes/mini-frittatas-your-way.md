@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 64 g spring onion greens, chopped
@@ -112,19 +112,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1023
-    protein_g: 14
+    energyKcal: 242
+    energyKj: 1012
+    protein_g: 13.8
     fat_g: 17.5
     satFat_g: 6.4
     carbs_g: 8
-    fiber_g: 4.7
+    fiber_g: 1.3
     sugar_g: 1.9
     sodium_mg: 231
-    availableCarb_g: 3.2
+    availableCarb_g: 6.7
   glycemic:
     gi: 10
-    gl: 0
+    gl: 1
     giBand: low
     glBand: low
     glBasis: meal
@@ -132,33 +132,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 0.88
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 43.2
-    nr: 62.1
-    lim: 19
+    nrf: 38
+    nr: 57.3
+    lim: 19.2
     penalties:
-      satFat: 14.9
+      satFat: 15.1
       freeSugar: 0
       sodium: 4.1
     coverage: 0.88
     energySources:
       - name: "eggs"
-        pct: 39
+        pct: 38
       - name: "cheddar"
         pct: 32
       - name: "garlic-infused olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,11 +176,11 @@ nutrition:
     vitB6: 14
     copper: 14
     folate: 13
-    vitE: 12
+    vitE: 11
     iron: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 68.4
+    minimallyProcessedPct: 68.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -188,9 +188,9 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.931
+    load: 1.93
     ratios:
-      oligos: 1.452
+      oligos: 1.451
       fructose: 0.917
       polyols: 0.018
       lactose: 0.023
@@ -210,7 +210,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

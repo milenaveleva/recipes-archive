@@ -64,16 +64,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 579
-    protein_g: 6.8
+    energyKcal: 136
+    energyKj: 568
+    protein_g: 6.6
     fat_g: 10.3
     satFat_g: 2.5
-    carbs_g: 5.8
+    carbs_g: 5.5
     fiber_g: 2.9
-    sugar_g: 2.5
+    sugar_g: 2.3
     sodium_mg: 257
-    availableCarb_g: 2.9
+    availableCarb_g: 2.6
   glycemic:
     gi: 37
     gl: 1
@@ -95,21 +95,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.8
-    nr: 73
-    lim: 17.2
+    nrf: 56.5
+    nr: 74
+    lim: 17.5
     penalties:
-      satFat: 9.1
+      satFat: 9.3
       freeSugar: 0
-      sodium: 8.1
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "sunflower seeds"
-        pct: 62
+        pct: 63
       - name: "feta cheese"
-        pct: 24
+        pct: 25
       - name: "beetroot"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -123,8 +123,8 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 71.6
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 71.5
+    ultraProcessedPct: 3.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

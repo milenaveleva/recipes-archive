@@ -133,19 +133,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1054
-    energyKj: 4409
-    protein_g: 63.2
-    fat_g: 55.7
-    satFat_g: 16.7
-    carbs_g: 81.2
-    fiber_g: 13
-    sugar_g: 8
+    energyKcal: 1033
+    energyKj: 4323
+    protein_g: 62.2
+    fat_g: 55.2
+    satFat_g: 16.6
+    carbs_g: 78.7
+    fiber_g: 13.5
+    sugar_g: 7.9
     sodium_mg: 2345
-    availableCarb_g: 68.2
+    availableCarb_g: 65.2
   glycemic:
-    gi: 47
-    gl: 31
+    gi: 46
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
@@ -164,19 +164,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.3
-    nr: 43.9
-    lim: 17.6
+    nrf: 26.8
+    nr: 44.7
+    lim: 17.9
     penalties:
-      satFat: 7.9
+      satFat: 8
       freeSugar: 0
-      sodium: 9.7
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "red rice"
-        pct: 27
+        pct: 25
       - name: "blue cheese"
-        pct: 16
+        pct: 17
       - name: "smoked salmon"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -205,7 +205,7 @@ nutrition:
     vitA: 28
     vitK: 24
   processing:
-    minimallyProcessedPct: 67.3
+    minimallyProcessedPct: 66.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -213,15 +213,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.909
+    load: 3.93
     ratios:
-      oligos: 2.813
+      oligos: 2.833
       fructose: 2.187
       polyols: 0
       lactose: 0.007
     perServing:
       fructan_g: 0.323
-      gos_g: 0.52
+      gos_g: 0.527
       excessFructose_g: 0.328
       lactose_g: 0.007
       sorbitol_g: 0

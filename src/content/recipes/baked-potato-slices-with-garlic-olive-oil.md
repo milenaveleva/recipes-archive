@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 114.7
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -46,15 +46,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1874
+    energyKcal: 447
+    energyKj: 1869
     protein_g: 5.2
     fat_g: 28.9
-    satFat_g: 4
+    satFat_g: 4.5
     carbs_g: 44.1
     fiber_g: 5.3
     sugar_g: 2.1
-    sodium_mg: 16
+    sodium_mg: 15
     availableCarb_g: 38.8
   glycemic:
     gi: 78
@@ -71,42 +71,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 4
     band: low
-    nrf: 29.3
-    nr: 34
-    lim: 4.6
+    nrf: 29.6
+    nr: 34.8
+    lim: 5.2
     penalties:
-      satFat: 4.5
+      satFat: 5.1
       freeSugar: 0
-      sodium: 0.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 57
+        pct: 58
       - name: "all-purpose potatoes"
-        pct: 43
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 44
     vitB6: 43
+    vitE: 32
     copper: 31
-    vitE: 28
     potassium: 23
-    vitK: 19
+    vitK: 18
     manganese: 17
     niacin: 16
     thiamin: 14
     pantothenicAcid: 14
     magnesium: 14
-    iron: 12
     phosphorus: 12
+    iron: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

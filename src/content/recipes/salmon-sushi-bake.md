@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch black pepper
@@ -149,21 +149,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 713
-    energyKj: 2982
-    protein_g: 31.8
-    fat_g: 33.9
-    satFat_g: 9.7
-    carbs_g: 71.4
-    fiber_g: 5.3
+    energyKcal: 665
+    energyKj: 2782
+    protein_g: 30.3
+    fat_g: 31
+    satFat_g: 9.1
+    carbs_g: 69.1
+    fiber_g: 5.8
     sugar_g: 6.2
     sodium_mg: 375
-    availableCarb_g: 66.1
+    availableCarb_g: 63.2
   glycemic:
-    gi: 63
-    gl: 41
+    gi: 62
+    gl: 39
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
@@ -174,25 +174,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 33.1
-    lim: 10
+    nrf: 25.1
+    nr: 35.4
+    lim: 10.2
     penalties:
-      satFat: 6.8
-      freeSugar: 0.8
-      sodium: 2.3
+      satFat: 6.9
+      freeSugar: 0.9
+      sodium: 2.5
     coverage: 0.55
     energySources:
       - name: "short-grain brown rice"
-        pct: 38
+        pct: 39
       - name: "salmon fillet"
-        pct: 29
+        pct: 26
       - name: "cream cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -206,7 +206,7 @@ nutrition:
     vitD: 44
     magnesium: 42
     pantothenicAcid: 41
-    vitE: 32
+    vitE: 33
     riboflavin: 31
     vitK: 28
     thiamin: 24
@@ -220,7 +220,7 @@ nutrition:
     zinc: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 89.1
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 1.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -228,19 +228,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.273
+    load: 4.348
     ratios:
-      oligos: 2.509
+      oligos: 2.514
       fructose: 2.041
-      polyols: 0.188
-      lactose: 1.3
+      polyols: 0.013
+      lactose: 1.613
     perServing:
       fructan_g: 0.449
-      gos_g: 0.083
+      gos_g: 0.084
       excessFructose_g: 0.306
-      lactose_g: 1.3
+      lactose_g: 1.613
       sorbitol_g: 0
-      mannitol_g: 0.038
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

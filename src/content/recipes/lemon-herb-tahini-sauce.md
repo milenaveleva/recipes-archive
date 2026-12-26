@@ -30,7 +30,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 g parsley, fresh
@@ -62,7 +62,7 @@ ingredients:
   - raw: zest of ½ lemon
     item: zest of ½ lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: honey to taste
@@ -73,15 +73,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 597
+    energyKcal: 147
+    energyKj: 614
     protein_g: 2
-    fat_g: 13.9
-    satFat_g: 1.9
+    fat_g: 13.8
+    satFat_g: 2.1
     carbs_g: 4.1
-    fiber_g: 1.1
+    fiber_g: 1.2
     sugar_g: 0.9
-    sodium_mg: 11
+    sodium_mg: 10
     availableCarb_g: 3
   glycemic:
     gi: 29
@@ -96,7 +96,7 @@ nutrition:
     points: 10
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -105,17 +105,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 28.8
-    lim: 8.2
+    nrf: 20.4
+    nr: 28.9
+    lim: 8.5
     penalties:
-      satFat: 6.7
+      satFat: 7.1
       freeSugar: 1.1
       sodium: 0.3
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 56
+        pct: 55
       - name: "tahini"
         pct: 40
     version: NRF9.3 (vitamin E, free sugars)
@@ -125,6 +125,7 @@ nutrition:
     copper: 19
     thiamin: 11
     vitC: 10
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -134,16 +135,16 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.218
+    load: 1.22
     ratios:
-      oligos: 1.048
-      fructose: 0.341
+      oligos: 1.047
+      fructose: 0.346
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.167
+      fructan_g: 0.166
       gos_g: 0.102
-      excessFructose_g: 0.051
+      excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -158,6 +159,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

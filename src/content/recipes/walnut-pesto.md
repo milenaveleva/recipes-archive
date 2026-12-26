@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g Grana Padano, grated
@@ -54,9 +54,9 @@ ingredients:
     quantity: 10
     unit: tbsp
     item: olive oil
-    grams: 127
+    grams: 135
     milliliters: 147.868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp white wine vinegar
@@ -98,15 +98,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 586
-    energyKj: 2451
+    energyKcal: 609
+    energyKj: 2546
     protein_g: 8.2
-    fat_g: 59.9
-    satFat_g: 8.6
+    fat_g: 61.9
+    satFat_g: 9.6
     carbs_g: 6
     fiber_g: 2.5
     sugar_g: 0.9
-    sodium_mg: 57
+    sodium_mg: 56
     availableCarb_g: 3.5
   glycemic:
     gi: 32
@@ -118,7 +118,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -130,33 +130,33 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 17.8
-    lim: 7.8
+    nrf: 9.7
+    nr: 18
+    lim: 8.3
     penalties:
-      satFat: 7.4
+      satFat: 7.9
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 48
+        pct: 50
       - name: "walnuts"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 56
     manganese: 52
     vitK: 47
-    vitE: 38
+    vitE: 44
     vitB6: 13
     magnesium: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 93.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,7 +184,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

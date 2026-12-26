@@ -192,27 +192,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 734
-    energyKj: 3073
-    protein_g: 15.6
+    energyKcal: 746
+    energyKj: 3121
+    protein_g: 15.3
     fat_g: 4.3
     satFat_g: 0.8
-    carbs_g: 178.2
-    fiber_g: 26.1
-    sugar_g: 56.7
+    carbs_g: 175.3
+    fiber_g: 27.2
+    sugar_g: 53.4
     sodium_mg: 230
-    availableCarb_g: 151.6
+    availableCarb_g: 147.7
   glycemic:
     gi: 43
-    gl: 65
+    gl: 63
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 55
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -224,19 +224,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 100.6
-    nr: 102.6
+    nrf: 99.5
+    nr: 101.4
     lim: 2
     penalties:
       satFat: 0.5
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 50
+        pct: 55
       - name: "roasted chestnuts"
-        pct: 36
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -268,19 +268,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.785
+    load: 47.028
     ratios:
-      oligos: 31.851
+      oligos: 32.045
       fructose: 0.29
-      polyols: 29.577
+      polyols: 29.676
       lactose: 0
     perServing:
       fructan_g: 5.885
-      gos_g: 0.731
+      gos_g: 0.789
       excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0.033
-      mannitol_g: 11.798
+      mannitol_g: 11.837
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

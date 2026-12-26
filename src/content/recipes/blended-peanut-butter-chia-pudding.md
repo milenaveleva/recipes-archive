@@ -60,8 +60,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1095
+    energyKcal: 273
+    energyKj: 1144
     protein_g: 7.3
     fat_g: 16.2
     satFat_g: 2.8
@@ -85,27 +85,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 11.5
-    nr: 30.3
-    lim: 18.8
+    nrf: 11
+    nr: 29
+    lim: 18
     penalties:
-      satFat: 5.3
-      freeSugar: 12.6
+      satFat: 5.1
+      freeSugar: 12
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 49
+        pct: 50
       - name: "honey"
-        pct: 23
+        pct: 24
       - name: "chia seeds"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -117,8 +117,8 @@ nutrition:
     phosphorus: 12
     zinc: 10
   processing:
-    minimallyProcessedPct: 92.2
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 92.8
+    ultraProcessedPct: 7.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -129,7 +129,7 @@ nutrition:
     ratios:
       oligos: 1.441
       fructose: 6.92
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.302

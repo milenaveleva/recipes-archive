@@ -111,16 +111,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1539
+    energyKcal: 376
+    energyKj: 1574
     protein_g: 11.1
     fat_g: 20.2
     satFat_g: 2
-    carbs_g: 41.1
+    carbs_g: 40.8
     fiber_g: 8.1
-    sugar_g: 22.9
+    sugar_g: 22.8
     sodium_mg: 15
-    availableCarb_g: 33
+    availableCarb_g: 32.7
   glycemic:
     gi: 45
     gl: 15
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 46.8
-    lim: 5.6
+    nrf: 40.3
+    nr: 45.7
+    lim: 5.4
     penalties:
-      satFat: 2.8
-      freeSugar: 2.6
+      satFat: 2.7
+      freeSugar: 2.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "almond butter"
         pct: 43
       - name: "Medjool dates"
-        pct: 22
+        pct: 23
       - name: "black beans"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,26 +176,26 @@ nutrition:
     calcium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 97.4
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.224
+    load: 3.231
     ratios:
       oligos: 2.95
-      fructose: 0.007
-      polyols: 0.541
+      fructose: 0.008
+      polyols: 0.553
       lactose: 0
     perServing:
       fructan_g: 0.473
       gos_g: 0.359
       excessFructose_g: 0.001
       lactose_g: 0
-      sorbitol_g: 0.108
+      sorbitol_g: 0.111
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

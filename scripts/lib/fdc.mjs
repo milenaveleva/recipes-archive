@@ -89,6 +89,15 @@ export const FDC_FIELD = {
 // 2011.25 (293). Consulted only when the primary number is absent.
 export const FDC_ALT_FIELD = { '269.3': 'sugar_g', 293: 'fiber_g', 619: 'ala_g' };
 
+/**
+ * A raw starchy root or tuber (potato, sweet potato, cassava, yam, taro). AOAC 2011.25 (293)
+ * counts the granular resistant starch (RS2) of the raw tuber as fibre, 13.8–14.9 g in raw
+ * potatoes against 1–2 g by AOAC 985.29/991.43; cooking gelatinises that starch, and every
+ * recipe cooks these foods, so their 2011.25 value is not read as dietary fibre.
+ */
+export const RAW_STARCHY_TUBER = /^(potato(es)?|sweet ?potato(es)?|cassava|yams?|taro)\b(?!.*\b(cooked|boiled|baked|flour|starch|chips|fries|dehydrated|flakes)\b)/i;
+export const FIBRE_2011_25_NUMBER = '293';
+
 /** A record's per-100g values on our field names (primary numbers, then alternates). */
 export function fdcVector(rec) {
   const n = {};
@@ -99,6 +108,7 @@ export function fdcVector(rec) {
   }
   for (const [num, field] of Object.entries(FDC_ALT_FIELD)) {
     const v = rec.nutrients.get(String(num));
+    if (String(num) === FIBRE_2011_25_NUMBER && RAW_STARCHY_TUBER.test(rec.description ?? '')) continue;
     if (n[field] == null && Number.isFinite(v)) { n[field] = v; prov[field] = String(num); }
   }
   // Vitamin D (D2 + D3) is by definition the sum of its two forms; some Foundation

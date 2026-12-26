@@ -21,7 +21,7 @@ ingredients:
     item: rolled oats
     note: lightly toasted
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 135 g natural peanut butter
@@ -104,27 +104,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 857
-    protein_g: 4.8
-    fat_g: 10.9
+    energyKcal: 211
+    energyKj: 884
+    protein_g: 4.7
+    fat_g: 10.8
     satFat_g: 2.9
-    carbs_g: 25.9
-    fiber_g: 2.5
-    sugar_g: 14.2
+    carbs_g: 25.4
+    fiber_g: 3
+    sugar_g: 13.5
     sodium_mg: 4
-    availableCarb_g: 23.4
+    availableCarb_g: 22.4
   glycemic:
     gi: 58
-    gl: 14
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 0.91
@@ -135,45 +135,45 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8
-    nr: 24.7
-    lim: 16.7
+    nrf: 8.2
+    nr: 24.3
+    lim: 16.1
     penalties:
-      satFat: 7.2
-      freeSugar: 9.4
+      satFat: 6.9
+      freeSugar: 9.1
       sodium: 0.1
     coverage: 0.91
     energySources:
       - name: "natural peanut butter"
-        pct: 33
+        pct: 34
       - name: "honey"
-        pct: 16
+        pct: 17
       - name: "rolled oats"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 20
-    copper: 15
-    magnesium: 12
-    niacin: 10
+    manganese: 30
+    copper: 18
+    niacin: 11
+    magnesium: 11
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 89.6
+    ultraProcessedPct: 10.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.001
+    load: 5.007
     ratios:
-      oligos: 0.652
+      oligos: 0.664
       fructose: 4.675
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.136
+      fructan_g: 0.14
       gos_g: 0.056
       excessFructose_g: 0.701
       lactose_g: 0
@@ -184,9 +184,16 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

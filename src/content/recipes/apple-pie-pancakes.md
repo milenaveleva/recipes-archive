@@ -169,24 +169,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2188
-    protein_g: 8.5
+    energyKcal: 517
+    energyKj: 2161
+    protein_g: 8.4
     fat_g: 5.7
     satFat_g: 1
-    carbs_g: 117.7
-    fiber_g: 9.2
-    sugar_g: 75.5
+    carbs_g: 112.6
+    fiber_g: 8.3
+    sugar_g: 71.7
     sodium_mg: 245
-    availableCarb_g: 107.1
+    availableCarb_g: 103.2
   glycemic:
-    gi: 55
-    gl: 59
-    giBand: low
+    gi: 56
+    gl: 58
+    giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 65
   nutriScore:
     grade: C
     points: 5
@@ -200,21 +200,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.7
-    nr: 25.9
-    lim: 23.2
+    nrf: 2.1
+    nr: 25.6
+    lim: 23.5
     penalties:
       satFat: 0.9
-      freeSugar: 20.2
-      sodium: 2
+      freeSugar: 20.5
+      sodium: 2.1
     coverage: 1
     energySources:
-      - name: "whole-grain gluten-free oat flour"
-        pct: 39
       - name: "raw honey"
-        pct: 37
+        pct: 40
+      - name: "whole-grain gluten-free oat flour"
+        pct: 38
       - name: "red apples"
-        pct: 18
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -231,26 +231,26 @@ nutrition:
     vitC: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 94.8
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 76.625
+    load: 77.848
     ratios:
       oligos: 1.278
       fructose: 73.286
-      polyols: 2.7
+      polyols: 3.922
       lactose: 0
     perServing:
       fructan_g: 0.207
       gos_g: 0.171
       excessFructose_g: 10.993
       lactose_g: 0
-      sorbitol_g: 0.54
+      sorbitol_g: 0.784
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -261,6 +261,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -125,19 +125,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2013
-    protein_g: 20.6
+    energyKcal: 475
+    energyKj: 1987
+    protein_g: 20.2
     fat_g: 23.7
     satFat_g: 3.6
-    carbs_g: 52.9
+    carbs_g: 51.8
     fiber_g: 13.2
-    sugar_g: 12.4
+    sugar_g: 12.3
     sodium_mg: 651
-    availableCarb_g: 39.6
+    availableCarb_g: 38.6
   glycemic:
     gi: 35
-    gl: 14
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
@@ -150,36 +150,36 @@ nutrition:
     version: "2023"
     coverage: 0.71
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 7
     band: high
-    nrf: 52.7
-    nr: 64.3
-    lim: 11.6
+    nrf: 52.4
+    nr: 64.1
+    lim: 11.7
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0.4
-      sodium: 5.9
+      sodium: 6
     coverage: 0.71
     energySources:
       - name: "cannellini beans"
-        pct: 33
+        pct: 32
       - name: "rapeseed oil"
-        pct: 26
+        pct: 27
       - name: "sun-dried tomatoes in oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 91
     manganese: 68
     copper: 66
-    vitE: 43
     vitC: 39
+    vitE: 38
     potassium: 37
     magnesium: 33
     iron: 32
@@ -196,24 +196,24 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 75.3
-    ultraProcessedPct: 6.3
+    ultraProcessedPct: 6.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.218
+    load: 23.633
     ratios:
-      oligos: 21.853
-      fructose: 2.715
+      oligos: 21.856
+      fructose: 3.463
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 3.993
-      gos_g: 0.772
-      excessFructose_g: 0.407
-      lactose_g: 0.015
+      gos_g: 0.773
+      excessFructose_g: 0.519
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -222,7 +222,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

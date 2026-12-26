@@ -56,9 +56,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp whole-wheat flour
@@ -127,27 +127,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 917
-    energyKj: 3835
+    energyKcal: 898
+    energyKj: 3757
     protein_g: 45.9
-    fat_g: 47.9
-    satFat_g: 21.9
-    carbs_g: 76.8
+    fat_g: 47.7
+    satFat_g: 22
+    carbs_g: 74.1
     fiber_g: 5.8
     sugar_g: 6.2
     sodium_mg: 1004
-    availableCarb_g: 71
+    availableCarb_g: 68.3
   glycemic:
     gi: 47
-    gl: 34
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -158,19 +158,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.6
-    nr: 34.4
-    lim: 16.8
+    nrf: 18
+    nr: 35.2
+    lim: 17.2
     penalties:
-      satFat: 12
+      satFat: 12.2
       freeSugar: 0.1
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "whole-wheat macaroni"
-        pct: 31
+        pct: 30
       - name: "cheddar"
-        pct: 22
+        pct: 23
       - name: "Gruyère"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,10 +189,10 @@ nutrition:
     iron: 19
     copper: 15
     pantothenicAcid: 13
-    thiamin: 12
+    thiamin: 11
   processing:
-    minimallyProcessedPct: 38
-    ultraProcessedPct: 12.4
+    minimallyProcessedPct: 37
+    ultraProcessedPct: 12.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -203,7 +203,7 @@ nutrition:
     ratios:
       oligos: 1.656
       fructose: 0.075
-      polyols: 0.005
+      polyols: 0.006
       lactose: 0.088
     perServing:
       fructan_g: 0.264
@@ -218,7 +218,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

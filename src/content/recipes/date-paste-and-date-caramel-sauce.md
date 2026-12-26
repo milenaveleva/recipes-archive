@@ -57,8 +57,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 300
+    energyKcal: 76
+    energyKj: 319
     protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
@@ -88,8 +88,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 23.4
+    nrf: 21.8
+    nr: 21.9
     lim: 0.1
     penalties:
       satFat: 0
@@ -104,8 +104,8 @@ nutrition:
   micronutrients:
     copper: 10
   processing:
-    minimallyProcessedPct: 98.8
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 98.9
+    ultraProcessedPct: 1.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -116,7 +116,7 @@ nutrition:
     ratios:
       oligos: 0.223
       fructose: 0
-      polyols: 0.469
+      polyols: 0.47
       lactose: 0
     perServing:
       fructan_g: 0.032

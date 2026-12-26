@@ -80,7 +80,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp lemon juice
@@ -112,24 +112,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1953
-    protein_g: 10.6
-    fat_g: 28.4
-    satFat_g: 4.4
-    carbs_g: 48
-    fiber_g: 9.5
-    sugar_g: 7.8
+    energyKcal: 462
+    energyKj: 1932
+    protein_g: 10.2
+    fat_g: 28.1
+    satFat_g: 4.6
+    carbs_g: 47.4
+    fiber_g: 10.7
+    sugar_g: 7.7
     sodium_mg: 14
-    availableCarb_g: 38.5
+    availableCarb_g: 36.7
   glycemic:
-    gi: 46
-    gl: 18
+    gi: 45
+    gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -1
@@ -137,37 +137,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 47.7
-    lim: 5
+    nrf: 44.1
+    nr: 49.3
+    lim: 5.2
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 38
+        pct: 36
       - name: "avocados"
-        pct: 26
+        pct: 27
       - name: "olive oil"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 90
+    vitK: 89
     copper: 62
     manganese: 61
     vitC: 40
     folate: 40
-    vitE: 36
+    vitE: 38
     vitB6: 35
     pantothenicAcid: 34
     magnesium: 34
@@ -188,11 +188,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.359
+    load: 9.185
     ratios:
       oligos: 8.19
       fructose: 1.638
-      polyols: 0.699
+      polyols: 0.351
       lactose: 0
     perServing:
       fructan_g: 1.495
@@ -200,7 +200,7 @@ nutrition:
       excessFructose_g: 0.246
       lactose_g: 0
       sorbitol_g: 0.018
-      mannitol_g: 0.122
+      mannitol_g: 0.052
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -208,7 +208,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

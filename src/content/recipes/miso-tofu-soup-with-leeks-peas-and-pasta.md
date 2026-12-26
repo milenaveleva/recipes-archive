@@ -218,19 +218,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1953
-    protein_g: 33.1
-    fat_g: 12.6
+    energyKcal: 452
+    energyKj: 1890
+    protein_g: 32.6
+    fat_g: 12.5
     satFat_g: 1.8
-    carbs_g: 62.3
-    fiber_g: 14.3
-    sugar_g: 10.2
+    carbs_g: 59.1
+    fiber_g: 13.9
+    sugar_g: 9.5
     sodium_mg: 592
-    availableCarb_g: 48
+    availableCarb_g: 45.2
   glycemic:
     gi: 48
-    gl: 23
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
@@ -250,21 +250,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.1
-    nr: 72.6
-    lim: 7.5
+    nrf: 66.8
+    nr: 74.6
+    lim: 7.7
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0.1
-      sodium: 5.5
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "super firm tofu"
-        pct: 35
+        pct: 39
       - name: "whole-grain pasta"
-        pct: 33
+        pct: 32
       - name: "frozen green peas"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -287,7 +287,7 @@ nutrition:
     potassium: 16
     vitA: 14
   processing:
-    minimallyProcessedPct: 60.2
+    minimallyProcessedPct: 56.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -295,16 +295,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.581
+    load: 27.589
     ratios:
-      oligos: 25.781
-      fructose: 3.541
-      polyols: 0.06
+      oligos: 25.786
+      fructose: 3.546
+      polyols: 0.061
       lactose: 0
     perServing:
       fructan_g: 4.912
-      gos_g: 0.34
-      excessFructose_g: 0.531
+      gos_g: 0.341
+      excessFructose_g: 0.532
       lactose_g: 0
       sorbitol_g: 0.012
       mannitol_g: 0
@@ -317,7 +317,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

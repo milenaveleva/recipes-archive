@@ -93,9 +93,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 370
-    energyKj: 1549
-    protein_g: 11.2
+    energyKcal: 368
+    energyKj: 1539
+    protein_g: 11
     fat_g: 26.9
     satFat_g: 10.7
     carbs_g: 21
@@ -125,11 +125,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.8
-    nr: 26.8
-    lim: 18
+    nrf: 8.7
+    nr: 26.9
+    lim: 18.1
     penalties:
-      satFat: 14.5
+      satFat: 14.6
       freeSugar: 0
       sodium: 3.5
     coverage: 1
@@ -160,7 +160,7 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 10.3
-    ultraProcessedPct: 58.8
+    ultraProcessedPct: 58.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

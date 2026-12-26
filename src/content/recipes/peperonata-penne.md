@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chilli flakes
@@ -119,27 +119,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2041
-    protein_g: 17.5
+    energyKcal: 483
+    energyKj: 2023
+    protein_g: 17.4
     fat_g: 17.8
-    satFat_g: 4
-    carbs_g: 71.2
+    satFat_g: 4.2
+    carbs_g: 68.6
     fiber_g: 9.7
-    sugar_g: 8.6
+    sugar_g: 8.5
     sodium_mg: 446
-    availableCarb_g: 60.8
+    availableCarb_g: 58.1
   glycemic:
     gi: 45
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -151,19 +151,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.7
-    nr: 80.8
-    lim: 8.1
+    nrf: 72.9
+    nr: 81.2
+    lim: 8.3
     penalties:
-      satFat: 4.1
+      satFat: 4.3
       freeSugar: 0
       sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "parmesan"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,24 +172,24 @@ nutrition:
     vitC: 200
     selenium: 119
     manganese: 117
-    copper: 58
+    copper: 59
     niacin: 37
     vitB6: 37
-    vitE: 32
+    vitE: 31
     phosphorus: 29
     riboflavin: 28
     zinc: 28
     magnesium: 27
-    vitK: 25
     thiamin: 25
-    iron: 24
+    vitK: 24
+    iron: 23
     pantothenicAcid: 21
     folate: 20
     vitA: 16
     calcium: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 85.1
+    minimallyProcessedPct: 85.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -197,7 +197,7 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.129
+    load: 3.13
     ratios:
       oligos: 2.601
       fructose: 0.779
@@ -220,6 +220,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

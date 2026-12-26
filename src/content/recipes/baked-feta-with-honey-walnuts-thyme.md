@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey
@@ -73,8 +73,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 144
-    energyKj: 602
-    protein_g: 6.6
+    energyKj: 604
+    protein_g: 6.2
     fat_g: 11.8
     satFat_g: 5.9
     carbs_g: 3.4
@@ -97,27 +97,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 1
     band: poor
-    nrf: -19.2
-    nr: 26.1
-    lim: 45.3
+    nrf: -19.5
+    nr: 25.8
+    lim: 45.4
     penalties:
-      satFat: 20.4
+      satFat: 20.5
       freeSugar: 4
-      sodium: 20.9
+      sodium: 20.8
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 70
+        pct: 69
       - name: "extra virgin olive oil"
         pct: 14
-      - name: "walnuts"
+      - name: "honey"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -129,7 +129,7 @@ nutrition:
     zinc: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 29.7
+    minimallyProcessedPct: 30.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

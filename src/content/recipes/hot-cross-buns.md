@@ -36,11 +36,11 @@ ingredients:
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 40.5
-    milliliters: 44.3604
-    fdcId: 171413
+    grams: 54.8
+    milliliters: 60
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 250 g cornflour (cornstarch)
@@ -158,10 +158,10 @@ ingredients:
   - raw: 1 tbsp water
     group: Glaze
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: water
-    grams: 14.8
-    milliliters: 14.7868
+    grams: 20
+    milliliters: 20
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -178,11 +178,11 @@ ingredients:
   - raw: 2 tbsp extra virgin olive oil
     group: Cross
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 ml oat milk, unsweetened
@@ -198,80 +198,80 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1541
+    energyKcal: 384
+    energyKj: 1606
     protein_g: 3.2
-    fat_g: 6.8
-    satFat_g: 1
-    carbs_g: 76.3
-    fiber_g: 3.1
-    sugar_g: 33.3
-    sodium_mg: 30
-    availableCarb_g: 73.2
+    fat_g: 8.7
+    satFat_g: 1.5
+    carbs_g: 75.2
+    fiber_g: 4.2
+    sugar_g: 31.8
+    sodium_mg: 29
+    availableCarb_g: 71
   glycemic:
     gi: 62
-    gl: 46
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 56
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 1
     band: poor
-    nrf: 0.5
-    nr: 15.4
-    lim: 14.9
+    nrf: 1.7
+    nr: 16.6
+    lim: 14.8
     penalties:
-      satFat: 1.4
-      freeSugar: 13.1
+      satFat: 1.9
+      freeSugar: 12.6
       sodium: 0.3
     coverage: 1
     energySources:
-      - name: "cornflour"
-        pct: 22
       - name: "honey"
-        pct: 21
+        pct: 22
+      - name: "cornflour"
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 35
     thiamin: 16
     copper: 15
+    vitE: 13
     vitB6: 13
     folate: 13
-    vitE: 10
   processing:
-    minimallyProcessedPct: 92.5
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 92.8
+    ultraProcessedPct: 2.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.354
+    load: 10.355
     ratios:
-      oligos: 0.467
+      oligos: 0.469
       fructose: 10.121
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.098
-      gos_g: 0.032
+      gos_g: 0.033
       excessFructose_g: 1.518
       lactose_g: 0
       sorbitol_g: 0

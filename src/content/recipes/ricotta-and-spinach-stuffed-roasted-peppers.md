@@ -65,7 +65,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ¾ tsp ground black pepper
@@ -119,19 +119,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1218
-    protein_g: 14
-    fat_g: 17.9
-    satFat_g: 7.4
-    carbs_g: 21.2
-    fiber_g: 3.8
-    sugar_g: 9.3
-    sodium_mg: 266
-    availableCarb_g: 15.6
+    energyKcal: 294
+    energyKj: 1229
+    protein_g: 13.6
+    fat_g: 18
+    satFat_g: 7.5
+    carbs_g: 22
+    fiber_g: 3.7
+    sugar_g: 9.7
+    sodium_mg: 265
+    availableCarb_g: 16.4
   glycemic:
-    gi: 14
-    gl: 2
+    gi: 16
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
@@ -144,20 +144,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 10
     band: excellent
-    nrf: 146.8
-    nr: 163.5
+    nrf: 146.5
+    nr: 163.3
     lim: 16.7
     penalties:
-      satFat: 12.7
+      satFat: 12.8
       freeSugar: 0
-      sodium: 4
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "ricotta"
@@ -169,15 +169,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 262
+    vitC: 264
     vitK: 172
-    vitA: 62
+    vitA: 65
     riboflavin: 46
     vitB6: 41
     folate: 37
     vitE: 33
     manganese: 32
-    calcium: 27
+    calcium: 26
     phosphorus: 23
     pantothenicAcid: 21
     copper: 21
@@ -186,12 +186,12 @@ nutrition:
     potassium: 19
     magnesium: 18
     niacin: 14
-    iron: 14
     zinc: 14
     thiamin: 13
+    iron: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 51
+    minimallyProcessedPct: 52.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -199,14 +199,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.548
+    load: 2.549
     ratios:
-      oligos: 1.503
+      oligos: 1.505
       fructose: 1.386
       polyols: 0.32
       lactose: 0.183
     perServing:
-      fructan_g: 0.295
+      fructan_g: 0.296
       gos_g: 0.005
       excessFructose_g: 0.208
       lactose_g: 0.183
@@ -216,7 +216,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

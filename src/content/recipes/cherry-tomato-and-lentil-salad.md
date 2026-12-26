@@ -22,7 +22,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -64,7 +64,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 285
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 66 g French lentils, dry
@@ -104,27 +104,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1431
-    protein_g: 8.2
-    fat_g: 24
-    satFat_g: 3.8
-    carbs_g: 27
-    fiber_g: 7.8
-    sugar_g: 5.8
-    sodium_mg: 10
-    availableCarb_g: 19.1
+    energyKcal: 351
+    energyKj: 1467
+    protein_g: 8.3
+    fat_g: 24.1
+    satFat_g: 4.1
+    carbs_g: 29.5
+    fiber_g: 8.7
+    sugar_g: 6.8
+    sodium_mg: 8
+    availableCarb_g: 20.8
   glycemic:
-    gi: 29
+    gi: 28
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 53
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -136,11 +136,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    nr: 46.8
-    lim: 6
+    nrf: 45.5
+    nr: 51.7
+    lim: 6.1
     penalties:
-      satFat: 5.6
+      satFat: 5.8
       freeSugar: 0.2
       sodium: 0.1
     coverage: 1
@@ -150,26 +150,27 @@ nutrition:
       - name: "avocado"
         pct: 31
       - name: "French lentils"
-        pct: 23
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 44
+    vitC: 51
     copper: 35
     folate: 33
+    vitE: 30
     pantothenicAcid: 29
-    vitK: 27
     manganese: 27
-    vitE: 24
+    vitK: 26
     vitB6: 21
     thiamin: 19
     potassium: 17
     niacin: 13
-    iron: 13
+    iron: 12
     zinc: 12
     riboflavin: 11
     magnesium: 11
     phosphorus: 11
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -179,14 +180,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.925
+    load: 9.931
     ratios:
-      oligos: 8.711
+      oligos: 8.717
       fructose: 2.427
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.569
+      fructan_g: 1.571
       gos_g: 0.273
       excessFructose_g: 0.364
       lactose_g: 0
@@ -196,7 +197,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

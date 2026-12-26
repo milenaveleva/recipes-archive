@@ -33,7 +33,7 @@ ingredients:
     note: 8½ tbsp for the pastry, 6½ tbsp for the crumble
     grams: 202.5
     milliliters: 221.802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g potato starch (50 g for the pastry, 50 g for the crumble)
@@ -136,10 +136,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 425
-    energyKj: 1777
+    energyKj: 1780
     protein_g: 5.2
     fat_g: 20.9
-    satFat_g: 5
+    satFat_g: 5.3
     carbs_g: 57.4
     fiber_g: 5.8
     sugar_g: 25.4
@@ -167,28 +167,28 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16
-    nr: 29.6
-    lim: 13.6
+    nrf: 16.1
+    nr: 30.1
+    lim: 13.9
     penalties:
-      satFat: 5.9
+      satFat: 6.2
       freeSugar: 7.7
-      sodium: 0.1
+      sodium: 0
     coverage: 0.92
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 24
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 53
     vitC: 48
     copper: 23
-    vitE: 19
+    vitE: 21
     selenium: 16
     magnesium: 12
     thiamin: 11
@@ -197,7 +197,7 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -205,18 +205,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.987
+    load: 26.553
     ratios:
       oligos: 1.484
       fructose: 23.995
-      polyols: 1.25
+      polyols: 1.816
       lactose: 0.001
     perServing:
       fructan_g: 0.337
       gos_g: 0.108
       excessFructose_g: 3.599
       lactose_g: 0.001
-      sorbitol_g: 0.25
+      sorbitol_g: 0.363
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -225,9 +225,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

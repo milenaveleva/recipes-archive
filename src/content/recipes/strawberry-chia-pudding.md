@@ -31,7 +31,7 @@ ingredients:
     item: strawberries
     note: hulled
     grams: 200
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 96 g chia seeds
@@ -44,67 +44,67 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp honey
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: honey
-    grams: 42.4
-    milliliters: 29.5736
+    grams: 57.3
+    milliliters: 40
     fdcId: 169640
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 750
+    energyKcal: 194
+    energyKj: 812
     protein_g: 5.6
     fat_g: 9.6
     satFat_g: 0.9
-    carbs_g: 23.3
-    fiber_g: 10
-    sugar_g: 12.4
-    sodium_mg: 101
-    availableCarb_g: 13.3
+    carbs_g: 26.4
+    fiber_g: 10.1
+    sugar_g: 15.8
+    sodium_mg: 100
+    availableCarb_g: 16.3
   glycemic:
-    gi: 49
-    gl: 7
+    gi: 52
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 63
-    nr: 77.5
-    lim: 14.6
+    nrf: 60.3
+    nr: 76.8
+    lim: 16.6
     penalties:
-      satFat: 2.4
-      freeSugar: 9.7
-      sodium: 2.4
+      satFat: 2.2
+      freeSugar: 12.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 61
+        pct: 57
       - name: "honey"
-        pct: 18
+        pct: 24
       - name: "almond milk"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 56
     copper: 52
-    vitC: 33
+    vitC: 42
     magnesium: 22
     phosphorus: 18
     iron: 14
@@ -112,24 +112,24 @@ nutrition:
     zinc: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 88.4
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 89.2
+    ultraProcessedPct: 10.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.907
+    load: 6.029
     ratios:
       oligos: 1.479
-      fructose: 5.168
+      fructose: 5.29
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.208
       gos_g: 0.236
-      excessFructose_g: 0.775
+      excessFructose_g: 0.793
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

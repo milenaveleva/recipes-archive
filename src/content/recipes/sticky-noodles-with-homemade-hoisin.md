@@ -185,24 +185,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 588
-    energyKj: 2461
-    protein_g: 26.1
+    energyKcal: 574
+    energyKj: 2403
+    protein_g: 25.6
     fat_g: 15.7
     satFat_g: 2.2
-    carbs_g: 94
+    carbs_g: 91.5
     fiber_g: 17.5
-    sugar_g: 20.8
+    sugar_g: 20.7
     sodium_mg: 120
-    availableCarb_g: 76.4
+    availableCarb_g: 73.8
   glycemic:
     gi: 48
-    gl: 36
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -2
@@ -217,19 +217,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.6
-    nr: 71.4
-    lim: 2.8
+    nrf: 70
+    nr: 72.9
+    lim: 2.9
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 0.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat noodles"
-        pct: 49
+        pct: 47
       - name: "crunchy peanut butter"
-        pct: 16
+        pct: 17
       - name: "frozen edamame"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -250,11 +250,11 @@ nutrition:
     thiamin: 32
     pantothenicAcid: 32
     iron: 30
-    vitE: 27
+    vitE: 26
     potassium: 26
     calcium: 11
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -262,27 +262,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.247
+    load: 29.198
     ratios:
       oligos: 26.257
-      fructose: 4.725
-      polyols: 1.151
+      fructose: 4.705
+      polyols: 1.074
       lactose: 0.105
     perServing:
       fructan_g: 4.812
       gos_g: 0.619
-      excessFructose_g: 0.709
+      excessFructose_g: 0.706
       lactose_g: 0.105
-      sorbitol_g: 0.23
+      sorbitol_g: 0.215
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

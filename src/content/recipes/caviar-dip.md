@@ -85,8 +85,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 91
-    energyKj: 381
+    energyKcal: 92
+    energyKj: 387
     protein_g: 4.6
     fat_g: 7.6
     satFat_g: 3.9
@@ -105,38 +105,38 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 16
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 9.8
-    nr: 38
-    lim: 28.2
+    nrf: 9.6
+    nr: 37.4
+    lim: 27.8
     penalties:
-      satFat: 21.6
+      satFat: 21.3
       freeSugar: 0
-      sodium: 6.6
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 72
+        pct: 71
       - name: "salmon roe"
-        pct: 23
+        pct: 24
       - name: "plant-based sour cream"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 23.5
-    ultraProcessedPct: 4.9
+    minimallyProcessedPct: 25
+    ultraProcessedPct: 4.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -25,7 +25,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 112
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 6 dates
@@ -57,10 +57,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 140
-    energyKj: 587
+    energyKj: 586
     protein_g: 2.3
     fat_g: 8.8
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 14.2
     fiber_g: 2.3
     sugar_g: 2.8
@@ -76,7 +76,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -85,19 +85,19 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 25.8
-    lim: 5.6
+    score: 3
+    band: low
+    nrf: 20.4
+    nr: 26.5
+    lim: 6.1
     penalties:
-      satFat: 4.9
+      satFat: 5.3
       freeSugar: 0.7
       sodium: 0.1
     coverage: 0.93
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "fine rolled oats"
         pct: 42
       - name: "dates"
@@ -116,16 +116,16 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.606
+    load: 0.572
     ratios:
       oligos: 0.447
-      fructose: 0.263
+      fructose: 0.195
       polyols: 0.055
       lactose: 0
     perServing:
       fructan_g: 0.082
       gos_g: 0.05
-      excessFructose_g: 0.039
+      excessFructose_g: 0.029
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0

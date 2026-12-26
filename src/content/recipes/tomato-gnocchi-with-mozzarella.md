@@ -58,9 +58,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 500 g potato gnocchi
@@ -112,19 +112,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2244
-    protein_g: 19.4
-    fat_g: 27.1
+    energyKcal: 525
+    energyKj: 2198
+    protein_g: 19.3
+    fat_g: 26.6
     satFat_g: 10.5
-    carbs_g: 56.9
+    carbs_g: 54.7
     fiber_g: 4.9
-    sugar_g: 9
+    sugar_g: 8.8
     sodium_mg: 755
-    availableCarb_g: 52
+    availableCarb_g: 49.8
   glycemic:
     gi: 53
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -137,33 +137,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 31.6
-    lim: 15.9
+    nrf: 14.8
+    nr: 31.1
+    lim: 16.3
     penalties:
-      satFat: 9.8
+      satFat: 10
       freeSugar: 0
-      sodium: 6.1
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 41
+        pct: 40
       - name: "fresh mozzarella"
-        pct: 30
+        pct: 31
       - name: "sunflower oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 44
-    vitE: 30
+    vitE: 25
     riboflavin: 24
     vitA: 21
     calcium: 21
@@ -176,7 +176,7 @@ nutrition:
     manganese: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 25.4
+    minimallyProcessedPct: 25.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -184,9 +184,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.772
+    load: 16.774
     ratios:
-      oligos: 16.18
+      oligos: 16.181
       fructose: 1.185
       polyols: 0
       lactose: 0

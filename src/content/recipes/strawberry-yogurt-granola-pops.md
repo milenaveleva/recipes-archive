@@ -21,7 +21,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 455
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -73,16 +73,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1042
-    protein_g: 4.8
-    fat_g: 7.3
+    energyKcal: 255
+    energyKj: 1069
+    protein_g: 4.9
+    fat_g: 7.1
     satFat_g: 2.4
     carbs_g: 44.5
-    fiber_g: 3.8
-    sugar_g: 36.4
-    sodium_mg: 46
-    availableCarb_g: 40.7
+    fiber_g: 3.9
+    sugar_g: 37.1
+    sodium_mg: 44
+    availableCarb_g: 40.6
   glycemic:
     gi: 55
     gl: 22
@@ -98,35 +98,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 25.5
-    nr: 54.9
-    lim: 29.3
+    score: 5
+    band: moderate
+    nrf: 33.7
+    nr: 62.3
+    lim: 28.7
     penalties:
-      satFat: 4.8
-      freeSugar: 23.7
+      satFat: 4.7
+      freeSugar: 23.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 39
+        pct: 41
       - name: "granola"
-        pct: 29
+        pct: 27
       - name: "plain yogurt"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 76
+    vitC: 98
     manganese: 20
     magnesium: 10
   processing:
-    minimallyProcessedPct: 71.4
+    minimallyProcessedPct: 72.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -134,16 +134,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.377
+    load: 12.723
     ratios:
       oligos: 0.121
-      fructose: 14.411
+      fructose: 11.757
       polyols: 0
       lactose: 1.81
     perServing:
       fructan_g: 0.019
       gos_g: 0.017
-      excessFructose_g: 2.162
+      excessFructose_g: 1.764
       lactose_g: 1.81
       sorbitol_g: 0
       mannitol_g: 0

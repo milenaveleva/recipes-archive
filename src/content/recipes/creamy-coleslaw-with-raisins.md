@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 59
-    energyKj: 247
+    energyKcal: 61
+    energyKj: 254
     protein_g: 2.3
     fat_g: 1
     satFat_g: 0.4
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78
-    nr: 85.9
-    lim: 7.9
+    nrf: 75.8
+    nr: 83.5
+    lim: 7.7
     penalties:
-      satFat: 3.5
+      satFat: 3.4
       freeSugar: 1.9
-      sodium: 2.4
+      sodium: 2.3
     coverage: 0.97
     energySources:
       - name: "raisins"
-        pct: 45
+        pct: 47
       - name: "Greek yogurt"
         pct: 26
       - name: "red cabbage"
@@ -171,19 +171,19 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.233
+    load: 3.416
     ratios:
       oligos: 0.186
       fructose: 2.762
-      polyols: 0.167
-      lactose: 0.421
+      polyols: 0.238
+      lactose: 0.646
     perServing:
       fructan_g: 0.027
       gos_g: 0.01
       excessFructose_g: 0.414
-      lactose_g: 0.421
-      sorbitol_g: 0.02
-      mannitol_g: 0.013
+      lactose_g: 0.646
+      sorbitol_g: 0.027
+      mannitol_g: 0.068
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

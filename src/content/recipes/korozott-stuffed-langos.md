@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 g plant-based sour cream
@@ -153,7 +153,7 @@ ingredients:
     milliliters: 500
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.1
+    eatenFraction: 0.221
     cooking: fried
   - raw: 2 cloves garlic
     group: For frying and serving
@@ -166,11 +166,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1056
-    energyKj: 4417
-    protein_g: 43.1
-    fat_g: 53.8
-    satFat_g: 21.2
+    energyKcal: 1154
+    energyKj: 4830
+    protein_g: 42
+    fat_g: 67.8
+    satFat_g: 22.8
     carbs_g: 101.6
     fiber_g: 15
     sugar_g: 6.7
@@ -198,47 +198,47 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.3
-    nr: 33.9
-    lim: 15.5
+    nrf: 18.2
+    nr: 33
+    lim: 14.9
     penalties:
-      satFat: 10
+      satFat: 9.9
       freeSugar: 0.3
-      sodium: 5.2
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 38
+      - name: "sunflower oil"
+        pct: 20
       - name: "Trappista cheese"
-        pct: 14
-      - name: "sheep's curd cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 203
+    vitE: 79
     selenium: 79
     copper: 74
     zinc: 71
     phosphorus: 70
     riboflavin: 60
-    thiamin: 58
-    vitE: 52
+    thiamin: 57
     niacin: 49
     magnesium: 49
     calcium: 45
     iron: 35
     vitB6: 34
     vitB12: 33
-    pantothenicAcid: 30
+    pantothenicAcid: 29
     folate: 27
     vitA: 17
     potassium: 16
     vitK: 11
   processing:
-    minimallyProcessedPct: 69.9
-    ultraProcessedPct: 3.3
-    band: moderately-processed
+    minimallyProcessedPct: 72.8
+    ultraProcessedPct: 3
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

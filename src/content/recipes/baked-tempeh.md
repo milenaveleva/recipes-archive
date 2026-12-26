@@ -63,19 +63,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 917
+    energyKcal: 246
+    energyKj: 1030
     protein_g: 22.8
     fat_g: 9.9
     satFat_g: 1.3
-    carbs_g: 14
+    carbs_g: 20.7
     fiber_g: 8.5
-    sugar_g: 1.5
+    sugar_g: 0.8
     sodium_mg: 308
-    availableCarb_g: 5.5
+    availableCarb_g: 12.2
   glycemic:
-    gi: 20
-    gl: 1
+    gi: 15
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
@@ -88,20 +88,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 57.6
-    nr: 67
-    lim: 9.4
+    nrf: 51.3
+    nr: 59.7
+    lim: 8.4
     penalties:
-      satFat: 3
-      freeSugar: 0.3
-      sodium: 6.1
+      satFat: 2.7
+      freeSugar: 0.2
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "tempeh"
@@ -124,24 +124,24 @@ nutrition:
     folate: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 5.5
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 5
+    ultraProcessedPct: 0.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.591
+    load: 4.598
     ratios:
-      oligos: 4.392
-      fructose: 0.399
+      oligos: 4.396
+      fructose: 0.404
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.86
-      gos_g: 0.062
-      excessFructose_g: 0.06
+      gos_g: 0.063
+      excessFructose_g: 0.061
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

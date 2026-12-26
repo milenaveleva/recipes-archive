@@ -23,7 +23,7 @@ ingredients:
     note: for the sponge
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 14 tbsp extra virgin olive oil, for the cream
@@ -34,7 +34,7 @@ ingredients:
     note: for the cream
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 200 g honey
@@ -164,16 +164,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2770
+    energyKcal: 663
+    energyKj: 2774
     protein_g: 9.1
-    fat_g: 44.4
-    satFat_g: 9.6
-    carbs_g: 59.4
+    fat_g: 44.3
+    satFat_g: 10.2
+    carbs_g: 59.2
     fiber_g: 5.5
     sugar_g: 28.4
     sodium_mg: 131
-    availableCarb_g: 53.8
+    availableCarb_g: 53.7
   glycemic:
     gi: 62
     gl: 33
@@ -195,32 +195,32 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.9
-    nr: 21.7
-    lim: 16.7
+    nrf: 5
+    nr: 22.2
+    lim: 17.2
     penalties:
-      satFat: 8.4
+      satFat: 8.9
       freeSugar: 7.4
       sodium: 0.9
     coverage: 0.86
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 43
       - name: "whole-wheat flour"
-        pct: 16
-      - name: "dark chocolate"
         pct: 15
+      - name: "dark chocolate"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 65
-    copper: 55
-    vitE: 41
+    copper: 56
+    vitE: 45
     selenium: 27
     phosphorus: 25
-    iron: 23
+    iron: 22
     magnesium: 21
-    vitK: 20
+    vitK: 19
     zinc: 18
     thiamin: 13
     riboflavin: 13
@@ -228,8 +228,8 @@ nutrition:
     choline: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 80.2
-    ultraProcessedPct: 18
+    minimallyProcessedPct: 80.6
+    ultraProcessedPct: 17.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -255,6 +255,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

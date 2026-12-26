@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g honey
@@ -75,24 +75,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1245
+    energyKcal: 290
+    energyKj: 1214
     protein_g: 10
     fat_g: 16.1
-    satFat_g: 6.2
-    carbs_g: 28.2
-    fiber_g: 2.3
-    sugar_g: 20.6
+    satFat_g: 6.3
+    carbs_g: 27.3
+    fiber_g: 2
+    sugar_g: 20
     sodium_mg: 81
-    availableCarb_g: 25.9
+    availableCarb_g: 25.2
   glycemic:
     gi: 64
-    gl: 17
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 54
   nutriScore:
     grade: D
     points: 13
@@ -106,29 +106,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.4
-    nr: 20.8
-    lim: 23.2
+    nrf: -3.4
+    nr: 20.6
+    lim: 24
     penalties:
-      satFat: 10.3
-      freeSugar: 11.7
+      satFat: 10.8
+      freeSugar: 12
       sodium: 1.2
     coverage: 0.64
     energySources:
       - name: "chocolate-coated quark bars"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "whole-wheat breadcrumbs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 27
-    vitE: 13
+    vitE: 12
   processing:
-    minimallyProcessedPct: 39.4
-    ultraProcessedPct: 60.6
+    minimallyProcessedPct: 40.2
+    ultraProcessedPct: 59.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -153,6 +153,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

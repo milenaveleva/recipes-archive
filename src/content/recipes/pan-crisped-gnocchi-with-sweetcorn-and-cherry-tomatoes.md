@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -93,20 +93,20 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 831
-    energyKj: 3477
-    protein_g: 22.7
-    fat_g: 33.5
-    satFat_g: 7.2
-    carbs_g: 116.2
-    fiber_g: 10
-    sugar_g: 17.1
-    sodium_mg: 1044
-    availableCarb_g: 106.2
+    energyKcal: 832
+    energyKj: 3481
+    protein_g: 22.9
+    fat_g: 33.6
+    satFat_g: 7.7
+    carbs_g: 114.3
+    fiber_g: 9.6
+    sugar_g: 18
+    sodium_mg: 1041
+    availableCarb_g: 104.7
   glycemic:
-    gi: 56
-    gl: 60
-    giBand: medium
+    gi: 55
+    gl: 57
+    giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -125,36 +125,36 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.6
-    nr: 27.4
-    lim: 9.8
+    nrf: 19.1
+    nr: 29.2
+    lim: 10.1
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 53
+        pct: 51
       - name: "extra virgin olive oil"
-        pct: 25
-      - name: "Parmesan"
+        pct: 26
+      - name: "canned sweetcorn"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 43
-    vitK: 30
-    vitE: 26
-    calcium: 22
+    vitC: 50
+    vitE: 29
+    vitK: 29
+    calcium: 21
     magnesium: 19
     phosphorus: 19
     folate: 17
     potassium: 17
+    vitA: 16
     riboflavin: 15
+    copper: 15
     manganese: 15
-    copper: 14
-    iron: 12
     pantothenicAcid: 11
     zinc: 11
     thiamin: 10
@@ -163,7 +163,7 @@ nutrition:
     vitB12: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 29.2
+    minimallyProcessedPct: 30.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -171,14 +171,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.579
+    load: 12.587
     ratios:
-      oligos: 10.355
+      oligos: 10.363
       fructose: 2.549
       polyols: 1.877
       lactose: 0.022
     perServing:
-      fructan_g: 2.037
+      fructan_g: 2.038
       gos_g: 0.034
       excessFructose_g: 0.382
       lactose_g: 0.022
@@ -188,10 +188,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

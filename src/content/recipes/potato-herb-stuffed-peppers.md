@@ -90,8 +90,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1194
+    energyKcal: 280
+    energyKj: 1172
     protein_g: 8.1
     fat_g: 0.6
     satFat_g: 0.2
@@ -115,16 +115,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 10
     band: excellent
-    nrf: 156.3
-    nr: 157.1
-    lim: 0.7
+    nrf: 159.2
+    nr: 160
+    lim: 0.8
     penalties:
       satFat: 0.3
       freeSugar: 0.1
@@ -132,9 +132,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 81
+        pct: 80
       - name: "yellow"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,7 +191,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -90,24 +90,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1334
+    energyKcal: 322
+    energyKj: 1346
     protein_g: 5.3
     fat_g: 24.7
-    satFat_g: 2.9
-    carbs_g: 23.2
-    fiber_g: 6.3
+    satFat_g: 3.1
+    carbs_g: 22.8
+    fiber_g: 6.4
     sugar_g: 11.1
     sodium_mg: 50
-    availableCarb_g: 16.9
+    availableCarb_g: 16.4
   glycemic:
-    gi: 47
+    gi: 48
     gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -121,36 +121,35 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 42.8
-    lim: 5.2
+    nrf: 37.4
+    nr: 42.9
+    lim: 5.5
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0
       sodium: 0.7
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "pecans"
-        pct: 30
+        pct: 31
       - name: "blueberries"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 142
+    vitK: 141
     manganese: 74
     vitC: 38
-    copper: 31
-    vitE: 20
+    copper: 32
+    vitE: 22
     vitB6: 18
     thiamin: 16
     riboflavin: 15
     folate: 15
     vitA: 11
     zinc: 11
-    iron: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 100
@@ -165,7 +164,7 @@ nutrition:
     ratios:
       oligos: 1.199
       fructose: 0.956
-      polyols: 0.155
+      polyols: 0.156
       lactose: 0
     perServing:
       fructan_g: 0.217
@@ -181,14 +180,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

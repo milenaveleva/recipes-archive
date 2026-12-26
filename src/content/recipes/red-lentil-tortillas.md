@@ -54,19 +54,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 602
-    protein_g: 9.6
+    energyKcal: 134
+    energyKj: 561
+    protein_g: 9.4
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 25.4
+    carbs_g: 24.4
     fiber_g: 4.3
     sugar_g: 0.5
     sodium_mg: 3
-    availableCarb_g: 21.1
+    availableCarb_g: 20
   glycemic:
     gi: 32
-    gl: 7
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
@@ -86,17 +86,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 42.1
-    lim: 0.6
+    nrf: 44.1
+    nr: 44.8
+    lim: 0.7
     penalties:
-      satFat: 0.5
+      satFat: 0.6
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "split red lentils"
-        pct: 100
+        pct: 99
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,7 +131,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -99,8 +99,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1268
+    energyKcal: 312
+    energyKj: 1307
     protein_g: 27.9
     fat_g: 13.1
     satFat_g: 1.8
@@ -131,19 +131,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.2
-    nr: 82.2
-    lim: 12
+    nrf: 68.1
+    nr: 79.8
+    lim: 11.7
     penalties:
-      satFat: 3
+      satFat: 2.9
       freeSugar: 1.3
-      sodium: 7.7
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "super-firm tofu"
-        pct: 63
+        pct: 66
       - name: "chickpea flour"
-        pct: 18
+        pct: 16
       - name: "shallots"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,23 +164,23 @@ nutrition:
     potassium: 16
     riboflavin: 15
   processing:
-    minimallyProcessedPct: 25
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 23
+    ultraProcessedPct: 4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.725
+    load: 16
     ratios:
-      oligos: 16.198
+      oligos: 15.474
       fructose: 1.053
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.995
-      gos_g: 0.491
+      fructan_g: 2.775
+      gos_g: 0.493
       excessFructose_g: 0.158
       lactose_g: 0
       sorbitol_g: 0
@@ -190,7 +190,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

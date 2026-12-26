@@ -152,21 +152,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2396
-    protein_g: 17.3
+    energyKcal: 556
+    energyKj: 2325
+    protein_g: 17
     fat_g: 16.6
     satFat_g: 1.3
-    carbs_g: 92.9
-    fiber_g: 7.6
-    sugar_g: 7.1
+    carbs_g: 88.6
+    fiber_g: 7.5
+    sugar_g: 7.2
     sodium_mg: 443
-    availableCarb_g: 85.1
+    availableCarb_g: 80.7
   glycemic:
     gi: 47
-    gl: 40
+    gl: 38
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 16
@@ -184,13 +184,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.1
-    nr: 26.9
-    lim: 4.8
+    nrf: 22.6
+    nr: 27.6
+    lim: 5
     penalties:
       satFat: 1.3
       freeSugar: 0.2
-      sodium: 3.4
+      sodium: 3.5
     coverage: 0.56
     energySources:
       - name: "brown rice penne"
@@ -198,7 +198,7 @@ nutrition:
       - name: "walnuts"
         pct: 24
       - name: "brown lentils"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -218,7 +218,7 @@ nutrition:
     phosphorus: 15
     niacin: 13
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 94.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -226,19 +226,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.39
+    load: 12.763
     ratios:
-      oligos: 11.65
-      fructose: 0.75
-      polyols: 2.73
+      oligos: 11.657
+      fructose: 0.557
+      polyols: 1.656
       lactose: 0
     perServing:
       fructan_g: 2.122
-      gos_g: 0.367
-      excessFructose_g: 0.112
+      gos_g: 0.368
+      excessFructose_g: 0.084
       lactose_g: 0
-      sorbitol_g: 0.02
-      mannitol_g: 0.526
+      sorbitol_g: 0.039
+      mannitol_g: 0.623
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -246,7 +246,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

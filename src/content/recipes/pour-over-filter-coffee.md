@@ -36,7 +36,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 2
-    energyKj: 10
+    energyKj: 7
     protein_g: 0.3
     fat_g: 0
     satFat_g: 0
@@ -58,13 +58,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 213.3
-    nr: 223
-    lim: 9.7
+    nrf: 259.9
+    nr: 273.7
+    lim: 13.9
     penalties:
-      satFat: 1
+      satFat: 1.4
       freeSugar: 0
-      sodium: 8.7
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "brewed coffee"

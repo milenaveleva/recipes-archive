@@ -32,7 +32,7 @@ ingredients:
     note: for the garlic spread
     grams: 52.5
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil, for roasting the garlic
@@ -43,7 +43,7 @@ ingredients:
     note: for roasting the garlic
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 heads garlic
@@ -88,15 +88,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1493
+    energyKcal: 355
+    energyKj: 1484
     protein_g: 6.9
     fat_g: 20.6
-    satFat_g: 2.8
+    satFat_g: 3.1
     carbs_g: 37.3
     fiber_g: 3.8
     sugar_g: 0.3
-    sodium_mg: 238
+    sodium_mg: 237
     availableCarb_g: 33.5
   glycemic:
     gi: 70
@@ -113,26 +113,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 2
     band: poor
-    nrf: 14.2
-    nr: 21
-    lim: 6.8
+    nrf: 14.5
+    nr: 21.8
+    lim: 7.3
     penalties:
-      satFat: 3.9
+      satFat: 4.4
       freeSugar: 0
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 49
+        pct: 50
       - name: "whole-wheat baguette"
-        pct: 42
+        pct: 41
       - name: "garlic"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,16 +141,16 @@ nutrition:
     selenium: 42
     vitK: 36
     thiamin: 31
+    vitE: 24
     vitB6: 23
     copper: 22
-    vitE: 21
     folate: 21
     manganese: 18
     niacin: 16
     riboflavin: 14
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 58.2
+    minimallyProcessedPct: 59.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -175,12 +175,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

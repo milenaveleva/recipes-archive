@@ -60,16 +60,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 461
-    protein_g: 2.7
+    energyKcal: 101
+    energyKj: 421
+    protein_g: 2.6
     fat_g: 0.7
     satFat_g: 0
-    carbs_g: 26
-    fiber_g: 7.5
-    sugar_g: 11.4
+    carbs_g: 24.6
+    fiber_g: 7.1
+    sugar_g: 10.8
     sodium_mg: 101
-    availableCarb_g: 17.7
+    availableCarb_g: 17.5
   glycemic:
     gi: 46
     gl: 8
@@ -85,25 +85,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 169.8
-    nr: 173.9
-    lim: 4.2
+    nrf: 182.8
+    nr: 187.3
+    lim: 4.6
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 4
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "parsnip"
-        pct: 55
+        pct: 56
       - name: "carrots"
-        pct: 45
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -125,31 +125,29 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 3.441
+    load: 4.913
     ratios:
-      oligos: 2.831
+      oligos: 2.846
       fructose: 0
-      polyols: 1.22
+      polyols: 3.49
       lactose: 0
     perServing:
-      fructan_g: 0.544
+      fructan_g: 0.546
       gos_g: 0.023
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.244
+      sorbitol_g: 0.131
+      mannitol_g: 1.265
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

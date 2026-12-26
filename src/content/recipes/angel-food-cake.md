@@ -69,8 +69,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 469
+    energyKcal: 116
+    energyKj: 485
     protein_g: 4.1
     fat_g: 0.3
     satFat_g: 0.1
@@ -100,21 +100,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.4
-    nr: 17.1
-    lim: 29.5
+    nrf: -12
+    nr: 16.6
+    lim: 28.6
     penalties:
       satFat: 0.3
-      freeSugar: 27.2
+      freeSugar: 26.4
       sodium: 2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 50
+        pct: 53
       - name: "brown rice flour"
-        pct: 33
+        pct: 32
       - name: "egg whites"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

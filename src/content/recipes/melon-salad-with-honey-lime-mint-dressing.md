@@ -83,8 +83,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1124
+    energyKcal: 290
+    energyKj: 1212
     protein_g: 4.8
     fat_g: 1.1
     satFat_g: 0.2
@@ -114,19 +114,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 101.7
-    nr: 110
-    lim: 8.3
+    nrf: 94.2
+    nr: 101.9
+    lim: 7.7
     penalties:
       satFat: 0.4
-      freeSugar: 6.7
-      sodium: 1.2
+      freeSugar: 6.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "seedless watermelon"
         pct: 34
       - name: "honeydew melon"
-        pct: 27
+        pct: 26
       - name: "cantaloupe"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,11 +154,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 55.265
+    load: 51.666
     ratios:
       oligos: 8.476
       fructose: 47.427
-      polyols: 3.6
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.695
@@ -166,15 +166,15 @@ nutrition:
       excessFructose_g: 7.114
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.72
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

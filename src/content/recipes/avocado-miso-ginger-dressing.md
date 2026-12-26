@@ -91,13 +91,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 131
-    energyKj: 548
+    energyKcal: 134
+    energyKj: 559
     protein_g: 1.6
     fat_g: 10.3
     satFat_g: 1.9
-    carbs_g: 9.6
-    fiber_g: 3.3
+    carbs_g: 10.8
+    fiber_g: 4.4
     sugar_g: 3.8
     sodium_mg: 73
     availableCarb_g: 6.3
@@ -111,7 +111,7 @@ nutrition:
     measuredGiPct: 46
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -121,23 +121,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.4
-    nr: 39.9
-    lim: 14.5
+    nrf: 28
+    nr: 42.3
+    lim: 14.2
     penalties:
-      satFat: 7.4
-      freeSugar: 4.7
+      satFat: 7.2
+      freeSugar: 4.6
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "avocados"
         pct: 82
       - name: "honey"
-        pct: 8
-      - name: "white miso"
-        pct: 5
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -148,7 +146,7 @@ nutrition:
     vitC: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 95.5
+    minimallyProcessedPct: 95.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -156,16 +154,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.49
+    load: 0.488
     ratios:
       oligos: 0.017
-      fructose: 0.481
+      fructose: 0.48
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0.001
-      excessFructose_g: 0.193
+      excessFructose_g: 0.192
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -178,6 +176,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

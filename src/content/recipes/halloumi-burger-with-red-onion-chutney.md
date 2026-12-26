@@ -20,9 +20,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 300 g red onions
@@ -174,7 +174,7 @@ ingredients:
     note: for brushing
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 30 g dill pickles
@@ -198,11 +198,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1225
-    energyKj: 5125
-    protein_g: 56.5
-    fat_g: 84.5
-    satFat_g: 51.1
+    energyKcal: 1218
+    energyKj: 5098
+    protein_g: 54.3
+    fat_g: 84.6
+    satFat_g: 51.2
     carbs_g: 63.8
     fiber_g: 7.7
     sugar_g: 28.2
@@ -230,13 +230,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8
-    nr: 40.6
-    lim: 32.6
+    nrf: 7.7
+    nr: 40.5
+    lim: 32.8
     penalties:
-      satFat: 20.9
+      satFat: 21
       freeSugar: 2.1
-      sodium: 9.6
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -258,17 +258,17 @@ nutrition:
     vitB12: 47
     vitC: 37
     magnesium: 35
+    vitE: 34
     copper: 34
-    vitE: 33
     manganese: 23
-    iron: 22
     potassium: 22
     pantothenicAcid: 21
+    iron: 21
     vitB6: 16
     folate: 14
     thiamin: 10
   processing:
-    minimallyProcessedPct: 28.3
+    minimallyProcessedPct: 28.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -276,7 +276,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.507
+    load: 38.508
     ratios:
       oligos: 33.178
       fructose: 5.387

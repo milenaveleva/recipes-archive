@@ -124,24 +124,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2444
-    protein_g: 25.4
+    energyKcal: 578
+    energyKj: 2419
+    protein_g: 25.3
     fat_g: 8.8
     satFat_g: 2.2
-    carbs_g: 97.3
-    fiber_g: 10.1
-    sugar_g: 22.2
+    carbs_g: 94.5
+    fiber_g: 10
+    sugar_g: 22
     sodium_mg: 2895
-    availableCarb_g: 87.3
+    availableCarb_g: 84.5
   glycemic:
     gi: 49
-    gl: 43
+    gl: 42
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 60
   nutriScore:
     grade: C
     points: 3
@@ -155,13 +155,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 43.4
-    lim: 29.1
+    nrf: 14.4
+    nr: 43.8
+    lim: 29.4
     penalties:
       satFat: 1.9
-      freeSugar: 5.6
-      sodium: 21.6
+      freeSugar: 5.7
+      sodium: 21.8
     coverage: 1
     energySources:
       - name: "whole-wheat udon noodles"
@@ -176,25 +176,25 @@ nutrition:
     selenium: 143
     manganese: 143
     copper: 61
-    riboflavin: 44
+    riboflavin: 53
+    vitB6: 45
     vitA: 42
     magnesium: 39
     phosphorus: 39
     zinc: 37
     niacin: 36
+    thiamin: 35
     folate: 34
     pantothenicAcid: 33
     vitB12: 32
     iron: 28
-    thiamin: 27
     choline: 25
     vitC: 24
-    vitB6: 24
     vitK: 15
     potassium: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 65.9
+    minimallyProcessedPct: 65
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -202,15 +202,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.745
+    load: 5.754
     ratios:
-      oligos: 5.324
+      oligos: 5.333
       fructose: 0.381
       polyols: 0.46
       lactose: 0
     perServing:
       fructan_g: 1.054
-      gos_g: 0.156
+      gos_g: 0.158
       excessFructose_g: 0.057
       lactose_g: 0
       sorbitol_g: 0.092
@@ -221,6 +221,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

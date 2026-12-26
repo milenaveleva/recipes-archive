@@ -64,7 +64,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp cornstarch
@@ -196,16 +196,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 521
-    energyKj: 2180
-    protein_g: 36.6
+    energyKcal: 538
+    energyKj: 2250
+    protein_g: 36.3
     fat_g: 27.3
-    satFat_g: 4.9
+    satFat_g: 5
     carbs_g: 45.3
     fiber_g: 14.6
     sugar_g: 21.2
     sodium_mg: 654
-    availableCarb_g: 27.6
+    availableCarb_g: 27.5
   glycemic:
     gi: 31
     gl: 8
@@ -221,28 +221,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 8
     band: high
-    nrf: 85.7
-    nr: 98.4
-    lim: 12.7
+    nrf: 82.8
+    nr: 95.2
+    lim: 12.4
     penalties:
-      satFat: 4.7
-      freeSugar: 2.6
-      sodium: 5.5
+      satFat: 4.6
+      freeSugar: 2.5
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
         pct: 31
       - name: "extra-firm tofu"
-        pct: 21
+        pct: 22
       - name: "shelled edamame"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -265,29 +265,29 @@ nutrition:
     selenium: 38
     iron: 37
     thiamin: 33
-    vitE: 30
+    vitE: 29
   processing:
-    minimallyProcessedPct: 76.3
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 1.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 44.543
+    load: 29.934
     ratios:
-      oligos: 12.129
+      oligos: 12.157
       fructose: 5.832
-      polyols: 32.646
+      polyols: 18.023
       lactose: 0
     perServing:
-      fructan_g: 2.091
+      fructan_g: 2.096
       gos_g: 0.602
       excessFructose_g: 0.875
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 6.529
+      sorbitol_g: 0.077
+      mannitol_g: 7.132
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

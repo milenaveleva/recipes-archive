@@ -123,20 +123,20 @@ ingredients:
     cooking: boiled
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp plant-based cooking cream (optional)
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: plant-based cooking cream
     note: optional
-    grams: 30
-    milliliters: 29.5736
+    grams: 40.6
+    milliliters: 40
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
@@ -161,16 +161,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1706
+    energyKcal: 462
+    energyKj: 1934
     protein_g: 18
-    fat_g: 34
-    satFat_g: 10.6
-    carbs_g: 10.9
-    fiber_g: 3.6
-    sugar_g: 4.5
-    sodium_mg: 34
-    availableCarb_g: 7.3
+    fat_g: 39.5
+    satFat_g: 11.7
+    carbs_g: 10.5
+    fiber_g: 3.5
+    sugar_g: 4.3
+    sodium_mg: 35
+    availableCarb_g: 7
   glycemic:
     gi: 24
     gl: 2
@@ -186,37 +186,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
-    band: moderate
-    nrf: 36.2
-    nr: 49.7
-    lim: 13.4
+    score: 4
+    band: low
+    nrf: 31.8
+    nr: 44.8
+    lim: 13
     penalties:
-      satFat: 13.1
+      satFat: 12.7
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
-      - name: "paneer"
-        pct: 40
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 36
+      - name: "paneer"
+        pct: 35
       - name: "peanuts"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 44
     vitC: 38
-    vitE: 32
-    copper: 30
+    vitE: 36
+    copper: 31
+    vitK: 25
     calcium: 24
-    vitK: 23
     phosphorus: 23
     vitA: 22
     zinc: 22
@@ -225,28 +225,28 @@ nutrition:
     niacin: 13
     riboflavin: 12
     folate: 12
+    potassium: 11
     thiamin: 10
     vitB6: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 54.2
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 6.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.471
+    load: 1.494
     ratios:
-      oligos: 0.579
-      fructose: 0.932
+      oligos: 0.691
+      fructose: 0.899
       polyols: 0.035
       lactose: 0.429
     perServing:
-      fructan_g: 0.074
-      gos_g: 0.06
-      excessFructose_g: 0.14
+      fructan_g: 0.078
+      gos_g: 0.078
+      excessFructose_g: 0.135
       lactose_g: 0.429
       sorbitol_g: 0.007
       mannitol_g: 0
@@ -259,12 +259,12 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

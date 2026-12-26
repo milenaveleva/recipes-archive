@@ -59,8 +59,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1578
+    energyKcal: 373
+    energyKj: 1560
     protein_g: 18.9
     fat_g: 30.5
     satFat_g: 15.7
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7
-    nr: 32.7
-    lim: 25.7
+    nrf: 7.1
+    nr: 33.1
+    lim: 26
     penalties:
-      satFat: 20.8
+      satFat: 21
       freeSugar: 0
       sodium: 4.9
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 55
+        pct: 56
       - name: "eggs"
-        pct: 38
+        pct: 37
       - name: "plain yogurt"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -125,7 +125,7 @@ nutrition:
     vitD: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 43.5
+    minimallyProcessedPct: 42.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -137,7 +137,7 @@ nutrition:
     ratios:
       oligos: 0
       fructose: 0
-      polyols: 0
+      polyols: 0.001
       lactose: 3.025
     perServing:
       fructan_g: 0
@@ -151,7 +151,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -169,45 +169,45 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1235
-    protein_g: 15.3
+    energyKcal: 282
+    energyKj: 1180
+    protein_g: 15
     fat_g: 4
     satFat_g: 0.7
-    carbs_g: 53.3
-    fiber_g: 9.6
-    sugar_g: 5.9
+    carbs_g: 52
+    fiber_g: 10.7
+    sugar_g: 5.8
     sodium_mg: 204
-    availableCarb_g: 43.7
+    availableCarb_g: 41.3
   glycemic:
     gi: 46
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 35
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 7
     band: high
-    nrf: 63.1
-    nr: 68.8
-    lim: 5.7
+    nrf: 67.2
+    nr: 73.2
+    lim: 5.9
     penalties:
       satFat: 1.2
-      freeSugar: 1.5
-      sodium: 3
+      freeSugar: 1.6
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "French lentils"
@@ -215,7 +215,7 @@ nutrition:
       - name: "pearl barley"
         pct: 25
       - name: "black beans"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -237,7 +237,7 @@ nutrition:
     riboflavin: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 95.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -245,19 +245,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.889
+    load: 13.051
     ratios:
-      oligos: 11.985
+      oligos: 11.987
       fructose: 1.58
-      polyols: 0.228
+      polyols: 0.547
       lactose: 0
     perServing:
       fructan_g: 2.352
       gos_g: 0.497
       excessFructose_g: 0.237
       lactose_g: 0
-      sorbitol_g: 0.009
-      mannitol_g: 0.037
+      sorbitol_g: 0.029
+      mannitol_g: 0.19
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -265,7 +265,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

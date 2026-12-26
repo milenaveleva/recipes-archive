@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: fresh lemon balm, to decorate
@@ -112,11 +112,11 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1469
+    energyKcal: 374
+    energyKj: 1567
     protein_g: 2.6
     fat_g: 16.3
-    satFat_g: 10.3
+    satFat_g: 10.4
     carbs_g: 55.5
     fiber_g: 2.2
     sugar_g: 52.6
@@ -143,31 +143,31 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -18.3
-    nr: 21.8
-    lim: 40.1
+    nrf: -17.5
+    nr: 20.2
+    lim: 37.7
     penalties:
-      satFat: 14.7
-      freeSugar: 25.3
+      satFat: 13.9
+      freeSugar: 23.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 44
+        pct: 45
       - name: "reduced-fat coconut milk"
-        pct: 28
+        pct: 29
       - name: "fresh apricots"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 23
     manganese: 23
     iron: 14
-    vitE: 12
+    vitE: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 71.5
+    minimallyProcessedPct: 71.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -194,7 +194,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

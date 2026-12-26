@@ -124,7 +124,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2½ cups pecan halves
@@ -150,11 +150,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 925
-    energyKj: 3871
+    energyKcal: 963
+    energyKj: 4030
     protein_g: 15.2
     fat_g: 66.5
-    satFat_g: 14.9
+    satFat_g: 15
     carbs_g: 79.8
     fiber_g: 9.1
     sugar_g: 57.1
@@ -170,7 +170,7 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: D
-    points: 16
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -181,21 +181,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.5
-    nr: 24.9
-    lim: 19.4
+    nrf: 5.3
+    nr: 24
+    lim: 18.7
     penalties:
-      satFat: 8
-      freeSugar: 11.3
+      satFat: 7.8
+      freeSugar: 10.9
       sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "pecan halves"
         pct: 31
       - name: "almond flour"
-        pct: 25
+        pct: 24
       - name: "raw honey"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -214,7 +214,7 @@ nutrition:
     selenium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 95.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

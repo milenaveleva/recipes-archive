@@ -21,7 +21,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 162
     milliliters: 177.4416
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 75 ml red wine vinegar
@@ -51,19 +51,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 770
+    energyKcal: 185
+    energyKj: 775
     protein_g: 0.2
-    fat_g: 20.5
-    satFat_g: 2.8
-    carbs_g: 0.1
+    fat_g: 20.4
+    satFat_g: 3.2
+    carbs_g: 0.2
     fiber_g: 0.1
     sugar_g: 0
     sodium_mg: 44
-    availableCarb_g: 0
+    availableCarb_g: 0.1
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 16
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -75,21 +83,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.6
-    nr: 12.3
-    lim: 8.7
+    nrf: 4
+    nr: 13.6
+    lim: 9.6
     penalties:
-      satFat: 7.7
+      satFat: 8.5
       freeSugar: 0
       sodium: 1
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 97
+        pct: 98
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 20
+    vitE: 23
     vitK: 10
   processing:
     minimallyProcessedPct: 100
@@ -100,11 +108,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0
+    load: 0.001
     ratios:
       oligos: 0
       fructose: 0
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0
@@ -118,8 +126,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)

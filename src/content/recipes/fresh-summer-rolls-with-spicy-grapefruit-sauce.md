@@ -176,8 +176,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1139
+    energyKcal: 282
+    energyKj: 1182
     protein_g: 3.9
     fat_g: 0.6
     satFat_g: 0.1
@@ -206,23 +206,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.8
-    nr: 94.1
-    lim: 61.4
+    score: 4
+    band: low
+    nrf: 31.3
+    nr: 90.4
+    lim: 59.1
     penalties:
       satFat: 0.2
-      freeSugar: 21.1
-      sodium: 40
-    coverage: 0.95
+      freeSugar: 20.3
+      sodium: 38.6
+    coverage: 0.8
     energySources:
       - name: "rice paper sheets"
-        pct: 37
+        pct: 36
       - name: "honey"
-        pct: 28
+        pct: 29
       - name: "carrots"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -241,37 +241,37 @@ nutrition:
     thiamin: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 94.8
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.372
+    load: 13.145
     ratios:
-      oligos: 1.766
-      fructose: 10.522
-      polyols: 0.967
+      oligos: 1.79
+      fructose: 10.489
+      polyols: 1.761
       lactose: 0
     perServing:
-      fructan_g: 0.334
-      gos_g: 0.019
-      excessFructose_g: 1.578
+      fructan_g: 0.336
+      gos_g: 0.022
+      excessFructose_g: 1.573
       lactose_g: 0
-      sorbitol_g: 0.013
-      mannitol_g: 0.18
+      sorbitol_g: 0.078
+      mannitol_g: 0.626
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
@@ -136,24 +136,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2643
-    protein_g: 30.4
+    energyKcal: 605
+    energyKj: 2531
+    protein_g: 29
     fat_g: 34.9
-    satFat_g: 18.1
-    carbs_g: 51.4
-    fiber_g: 7.4
-    sugar_g: 5.7
+    satFat_g: 18.3
+    carbs_g: 47.1
+    fiber_g: 7
+    sugar_g: 5.5
     sodium_mg: 928
-    availableCarb_g: 44
+    availableCarb_g: 40.2
   glycemic:
-    gi: 66
-    gl: 29
+    gi: 65
+    gl: 26
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 4
@@ -168,19 +168,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 44.1
-    lim: 20.7
+    nrf: 23.7
+    nr: 45.5
+    lim: 21.7
     penalties:
-      satFat: 14.4
+      satFat: 15.1
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 30
+        pct: 28
       - name: "Trappist cheese"
-        pct: 23
+        pct: 24
       - name: "quark"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,7 +188,7 @@ nutrition:
   micronutrients:
     vitB6: 53
     vitC: 50
-    copper: 43
+    copper: 44
     calcium: 41
     phosphorus: 40
     riboflavin: 37
@@ -205,10 +205,10 @@ nutrition:
     thiamin: 19
     vitA: 18
     folate: 16
-    vitE: 13
+    vitE: 14
   processing:
-    minimallyProcessedPct: 58.9
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 57.7
+    ultraProcessedPct: 4.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

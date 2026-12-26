@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 250 g ricotta
@@ -132,16 +132,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1389
-    energyKj: 5811
-    protein_g: 65.8
+    energyKcal: 1343
+    energyKj: 5621
+    protein_g: 64.2
     fat_g: 53.7
-    satFat_g: 24.9
-    carbs_g: 162.9
+    satFat_g: 25.1
+    carbs_g: 162.8
     fiber_g: 24.2
     sugar_g: 6.9
     sodium_mg: 922
-    availableCarb_g: 138.7
+    availableCarb_g: 138.6
   glycemic:
     gi: 64
     gl: 88
@@ -164,21 +164,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 39.6
-    lim: 12
+    nrf: 28.3
+    nr: 40.8
+    lim: 12.5
     penalties:
-      satFat: 8.9
+      satFat: 9.3
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 53
+        pct: 52
+      - name: "ricotta"
+        pct: 14
       - name: "mozzarella"
         pct: 14
-      - name: "ricotta"
-        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -198,13 +198,13 @@ nutrition:
     vitA: 48
     pantothenicAcid: 47
     folate: 44
-    vitE: 34
+    vitE: 36
     vitK: 33
     potassium: 31
     choline: 17
     vitC: 11
   processing:
-    minimallyProcessedPct: 63.3
+    minimallyProcessedPct: 62.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

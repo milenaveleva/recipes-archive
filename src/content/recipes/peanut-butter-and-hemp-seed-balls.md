@@ -75,8 +75,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 127
-    energyKj: 533
+    energyKcal: 134
+    energyKj: 562
     protein_g: 4.5
     fat_g: 9.5
     satFat_g: 2
@@ -106,12 +106,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.2
-    nr: 37.4
-    lim: 13.2
+    nrf: 22.9
+    nr: 35.4
+    lim: 12.5
     penalties:
-      satFat: 7.8
-      freeSugar: 5.2
+      satFat: 7.4
+      freeSugar: 5
       sodium: 0.1
     coverage: 1
     energySources:
@@ -120,7 +120,7 @@ nutrition:
       - name: "hulled hemp seeds"
         pct: 18
       - name: "dark chocolate"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -130,23 +130,23 @@ nutrition:
     niacin: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 88.3
-    ultraProcessedPct: 11.7
+    minimallyProcessedPct: 89.3
+    ultraProcessedPct: 10.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.486
+    load: 1.489
     ratios:
-      oligos: 0.601
+      oligos: 0.607
       fructose: 1.184
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.118
-      gos_g: 0.063
+      gos_g: 0.065
       excessFructose_g: 0.178
       lactose_g: 0.003
       sorbitol_g: 0
@@ -157,7 +157,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables

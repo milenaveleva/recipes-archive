@@ -141,8 +141,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 476
-    energyKj: 1991
+    energyKcal: 491
+    energyKj: 2054
     protein_g: 5.7
     fat_g: 2.2
     satFat_g: 0.3
@@ -166,25 +166,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 77.6
-    nr: 104.5
-    lim: 26.8
+    nrf: 75.2
+    nr: 101.2
+    lim: 26
     penalties:
       satFat: 0.3
-      freeSugar: 26.4
+      freeSugar: 25.6
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "orange juice"
-        pct: 24
       - name: "raw honey"
-        pct: 24
+        pct: 25
+      - name: "orange juice"
+        pct: 23
       - name: "frozen mango"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)

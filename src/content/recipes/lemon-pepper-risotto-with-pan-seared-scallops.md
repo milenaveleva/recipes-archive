@@ -34,7 +34,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
   - raw: 1 1/2 tbsp olive oil, for the risotto
@@ -45,7 +45,7 @@ ingredients:
     note: for the risotto
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 320 g brown arborio rice, dry
@@ -86,7 +86,7 @@ ingredients:
     note: finely grated
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -123,7 +123,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 1/2 tbsp olive oil, for the scallops
@@ -134,7 +134,7 @@ ingredients:
     note: for the scallops
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 5 ml lemon juice
@@ -149,27 +149,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2446
-    protein_g: 21.9
-    fat_g: 26.6
-    satFat_g: 5.6
-    carbs_g: 64.8
-    fiber_g: 2.9
-    sugar_g: 2.7
-    sodium_mg: 1177
-    availableCarb_g: 61.9
+    energyKcal: 563
+    energyKj: 2356
+    protein_g: 21.1
+    fat_g: 26.4
+    satFat_g: 5.9
+    carbs_g: 61.7
+    fiber_g: 2.8
+    sugar_g: 2.4
+    sodium_mg: 1176
+    availableCarb_g: 58.9
   glycemic:
     gi: 67
-    gl: 41
+    gl: 39
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -181,21 +181,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 29
-    lim: 13.8
+    nrf: 14.9
+    nr: 29.5
+    lim: 14.6
     penalties:
-      satFat: 4.8
+      satFat: 5.2
       freeSugar: 0.3
-      sodium: 8.7
-    coverage: 1
+      sodium: 9.1
+    coverage: 0.92
     energySources:
       - name: "brown arborio rice"
-        pct: 50
+        pct: 47
       - name: "garlic-infused olive oil"
-        pct: 15
+        pct: 16
       - name: "olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -209,13 +209,13 @@ nutrition:
     phosphorus: 24
     pantothenicAcid: 23
     zinc: 19
-    calcium: 16
-    iron: 15
-    vitK: 14
+    calcium: 15
+    iron: 14
+    vitK: 13
     riboflavin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 88.6
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -223,26 +223,26 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.535
+    load: 2.588
     ratios:
-      oligos: 2.5
-      fructose: 0.052
+      oligos: 2.508
+      fructose: 0.047
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.444
-      gos_g: 0.072
-      excessFructose_g: 0.008
-      lactose_g: 0.019
+      gos_g: 0.074
+      excessFructose_g: 0.007
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -147,19 +147,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 991
-    protein_g: 8.5
+    energyKcal: 225
+    energyKj: 943
+    protein_g: 8.1
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 52.3
-    fiber_g: 9.2
-    sugar_g: 13.1
+    carbs_g: 49.8
+    fiber_g: 8.8
+    sugar_g: 12.4
     sodium_mg: 39
-    availableCarb_g: 43.1
+    availableCarb_g: 41
   glycemic:
     gi: 58
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -172,16 +172,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 9
     band: excellent
-    nrf: 106.1
-    nr: 107.6
-    lim: 1.4
+    nrf: 110.6
+    nr: 112
+    lim: 1.5
     penalties:
       satFat: 0.6
       freeSugar: 0.1
@@ -189,11 +189,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 55
+        pct: 54
+      - name: "zucchini"
+        pct: 16
       - name: "fresh tomatoes"
         pct: 15
-      - name: "zucchini"
-        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -224,14 +224,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.71
+    load: 13.702
     ratios:
-      oligos: 10.747
+      oligos: 10.739
       fructose: 5.925
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.061
+      fructan_g: 2.059
       gos_g: 0.094
       excessFructose_g: 0.889
       lactose_g: 0

@@ -109,9 +109,9 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 936
-    protein_g: 6.7
+    energyKcal: 228
+    energyKj: 954
+    protein_g: 6.5
     fat_g: 15.7
     satFat_g: 1.8
     carbs_g: 17.8
@@ -134,24 +134,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 8
     band: high
-    nrf: 80.5
-    nr: 99.8
-    lim: 19.3
+    nrf: 77.9
+    nr: 96.9
+    lim: 19
     penalties:
-      satFat: 4.1
-      freeSugar: 1.6
-      sodium: 13.6
+      satFat: 4
+      freeSugar: 1.5
+      sodium: 13.4
     coverage: 1
     energySources:
       - name: "sesame seeds"
-        pct: 28
+        pct: 29
       - name: "vegetable oil"
         pct: 28
       - name: "red bell pepper"
@@ -164,10 +164,10 @@ nutrition:
     copper: 37
     vitB6: 25
     manganese: 23
-    vitE: 20
     magnesium: 20
     riboflavin: 18
     folate: 18
+    vitE: 17
     thiamin: 15
     niacin: 14
     vitA: 13
@@ -177,7 +177,7 @@ nutrition:
     zinc: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 92.8
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,16 +185,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.38
+    load: 4.374
     ratios:
-      oligos: 3.546
-      fructose: 1.219
+      oligos: 3.557
+      fructose: 1.186
       polyols: 0.449
       lactose: 0
     perServing:
       fructan_g: 0.653
-      gos_g: 0.115
-      excessFructose_g: 0.183
+      gos_g: 0.117
+      excessFructose_g: 0.178
       lactose_g: 0
       sorbitol_g: 0.118
       mannitol_g: 0.061
@@ -202,7 +202,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

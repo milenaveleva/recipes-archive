@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1400
-    protein_g: 15.7
+    energyKcal: 325
+    energyKj: 1358
+    protein_g: 15.4
     fat_g: 13.2
     satFat_g: 1.3
-    carbs_g: 41.8
+    carbs_g: 40.5
     fiber_g: 8.9
     sugar_g: 3.7
     sodium_mg: 8
-    availableCarb_g: 32.8
+    availableCarb_g: 31.5
   glycemic:
     gi: 31
     gl: 10
@@ -121,7 +121,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -7
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.8
-    nr: 50.1
-    lim: 2.2
+    nrf: 49.2
+    nr: 51.5
+    lim: 2.3
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 54
+        pct: 51
       - name: "flaxseed oil"
-        pct: 18
+        pct: 19
       - name: "sunflower seeds"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -174,16 +174,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.859
+    load: 13.842
     ratios:
       oligos: 13.341
-      fructose: 0.991
+      fructose: 0.958
       polyols: 0.044
       lactose: 0
     perServing:
       fructan_g: 2.364
       gos_g: 0.561
-      excessFructose_g: 0.149
+      excessFructose_g: 0.144
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0
@@ -191,10 +191,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

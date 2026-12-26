@@ -55,9 +55,9 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 57.4
+    grams: 54
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 g Parmesan
@@ -88,27 +88,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2377
-    protein_g: 18.9
-    fat_g: 24.4
-    satFat_g: 5
-    carbs_g: 75.8
-    fiber_g: 10.4
-    sugar_g: 5.4
-    sodium_mg: 191
-    availableCarb_g: 65.3
+    energyKcal: 553
+    energyKj: 2315
+    protein_g: 18.8
+    fat_g: 23.5
+    satFat_g: 5.2
+    carbs_g: 71.8
+    fiber_g: 10.2
+    sugar_g: 5
+    sodium_mg: 190
+    availableCarb_g: 61.6
   glycemic:
     gi: 50
-    gl: 33
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -118,13 +118,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.1
-    nr: 52
-    lim: 5.9
+    score: 7
+    band: high
+    nrf: 46.6
+    nr: 52.7
+    lim: 6.2
     penalties:
-      satFat: 4.4
+      satFat: 4.7
       freeSugar: 0
       sodium: 1.5
     coverage: 1
@@ -142,8 +142,8 @@ nutrition:
     selenium: 121
     vitA: 72
     copper: 55
-    vitE: 38
     niacin: 37
+    vitE: 35
     magnesium: 34
     phosphorus: 32
     thiamin: 28
@@ -152,14 +152,14 @@ nutrition:
     vitB6: 24
     pantothenicAcid: 23
     calcium: 21
-    iron: 20
+    iron: 19
     folate: 18
     riboflavin: 16
-    vitK: 13
+    vitK: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 82.7
+    ultraProcessedPct: 6.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -189,6 +189,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

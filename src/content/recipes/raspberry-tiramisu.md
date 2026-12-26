@@ -92,16 +92,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2269
-    protein_g: 13.6
+    energyKcal: 534
+    energyKj: 2232
+    protein_g: 13.5
     fat_g: 37
     satFat_g: 23.5
-    carbs_g: 40
-    fiber_g: 5.5
-    sugar_g: 21
+    carbs_g: 38.8
+    fiber_g: 4.8
+    sugar_g: 20.5
     sodium_mg: 117
-    availableCarb_g: 34.5
+    availableCarb_g: 34
   glycemic:
     gi: 49
     gl: 17
@@ -117,25 +117,25 @@ nutrition:
     version: "2023"
     coverage: 0.92
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 1.5
+    nrf: 1.1
     nr: 29.8
-    lim: 28.3
+    lim: 28.7
     penalties:
-      satFat: 21.7
-      freeSugar: 5.7
-      sodium: 0.9
+      satFat: 22
+      freeSugar: 5.8
+      sodium: 1
     coverage: 0.89
     energySources:
       - name: "mascarpone"
-        pct: 57
+        pct: 58
       - name: "whole-wheat ladyfingers"
-        pct: 13
+        pct: 14
       - name: "eggs"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,24 +157,24 @@ nutrition:
     vitE: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 29.9
-    ultraProcessedPct: 13.4
+    minimallyProcessedPct: 28.8
+    ultraProcessedPct: 13.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.029
+    load: 9.788
     ratios:
       oligos: 0.4
-      fructose: 8.333
+      fructose: 8.092
       polyols: 0.25
       lactose: 2.492
     perServing:
       fructan_g: 0.069
       gos_g: 0.05
-      excessFructose_g: 1.25
+      excessFructose_g: 1.214
       lactose_g: 2.492
       sorbitol_g: 0
       mannitol_g: 0.05

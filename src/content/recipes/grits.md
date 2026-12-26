@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -52,19 +52,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 560
+    energyKcal: 131
+    energyKj: 549
     protein_g: 2.2
     fat_g: 6.1
-    satFat_g: 0.9
-    carbs_g: 18.8
+    satFat_g: 1
+    carbs_g: 18
     fiber_g: 2.1
     sugar_g: 0.4
     sodium_mg: 1
-    availableCarb_g: 16.8
+    availableCarb_g: 15.9
   glycemic:
     gi: 59
-    gl: 10
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
@@ -77,26 +77,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 19.4
-    nr: 22.8
-    lim: 3.4
+    nrf: 19.9
+    nr: 23.7
+    lim: 3.8
     penalties:
-      satFat: 3.4
+      satFat: 3.8
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "coarse yellow cornmeal"
-        pct: 66
+        pct: 65
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -125,6 +125,7 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

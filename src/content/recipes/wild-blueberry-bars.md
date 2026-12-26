@@ -119,21 +119,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1110
+    energyKcal: 266
+    energyKj: 1115
     protein_g: 3.4
-    fat_g: 11
-    satFat_g: 1.6
-    carbs_g: 40.3
+    fat_g: 10.9
+    satFat_g: 1.7
+    carbs_g: 40
     fiber_g: 2.9
     sugar_g: 22.1
     sodium_mg: 5
-    availableCarb_g: 37.3
+    availableCarb_g: 37.2
   glycemic:
     gi: 60
     gl: 22
@@ -155,28 +155,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.7
-    nr: 17.7
-    lim: 18.4
+    nrf: -0.6
+    nr: 18
+    lim: 18.6
     penalties:
-      satFat: 3
+      satFat: 3.3
       freeSugar: 15.3
       sodium: 0.1
     coverage: 1
     energySources:
+      - name: "raw honey"
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 30
-      - name: "raw honey"
-        pct: 28
       - name: "gluten-free oat flour"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 69
     selenium: 14
     copper: 12
-    vitE: 10
+    vitE: 11
     thiamin: 10
   processing:
     minimallyProcessedPct: 100

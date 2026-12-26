@@ -149,16 +149,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1614
-    protein_g: 15.9
-    fat_g: 19.9
+    energyKcal: 373
+    energyKj: 1562
+    protein_g: 15.4
+    fat_g: 19.8
     satFat_g: 7.3
-    carbs_g: 36.3
+    carbs_g: 35.4
     fiber_g: 4.2
-    sugar_g: 4.5
+    sugar_g: 4.4
     sodium_mg: 885
-    availableCarb_g: 32.1
+    availableCarb_g: 31.2
   glycemic:
     gi: 60
     gl: 19
@@ -166,7 +166,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 5
@@ -174,28 +174,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 4
     band: low
-    nrf: 26.9
+    nrf: 26.3
     nr: 46.6
-    lim: 19.7
+    lim: 20.3
     penalties:
-      satFat: 9.5
+      satFat: 9.8
       freeSugar: 0.2
-      sodium: 10
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 25
+        pct: 26
       - name: "brown rice"
-        pct: 24
+        pct: 23
       - name: "sunflower oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -205,10 +205,10 @@ nutrition:
     phosphorus: 29
     vitA: 27
     copper: 27
-    vitE: 26
     riboflavin: 24
     zinc: 24
     vitB6: 22
+    vitE: 21
     thiamin: 20
     calcium: 20
     vitC: 19
@@ -221,38 +221,38 @@ nutrition:
     iron: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 63.2
-    ultraProcessedPct: 11.4
+    minimallyProcessedPct: 62.9
+    ultraProcessedPct: 11.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.814
+    load: 9
     ratios:
       oligos: 8.145
       fructose: 1.07
-      polyols: 0.2
+      polyols: 0.572
       lactose: 0.068
     perServing:
       fructan_g: 1.494
       gos_g: 0.22
       excessFructose_g: 0.16
       lactose_g: 0.068
-      sorbitol_g: 0
-      mannitol_g: 0.04
+      sorbitol_g: 0.021
+      mannitol_g: 0.207
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

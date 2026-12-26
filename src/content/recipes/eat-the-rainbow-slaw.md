@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp white wine vinegar
@@ -130,10 +130,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 73
-    energyKj: 303
+    energyKj: 307
     protein_g: 1.1
     fat_g: 3.9
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 9.4
     fiber_g: 2
     sugar_g: 6.5
@@ -160,12 +160,12 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 90.9
-    nr: 102.4
-    lim: 11.5
+    nrf: 90
+    nr: 101.7
+    lim: 11.7
     penalties:
-      satFat: 3.7
-      freeSugar: 6
+      satFat: 4.1
+      freeSugar: 5.9
       sodium: 1.7
     coverage: 1
     energySources:
@@ -174,12 +174,12 @@ nutrition:
       - name: "fresh blueberries"
         pct: 17
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 36
-    vitK: 33
+    vitK: 32
     vitA: 11
     manganese: 11
   processing:
@@ -191,19 +191,19 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.727
+    load: 1.81
     ratios:
       oligos: 0.245
       fructose: 1.411
-      polyols: 0.194
+      polyols: 0.277
       lactose: 0
     perServing:
       fructan_g: 0.044
       gos_g: 0.008
       excessFructose_g: 0.212
       lactose_g: 0
-      sorbitol_g: 0.024
-      mannitol_g: 0.015
+      sorbitol_g: 0.032
+      mannitol_g: 0.079
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -211,9 +211,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

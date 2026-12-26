@@ -70,7 +70,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 41.1
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 ml balsamic vinegar
@@ -104,11 +104,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 658
-    energyKj: 2754
+    energyKcal: 663
+    energyKj: 2773
     protein_g: 21
     fat_g: 32.9
-    satFat_g: 9
+    satFat_g: 9.2
     carbs_g: 76.8
     fiber_g: 12.5
     sugar_g: 14.4
@@ -136,11 +136,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.5
-    nr: 35.7
+    nrf: 25.4
+    nr: 35.6
     lim: 10.2
     penalties:
-      satFat: 6.8
+      satFat: 6.9
       freeSugar: 0.9
       sodium: 2.4
     coverage: 0.85
@@ -168,10 +168,10 @@ nutrition:
     thiamin: 23
     iron: 20
     calcium: 17
+    vitE: 16
     potassium: 16
     vitA: 15
     selenium: 15
-    vitE: 14
     vitB12: 11
     choline: 11
   processing:
@@ -209,7 +209,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

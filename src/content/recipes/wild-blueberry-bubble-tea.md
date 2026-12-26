@@ -34,7 +34,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 183
-    energyKj: 767
+    energyKj: 765
     protein_g: 2.5
     fat_g: 0.8
     satFat_g: 0.1
@@ -58,25 +58,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
     nrf: 96
-    nr: 129.4
-    lim: 33.4
+    nr: 129.5
+    lim: 33.5
     penalties:
       satFat: 0.3
-      freeSugar: 33
+      freeSugar: 33.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "freshly squeezed orange juice"
-        pct: 88
+        pct: 90
       - name: "wild blueberries"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

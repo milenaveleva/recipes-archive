@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 165 ml lukewarm water
@@ -109,11 +109,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1870
+    energyKcal: 431
+    energyKj: 1804
     protein_g: 14.3
     fat_g: 14.3
-    satFat_g: 2.1
+    satFat_g: 2.3
     carbs_g: 68
     fiber_g: 12.8
     sugar_g: 7.9
@@ -129,7 +129,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -141,19 +141,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.8
-    nr: 65.2
-    lim: 2.4
+    nrf: 65.2
+    nr: 67.9
+    lim: 2.7
     penalties:
-      satFat: 2.3
+      satFat: 2.6
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 62
+        pct: 61
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 25
       - name: "red kapia peppers"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -169,8 +169,8 @@ nutrition:
     vitB6: 31
     magnesium: 31
     phosphorus: 27
+    vitE: 26
     zinc: 26
-    vitE: 25
     iron: 23
     riboflavin: 22
     pantothenicAcid: 18
@@ -186,18 +186,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.257
+    load: 16.053
     ratios:
-      oligos: 15.859
+      oligos: 15.862
       fructose: 0.249
-      polyols: 0.546
+      polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 3.136
       gos_g: 0.391
       excessFructose_g: 0.037
       lactose_g: 0
-      sorbitol_g: 0.109
+      sorbitol_g: 0.027
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

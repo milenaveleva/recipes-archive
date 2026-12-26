@@ -183,14 +183,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 848
-    protein_g: 12.6
+    energyKcal: 205
+    energyKj: 859
+    protein_g: 12.2
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 44.7
+    carbs_g: 44.6
     fiber_g: 13.4
-    sugar_g: 21
+    sugar_g: 20.9
     sodium_mg: 196
     availableCarb_g: 26.9
   glycemic:
@@ -208,28 +208,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 10
     band: excellent
-    nrf: 192.4
-    nr: 206.9
-    lim: 14.6
+    nrf: 190.7
+    nr: 205.1
+    lim: 14.4
     penalties:
       satFat: 0.7
-      freeSugar: 9.6
-      sodium: 4.2
+      freeSugar: 9.5
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "cauliflower"
-        pct: 35
+        pct: 34
       - name: "freshly squeezed orange juice"
         pct: 15
       - name: "nori sheets"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -262,19 +262,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.655
+    load: 42.346
     ratios:
-      oligos: 27.318
-      fructose: 7.397
-      polyols: 21.599
+      oligos: 27.308
+      fructose: 7.39
+      polyols: 21.302
       lactose: 0
     perServing:
-      fructan_g: 5.3
+      fructan_g: 5.299
       gos_g: 0.163
-      excessFructose_g: 1.109
+      excessFructose_g: 1.108
       lactose_g: 0
-      sorbitol_g: 0.041
-      mannitol_g: 8.598
+      sorbitol_g: 0.02
+      mannitol_g: 8.501
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -282,7 +282,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

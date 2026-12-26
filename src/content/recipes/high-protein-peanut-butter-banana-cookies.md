@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 198
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 58 g whey protein powder, unsweetened
@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp honey
@@ -113,26 +113,26 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 140
-    energyKj: 584
-    protein_g: 5.8
-    fat_g: 6
+    energyKj: 588
+    protein_g: 5.5
+    fat_g: 5.9
     satFat_g: 1.3
-    carbs_g: 17.9
-    fiber_g: 2.3
-    sugar_g: 5.8
-    sodium_mg: 8
-    availableCarb_g: 15.6
+    carbs_g: 17.3
+    fiber_g: 2.2
+    sugar_g: 5.7
+    sodium_mg: 9
+    availableCarb_g: 15.2
   glycemic:
     gi: 56
-    gl: 9
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
-    grade: C
-    points: 8
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.92
@@ -143,8 +143,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.1
-    nr: 32.1
+    nrf: 22.7
+    nr: 30.7
     lim: 8
     penalties:
       satFat: 4.7
@@ -153,40 +153,43 @@ nutrition:
     coverage: 0.92
     energySources:
       - name: "rolled oats"
-        pct: 30
+        pct: 27
       - name: "natural creamy peanut butter"
-        pct: 20
+        pct: 21
       - name: "semisweet chocolate chips"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 20
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 88.3
+    ultraProcessedPct: 11.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.799
+    load: 1.816
     ratios:
-      oligos: 0.631
+      oligos: 0.647
       fructose: 1.462
-      polyols: 0
+      polyols: 0.009
       lactose: 0.042
     perServing:
-      fructan_g: 0.12
-      gos_g: 0.045
+      fructan_g: 0.125
+      gos_g: 0.044
       excessFructose_g: 0.219
       lactose_g: 0.042
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -195,6 +198,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

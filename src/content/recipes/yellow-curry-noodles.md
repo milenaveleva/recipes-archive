@@ -169,8 +169,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1202
+    energyKcal: 308
+    energyKj: 1288
     protein_g: 7.2
     fat_g: 1.7
     satFat_g: 0.4
@@ -201,13 +201,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 139.2
-    nr: 150.5
-    lim: 11.3
+    nrf: 129.8
+    nr: 140.4
+    lim: 10.6
     penalties:
-      satFat: 0.7
-      freeSugar: 1.9
-      sodium: 8.7
+      satFat: 0.6
+      freeSugar: 1.8
+      sodium: 8.1
     coverage: 0.78
     energySources:
       - name: "medjool dates"
@@ -215,7 +215,7 @@ nutrition:
       - name: "zucchini"
         pct: 23
       - name: "coconut aminos"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -239,32 +239,31 @@ nutrition:
     vitE: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 86.9
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 86.5
+    ultraProcessedPct: 4.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.689
+    load: 13.403
     ratios:
-      oligos: 7.329
+      oligos: 7.317
       fructose: 8.366
-      polyols: 0.658
+      polyols: 1.378
       lactose: 0
     perServing:
-      fructan_g: 1.411
+      fructan_g: 1.409
       gos_g: 0.066
       excessFructose_g: 1.255
       lactose_g: 0
-      sorbitol_g: 0.202
-      mannitol_g: 0.061
+      sorbitol_g: 0.235
+      mannitol_g: 0.316
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

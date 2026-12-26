@@ -30,7 +30,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 26 g mint leaves, fresh
@@ -79,11 +79,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 39
-    energyKj: 164
+    energyKcal: 40
+    energyKj: 169
     protein_g: 0.3
     fat_g: 3.5
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 2.2
     fiber_g: 0.5
     sugar_g: 1.2
@@ -98,30 +98,30 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 40
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 0.94
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 55.3
-    lim: 11.3
+    nrf: 42.5
+    nr: 54.3
+    lim: 11.7
     penalties:
-      satFat: 6.7
-      freeSugar: 4.3
+      satFat: 7.3
+      freeSugar: 4.2
       sodium: 0.3
-    coverage: 0.94
+    coverage: 0.81
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 76
-      - name: "spring onion greens"
+        pct: 75
+      - name: "fresh lemon juice"
         pct: 6
       - name: "honey"
         pct: 6
@@ -156,7 +156,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

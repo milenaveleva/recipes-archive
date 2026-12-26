@@ -64,8 +64,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 43
-    energyKj: 182
+    energyKcal: 48
+    energyKj: 200
     protein_g: 0.5
     fat_g: 4.3
     satFat_g: 3.8
@@ -95,23 +95,23 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.1
-    nr: 36.9
-    lim: 45
+    nrf: -7.4
+    nr: 33.5
+    lim: 40.9
     penalties:
-      satFat: 43.5
-      freeSugar: 1.2
+      satFat: 39.5
+      freeSugar: 1.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 91
+        pct: 88
       - name: "lime juice"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 9.4
+    minimallyProcessedPct: 11.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

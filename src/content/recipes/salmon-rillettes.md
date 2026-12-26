@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 64.1
     milliliters: 70.2373
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 22 ml lemon juice
@@ -49,7 +49,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 155 g smoked salmon, cut into small dice
@@ -90,11 +90,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 304
-    protein_g: 5.5
+    energyKcal: 70
+    energyKj: 294
+    protein_g: 4.7
     fat_g: 5.6
-    satFat_g: 0.8
+    satFat_g: 0.9
     carbs_g: 0.3
     fiber_g: 0
     sugar_g: 0.2
@@ -110,38 +110,38 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.8
-    nr: 29
-    lim: 18.3
+    nrf: 9.3
+    nr: 28.7
+    lim: 19.4
     penalties:
-      satFat: 5.7
+      satFat: 6.4
       freeSugar: 0.4
-      sodium: 12.2
+      sodium: 12.6
     coverage: 0.65
     energySources:
       - name: "olive oil"
-        pct: 49
-      - name: "wild salmon fillet"
-        pct: 20
+        pct: 51
       - name: "smoked salmon"
         pct: 20
+      - name: "wild salmon fillet"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 27
   processing:
-    minimallyProcessedPct: 80.2
+    minimallyProcessedPct: 79.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

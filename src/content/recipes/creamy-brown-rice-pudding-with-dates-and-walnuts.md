@@ -90,27 +90,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1780
-    protein_g: 7.2
-    fat_g: 9.8
+    energyKcal: 395
+    energyKj: 1655
+    protein_g: 7
+    fat_g: 9.7
     satFat_g: 1.1
-    carbs_g: 80.5
-    fiber_g: 5.4
-    sugar_g: 31
+    carbs_g: 72.6
+    fiber_g: 4.9
+    sugar_g: 25.8
     sodium_mg: 52
-    availableCarb_g: 75
+    availableCarb_g: 67.7
   glycemic:
-    gi: 63
-    gl: 47
+    gi: 64
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -121,21 +121,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 20.3
-    lim: 4.9
+    nrf: 16.7
+    nr: 21.2
+    lim: 4.6
     penalties:
-      satFat: 1.3
-      freeSugar: 3
-      sodium: 0.5
+      satFat: 1.4
+      freeSugar: 2.6
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "brown rice"
         pct: 43
       - name: "walnuts"
-        pct: 17
+        pct: 18
       - name: "pitted dates"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,8 +151,8 @@ nutrition:
     pantothenicAcid: 14
     potassium: 10
   processing:
-    minimallyProcessedPct: 86.6
-    ultraProcessedPct: 13.4
+    minimallyProcessedPct: 85.6
+    ultraProcessedPct: 14.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

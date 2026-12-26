@@ -71,14 +71,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 631
-    energyKj: 2639
+    energyKcal: 656
+    energyKj: 2746
     protein_g: 13
     fat_g: 22.3
     satFat_g: 8.5
     carbs_g: 108.7
     fiber_g: 15.4
-    sugar_g: 55.1
+    sugar_g: 55
     sodium_mg: 33
     availableCarb_g: 93.2
   glycemic:
@@ -100,19 +100,19 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.9
-    nr: 40.2
-    lim: 7.3
+    score: 4
+    band: low
+    nrf: 31.6
+    nr: 38.6
+    lim: 7
     penalties:
-      satFat: 6.7
+      satFat: 6.5
       freeSugar: 0.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 56
+        pct: 57
       - name: "peanut butter"
         pct: 24
       - name: "Dutch-process cocoa powder"
@@ -138,26 +138,26 @@ nutrition:
     selenium: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 91.6
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 92.1
+    ultraProcessedPct: 7.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.616
+    load: 7.759
     ratios:
       oligos: 7.616
       fructose: 0
-      polyols: 0
+      polyols: 0.286
       lactose: 0
     perServing:
       fructan_g: 1.56
       gos_g: 0.047
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.057
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

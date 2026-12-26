@@ -17,7 +17,7 @@ ingredients:
     quantity: 8
     item: green asparagus spears
     grams: 160
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: medium
     cooking: blanched
   - raw: 3 tomatoes
@@ -34,7 +34,7 @@ ingredients:
     item: cherry tomatoes
     note: 8 red, 8 yellow
     grams: 270
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 30 g hazelnuts
@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 g honey
@@ -153,19 +153,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1697
+    energyKcal: 418
+    energyKj: 1750
     protein_g: 6.6
-    fat_g: 30.5
-    satFat_g: 3.4
-    carbs_g: 31.5
-    fiber_g: 6.1
-    sugar_g: 21.6
-    sodium_mg: 12
-    availableCarb_g: 25.4
+    fat_g: 30.6
+    satFat_g: 3.8
+    carbs_g: 32.7
+    fiber_g: 7.1
+    sugar_g: 20.8
+    sodium_mg: 11
+    availableCarb_g: 25.6
   glycemic:
-    gi: 46
-    gl: 12
+    gi: 43
+    gl: 11
     giBand: low
     glBand: medium
     glBasis: portion
@@ -182,19 +182,19 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.8
-    nr: 44.6
-    lim: 7.8
+    nrf: 39.6
+    nr: 47.5
+    lim: 7.9
     penalties:
-      satFat: 4.3
-      freeSugar: 3.4
+      satFat: 4.5
+      freeSugar: 3.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "walnuts"
         pct: 13
       - name: "hazelnuts"
@@ -202,22 +202,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 57
-    copper: 55
-    vitE: 45
-    vitC: 44
-    vitK: 34
-    thiamin: 18
+    copper: 61
+    manganese: 56
+    vitE: 53
+    vitC: 45
+    vitK: 33
+    thiamin: 17
     magnesium: 17
     riboflavin: 16
     vitB6: 16
     folate: 16
     potassium: 15
+    iron: 13
+    vitA: 12
     pantothenicAcid: 12
-    iron: 12
     niacin: 11
     phosphorus: 11
-    zinc: 10
+    zinc: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -227,19 +228,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.317
+    load: 10.312
     ratios:
-      oligos: 4.632
-      fructose: 7.804
-      polyols: 0.197
+      oligos: 4.378
+      fructose: 7.937
+      polyols: 0.186
       lactose: 0
     perServing:
-      fructan_g: 0.946
+      fructan_g: 0.895
       gos_g: 0.032
-      excessFructose_g: 1.171
+      excessFructose_g: 1.191
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.039
+      mannitol_g: 0.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

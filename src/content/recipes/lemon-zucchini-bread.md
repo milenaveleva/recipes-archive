@@ -101,7 +101,7 @@ ingredients:
     note: from 2 lemons
     grams: 8
     milliliters: 19.71568
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -126,14 +126,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 620
+    energyKcal: 151
+    energyKj: 633
     protein_g: 1.9
     fat_g: 5.6
     satFat_g: 0.6
-    carbs_g: 23.8
+    carbs_g: 23.7
     fiber_g: 0.9
-    sugar_g: 10.5
+    sugar_g: 10.4
     sodium_mg: 68
     availableCarb_g: 22.9
   glycemic:
@@ -157,21 +157,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.4
-    nr: 20
-    lim: 17.6
+    nrf: 2.2
+    nr: 19.5
+    lim: 17.2
     penalties:
-      satFat: 2
-      freeSugar: 13.6
+      satFat: 1.9
+      freeSugar: 13.3
       sodium: 2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 40
+        pct: 39
       - name: "canola oil"
-        pct: 29
+        pct: 28
       - name: "honey"
-        pct: 25
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,16 +185,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.503
+    load: 4.5
     ratios:
-      oligos: 0.116
-      fructose: 4.445
+      oligos: 0.114
+      fructose: 4.442
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.016
       gos_g: 0.011
-      excessFructose_g: 0.667
+      excessFructose_g: 0.666
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -207,7 +207,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

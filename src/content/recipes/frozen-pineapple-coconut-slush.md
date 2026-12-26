@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 648
+    energyKcal: 166
+    energyKj: 696
     protein_g: 1
     fat_g: 5.3
     satFat_g: 4.6
@@ -72,23 +72,23 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: E
-    points: 11
+    points: 12
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 5.5
-    nr: 45.7
-    lim: 40.3
+    nrf: 5.1
+    nr: 42.6
+    lim: 37.5
     penalties:
-      satFat: 14.9
-      freeSugar: 25.2
+      satFat: 13.8
+      freeSugar: 23.4
       sodium: 0.2
     coverage: 1
     energySources:
@@ -105,7 +105,7 @@ nutrition:
     manganese: 43
     copper: 19
   processing:
-    minimallyProcessedPct: 69
+    minimallyProcessedPct: 69.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

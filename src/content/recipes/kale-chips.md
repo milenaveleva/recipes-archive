@@ -26,11 +26,11 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 16 g pecorino, finely grated
@@ -51,16 +51,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 276
+    energyKcal: 75
+    energyKj: 314
     protein_g: 2.9
-    fat_g: 5.1
-    satFat_g: 1.3
-    carbs_g: 3.6
+    fat_g: 6.3
+    satFat_g: 1.5
+    carbs_g: 3.2
     fiber_g: 2.9
     sugar_g: 0.7
     sodium_mg: 114
-    availableCarb_g: 0.7
+    availableCarb_g: 0.3
   glycemic:
     gi: 10
     gl: 0
@@ -71,33 +71,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 9
     band: excellent
-    nrf: 133.3
-    nr: 150.7
-    lim: 17.3
+    nrf: 117.9
+    nr: 134.8
+    lim: 16.9
     penalties:
-      satFat: 9.8
+      satFat: 10.3
       freeSugar: 0
-      sodium: 7.5
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 55
       - name: "kale"
-        pct: 30
+        pct: 25
       - name: "pecorino"
-        pct: 24
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -108,7 +108,7 @@ nutrition:
     riboflavin: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 76.2
+    minimallyProcessedPct: 79.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -135,7 +135,6 @@ nutrition:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

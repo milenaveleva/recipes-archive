@@ -41,7 +41,7 @@ ingredients:
     note: optional
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp rosemary, chopped, fresh, optional
@@ -67,12 +67,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 740
+    energyKcal: 165
+    energyKj: 691
     protein_g: 9.2
     fat_g: 4
     satFat_g: 0.5
-    carbs_g: 25.7
+    carbs_g: 25.6
     fiber_g: 5
     sugar_g: 6.5
     sodium_mg: 37
@@ -92,23 +92,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 46.9
-    nr: 50.8
-    lim: 4
+    nrf: 50.2
+    nr: 54.6
+    lim: 4.3
     penalties:
-      satFat: 1.3
-      freeSugar: 1.8
-      sodium: 0.9
+      satFat: 1.4
+      freeSugar: 1.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 84
+        pct: 83
       - name: "marinara sauce"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,17 +132,17 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.581
+    load: 2.574
     ratios:
-      oligos: 4.581
+      oligos: 2.574
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.812
+      fructan_g: 0.21
       gos_g: 0.562
       excessFructose_g: 0
       lactose_g: 0
@@ -156,6 +156,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -67,8 +67,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 559
+    energyKcal: 129
+    energyKj: 541
     protein_g: 4.7
     fat_g: 3.5
     satFat_g: 1.7
@@ -99,19 +99,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.3
-    nr: 77.8
-    lim: 14.5
+    nrf: 65.5
+    nr: 80.5
+    lim: 15
     penalties:
-      satFat: 6.3
+      satFat: 6.5
       freeSugar: 1
-      sodium: 7.2
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 78
+        pct: 76
       - name: "green tomatoes"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,7 +128,7 @@ nutrition:
     pantothenicAcid: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 21.8
+    minimallyProcessedPct: 24.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -136,16 +136,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.874
+    load: 4.362
     ratios:
       oligos: 2.635
-      fructose: 2.465
+      fructose: 3.032
       polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 0.504
       gos_g: 0.081
-      excessFructose_g: 0.37
+      excessFructose_g: 0.455
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0

@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 20 ml lemon juice (from ½ lemon)
@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1063
+    energyKcal: 263
+    energyKj: 1099
     protein_g: 10.5
     fat_g: 15.1
     satFat_g: 7.9
@@ -116,21 +116,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.3
-    nr: 63.9
-    lim: 31.6
+    score: 4
+    band: low
+    nrf: 31.2
+    nr: 62
+    lim: 30.7
     penalties:
-      satFat: 15.5
+      satFat: 15.1
       freeSugar: 0.1
-      sodium: 16.1
-    coverage: 1
+      sodium: 15.5
+    coverage: 0.99
     energySources:
       - name: "feta cheese"
-        pct: 53
+        pct: 52
       - name: "watermelon"
-        pct: 21
+        pct: 22
       - name: "cantaloupe melon"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,7 +151,7 @@ nutrition:
     folate: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 46.9
+    minimallyProcessedPct: 48.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -159,11 +159,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.958
+    load: 24.719
     ratios:
       oligos: 3.502
       fructose: 22.949
-      polyols: 2.25
+      polyols: 0.011
       lactose: 0.015
     perServing:
       fructan_g: 0.7
@@ -171,14 +171,15 @@ nutrition:
       excessFructose_g: 3.442
       lactose_g: 0.015
       sorbitol_g: 0
-      mannitol_g: 0.45
+      mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

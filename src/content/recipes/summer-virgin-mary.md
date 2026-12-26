@@ -87,8 +87,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 52
-    energyKj: 219
+    energyKcal: 58
+    energyKj: 245
     protein_g: 2.1
     fat_g: 0.7
     satFat_g: 0.1
@@ -112,28 +112,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 10
     band: excellent
-    nrf: 152.2
-    nr: 200.2
-    lim: 48.1
+    nrf: 146.6
+    nr: 189.6
+    lim: 43
     penalties:
       satFat: 0.5
-      freeSugar: 27.9
-      sodium: 19.6
+      freeSugar: 25
+      sodium: 17.5
     coverage: 0.99
     energySources:
       - name: "tomato juice"
-        pct: 67
+        pct: 68
       - name: "Worcestershire sauce"
-        pct: 18
+        pct: 16
       - name: "lemon juice"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -147,7 +147,7 @@ nutrition:
     vitB6: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 15.4
+    minimallyProcessedPct: 16.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -155,15 +155,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.717
+    load: 2.72
     ratios:
-      oligos: 0.256
+      oligos: 0.263
       fructose: 1.588
       polyols: 1
       lactose: 0
     perServing:
       fructan_g: 0.048
-      gos_g: 0.004
+      gos_g: 0.005
       excessFructose_g: 0.238
       lactose_g: 0
       sorbitol_g: 0

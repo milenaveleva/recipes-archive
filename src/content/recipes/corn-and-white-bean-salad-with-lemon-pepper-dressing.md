@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 454 g silken tofu
@@ -182,7 +182,7 @@ ingredients:
     grams: 43
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
   - raw: 8 g basil leaves, fresh, roughly chopped
     group: Salad
     quantity: 8
@@ -205,40 +205,40 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1478
-    protein_g: 14
+    energyKcal: 360
+    energyKj: 1505
+    protein_g: 13.9
     fat_g: 21.7
-    satFat_g: 3.5
-    carbs_g: 31.4
-    fiber_g: 9
-    sugar_g: 9.5
-    sodium_mg: 15
-    availableCarb_g: 22.5
+    satFat_g: 3.6
+    carbs_g: 32.3
+    fiber_g: 10.1
+    sugar_g: 9.3
+    sodium_mg: 18
+    availableCarb_g: 22.2
   glycemic:
-    gi: 47
+    gi: 48
     gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 26
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 0.78
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 49
+    nrf: 42.5
+    nr: 49.1
     lim: 6.6
     penalties:
       satFat: 6.3
@@ -249,8 +249,8 @@ nutrition:
       - name: "avocados"
         pct: 30
       - name: "ears sweet corn"
-        pct: 19
-      - name: "silken tofu"
+        pct: 20
+      - name: "roasted pumpkin seeds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -263,7 +263,7 @@ nutrition:
     thiamin: 26
     pantothenicAcid: 26
     vitK: 25
-    phosphorus: 25
+    phosphorus: 23
     zinc: 23
     potassium: 22
     riboflavin: 21
@@ -272,18 +272,18 @@ nutrition:
     iron: 16
     vitC: 14
   processing:
-    minimallyProcessedPct: 85.4
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 86.2
+    ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.757
+    load: 8.759
     ratios:
-      oligos: 7.603
-      fructose: 0.593
+      oligos: 7.605
+      fructose: 0.596
       polyols: 1.714
       lactose: 0
     perServing:
@@ -299,7 +299,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

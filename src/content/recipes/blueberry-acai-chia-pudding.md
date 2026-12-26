@@ -113,8 +113,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 370
-    energyKj: 1547
+    energyKcal: 374
+    energyKj: 1566
     protein_g: 10.7
     fat_g: 25.2
     satFat_g: 4.1
@@ -138,15 +138,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 49.2
-    lim: 7.9
+    nrf: 40.7
+    nr: 48.5
+    lim: 7.8
     penalties:
       satFat: 5.5
       freeSugar: 1
@@ -155,9 +155,9 @@ nutrition:
     energySources:
       - name: "chia seeds"
         pct: 25
-      - name: "granola"
-        pct: 14
       - name: "walnuts, chopped"
+        pct: 14
+      - name: "almond butter"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -177,15 +177,15 @@ nutrition:
     vitC: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 75.3
-    ultraProcessedPct: 11.2
+    minimallyProcessedPct: 75.8
+    ultraProcessedPct: 11.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.52
+    load: 2.521
     ratios:
       oligos: 1.937
       fructose: 0.987

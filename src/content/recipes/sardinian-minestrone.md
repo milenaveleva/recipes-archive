@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 medium red onion, chopped
@@ -162,24 +162,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 680
-    energyKj: 2845
-    protein_g: 24.4
-    fat_g: 28.2
-    satFat_g: 4.7
-    carbs_g: 90
-    fiber_g: 23.1
-    sugar_g: 17.3
-    sodium_mg: 543
-    availableCarb_g: 66.7
+    energyKcal: 646
+    energyKj: 2702
+    protein_g: 23.9
+    fat_g: 28.1
+    satFat_g: 5.1
+    carbs_g: 85.8
+    fiber_g: 22.8
+    sugar_g: 16.7
+    sodium_mg: 542
+    availableCarb_g: 62.8
   glycemic:
-    gi: 47
-    gl: 31
+    gi: 46
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -2
@@ -187,40 +187,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 50.7
-    nr: 57.5
-    lim: 6.9
+    nrf: 53.1
+    nr: 60.7
+    lim: 7.6
     penalties:
-      satFat: 3.4
+      satFat: 3.9
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 33
       - name: "potatoes"
-        pct: 13
-      - name: "borlotti beans"
         pct: 12
+      - name: "borlotti beans"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 105
-    copper: 102
+    copper: 103
     vitK: 101
     vitB6: 54
     folate: 53
     vitC: 50
-    vitE: 44
+    vitE: 48
     thiamin: 44
-    iron: 40
+    iron: 39
     magnesium: 39
     potassium: 38
     niacin: 37
@@ -233,7 +233,7 @@ nutrition:
     calcium: 18
     choline: 15
   processing:
-    minimallyProcessedPct: 87.7
+    minimallyProcessedPct: 86.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -241,24 +241,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.31
+    load: 14.322
     ratios:
-      oligos: 11.499
+      oligos: 11.502
       fructose: 4.239
-      polyols: 1.383
+      polyols: 1.4
       lactose: 0
     perServing:
       fructan_g: 1.957
       gos_g: 0.746
       excessFructose_g: 0.636
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.277
+      sorbitol_g: 0.032
+      mannitol_g: 0.528
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

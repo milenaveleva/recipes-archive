@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch white pepper
@@ -92,9 +92,9 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 536
-    protein_g: 8.9
+    energyKcal: 126
+    energyKj: 526
+    protein_g: 8.5
     fat_g: 7.5
     satFat_g: 3.8
     carbs_g: 6.9
@@ -124,17 +124,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 62.3
-    lim: 20.2
+    nrf: 41.8
+    nr: 62.5
+    lim: 20.7
     penalties:
-      satFat: 14.7
+      satFat: 15.1
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "parmesan"
-        pct: 38
+        pct: 37
       - name: "quark"
         pct: 30
       - name: "tomatoes"
@@ -146,7 +146,7 @@ nutrition:
     calcium: 15
     vitK: 13
   processing:
-    minimallyProcessedPct: 61.7
+    minimallyProcessedPct: 62.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -174,7 +174,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

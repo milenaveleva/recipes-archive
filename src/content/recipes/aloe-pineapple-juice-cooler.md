@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 582
+    energyKcal: 142
+    energyKj: 595
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0
@@ -94,17 +94,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.1
-    nr: 45.3
-    lim: 37.1
+    nrf: 7.9
+    nr: 44.3
+    lim: 36.3
     penalties:
       satFat: 0.1
-      freeSugar: 36.8
+      freeSugar: 36
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "pineapple juice"
-        pct: 97
+        pct: 96
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -115,7 +115,7 @@ nutrition:
     thiamin: 13
     folate: 12
   processing:
-    minimallyProcessedPct: 3.2
+    minimallyProcessedPct: 4.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -140,7 +140,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

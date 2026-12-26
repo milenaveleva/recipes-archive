@@ -133,24 +133,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2709
-    protein_g: 25.4
+    energyKcal: 626
+    energyKj: 2617
+    protein_g: 24.9
     fat_g: 35.1
     satFat_g: 12.1
-    carbs_g: 60.6
+    carbs_g: 60.1
     fiber_g: 14.9
     sugar_g: 8.1
     sodium_mg: 1068
-    availableCarb_g: 45.3
+    availableCarb_g: 44.8
   glycemic:
-    gi: 42
+    gi: 43
     gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 21
   nutriScore:
     grade: B
     points: 1
@@ -165,21 +165,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.7
-    nr: 53.7
-    lim: 17
+    nrf: 37
+    nr: 54.6
+    lim: 17.6
     penalties:
-      satFat: 9.4
+      satFat: 9.7
       freeSugar: 0.5
-      sodium: 7.2
+      sodium: 7.4
     coverage: 0.83
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 29
+        pct: 28
       - name: "cheddar"
-        pct: 23
+        pct: 24
       - name: "guacamole"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,9 +191,9 @@ nutrition:
     phosphorus: 42
     calcium: 38
     riboflavin: 36
-    vitE: 34
     zinc: 32
     vitB6: 31
+    vitE: 29
     magnesium: 29
     manganese: 28
     vitA: 27
@@ -203,23 +203,23 @@ nutrition:
     vitK: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 26.9
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 26.8
+    ultraProcessedPct: 2.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.218
+    load: 12.223
     ratios:
-      oligos: 11.432
+      oligos: 11.437
       fructose: 1.394
       polyols: 0.067
       lactose: 0.113
     perServing:
       fructan_g: 2.036
-      gos_g: 0.555
+      gos_g: 0.556
       excessFructose_g: 0.209
       lactose_g: 0.113
       sorbitol_g: 0.013

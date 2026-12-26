@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ⅔ cup gluten-free oat flour
@@ -114,7 +114,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ¼ cup raw honey
@@ -129,11 +129,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1017
+    energyKcal: 251
+    energyKj: 1050
     protein_g: 2.7
     fat_g: 8.6
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 41.4
     fiber_g: 1.5
     sugar_g: 26.3
@@ -160,21 +160,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.2
-    nr: 15.7
-    lim: 25
+    nrf: -8.8
+    nr: 15.5
+    lim: 24.4
     penalties:
-      satFat: 2.5
-      freeSugar: 21.4
+      satFat: 2.7
+      freeSugar: 20.7
       sodium: 1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 40
+        pct: 42
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "gluten-free oat flour"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,15 +191,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.13
+    load: 11.131
     ratios:
-      oligos: 0.345
+      oligos: 0.348
       fructose: 10.957
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.053
-      gos_g: 0.05
+      gos_g: 0.051
       excessFructose_g: 1.644
       lactose_g: 0
       sorbitol_g: 0
@@ -211,6 +211,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

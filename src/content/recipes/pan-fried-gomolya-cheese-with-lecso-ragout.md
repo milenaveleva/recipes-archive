@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2758
-    protein_g: 36.1
-    fat_g: 35.6
-    satFat_g: 18.8
-    carbs_g: 50.7
-    fiber_g: 9.7
-    sugar_g: 11.9
+    energyKcal: 641
+    energyKj: 2681
+    protein_g: 34.8
+    fat_g: 35.5
+    satFat_g: 18.9
+    carbs_g: 50.3
+    fiber_g: 9.6
+    sugar_g: 11.6
     sodium_mg: 870
-    availableCarb_g: 41
+    availableCarb_g: 40.7
   glycemic:
     gi: 51
     gl: 21
@@ -125,13 +125,13 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 3
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 0.84
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -140,19 +140,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
-    nr: 65.4
-    lim: 23.7
+    nrf: 42.2
+    nr: 66.6
+    lim: 24.5
     penalties:
-      satFat: 17.1
+      satFat: 17.6
       freeSugar: 0.9
-      sodium: 5.7
-    coverage: 0.83
+      sodium: 5.9
+    coverage: 0.84
     energySources:
       - name: "gomolya cheese"
         pct: 49
       - name: "slices whole-wheat sourdough bread"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,7 +170,7 @@ nutrition:
     phosphorus: 45
     thiamin: 35
     copper: 34
-    vitE: 30
+    vitE: 29
     niacin: 29
     vitB6: 29
     magnesium: 27
@@ -179,8 +179,8 @@ nutrition:
     potassium: 19
     iron: 18
   processing:
-    minimallyProcessedPct: 20.7
-    ultraProcessedPct: 30.6
+    minimallyProcessedPct: 20.6
+    ultraProcessedPct: 30
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -210,6 +210,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

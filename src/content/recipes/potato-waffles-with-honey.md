@@ -35,19 +35,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 475
-    energyKj: 1989
-    protein_g: 9.4
+    energyKcal: 460
+    energyKj: 1923
+    protein_g: 8.9
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 113.6
-    fiber_g: 9.5
-    sugar_g: 38.5
+    carbs_g: 109.6
+    fiber_g: 9
+    sugar_g: 38.3
     sodium_mg: 27
-    availableCarb_g: 104.1
+    availableCarb_g: 100.6
   glycemic:
     gi: 72
-    gl: 75
+    gl: 73
     giBand: high
     glBand: high
     glBasis: portion
@@ -60,25 +60,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 29.6
-    nr: 44.6
-    lim: 15
+    nrf: 30
+    nr: 45.5
+    lim: 15.5
     penalties:
       satFat: 0.1
-      freeSugar: 14.6
+      freeSugar: 15.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 73
+        pct: 70
       - name: "raw honey"
-        pct: 27
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -125,7 +125,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

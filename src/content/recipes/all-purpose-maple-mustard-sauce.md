@@ -44,27 +44,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 365
+    energyKcal: 93
+    energyKj: 390
     protein_g: 1.2
     fat_g: 1.6
     satFat_g: 0.1
-    carbs_g: 18.3
+    carbs_g: 18.7
     fiber_g: 0.4
     sugar_g: 18.1
     sodium_mg: 295
-    availableCarb_g: 18
+    availableCarb_g: 18.3
   glycemic:
-    gi: 60
+    gi: 59
     gl: 11
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: E
-    points: 26
+    points: 27
     category: general
     version: "2023"
     coverage: 0.79
@@ -75,21 +75,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -40.1
-    nr: 15.8
-    lim: 55.9
+    nrf: -37.5
+    nr: 14.8
+    lim: 52.3
     penalties:
       satFat: 0.7
-      freeSugar: 40.5
-      sodium: 14.7
+      freeSugar: 37.9
+      sodium: 13.8
     coverage: 0.79
     energySources:
       - name: "honey"
-        pct: 75
+        pct: 76
       - name: "Dijon mustard"
-        pct: 13
-      - name: "wholegrain mustard"
         pct: 12
+      - name: "wholegrain mustard"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -101,18 +101,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.789
+    load: 2.791
     ratios:
       oligos: 0
       fructose: 2.788
-      polyols: 0.001
+      polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 1.115
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"

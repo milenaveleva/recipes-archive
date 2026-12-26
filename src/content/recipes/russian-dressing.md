@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 28
-    energyKj: 118
+    energyKcal: 27
+    energyKj: 114
     protein_g: 2.1
     fat_g: 1.2
     satFat_g: 0.5
@@ -110,43 +110,43 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23
-    nr: 44.6
-    lim: 21.6
+    nrf: 26.6
+    nr: 49.9
+    lim: 23.4
     penalties:
-      satFat: 9.7
-      freeSugar: 1.1
-      sodium: 10.8
+      satFat: 10
+      freeSugar: 2.3
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 78
+        pct: 80
       - name: "ketchup"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 83
+    minimallyProcessedPct: 85.6
     ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.702
+    load: 1.023
     ratios:
-      oligos: 0.151
+      oligos: 0.164
       fructose: 0.073
       polyols: 0.001
-      lactose: 0.589
+      lactose: 0.904
     perServing:
-      fructan_g: 0.028
-      gos_g: 0.002
+      fructan_g: 0.029
+      gos_g: 0.004
       excessFructose_g: 0.011
-      lactose_g: 0.589
+      lactose_g: 0.904
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

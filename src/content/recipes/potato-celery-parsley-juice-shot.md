@@ -43,8 +43,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 177
+    energyKcal: 41
+    energyKj: 170
     protein_g: 1.5
     fat_g: 0.2
     satFat_g: 0
@@ -68,31 +68,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 126
-    nr: 133.4
-    lim: 7.5
+    nrf: 128.5
+    nr: 136.2
+    lim: 7.8
     penalties:
       satFat: 0.4
-      freeSugar: 4
-      sodium: 3
-    coverage: 1
+      freeSugar: 4.2
+      sodium: 3.2
+    coverage: 0
     energySources:
       - name: "potato"
-        pct: 86
+        pct: 87
       - name: "parsley"
-        pct: 7
+        pct: 8
       - name: "celery"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 143
     vitC: 26
     vitB6: 10
   processing:
@@ -121,10 +120,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

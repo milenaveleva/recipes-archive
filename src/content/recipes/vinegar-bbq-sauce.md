@@ -73,8 +73,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 18
-    energyKj: 77
+    energyKcal: 10
+    energyKj: 44
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -105,25 +105,25 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 30.3
-    lim: 20.4
+    nrf: 19.3
+    nr: 55.9
+    lim: 36.6
     penalties:
-      satFat: 0.3
-      freeSugar: 17
-      sodium: 3.1
+      satFat: 0.6
+      freeSugar: 30.5
+      sodium: 5.4
     coverage: 1
     energySources:
-      - name: "apple cider vinegar"
-        pct: 56
       - name: "honey"
-        pct: 31
+        pct: 60
+      - name: "apple cider vinegar"
+        pct: 17
       - name: "ketchup"
-        pct: 5
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 94.5
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -131,15 +131,15 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.505
+    load: 0.508
     ratios:
-      oligos: 0.016
+      oligos: 0.019
       fructose: 0.492
-      polyols: 0.005
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 0.003
-      gos_g: 0
+      gos_g: 0.001
       excessFructose_g: 0.197
       lactose_g: 0
       sorbitol_g: 0.001

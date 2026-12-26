@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried thyme
@@ -103,19 +103,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1079
-    energyKj: 4517
-    protein_g: 45.9
+    energyKcal: 1063
+    energyKj: 4447
+    protein_g: 44.3
     fat_g: 63.2
-    satFat_g: 26.5
+    satFat_g: 26.6
     carbs_g: 87.8
     fiber_g: 12.4
     sugar_g: 39.1
     sodium_mg: 1433
-    availableCarb_g: 71.8
+    availableCarb_g: 69.9
   glycemic:
-    gi: 51
-    gl: 37
+    gi: 52
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -128,26 +128,26 @@ nutrition:
     version: "2023"
     coverage: 0.63
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 1
     band: poor
-    nrf: 7.3
-    nr: 31.3
-    lim: 24
+    nrf: 7.1
+    nr: 31.6
+    lim: 24.5
     penalties:
-      satFat: 12.3
-      freeSugar: 6
-      sodium: 5.8
+      satFat: 12.5
+      freeSugar: 6.1
+      sodium: 5.9
     coverage: 0.63
     energySources:
       - name: "gomolya cheese"
         pct: 47
       - name: "slices whole-grain sourdough bread"
-        pct: 19
+        pct: 18
       - name: "walnuts"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,9 +161,9 @@ nutrition:
     selenium: 40
     magnesium: 36
     thiamin: 33
-    vitE: 26
+    vitE: 27
     niacin: 26
-    vitK: 24
+    vitK: 23
     vitB6: 21
     iron: 21
     riboflavin: 19
@@ -171,26 +171,26 @@ nutrition:
     pantothenicAcid: 15
     folate: 15
   processing:
-    minimallyProcessedPct: 34.5
-    ultraProcessedPct: 18.7
+    minimallyProcessedPct: 34.9
+    ultraProcessedPct: 18.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 83.572
+    load: 83.009
     ratios:
       oligos: 1.528
       fructose: 59.568
-      polyols: 20.723
+      polyols: 20.16
       lactose: 5.035
     perServing:
       fructan_g: 0.281
       gos_g: 0.177
       excessFructose_g: 8.935
       lactose_g: 5.035
-      sorbitol_g: 4.145
+      sorbitol_g: 4.032
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -199,7 +199,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

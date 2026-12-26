@@ -109,24 +109,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1475
-    protein_g: 14
+    energyKcal: 340
+    energyKj: 1424
+    protein_g: 13.8
     fat_g: 19.9
     satFat_g: 2.5
-    carbs_g: 31
-    fiber_g: 4.1
-    sugar_g: 1.9
+    carbs_g: 28.3
+    fiber_g: 3.9
+    sugar_g: 1.8
     sodium_mg: 262
-    availableCarb_g: 26.9
+    availableCarb_g: 24.5
   glycemic:
-    gi: 74
-    gl: 20
+    gi: 72
+    gl: 18
     giBand: high
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: A
     points: 0
@@ -141,19 +141,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    nr: 55
-    lim: 6.8
+    nrf: 49.5
+    nr: 56.6
+    lim: 7
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "avocado oil"
-        pct: 43
+        pct: 45
       - name: "baby yellow potatoes"
-        pct: 37
+        pct: 34
       - name: "canned salmon"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,7 +179,7 @@ nutrition:
     choline: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 83.4
+    minimallyProcessedPct: 82.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,7 +191,7 @@ nutrition:
     ratios:
       oligos: 0.937
       fructose: 0.184
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.173
@@ -207,7 +207,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -215,7 +214,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

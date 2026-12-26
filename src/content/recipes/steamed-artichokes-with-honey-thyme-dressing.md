@@ -76,16 +76,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 790
-    protein_g: 10.8
+    energyKcal: 181
+    energyKj: 755
+    protein_g: 10.2
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 43.7
-    fiber_g: 17.6
-    sugar_g: 12.2
+    carbs_g: 41.9
+    fiber_g: 16.5
+    sugar_g: 12.1
     sodium_mg: 305
-    availableCarb_g: 26.2
+    availableCarb_g: 25.3
   glycemic:
     gi: 31
     gl: 8
@@ -93,34 +93,34 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 35
   nutriScore:
     grade: A
-    points: -7
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 9
     band: excellent
-    nrf: 108.9
-    nr: 125.8
-    lim: 16.9
+    nrf: 111.2
+    nr: 128.8
+    lim: 17.7
     penalties:
       satFat: 0.3
-      freeSugar: 9.6
-      sodium: 7
+      freeSugar: 10
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "artichokes"
-        pct: 81
+        pct: 78
       - name: "raw honey"
-        pct: 17
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,14 +150,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 194.213
+    load: 193.414
     ratios:
-      oligos: 192.326
+      oligos: 191.527
       fructose: 3.774
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 30.16
+      fructan_g: 30
       gos_g: 8.306
       excessFructose_g: 0.566
       lactose_g: 0

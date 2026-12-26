@@ -30,7 +30,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -52,56 +52,56 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 794
+    energyKcal: 189
+    energyKj: 789
     protein_g: 2.9
     fat_g: 8.9
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 25.7
-    fiber_g: 22.2
+    fiber_g: 2.8
     sugar_g: 1
     sodium_mg: 4
-    availableCarb_g: 3.5
+    availableCarb_g: 22.9
   glycemic:
     gi: 15
-    gl: 1
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.06
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.1
-    nr: 81.8
-    lim: 48.7
+    score: 1
+    band: poor
+    nrf: -8.9
+    nr: 46.2
+    lim: 55
     penalties:
-      satFat: 48.6
+      satFat: 55
       freeSugar: 0
       sodium: 0.1
     coverage: 0.06
     energySources:
       - name: "Yukon gold potatoes"
-        pct: 60
+        pct: 59
       - name: "garlic-infused olive oil"
-        pct: 39
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 33
-    copper: 23
+    copper: 24
     niacin: 15
     potassium: 15
     vitB6: 13

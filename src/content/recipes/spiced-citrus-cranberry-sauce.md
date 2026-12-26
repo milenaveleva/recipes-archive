@@ -65,11 +65,11 @@ nutrition:
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
-    carbs_g: 9.1
-    fiber_g: 0.7
-    sugar_g: 7.6
+    carbs_g: 8.7
+    fiber_g: 0.6
+    sugar_g: 7.5
     sodium_mg: 1
-    availableCarb_g: 8.4
+    availableCarb_g: 8.1
   glycemic:
     gi: 61
     gl: 5
@@ -85,25 +85,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -15.7
-    nr: 24.3
-    lim: 40
+    nrf: -17.2
+    nr: 22.7
+    lim: 39.9
     penalties:
       satFat: 0
-      freeSugar: 39.9
+      freeSugar: 39.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 74
+        pct: 80
       - name: "fresh cranberries"
-        pct: 26
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -134,7 +134,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

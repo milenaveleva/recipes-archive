@@ -149,24 +149,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 91
-    energyKj: 380
+    energyKcal: 89
+    energyKj: 374
     protein_g: 3.5
-    fat_g: 3.4
+    fat_g: 3.3
     satFat_g: 0.4
-    carbs_g: 12.9
+    carbs_g: 12.6
     fiber_g: 2.5
     sugar_g: 1.8
     sodium_mg: 8
-    availableCarb_g: 10.3
+    availableCarb_g: 10.1
   glycemic:
-    gi: 56
+    gi: 57
     gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: -3
@@ -174,15 +174,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 62.1
-    nr: 64.5
+    nrf: 62.8
+    nr: 65.3
     lim: 2.5
     penalties:
       satFat: 2.1
@@ -191,10 +191,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 24
-      - name: "oat flour"
-        pct: 18
+        pct: 23
       - name: "sunflower seeds"
+        pct: 19
+      - name: "oat flour"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -213,15 +213,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.062
+    load: 2.065
     ratios:
-      oligos: 1.09
+      oligos: 1.094
       fructose: 1.464
       polyols: 0.054
       lactose: 0
     perServing:
       fructan_g: 0.202
-      gos_g: 0.064
+      gos_g: 0.065
       excessFructose_g: 0.22
       lactose_g: 0
       sorbitol_g: 0.005

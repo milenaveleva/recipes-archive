@@ -98,8 +98,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 807
+    energyKcal: 197
+    energyKj: 822
     protein_g: 2.4
     fat_g: 9.6
     satFat_g: 1.1
@@ -123,27 +123,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 5
-    nr: 20.3
-    lim: 15.3
+    nrf: 4.9
+    nr: 19.9
+    lim: 15
     penalties:
-      satFat: 2.9
-      freeSugar: 10.1
+      satFat: 2.8
+      freeSugar: 9.9
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 38
+        pct: 37
       - name: "brown rice flour"
-        pct: 25
+        pct: 24
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,18 +160,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.03
+    load: 4.047
     ratios:
       oligos: 0.447
       fructose: 3.806
-      polyols: 0
+      polyols: 0.017
       lactose: 0
     perServing:
       fructan_g: 0.084
       gos_g: 0.009
       excessFructose_g: 0.571
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"

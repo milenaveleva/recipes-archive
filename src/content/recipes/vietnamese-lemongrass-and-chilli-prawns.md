@@ -66,7 +66,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 2 spring onions
@@ -140,76 +140,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 741
-    energyKj: 3099
-    protein_g: 49.5
-    fat_g: 24.9
-    satFat_g: 3.3
-    carbs_g: 82.1
-    fiber_g: 5
-    sugar_g: 13.2
-    sodium_mg: 1908
-    availableCarb_g: 77.1
+    energyKcal: 653
+    energyKj: 2731
+    protein_g: 47.2
+    fat_g: 17.1
+    satFat_g: 2
+    carbs_g: 79.7
+    fiber_g: 4.7
+    sugar_g: 13.4
+    sodium_mg: 1909
+    availableCarb_g: 75
   glycemic:
     gi: 61
-    gl: 47
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 85
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.98
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25
-    nr: 40.8
-    lim: 15.8
+    nrf: 28.1
+    nr: 45.1
+    lim: 17.1
     penalties:
-      satFat: 2.2
-      freeSugar: 2.4
-      sodium: 11.2
-    coverage: 1
+      satFat: 1.6
+      freeSugar: 2.8
+      sodium: 12.7
+    coverage: 0.98
     energySources:
       - name: "brown rice"
-        pct: 40
+        pct: 41
       - name: "raw prawns"
-        pct: 23
+        pct: 25
       - name: "sunflower oil"
-        pct: 16
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 139
-    copper: 124
-    vitE: 61
+    copper: 126
     phosphorus: 58
     magnesium: 52
-    zinc: 45
-    vitK: 40
+    vitE: 47
+    zinc: 46
+    vitK: 41
+    vitB6: 39
     niacin: 38
-    vitB6: 37
     thiamin: 33
     selenium: 30
     potassium: 23
-    iron: 21
+    vitC: 22
+    iron: 22
     pantothenicAcid: 17
     calcium: 14
-    vitC: 12
-    folate: 12
-    riboflavin: 11
+    folate: 13
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,18 +217,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.613
+    load: 24.565
     ratios:
-      oligos: 22.296
-      fructose: 4.469
-      polyols: 0.165
+      oligos: 22.305
+      fructose: 4.501
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 4.333
-      gos_g: 0.151
-      excessFructose_g: 0.67
+      gos_g: 0.153
+      excessFructose_g: 0.675
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -237,7 +237,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

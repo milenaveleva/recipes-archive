@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 60 g olives
@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 lemon (45 ml)
@@ -111,24 +111,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2248
-    protein_g: 19.2
-    fat_g: 20.9
-    satFat_g: 6.5
-    carbs_g: 68.7
-    fiber_g: 5.4
-    sugar_g: 3.6
-    sodium_mg: 311
-    availableCarb_g: 63.3
+    energyKcal: 516
+    energyKj: 2157
+    protein_g: 18.9
+    fat_g: 20.7
+    satFat_g: 6.6
+    carbs_g: 66
+    fiber_g: 5
+    sugar_g: 3.8
+    sodium_mg: 310
+    availableCarb_g: 61
   glycemic:
     gi: 66
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 1
@@ -141,23 +141,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25
-    nr: 33.7
-    lim: 8.7
+    nrf: 27
+    nr: 36.2
+    lim: 9.1
     penalties:
-      satFat: 6
+      satFat: 6.4
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 55
+        pct: 52
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "mozzarella"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,17 +171,18 @@ nutrition:
     phosphorus: 32
     magnesium: 29
     zinc: 29
-    vitC: 26
+    vitC: 28
     vitK: 24
+    vitE: 20
     riboflavin: 20
     pantothenicAcid: 18
-    vitE: 17
-    iron: 17
-    vitA: 13
+    vitA: 16
+    iron: 16
     calcium: 12
     folate: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 77.5
+    minimallyProcessedPct: 76.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,14 +190,14 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.867
+    load: 1.868
     ratios:
-      oligos: 1.169
+      oligos: 1.171
       fructose: 1.282
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.186
+      fructan_g: 0.187
       gos_g: 0.065
       excessFructose_g: 0.192
       lactose_g: 0
@@ -210,7 +211,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

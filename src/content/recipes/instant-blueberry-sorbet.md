@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 98
-    energyKj: 412
+    energyKcal: 104
+    energyKj: 436
     protein_g: 0.9
     fat_g: 0.4
     satFat_g: 0
@@ -83,19 +83,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 40.1
-    lim: 17.3
+    nrf: 21.5
+    nr: 37.9
+    lim: 16.4
     penalties:
       satFat: 0.2
-      freeSugar: 17.1
+      freeSugar: 16.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen blueberries"
-        pct: 67
+        pct: 66
       - name: "honey"
-        pct: 31
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -129,7 +129,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -154,19 +154,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1487
-    protein_g: 20.3
-    fat_g: 2.1
+    energyKcal: 331
+    energyKj: 1386
+    protein_g: 19.9
+    fat_g: 2
     satFat_g: 0.3
-    carbs_g: 69.2
-    fiber_g: 16.7
-    sugar_g: 15
+    carbs_g: 66.7
+    fiber_g: 16.6
+    sugar_g: 14.5
     sodium_mg: 443
-    availableCarb_g: 52.2
+    availableCarb_g: 49.9
   glycemic:
     gi: 37
-    gl: 19
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
@@ -184,23 +184,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 8
-    band: high
-    nrf: 84.9
-    nr: 91.9
-    lim: 7
+    score: 9
+    band: excellent
+    nrf: 90.7
+    nr: 98.2
+    lim: 7.5
     penalties:
       satFat: 0.5
-      freeSugar: 1.1
-      sodium: 5.4
+      freeSugar: 1.2
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "kidney beans"
-        pct: 66
+        pct: 64
       - name: "crushed tomatoes"
-        pct: 7
+        pct: 8
       - name: "tomato paste"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -225,7 +225,7 @@ nutrition:
     calcium: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 80.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -233,24 +233,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.059
+    load: 20.238
     ratios:
-      oligos: 18.793
+      oligos: 18.794
       fructose: 2.402
-      polyols: 0.131
+      polyols: 0.485
       lactose: 0
     perServing:
       fructan_g: 3.404
       gos_g: 0.9
       excessFructose_g: 0.36
       lactose_g: 0
-      sorbitol_g: 0.022
-      mannitol_g: 0.03
+      sorbitol_g: 0.039
+      mannitol_g: 0.156
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

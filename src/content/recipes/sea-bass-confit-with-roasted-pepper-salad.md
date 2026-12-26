@@ -33,7 +33,7 @@ ingredients:
     note: about a tenth stays on the fish
     grams: 135
     milliliters: 147.868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     eatenFraction: 0.1
     cooking: baked
@@ -44,7 +44,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 3 cloves garlic
@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey (about a quarter stays on the fish)
@@ -152,19 +152,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2570
-    protein_g: 32.5
-    fat_g: 41.8
-    satFat_g: 6.1
-    carbs_g: 34.6
-    fiber_g: 10.6
-    sugar_g: 16.5
-    sodium_mg: 813
-    availableCarb_g: 22.5
+    energyKcal: 550
+    energyKj: 2299
+    protein_g: 31.3
+    fat_g: 34.1
+    satFat_g: 5.1
+    carbs_g: 35.3
+    fiber_g: 10.7
+    sugar_g: 16.9
+    sodium_mg: 814
+    availableCarb_g: 23
   glycemic:
-    gi: 15
-    gl: 3
+    gi: 16
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
@@ -172,79 +172,79 @@ nutrition:
     measuredGiPct: 10
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 9
     band: excellent
-    nrf: 121.7
-    nr: 133.4
-    lim: 11.6
+    nrf: 138.3
+    nr: 150.3
+    lim: 12.1
     penalties:
-      satFat: 5
-      freeSugar: 0.9
-      sodium: 5.8
+      satFat: 4.6
+      freeSugar: 1
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "black olives"
-        pct: 28
+        pct: 32
       - name: "sea bass fillets"
         pct: 24
-      - name: "red chilli"
+      - name: "extra virgin olive oil, for the confit"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 447
-    vitK: 119
-    vitE: 103
+    vitC: 457
+    vitK: 120
+    vitE: 101
     selenium: 101
-    vitB6: 91
+    vitB6: 93
     iron: 61
-    copper: 44
-    riboflavin: 43
+    copper: 45
+    riboflavin: 44
     vitA: 42
     vitD: 38
     pantothenicAcid: 35
     niacin: 34
     phosphorus: 32
     folate: 31
+    manganese: 30
     thiamin: 29
-    manganese: 29
-    magnesium: 28
+    magnesium: 29
     potassium: 25
     choline: 19
     vitB12: 17
     zinc: 14
-    calcium: 10
+    calcium: 11
   processing:
-    minimallyProcessedPct: 71.8
+    minimallyProcessedPct: 67.6
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.666
+    load: 5.609
     ratios:
       oligos: 4.272
-      fructose: 2.06
-      polyols: 0.728
+      fructose: 2.092
+      polyols: 0.583
       lactose: 0
     perServing:
       fructan_g: 0.838
       gos_g: 0.016
-      excessFructose_g: 0.309
+      excessFructose_g: 0.314
       lactose_g: 0
-      sorbitol_g: 0.146
+      sorbitol_g: 0.117
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -258,6 +258,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

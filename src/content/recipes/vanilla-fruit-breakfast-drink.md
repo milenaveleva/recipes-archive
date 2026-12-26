@@ -76,8 +76,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1306
+    energyKcal: 318
+    energyKj: 1329
     protein_g: 20.1
     fat_g: 6.3
     satFat_g: 0.5
@@ -107,19 +107,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 89.4
-    nr: 102.3
-    lim: 12.9
+    nrf: 87.9
+    nr: 100.5
+    lim: 12.7
     penalties:
       satFat: 0.8
-      freeSugar: 4
-      sodium: 8.1
+      freeSugar: 3.9
+      sodium: 7.9
     coverage: 1
     energySources:
+      - name: "ripe banana"
+        pct: 24
       - name: "protein powder"
         pct: 24
-      - name: "ripe banana"
-        pct: 23
       - name: "almond milk"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,34 +141,34 @@ nutrition:
     niacin: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 53.5
-    ultraProcessedPct: 46.5
+    minimallyProcessedPct: 53.2
+    ultraProcessedPct: 46.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.26
+    load: 5.055
     ratios:
-      oligos: 3.088
+      oligos: 3.095
       fructose: 1.733
-      polyols: 0.61
+      polyols: 1.774
       lactose: 0
     perServing:
-      fructan_g: 0.6
+      fructan_g: 0.601
       gos_g: 0.076
       excessFructose_g: 0.26
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.122
+      sorbitol_g: 0.077
+      mannitol_g: 0.633
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

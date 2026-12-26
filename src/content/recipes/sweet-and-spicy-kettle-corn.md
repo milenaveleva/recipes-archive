@@ -61,16 +61,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 403
-    protein_g: 1.5
-    fat_g: 5.5
-    satFat_g: 0.5
-    carbs_g: 11
-    fiber_g: 1.2
+    energyKcal: 95
+    energyKj: 396
+    protein_g: 1.4
+    fat_g: 5.4
+    satFat_g: 0.4
+    carbs_g: 10.7
+    fiber_g: 1.1
     sugar_g: 3.5
     sodium_mg: 0
-    availableCarb_g: 9.9
+    availableCarb_g: 9.6
   glycemic:
     gi: 60
     gl: 6
@@ -78,7 +78,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 35
   nutriScore:
     grade: C
     points: 4
@@ -90,23 +90,23 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.8
-    nr: 18.2
-    lim: 9.3
+    nrf: 7.2
+    nr: 16.7
+    lim: 9.4
     penalties:
       satFat: 2.3
-      freeSugar: 7
+      freeSugar: 7.1
       sodium: 0
     coverage: 1
     energySources:
       - name: "canola oil"
         pct: 44
       - name: "popcorn kernels"
-        pct: 43
+        pct: 41
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -138,7 +138,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

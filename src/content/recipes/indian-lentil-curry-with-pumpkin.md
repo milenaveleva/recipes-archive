@@ -96,7 +96,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp garam masala
@@ -149,24 +149,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 672
-    energyKj: 2813
-    protein_g: 21.3
-    fat_g: 19.2
-    satFat_g: 9.2
-    carbs_g: 109.8
-    fiber_g: 11.7
-    sugar_g: 11.1
+    energyKcal: 648
+    energyKj: 2710
+    protein_g: 20.6
+    fat_g: 18.9
+    satFat_g: 9.3
+    carbs_g: 104.6
+    fiber_g: 11.5
+    sugar_g: 10.6
     sodium_mg: 223
-    availableCarb_g: 98.1
+    availableCarb_g: 93.1
   glycemic:
     gi: 55
-    gl: 54
+    gl: 51
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: 0
@@ -174,28 +174,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.48
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 50
-    lim: 8.3
+    nrf: 42.9
+    nr: 51.6
+    lim: 8.7
     penalties:
-      satFat: 6.8
+      satFat: 7.1
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 44
+        pct: 42
       - name: "lentils"
-        pct: 22
+        pct: 21
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -206,20 +206,20 @@ nutrition:
     vitA: 57
     niacin: 52
     vitB6: 50
-    iron: 48
+    iron: 47
     magnesium: 46
     folate: 43
     phosphorus: 38
     pantothenicAcid: 36
     zinc: 36
+    vitE: 33
     vitC: 32
-    vitE: 32
     potassium: 28
     selenium: 28
     riboflavin: 27
     choline: 17
   processing:
-    minimallyProcessedPct: 83.5
+    minimallyProcessedPct: 81.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,16 +227,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.311
+    load: 13.961
     ratios:
       oligos: 9.842
-      fructose: 2.957
+      fructose: 4.257
       polyols: 3.98
       lactose: 0
     perServing:
       fructan_g: 1.696
       gos_g: 0.505
-      excessFructose_g: 0.444
+      excessFructose_g: 0.639
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.796

@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 heads garlic
@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 175 g plant-based sour cream
@@ -119,24 +119,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2157
-    protein_g: 22.8
+    energyKcal: 512
+    energyKj: 2141
+    protein_g: 22.9
     fat_g: 15.1
-    satFat_g: 3.1
-    carbs_g: 78.8
-    fiber_g: 11.6
-    sugar_g: 10.2
-    sodium_mg: 100
-    availableCarb_g: 66.7
+    satFat_g: 3.2
+    carbs_g: 77
+    fiber_g: 11.5
+    sugar_g: 10.5
+    sodium_mg: 99
+    availableCarb_g: 65
   glycemic:
-    gi: 47
-    gl: 31
+    gi: 46
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -1
@@ -151,17 +151,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.3
-    nr: 67.1
-    lim: 3.8
+    nrf: 64.9
+    nr: 68.9
+    lim: 4
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 55
+        pct: 54
       - name: "eggs"
         pct: 14
       - name: "extra virgin olive oil"
@@ -171,7 +171,7 @@ nutrition:
   micronutrients:
     selenium: 149
     manganese: 141
-    vitC: 133
+    vitC: 136
     copper: 67
     vitB6: 54
     riboflavin: 41
@@ -182,23 +182,23 @@ nutrition:
     magnesium: 32
     thiamin: 31
     folate: 29
-    iron: 25
-    vitE: 24
+    vitE: 26
+    vitA: 24
     choline: 24
-    vitK: 23
-    vitA: 21
+    iron: 24
+    vitK: 22
     potassium: 17
     vitB12: 16
   processing:
-    minimallyProcessedPct: 96.2
-    ultraProcessedPct: 3.8
+    minimallyProcessedPct: 96.4
+    ultraProcessedPct: 3.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.942
+    load: 29.943
     ratios:
       oligos: 28.443
       fructose: 2.78
@@ -215,13 +215,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

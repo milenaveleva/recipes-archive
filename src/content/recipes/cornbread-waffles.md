@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 480 ml oat milk, unsweetened, at room temperature
@@ -88,11 +88,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1567
+    energyKcal: 376
+    energyKj: 1574
     protein_g: 8
     fat_g: 11.5
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 61.7
     fiber_g: 3.9
     sugar_g: 4.9
@@ -120,10 +120,10 @@ nutrition:
     score: 2
     band: poor
     nrf: 20
-    nr: 26.2
-    lim: 6.2
+    nr: 26.3
+    lim: 6.3
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0.7
       sodium: 2.7
     coverage: 1
@@ -147,13 +147,13 @@ nutrition:
     selenium: 17
     pantothenicAcid: 16
     zinc: 16
+    vitE: 14
     calcium: 14
-    vitE: 13
     riboflavin: 12
     iron: 12
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 90.4
+    ultraProcessedPct: 9.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -179,6 +179,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

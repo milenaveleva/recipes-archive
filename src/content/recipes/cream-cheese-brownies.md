@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 96 g brown rice flour
@@ -114,11 +114,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 582
+    energyKcal: 140
+    energyKj: 586
     protein_g: 2.2
     fat_g: 9.4
-    satFat_g: 3.9
+    satFat_g: 4
     carbs_g: 12
     fiber_g: 1
     sugar_g: 7.2
@@ -146,27 +146,27 @@ nutrition:
     score: 1
     band: poor
     nrf: -3.3
-    nr: 21.7
-    lim: 25
+    nr: 21.8
+    lim: 25.1
     penalties:
-      satFat: 14
-      freeSugar: 9.7
+      satFat: 14.2
+      freeSugar: 9.6
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "cream cheese"
         pct: 22
       - name: "chocolate"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 18
+    copper: 19
     manganese: 16
   processing:
-    minimallyProcessedPct: 77.5
+    minimallyProcessedPct: 77.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,9 +192,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

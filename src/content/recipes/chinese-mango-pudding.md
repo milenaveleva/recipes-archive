@@ -76,19 +76,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 835
-    protein_g: 2.1
+    energyKcal: 195
+    energyKj: 816
+    protein_g: 2
     fat_g: 9.2
     satFat_g: 7.8
-    carbs_g: 31.7
-    fiber_g: 3.1
-    sugar_g: 28.3
+    carbs_g: 27.5
+    fiber_g: 2.7
+    sugar_g: 24.5
     sodium_mg: 8
-    availableCarb_g: 28.6
+    availableCarb_g: 24.8
   glycemic:
     gi: 52
-    gl: 15
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
@@ -101,26 +101,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 48
-    lim: 32.7
+    nrf: 15.8
+    nr: 48.3
+    lim: 32.5
     penalties:
-      satFat: 19.5
-      freeSugar: 13
+      satFat: 20
+      freeSugar: 12.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "ripe mangoes"
-        pct: 42
+        pct: 37
       - name: "reduced-fat coconut milk"
-        pct: 25
-      - name: "coconut chips"
+        pct: 27
+      - name: "honey"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -130,7 +130,7 @@ nutrition:
     manganese: 20
     vitB6: 10
   processing:
-    minimallyProcessedPct: 75
+    minimallyProcessedPct: 72.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

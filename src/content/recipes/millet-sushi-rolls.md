@@ -127,27 +127,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 360
-    energyKj: 1505
-    protein_g: 12
-    fat_g: 3
-    satFat_g: 0.6
-    carbs_g: 75
-    fiber_g: 6.6
+    energyKcal: 346
+    energyKj: 1448
+    protein_g: 11.5
+    fat_g: 2.7
+    satFat_g: 0.5
+    carbs_g: 72.1
+    fiber_g: 6.5
     sugar_g: 9.9
     sodium_mg: 101
-    availableCarb_g: 68.3
+    availableCarb_g: 65.7
   glycemic:
     gi: 72
-    gl: 49
+    gl: 47
     giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -159,17 +159,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 61.1
-    lim: 4.4
+    nrf: 58.6
+    nr: 63.1
+    lim: 4.5
     penalties:
-      satFat: 0.8
-      freeSugar: 2.4
-      sodium: 1.2
+      satFat: 0.7
+      freeSugar: 2.5
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 78
+        pct: 77
       - name: "carrots"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,22 +199,22 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 3.81
+    load: 5.058
     ratios:
-      oligos: 2.362
-      fructose: 2.12
-      polyols: 0.509
+      oligos: 2.369
+      fructose: 2.087
+      polyols: 1.786
       lactose: 0
     perServing:
-      fructan_g: 0.607
+      fructan_g: 0.608
       gos_g: 0.022
-      excessFructose_g: 0.318
+      excessFructose_g: 0.313
       lactose_g: 0
-      sorbitol_g: 0.024
-      mannitol_g: 0.18
+      sorbitol_g: 0.088
+      mannitol_g: 0.626
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -225,6 +225,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

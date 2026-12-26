@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 280 g whole-wheat flour
@@ -112,8 +112,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1242
+    energyKcal: 294
+    energyKj: 1232
     protein_g: 5.2
     fat_g: 16
     satFat_g: 6.2
@@ -137,27 +137,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 4.9
-    nr: 28.2
-    lim: 23.3
+    nrf: 5
+    nr: 28.6
+    lim: 23.6
     penalties:
-      satFat: 10.4
+      satFat: 10.6
       freeSugar: 11.7
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 42
+        pct: 41
       - name: "whole-wheat flour"
         pct: 17
       - name: "honey"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,29 +167,29 @@ nutrition:
     magnesium: 17
     zinc: 12
     selenium: 12
+    vitE: 11
     phosphorus: 11
-    vitE: 10
   processing:
-    minimallyProcessedPct: 52.1
-    ultraProcessedPct: 47.9
+    minimallyProcessedPct: 53.1
+    ultraProcessedPct: 46.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.732
+    load: 6.892
     ratios:
       oligos: 1.088
       fructose: 5.19
-      polyols: 0.75
+      polyols: 0.91
       lactose: 0.496
     perServing:
       fructan_g: 0.194
       gos_g: 0.091
       excessFructose_g: 0.778
       lactose_g: 0.496
-      sorbitol_g: 0.15
+      sorbitol_g: 0.182
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -197,7 +197,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

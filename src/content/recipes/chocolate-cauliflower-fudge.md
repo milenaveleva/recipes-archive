@@ -70,9 +70,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 116
-    energyKj: 484
-    protein_g: 4.1
+    energyKcal: 115
+    energyKj: 481
+    protein_g: 4
     fat_g: 6.4
     satFat_g: 3.2
     carbs_g: 12
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37
-    nr: 52
-    lim: 15
+    nrf: 37.1
+    nr: 52.2
+    lim: 15.1
     penalties:
-      satFat: 14
+      satFat: 14.1
       freeSugar: 0
       sodium: 1
     coverage: 1
     energySources:
       - name: "baking chocolate (100% cacao)"
-        pct: 53
+        pct: 50
       - name: "Medjool dates"
-        pct: 24
+        pct: 26
       - name: "tahini"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -126,22 +126,22 @@ nutrition:
     magnesium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 93.3
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 93
+    ultraProcessedPct: 7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.919
+    load: 1.92
     ratios:
-      oligos: 0.338
-      fructose: 0.13
+      oligos: 0.339
+      fructose: 0.131
       polyols: 1.62
       lactose: 0
     perServing:
-      fructan_g: 0.049
+      fructan_g: 0.05
       gos_g: 0.033
       excessFructose_g: 0.02
       lactose_g: 0

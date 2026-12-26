@@ -76,8 +76,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 586
+    energyKcal: 147
+    energyKj: 615
     protein_g: 6.4
     fat_g: 12.2
     satFat_g: 1.7
@@ -101,19 +101,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 50.7
-    nr: 58.3
-    lim: 7.6
+    nrf: 48.4
+    nr: 55.6
+    lim: 7.2
     penalties:
-      satFat: 6
-      freeSugar: 1.6
+      satFat: 5.7
+      freeSugar: 1.5
       sodium: 0
     coverage: 1
     energySources:
@@ -122,7 +122,7 @@ nutrition:
       - name: "hulled hemp seeds"
         pct: 20
       - name: "sunflower seeds"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -142,10 +142,10 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.328
+    load: 1.327
     ratios:
       oligos: 1.069
-      fructose: 0.513
+      fructose: 0.512
       polyols: 0
       lactose: 0.004
     perServing:
@@ -162,11 +162,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

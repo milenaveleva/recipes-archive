@@ -70,8 +70,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1779
+    energyKcal: 453
+    energyKj: 1894
     protein_g: 36.3
     fat_g: 21.3
     satFat_g: 3
@@ -101,19 +101,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 66.2
-    lim: 20.5
+    nrf: 42.9
+    nr: 62.1
+    lim: 19.2
     penalties:
-      satFat: 3.5
-      freeSugar: 10.9
-      sodium: 6
+      satFat: 3.3
+      freeSugar: 10.2
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "extra firm tofu"
         pct: 68
       - name: "honey"
-        pct: 20
+        pct: 21
       - name: "avocado oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,7 +134,7 @@ nutrition:
     vitE: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 27.4
+    minimallyProcessedPct: 27.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -161,8 +161,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

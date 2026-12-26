@@ -65,9 +65,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp ground vanilla
@@ -110,10 +110,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 742
+    energyKcal: 170
+    energyKj: 713
     protein_g: 5.8
-    fat_g: 4.2
+    fat_g: 4.1
     satFat_g: 0.8
     carbs_g: 29.4
     fiber_g: 3.7
@@ -135,27 +135,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.7
-    nr: 30.8
-    lim: 7.1
+    nrf: 24.7
+    nr: 32.2
+    lim: 7.4
     penalties:
-      satFat: 2.3
-      freeSugar: 4.6
+      satFat: 2.4
+      freeSugar: 4.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 69
+        pct: 68
       - name: "extra virgin olive oil"
         pct: 11
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -168,8 +168,8 @@ nutrition:
     magnesium: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 95.8
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 95.6
+    ultraProcessedPct: 4.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -195,6 +195,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

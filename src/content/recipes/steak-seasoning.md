@@ -82,7 +82,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 4
-    energyKj: 15
+    energyKj: 16
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -106,28 +106,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 142.1
-    nr: 157
-    lim: 15
+    nrf: 131.6
+    nr: 145.5
+    lim: 13.9
     penalties:
-      satFat: 2.3
-      freeSugar: 12.1
-      sodium: 0.6
+      satFat: 2.1
+      freeSugar: 11.2
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "black pepper"
-        pct: 30
+        pct: 31
       - name: "smoked paprika"
-        pct: 23
+        pct: 24
       - name: "honey"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -160,7 +160,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables

@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking powder
@@ -73,8 +73,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 93
-    energyKj: 391
+    energyKcal: 92
+    energyKj: 387
     protein_g: 2.2
     fat_g: 3.1
     satFat_g: 0.5
@@ -98,23 +98,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 49.9
-    lim: 15.6
+    nrf: 34.7
+    nr: 50.7
+    lim: 16
     penalties:
-      satFat: 2.7
-      freeSugar: 11.7
+      satFat: 2.9
+      freeSugar: 11.8
       sodium: 1.2
     coverage: 0.76
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 24
       - name: "fruit spread"
@@ -125,7 +125,7 @@ nutrition:
     vitC: 23
     manganese: 19
   processing:
-    minimallyProcessedPct: 87.2
+    minimallyProcessedPct: 86.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -151,7 +151,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

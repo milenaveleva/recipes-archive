@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -105,7 +105,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -130,27 +130,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 605
-    energyKj: 2533
-    protein_g: 24.3
+    energyKcal: 607
+    energyKj: 2541
+    protein_g: 23.8
     fat_g: 24.5
-    satFat_g: 8.3
-    carbs_g: 76.1
-    fiber_g: 5.3
+    satFat_g: 8.5
+    carbs_g: 75.1
+    fiber_g: 5.4
     sugar_g: 31.5
-    sodium_mg: 284
-    availableCarb_g: 69.9
+    sodium_mg: 283
+    availableCarb_g: 68.8
   glycemic:
     gi: 54
-    gl: 38
+    gl: 37
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 59
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -161,11 +161,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.1
-    nr: 24.4
-    lim: 16.3
+    nrf: 8.2
+    nr: 24.5
+    lim: 16.4
     penalties:
-      satFat: 6.9
+      satFat: 7
       freeSugar: 7.4
       sodium: 2
     coverage: 1
@@ -184,11 +184,11 @@ nutrition:
     copper: 34
     riboflavin: 18
     phosphorus: 18
+    vitE: 16
     niacin: 16
     pantothenicAcid: 16
     magnesium: 16
     zinc: 16
-    vitE: 15
     choline: 15
     thiamin: 14
     iron: 13
@@ -197,24 +197,24 @@ nutrition:
     vitB6: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 98.3
+    ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.94
+    load: 14.951
     ratios:
-      oligos: 1.098
-      fructose: 8.785
+      oligos: 1.1
+      fructose: 8.795
       polyols: 4.334
       lactose: 2.545
     perServing:
-      fructan_g: 0.172
+      fructan_g: 0.173
       gos_g: 0.157
-      excessFructose_g: 1.318
+      excessFructose_g: 1.319
       lactose_g: 2.545
       sorbitol_g: 0.867
       mannitol_g: 0
@@ -226,8 +226,10 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey
@@ -108,10 +108,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 194
-    energyKj: 812
+    energyKj: 810
     protein_g: 2.1
-    fat_g: 6.1
-    satFat_g: 0.8
+    fat_g: 6
+    satFat_g: 0.9
     carbs_g: 33.6
     fiber_g: 1.7
     sugar_g: 19
@@ -138,12 +138,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.4
-    nr: 15.3
-    lim: 21.8
+    nrf: -6.3
+    nr: 15.7
+    lim: 22.1
     penalties:
-      satFat: 2.2
-      freeSugar: 19.3
+      satFat: 2.4
+      freeSugar: 19.4
       sodium: 0.2
     coverage: 1
     energySources:
@@ -152,14 +152,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "whole-wheat flour"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
     copper: 10
   processing:
-    minimallyProcessedPct: 60.7
+    minimallyProcessedPct: 60.9
     ultraProcessedPct: 1.1
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -186,6 +186,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

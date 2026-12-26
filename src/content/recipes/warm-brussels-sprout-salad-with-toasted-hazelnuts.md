@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp white wine vinegar
@@ -69,15 +69,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1050
-    protein_g: 6.1
+    energyKcal: 255
+    energyKj: 1068
+    protein_g: 5.9
     fat_g: 19.7
-    satFat_g: 2.1
+    satFat_g: 2.3
     carbs_g: 16.6
     fiber_g: 5.8
     sugar_g: 8.7
-    sodium_mg: 8
+    sodium_mg: 7
     availableCarb_g: 10.7
   glycemic:
     gi: 34
@@ -94,19 +94,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 73.5
-    nr: 81.9
-    lim: 8.4
+    nrf: 71.2
+    nr: 79.8
+    lim: 8.6
     penalties:
-      satFat: 4.2
-      freeSugar: 4
+      satFat: 4.5
+      freeSugar: 3.9
       sodium: 0.1
     coverage: 1
     energySources:
@@ -115,22 +115,22 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 36
       - name: "Brussels sprouts"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 140
+    vitK: 139
     vitC: 103
     manganese: 56
     copper: 36
-    vitE: 30
+    vitE: 29
     thiamin: 17
     vitB6: 16
     folate: 13
     magnesium: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 90.4
+    minimallyProcessedPct: 90.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -138,18 +138,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.882
+    load: 12.97
     ratios:
       oligos: 1.309
       fructose: 10.829
-      polyols: 1.399
+      polyols: 1.486
       lactose: 0
     perServing:
       fructan_g: 0.286
       gos_g: 0.019
       excessFructose_g: 1.624
       lactose_g: 0
-      sorbitol_g: 0.28
+      sorbitol_g: 0.297
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

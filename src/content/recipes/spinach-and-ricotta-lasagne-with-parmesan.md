@@ -110,9 +110,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: plus a little for the dish
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 50 g whole-wheat flour
@@ -147,19 +147,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 813
-    energyKj: 3403
-    protein_g: 33.6
-    fat_g: 36.1
-    satFat_g: 11.7
-    carbs_g: 95.3
+    energyKcal: 809
+    energyKj: 3384
+    protein_g: 32.9
+    fat_g: 36.7
+    satFat_g: 11.9
+    carbs_g: 92.4
     fiber_g: 11.5
-    sugar_g: 11.2
+    sugar_g: 11.1
     sodium_mg: 656
-    availableCarb_g: 83.8
+    availableCarb_g: 80.9
   glycemic:
     gi: 52
-    gl: 43
+    gl: 42
     giBand: low
     glBand: high
     glBasis: meal
@@ -172,27 +172,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 5
     band: moderate
-    nrf: 38.6
-    nr: 49.3
-    lim: 10.7
+    nrf: 38.1
+    nr: 49
+    lim: 10.9
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 0
       sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
-        pct: 35
-      - name: "grated Parmesan"
-        pct: 13
+        pct: 34
       - name: "ricotta"
+        pct: 12
+      - name: "grated Parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -205,8 +205,8 @@ nutrition:
     phosphorus: 55
     riboflavin: 52
     magnesium: 52
-    vitE: 50
     folate: 50
+    vitE: 47
     calcium: 45
     zinc: 44
     niacin: 37
@@ -219,7 +219,7 @@ nutrition:
     potassium: 21
     choline: 12
   processing:
-    minimallyProcessedPct: 65.2
+    minimallyProcessedPct: 65.4
     ultraProcessedPct: 10.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -227,17 +227,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.314
+    load: 10.408
     ratios:
       oligos: 9.901
       fructose: 0.619
       polyols: 0
-      lactose: 0.206
+      lactose: 0.394
     perServing:
       fructan_g: 1.97
       gos_g: 0.225
       excessFructose_g: 0.093
-      lactose_g: 0.206
+      lactose_g: 0.394
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

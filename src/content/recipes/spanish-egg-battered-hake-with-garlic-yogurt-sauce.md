@@ -51,9 +51,9 @@ ingredients:
     note: for frying
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
-    eatenFraction: 0.3
+    eatenFraction: 0.624
     cooking: fried
   - raw: 1 tsp ground black pepper
     group: Frying and seasoning
@@ -104,11 +104,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1201
-    protein_g: 33.3
-    fat_g: 11.8
-    satFat_g: 2.8
+    energyKcal: 342
+    energyKj: 1432
+    protein_g: 32.1
+    fat_g: 18.9
+    satFat_g: 4
     carbs_g: 11.7
     fiber_g: 1.6
     sugar_g: 1.9
@@ -124,77 +124,76 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 44.6
-    nr: 52.1
-    lim: 7.5
+    nrf: 36.4
+    nr: 44.4
+    lim: 8
     penalties:
-      satFat: 4.9
+      satFat: 5.9
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.1
     coverage: 1
     energySources:
-      - name: "hake fillets"
-        pct: 37
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 36
+      - name: "hake fillets"
+        pct: 29
       - name: "whole-wheat flour"
-        pct: 15
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 39
+    vitK: 42
     selenium: 26
     manganese: 24
     vitB12: 20
+    vitE: 18
     riboflavin: 18
     magnesium: 15
     potassium: 15
-    vitE: 13
     choline: 13
     phosphorus: 12
-    iron: 11
     copper: 11
     pantothenicAcid: 10
     calcium: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.454
+    load: 2.715
     ratios:
       oligos: 1.926
       fructose: 0.079
       polyols: 0
-      lactose: 0.978
+      lactose: 1.5
     perServing:
       fructan_g: 0.394
       gos_g: 0.048
       excessFructose_g: 0.012
-      lactose_g: 0.978
+      lactose_g: 1.5
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 600 ml vegetable broth
@@ -115,11 +115,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 820
-    protein_g: 7.5
+    energyKcal: 200
+    energyKj: 837
+    protein_g: 7.3
     fat_g: 13.2
-    satFat_g: 2.6
+    satFat_g: 2.7
     carbs_g: 14.3
     fiber_g: 2.9
     sugar_g: 5.7
@@ -140,20 +140,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.4
-    nr: 45.1
+    nrf: 24.9
+    nr: 43.5
     lim: 18.7
     penalties:
-      satFat: 6.7
+      satFat: 6.9
       freeSugar: 0.3
-      sodium: 11.7
+      sodium: 11.5
     coverage: 0.88
     energySources:
       - name: "extra virgin olive oil"
@@ -161,11 +161,11 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 19
       - name: "Parmesan"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 69
+    copper: 70
     selenium: 41
     riboflavin: 40
     pantothenicAcid: 34
@@ -179,27 +179,27 @@ nutrition:
     thiamin: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 53.3
-    ultraProcessedPct: 28.1
+    minimallyProcessedPct: 54.3
+    ultraProcessedPct: 27.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.232
+    load: 13.312
     ratios:
-      oligos: 11.205
+      oligos: 11.21
       fructose: 0.4
-      polyols: 3.644
+      polyols: 3.796
       lactose: 0.008
     perServing:
       fructan_g: 2.102
-      gos_g: 0.148
+      gos_g: 0.149
       excessFructose_g: 0.06
       lactose_g: 0.008
       sorbitol_g: 0.086
-      mannitol_g: 1.372
+      mannitol_g: 1.433
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -207,7 +207,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp honey
@@ -45,8 +45,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 71
-    energyKj: 299
+    energyKcal: 69
+    energyKj: 290
     protein_g: 1.1
     fat_g: 2.8
     satFat_g: 0.4
@@ -76,19 +76,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 150.1
-    nr: 159.4
-    lim: 9.3
+    nrf: 151.7
+    nr: 161.6
+    lim: 9.9
     penalties:
-      satFat: 2.7
-      freeSugar: 1.8
-      sodium: 4.8
+      satFat: 3.1
+      freeSugar: 1.9
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "medium carrots"
-        pct: 65
+        pct: 63
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -100,28 +100,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 8
+    band: high
     lowFodmap: false
-    load: 2.098
+    load: 4.221
     ratios:
-      oligos: 1.375
+      oligos: 1.388
       fructose: 0.272
-      polyols: 1.138
+      polyols: 3.254
       lactose: 0
     perServing:
-      fructan_g: 0.265
+      fructan_g: 0.268
       gos_g: 0.01
       excessFructose_g: 0.041
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.228
+      sorbitol_g: 0.122
+      mannitol_g: 1.18
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

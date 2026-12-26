@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 320 ml lukewarm water
@@ -123,11 +123,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 889
-    energyKj: 3719
-    protein_g: 43.9
+    energyKcal: 858
+    energyKj: 3590
+    protein_g: 42.6
     fat_g: 38.6
-    satFat_g: 19.8
+    satFat_g: 19.9
     carbs_g: 91.9
     fiber_g: 13.7
     sugar_g: 2
@@ -154,19 +154,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 36.5
-    lim: 15
+    nrf: 22.1
+    nr: 37.6
+    lim: 15.6
     penalties:
-      satFat: 11.1
+      satFat: 11.6
       freeSugar: 0.3
-      sodium: 3.5
+      sodium: 3.7
     coverage: 0.9
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 51
       - name: "mozzarella"
-        pct: 14
+        pct: 15
       - name: "gouda"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,15 +184,15 @@ nutrition:
     magnesium: 47
     vitB12: 36
     vitA: 32
-    iron: 31
+    iron: 30
     folate: 25
     vitB6: 24
     pantothenicAcid: 23
+    vitE: 15
     vitK: 15
-    vitE: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 60
+    minimallyProcessedPct: 59.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -219,6 +219,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -133,24 +133,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2270
-    protein_g: 25.6
+    energyKcal: 516
+    energyKj: 2158
+    protein_g: 25.2
     fat_g: 10.9
     satFat_g: 1.8
-    carbs_g: 89.2
-    fiber_g: 13.5
-    sugar_g: 3.8
-    sodium_mg: 67
-    availableCarb_g: 75.7
+    carbs_g: 85.9
+    fiber_g: 13.3
+    sugar_g: 3.7
+    sodium_mg: 66
+    availableCarb_g: 72.6
   glycemic:
     gi: 50
-    gl: 38
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -3
@@ -158,28 +158,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 45.8
-    lim: 2.2
+    nrf: 45.6
+    nr: 47.9
+    lim: 2.3
     penalties:
-      satFat: 1.6
+      satFat: 1.8
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 40
+        pct: 39
       - name: "whole-grain spelt flour"
-        pct: 26
+        pct: 27
       - name: "potatoes"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -203,35 +203,33 @@ nutrition:
     niacin: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 96.7
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 96.8
+    ultraProcessedPct: 3.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.405
+    load: 8.593
     ratios:
-      oligos: 8.096
+      oligos: 8.098
       fructose: 0.346
-      polyols: 0.2
+      polyols: 0.572
       lactose: 0.072
     perServing:
       fructan_g: 1.285
       gos_g: 0.827
       excessFructose_g: 0.052
       lactose_g: 0.072
-      sorbitol_g: 0
-      mannitol_g: 0.04
+      sorbitol_g: 0.022
+      mannitol_g: 0.207
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

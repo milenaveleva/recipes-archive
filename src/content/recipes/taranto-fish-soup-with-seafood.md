@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 180
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
   - raw: 60 g passata
@@ -102,7 +102,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 500 ml water
@@ -128,16 +128,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2248
-    protein_g: 69.9
-    fat_g: 23.2
-    satFat_g: 3.7
-    carbs_g: 13.3
-    fiber_g: 2.1
-    sugar_g: 8.5
-    sodium_mg: 465
-    availableCarb_g: 11.2
+    energyKcal: 474
+    energyKj: 1982
+    protein_g: 52.8
+    fat_g: 23.1
+    satFat_g: 4
+    carbs_g: 14.5
+    fiber_g: 1.7
+    sugar_g: 9.1
+    sodium_mg: 463
+    availableCarb_g: 12.8
   glycemic:
     gi: 10
     gl: 1
@@ -148,50 +148,51 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 56.5
-    nr: 65.3
-    lim: 8.9
+    nrf: 59.8
+    nr: 70.2
+    lim: 10.4
     penalties:
-      satFat: 3.4
-      freeSugar: 1.7
-      sodium: 3.8
+      satFat: 4.2
+      freeSugar: 1.9
+      sodium: 4.2
     coverage: 1
     energySources:
-      - name: "white sea fish fillet"
-        pct: 35
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 38
+      - name: "white sea fish fillet"
+        pct: 30
       - name: "prawns"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 94
-    vitE: 51
+    vitE: 58
     manganese: 48
+    vitC: 39
     potassium: 34
-    vitC: 33
     magnesium: 33
-    iron: 29
+    iron: 27
     selenium: 23
-    vitK: 21
+    vitK: 20
     calcium: 17
     copper: 13
+    vitA: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 97.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -199,14 +200,14 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.703
+    load: 0.706
     ratios:
-      oligos: 0.057
+      oligos: 0.062
       fructose: 0.675
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.011
+      fructan_g: 0.012
       gos_g: 0
       excessFructose_g: 0.27
       lactose_g: 0
@@ -216,13 +217,16 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -24,7 +24,7 @@ ingredients:
     note: plus extra for the tin
     grams: 256.5
     milliliters: 280.9492
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 223 g honey
@@ -129,11 +129,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1167
+    energyKcal: 286
+    energyKj: 1195
     protein_g: 3.6
     fat_g: 18.5
-    satFat_g: 3.1
+    satFat_g: 3.4
     carbs_g: 26.3
     fiber_g: 1.2
     sugar_g: 15.2
@@ -149,43 +149,43 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 0.6
-    nr: 17.7
-    lim: 17
+    nrf: 0.8
+    nr: 17.9
+    lim: 17.1
     penalties:
-      satFat: 5.6
-      freeSugar: 10.7
+      satFat: 5.9
+      freeSugar: 10.5
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 51
+        pct: 50
       - name: "honey"
-        pct: 20
+        pct: 21
       - name: "brown rice flour"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 27
-    vitE: 17
+    vitE: 20
     copper: 16
     phosphorus: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 98.9
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 99
+    ultraProcessedPct: 1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -211,6 +211,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

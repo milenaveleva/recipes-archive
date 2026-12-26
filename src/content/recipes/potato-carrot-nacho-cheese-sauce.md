@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 584
-    protein_g: 3.8
+    energyKcal: 130
+    energyKj: 545
+    protein_g: 3.6
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 31.8
-    fiber_g: 4.7
-    sugar_g: 3
+    carbs_g: 30.3
+    fiber_g: 4.4
+    sugar_g: 2.8
     sodium_mg: 30
-    availableCarb_g: 27.2
+    availableCarb_g: 25.9
   glycemic:
     gi: 73
     gl: 19
@@ -106,7 +106,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: 0
@@ -114,26 +114,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 87
-    nr: 88.6
-    lim: 1.6
+    nrf: 92.4
+    nr: 94.1
+    lim: 1.7
     penalties:
       satFat: 0.4
       freeSugar: 0.3
-      sodium: 0.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "potato"
-        pct: 83
+        pct: 82
       - name: "carrot"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -154,22 +154,22 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.468
+    load: 2.748
     ratios:
-      oligos: 2.268
+      oligos: 2.271
       fructose: 0.091
-      polyols: 0.309
+      polyols: 0.863
       lactose: 0
     perServing:
       fructan_g: 0.444
       gos_g: 0.01
       excessFructose_g: 0.014
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.06
+      sorbitol_g: 0.034
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -177,7 +177,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

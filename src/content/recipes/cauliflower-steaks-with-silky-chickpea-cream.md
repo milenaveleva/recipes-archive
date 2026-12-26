@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g chickpeas, dry
@@ -145,16 +145,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1261
-    protein_g: 13.7
+    energyKcal: 299
+    energyKj: 1251
+    protein_g: 13.6
     fat_g: 14.8
-    satFat_g: 2
-    carbs_g: 34.9
+    satFat_g: 2.1
+    carbs_g: 34.2
     fiber_g: 10.2
-    sugar_g: 8.9
+    sugar_g: 8.8
     sodium_mg: 276
-    availableCarb_g: 21.4
+    availableCarb_g: 20.8
   glycemic:
     gi: 37
     gl: 8
@@ -162,7 +162,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -5
@@ -177,17 +177,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.9
-    nr: 89.5
-    lim: 7.5
+    nrf: 82.6
+    nr: 90.4
+    lim: 7.8
     penalties:
-      satFat: 3.3
-      freeSugar: 0.2
+      satFat: 3.5
+      freeSugar: 0.3
       sodium: 4
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 31
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 20
       - name: "head cauliflower"
@@ -204,16 +204,16 @@ nutrition:
     pantothenicAcid: 36
     thiamin: 28
     choline: 24
-    vitE: 22
+    vitE: 23
     potassium: 22
     riboflavin: 21
     phosphorus: 21
     magnesium: 18
     zinc: 18
-    iron: 16
     niacin: 15
+    iron: 15
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -221,14 +221,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.991
+    load: 40.001
     ratios:
-      oligos: 12.675
-      fructose: 1.939
+      oligos: 12.69
+      fructose: 1.942
       polyols: 31.714
       lactose: 0
     perServing:
-      fructan_g: 2.367
+      fructan_g: 2.37
       gos_g: 0.426
       excessFructose_g: 0.291
       lactose_g: 0
@@ -245,6 +245,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

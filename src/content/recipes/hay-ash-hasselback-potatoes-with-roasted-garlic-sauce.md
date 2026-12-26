@@ -33,7 +33,7 @@ ingredients:
     note: for the potatoes
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for the mushrooms
@@ -44,7 +44,7 @@ ingredients:
     note: for the mushrooms
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 250 g fresh mushrooms, sliced
@@ -121,7 +121,7 @@ ingredients:
     group: Roasted garlic sauce
     item: a few drops truffle oil
     grams: 1
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch white pepper
@@ -167,24 +167,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2120
-    protein_g: 16.7
+    energyKcal: 501
+    energyKj: 2097
+    protein_g: 16.5
     fat_g: 29.1
-    satFat_g: 9.4
-    carbs_g: 46.8
+    satFat_g: 9.5
+    carbs_g: 46.7
     fiber_g: 6.2
-    sugar_g: 5.1
-    sodium_mg: 177
-    availableCarb_g: 40.7
+    sugar_g: 6.1
+    sodium_mg: 176
+    availableCarb_g: 39.6
   glycemic:
-    gi: 68
-    gl: 28
+    gi: 69
+    gl: 27
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 70
   nutriScore:
     grade: B
     points: 2
@@ -197,13 +197,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 42.7
-    lim: 10.8
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 43.2
+    lim: 11
     penalties:
-      satFat: 9.3
+      satFat: 9.5
       freeSugar: 0
       sodium: 1.5
     coverage: 1
@@ -217,8 +217,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    copper: 65
     vitB6: 64
-    copper: 64
     riboflavin: 47
     pantothenicAcid: 45
     manganese: 44
@@ -227,39 +227,39 @@ nutrition:
     choline: 33
     phosphorus: 31
     vitE: 30
-    potassium: 29
+    potassium: 28
     niacin: 27
     thiamin: 24
     vitA: 23
     vitB12: 23
     folate: 20
-    vitK: 19
     zinc: 19
+    vitK: 18
     magnesium: 18
     iron: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 84.2
-    ultraProcessedPct: 15.4
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 15.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.656
+    load: 35.208
     ratios:
       oligos: 32.773
-      fructose: 1.182
-      polyols: 2.573
+      fructose: 0.666
+      polyols: 2.192
       lactose: 2.012
     perServing:
       fructan_g: 6.268
       gos_g: 0.291
-      excessFructose_g: 0.177
+      excessFructose_g: 0.1
       lactose_g: 2.012
       sorbitol_g: 0.053
-      mannitol_g: 0.976
+      mannitol_g: 0.824
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

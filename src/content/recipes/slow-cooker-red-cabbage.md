@@ -89,29 +89,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 660
-    protein_g: 2.5
-    fat_g: 3
-    satFat_g: 0.4
-    carbs_g: 34.4
-    fiber_g: 5.3
-    sugar_g: 25.9
+    energyKcal: 150
+    energyKj: 627
+    protein_g: 2.2
+    fat_g: 2.9
+    satFat_g: 0.5
+    carbs_g: 31
+    fiber_g: 4.7
+    sugar_g: 23.5
     sodium_mg: 109
-    availableCarb_g: 29
+    availableCarb_g: 26.3
   glycemic:
     gi: 51
-    gl: 15
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 39
   nutriScore:
     grade: A
     points: -3
@@ -119,28 +119,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 7
     band: high
-    nrf: 55.1
-    nr: 72.6
-    lim: 17.5
+    nrf: 56.1
+    nr: 74.7
+    lim: 18.6
     penalties:
-      satFat: 1.4
-      freeSugar: 13.1
-      sodium: 3
+      satFat: 1.6
+      freeSugar: 13.8
+      sodium: 3.2
     coverage: 1
     energySources:
-      - name: "Granny Smith apples"
-        pct: 26
-      - name: "red cabbage"
-        pct: 25
       - name: "honey"
+        pct: 28
+      - name: "red cabbage"
         pct: 24
+      - name: "Granny Smith apples"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,7 +149,7 @@ nutrition:
     vitB6: 16
     manganese: 16
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 99.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -157,18 +157,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.635
+    load: 29.802
     ratios:
-      oligos: 5.409
+      oligos: 5.41
       fructose: 25.207
-      polyols: 1.724
+      polyols: 1.89
       lactose: 0
     perServing:
       fructan_g: 1.006
       gos_g: 0.076
       excessFructose_g: 3.781
       lactose_g: 0
-      sorbitol_g: 0.345
+      sorbitol_g: 0.378
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
@@ -176,7 +176,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

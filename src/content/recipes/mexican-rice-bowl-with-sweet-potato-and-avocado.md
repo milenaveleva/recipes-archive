@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 220 g cucumber (150 g for the bowls, 70 g for the dressing)
@@ -145,24 +145,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 719
-    energyKj: 3010
-    protein_g: 22.3
-    fat_g: 23.1
-    satFat_g: 7.3
-    carbs_g: 108.9
-    fiber_g: 13.3
-    sugar_g: 9.1
+    energyKcal: 691
+    energyKj: 2890
+    protein_g: 21.8
+    fat_g: 22.9
+    satFat_g: 7.2
+    carbs_g: 106.3
+    fiber_g: 13.9
+    sugar_g: 9.3
     sodium_mg: 658
-    availableCarb_g: 95.4
+    availableCarb_g: 92.3
   glycemic:
-    gi: 59
-    gl: 56
+    gi: 58
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 1
@@ -170,25 +170,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
-    nr: 42.4
-    lim: 9.1
+    nrf: 35.7
+    nr: 45.1
+    lim: 9.4
     penalties:
-      satFat: 5
+      satFat: 5.2
       freeSugar: 0
-      sodium: 4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 41
+        pct: 39
       - name: "red kidney beans"
-        pct: 14
+        pct: 13
       - name: "white brined cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,23 +200,23 @@ nutrition:
     vitB6: 55
     thiamin: 53
     pantothenicAcid: 53
+    vitC: 47
     niacin: 47
-    vitC: 45
     phosphorus: 44
     magnesium: 43
+    vitA: 42
     riboflavin: 42
-    vitA: 40
     zinc: 38
     selenium: 37
     folate: 36
     potassium: 28
     vitB12: 23
     iron: 23
-    vitE: 18
+    vitE: 20
     calcium: 16
     choline: 12
   processing:
-    minimallyProcessedPct: 87.5
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -224,19 +224,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.889
+    load: 4.021
     ratios:
-      oligos: 2.963
+      oligos: 2.965
       fructose: 1.241
-      polyols: 0.6
+      polyols: 0.859
       lactose: 0.01
     perServing:
-      fructan_g: 0.453
+      fructan_g: 0.454
       gos_g: 0.381
       excessFructose_g: 0.186
       lactose_g: 0.01
       sorbitol_g: 0.167
-      mannitol_g: 0.073
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

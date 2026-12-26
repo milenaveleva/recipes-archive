@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 324
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 129 g pumpkin seeds
@@ -58,16 +58,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 931
+    energyKcal: 225
+    energyKj: 941
     protein_g: 9
-    fat_g: 10.5
+    fat_g: 10.4
     satFat_g: 1.6
-    carbs_g: 26.2
+    carbs_g: 25.8
     fiber_g: 3.8
     sugar_g: 5.9
-    sodium_mg: 1
-    availableCarb_g: 22.4
+    sodium_mg: 2
+    availableCarb_g: 22
   glycemic:
     gi: 58
     gl: 13
@@ -78,7 +78,7 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -89,49 +89,49 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 42.9
-    lim: 8.4
+    nrf: 32.8
+    nr: 41.1
+    lim: 8.3
     penalties:
       satFat: 3.5
-      freeSugar: 4.8
+      freeSugar: 4.7
       sodium: 0
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 46
+        pct: 44
       - name: "pumpkin seeds"
-        pct: 27
+        pct: 28
       - name: "hulled hemp seeds"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 44
-    magnesium: 36
-    copper: 28
-    phosphorus: 19
-    iron: 15
-    zinc: 14
-    thiamin: 10
+    manganese: 76
+    copper: 38
+    magnesium: 35
+    phosphorus: 26
+    zinc: 19
+    thiamin: 18
+    iron: 14
   processing:
-    minimallyProcessedPct: 90
-    ultraProcessedPct: 10
+    minimallyProcessedPct: 90.3
+    ultraProcessedPct: 9.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.586
+    load: 1.626
     ratios:
-      oligos: 1.552
+      oligos: 1.592
       fructose: 0.063
       polyols: 0
       lactose: 0.005
     perServing:
-      fructan_g: 0.224
-      gos_g: 0.241
+      fructan_g: 0.238
+      gos_g: 0.239
       excessFructose_g: 0.009
       lactose_g: 0.005
       sorbitol_g: 0
@@ -142,7 +142,14 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

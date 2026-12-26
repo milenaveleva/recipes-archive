@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 300 g kabocha squash, grated
@@ -107,7 +107,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 62 g reduced-fat cheddar, grated
@@ -131,24 +131,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
-    protein_g: 12.4
-    fat_g: 9.1
+    energyKcal: 221
+    energyKj: 927
+    protein_g: 12.3
+    fat_g: 9.2
     satFat_g: 3.6
-    carbs_g: 23.1
-    fiber_g: 3.2
-    sugar_g: 8.7
+    carbs_g: 24
+    fiber_g: 3.1
+    sugar_g: 9.1
     sodium_mg: 161
-    availableCarb_g: 19.9
+    availableCarb_g: 20.9
   glycemic:
-    gi: 46
+    gi: 45
     gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -1
@@ -162,30 +162,30 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.8
-    nr: 75.2
-    lim: 12.4
+    nrf: 64.4
+    nr: 76.7
+    lim: 12.3
     penalties:
-      satFat: 8.2
+      satFat: 8.1
       freeSugar: 1
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 27
+        pct: 26
       - name: "kabocha squash"
-        pct: 18
+        pct: 19
       - name: "reduced-fat cheddar"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 41
+    vitC: 44
     selenium: 35
+    vitA: 27
     riboflavin: 27
     vitK: 25
-    vitA: 24
-    vitE: 19
+    vitE: 21
     choline: 19
     vitB12: 18
     manganese: 18
@@ -198,23 +198,23 @@ nutrition:
     magnesium: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 72.6
-    ultraProcessedPct: 5.3
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 4.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.294
+    load: 8.297
     ratios:
-      oligos: 1.723
+      oligos: 1.729
       fructose: 1.769
       polyols: 5.637
       lactose: 0.054
     perServing:
       fructan_g: 0.319
-      gos_g: 0.027
+      gos_g: 0.028
       excessFructose_g: 0.265
       lactose_g: 0.054
       sorbitol_g: 0

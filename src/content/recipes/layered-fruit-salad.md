@@ -29,7 +29,7 @@ ingredients:
     item: strawberries
     note: chopped
     grams: 330
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 330 g mango, diced
@@ -69,16 +69,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1762
-    protein_g: 6.4
-    fat_g: 3
+    energyKcal: 433
+    energyKj: 1811
+    protein_g: 6.5
+    fat_g: 2.8
     satFat_g: 0.4
     carbs_g: 104.4
-    fiber_g: 17.8
-    sugar_g: 75.1
-    sodium_mg: 24
-    availableCarb_g: 86.5
+    fiber_g: 18
+    sugar_g: 76.1
+    sodium_mg: 23
+    availableCarb_g: 86.4
   glycemic:
     gi: 53
     gl: 46
@@ -94,17 +94,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 151.5
-    nr: 152.3
-    lim: 0.8
+    nrf: 150.4
+    nr: 151.2
+    lim: 0.7
     penalties:
-      satFat: 0.5
+      satFat: 0.4
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
@@ -118,23 +118,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 492
+    vitC: 523
     vitK: 96
     copper: 75
     manganese: 65
     folate: 57
-    vitE: 39
-    potassium: 32
+    vitE: 38
+    potassium: 33
     vitB6: 31
     pantothenicAcid: 28
     magnesium: 27
     niacin: 23
-    vitA: 21
+    vitA: 20
     riboflavin: 20
     thiamin: 19
     iron: 13
     phosphorus: 13
-    calcium: 11
+    calcium: 12
     choline: 10
   processing:
     minimallyProcessedPct: 100
@@ -145,16 +145,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.116
+    load: 34.266
     ratios:
       oligos: 0.181
-      fructose: 38.025
+      fructose: 34.175
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.036
       gos_g: 0
-      excessFructose_g: 5.704
+      excessFructose_g: 5.126
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -162,7 +162,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

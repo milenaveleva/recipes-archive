@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch paprika
@@ -111,9 +111,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic, minced
@@ -171,7 +171,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sunflower seeds
@@ -206,24 +206,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1333
-    protein_g: 11.1
+    energyKcal: 315
+    energyKj: 1317
+    protein_g: 11
     fat_g: 20.6
-    satFat_g: 2.8
-    carbs_g: 27.7
-    fiber_g: 9.7
-    sugar_g: 7.5
+    satFat_g: 3
+    carbs_g: 26.3
+    fiber_g: 9.8
+    sugar_g: 7.3
     sodium_mg: 83
-    availableCarb_g: 18
+    availableCarb_g: 16.6
   glycemic:
     gi: 39
-    gl: 7
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -5
@@ -238,32 +238,32 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.8
-    nr: 91.4
-    lim: 6.6
+    nrf: 85.6
+    nr: 92.7
+    lim: 7.1
     penalties:
-      satFat: 4.3
+      satFat: 4.8
       freeSugar: 1.2
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 37
+        pct: 39
       - name: "chickpeas"
-        pct: 26
+        pct: 24
       - name: "kale"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 380
+    vitK: 379
     manganese: 104
-    vitC: 100
+    vitC: 99
     folate: 36
     riboflavin: 35
     copper: 34
     vitA: 32
-    vitE: 29
+    vitE: 31
     thiamin: 23
     magnesium: 21
     calcium: 20
@@ -283,16 +283,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.718
+    load: 13.708
     ratios:
-      oligos: 13.091
-      fructose: 0.784
+      oligos: 13.086
+      fructose: 0.773
       polyols: 0.469
       lactose: 0.002
     perServing:
-      fructan_g: 2.399
+      fructan_g: 2.398
       gos_g: 0.424
-      excessFructose_g: 0.118
+      excessFructose_g: 0.116
       lactose_g: 0.002
       sorbitol_g: 0.094
       mannitol_g: 0
@@ -304,7 +304,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

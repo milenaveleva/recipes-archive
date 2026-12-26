@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -101,15 +101,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1702
+    energyKcal: 397
+    energyKj: 1662
     protein_g: 11.5
     fat_g: 10.6
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 68.8
     fiber_g: 8.6
     sugar_g: 20.6
-    sodium_mg: 24
+    sodium_mg: 23
     availableCarb_g: 58.9
   glycemic:
     gi: 68
@@ -126,27 +126,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 25.2
-    nr: 32
-    lim: 6.8
+    nrf: 25.9
+    nr: 32.9
+    lim: 7.1
     penalties:
-      satFat: 2
-      freeSugar: 4.5
+      satFat: 2.2
+      freeSugar: 4.7
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 57
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 17
       - name: "plums"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -159,15 +159,15 @@ nutrition:
     zinc: 23
     phosphorus: 21
     iron: 16
-    pantothenicAcid: 14
-    vitE: 13
+    vitE: 14
     riboflavin: 13
+    pantothenicAcid: 13
     vitB6: 12
     folate: 12
     vitK: 10
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.4
+    ultraProcessedPct: 3.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

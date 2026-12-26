@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 558
+    energyKcal: 141
+    energyKj: 589
     protein_g: 4.4
     fat_g: 10.3
     satFat_g: 1.8
@@ -87,32 +87,32 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 36.4
-    lim: 7.2
+    nrf: 27.6
+    nr: 34.4
+    lim: 6.9
     penalties:
-      satFat: 6.8
+      satFat: 6.5
       freeSugar: 0.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 97
+        pct: 96
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -130,11 +130,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.219
+    load: 3.192
     ratios:
       oligos: 3.115
       fructose: 0.15
-      polyols: 0.058
+      polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.229
@@ -142,7 +142,7 @@ nutrition:
       excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.012
+      mannitol_g: 0.001
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

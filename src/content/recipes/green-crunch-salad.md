@@ -146,16 +146,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1828
+    energyKcal: 458
+    energyKj: 1916
     protein_g: 11
     fat_g: 29.5
     satFat_g: 5.4
-    carbs_g: 41.9
-    fiber_g: 11.7
+    carbs_g: 44.3
+    fiber_g: 14.1
     sugar_g: 23.7
     sodium_mg: 73
-    availableCarb_g: 29.6
+    availableCarb_g: 29.7
   glycemic:
     gi: 43
     gl: 12
@@ -178,19 +178,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.2
-    nr: 71.6
-    lim: 15.4
+    nrf: 55.5
+    nr: 70.2
+    lim: 14.7
     penalties:
-      satFat: 6.2
-      freeSugar: 8.4
+      satFat: 5.9
+      freeSugar: 8.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "ripe Hass avocados"
-        pct: 50
+        pct: 49
       - name: "raw pumpkin seeds"
-        pct: 20
+        pct: 21
       - name: "raw honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -224,11 +224,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.275
+    load: 17.811
     ratios:
       oligos: 8.135
       fructose: 11.208
-      polyols: 3
+      polyols: 2.536
       lactose: 0
     perServing:
       fructan_g: 1.471
@@ -236,7 +236,7 @@ nutrition:
       excessFructose_g: 1.681
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.6
+      mannitol_g: 0.507
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -244,7 +244,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

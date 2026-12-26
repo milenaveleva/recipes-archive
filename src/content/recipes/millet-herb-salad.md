@@ -135,18 +135,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 318
-    energyKj: 1332
-    protein_g: 9.4
-    fat_g: 2.3
-    satFat_g: 0.5
-    carbs_g: 70.2
-    fiber_g: 5.4
+    energyKj: 1330
+    protein_g: 9.1
+    fat_g: 2.2
+    satFat_g: 0.4
+    carbs_g: 68.3
+    fiber_g: 5.3
     sugar_g: 23.2
     sodium_mg: 43
-    availableCarb_g: 64.5
+    availableCarb_g: 62.7
   glycemic:
-    gi: 66
-    gl: 42
+    gi: 65
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: portion
@@ -154,7 +154,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -166,19 +166,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 56.5
+    nrf: 43.8
+    nr: 56.3
     lim: 12.5
     penalties:
       satFat: 0.7
       freeSugar: 11.2
       sodium: 0.6
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "millet"
-        pct: 61
+        pct: 58
       - name: "raw honey"
-        pct: 20
+        pct: 22
       - name: "tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -210,11 +210,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.145
+    load: 14.843
     ratios:
       oligos: 9.853
       fructose: 8.635
-      polyols: 1.584
+      polyols: 1.282
       lactose: 0
     perServing:
       fructan_g: 2.007
@@ -222,7 +222,7 @@ nutrition:
       excessFructose_g: 1.295
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.315
+      mannitol_g: 0.255
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -232,6 +232,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

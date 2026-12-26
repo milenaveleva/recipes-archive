@@ -121,24 +121,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1821
-    protein_g: 18.6
-    fat_g: 20.8
+    energyKcal: 422
+    energyKj: 1765
+    protein_g: 18.1
+    fat_g: 20.7
     satFat_g: 7.4
-    carbs_g: 45.7
-    fiber_g: 7.1
+    carbs_g: 44.3
+    fiber_g: 7
     sugar_g: 7.2
     sodium_mg: 275
-    availableCarb_g: 38.6
+    availableCarb_g: 37.2
   glycemic:
-    gi: 54
-    gl: 21
+    gi: 53
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: 0
@@ -153,21 +153,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 52.8
-    lim: 11.3
+    nrf: 41.4
+    nr: 53.1
+    lim: 11.6
     penalties:
-      satFat: 8.5
+      satFat: 8.8
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 32
+        pct: 30
       - name: "trappista cheese"
         pct: 23
       - name: "sunflower oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,10 +179,10 @@ nutrition:
     phosphorus: 33
     riboflavin: 30
     vitB6: 30
-    vitE: 29
     magnesium: 27
     thiamin: 26
     zinc: 26
+    vitE: 24
     niacin: 23
     folate: 23
     pantothenicAcid: 22
@@ -193,8 +193,8 @@ nutrition:
     vitB12: 16
     potassium: 14
   processing:
-    minimallyProcessedPct: 68.4
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 68.3
+    ultraProcessedPct: 8.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -218,13 +218,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

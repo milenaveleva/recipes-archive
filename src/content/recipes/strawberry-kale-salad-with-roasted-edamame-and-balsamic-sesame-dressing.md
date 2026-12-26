@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch onion powder
@@ -85,7 +85,7 @@ ingredients:
     item: strawberries
     note: hulled and quartered
     grams: 454
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 32 g farro, dry
@@ -132,7 +132,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sesame seeds
@@ -186,27 +186,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1528
-    protein_g: 10.6
-    fat_g: 25.1
-    satFat_g: 2.9
-    carbs_g: 29.2
-    fiber_g: 8.5
-    sugar_g: 15
-    sodium_mg: 205
-    availableCarb_g: 20.7
+    energyKcal: 364
+    energyKj: 1525
+    protein_g: 10.5
+    fat_g: 25
+    satFat_g: 3.1
+    carbs_g: 28.7
+    fiber_g: 8.6
+    sugar_g: 15.5
+    sodium_mg: 204
+    availableCarb_g: 20.1
   glycemic:
-    gi: 48
+    gi: 49
     gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -218,11 +218,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.7
-    nr: 71
-    lim: 9.3
+    nrf: 66.9
+    nr: 76.4
+    lim: 9.5
     penalties:
-      satFat: 4
+      satFat: 4.2
       freeSugar: 2.9
       sodium: 2.4
     coverage: 1
@@ -237,42 +237,42 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 201
-    vitC: 108
+    vitC: 125
     manganese: 89
     copper: 61
     folate: 40
     vitB6: 31
     riboflavin: 26
     magnesium: 22
-    vitE: 18
+    vitE: 19
     thiamin: 18
     phosphorus: 17
     vitA: 16
     iron: 16
     zinc: 16
-    potassium: 14
+    potassium: 15
     niacin: 13
     pantothenicAcid: 13
     calcium: 13
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.189
+    load: 6.071
     ratios:
       oligos: 3.349
-      fructose: 6.279
-      polyols: 0.235
+      fructose: 4.161
+      polyols: 0.236
       lactose: 0
     perServing:
       fructan_g: 0.553
       gos_g: 0.238
-      excessFructose_g: 0.942
+      excessFructose_g: 0.624
       lactose_g: 0
       sorbitol_g: 0.047
       mannitol_g: 0

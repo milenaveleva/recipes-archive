@@ -38,8 +38,8 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    fdcId: 171413
+    grams: 33.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2½ tsp ground cumin
@@ -118,10 +118,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2276
+    energyKcal: 535
+    energyKj: 2238
     protein_g: 23.6
-    fat_g: 30
+    fat_g: 29.3
     satFat_g: 8.2
     carbs_g: 50.8
     fiber_g: 10.7
@@ -138,7 +138,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -150,25 +150,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
-    nr: 47.2
-    lim: 14.5
+    nrf: 33.2
+    nr: 48
+    lim: 14.8
     penalties:
-      satFat: 7.5
+      satFat: 7.7
       freeSugar: 0.1
-      sodium: 6.9
+      sodium: 7
     coverage: 1
     energySources:
       - name: "lentils"
-        pct: 26
+        pct: 25
       - name: "feta cheese"
         pct: 19
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 130
+    vitK: 129
     copper: 87
     folate: 61
     manganese: 60
@@ -179,17 +179,17 @@ nutrition:
     pantothenicAcid: 39
     zinc: 36
     vitE: 33
-    iron: 33
+    iron: 32
     vitC: 27
     vitB12: 26
     calcium: 25
     magnesium: 25
     niacin: 23
     potassium: 21
-    selenium: 14
+    selenium: 19
     choline: 12
   processing:
-    minimallyProcessedPct: 81.4
+    minimallyProcessedPct: 81
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -197,24 +197,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.822
+    load: 15.455
     ratios:
       oligos: 5.406
-      fructose: 3.039
-      polyols: 9.075
+      fructose: 4.043
+      polyols: 8.704
       lactose: 0.011
     perServing:
       fructan_g: 0.779
       gos_g: 0.641
-      excessFructose_g: 0.456
+      excessFructose_g: 0.606
       lactose_g: 0.011
-      sorbitol_g: 0.33
+      sorbitol_g: 0.181
       mannitol_g: 3.3
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

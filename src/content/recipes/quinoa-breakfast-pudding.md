@@ -79,15 +79,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 151
-    energyKj: 631
+    energyKj: 632
     protein_g: 4
     fat_g: 4.5
     satFat_g: 0.5
-    carbs_g: 25.2
+    carbs_g: 25.1
     fiber_g: 2.9
     sugar_g: 10.8
     sodium_mg: 38
-    availableCarb_g: 22.3
+    availableCarb_g: 22.2
   glycemic:
     gi: 61
     gl: 13
@@ -111,7 +111,7 @@ nutrition:
     band: low
     nrf: 27.6
     nr: 38
-    lim: 10.4
+    lim: 10.3
     penalties:
       satFat: 1.6
       freeSugar: 7.7
@@ -119,11 +119,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa flakes"
-        pct: 30
+        pct: 29
       - name: "oat milk"
         pct: 29
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,15 +143,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.828
+    load: 2.832
     ratios:
-      oligos: 0.615
+      oligos: 0.624
       fructose: 2.439
       polyols: 0.081
       lactose: 0
     perServing:
       fructan_g: 0.099
-      gos_g: 0.084
+      gos_g: 0.086
       excessFructose_g: 0.366
       lactose_g: 0
       sorbitol_g: 0.004

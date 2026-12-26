@@ -99,7 +99,7 @@ ingredients:
     group: Main ingredients
     item: grated zest of 1 medium lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -124,24 +124,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 476
-    energyKj: 1991
-    protein_g: 16.7
+    energyKcal: 470
+    energyKj: 1966
+    protein_g: 16.6
     fat_g: 18.2
     satFat_g: 2.5
-    carbs_g: 67.5
-    fiber_g: 9.5
-    sugar_g: 7.5
+    carbs_g: 64.7
+    fiber_g: 9.4
+    sugar_g: 7.2
     sodium_mg: 86
-    availableCarb_g: 58
+    availableCarb_g: 55.3
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -149,16 +149,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 5
     band: moderate
-    nrf: 39.4
+    nrf: 39.3
     nr: 42.8
-    lim: 3.4
+    lim: 3.5
     penalties:
       satFat: 2.7
       freeSugar: 0
@@ -181,9 +181,9 @@ nutrition:
     niacin: 32
     magnesium: 30
     vitC: 29
-    vitE: 29
     phosphorus: 29
     zinc: 29
+    vitE: 28
     vitB6: 27
     thiamin: 25
     riboflavin: 21
@@ -193,24 +193,24 @@ nutrition:
     potassium: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 79.9
-    ultraProcessedPct: 16
+    minimallyProcessedPct: 79.6
+    ultraProcessedPct: 16.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.915
+    load: 10.904
     ratios:
-      oligos: 9.426
-      fructose: 2.973
+      oligos: 9.418
+      fructose: 2.966
       polyols: 0
       lactose: 0.006
     perServing:
-      fructan_g: 1.684
+      fructan_g: 1.682
       gos_g: 0.257
-      excessFructose_g: 0.446
+      excessFructose_g: 0.445
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
@@ -218,14 +218,13 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

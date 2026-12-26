@@ -89,13 +89,13 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 796
-    protein_g: 17.1
-    fat_g: 10
+    energyKcal: 197
+    energyKj: 826
+    protein_g: 17
+    fat_g: 9.9
     satFat_g: 1.7
-    carbs_g: 12.4
-    fiber_g: 4.6
+    carbs_g: 12.2
+    fiber_g: 4.5
     sugar_g: 3.1
     sodium_mg: 1899
     availableCarb_g: 7.8
@@ -114,25 +114,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 71.3
-    lim: 47.7
+    nrf: 22.5
+    nr: 68.4
+    lim: 46
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0
-      sodium: 43.4
+      sodium: 41.8
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 44
+        pct: 46
       - name: "miso paste"
-        pct: 31
+        pct: 30
       - name: "sesame seeds"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,7 +153,7 @@ nutrition:
     vitB6: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 20.4
+    minimallyProcessedPct: 19.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

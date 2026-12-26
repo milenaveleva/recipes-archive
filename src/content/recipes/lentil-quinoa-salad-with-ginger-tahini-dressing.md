@@ -176,16 +176,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1723
-    protein_g: 22.2
-    fat_g: 22
-    satFat_g: 3
-    carbs_g: 40.4
-    fiber_g: 11.9
-    sugar_g: 8.3
+    energyKcal: 414
+    energyKj: 1733
+    protein_g: 21.5
+    fat_g: 21.7
+    satFat_g: 2.9
+    carbs_g: 39.2
+    fiber_g: 11.7
+    sugar_g: 8.1
     sodium_mg: 197
-    availableCarb_g: 28.5
+    availableCarb_g: 27.5
   glycemic:
     gi: 37
     gl: 10
@@ -193,7 +193,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: -3
@@ -208,21 +208,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.9
-    nr: 61.8
-    lim: 7.9
+    nrf: 53.1
+    nr: 60.9
+    lim: 7.8
     penalties:
       satFat: 3.6
-      freeSugar: 2.2
+      freeSugar: 2.1
       sodium: 2.1
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "tahini"
         pct: 28
-      - name: "quinoa"
-        pct: 13
       - name: "hemp seeds"
-        pct: 13
+        pct: 14
+      - name: "quinoa"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -230,22 +230,22 @@ nutrition:
     copper: 103
     vitK: 95
     magnesium: 53
-    thiamin: 49
+    thiamin: 50
     phosphorus: 49
     folate: 45
     riboflavin: 43
     zinc: 39
     vitC: 34
+    selenium: 32
     iron: 30
     niacin: 24
-    selenium: 24
     vitB6: 21
     potassium: 19
     calcium: 15
     pantothenicAcid: 14
     vitE: 10
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -253,16 +253,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.346
+    load: 11.349
     ratios:
       oligos: 9.841
-      fructose: 2.781
+      fructose: 2.788
       polyols: 0.222
       lactose: 0.007
     perServing:
       fructan_g: 1.624
       gos_g: 0.708
-      excessFructose_g: 0.417
+      excessFructose_g: 0.418
       lactose_g: 0.007
       sorbitol_g: 0.03
       mannitol_g: 0.014
@@ -275,7 +275,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

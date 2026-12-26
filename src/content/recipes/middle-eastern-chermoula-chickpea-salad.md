@@ -114,7 +114,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp ground cumin
@@ -149,24 +149,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 884
-    energyKj: 3697
-    protein_g: 33.5
+    energyKcal: 871
+    energyKj: 3646
+    protein_g: 33.2
     fat_g: 58.2
-    satFat_g: 16.1
-    carbs_g: 62.5
+    satFat_g: 16.5
+    carbs_g: 60.5
     fiber_g: 12.7
-    sugar_g: 14.1
+    sugar_g: 13.8
     sodium_mg: 1713
-    availableCarb_g: 49.1
+    availableCarb_g: 47
   glycemic:
     gi: 35
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: C
     points: 5
@@ -179,19 +179,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 57.1
-    lim: 17.7
+    nrf: 40
+    nr: 58.1
+    lim: 18.2
     penalties:
-      satFat: 9.1
+      satFat: 9.5
       freeSugar: 0.2
-      sodium: 8.4
+      sodium: 8.5
     coverage: 0.97
     energySources:
       - name: "chickpeas"
-        pct: 31
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 24
       - name: "feta"
@@ -201,14 +201,14 @@ nutrition:
   micronutrients:
     manganese: 158
     vitC: 150
-    vitK: 145
+    vitK: 144
     copper: 79
     riboflavin: 78
-    vitE: 70
+    vitE: 74
     folate: 68
     vitB6: 57
     vitB12: 53
-    iron: 49
+    iron: 48
     phosphorus: 45
     zinc: 45
     thiamin: 38
@@ -221,7 +221,7 @@ nutrition:
     potassium: 21
     choline: 18
   processing:
-    minimallyProcessedPct: 72
+    minimallyProcessedPct: 71.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

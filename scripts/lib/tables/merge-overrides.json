@@ -784,6 +784,126 @@
     "CA-CNF:4048": {
       "into": "US-FDC:173241",
       "reason": "corn tortillas, ready-to-bake or -fry, without added salt"
+    },
+    "AU-AFCD:F000144": {
+      "into": "US-FDC:169205",
+      "reason": "globe artichoke (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "AU-AFCD:F000155": {
+      "into": "US-FDC:168389",
+      "reason": "green asparagus is the default asparagus (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "AU-AFCD:F001301": {
+      "into": "US-FDC:2685572",
+      "reason": "bok choy (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "AU-AFCD:F002015": {
+      "into": "US-FDC:169975",
+      "reason": "white (head) cabbage (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "AU-AFCD:F006096": {
+      "into": "US-FDC:170190",
+      "reason": "roasted European chestnut, unsalted (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "AU-AFCD:F009190": {
+      "into": "JP-MEXT:06183",
+      "reason": "red cherry tomato (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "AU-AFCD:F009536": {
+      "into": "US-FDC:168892",
+      "reason": "wheat germ (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "DE-BLS:G560400": {
+      "into": "US-FDC:168567",
+      "reason": "sun-dried tomatoes (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "DK-FRIDA:1858": {
+      "into": "US-FDC:168153",
+      "reason": "green kiwifruit is the default kiwifruit (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "FI-FINELI:28936": {
+      "into": "US-FDC:174665",
+      "reason": "dried fig (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "FR-CIQUAL:15052": {
+      "into": "US-FDC:169414",
+      "reason": "brown flaxseed is the default flaxseed (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "IT-CREA:005620": {
+      "into": "US-FDC:2258589",
+      "reason": "yellow sweet (bell) pepper (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "IT-CREA:005630": {
+      "into": "US-FDC:2258590",
+      "reason": "red sweet (bell) pepper (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "IT-CREA:005640": {
+      "into": "US-FDC:2258588",
+      "reason": "green sweet (bell) pepper (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "JP-MEXT:06054": {
+      "into": "US-FDC:169986",
+      "reason": "cauliflower florets (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "JP-MEXT:06061": {
+      "into": "US-FDC:169975",
+      "reason": "white (head) cabbage (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "JP-MEXT:06119": {
+      "into": "US-FDC:169988",
+      "reason": "celery stalks are the celery a recipe uses (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "JP-MEXT:06233": {
+      "into": "US-FDC:169979",
+      "reason": "napa (Chinese) cabbage (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "NO-MVT:06.068": {
+      "into": "US-FDC:169988",
+      "reason": "celery stalks (Norwegian origin) (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "NO-MVT:06.752": {
+      "into": "JP-MEXT:06183",
+      "reason": "red cherry tomato (imported) (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "PT-INSA:1900000044": {
+      "into": "US-FDC:170919",
+      "reason": "green cardamom is the default cardamom (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "TW-FDA:A0320505": {
+      "into": "US-FDC:790085",
+      "reason": "whole-wheat flour (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "UK-COFID:14-252": {
+      "into": "US-FDC:167758",
+      "reason": "rhubarb stems are the rhubarb eaten (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "US-FDC:2512380": {
+      "into": "US-FDC:169703",
+      "reason": "raw long-grain brown rice (two USDA analyses) (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "US-FDC:2685568": {
+      "into": "US-FDC:169291",
+      "reason": "zucchini (two USDA analyses) (one food under two names: scripts/report-similar-foods.mjs)"
+    },
+    "DK-FRIDA:480": {
+      "into": "AU-AFCD:F006143",
+      "reason": "rolled oats: Frida's second rolled-oat record (not enriched) is the same oat flake"
+    },
+    "JP-MEXT:05042": {
+      "into": "US-FDC:169410",
+      "reason": "tahini: the other tables' sesame paste is the tahini every recipe line uses"
+    },
+    "FI-FINELI:11087": {
+      "into": "US-FDC:169410",
+      "reason": "tahini: Fineli's unsalted sesame seed paste"
+    },
+    "AU-AFCD:F009076": {
+      "into": "US-FDC:169410",
+      "reason": "tahini: AFCD's sesame seed pulp"
+    },
+    "FR-CIQUAL:20010": {
+      "into": "US-FDC:169251",
+      "reason": "button mushroom: the tables' plain raw mushroom is the cultivated Agaricus the recipe lines use"
     }
   }
 }

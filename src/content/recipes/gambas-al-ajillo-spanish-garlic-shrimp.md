@@ -49,7 +49,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 114.1
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: fresh parsley, to garnish
@@ -68,15 +68,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1538
-    protein_g: 25.6
+    energyKcal: 367
+    energyKj: 1535
+    protein_g: 24.3
     fat_g: 29.2
-    satFat_g: 4.1
+    satFat_g: 4.6
     carbs_g: 1.9
     fiber_g: 0.4
     sugar_g: 0.2
-    sodium_mg: 151
+    sodium_mg: 150
     availableCarb_g: 1.5
   glycemic:
     gi: 48
@@ -88,37 +88,37 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.7
-    nr: 34.1
-    lim: 7.3
+    nrf: 24.2
+    nr: 32.2
+    lim: 8
     penalties:
-      satFat: 5.5
+      satFat: 6.2
       freeSugar: 0
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 69
+        pct: 70
       - name: "shrimp"
-        pct: 29
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 57
-    vitE: 36
-    vitK: 32
+    vitE: 32
+    vitK: 31
     phosphorus: 22
     zinc: 16
     magnesium: 11
@@ -148,12 +148,12 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

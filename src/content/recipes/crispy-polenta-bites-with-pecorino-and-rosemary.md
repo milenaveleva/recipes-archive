@@ -58,24 +58,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 868
-    protein_g: 6
-    fat_g: 8
-    satFat_g: 2.8
-    carbs_g: 28.7
-    fiber_g: 2.9
+    energyKcal: 198
+    energyKj: 827
+    protein_g: 5.7
+    fat_g: 7.9
+    satFat_g: 2.9
+    carbs_g: 27.3
+    fiber_g: 2.7
     sugar_g: 0.3
     sodium_mg: 259
-    availableCarb_g: 25.9
+    availableCarb_g: 24.6
   glycemic:
     gi: 59
-    gl: 15
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -83,7 +83,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -94,25 +94,25 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.2
-    nr: 23.5
-    lim: 12.2
+    nrf: 11.3
+    nr: 24.3
+    lim: 13
     penalties:
-      satFat: 6.8
+      satFat: 7.3
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "polenta"
-        pct: 63
+        pct: 62
       - name: "pecorino"
         pct: 22
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 77.7
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -141,6 +141,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

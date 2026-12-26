@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g parmesan, finely grated
@@ -67,18 +67,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 994
-    protein_g: 8.5
+    energyKcal: 233
+    energyKj: 974
+    protein_g: 8.2
     fat_g: 17.1
-    satFat_g: 4.3
+    satFat_g: 4.5
     carbs_g: 12.4
     fiber_g: 1.8
     sugar_g: 0.1
-    sodium_mg: 197
+    sodium_mg: 196
     availableCarb_g: 10.6
   glycemic:
-    gi: 61
+    gi: 62
     gl: 7
     giBand: medium
     glBand: low
@@ -98,31 +98,31 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.6
-    nr: 29.2
-    lim: 12.6
+    nrf: 16.9
+    nr: 30.2
+    lim: 13.3
     penalties:
-      satFat: 9
+      satFat: 9.6
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
       - name: "parmesan"
-        pct: 28
+        pct: 27
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 26
     calcium: 16
+    vitE: 15
     phosphorus: 14
     selenium: 14
-    vitE: 13
   processing:
-    minimallyProcessedPct: 72.5
+    minimallyProcessedPct: 73.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -147,7 +147,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

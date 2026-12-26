@@ -112,7 +112,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice, plus the zest of the lemon
@@ -162,7 +162,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g Greek yogurt, for a garlic yogurt sauce
@@ -229,7 +229,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 3 Roma tomatoes, diced
@@ -281,27 +281,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 700
-    energyKj: 2931
-    protein_g: 23.9
-    fat_g: 35
-    satFat_g: 5.5
-    carbs_g: 83.7
+    energyKcal: 714
+    energyKj: 2989
+    protein_g: 23.8
+    fat_g: 34.9
+    satFat_g: 5.9
+    carbs_g: 83.1
     fiber_g: 13.6
-    sugar_g: 24.2
+    sugar_g: 24
     sodium_mg: 354
-    availableCarb_g: 69.5
+    availableCarb_g: 69.2
   glycemic:
     gi: 47
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -313,11 +313,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 39
-    lim: 10.6
+    nrf: 27.9
+    nr: 38.6
+    lim: 10.7
     penalties:
-      satFat: 4
+      satFat: 4.2
       freeSugar: 4.4
       sodium: 2.2
     coverage: 1
@@ -327,22 +327,22 @@ nutrition:
       - name: "whole-wheat pitas"
         pct: 23
       - name: "chickpeas, dry"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 115
     copper: 101
-    vitK: 70
+    vitK: 69
+    selenium: 68
     niacin: 64
-    selenium: 63
     riboflavin: 61
     pantothenicAcid: 57
     thiamin: 55
     folate: 41
     phosphorus: 41
-    iron: 37
-    vitE: 36
+    vitE: 39
+    iron: 36
     vitB6: 34
     zinc: 34
     magnesium: 28
@@ -352,7 +352,7 @@ nutrition:
     calcium: 15
     vitB12: 12
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 76.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -360,19 +360,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.85
+    load: 15.269
     ratios:
-      oligos: 9.826
-      fructose: 8.252
-      polyols: 0.811
-      lactose: 0.986
+      oligos: 9.829
+      fructose: 8.455
+      polyols: 0.917
+      lactose: 1.508
     perServing:
       fructan_g: 1.766
       gos_g: 0.567
-      excessFructose_g: 1.238
-      lactose_g: 0.986
-      sorbitol_g: 0.065
-      mannitol_g: 0.259
+      excessFructose_g: 1.268
+      lactose_g: 1.508
+      sorbitol_g: 0.066
+      mannitol_g: 0.301
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

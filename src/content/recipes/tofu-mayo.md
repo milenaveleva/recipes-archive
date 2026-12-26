@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 234
+    energyKcal: 59
+    energyKj: 246
     protein_g: 5.6
     fat_g: 3.4
     satFat_g: 0.5
@@ -100,17 +100,17 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 97.4
-    nr: 106.3
-    lim: 8.9
+    nrf: 92.6
+    nr: 101.1
+    lim: 8.5
     penalties:
-      satFat: 4.2
+      satFat: 4
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4.5
     coverage: 0.16
     energySources:
       - name: "medium-firm tofu"
-        pct: 90
+        pct: 93
       - name: "whole grain mustard"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -122,7 +122,7 @@ nutrition:
     copper: 15
     selenium: 14
   processing:
-    minimallyProcessedPct: 4.2
+    minimallyProcessedPct: 1.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -134,7 +134,7 @@ nutrition:
     ratios:
       oligos: 0.559
       fructose: 0.102
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.077
@@ -148,7 +148,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

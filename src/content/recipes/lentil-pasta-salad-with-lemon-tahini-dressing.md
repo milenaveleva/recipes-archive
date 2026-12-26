@@ -95,7 +95,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 90 ml red wine vinegar
@@ -144,7 +144,7 @@ ingredients:
     item: olive oil
     grams: 72
     milliliters: 78.8580044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -156,19 +156,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2470
-    protein_g: 26.5
+    energyKcal: 586
+    energyKj: 2451
+    protein_g: 26.4
     fat_g: 24.9
-    satFat_g: 3.2
-    carbs_g: 74
+    satFat_g: 3.4
+    carbs_g: 71.8
     fiber_g: 15.3
-    sugar_g: 10.4
+    sugar_g: 10.3
     sodium_mg: 895
-    availableCarb_g: 58.8
+    availableCarb_g: 56.5
   glycemic:
     gi: 43
-    gl: 25
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
@@ -188,12 +188,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 43
-    lim: 10.7
+    nrf: 32.6
+    nr: 43.6
+    lim: 11
     penalties:
-      satFat: 2.7
-      freeSugar: 1.4
+      satFat: 2.9
+      freeSugar: 1.5
       sodium: 6.6
     coverage: 1
     energySources:
@@ -201,7 +201,7 @@ nutrition:
         pct: 43
       - name: "olive oil"
         pct: 18
-      - name: "Puy lentils"
+      - name: "kalamata olives"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -212,7 +212,7 @@ nutrition:
     iron: 30
     thiamin: 25
     manganese: 25
-    vitE: 23
+    vitE: 24
     magnesium: 18
     folate: 16
     potassium: 14
@@ -232,16 +232,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.338
+    load: 9.569
     ratios:
       oligos: 7.205
-      fructose: 4.231
-      polyols: 0.036
+      fructose: 4.69
+      polyols: 0.037
       lactose: 0
     perServing:
       fructan_g: 0.998
       gos_g: 0.911
-      excessFructose_g: 0.635
+      excessFructose_g: 0.703
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
@@ -251,9 +251,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

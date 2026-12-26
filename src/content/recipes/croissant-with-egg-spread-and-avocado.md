@@ -67,16 +67,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 492
-    energyKj: 2057
+    energyKcal: 491
+    energyKj: 2053
     protein_g: 15.5
     fat_g: 32.5
     satFat_g: 11.8
-    carbs_g: 35.7
-    fiber_g: 4.9
+    carbs_g: 37.1
+    fiber_g: 6.1
     sugar_g: 5.7
     sodium_mg: 425
-    availableCarb_g: 30.7
+    availableCarb_g: 31
   glycemic:
     gi: 53
     gl: 16
@@ -98,8 +98,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.4
-    nr: 27.9
+    nrf: 11.2
+    nr: 28.8
     lim: 17.6
     penalties:
       satFat: 12
@@ -110,9 +110,9 @@ nutrition:
       - name: "whole-wheat croissant"
         pct: 50
       - name: "avocado"
-        pct: 26
+        pct: 27
       - name: "egg"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,17 +143,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.964
+    load: 4.999
     ratios:
       oligos: 1.158
       fructose: 4.2
       polyols: 0.069
-      lactose: 0.232
+      lactose: 0.302
     perServing:
       fructan_g: 0.2
       gos_g: 0.146
       excessFructose_g: 0.63
-      lactose_g: 0.232
+      lactose_g: 0.302
       sorbitol_g: 0.014
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -161,7 +161,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -27,11 +27,11 @@ ingredients:
     cooking: fried
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 2 tsp sesame oil
@@ -115,10 +115,10 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp apple cider vinegar
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: apple cider vinegar
-    grams: 15
-    milliliters: 14.7868
+    grams: 20.3
+    milliliters: 20
     fdcId: 173469
     matchConfidence: high
     cooking: fried
@@ -133,25 +133,25 @@ ingredients:
     proxyOk: true
   - raw: 1 tbsp toasted sesame seeds
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: toasted sesame seeds
-    grams: 9.4
-    milliliters: 14.7868
+    grams: 12.7
+    milliliters: 20
     fdcId: 169412
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1349
-    protein_g: 8.1
-    fat_g: 25.3
-    satFat_g: 2.7
-    carbs_g: 20.4
-    fiber_g: 5.8
+    energyKcal: 356
+    energyKj: 1487
+    protein_g: 7.9
+    fat_g: 28.2
+    satFat_g: 3.2
+    carbs_g: 20.5
+    fiber_g: 5.9
     sugar_g: 7.9
     sodium_mg: 712
-    availableCarb_g: 14.4
+    availableCarb_g: 14.5
   glycemic:
     gi: 25
     gl: 4
@@ -159,7 +159,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 23
   nutriScore:
     grade: A
     points: -2
@@ -167,79 +167,80 @@ nutrition:
     version: "2023"
     coverage: 0.81
   inflammation:
-    score: -1.5
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 68.5
-    nr: 82.2
-    lim: 13.7
+    nrf: 60.8
+    nr: 74.1
+    lim: 13.3
     penalties:
-      satFat: 4.1
+      satFat: 4.5
       freeSugar: 0
-      sodium: 9.6
+      sodium: 8.7
     coverage: 0.81
     energySources:
       - name: "canola oil"
-        pct: 39
+        pct: 35
       - name: "garlic-infused olive oil"
-        pct: 19
+        pct: 23
       - name: "mung bean sprouts"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 101
-    vitK: 58
-    copper: 46
+    vitK: 59
+    copper: 48
     vitA: 42
     riboflavin: 34
-    manganese: 32
-    vitE: 30
+    manganese: 33
     vitB6: 30
+    vitE: 27
     niacin: 27
     pantothenicAcid: 26
     folate: 22
+    potassium: 19
     thiamin: 18
     magnesium: 18
-    potassium: 18
-    phosphorus: 16
+    phosphorus: 17
     iron: 14
-    zinc: 13
+    zinc: 14
   processing:
-    minimallyProcessedPct: 96.8
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 3.905
+    load: 5.145
     ratios:
-      oligos: 1.316
-      fructose: 2.687
-      polyols: 0.559
+      oligos: 1.368
+      fructose: 2.671
+      polyols: 1.79
       lactose: 0
     perServing:
-      fructan_g: 0.255
-      gos_g: 0.046
-      excessFructose_g: 0.403
+      fructan_g: 0.262
+      gos_g: 0.054
+      excessFructose_g: 0.401
       lactose_g: 0
-      sorbitol_g: 0.044
-      mannitol_g: 0.18
+      sorbitol_g: 0.097
+      mannitol_g: 0.618
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -23,7 +23,7 @@ ingredients:
     note: divided
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 200 g Parmigiano Reggiano, grated, divided
@@ -126,32 +126,32 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 213
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2719
-    protein_g: 30.3
+    energyKcal: 643
+    energyKj: 2691
+    protein_g: 29.6
     fat_g: 27.8
-    satFat_g: 12
-    carbs_g: 74.8
-    fiber_g: 8.1
-    sugar_g: 8.4
-    sodium_mg: 735
-    availableCarb_g: 66.7
+    satFat_g: 12.1
+    carbs_g: 72.6
+    fiber_g: 8
+    sugar_g: 8.6
+    sodium_mg: 734
+    availableCarb_g: 64.6
   glycemic:
     gi: 52
-    gl: 35
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -163,13 +163,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 32.7
-    lim: 14.1
+    nrf: 18.9
+    nr: 33.3
+    lim: 14.4
     penalties:
-      satFat: 9.2
+      satFat: 9.4
       freeSugar: 0
-      sodium: 4.9
+      sodium: 5
     coverage: 0.92
     energySources:
       - name: "whole-wheat penne"
@@ -183,7 +183,7 @@ nutrition:
   micronutrients:
     selenium: 126
     manganese: 121
-    copper: 49
+    copper: 50
     calcium: 39
     vitK: 35
     niacin: 33
@@ -196,26 +196,26 @@ nutrition:
     vitB6: 19
     iron: 17
     folate: 15
-    vitE: 13
+    vitE: 14
+    vitC: 12
     vitB12: 12
-    vitC: 11
   processing:
     minimallyProcessedPct: 57.6
-    ultraProcessedPct: 8.4
+    ultraProcessedPct: 8.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.648
+    load: 1.65
     ratios:
-      oligos: 0.869
+      oligos: 0.87
       fructose: 0.852
       polyols: 0
       lactose: 0.707
     perServing:
-      fructan_g: 0.186
+      fructan_g: 0.187
       gos_g: 0.072
       excessFructose_g: 0.128
       lactose_g: 0.707
@@ -231,8 +231,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

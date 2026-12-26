@@ -61,9 +61,9 @@ ingredients:
     quantity: 4.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 64
+    grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g pistachio paste
@@ -113,11 +113,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1298
+    energyKcal: 303
+    energyKj: 1269
     protein_g: 9.4
-    fat_g: 15.9
-    satFat_g: 2.2
+    fat_g: 15.6
+    satFat_g: 2.3
     carbs_g: 34
     fiber_g: 5.4
     sugar_g: 9.7
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.7
-    nr: 28.6
-    lim: 8.9
+    nrf: 20.2
+    nr: 29.4
+    lim: 9.2
     penalties:
-      satFat: 3.6
-      freeSugar: 5
+      satFat: 3.7
+      freeSugar: 5.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "pistachio paste"
         pct: 29
       - name: "extra virgin olive oil"
@@ -165,8 +165,8 @@ nutrition:
     manganese: 58
     copper: 39
     thiamin: 25
-    vitB6: 21
     selenium: 21
+    vitB6: 20
     phosphorus: 16
     magnesium: 15
     zinc: 14
@@ -184,9 +184,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.803
+    load: 5.804
     ratios:
-      oligos: 3.923
+      oligos: 3.924
       fructose: 3.694
       polyols: 0.067
       lactose: 0

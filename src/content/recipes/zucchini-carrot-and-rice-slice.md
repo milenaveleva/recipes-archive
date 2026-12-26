@@ -72,19 +72,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1202
-    protein_g: 15.5
+    energyKcal: 283
+    energyKj: 1183
+    protein_g: 15
     fat_g: 16.9
     satFat_g: 8.3
-    carbs_g: 19
+    carbs_g: 18.4
     fiber_g: 1.6
     sugar_g: 3.1
     sodium_mg: 321
-    availableCarb_g: 17.4
+    availableCarb_g: 16.8
   glycemic:
-    gi: 38
-    gl: 7
+    gi: 37
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
@@ -103,11 +103,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 49.4
-    lim: 19.3
+    nrf: 30.3
+    nr: 49.9
+    lim: 19.6
     penalties:
-      satFat: 14.5
+      satFat: 14.7
       freeSugar: 0
       sodium: 4.9
     coverage: 0.81
@@ -117,7 +117,7 @@ nutrition:
       - name: "brown rice"
         pct: 21
       - name: "eggs"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,7 +133,7 @@ nutrition:
     vitC: 12
     vitB6: 12
   processing:
-    minimallyProcessedPct: 47.4
+    minimallyProcessedPct: 46.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -141,26 +141,24 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.942
+    load: 2.408
     ratios:
       oligos: 0.757
       fructose: 1.292
-      polyols: 0.25
+      polyols: 0.715
       lactose: 0.045
     perServing:
       fructan_g: 0.142
       gos_g: 0.013
       excessFructose_g: 0.194
       lactose_g: 0.045
-      sorbitol_g: 0
-      mannitol_g: 0.05
+      sorbitol_g: 0.027
+      mannitol_g: 0.259
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

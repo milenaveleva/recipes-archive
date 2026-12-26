@@ -80,19 +80,19 @@ ingredients:
     item: strawberries
     note: to decorate
     grams: 30
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 835
+    energyKcal: 205
+    energyKj: 858
     protein_g: 3.6
     fat_g: 5.5
     satFat_g: 0.5
     carbs_g: 39.2
     fiber_g: 7.7
-    sugar_g: 25.2
+    sugar_g: 25.3
     sodium_mg: 21
     availableCarb_g: 31.5
   glycemic:
@@ -110,31 +110,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 62.7
-    nr: 64.4
-    lim: 1.8
+    nrf: 62.5
+    nr: 64.2
+    lim: 1.7
     penalties:
       satFat: 1.3
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.4
     coverage: 1
     energySources:
-      - name: "frozen unsweetened acai purée"
-        pct: 26
       - name: "banana"
-        pct: 26
-      - name: "mango"
-        pct: 15
+        pct: 27
+      - name: "frozen unsweetened acai purée"
+        pct: 25
+      - name: "almond butter"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 40
+    vitC: 43
     manganese: 32
     copper: 30
     vitB6: 21
@@ -147,32 +147,31 @@ nutrition:
     pantothenicAcid: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.126
+    load: 11.818
     ratios:
       oligos: 1.372
-      fructose: 11.44
-      polyols: 0
+      fructose: 11.09
+      polyols: 0.042
       lactose: 0
     perServing:
       fructan_g: 0.266
       gos_g: 0.046
-      excessFructose_g: 1.716
+      excessFructose_g: 1.664
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.008
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

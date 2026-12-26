@@ -147,19 +147,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1367
-    protein_g: 4.2
+    energyKcal: 314
+    energyKj: 1313
+    protein_g: 4.1
     fat_g: 7
     satFat_g: 2.1
-    carbs_g: 63.1
-    fiber_g: 7.8
-    sugar_g: 6.7
+    carbs_g: 62.4
+    fiber_g: 7.7
+    sugar_g: 6.6
     sodium_mg: 635
-    availableCarb_g: 55.1
+    availableCarb_g: 54.5
   glycemic:
     gi: 58
-    gl: 32
+    gl: 31
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -179,13 +179,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 40.7
-    lim: 13.1
+    nrf: 28.6
+    nr: 42.2
+    lim: 13.6
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 1.5
-      sodium: 8.4
+      sodium: 8.8
     coverage: 0.7
     energySources:
       - name: "potato tortillas"
@@ -203,26 +203,26 @@ nutrition:
     manganese: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 19.3
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 19.8
+    ultraProcessedPct: 6.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.094
+    load: 8.059
     ratios:
       oligos: 7.15
       fructose: 0.878
-      polyols: 0.915
+      polyols: 0.845
       lactose: 0.095
     perServing:
       fructan_g: 1.281
       gos_g: 0.377
       excessFructose_g: 0.132
       lactose_g: 0.095
-      sorbitol_g: 0.183
+      sorbitol_g: 0.169
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

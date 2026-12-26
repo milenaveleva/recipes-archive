@@ -93,7 +93,7 @@ ingredients:
     milliliters: 59.147
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
   - raw: 5 g fresh ginger
     quantity: 5
     unit: g
@@ -154,19 +154,19 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 797
-    energyKj: 3334
+    energyKcal: 817
+    energyKj: 3417
     protein_g: 27.6
     fat_g: 32.2
-    satFat_g: 5.1
+    satFat_g: 5.3
     carbs_g: 120.9
     fiber_g: 30.2
-    sugar_g: 39.1
+    sugar_g: 39.2
     sodium_mg: 191
     availableCarb_g: 86.4
   glycemic:
@@ -184,24 +184,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.44
   balance:
     score: 9
     band: excellent
-    nrf: 95.2
-    nr: 99.7
-    lim: 4.5
+    nrf: 92.8
+    nr: 97.4
+    lim: 4.6
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0.3
       sodium: 1
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "white sweet potato"
-        pct: 28
+        pct: 27
       - name: "pumpkin seeds"
         pct: 21
       - name: "extra virgin olive oil"
@@ -209,24 +209,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 321
+    vitK: 320
     vitC: 255
     manganese: 193
     copper: 146
-    folate: 103
+    folate: 102
     magnesium: 90
     pantothenicAcid: 83
     potassium: 80
     vitB6: 77
-    iron: 73
-    phosphorus: 68
+    iron: 72
+    phosphorus: 62
     vitA: 54
-    vitE: 49
+    vitE: 51
     zinc: 49
     riboflavin: 45
-    niacin: 41
-    thiamin: 40
+    niacin: 40
     choline: 40
+    thiamin: 39
     calcium: 31
     selenium: 16
   processing:
@@ -238,19 +238,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.757
+    load: 41.648
     ratios:
-      oligos: 26.353
-      fructose: 6.942
-      polyols: 21.624
+      oligos: 26.374
+      fructose: 6.909
+      polyols: 21.538
       lactose: 0.03
     perServing:
-      fructan_g: 4.684
+      fructan_g: 4.688
       gos_g: 0.749
-      excessFructose_g: 1.041
+      excessFructose_g: 1.036
       lactose_g: 0.03
-      sorbitol_g: 0.06
-      mannitol_g: 8.59
+      sorbitol_g: 0.045
+      mannitol_g: 8.57
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

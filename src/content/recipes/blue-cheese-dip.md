@@ -66,7 +66,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 90
-    energyKj: 377
+    energyKj: 375
     protein_g: 6
     fat_g: 6.7
     satFat_g: 4.1
@@ -97,13 +97,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.3
-    nr: 38.3
-    lim: 34.9
+    nrf: 3.4
+    nr: 38.5
+    lim: 35.1
     penalties:
-      satFat: 22.9
+      satFat: 23.1
       freeSugar: 0.2
-      sodium: 11.8
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "blue cheese"
@@ -111,7 +111,7 @@ nutrition:
       - name: "Greek yogurt"
         pct: 20
       - name: "plant-based sour cream"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -119,24 +119,24 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 21.4
-    ultraProcessedPct: 5.8
+    ultraProcessedPct: 5.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.57
+    load: 0.825
     ratios:
       oligos: 0.114
       fructose: 0.027
       polyols: 0
-      lactose: 0.499
+      lactose: 0.754
     perServing:
       fructan_g: 0.003
       gos_g: 0.031
       excessFructose_g: 0.004
-      lactose_g: 0.499
+      lactose_g: 0.754
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -145,7 +145,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

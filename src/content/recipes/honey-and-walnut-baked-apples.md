@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp water
@@ -103,11 +103,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1845
+    energyKcal: 451
+    energyKj: 1885
     protein_g: 4.5
     fat_g: 24.7
-    satFat_g: 2.6
+    satFat_g: 2.8
     carbs_g: 56.3
     fiber_g: 6.8
     sugar_g: 45.4
@@ -128,35 +128,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 7
-    nr: 18.9
-    lim: 11.9
+    nr: 18.7
+    lim: 11.8
     penalties:
-      satFat: 3
-      freeSugar: 8.8
+      satFat: 3.1
+      freeSugar: 8.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 40
+        pct: 39
       - name: "apples"
         pct: 21
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 54
     manganese: 47
     vitB6: 13
+    vitE: 12
     magnesium: 12
-    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -166,18 +166,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 55.573
+    load: 56.795
     ratios:
       oligos: 0.512
       fructose: 52.617
-      polyols: 2.7
+      polyols: 3.922
       lactose: 0
     perServing:
       fructan_g: 0.105
       gos_g: 0.039
       excessFructose_g: 7.892
       lactose_g: 0
-      sorbitol_g: 0.54
+      sorbitol_g: 0.784
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -186,7 +186,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

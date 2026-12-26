@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -116,18 +116,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1605
-    protein_g: 36.6
+    energyKcal: 375
+    energyKj: 1570
+    protein_g: 35.1
     fat_g: 14.9
-    satFat_g: 2.2
-    carbs_g: 29.8
+    satFat_g: 2.4
+    carbs_g: 28.9
     fiber_g: 7.4
-    sugar_g: 1.7
+    sugar_g: 1.2
     sodium_mg: 172
-    availableCarb_g: 22.5
+    availableCarb_g: 21.5
   glycemic:
-    gi: 26
+    gi: 27
     gl: 6
     giBand: low
     glBand: low
@@ -141,18 +141,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 7
     band: high
-    nrf: 50.5
-    nr: 55.3
-    lim: 4.8
+    nrf: 49.9
+    nr: 55.2
+    lim: 5.2
     penalties:
-      satFat: 2.8
+      satFat: 3.2
       freeSugar: 0.1
       sodium: 2
     coverage: 1
@@ -160,9 +160,9 @@ nutrition:
       - name: "white beans"
         pct: 32
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "cod fillet"
-        pct: 30
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,8 +171,8 @@ nutrition:
     copper: 35
     magnesium: 24
     potassium: 23
-    vitE: 21
     folate: 21
+    vitE: 19
     iron: 18
     zinc: 14
     vitC: 13
@@ -189,7 +189,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.007
+    load: 7.008
     ratios:
       oligos: 6.879
       fructose: 0.245
@@ -197,7 +197,7 @@ nutrition:
       lactose: 0
     perServing:
       fructan_g: 1.232
-      gos_g: 0.476
+      gos_g: 0.477
       excessFructose_g: 0.037
       lactose_g: 0
       sorbitol_g: 0.002
@@ -206,7 +206,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

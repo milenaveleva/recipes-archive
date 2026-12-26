@@ -83,7 +83,7 @@ ingredients:
     milliliters: 300
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.08
+    eatenFraction: 0.075
     cooking: fried
   - raw: 1 tsp sweet paprika
     group: Pantry and spices
@@ -111,30 +111,30 @@ ingredients:
     item: slices whole-wheat sourdough bread
     note: 160 g
     grams: 160
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: baked
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 654
-    energyKj: 2737
-    protein_g: 34.3
-    fat_g: 27.8
-    satFat_g: 5.9
-    carbs_g: 69.4
-    fiber_g: 9.3
-    sugar_g: 6.1
-    sodium_mg: 636
-    availableCarb_g: 60
+    energyKcal: 617
+    energyKj: 2580
+    protein_g: 35.2
+    fat_g: 28.5
+    satFat_g: 6
+    carbs_g: 59.4
+    fiber_g: 9.1
+    sugar_g: 6.2
+    sodium_mg: 721
+    availableCarb_g: 50.3
   glycemic:
-    gi: 57
-    gl: 34
+    gi: 64
+    gl: 32
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 1
@@ -142,72 +142,73 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
-    nr: 45.6
-    lim: 9.8
+    nrf: 38.2
+    nr: 49.6
+    lim: 11.3
     penalties:
-      satFat: 4.5
-      freeSugar: 1.1
-      sodium: 4.2
+      satFat: 4.9
+      freeSugar: 1.3
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
-        pct: 32
+        pct: 31
       - name: "eggs"
-        pct: 27
+        pct: 28
       - name: "sunflower oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 155
-    manganese: 122
+    manganese: 137
+    selenium: 128
     choline: 63
-    copper: 61
-    riboflavin: 55
-    vitE: 52
-    pantothenicAcid: 51
-    phosphorus: 44
-    thiamin: 40
+    riboflavin: 60
+    copper: 56
+    vitE: 54
+    pantothenicAcid: 48
+    phosphorus: 46
+    thiamin: 44
     vitB12: 39
-    iron: 39
-    zinc: 37
-    vitB6: 34
-    folate: 30
-    magnesium: 30
+    zinc: 39
+    niacin: 36
+    iron: 36
+    vitB6: 32
+    magnesium: 32
+    folate: 31
     vitA: 29
-    niacin: 28
-    calcium: 17
+    calcium: 22
     vitC: 16
     vitD: 15
-    potassium: 14
+    potassium: 15
+    vitK: 13
   processing:
-    minimallyProcessedPct: 48.9
-    ultraProcessedPct: 18.6
-    band: moderately-processed
+    minimallyProcessedPct: 50.1
+    ultraProcessedPct: 49.9
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.309
+    load: 9.401
     ratios:
-      oligos: 5.862
-      fructose: 2.681
+      oligos: 5.684
+      fructose: 6.441
       polyols: 0.023
-      lactose: 0.19
+      lactose: 0.188
     perServing:
-      fructan_g: 0.955
-      gos_g: 0.535
-      excessFructose_g: 0.402
-      lactose_g: 0.19
+      fructan_g: 0.924
+      gos_g: 0.513
+      excessFructose_g: 0.966
+      lactose_g: 0.188
       sorbitol_g: 0.005
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -216,7 +217,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

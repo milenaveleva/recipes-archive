@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 15 g parsley, fresh
@@ -140,15 +140,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1555
-    protein_g: 6.8
+    energyKcal: 371
+    energyKj: 1553
+    protein_g: 6.7
     fat_g: 24.8
-    satFat_g: 3.1
+    satFat_g: 3.5
     carbs_g: 37.1
     fiber_g: 13.1
     sugar_g: 20.4
-    sodium_mg: 593
+    sodium_mg: 592
     availableCarb_g: 23.6
   glycemic:
     gi: 21
@@ -165,26 +165,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 55.4
-    lim: 11.9
+    nrf: 43.6
+    nr: 56
+    lim: 12.4
     penalties:
-      satFat: 4.2
+      satFat: 4.7
       freeSugar: 0.8
       sodium: 6.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "aubergines"
-        pct: 20
+        pct: 19
       - name: "pine nuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,7 +194,7 @@ nutrition:
     manganese: 76
     copper: 54
     vitC: 37
-    vitE: 34
+    vitE: 36
     vitB6: 30
     potassium: 26
     folate: 23
@@ -203,9 +203,9 @@ nutrition:
     thiamin: 20
     niacin: 19
     riboflavin: 15
-    iron: 14
     phosphorus: 14
     zinc: 14
+    iron: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -215,18 +215,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.175
+    load: 24.35
     ratios:
       oligos: 23.526
       fructose: 1.647
-      polyols: 1.65
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 4.474
       gos_g: 0.249
       excessFructose_g: 0.247
       lactose_g: 0
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

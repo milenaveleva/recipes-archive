@@ -136,19 +136,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 799
-    energyKj: 3341
-    protein_g: 31.7
-    fat_g: 36.7
+    energyKcal: 789
+    energyKj: 3301
+    protein_g: 31.3
+    fat_g: 36.5
     satFat_g: 5.1
-    carbs_g: 92.9
-    fiber_g: 11.3
-    sugar_g: 14.4
+    carbs_g: 89.5
+    fiber_g: 11.1
+    sugar_g: 14.3
     sodium_mg: 888
-    availableCarb_g: 81.5
+    availableCarb_g: 78.2
   glycemic:
-    gi: 63
-    gl: 51
+    gi: 62
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
@@ -168,21 +168,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.8
-    nr: 41.3
-    lim: 9.5
+    nrf: 30.8
+    nr: 40.4
+    lim: 9.6
     penalties:
       satFat: 3.2
-      freeSugar: 1.4
-      sodium: 4.8
+      freeSugar: 1.5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 37
+        pct: 34
       - name: "tofu"
-        pct: 21
+        pct: 23
       - name: "sunflower oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,12 +193,12 @@ nutrition:
     magnesium: 54
     vitK: 51
     vitB6: 48
-    vitE: 47
     thiamin: 47
     calcium: 47
     phosphorus: 47
     niacin: 46
     zinc: 44
+    vitE: 37
     iron: 37
     riboflavin: 25
     potassium: 22
@@ -206,7 +206,7 @@ nutrition:
     choline: 19
     vitC: 18
   processing:
-    minimallyProcessedPct: 77.5
+    minimallyProcessedPct: 75.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,18 +214,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.446
+    load: 14.009
     ratios:
       oligos: 12.626
-      fructose: 2.795
-      polyols: 0.845
+      fructose: 2.745
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 2.326
       gos_g: 0.369
-      excessFructose_g: 0.419
+      excessFructose_g: 0.412
       lactose_g: 0
-      sorbitol_g: 0.169
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"

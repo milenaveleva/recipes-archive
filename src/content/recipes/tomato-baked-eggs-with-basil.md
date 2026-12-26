@@ -20,7 +20,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ¾ tsp extra virgin olive oil
@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 3.4
     milliliters: 3.69669
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -86,73 +86,73 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1404
-    protein_g: 14.4
-    fat_g: 26.5
-    satFat_g: 5.5
-    carbs_g: 10.5
-    fiber_g: 3.1
-    sugar_g: 6.4
-    sodium_mg: 153
-    availableCarb_g: 7.4
+    energyKcal: 349
+    energyKj: 1458
+    protein_g: 14.7
+    fat_g: 26.6
+    satFat_g: 5.8
+    carbs_g: 13.9
+    fiber_g: 2.6
+    sugar_g: 8.2
+    sodium_mg: 149
+    availableCarb_g: 11.3
   glycemic:
     gi: 14
-    gl: 1
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.9
-    nr: 54
-    lim: 10.1
+    score: 7
+    band: high
+    nrf: 48.4
+    nr: 58.6
+    lim: 10.2
     penalties:
-      satFat: 8.1
+      satFat: 8.3
       freeSugar: 0
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 44
       - name: "eggs"
-        pct: 43
+        pct: 40
       - name: "cherry tomatoes"
-        pct: 11
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 58
     selenium: 57
-    vitC: 48
     choline: 46
     riboflavin: 37
+    vitA: 33
     vitB12: 32
+    vitE: 31
     pantothenicAcid: 31
-    vitE: 25
-    vitK: 23
-    vitA: 22
+    vitK: 22
     phosphorus: 21
     copper: 20
     vitB6: 18
     folate: 17
-    iron: 17
     zinc: 15
     manganese: 15
-    potassium: 13
+    iron: 14
+    potassium: 14
     thiamin: 10
   processing:
     minimallyProcessedPct: 100
@@ -163,14 +163,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.826
+    load: 4.831
     ratios:
-      oligos: 2.754
+      oligos: 2.764
       fructose: 3.449
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.54
+      fructan_g: 0.542
       gos_g: 0.01
       excessFructose_g: 0.517
       lactose_g: 0
@@ -180,7 +180,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

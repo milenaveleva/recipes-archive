@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g quark
@@ -61,9 +61,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: grated lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 50 g blueberries or strawberries
@@ -104,8 +104,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 515
-    energyKj: 2153
-    protein_g: 9.1
+    energyKj: 2155
+    protein_g: 9
     fat_g: 36
     satFat_g: 9.2
     carbs_g: 39.4
@@ -134,11 +134,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.9
-    nr: 11.1
+    nrf: -0.8
+    nr: 11.2
     lim: 12
     penalties:
-      satFat: 8.9
+      satFat: 9
       freeSugar: 1.3
       sodium: 1.8
     coverage: 1
@@ -160,8 +160,8 @@ nutrition:
     iron: 13
     copper: 11
   processing:
-    minimallyProcessedPct: 19.7
-    ultraProcessedPct: 80.3
+    minimallyProcessedPct: 20
+    ultraProcessedPct: 80
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -171,7 +171,7 @@ nutrition:
     load: 2.651
     ratios:
       oligos: 1.686
-      fructose: 1.447
+      fructose: 1.448
       polyols: 0.123
       lactose: 0.36
     perServing:
@@ -186,8 +186,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

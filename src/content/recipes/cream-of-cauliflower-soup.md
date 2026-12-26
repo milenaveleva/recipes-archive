@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g whole-wheat flour
@@ -85,16 +85,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1210
-    protein_g: 6.2
+    energyKcal: 285
+    energyKj: 1193
+    protein_g: 5.8
     fat_g: 23
-    satFat_g: 3.1
-    carbs_g: 17.7
-    fiber_g: 4.7
-    sugar_g: 4.8
-    sodium_mg: 21
-    availableCarb_g: 10.9
+    satFat_g: 3.4
+    carbs_g: 16.8
+    fiber_g: 4.5
+    sugar_g: 4.5
+    sodium_mg: 20
+    availableCarb_g: 10.4
   glycemic:
     gi: 44
     gl: 5
@@ -110,34 +110,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 50.6
-    nr: 56.3
-    lim: 5.7
+    nrf: 49.4
+    nr: 55.7
+    lim: 6.2
     penalties:
-      satFat: 5.3
+      satFat: 5.9
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 52
+        pct: 53
       - name: "plant-based cooking cream"
         pct: 20
       - name: "whole-wheat flour"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 67
-    vitE: 31
     vitK: 30
+    vitE: 29
     manganese: 29
     vitB6: 19
     folate: 18
@@ -149,22 +149,22 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 80.3
-    ultraProcessedPct: 19.7
+    minimallyProcessedPct: 79.8
+    ultraProcessedPct: 20.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.355
+    load: 25.361
     ratios:
-      oligos: 6.616
+      oligos: 6.626
       fructose: 0.92
       polyols: 21.128
       lactose: 0
     perServing:
-      fructan_g: 1.139
+      fructan_g: 1.142
       gos_g: 0.231
       excessFructose_g: 0.138
       lactose_g: 0
@@ -177,6 +177,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

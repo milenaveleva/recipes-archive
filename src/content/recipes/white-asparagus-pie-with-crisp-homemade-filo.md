@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 6½ tbsp extra virgin olive oil, for brushing
@@ -43,7 +43,7 @@ ingredients:
     note: for brushing
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 250 ml water
@@ -111,7 +111,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -125,24 +125,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1111
-    energyKj: 4647
-    protein_g: 39.5
+    energyKcal: 1090
+    energyKj: 4562
+    protein_g: 39.2
     fat_g: 62.6
-    satFat_g: 13.2
-    carbs_g: 100
-    fiber_g: 16.5
-    sugar_g: 6.6
-    sodium_mg: 303
-    availableCarb_g: 83.4
+    satFat_g: 13.9
+    carbs_g: 100.8
+    fiber_g: 16.4
+    sugar_g: 7
+    sodium_mg: 301
+    availableCarb_g: 84.3
   glycemic:
-    gi: 67
-    gl: 55
+    gi: 66
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: 0
@@ -150,73 +150,73 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30.4
-    nr: 37.5
-    lim: 7.1
+    nrf: 31.5
+    nr: 39.1
+    lim: 7.6
     penalties:
-      satFat: 6
+      satFat: 6.4
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "Gruyère cheese"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 212
-    copper: 105
+    copper: 106
     selenium: 100
-    vitE: 77
-    vitK: 67
+    vitE: 84
     phosphorus: 67
+    vitK: 66
     zinc: 62
     thiamin: 61
     magnesium: 53
-    iron: 52
     riboflavin: 51
+    iron: 51
     niacin: 48
     pantothenicAcid: 38
     choline: 38
     vitB6: 34
     folate: 34
-    vitA: 29
+    vitA: 31
     calcium: 29
     vitB12: 28
     potassium: 22
-    vitC: 17
+    vitC: 19
   processing:
-    minimallyProcessedPct: 80.9
-    ultraProcessedPct: 9.8
+    minimallyProcessedPct: 80.7
+    ultraProcessedPct: 10
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.124
+    load: 21.056
     ratios:
-      oligos: 19.01
+      oligos: 18.932
       fructose: 3.667
-      polyols: 0.562
+      polyols: 0.581
       lactose: 0
     perServing:
-      fructan_g: 3.738
+      fructan_g: 3.723
       gos_g: 0.663
       excessFructose_g: 0.55
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.112
+      mannitol_g: 0.116
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -224,12 +224,13 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil, for the tin
@@ -90,7 +90,7 @@ ingredients:
     note: for the tin
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -105,15 +105,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 806
-    energyKj: 3374
-    protein_g: 32.3
+    energyKcal: 777
+    energyKj: 3249
+    protein_g: 31.7
     fat_g: 34.7
-    satFat_g: 12.6
+    satFat_g: 12.9
     carbs_g: 91.3
     fiber_g: 13.9
     sugar_g: 2
-    sodium_mg: 790
+    sodium_mg: 789
     availableCarb_g: 77.4
   glycemic:
     gi: 70
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.8
-    nr: 33.3
-    lim: 12.5
+    nrf: 21.5
+    nr: 34.6
+    lim: 13.1
     penalties:
-      satFat: 7.8
+      satFat: 8.3
       freeSugar: 0.4
-      sodium: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "aged pecorino"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,18 +163,17 @@ nutrition:
     phosphorus: 43
     niacin: 42
     calcium: 34
-    iron: 29
     folate: 28
+    iron: 28
     riboflavin: 26
-    vitE: 22
+    vitE: 24
     vitB6: 21
     pantothenicAcid: 15
     vitA: 13
     vitB12: 12
     potassium: 12
-    vitK: 10
   processing:
-    minimallyProcessedPct: 75.4
+    minimallyProcessedPct: 75.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,9 +181,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.238
+    load: 6.241
     ratios:
-      oligos: 5.931
+      oligos: 5.934
       fructose: 0.614
       polyols: 0
       lactose: 0
@@ -203,6 +202,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

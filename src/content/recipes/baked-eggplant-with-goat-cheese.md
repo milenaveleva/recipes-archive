@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -101,18 +101,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 689
-    energyKj: 2881
-    protein_g: 22.5
+    energyKcal: 699
+    energyKj: 2926
+    protein_g: 21.8
     fat_g: 49.8
-    satFat_g: 15.5
-    carbs_g: 48
+    satFat_g: 15.9
+    carbs_g: 47.9
     fiber_g: 13.8
     sugar_g: 32.5
-    sodium_mg: 361
+    sodium_mg: 360
     availableCarb_g: 33.8
   glycemic:
-    gi: 46
+    gi: 47
     gl: 16
     giBand: low
     glBand: low
@@ -126,20 +126,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 41.8
+    nrf: 25.1
+    nr: 41.2
     lim: 16.1
     penalties:
-      satFat: 11.3
+      satFat: 11.4
       freeSugar: 2.5
-      sodium: 2.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "goat cheese"
@@ -154,24 +154,24 @@ nutrition:
     manganese: 122
     copper: 102
     potassium: 41
+    vitE: 39
     vitK: 39
-    vitE: 36
     magnesium: 36
     riboflavin: 33
     niacin: 32
     phosphorus: 32
     pantothenicAcid: 29
-    thiamin: 27
     vitA: 26
-    iron: 26
+    thiamin: 26
+    iron: 25
     vitB6: 22
-    folate: 21
+    folate: 22
     zinc: 21
-    vitC: 19
     selenium: 19
-    choline: 12
+    vitC: 18
+    choline: 13
   processing:
-    minimallyProcessedPct: 68.6
+    minimallyProcessedPct: 69.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,18 +179,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.537
+    load: 20.887
     ratios:
       oligos: 3.187
       fructose: 18.716
-      polyols: 1.65
+      polyols: 0
       lactose: 1.155
     perServing:
       fructan_g: 0.645
       gos_g: 0.03
       excessFructose_g: 2.807
       lactose_g: 1.155
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

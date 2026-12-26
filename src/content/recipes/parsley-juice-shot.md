@@ -26,8 +26,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 48
-    energyKj: 200
+    energyKcal: 51
+    energyKj: 212
     protein_g: 4.7
     fat_g: 1.3
     satFat_g: 0.2
@@ -51,27 +51,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 438.7
-    nr: 454.6
-    lim: 15.9
+    nrf: 415.7
+    nr: 430.7
+    lim: 15
     penalties:
-      satFat: 2.2
-      freeSugar: 5.6
-      sodium: 8.1
-    coverage: 1
+      satFat: 2.1
+      freeSugar: 5.3
+      sodium: 7.6
+    coverage: 0
     energySources:
       - name: "parsley"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 2165
     vitC: 234
     vitA: 74
     folate: 60
@@ -112,8 +111,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

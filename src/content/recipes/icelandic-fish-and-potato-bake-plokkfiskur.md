@@ -58,9 +58,9 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 10.5
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 200 ml plant-based cooking cream
@@ -124,57 +124,57 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 728
-    energyKj: 3045
-    protein_g: 52
-    fat_g: 35.4
-    satFat_g: 7.5
-    carbs_g: 53
-    fiber_g: 7.5
-    sugar_g: 8.3
+    energyKcal: 668
+    energyKj: 2795
+    protein_g: 42.5
+    fat_g: 35
+    satFat_g: 7.6
+    carbs_g: 49.2
+    fiber_g: 7.2
+    sugar_g: 7.5
     sodium_mg: 388
-    availableCarb_g: 45.5
+    availableCarb_g: 42
   glycemic:
-    gi: 50
-    gl: 23
+    gi: 52
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 74
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 6
     band: moderate
-    nrf: 45
-    nr: 52.5
-    lim: 7.5
+    nrf: 45.5
+    nr: 53.7
+    lim: 8.2
     penalties:
-      satFat: 5.2
+      satFat: 5.7
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 24
-      - name: "cod fillet"
-        pct: 21
+        pct: 23
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 23
+      - name: "cod fillet"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 58
+    vitE: 56
     vitB6: 50
     copper: 47
     vitC: 45
@@ -184,7 +184,7 @@ nutrition:
     manganese: 35
     iron: 32
     phosphorus: 29
-    calcium: 28
+    calcium: 27
     zinc: 21
     thiamin: 19
     riboflavin: 16
@@ -193,19 +193,19 @@ nutrition:
     pantothenicAcid: 15
     vitA: 14
   processing:
-    minimallyProcessedPct: 66.8
-    ultraProcessedPct: 20.9
+    minimallyProcessedPct: 64
+    ultraProcessedPct: 23
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.251
+    load: 19.252
     ratios:
       oligos: 19.251
       fructose: 0
-      polyols: 0.001
+      polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 3.309
@@ -218,14 +218,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -119,7 +119,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: pinch of black pepper
@@ -133,24 +133,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1929
-    protein_g: 17.2
-    fat_g: 15.5
-    satFat_g: 2.2
-    carbs_g: 69.1
+    energyKcal: 452
+    energyKj: 1893
+    protein_g: 16.9
+    fat_g: 15.4
+    satFat_g: 2.5
+    carbs_g: 67.9
     fiber_g: 11.4
     sugar_g: 11.9
     sodium_mg: 752
-    availableCarb_g: 55.9
+    availableCarb_g: 54.7
   glycemic:
-    gi: 38
+    gi: 39
     gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -165,21 +165,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.5
-    nr: 66.2
-    lim: 9.7
+    nrf: 57.5
+    nr: 67.7
+    lim: 10.2
     penalties:
-      satFat: 2.4
+      satFat: 2.7
       freeSugar: 0.2
-      sodium: 7.1
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 37
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "sweet potato"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -189,20 +189,20 @@ nutrition:
     vitA: 50
     pantothenicAcid: 39
     vitB6: 38
-    vitK: 30
+    vitK: 29
     thiamin: 29
     folate: 29
     iron: 29
     potassium: 24
     zinc: 22
     phosphorus: 21
+    vitE: 19
     riboflavin: 18
     magnesium: 18
-    vitE: 17
     niacin: 13
     choline: 13
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,16 +210,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.336
+    load: 24.32
     ratios:
-      oligos: 11.366
-      fructose: 1.046
+      oligos: 11.383
+      fructose: 1.021
       polyols: 17.607
       lactose: 0
     perServing:
-      fructan_g: 1.975
-      gos_g: 0.515
-      excessFructose_g: 0.157
+      fructan_g: 1.977
+      gos_g: 0.517
+      excessFructose_g: 0.153
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.521

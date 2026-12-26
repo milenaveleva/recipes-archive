@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 500 g fat-free Greek yogurt
@@ -118,21 +118,21 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 250
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1136
+    energyKcal: 277
+    energyKj: 1158
     protein_g: 6.6
-    fat_g: 20.5
-    satFat_g: 4.4
+    fat_g: 20.4
+    satFat_g: 4.5
     carbs_g: 17.7
     fiber_g: 2.6
-    sugar_g: 14
+    sugar_g: 14.2
     sodium_mg: 24
-    availableCarb_g: 15.2
+    availableCarb_g: 15.1
   glycemic:
     gi: 47
     gl: 7
@@ -143,7 +143,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -154,49 +154,49 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.8
-    nr: 43.8
-    lim: 15.9
+    nrf: 28.9
+    nr: 44.6
+    lim: 15.8
     penalties:
       satFat: 8.1
-      freeSugar: 7.5
+      freeSugar: 7.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 47
+        pct: 46
       - name: "fat-free Greek yogurt"
-        pct: 19
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 41
+    vitE: 42
     copper: 25
     manganese: 21
+    vitC: 19
     magnesium: 16
-    vitC: 15
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 98.6
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 98.7
+    ultraProcessedPct: 1.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.2
+    load: 4.714
     ratios:
       oligos: 0.577
-      fructose: 4.904
+      fructose: 4.418
       polyols: 0
       lactose: 0.015
     perServing:
       fructan_g: 0.126
       gos_g: 0.047
-      excessFructose_g: 0.736
+      excessFructose_g: 0.663
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0

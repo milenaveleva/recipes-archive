@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 400 ml vegetable broth
@@ -116,19 +116,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 420
-    energyKj: 1758
+    energyKcal: 415
+    energyKj: 1738
     protein_g: 13.1
     fat_g: 12.8
-    satFat_g: 1.8
-    carbs_g: 69.9
+    satFat_g: 2
+    carbs_g: 67
     fiber_g: 9.6
-    sugar_g: 8.3
-    sodium_mg: 383
-    availableCarb_g: 59.8
+    sugar_g: 8
+    sodium_mg: 382
+    availableCarb_g: 57
   glycemic:
     gi: 45
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -148,19 +148,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47
-    nr: 53.3
-    lim: 6.2
+    nrf: 46.9
+    nr: 53.4
+    lim: 6.5
     penalties:
-      satFat: 2.2
+      satFat: 2.4
       freeSugar: 0.1
       sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 67
+        pct: 66
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
+      - name: "canned chopped tomatoes"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -173,8 +175,8 @@ nutrition:
     thiamin: 26
     magnesium: 26
     zinc: 25
-    vitE: 22
     phosphorus: 22
+    vitE: 21
     vitK: 21
     riboflavin: 20
     pantothenicAcid: 20
@@ -182,7 +184,7 @@ nutrition:
     folate: 17
     vitA: 11
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,9 +192,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.802
+    load: 7.805
     ratios:
-      oligos: 6.946
+      oligos: 6.949
       fructose: 1.623
       polyols: 0.089
       lactose: 0
@@ -213,6 +215,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

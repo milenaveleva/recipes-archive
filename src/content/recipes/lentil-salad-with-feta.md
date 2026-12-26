@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp basil, fresh, chopped
@@ -163,29 +163,29 @@ ingredients:
     quantity: 12
     item: cherry tomatoes
     grams: 180
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2494
-    protein_g: 22.9
+    energyKcal: 589
+    energyKj: 2465
+    protein_g: 22.6
     fat_g: 39
-    satFat_g: 11.1
-    carbs_g: 41.8
-    fiber_g: 8.5
-    sugar_g: 6.7
-    sodium_mg: 953
-    availableCarb_g: 33.2
+    satFat_g: 11.6
+    carbs_g: 41
+    fiber_g: 8.4
+    sugar_g: 7
+    sodium_mg: 951
+    availableCarb_g: 32.7
   glycemic:
-    gi: 32
-    gl: 11
+    gi: 31
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 1
@@ -200,39 +200,39 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21
-    nr: 37.3
-    lim: 16.3
+    nrf: 22.5
+    nr: 39.3
+    lim: 16.9
     penalties:
-      satFat: 9.3
+      satFat: 9.8
       freeSugar: 0
       sodium: 7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
       - name: "green lentils"
-        pct: 30
+        pct: 28
       - name: "feta cheese"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 60
+    vitK: 59
     folate: 45
     manganese: 44
     riboflavin: 43
-    copper: 38
+    copper: 39
+    vitE: 37
     thiamin: 36
     vitB12: 35
     vitB6: 32
-    vitE: 31
+    vitA: 29
     zinc: 29
     pantothenicAcid: 27
     phosphorus: 27
-    vitA: 26
-    iron: 23
-    vitC: 22
+    vitC: 25
+    iron: 22
     calcium: 20
     selenium: 15
     potassium: 14
@@ -240,7 +240,7 @@ nutrition:
     choline: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 77.3
+    minimallyProcessedPct: 77
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -248,19 +248,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.034
+    load: 11.422
     ratios:
-      oligos: 9.545
+      oligos: 9.549
       fructose: 2.8
-      polyols: 0.163
+      polyols: 0.93
       lactose: 0.015
     perServing:
-      fructan_g: 1.611
+      fructan_g: 1.612
       gos_g: 0.525
       excessFructose_g: 0.42
       lactose_g: 0.015
-      sorbitol_g: 0
-      mannitol_g: 0.033
+      sorbitol_g: 0.018
+      mannitol_g: 0.169
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

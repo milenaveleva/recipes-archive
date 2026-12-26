@@ -69,7 +69,7 @@ ingredients:
     item: strawberries
     note: chopped
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp raw honey
@@ -84,16 +84,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1473
-    protein_g: 6.1
-    fat_g: 4.7
+    energyKcal: 354
+    energyKj: 1483
+    protein_g: 6
+    fat_g: 4.6
     satFat_g: 0.7
     carbs_g: 74
     fiber_g: 3.6
-    sugar_g: 26.8
-    sodium_mg: 110
-    availableCarb_g: 70.4
+    sugar_g: 27.2
+    sodium_mg: 109
+    availableCarb_g: 70.3
   glycemic:
     gi: 58
     gl: 41
@@ -115,26 +115,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.3
-    nr: 28.7
-    lim: 15.4
+    nrf: 16
+    nr: 31.3
+    lim: 15.3
     penalties:
-      satFat: 1
-      freeSugar: 13.1
-      sodium: 1.4
+      satFat: 0.9
+      freeSugar: 13
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 40
-      - name: "potato starch"
-        pct: 26
+        pct: 38
       - name: "raw honey"
-        pct: 24
+        pct: 26
+      - name: "potato starch"
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 74
-    vitC: 33
+    vitC: 42
     copper: 27
     selenium: 23
     thiamin: 16
@@ -143,24 +143,24 @@ nutrition:
     iron: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 94
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.652
+    load: 10.485
     ratios:
       oligos: 0.927
-      fructose: 11.188
+      fructose: 10.021
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.151
       gos_g: 0.128
-      excessFructose_g: 1.678
+      excessFructose_g: 1.503
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -174,6 +174,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

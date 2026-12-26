@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice, plus the zest of 1 lemon
@@ -123,24 +123,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2606
+    energyKcal: 624
+    energyKj: 2609
     protein_g: 24.8
     fat_g: 27
-    satFat_g: 4.8
-    carbs_g: 80.4
+    satFat_g: 5
+    carbs_g: 77.8
     fiber_g: 13.4
-    sugar_g: 14
+    sugar_g: 13.9
     sodium_mg: 188
-    availableCarb_g: 64.9
+    availableCarb_g: 62.3
   glycemic:
     gi: 50
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -2
@@ -148,7 +148,7 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
@@ -156,16 +156,16 @@ nutrition:
     score: 7
     band: high
     nrf: 52.2
-    nr: 57.4
-    lim: 5.3
+    nr: 57.6
+    lim: 5.4
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 0.1
       sodium: 1.3
     coverage: 0.97
     energySources:
       - name: "whole-wheat orzo"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 19
       - name: "flaked almonds"
@@ -177,13 +177,13 @@ nutrition:
     selenium: 123
     copper: 95
     vitC: 87
-    vitK: 53
+    vitK: 52
     niacin: 47
     magnesium: 47
     pantothenicAcid: 43
     phosphorus: 42
+    vitE: 39
     folate: 38
-    vitE: 37
     zinc: 37
     thiamin: 36
     riboflavin: 36
@@ -193,7 +193,7 @@ nutrition:
     calcium: 22
     choline: 17
   processing:
-    minimallyProcessedPct: 92.1
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -201,14 +201,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.012
+    load: 34.017
     ratios:
-      oligos: 3.113
+      oligos: 3.124
       fructose: 11.32
       polyols: 21.128
       lactose: 0.014
     perServing:
-      fructan_g: 0.623
+      fructan_g: 0.625
       gos_g: 0.085
       excessFructose_g: 1.698
       lactose_g: 0.014
@@ -225,6 +225,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

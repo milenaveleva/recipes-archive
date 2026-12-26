@@ -29,7 +29,7 @@ ingredients:
     quantity: 1
     item: green (unripe) mango
     grams: 300
-    fdcId: 169910
+    fdcId: 83130273
     matchConfidence: high
     cooking: raw
   - raw: 1 carrot
@@ -110,7 +110,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp lime juice
@@ -160,93 +160,93 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1144
-    protein_g: 17.8
-    fat_g: 10.9
-    satFat_g: 1.8
-    carbs_g: 30.5
-    fiber_g: 3.6
-    sugar_g: 24.7
-    sodium_mg: 1034
-    availableCarb_g: 26.9
+    energyKcal: 237
+    energyKj: 992
+    protein_g: 17.1
+    fat_g: 7
+    satFat_g: 1.2
+    carbs_g: 27.6
+    fiber_g: 2.5
+    sugar_g: 18.9
+    sodium_mg: 1052
+    availableCarb_g: 25.1
   glycemic:
     gi: 41
-    gl: 11
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 72
   nutriScore:
     grade: C
     points: 4
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.72
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
-    nr: 74.6
-    lim: 28.1
+    score: 8
+    band: high
+    nrf: 72.2
+    nr: 103.7
+    lim: 31.5
     penalties:
-      satFat: 3.3
-      freeSugar: 8.4
-      sodium: 16.4
-    coverage: 1
+      satFat: 2.5
+      freeSugar: 9.7
+      sodium: 19.3
+    coverage: 0.72
     energySources:
       - name: "unsalted peanuts"
-        pct: 26
+        pct: 31
       - name: "raw prawns"
-        pct: 23
+        pct: 26
       - name: "green (unripe) mango"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 41
-    copper: 35
-    vitK: 28
-    vitA: 24
-    vitE: 24
-    magnesium: 23
-    manganese: 22
-    folate: 21
-    iron: 18
-    niacin: 16
-    vitB6: 16
+    vitC: 91
+    vitK: 26
+    magnesium: 26
+    copper: 26
+    vitE: 21
+    vitA: 20
+    iron: 20
+    manganese: 20
+    niacin: 14
     potassium: 14
-    pantothenicAcid: 13
+    folate: 13
     calcium: 12
-    thiamin: 11
+    vitB6: 11
+    thiamin: 10
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 18.946
+    load: 5.673
     ratios:
-      oligos: 1.876
-      fructose: 17.563
-      polyols: 0.445
+      oligos: 1.884
+      fructose: 4.219
+      polyols: 0.512
       lactose: 0
     perServing:
-      fructan_g: 0.384
-      gos_g: 0.019
-      excessFructose_g: 2.634
+      fructan_g: 0.385
+      gos_g: 0.021
+      excessFructose_g: 0.633
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.073
+      sorbitol_g: 0.021
+      mannitol_g: 0.184
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -254,11 +254,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

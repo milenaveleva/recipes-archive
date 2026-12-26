@@ -74,7 +74,7 @@ ingredients:
     group: Sponge
     item: grated zest of 1 organic lemon
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp lemon juice, for the sponge
@@ -149,13 +149,13 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2240
+    energyKcal: 537
+    energyKj: 2248
     protein_g: 9.7
     fat_g: 34.2
     satFat_g: 10
-    carbs_g: 49.8
-    fiber_g: 4.4
+    carbs_g: 49.9
+    fiber_g: 4.5
     sugar_g: 26.1
     sodium_mg: 144
     availableCarb_g: 45.4
@@ -180,21 +180,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.9
+    nrf: 9.1
     nr: 28.3
     lim: 19.3
     penalties:
-      satFat: 9.4
-      freeSugar: 8.8
+      satFat: 9.3
+      freeSugar: 8.7
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "rapeseed oil"
         pct: 29
-      - name: "whole-wheat flour"
-        pct: 21
       - name: "mascarpone"
         pct: 21
+      - name: "whole-wheat flour"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -214,6 +214,7 @@ nutrition:
     niacin: 11
     pantothenicAcid: 11
     vitC: 10
+    vitB6: 10
     folate: 10
     vitB12: 10
   processing:
@@ -225,16 +226,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.671
+    load: 11.675
     ratios:
-      oligos: 2.04
-      fructose: 10.153
+      oligos: 2.037
+      fructose: 10.158
       polyols: 0.05
       lactose: 0.897
     perServing:
-      fructan_g: 0.359
+      fructan_g: 0.358
       gos_g: 0.194
-      excessFructose_g: 1.523
+      excessFructose_g: 1.524
       lactose_g: 0.897
       sorbitol_g: 0
       mannitol_g: 0.01

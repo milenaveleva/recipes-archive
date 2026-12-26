@@ -137,8 +137,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 830
+    energyKcal: 209
+    energyKj: 876
     protein_g: 6.9
     fat_g: 10.2
     satFat_g: 1.9
@@ -162,28 +162,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
     score: 7
     band: high
-    nrf: 51.4
-    nr: 66.7
-    lim: 15.4
+    nrf: 48.6
+    nr: 63.2
+    lim: 14.5
     penalties:
-      satFat: 4.8
+      satFat: 4.6
       freeSugar: 0.7
-      sodium: 9.8
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "peanut butter"
         pct: 48
       - name: "onion"
-        pct: 16
-      - name: "almond milk"
-        pct: 10
+        pct: 15
+      - name: "carob powder"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -199,26 +199,26 @@ nutrition:
     potassium: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 80.6
-    ultraProcessedPct: 9.9
+    minimallyProcessedPct: 80.9
+    ultraProcessedPct: 9.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.587
+    load: 18.591
     ratios:
-      oligos: 18.26
+      oligos: 18.263
       fructose: 0.627
-      polyols: 0.027
+      polyols: 0.028
       lactose: 0
     perServing:
       fructan_g: 3.464
-      gos_g: 0.282
+      gos_g: 0.283
       excessFructose_g: 0.094
       lactose_g: 0
-      sorbitol_g: 0.005
+      sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

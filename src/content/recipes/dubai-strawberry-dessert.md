@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g shelled unsalted pistachios
@@ -69,7 +69,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 200
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 20 g honey
@@ -112,24 +112,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1096
-    energyKj: 4584
+    energyKcal: 1064
+    energyKj: 4453
     protein_g: 23.5
-    fat_g: 60
+    fat_g: 59.9
     satFat_g: 16.7
-    carbs_g: 118.4
-    fiber_g: 17.5
-    sugar_g: 29.3
-    sodium_mg: 23
-    availableCarb_g: 100.9
+    carbs_g: 116.7
+    fiber_g: 17.6
+    sugar_g: 29.9
+    sodium_mg: 22
+    availableCarb_g: 99.1
   glycemic:
     gi: 58
-    gl: 58
+    gl: 57
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 62
   nutriScore:
     grade: C
     points: 5
@@ -137,33 +137,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 33.4
-    lim: 11.4
+    nrf: 24.3
+    nr: 36
+    lim: 11.7
     penalties:
-      satFat: 7.6
-      freeSugar: 3.7
+      satFat: 7.9
+      freeSugar: 3.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "shelled unsalted pistachios"
-        pct: 27
+        pct: 28
       - name: "dark chocolate"
         pct: 27
       - name: "whole-wheat flour"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 207
     manganese: 166
-    vitC: 66
+    vitC: 86
     vitB6: 62
     magnesium: 61
     iron: 57
@@ -171,8 +171,8 @@ nutrition:
     phosphorus: 50
     zinc: 42
     selenium: 37
-    vitE: 33
-    potassium: 26
+    vitE: 30
+    potassium: 27
     niacin: 25
     vitK: 21
     pantothenicAcid: 18
@@ -180,24 +180,24 @@ nutrition:
     riboflavin: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 69.2
-    ultraProcessedPct: 30.8
+    minimallyProcessedPct: 69.3
+    ultraProcessedPct: 30.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.085
+    load: 13.918
     ratios:
       oligos: 11.694
-      fructose: 6.727
+      fructose: 4.393
       polyols: 0.055
       lactose: 0
     perServing:
       fructan_g: 0.986
       gos_g: 2.469
-      excessFructose_g: 1.009
+      excessFructose_g: 0.659
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0

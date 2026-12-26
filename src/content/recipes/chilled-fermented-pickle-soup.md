@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -97,19 +97,19 @@ ingredients:
     note: for the croutons
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1114
+    energyKcal: 262
+    energyKj: 1096
     protein_g: 14.2
     fat_g: 15.5
-    satFat_g: 3.9
+    satFat_g: 4
     carbs_g: 18.4
     fiber_g: 3.7
-    sugar_g: 7.2
+    sugar_g: 7
     sodium_mg: 2109
     availableCarb_g: 14.6
   glycemic:
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.2
-    nr: 41.1
-    lim: 42.3
+    nrf: -1.3
+    nr: 42
+    lim: 43.3
     penalties:
-      satFat: 7.3
+      satFat: 7.7
       freeSugar: 0.6
-      sodium: 34.5
+      sodium: 35
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 36
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "slices whole-grain sourdough bread"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -159,33 +159,32 @@ nutrition:
     manganese: 29
     riboflavin: 27
     phosphorus: 18
-    vitE: 14
+    vitE: 15
     pantothenicAcid: 12
     vitC: 11
     calcium: 11
-    iron: 10
     magnesium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 66
-    ultraProcessedPct: 27.3
+    minimallyProcessedPct: 67.6
+    ultraProcessedPct: 26.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.257
+    load: 6.571
     ratios:
       oligos: 2.102
       fructose: 2.785
       polyols: 0.072
-      lactose: 2.7
+      lactose: 4.092
     perServing:
       fructan_g: 0.322
       gos_g: 0.174
       excessFructose_g: 0.418
-      lactose_g: 2.7
+      lactose_g: 4.092
       sorbitol_g: 0
       mannitol_g: 0.014
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -194,7 +193,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
@@ -203,6 +201,7 @@ nutrition:
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

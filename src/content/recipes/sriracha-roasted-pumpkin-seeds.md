@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sriracha
@@ -44,11 +44,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 802
+    energyKcal: 203
+    energyKj: 849
     protein_g: 9.8
     fat_g: 17
-    satFat_g: 2.9
+    satFat_g: 3
     carbs_g: 3.8
     fiber_g: 2
     sugar_g: 0.7
@@ -64,7 +64,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -75,11 +75,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 53.5
-    lim: 8.7
+    nrf: 42.3
+    nr: 50.6
+    lim: 8.3
     penalties:
-      satFat: 7.7
+      satFat: 7.3
       freeSugar: 0.2
       sodium: 0.8
     coverage: 1
@@ -99,17 +99,17 @@ nutrition:
     iron: 16
     niacin: 10
   processing:
-    minimallyProcessedPct: 99.2
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 99.3
+    ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.94
+    load: 1.941
     ratios:
-      oligos: 1.838
+      oligos: 1.839
       fructose: 0.204
       polyols: 0
       lactose: 0
@@ -124,6 +124,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

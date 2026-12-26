@@ -142,24 +142,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 805
-    energyKj: 3369
-    protein_g: 30.5
-    fat_g: 37.3
+    energyKcal: 798
+    energyKj: 3341
+    protein_g: 30.1
+    fat_g: 37.1
     satFat_g: 5.2
-    carbs_g: 93.3
-    fiber_g: 7.5
+    carbs_g: 89.8
+    fiber_g: 7.4
     sugar_g: 13.3
     sodium_mg: 1116
-    availableCarb_g: 85.8
+    availableCarb_g: 82.4
   glycemic:
     gi: 65
-    gl: 56
+    gl: 54
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: 0
@@ -167,28 +167,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 3
     band: low
-    nrf: 24.4
-    nr: 35.8
+    nrf: 23.3
+    nr: 34.7
     lim: 11.4
     penalties:
       satFat: 3.2
       freeSugar: 2.1
-      sodium: 6
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 36
+        pct: 34
       - name: "tofu"
-        pct: 21
+        pct: 23
       - name: "sunflower oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -198,7 +198,6 @@ nutrition:
     magnesium: 50
     pantothenicAcid: 49
     calcium: 46
-    vitE: 45
     vitK: 45
     phosphorus: 43
     thiamin: 42
@@ -206,12 +205,13 @@ nutrition:
     niacin: 40
     vitB6: 38
     iron: 37
+    vitE: 35
     riboflavin: 19
     choline: 17
     potassium: 15
     folate: 14
   processing:
-    minimallyProcessedPct: 73
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -219,16 +219,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.969
+    load: 12.962
     ratios:
-      oligos: 11.521
-      fructose: 2.895
+      oligos: 11.539
+      fructose: 2.845
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.102
-      gos_g: 0.366
-      excessFructose_g: 0.434
+      gos_g: 0.37
+      excessFructose_g: 0.427
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

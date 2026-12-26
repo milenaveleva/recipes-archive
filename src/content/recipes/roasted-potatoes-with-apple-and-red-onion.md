@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp ground black pepper
@@ -83,11 +83,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1525
+    energyKcal: 360
+    energyKj: 1505
     protein_g: 6.3
     fat_g: 10.6
-    satFat_g: 1.5
+    satFat_g: 1.7
     carbs_g: 64.5
     fiber_g: 9
     sugar_g: 15.2
@@ -115,17 +115,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 46.7
-    lim: 2.3
+    nrf: 45
+    nr: 47.6
+    lim: 2.6
     penalties:
-      satFat: 2.1
+      satFat: 2.4
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 53
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 25
       - name: "apples"
@@ -142,10 +142,10 @@ nutrition:
     niacin: 17
     pantothenicAcid: 17
     magnesium: 17
-    iron: 14
     phosphorus: 14
-    vitK: 12
-    vitE: 11
+    vitE: 13
+    iron: 13
+    vitK: 11
     folate: 11
   processing:
     minimallyProcessedPct: 100
@@ -156,18 +156,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.377
+    load: 32.055
     ratios:
       oligos: 13.389
       fructose: 23.182
-      polyols: 1.5
+      polyols: 2.179
       lactose: 0
     perServing:
       fructan_g: 2.544
       gos_g: 0.134
       excessFructose_g: 3.477
       lactose_g: 0
-      sorbitol_g: 0.3
+      sorbitol_g: 0.436
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -181,6 +181,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

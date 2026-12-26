@@ -238,27 +238,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 746
-    energyKj: 3121
-    protein_g: 19.5
-    fat_g: 4.2
-    satFat_g: 0.8
-    carbs_g: 163.1
-    fiber_g: 16.8
-    sugar_g: 14.2
+    energyKcal: 716
+    energyKj: 2996
+    protein_g: 19.1
+    fat_g: 3.9
+    satFat_g: 0.7
+    carbs_g: 159.3
+    fiber_g: 16.5
+    sugar_g: 14.1
     sodium_mg: 120
-    availableCarb_g: 146.3
+    availableCarb_g: 142.8
   glycemic:
     gi: 69
-    gl: 100
+    gl: 97
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -270,8 +270,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.2
-    nr: 54.5
+    nrf: 55.2
+    nr: 56.5
     lim: 1.3
     penalties:
       satFat: 0.5
@@ -280,11 +280,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red potatoes"
-        pct: 42
+        pct: 43
       - name: "brown rice"
-        pct: 39
+        pct: 38
       - name: "potato"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -317,19 +317,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.657
+    load: 15.8
     ratios:
-      oligos: 14.581
+      oligos: 14.583
       fructose: 1.962
-      polyols: 0.189
+      polyols: 0.472
       lactose: 0
     perServing:
-      fructan_g: 2.763
+      fructan_g: 2.764
       gos_g: 0.17
       excessFructose_g: 0.294
       lactose_g: 0
-      sorbitol_g: 0.006
-      mannitol_g: 0.032
+      sorbitol_g: 0.023
+      mannitol_g: 0.166
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

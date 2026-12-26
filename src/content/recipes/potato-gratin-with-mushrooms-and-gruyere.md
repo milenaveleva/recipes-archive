@@ -23,7 +23,7 @@ ingredients:
     note: divided
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 170 g oyster mushrooms, cleaned and chopped
@@ -82,50 +82,50 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 673
-    protein_g: 5.1
+    energyKcal: 160
+    energyKj: 671
+    protein_g: 4.9
     fat_g: 9.8
-    satFat_g: 2.4
+    satFat_g: 2.5
     carbs_g: 13.7
-    fiber_g: 9.3
+    fiber_g: 1.4
     sugar_g: 1.9
     sodium_mg: 78
-    availableCarb_g: 4.4
+    availableCarb_g: 12.3
   glycemic:
-    gi: 35
-    gl: 2
+    gi: 24
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 17
   nutriScore:
-    grade: A
-    points: -3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.58
   inflammation:
-    score: -0.6
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 46
-    nr: 61.1
-    lim: 15.1
+    score: 4
+    band: low
+    nrf: 27.9
+    nr: 43.3
+    lim: 15.4
     penalties:
-      satFat: 13
+      satFat: 13.3
       freeSugar: 0
       sodium: 2.1
     coverage: 0.58
     energySources:
       - name: "Yukon Gold potatoes"
-        pct: 29
+        pct: 28
       - name: "plant-based cream"
-        pct: 24
+        pct: 25
       - name: "Gruyère"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,23 +133,23 @@ nutrition:
   micronutrients:
     copper: 17
     vitC: 13
-    vitE: 13
+    vitE: 12
     niacin: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 47.4
-    ultraProcessedPct: 31.6
+    ultraProcessedPct: 31.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.873
+    load: 0.885
     ratios:
       oligos: 0.601
       fructose: 0.42
-      polyols: 0.122
+      polyols: 0.146
       lactose: 0
     perServing:
       fructan_g: 0.03
@@ -157,19 +157,20 @@ nutrition:
       excessFructose_g: 0.063
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 0.019
+      mannitol_g: 0.024
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

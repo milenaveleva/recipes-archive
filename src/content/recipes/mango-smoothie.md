@@ -46,8 +46,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1031
+    energyKcal: 251
+    energyKj: 1050
     protein_g: 4.4
     fat_g: 1.7
     satFat_g: 0.7
@@ -71,25 +71,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 92.3
-    nr: 112.6
-    lim: 20.2
+    nrf: 90.7
+    nr: 110.5
+    lim: 19.8
     penalties:
-      satFat: 1.5
-      freeSugar: 14.2
-      sodium: 4.5
+      satFat: 1.4
+      freeSugar: 14
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "mango"
-        pct: 80
+        pct: 83
       - name: "coconut water"
-        pct: 19
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,6 +135,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -86,21 +86,21 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 4
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 966
-    protein_g: 5.6
-    fat_g: 4.1
+    energyKcal: 229
+    energyKj: 960
+    protein_g: 5.5
+    fat_g: 4
     satFat_g: 1
-    carbs_g: 43.9
+    carbs_g: 43
     fiber_g: 0.9
     sugar_g: 18.1
     sodium_mg: 76
-    availableCarb_g: 43
+    availableCarb_g: 42.1
   glycemic:
     gi: 66
     gl: 28
@@ -122,21 +122,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.1
-    nr: 22.2
-    lim: 13.1
+    nrf: 9.3
+    nr: 22.4
+    lim: 13.2
     penalties:
-      satFat: 2.2
-      freeSugar: 9.5
+      satFat: 2.1
+      freeSugar: 9.6
       sodium: 1.4
     coverage: 0.73
     energySources:
       - name: "brown short-grain rice"
-        pct: 39
+        pct: 37
       - name: "oat milk"
         pct: 25
       - name: "honey"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -144,24 +144,24 @@ nutrition:
     selenium: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 75.4
-    ultraProcessedPct: 24.6
+    minimallyProcessedPct: 75.2
+    ultraProcessedPct: 24.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.697
+    load: 5.7
     ratios:
       oligos: 0.406
-      fructose: 5.494
+      fructose: 5.497
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.057
       gos_g: 0.059
-      excessFructose_g: 0.824
+      excessFructose_g: 0.825
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -171,7 +171,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

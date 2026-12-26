@@ -75,7 +75,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp balsamic vinegar
@@ -90,18 +90,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 468
+    energyKcal: 111
+    energyKj: 465
     protein_g: 3
     fat_g: 7.1
     satFat_g: 1.1
-    carbs_g: 11.1
+    carbs_g: 11
     fiber_g: 4.5
     sugar_g: 6.3
     sodium_mg: 15
-    availableCarb_g: 6.6
+    availableCarb_g: 6.5
   glycemic:
-    gi: 60
+    gi: 61
     gl: 4
     giBand: medium
     glBand: low
@@ -115,17 +115,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 82.8
-    nr: 88.1
-    lim: 5.3
+    nrf: 83.4
+    nr: 89.1
+    lim: 5.7
     penalties:
-      satFat: 4.7
+      satFat: 5.1
       freeSugar: 0
       sodium: 0.6
     coverage: 1
@@ -133,9 +133,9 @@ nutrition:
       - name: "extra-virgin olive oil"
         pct: 36
       - name: "kumquats"
-        pct: 24
+        pct: 23
       - name: "toasted pumpkin seeds"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -154,16 +154,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.511
+    load: 1.765
     ratios:
       oligos: 0.586
-      fructose: 1.16
+      fructose: 1.413
       polyols: 0.059
       lactose: 0
     perServing:
       fructan_g: 0.083
       gos_g: 0.057
-      excessFructose_g: 0.174
+      excessFructose_g: 0.212
       lactose_g: 0
       sorbitol_g: 0.012
       mannitol_g: 0
@@ -171,16 +171,13 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 12
-    energyKj: 52
+    energyKcal: 13
+    energyKj: 56
     protein_g: 0.3
     fat_g: 0.3
     satFat_g: 0
@@ -92,33 +92,33 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 9
     band: excellent
-    nrf: 108.6
-    nr: 133.9
-    lim: 25.2
+    nrf: 100.7
+    nr: 124.1
+    lim: 23.4
     penalties:
-      satFat: 1.8
-      freeSugar: 20.8
-      sodium: 2.6
+      satFat: 1.7
+      freeSugar: 19.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 38
+        pct: 39
       - name: "ground cumin"
-        pct: 18
+        pct: 17
       - name: "smoked paprika"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -151,7 +151,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

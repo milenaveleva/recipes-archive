@@ -88,7 +88,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1/2 tsp Dijon mustard
@@ -109,12 +109,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 268
+    energyKcal: 65
+    energyKj: 270
     protein_g: 2.9
     fat_g: 4.1
     satFat_g: 1.1
-    carbs_g: 4
+    carbs_g: 4.1
     fiber_g: 0.2
     sugar_g: 2.4
     sodium_mg: 36
@@ -141,17 +141,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.9
-    nr: 32.7
-    lim: 10.9
+    nrf: 21.8
+    nr: 32.8
+    lim: 11.1
     penalties:
-      satFat: 8.2
+      satFat: 8.4
       freeSugar: 0.2
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 43
+        pct: 42
       - name: "garlic-infused olive oil"
         pct: 31
       - name: "oat milk"
@@ -161,25 +161,25 @@ nutrition:
   micronutrients:
     vitK: 19
   processing:
-    minimallyProcessedPct: 78.7
-    ultraProcessedPct: 21.3
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 21.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.131
+    load: 1.525
     ratios:
       oligos: 0.686
       fructose: 0.103
       polyols: 0
-      lactose: 0.737
+      lactose: 1.13
     perServing:
       fructan_g: 0.132
       gos_g: 0.012
       excessFructose_g: 0.015
-      lactose_g: 0.737
+      lactose_g: 1.13
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -189,7 +189,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -134,7 +134,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 120 g dark chocolate, chopped
@@ -154,7 +154,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 337.5
     milliliters: 369.66999999999996
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 35 g Dutch-process cocoa powder
@@ -187,15 +187,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2474
+    energyKcal: 600
+    energyKj: 2510
     protein_g: 6.3
     fat_g: 42.7
-    satFat_g: 7.7
+    satFat_g: 8.2
     carbs_g: 49.7
     fiber_g: 4.7
     sugar_g: 30.2
-    sodium_mg: 126
+    sodium_mg: 125
     availableCarb_g: 45.1
   glycemic:
     gi: 60
@@ -219,54 +219,54 @@ nutrition:
     score: 1
     band: poor
     nrf: 6.1
-    nr: 22.6
-    lim: 16.6
+    nr: 22.8
+    lim: 16.7
     penalties:
-      satFat: 6.5
-      freeSugar: 9.1
+      satFat: 6.8
+      freeSugar: 9
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "honey"
-        pct: 15
+        pct: 16
       - name: "sunflower oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 55
-    copper: 50
+    vitE: 59
+    copper: 51
     manganese: 48
     magnesium: 19
     vitK: 15
-    iron: 15
     selenium: 15
+    iron: 14
     phosphorus: 13
     zinc: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 86.2
-    ultraProcessedPct: 13.8
+    minimallyProcessedPct: 86.6
+    ultraProcessedPct: 13.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.097
+    load: 11.118
     ratios:
       oligos: 1.76
       fructose: 10.083
-      polyols: 0
+      polyols: 0.02
       lactose: 0.268
     perServing:
       fructan_g: 0.305
       gos_g: 0.132
       excessFructose_g: 1.513
       lactose_g: 0.268
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -274,7 +274,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

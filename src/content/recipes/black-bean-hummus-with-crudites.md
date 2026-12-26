@@ -163,23 +163,23 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 847
+    energyKcal: 200
+    energyKj: 839
     protein_g: 8
     fat_g: 5.1
     satFat_g: 1
-    carbs_g: 34.9
-    fiber_g: 9.4
-    sugar_g: 9.9
-    sodium_mg: 77
-    availableCarb_g: 24.9
+    carbs_g: 35.7
+    fiber_g: 9.8
+    sugar_g: 10.4
+    sodium_mg: 76
+    availableCarb_g: 25.3
   glycemic:
-    gi: 30
+    gi: 29
     gl: 7
     giBand: low
     glBand: low
@@ -200,17 +200,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 159.7
-    nr: 164
+    nrf: 165.5
+    nr: 170
     lim: 4.4
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0.3
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 40
+        pct: 36
       - name: "diced ripe avocado"
         pct: 23
       - name: "carrots (orange and purple)"
@@ -218,8 +218,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 136
-    vitA: 65
+    vitC: 139
+    vitA: 68
     copper: 39
     vitK: 34
     folate: 34
@@ -229,9 +229,9 @@ nutrition:
     pantothenicAcid: 24
     potassium: 23
     riboflavin: 19
-    iron: 17
+    vitE: 18
     magnesium: 17
-    vitE: 16
+    iron: 16
     niacin: 15
     phosphorus: 15
     zinc: 11
@@ -244,24 +244,23 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.113
+    load: 6.082
     ratios:
-      oligos: 3.603
+      oligos: 3.612
       fructose: 1.696
-      polyols: 1.325
+      polyols: 2.579
       lactose: 0
     perServing:
-      fructan_g: 0.629
+      fructan_g: 0.631
       gos_g: 0.277
       excessFructose_g: 0.254
       lactose_g: 0
-      sorbitol_g: 0.034
-      mannitol_g: 0.496
+      sorbitol_g: 0.094
+      mannitol_g: 0.937
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

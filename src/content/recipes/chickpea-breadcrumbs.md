@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp garlic powder
@@ -95,16 +95,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 574
-    protein_g: 6.2
+    energyKcal: 130
+    energyKj: 545
+    protein_g: 6.1
     fat_g: 4.1
     satFat_g: 0.5
-    carbs_g: 19.9
+    carbs_g: 19.1
     fiber_g: 3.9
-    sugar_g: 3.2
+    sugar_g: 3
     sodium_mg: 8
-    availableCarb_g: 15.9
+    availableCarb_g: 15.2
   glycemic:
     gi: 39
     gl: 6
@@ -120,26 +120,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
-    nr: 37.5
-    lim: 2.1
+    nrf: 37.2
+    nr: 39.5
+    lim: 2.4
     penalties:
-      satFat: 1.8
+      satFat: 2.1
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 79
+        pct: 77
       - name: "olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,7 +176,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

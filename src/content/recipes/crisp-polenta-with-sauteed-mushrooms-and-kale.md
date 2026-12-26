@@ -23,7 +23,7 @@ ingredients:
     note: divided
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 54 g leek greens, finely chopped
@@ -118,14 +118,14 @@ nutrition:
   perServing:
     energyKcal: 185
     energyKj: 774
-    protein_g: 4
+    protein_g: 3.8
     fat_g: 11.9
-    satFat_g: 1.7
-    carbs_g: 18.1
-    fiber_g: 3.5
+    satFat_g: 1.8
+    carbs_g: 17.4
+    fiber_g: 3.4
     sugar_g: 1.4
     sodium_mg: 590
-    availableCarb_g: 14.5
+    availableCarb_g: 13.9
   glycemic:
     gi: 51
     gl: 7
@@ -141,40 +141,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 2
     band: poor
-    nrf: 17.8
-    nr: 36.2
-    lim: 18.4
+    nrf: 16
+    nr: 34.9
+    lim: 18.9
     penalties:
-      satFat: 4.5
+      satFat: 5
       freeSugar: 0.1
       sodium: 13.9
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 54
+        pct: 55
       - name: "ready-made polenta log"
-        pct: 32
+        pct: 30
       - name: "oyster mushrooms"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 53
+    vitK: 52
     riboflavin: 16
     niacin: 16
     pantothenicAcid: 14
     copper: 14
-    vitE: 12
+    vitE: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,11 +182,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.87
+    load: 2.894
     ratios:
-      oligos: 2.49
+      oligos: 2.491
       fructose: 0.502
-      polyols: 0.257
+      polyols: 0.304
       lactose: 0
     perServing:
       fructan_g: 0.477
@@ -194,7 +194,7 @@ nutrition:
       excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0.028
-      mannitol_g: 0.075
+      mannitol_g: 0.093
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -203,7 +203,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

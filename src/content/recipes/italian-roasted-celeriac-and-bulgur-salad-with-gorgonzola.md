@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
@@ -113,24 +113,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 738
-    energyKj: 3088
-    protein_g: 22.2
-    fat_g: 39.1
-    satFat_g: 9.6
-    carbs_g: 80.4
-    fiber_g: 10.3
-    sugar_g: 9.8
+    energyKcal: 723
+    energyKj: 3025
+    protein_g: 21.7
+    fat_g: 39
+    satFat_g: 9.8
+    carbs_g: 77.4
+    fiber_g: 10
+    sugar_g: 9.7
     sodium_mg: 408
-    availableCarb_g: 67.3
+    availableCarb_g: 64.7
   glycemic:
     gi: 54
-    gl: 36
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 6
+    measuredGiPct: 7
   nutriScore:
     grade: B
     points: 1
@@ -138,34 +138,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 30.6
-    lim: 10.1
+    nrf: 20.8
+    nr: 31.2
+    lim: 10.4
     penalties:
-      satFat: 6.5
+      satFat: 6.8
       freeSugar: 1.2
-      sodium: 2.4
+      sodium: 2.5
     coverage: 0.93
     energySources:
       - name: "bulgur"
-        pct: 37
+        pct: 36
       - name: "walnuts"
         pct: 19
       - name: "gorgonzola or another blue cheese"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 96
-    vitK: 78
     copper: 78
+    vitK: 77
     phosphorus: 44
     niacin: 41
     zinc: 40
@@ -173,10 +173,10 @@ nutrition:
     vitB6: 31
     thiamin: 23
     pantothenicAcid: 23
-    iron: 23
     calcium: 22
+    iron: 22
+    vitE: 21
     folate: 20
-    vitE: 19
     riboflavin: 19
     potassium: 19
     vitA: 16
@@ -184,7 +184,7 @@ nutrition:
     vitB12: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 83.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,18 +192,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.919
+    load: 13.443
     ratios:
       oligos: 4.354
-      fructose: 3.179
-      polyols: 7.563
+      fructose: 4.012
+      polyols: 7.253
       lactose: 0
     perServing:
       fructan_g: 0.927
       gos_g: 0.355
-      excessFructose_g: 0.477
+      excessFructose_g: 0.602
       lactose_g: 0
-      sorbitol_g: 0.275
+      sorbitol_g: 0.151
       mannitol_g: 2.75
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -220,7 +220,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

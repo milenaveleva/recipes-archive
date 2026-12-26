@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil, for the pan
@@ -51,7 +51,7 @@ ingredients:
     note: for the pan
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -93,7 +93,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -117,18 +117,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2658
-    protein_g: 26.6
+    energyKcal: 619
+    energyKj: 2589
+    protein_g: 25.9
     fat_g: 33.9
-    satFat_g: 14.7
+    satFat_g: 14.9
     carbs_g: 56.7
     fiber_g: 8.1
     sugar_g: 2.3
-    sodium_mg: 506
+    sodium_mg: 505
     availableCarb_g: 48.6
   glycemic:
-    gi: 67
+    gi: 68
     gl: 33
     giBand: medium
     glBand: medium
@@ -137,7 +137,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.8
-    nr: 34.8
-    lim: 15
+    nrf: 19.9
+    nr: 35.5
+    lim: 15.6
     penalties:
-      satFat: 11.5
+      satFat: 12
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 42
       - name: "trappista cheese"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -186,7 +186,7 @@ nutrition:
     pantothenicAcid: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 66.7
+    minimallyProcessedPct: 66.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

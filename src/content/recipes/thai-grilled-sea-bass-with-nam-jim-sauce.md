@@ -112,30 +112,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2806
-    protein_g: 45.3
-    fat_g: 20.3
-    satFat_g: 2.9
-    carbs_g: 76.2
-    fiber_g: 3.9
-    sugar_g: 8.8
+    energyKcal: 637
+    energyKj: 2666
+    protein_g: 43.2
+    fat_g: 19.9
+    satFat_g: 2.8
+    carbs_g: 73.2
+    fiber_g: 3.5
+    sugar_g: 8.6
     sodium_mg: 2267
-    availableCarb_g: 72.3
+    availableCarb_g: 69.7
   glycemic:
     gi: 60
-    gl: 44
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 3
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.98
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.3
-    nr: 45.1
-    lim: 18.8
+    nrf: 26.7
+    nr: 46.5
+    lim: 19.8
     penalties:
       satFat: 2.2
-      freeSugar: 1.9
-      sodium: 14.7
-    coverage: 1
+      freeSugar: 2.1
+      sodium: 15.5
+    coverage: 0.98
     energySources:
       - name: "brown jasmine rice"
-        pct: 44
+        pct: 42
       - name: "sea bass fillets"
-        pct: 29
+        pct: 27
       - name: "sunflower oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -184,7 +184,7 @@ nutrition:
     vitA: 14
     folate: 14
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,15 +192,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.649
+    load: 5.663
     ratios:
-      oligos: 4.353
+      oligos: 4.367
       fructose: 2.573
       polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 0.817
-      gos_g: 0.07
+      gos_g: 0.073
       excessFructose_g: 0.386
       lactose_g: 0
       sorbitol_g: 0.004

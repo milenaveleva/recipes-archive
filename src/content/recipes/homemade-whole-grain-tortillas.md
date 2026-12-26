@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp sunflower oil
@@ -77,11 +77,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1220
+    energyKcal: 292
+    energyKj: 1223
     protein_g: 5.5
     fat_g: 15.2
-    satFat_g: 1.8
+    satFat_g: 2
     carbs_g: 35.5
     fiber_g: 4.4
     sugar_g: 0.4
@@ -96,37 +96,37 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 25.4
-    nr: 29.3
-    lim: 3.9
+    nrf: 23.2
+    nr: 27.2
+    lim: 4
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 50
+        pct: 49
+      - name: "extra virgin olive oil"
+        pct: 21
       - name: "sunflower oil"
         pct: 21
-      - name: "extra virgin olive oil"
-        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 27
+    vitE: 22
     magnesium: 13
     iron: 10
   processing:
@@ -155,6 +155,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

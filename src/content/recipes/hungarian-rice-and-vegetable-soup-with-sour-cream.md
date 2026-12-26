@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -137,19 +137,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 981
-    protein_g: 6.3
-    fat_g: 7.3
-    satFat_g: 1.1
-    carbs_g: 37
-    fiber_g: 4.4
-    sugar_g: 5.7
+    energyKcal: 222
+    energyKj: 928
+    protein_g: 6.1
+    fat_g: 7.2
+    satFat_g: 1.2
+    carbs_g: 35.3
+    fiber_g: 4.2
+    sugar_g: 5.4
     sodium_mg: 739
-    availableCarb_g: 32.5
+    availableCarb_g: 30.9
   glycemic:
     gi: 58
-    gl: 19
+    gl: 18
     giBand: medium
     glBand: low
     glBasis: meal
@@ -162,34 +162,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 61.2
-    lim: 16.5
+    nrf: 46.3
+    nr: 63.9
+    lim: 17.6
     penalties:
-      satFat: 2.3
-      freeSugar: 0.4
-      sodium: 13.7
+      satFat: 2.6
+      freeSugar: 0.5
+      sodium: 14.5
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 21
       - name: "whole-wheat flour"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 80
     manganese: 54
-    vitA: 40
+    vitA: 41
     vitC: 23
     copper: 23
     thiamin: 19
@@ -204,7 +204,7 @@ nutrition:
     potassium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 87.3
     ultraProcessedPct: 7.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -212,31 +212,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.797
+    load: 9.702
     ratios:
-      oligos: 8.99
-      fructose: 0.314
-      polyols: 1.231
+      oligos: 9.003
+      fructose: 0.181
+      polyols: 1.15
       lactose: 0.068
     perServing:
-      fructan_g: 1.665
-      gos_g: 0.193
-      excessFructose_g: 0.047
+      fructan_g: 1.666
+      gos_g: 0.195
+      excessFructose_g: 0.027
       lactose_g: 0.068
-      sorbitol_g: 0.002
-      mannitol_g: 0.244
+      sorbitol_g: 0.045
+      mannitol_g: 0.415
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

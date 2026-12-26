@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: small white button mushrooms
     grams: 500
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: fried
   - raw: 1 small onion
@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: fresh thyme
@@ -88,7 +88,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: a few drops balsamic vinegar
@@ -108,22 +108,22 @@ nutrition:
   perServing:
     energyKcal: 328
     energyKj: 1374
-    protein_g: 14.8
-    fat_g: 15.3
-    satFat_g: 5.6
-    carbs_g: 36
-    fiber_g: 5.7
-    sugar_g: 1.2
-    sodium_mg: 398
-    availableCarb_g: 30.2
+    protein_g: 13.8
+    fat_g: 15.1
+    satFat_g: 5.7
+    carbs_g: 37.1
+    fiber_g: 4.4
+    sugar_g: 3.5
+    sodium_mg: 396
+    availableCarb_g: 30.9
   glycemic:
     gi: 64
-    gl: 19
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 2
@@ -138,41 +138,41 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 37
-    lim: 13.8
+    nrf: 21.3
+    nr: 35.2
+    lim: 13.9
     penalties:
-      satFat: 8.5
+      satFat: 8.7
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
-        pct: 44
+        pct: 42
       - name: "cheddar cheese"
-        pct: 31
+        pct: 30
       - name: "olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 93
-    copper: 70
-    riboflavin: 61
-    niacin: 43
+    selenium: 69
+    copper: 61
+    riboflavin: 58
+    niacin: 41
     pantothenicAcid: 36
-    thiamin: 34
+    thiamin: 35
     folate: 27
-    phosphorus: 27
+    phosphorus: 26
     zinc: 21
     vitK: 17
+    vitB6: 17
     calcium: 17
-    vitB6: 15
     magnesium: 13
     potassium: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 25.6
+    minimallyProcessedPct: 27.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -180,19 +180,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.75
+    load: 9.799
     ratios:
       oligos: 7.522
       fructose: 0.14
-      polyols: 4.285
+      polyols: 4.384
       lactose: 0.03
     perServing:
       fructan_g: 1.432
       gos_g: 0.16
       excessFructose_g: 0.021
       lactose_g: 0.03
-      sorbitol_g: 0.089
-      mannitol_g: 1.625
+      sorbitol_g: 0.105
+      mannitol_g: 1.649
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -204,6 +204,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

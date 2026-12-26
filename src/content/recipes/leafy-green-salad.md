@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp black pepper, freshly ground
@@ -63,11 +63,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 53
-    energyKj: 223
+    energyKcal: 54
+    energyKj: 226
     protein_g: 0.8
     fat_g: 5.2
-    satFat_g: 0.7
+    satFat_g: 0.8
     carbs_g: 1.6
     fiber_g: 1
     sugar_g: 0.3
@@ -88,27 +88,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 62.9
-    nr: 70.5
-    lim: 7.6
+    nrf: 62.4
+    nr: 70.7
+    lim: 8.3
     penalties:
-      satFat: 6.8
+      satFat: 7.5
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 84
-      - name: "curly endive leaves"
-        pct: 6
       - name: "butter lettuce leaves"
+        pct: 5
+      - name: "curly endive leaves"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -142,7 +142,7 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

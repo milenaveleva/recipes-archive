@@ -29,9 +29,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the tin
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g walnuts (or sunflower seeds)
@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 112
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g whole-wheat flour, for the tin
@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: lemon zest
     grams: 5
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     prep: blended
@@ -123,14 +123,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 861
+    energyKcal: 205
+    energyKj: 858
     protein_g: 4.3
-    fat_g: 15.3
-    satFat_g: 2.3
-    carbs_g: 13.8
+    fat_g: 15.1
+    satFat_g: 2.4
+    carbs_g: 13.7
     fiber_g: 1.4
-    sugar_g: 6
+    sugar_g: 5.9
     sodium_mg: 44
     availableCarb_g: 12.3
   glycemic:
@@ -143,7 +143,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -154,19 +154,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.9
-    nr: 21.7
-    lim: 11.8
+    nrf: 10.1
+    nr: 22.3
+    lim: 12.2
     penalties:
-      satFat: 5.5
+      satFat: 6
       freeSugar: 5.3
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 17
       - name: "walnuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,7 +175,7 @@ nutrition:
     manganese: 22
     selenium: 14
     copper: 14
-    vitE: 12
+    vitE: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -185,18 +185,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.727
+    load: 2.752
     ratios:
-      oligos: 0.58
-      fructose: 2.312
-      polyols: 0.125
+      oligos: 0.579
+      fructose: 2.311
+      polyols: 0.152
       lactose: 0
     perServing:
       fructan_g: 0.129
       gos_g: 0.042
       excessFructose_g: 0.347
       lactose_g: 0
-      sorbitol_g: 0.025
+      sorbitol_g: 0.03
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -205,11 +205,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Taiwan FDA Food Nutrition Database

@@ -99,8 +99,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1081
+    energyKcal: 261
+    energyKj: 1092
     protein_g: 8
     fat_g: 11.3
     satFat_g: 5.8
@@ -131,21 +131,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.1
-    nr: 47
-    lim: 25.9
+    nrf: 20.9
+    nr: 46.5
+    lim: 25.6
     penalties:
-      satFat: 11.3
-      freeSugar: 9.6
-      sodium: 5
+      satFat: 11.2
+      freeSugar: 9.5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "plain cream cheese"
-        pct: 34
+        pct: 33
       - name: "whole-grain spelt flour"
         pct: 27
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,7 +160,7 @@ nutrition:
     vitB12: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 66.4
+    minimallyProcessedPct: 66.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -168,25 +168,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.711
+    load: 7.365
     ratios:
-      oligos: 1.38
+      oligos: 1.384
       fructose: 5.226
-      polyols: 0.35
+      polyols: 1.002
       lactose: 0.891
     perServing:
-      fructan_g: 0.28
+      fructan_g: 0.281
       gos_g: 0.091
       excessFructose_g: 0.784
       lactose_g: 0.891
-      sorbitol_g: 0
-      mannitol_g: 0.07
+      sorbitol_g: 0.038
+      mannitol_g: 0.363
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

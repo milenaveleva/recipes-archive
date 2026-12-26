@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 g mixed fresh herbs (chives, basil, parsley)
@@ -104,23 +104,23 @@ ingredients:
     note: for the potatoes
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2300
-    protein_g: 36
-    fat_g: 26.7
-    satFat_g: 4.5
+    energyKcal: 539
+    energyKj: 2254
+    protein_g: 34.6
+    fat_g: 26.4
+    satFat_g: 4.8
     carbs_g: 43.4
     fiber_g: 5.5
     sugar_g: 2.8
-    sodium_mg: 264
+    sodium_mg: 263
     availableCarb_g: 37.9
   glycemic:
-    gi: 63
+    gi: 64
     gl: 24
     giBand: medium
     glBand: medium
@@ -129,7 +129,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -141,28 +141,28 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 50.5
-    lim: 6.5
+    nrf: 44.5
+    nr: 51.4
+    lim: 6.9
     penalties:
-      satFat: 4.1
-      freeSugar: 0.3
+      satFat: 4.4
+      freeSugar: 0.4
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
-      - name: "redfish (ocean perch) fillets"
-        pct: 28
+        pct: 34
       - name: "potatoes"
         pct: 28
+      - name: "redfish (ocean perch) fillets"
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 151
     vitC: 54
+    vitE: 38
     vitB6: 37
-    vitE: 35
     copper: 31
     potassium: 30
     manganese: 29
@@ -177,8 +177,8 @@ nutrition:
     selenium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 7
+    minimallyProcessedPct: 89.7
+    ultraProcessedPct: 6.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -202,12 +202,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

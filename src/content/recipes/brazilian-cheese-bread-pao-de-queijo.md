@@ -64,9 +64,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1951
-    protein_g: 11.3
+    energyKcal: 474
+    energyKj: 1981
+    protein_g: 10.8
     fat_g: 22.2
     satFat_g: 6.2
     carbs_g: 57.6
@@ -95,21 +95,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.3
-    nr: 22.1
-    lim: 10.9
+    nrf: 10.9
+    nr: 21.6
+    lim: 10.7
     penalties:
-      satFat: 6.6
+      satFat: 6.5
       freeSugar: 0
       sodium: 4.2
     coverage: 0.57
     energySources:
       - name: "tapioca starch"
-        pct: 45
+        pct: 46
       - name: "sunflower oil"
         pct: 26
       - name: "grated parmesan"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -120,25 +120,25 @@ nutrition:
     vitB12: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 74.7
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 75.7
+    ultraProcessedPct: 3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.092
+    load: 0.261
     ratios:
       oligos: 0.073
       fructose: 0
       polyols: 0
-      lactose: 0.038
+      lactose: 0.225
     perServing:
       fructan_g: 0.012
       gos_g: 0.01
       excessFructose_g: 0
-      lactose_g: 0.038
+      lactose_g: 0.225
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -146,7 +146,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

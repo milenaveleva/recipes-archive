@@ -95,9 +95,9 @@ ingredients:
     quantity: 4.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 64
+    grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -112,24 +112,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2548
-    protein_g: 19.7
-    fat_g: 29.6
-    satFat_g: 5.1
-    carbs_g: 73
+    energyKcal: 598
+    energyKj: 2503
+    protein_g: 19.6
+    fat_g: 28.8
+    satFat_g: 5.2
+    carbs_g: 70.5
     fiber_g: 10.3
-    sugar_g: 6.1
+    sugar_g: 6
     sodium_mg: 167
-    availableCarb_g: 62
+    availableCarb_g: 59.5
   glycemic:
     gi: 53
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: 0
@@ -145,10 +145,10 @@ nutrition:
     score: 5
     band: moderate
     nrf: 36.8
-    nr: 42.2
-    lim: 5.4
+    nr: 42.4
+    lim: 5.6
     penalties:
-      satFat: 4.2
+      satFat: 4.4
       freeSugar: 0
       sodium: 1.2
     coverage: 1
@@ -158,16 +158,16 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "hazelnuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 140
     selenium: 119
     copper: 66
-    vitK: 62
+    vitK: 61
     vitC: 42
-    vitE: 41
+    vitE: 38
     magnesium: 35
     niacin: 30
     phosphorus: 28
@@ -186,22 +186,22 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.028
+    load: 3.153
     ratios:
       oligos: 2.961
-      fructose: 0.953
-      polyols: 3.588
+      fructose: 0.369
+      polyols: 0
       lactose: 0.014
     perServing:
       fructan_g: 0.627
       gos_g: 0.056
-      excessFructose_g: 0.143
+      excessFructose_g: 0.055
       lactose_g: 0.014
       sorbitol_g: 0
-      mannitol_g: 0.717
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -214,6 +214,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

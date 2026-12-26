@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper (to taste)
@@ -86,11 +86,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 363
-    energyKj: 1519
-    protein_g: 18.8
+    energyKcal: 360
+    energyKj: 1506
+    protein_g: 18.6
     fat_g: 29.5
-    satFat_g: 8.8
+    satFat_g: 9
     carbs_g: 5.7
     fiber_g: 0.9
     sugar_g: 3.3
@@ -117,13 +117,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41
-    nr: 61
-    lim: 19.9
+    nrf: 40.6
+    nr: 60.9
+    lim: 20.3
     penalties:
-      satFat: 12.2
+      satFat: 12.5
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "eggs"
@@ -136,13 +136,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 72
-    vitK: 63
     selenium: 63
+    vitK: 62
     riboflavin: 57
     choline: 44
     vitB12: 40
     vitA: 33
-    vitE: 33
+    vitE: 32
     pantothenicAcid: 32
     phosphorus: 26
     vitB6: 24
@@ -153,8 +153,8 @@ nutrition:
     iron: 14
     vitD: 10
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 14
+    minimallyProcessedPct: 66
+    ultraProcessedPct: 14.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -178,10 +178,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

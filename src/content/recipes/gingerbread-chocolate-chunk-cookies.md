@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 160 g honey
@@ -130,11 +130,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1058
+    energyKcal: 258
+    energyKj: 1081
     protein_g: 3.3
     fat_g: 14.8
-    satFat_g: 5.5
+    satFat_g: 5.6
     carbs_g: 29.3
     fiber_g: 2.7
     sugar_g: 13.1
@@ -150,7 +150,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: E
-    points: 19
+    points: 20
     category: general
     version: "2023"
     coverage: 1
@@ -163,29 +163,30 @@ nutrition:
     score: 1
     band: poor
     nrf: 0.9
-    nr: 23
-    lim: 22.2
+    nr: 22.9
+    lim: 22
     penalties:
       satFat: 10.8
-      freeSugar: 10.3
+      freeSugar: 10.1
       sodium: 1
     coverage: 1
     energySources:
       - name: "dark chocolate (60–70% cocoa)"
         pct: 33
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "brown rice flour"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 31
-    iron: 16
+    iron: 15
     magnesium: 12
+    vitE: 10
   processing:
-    minimallyProcessedPct: 66.8
-    ultraProcessedPct: 33.2
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 32.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -210,9 +211,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

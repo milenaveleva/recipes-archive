@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -102,16 +102,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1671
-    protein_g: 21.1
+    energyKcal: 394
+    energyKj: 1649
+    protein_g: 20.4
     fat_g: 20.8
-    satFat_g: 8
-    carbs_g: 38.1
+    satFat_g: 8.2
+    carbs_g: 37.3
     fiber_g: 11.9
-    sugar_g: 10.9
+    sugar_g: 10.5
     sodium_mg: 525
-    availableCarb_g: 26
+    availableCarb_g: 25.3
   glycemic:
     gi: 25
     gl: 6
@@ -119,7 +119,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: -4
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 56.8
-    lim: 15.8
+    nrf: 41.4
+    nr: 57.6
+    lim: 16.2
     penalties:
-      satFat: 10.1
+      satFat: 10.4
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "mozzarella"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,10 +158,10 @@ nutrition:
     folate: 27
     phosphorus: 27
     zinc: 26
+    vitE: 24
     riboflavin: 24
     vitB6: 23
     magnesium: 23
-    vitE: 22
     potassium: 22
     thiamin: 20
     pantothenicAcid: 19
@@ -173,7 +173,7 @@ nutrition:
     vitA: 14
     vitC: 14
   processing:
-    minimallyProcessedPct: 58.9
+    minimallyProcessedPct: 58.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -181,18 +181,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.17
+    load: 5.804
     ratios:
       oligos: 4.696
       fructose: 2.103
-      polyols: 0.825
-      lactose: 0.019
+      polyols: 0
+      lactose: 0.113
     perServing:
       fructan_g: 0.82
       gos_g: 0.382
       excessFructose_g: 0.315
-      lactose_g: 0.019
-      sorbitol_g: 0.165
+      lactose_g: 0.113
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

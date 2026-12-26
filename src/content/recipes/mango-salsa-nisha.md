@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 57
-    energyKj: 238
+    energyKcal: 60
+    energyKj: 253
     protein_g: 0.9
     fat_g: 0.4
     satFat_g: 0.1
@@ -97,26 +97,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 9
     band: excellent
-    nrf: 122.8
-    nr: 124.1
+    nrf: 115.7
+    nr: 117
     lim: 1.3
     penalties:
       satFat: 0.7
-      freeSugar: 0.5
+      freeSugar: 0.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "ripe mango"
         pct: 88
       - name: "red onion"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

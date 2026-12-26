@@ -56,7 +56,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ cup tahini
@@ -76,7 +76,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 60 ml lemon juice
@@ -181,16 +181,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1806
-    protein_g: 23.5
+    energyKcal: 443
+    energyKj: 1853
+    protein_g: 23.3
     fat_g: 23.5
     satFat_g: 3.6
-    carbs_g: 43.3
+    carbs_g: 42.8
     fiber_g: 16.2
-    sugar_g: 6.1
+    sugar_g: 5.9
     sodium_mg: 155
-    availableCarb_g: 27.2
+    availableCarb_g: 26.6
   glycemic:
     gi: 31
     gl: 8
@@ -213,21 +213,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.3
-    nr: 70.2
-    lim: 6.9
+    nrf: 61.6
+    nr: 68.3
+    lim: 6.8
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 1.1
-      sodium: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 31
+        pct: 30
       - name: "pumpkin seeds"
-        pct: 28
+        pct: 29
       - name: "tahini"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -235,7 +235,7 @@ nutrition:
     copper: 102
     manganese: 91
     vitC: 63
-    selenium: 56
+    selenium: 63
     riboflavin: 54
     magnesium: 49
     phosphorus: 46
@@ -259,11 +259,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.899
+    load: 10.9
     ratios:
-      oligos: 10.228
-      fructose: 1.177
-      polyols: 0.165
+      oligos: 10.226
+      fructose: 1.181
+      polyols: 0.166
       lactose: 0
     perServing:
       fructan_g: 1.68
@@ -282,7 +282,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -64,8 +64,8 @@ nutrition:
     energyKcal: 630
     energyKj: 2636
     protein_g: 17.9
-    fat_g: 35.8
-    satFat_g: 16.8
+    fat_g: 35.7
+    satFat_g: 16.9
     carbs_g: 62.4
     fiber_g: 6.3
     sugar_g: 50.7
@@ -86,27 +86,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 3.8
-    nr: 30.1
+    nr: 30.2
     lim: 26.4
     penalties:
-      satFat: 13.3
+      satFat: 13.4
       freeSugar: 12.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 47
+        pct: 46
       - name: "Greek yogurt"
         pct: 23
       - name: "honey"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -123,28 +123,28 @@ nutrition:
     pantothenicAcid: 17
     calcium: 15
     potassium: 14
-    vitE: 12
+    vitE: 13
     vitB6: 10
   processing:
-    minimallyProcessedPct: 52.5
-    ultraProcessedPct: 47.5
+    minimallyProcessedPct: 54.2
+    ultraProcessedPct: 45.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.755
+    load: 22.799
     ratios:
       oligos: 0
       fructose: 19.799
       polyols: 0
-      lactose: 3.912
+      lactose: 6
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 2.97
-      lactose_g: 3.912
+      lactose_g: 6
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -152,6 +152,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

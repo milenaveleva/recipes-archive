@@ -21,7 +21,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 900 g kabocha squash, cut into 2 cm chunks
@@ -154,22 +154,22 @@ nutrition:
   perServing:
     energyKcal: 515
     energyKj: 2155
-    protein_g: 14.8
-    fat_g: 20.7
-    satFat_g: 10.5
-    carbs_g: 80.7
-    fiber_g: 15.1
-    sugar_g: 26.4
+    protein_g: 14.2
+    fat_g: 20.6
+    satFat_g: 10.7
+    carbs_g: 75.4
+    fiber_g: 14.6
+    sugar_g: 24.6
     sodium_mg: 207
-    availableCarb_g: 65.6
+    availableCarb_g: 60.8
   glycemic:
     gi: 43
-    gl: 28
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -184,11 +184,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.8
-    nr: 81.8
-    lim: 12
+    nrf: 68.9
+    nr: 81
+    lim: 12.1
     penalties:
-      satFat: 10.2
+      satFat: 10.3
       freeSugar: 0
       sodium: 1.7
     coverage: 1
@@ -196,15 +196,15 @@ nutrition:
       - name: "kabocha squash"
         pct: 34
       - name: "chickpeas"
-        pct: 26
+        pct: 25
       - name: "reduced-fat coconut milk"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 102
     vitC: 101
-    vitE: 77
+    vitE: 76
     copper: 53
     vitA: 51
     iron: 35
@@ -221,7 +221,7 @@ nutrition:
     choline: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 75.2
+    minimallyProcessedPct: 73.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -229,16 +229,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.952
+    load: 31.936
     ratios:
       oligos: 8.331
-      fructose: 2.416
+      fructose: 2.4
       polyols: 25.371
       lactose: 0
     perServing:
       fructan_g: 1.459
       gos_g: 0.527
-      excessFructose_g: 0.362
+      excessFructose_g: 0.36
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 5.073
@@ -257,6 +257,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

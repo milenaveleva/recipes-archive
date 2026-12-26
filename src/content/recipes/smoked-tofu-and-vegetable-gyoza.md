@@ -128,9 +128,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1444
-    protein_g: 14.6
+    energyKcal: 336
+    energyKj: 1408
+    protein_g: 14.5
     fat_g: 16.3
     satFat_g: 1.9
     carbs_g: 35.7
@@ -160,21 +160,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33
-    nr: 40.9
-    lim: 7.9
+    nrf: 33.2
+    nr: 41.3
+    lim: 8.1
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0
-      sodium: 5.1
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 39
       - name: "smoked tofu"
         pct: 22
       - name: "rapeseed oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -189,11 +189,11 @@ nutrition:
     iron: 16
     thiamin: 15
     vitB6: 14
-    vitE: 13
     pantothenicAcid: 13
     vitA: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 77.3
+    minimallyProcessedPct: 76.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -201,19 +201,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.897
+    load: 4.975
     ratios:
-      oligos: 4.686
+      oligos: 4.688
       fructose: 0.054
-      polyols: 0.369
+      polyols: 0.521
       lactose: 0
     perServing:
       fructan_g: 0.936
       gos_g: 0.224
       excessFructose_g: 0.008
       lactose_g: 0
-      sorbitol_g: 0.012
-      mannitol_g: 0.062
+      sorbitol_g: 0.028
+      mannitol_g: 0.181
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

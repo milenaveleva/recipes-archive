@@ -78,9 +78,9 @@ ingredients:
     quantity: 7
     unit: tbsp
     item: extra virgin olive oil
-    grams: 91
+    grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -130,16 +130,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2249
-    protein_g: 17.7
-    fat_g: 27.8
-    satFat_g: 3.7
-    carbs_g: 58.6
-    fiber_g: 11.8
-    sugar_g: 13.8
-    sodium_mg: 887
-    availableCarb_g: 46.5
+    energyKcal: 528
+    energyKj: 2210
+    protein_g: 17.3
+    fat_g: 28.6
+    satFat_g: 4.2
+    carbs_g: 56.3
+    fiber_g: 11.7
+    sugar_g: 13.2
+    sodium_mg: 886
+    availableCarb_g: 44.4
   glycemic:
     gi: 35
     gl: 16
@@ -147,7 +147,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: 0
@@ -155,39 +155,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 4
     band: low
-    nrf: 29
-    nr: 39.9
-    lim: 10.8
+    nrf: 28.3
+    nr: 39.8
+    lim: 11.5
     penalties:
-      satFat: 3.5
+      satFat: 4
       freeSugar: 0.2
-      sodium: 7.2
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 53
+        pct: 50
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 147
     vitK: 56
     folate: 56
-    copper: 51
-    vitE: 31
+    copper: 52
     vitB6: 30
+    vitE: 28
     thiamin: 28
     vitA: 27
     pantothenicAcid: 21
-    iron: 21
+    iron: 20
     zinc: 20
     vitC: 18
     riboflavin: 18
@@ -197,7 +197,7 @@ nutrition:
     magnesium: 16
     niacin: 12
   processing:
-    minimallyProcessedPct: 95.4
+    minimallyProcessedPct: 95
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -205,30 +205,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.435
+    load: 13.348
     ratios:
-      oligos: 12.248
+      oligos: 12.26
       fructose: 0.8
-      polyols: 1.574
+      polyols: 1.377
       lactose: 0
     perServing:
       fructan_g: 2.152
-      gos_g: 0.895
+      gos_g: 0.897
       excessFructose_g: 0.12
       lactose_g: 0
-      sorbitol_g: 0.015
-      mannitol_g: 0.3
+      sorbitol_g: 0.042
+      mannitol_g: 0.509
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

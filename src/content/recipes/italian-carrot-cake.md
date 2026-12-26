@@ -98,8 +98,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1398
+    energyKcal: 340
+    energyKj: 1421
     protein_g: 11.7
     fat_g: 20.3
     satFat_g: 6.2
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 57
-    lim: 20.2
+    nrf: 36.3
+    nr: 56.1
+    lim: 19.8
     penalties:
-      satFat: 9.3
-      freeSugar: 7.9
+      satFat: 9.1
+      freeSugar: 7.7
       sodium: 3
     coverage: 1
     energySources:
       - name: "ground almonds"
         pct: 35
       - name: "cream cheese"
-        pct: 21
+        pct: 20
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,7 +161,7 @@ nutrition:
     zinc: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 79.2
+    minimallyProcessedPct: 79.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -169,30 +169,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.283
+    load: 8.216
     ratios:
-      oligos: 1.474
+      oligos: 1.48
       fructose: 5.54
-      polyols: 0.5
+      polyols: 1.43
       lactose: 1.013
     perServing:
-      fructan_g: 0.317
+      fructan_g: 0.318
       gos_g: 0.065
       excessFructose_g: 0.831
       lactose_g: 1.013
-      sorbitol_g: 0
-      mannitol_g: 0.1
+      sorbitol_g: 0.054
+      mannitol_g: 0.519
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

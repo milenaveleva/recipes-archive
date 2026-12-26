@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp ground cinnamon
@@ -184,8 +184,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 947
+    energyKcal: 229
+    energyKj: 957
     protein_g: 2.8
     fat_g: 9.1
     satFat_g: 1
@@ -215,21 +215,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.5
-    nr: 19.2
+    nrf: 7.4
+    nr: 19.1
     lim: 11.7
     penalties:
       satFat: 2.3
-      freeSugar: 6.6
+      freeSugar: 6.5
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 47
+        pct: 46
       - name: "canola oil"
-        pct: 24
+        pct: 23
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

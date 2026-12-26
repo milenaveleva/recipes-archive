@@ -100,7 +100,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 85
-    energyKj: 355
+    energyKj: 356
     protein_g: 2.9
     fat_g: 3.4
     satFat_g: 0.4
@@ -128,10 +128,10 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.6
-    nr: 47.5
+    nrf: 38
+    nr: 45.9
     lim: 7.9
     penalties:
       satFat: 2.6
@@ -140,19 +140,19 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa flour"
-        pct: 56
+        pct: 55
       - name: "sunflower oil"
         pct: 19
       - name: "eggs"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 14
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.3
-    ultraProcessedPct: 8.7
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 8.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

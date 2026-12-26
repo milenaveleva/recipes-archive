@@ -46,7 +46,7 @@ ingredients:
     item: lemon zest
     grams: 4
     milliliters: 9.85784
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 5 egg whites, from about 6 eggs
@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp vanilla extract
@@ -84,24 +84,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1177
+    energyKcal: 289
+    energyKj: 1209
     protein_g: 4.8
-    fat_g: 19.6
-    satFat_g: 2.3
-    carbs_g: 24.1
+    fat_g: 19.5
+    satFat_g: 2.5
+    carbs_g: 24.4
     fiber_g: 2.3
     sugar_g: 14.7
     sodium_mg: 27
-    availableCarb_g: 21.8
+    availableCarb_g: 22.1
   glycemic:
     gi: 61
-    gl: 13
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: D
     points: 13
@@ -115,25 +115,25 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 27.3
+    nrf: 13
+    nr: 27.2
     lim: 14.2
     penalties:
-      satFat: 4.1
-      freeSugar: 9.7
+      satFat: 4.3
+      freeSugar: 9.5
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "almond flour"
-        pct: 29
+        pct: 28
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 35
+    vitE: 37
     copper: 17
     manganese: 15
     riboflavin: 13
@@ -147,16 +147,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.52
+    load: 6.524
     ratios:
       oligos: 0.894
-      fructose: 6.028
+      fructose: 6.031
       polyols: 0.04
       lactose: 0.011
     perServing:
       fructan_g: 0.189
       gos_g: 0.022
-      excessFructose_g: 0.904
+      excessFructose_g: 0.905
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0.008
@@ -168,6 +168,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

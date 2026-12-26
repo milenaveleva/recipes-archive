@@ -276,16 +276,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1310
-    protein_g: 14.3
-    fat_g: 2.6
+    energyKcal: 318
+    energyKj: 1331
+    protein_g: 13.7
+    fat_g: 2.5
     satFat_g: 0.5
-    carbs_g: 73
-    fiber_g: 17.8
-    sugar_g: 29.3
+    carbs_g: 70.4
+    fiber_g: 17.1
+    sugar_g: 28.2
     sodium_mg: 48
-    availableCarb_g: 51
+    availableCarb_g: 49.1
   glycemic:
     gi: 41
     gl: 20
@@ -308,20 +308,20 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 182.6
-    nr: 185.3
+    nrf: 178.6
+    nr: 181.1
     lim: 2.6
     penalties:
       satFat: 0.8
-      freeSugar: 1.2
+      freeSugar: 1.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 44
-      - name: "cauliflower florets"
-        pct: 12
+        pct: 45
       - name: "cauliflower"
+        pct: 11
+      - name: "cauliflower florets"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -354,14 +354,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 84.102
+    load: 84.11
     ratios:
-      oligos: 29.422
+      oligos: 29.436
       fructose: 6.682
-      polyols: 62.709
+      polyols: 62.71
       lactose: 0
     perServing:
-      fructan_g: 5.564
+      fructan_g: 5.566
       gos_g: 0.321
       excessFructose_g: 1.002
       lactose_g: 0

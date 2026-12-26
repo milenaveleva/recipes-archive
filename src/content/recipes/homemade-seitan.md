@@ -89,16 +89,16 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 600
-    protein_g: 25.1
+    energyKcal: 139
+    energyKj: 582
+    protein_g: 24
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 9.9
-    fiber_g: 1.4
+    carbs_g: 9.7
+    fiber_g: 1.3
     sugar_g: 1.9
     sodium_mg: 383
-    availableCarb_g: 8.6
+    availableCarb_g: 8.4
   glycemic:
     gi: 37
     gl: 3
@@ -121,17 +121,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 56
-    lim: 14.3
+    nrf: 41.4
+    nr: 56.1
+    lim: 14.7
     penalties:
       satFat: 0.5
       freeSugar: 2.2
-      sodium: 11.6
+      sodium: 12
     coverage: 1
     energySources:
       - name: "vital wheat gluten"
-        pct: 77
+        pct: 76
       - name: "nutritional yeast"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,7 +143,7 @@ nutrition:
     phosphorus: 11
     copper: 10
   processing:
-    minimallyProcessedPct: 95.9
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -151,16 +151,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.814
+    load: 6.826
     ratios:
-      oligos: 6.358
-      fructose: 0.91
+      oligos: 6.366
+      fructose: 0.919
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.292
-      gos_g: 0.11
-      excessFructose_g: 0.137
+      gos_g: 0.112
+      excessFructose_g: 0.138
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

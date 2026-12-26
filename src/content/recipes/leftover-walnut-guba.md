@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 g honey
@@ -77,7 +77,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp honey
@@ -93,12 +93,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 761
-    energyKj: 3184
-    protein_g: 17.6
+    energyKj: 3185
+    protein_g: 17.5
     fat_g: 49.2
-    satFat_g: 5.3
-    carbs_g: 63.4
-    fiber_g: 5.7
+    satFat_g: 5.5
+    carbs_g: 63.5
+    fiber_g: 5.8
     sugar_g: 30.2
     sodium_mg: 353
     availableCarb_g: 57.7
@@ -123,11 +123,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.2
-    nr: 21.9
-    lim: 11.7
+    nrf: 10.3
+    nr: 22.1
+    lim: 11.8
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 6.2
       sodium: 2
     coverage: 1
@@ -135,7 +135,7 @@ nutrition:
       - name: "ground walnuts"
         pct: 47
       - name: "stale whole-wheat crescent rolls"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,9 +143,9 @@ nutrition:
   micronutrients:
     manganese: 72
     selenium: 32
-    iron: 31
+    vitE: 30
+    iron: 30
     magnesium: 30
-    vitE: 28
     thiamin: 26
     copper: 23
     niacin: 20
@@ -158,24 +158,24 @@ nutrition:
     vitB6: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 70.2
-    ultraProcessedPct: 29.8
+    minimallyProcessedPct: 71.3
+    ultraProcessedPct: 28.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.052
+    load: 15.057
     ratios:
       oligos: 2.122
-      fructose: 13.988
-      polyols: 0
+      fructose: 13.992
+      polyols: 0.001
       lactose: 0.007
     perServing:
       fructan_g: 0.403
       gos_g: 0.234
-      excessFructose_g: 2.098
+      excessFructose_g: 2.099
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
@@ -185,7 +185,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

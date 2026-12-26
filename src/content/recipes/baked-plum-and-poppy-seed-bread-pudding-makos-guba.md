@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -97,7 +97,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 30 g honey, for the poppy seeds
@@ -112,16 +112,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 761
-    energyKj: 3185
+    energyKcal: 765
+    energyKj: 3201
     protein_g: 17
     fat_g: 36.4
-    satFat_g: 4.5
-    carbs_g: 100.4
-    fiber_g: 15.8
-    sugar_g: 46.7
+    satFat_g: 4.6
+    carbs_g: 100.5
+    fiber_g: 15.9
+    sugar_g: 46.8
     sodium_mg: 347
-    availableCarb_g: 83
+    availableCarb_g: 82.9
   glycemic:
     gi: 63
     gl: 52
@@ -143,11 +143,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
-    nr: 42.7
-    lim: 11.4
+    nrf: 31.3
+    nr: 42.8
+    lim: 11.5
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 6.5
       sodium: 2
     coverage: 1
@@ -156,8 +156,8 @@ nutrition:
         pct: 34
       - name: "whole-wheat bread rolls"
         pct: 26
-      - name: "extra virgin olive oil"
-        pct: 11
+      - name: "honey"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -165,36 +165,36 @@ nutrition:
     copper: 105
     calcium: 66
     magnesium: 57
+    vitE: 43
     thiamin: 43
-    vitE: 42
-    iron: 40
     phosphorus: 40
+    iron: 39
     zinc: 39
     potassium: 17
     selenium: 13
+    vitC: 12
     vitK: 12
-    vitC: 11
     vitB6: 11
     folate: 11
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 8.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.469
+    load: 19.484
     ratios:
-      oligos: 3.413
-      fructose: 9.521
-      polyols: 8.241
+      oligos: 3.415
+      fructose: 9.535
+      polyols: 8.242
       lactose: 0
     perServing:
-      fructan_g: 0.613
+      fructan_g: 0.614
       gos_g: 0.41
-      excessFructose_g: 1.428
+      excessFructose_g: 1.43
       lactose_g: 0
       sorbitol_g: 1.648
       mannitol_g: 0
@@ -205,7 +205,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

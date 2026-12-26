@@ -41,7 +41,7 @@ ingredients:
     note: for brushing
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 ml water
@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -128,15 +128,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1232
+    energyKcal: 301
+    energyKj: 1257
     protein_g: 7.1
     fat_g: 25.1
-    satFat_g: 3.6
+    satFat_g: 3.9
     carbs_g: 16.4
     fiber_g: 6.7
     sugar_g: 5.7
-    sodium_mg: 112
+    sodium_mg: 111
     availableCarb_g: 6.2
   glycemic:
     gi: 14
@@ -160,11 +160,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.6
-    nr: 85.6
-    lim: 8
+    nrf: 76.3
+    nr: 84.7
+    lim: 8.4
     penalties:
-      satFat: 6.1
+      satFat: 6.5
       freeSugar: 0.3
       sodium: 1.6
     coverage: 1
@@ -183,13 +183,13 @@ nutrition:
     folate: 35
     pantothenicAcid: 32
     vitB6: 28
-    vitE: 24
+    vitE: 27
     copper: 22
     manganese: 22
     choline: 20
     potassium: 18
-    iron: 17
     thiamin: 16
+    iron: 16
     riboflavin: 14
     magnesium: 13
     phosphorus: 12
@@ -203,16 +203,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.844
+    load: 38.856
     ratios:
-      oligos: 3.872
-      fructose: 1.696
+      oligos: 3.889
+      fructose: 1.699
       polyols: 35.213
       lactose: 0
     perServing:
-      fructan_g: 0.706
+      fructan_g: 0.709
       gos_g: 0.114
-      excessFructose_g: 0.254
+      excessFructose_g: 0.255
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 7.043

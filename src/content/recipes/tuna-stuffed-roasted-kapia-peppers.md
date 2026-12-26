@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 40 g parmesan, grated
@@ -96,7 +96,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -121,16 +121,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1792
-    protein_g: 34.6
+    energyKcal: 436
+    energyKj: 1822
+    protein_g: 34.4
     fat_g: 22.7
-    satFat_g: 5.7
-    carbs_g: 25.8
-    fiber_g: 5.8
-    sugar_g: 13.8
-    sodium_mg: 1081
-    availableCarb_g: 17.4
+    satFat_g: 5.9
+    carbs_g: 27.2
+    fiber_g: 5.6
+    sugar_g: 14.6
+    sodium_mg: 1079
+    availableCarb_g: 19
   glycemic:
     gi: 12
     gl: 2
@@ -146,20 +146,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 10
     band: excellent
-    nrf: 142.1
-    nr: 159.7
+    nrf: 142.3
+    nr: 159.9
     lim: 17.6
     penalties:
-      satFat: 6.6
+      satFat: 6.8
       freeSugar: 0
-      sodium: 11
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -167,23 +167,23 @@ nutrition:
       - name: "canned tuna"
         pct: 24
       - name: "parmesan"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 385
+    vitC: 389
     selenium: 164
-    vitK: 161
+    vitK: 160
     vitB12: 133
     niacin: 95
     vitB6: 73
-    vitA: 57
-    vitE: 49
+    vitA: 62
+    vitE: 55
     riboflavin: 43
     copper: 39
     folate: 35
-    iron: 34
     phosphorus: 33
+    iron: 32
     calcium: 26
     manganese: 25
     pantothenicAcid: 24
@@ -193,7 +193,7 @@ nutrition:
     thiamin: 20
     choline: 11
   processing:
-    minimallyProcessedPct: 50.3
+    minimallyProcessedPct: 51.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -201,30 +201,29 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.14
+    load: 4.145
     ratios:
-      oligos: 2.754
+      oligos: 2.759
       fructose: 2.287
-      polyols: 0.462
+      polyols: 0.463
       lactose: 0.022
     perServing:
-      fructan_g: 0.54
+      fructan_g: 0.541
       gos_g: 0.011
       excessFructose_g: 0.343
       lactose_g: 0.022
-      sorbitol_g: 0.092
+      sorbitol_g: 0.093
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -97,16 +97,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 76
-    energyKj: 318
+    energyKcal: 77
+    energyKj: 322
     protein_g: 1
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 17.6
-    fiber_g: 0.9
-    sugar_g: 10.9
+    carbs_g: 17.5
+    fiber_g: 1.5
+    sugar_g: 10.1
     sodium_mg: 45
-    availableCarb_g: 16.7
+    availableCarb_g: 16
   glycemic:
     gi: 61
     gl: 10
@@ -114,10 +114,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 69
   nutriScore:
     grade: D
-    points: 14
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -128,27 +128,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.1
-    nr: 30.3
-    lim: 26.2
+    nrf: 7
+    nr: 33
+    lim: 26
     penalties:
       satFat: 0.7
-      freeSugar: 22.9
+      freeSugar: 22.7
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 42
+        pct: 46
       - name: "gluten-free oat flour"
-        pct: 25
+        pct: 24
       - name: "dried cranberries"
-        pct: 16
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 17
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

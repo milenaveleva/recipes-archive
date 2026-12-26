@@ -138,24 +138,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1331
-    protein_g: 19.6
+    energyKcal: 319
+    energyKj: 1334
+    protein_g: 19.5
     fat_g: 6.7
     satFat_g: 1
-    carbs_g: 52.3
+    carbs_g: 50.8
     fiber_g: 11.3
-    sugar_g: 9.1
+    sugar_g: 9
     sodium_mg: 135
-    availableCarb_g: 41
+    availableCarb_g: 39.5
   glycemic:
     gi: 42
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -4
@@ -170,9 +170,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.1
-    nr: 65.6
-    lim: 3.5
+    nrf: 61.8
+    nr: 65.3
+    lim: 3.4
     penalties:
       satFat: 1.6
       freeSugar: 0
@@ -180,15 +180,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "dry lentil pasta"
-        pct: 60
+        pct: 59
       - name: "cashews"
-        pct: 20
+        pct: 21
       - name: "diced tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    thiamin: 63
+    thiamin: 62
     copper: 53
     iron: 32
     vitC: 31
@@ -205,7 +205,7 @@ nutrition:
     pantothenicAcid: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,19 +213,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.89
+    load: 18.869
     ratios:
-      oligos: 16.514
+      oligos: 16.491
       fructose: 4.603
-      polyols: 0.148
+      polyols: 0.153
       lactose: 0
     perServing:
-      fructan_g: 2.795
+      fructan_g: 2.79
       gos_g: 0.885
       excessFructose_g: 0.69
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.029
+      mannitol_g: 0.03
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:

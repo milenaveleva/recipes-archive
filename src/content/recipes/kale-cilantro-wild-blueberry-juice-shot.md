@@ -81,16 +81,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 48
-    energyKj: 201
+    energyKcal: 47
+    energyKj: 198
     protein_g: 3.7
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 9.6
+    carbs_g: 9.4
     fiber_g: 4.8
     sugar_g: 3.7
     sodium_mg: 34
-    availableCarb_g: 4.5
+    availableCarb_g: 4.4
   glycemic:
     gi: 24
     gl: 1
@@ -112,9 +112,9 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 269.5
-    nr: 274.8
-    lim: 5.2
+    nrf: 271.4
+    nr: 276.7
+    lim: 5.3
     penalties:
       satFat: 0.9
       freeSugar: 1.3
@@ -122,11 +122,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
-        pct: 37
+        pct: 38
       - name: "asparagus spears"
-        pct: 13
-      - name: "wild blueberries"
-        pct: 12
+        pct: 14
+      - name: "kale"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,19 +150,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.918
+    load: 7.899
     ratios:
-      oligos: 6.852
+      oligos: 6.832
       fructose: 1.374
-      polyols: 0.758
+      polyols: 0.76
       lactose: 0
     perServing:
-      fructan_g: 1.366
+      fructan_g: 1.362
       gos_g: 0.004
       excessFructose_g: 0.206
       lactose_g: 0
       sorbitol_g: 0.074
-      mannitol_g: 0.229
+      mannitol_g: 0.23
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

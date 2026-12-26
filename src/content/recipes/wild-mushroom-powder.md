@@ -90,8 +90,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 331
+    energyKcal: 86
+    energyKj: 360
     protein_g: 3
     fat_g: 0.5
     satFat_g: 0.1
@@ -99,44 +99,42 @@ nutrition:
     fiber_g: 3.9
     sugar_g: 0.7
     sodium_mg: 34
-    availableCarb_g: 14.2
+    availableCarb_g: 15.5
   glycemic:
-    gi: 69
-    gl: 9
-    giBand: medium
+    gi: 70
+    gl: 10
+    giBand: high
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -10
+    points: -9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 8
     band: high
-    nrf: 74.3
-    nr: 76.9
-    lim: 2.6
+    nrf: 68.3
+    nr: 70.6
+    lim: 2.4
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "dried mushrooms"
-        pct: 75
+        pct: 76
       - name: "garlic powder"
-        pct: 7
-      - name: "sheet nori, torn"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,11 +158,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.143
+    load: 6.018
     ratios:
       oligos: 5.422
       fructose: 0.124
-      polyols: 1.318
+      polyols: 1.069
       lactose: 0
     perServing:
       fructan_g: 1.05
@@ -172,16 +170,14 @@ nutrition:
       excessFructose_g: 0.019
       lactose_g: 0
       sorbitol_g: 0.073
-      mannitol_g: 0.455
+      mannitol_g: 0.355
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

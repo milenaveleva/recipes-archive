@@ -123,14 +123,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 848
-    energyKj: 3549
-    protein_g: 40.7
+    energyKcal: 817
+    energyKj: 3418
+    protein_g: 39.8
     fat_g: 32
     satFat_g: 14.5
     carbs_g: 100.1
     fiber_g: 15.4
-    sugar_g: 4.3
+    sugar_g: 4.2
     sodium_mg: 1191
     availableCarb_g: 84.8
   glycemic:
@@ -143,29 +143,29 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 9
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 3
     band: low
-    nrf: 25.2
-    nr: 40
-    lim: 14.8
+    nrf: 25.9
+    nr: 41.3
+    lim: 15.4
     penalties:
-      satFat: 8.6
+      satFat: 8.9
       freeSugar: 0.2
-      sodium: 6.1
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 53
       - name: "sheep curd cheese"
         pct: 16
       - name: "smoked parenyica cheese"
@@ -194,8 +194,8 @@ nutrition:
     vitC: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 65.5
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 64.9
+    ultraProcessedPct: 3.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

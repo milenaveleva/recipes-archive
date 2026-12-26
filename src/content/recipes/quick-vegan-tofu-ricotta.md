@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 yellow onion, chopped
@@ -78,8 +78,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 90
-    energyKj: 378
+    energyKcal: 96
+    energyKj: 400
     protein_g: 7.1
     fat_g: 5.5
     satFat_g: 0.9
@@ -98,33 +98,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 7
     band: high
-    nrf: 56.3
-    nr: 65.3
-    lim: 9
+    nrf: 52.6
+    nr: 61.3
+    lim: 8.7
     penalties:
-      satFat: 4.9
-      freeSugar: 0.6
-      sodium: 3.6
+      satFat: 4.8
+      freeSugar: 0.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 54
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
       - name: "yellow onion"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,7 +135,7 @@ nutrition:
     calcium: 13
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 39.9
+    minimallyProcessedPct: 38.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -143,16 +143,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.409
+    load: 4.414
     ratios:
-      oligos: 4.311
-      fructose: 0.196
+      oligos: 4.314
+      fructose: 0.2
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.788
       gos_g: 0.099
-      excessFructose_g: 0.029
+      excessFructose_g: 0.03
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 160
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
   - raw: 100 g plain yogurt
@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 400 g apples (about 2 large)
@@ -112,19 +112,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1579
-    protein_g: 11.4
-    fat_g: 14.4
-    satFat_g: 3.2
-    carbs_g: 55
-    fiber_g: 7.1
-    sugar_g: 22.4
+    energyKcal: 367
+    energyKj: 1533
+    protein_g: 11
+    fat_g: 13.9
+    satFat_g: 3.3
+    carbs_g: 53
+    fiber_g: 6.8
+    sugar_g: 22.3
     sodium_mg: 167
-    availableCarb_g: 47.1
+    availableCarb_g: 45.4
   glycemic:
-    gi: 53
-    gl: 25
+    gi: 52
+    gl: 24
     giBand: low
     glBand: high
     glBasis: portion
@@ -143,35 +143,39 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 33.9
-    lim: 11.6
+    nrf: 21.5
+    nr: 33.6
+    lim: 12
     penalties:
-      satFat: 4.2
-      freeSugar: 5.4
-      sodium: 1.9
+      satFat: 4.5
+      freeSugar: 5.6
+      sodium: 2
     coverage: 1
     energySources:
       - name: "quick-cooking rolled oats"
-        pct: 40
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
       - name: "eggs"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 22
-    phosphorus: 19
+    manganese: 59
+    phosphorus: 28
+    selenium: 27
+    copper: 22
+    pantothenicAcid: 19
     riboflavin: 18
     choline: 17
-    magnesium: 17
-    iron: 16
+    magnesium: 15
+    zinc: 15
     vitB12: 14
     calcium: 14
+    iron: 14
     vitE: 13
-    pantothenicAcid: 12
-    manganese: 12
+    thiamin: 13
+    vitB6: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -181,18 +185,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.788
+    load: 30.496
     ratios:
-      oligos: 0.908
+      oligos: 0.966
       fructose: 27.464
-      polyols: 1.5
+      polyols: 2.179
       lactose: 0.739
     perServing:
-      fructan_g: 0.145
-      gos_g: 0.128
+      fructan_g: 0.165
+      gos_g: 0.125
       excessFructose_g: 4.12
       lactose_g: 0.739
-      sorbitol_g: 0.3
+      sorbitol_g: 0.436
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -201,7 +205,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
@@ -209,6 +212,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

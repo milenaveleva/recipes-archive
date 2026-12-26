@@ -317,30 +317,30 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2558
-    protein_g: 14.6
-    fat_g: 17.7
+    energyKcal: 592
+    energyKj: 2478
+    protein_g: 14
+    fat_g: 17.5
     satFat_g: 8.5
-    carbs_g: 104.2
-    fiber_g: 9.8
-    sugar_g: 19.5
+    carbs_g: 99.7
+    fiber_g: 9.2
+    sugar_g: 18.7
     sodium_mg: 455
-    availableCarb_g: 93.4
+    availableCarb_g: 89.6
   glycemic:
     gi: 64
-    gl: 59
+    gl: 57
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 76
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -349,21 +349,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.4
-    nr: 50.5
-    lim: 12.1
+    nrf: 39.1
+    nr: 51.6
+    lim: 12.5
     penalties:
-      satFat: 7
-      freeSugar: 1.9
-      sodium: 3.2
-    coverage: 1
+      satFat: 7.2
+      freeSugar: 2
+      sodium: 3.3
+    coverage: 0.99
     energySources:
       - name: "brown rice"
-        pct: 48
+        pct: 46
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
       - name: "peanut butter"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -384,11 +384,11 @@ nutrition:
     potassium: 24
     folate: 23
     riboflavin: 21
-    vitE: 18
+    vitE: 17
     choline: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 85.5
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -396,16 +396,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.293
+    load: 34.289
     ratios:
-      oligos: 29.045
-      fructose: 3.36
-      polyols: 7.137
+      oligos: 29.05
+      fructose: 3.34
+      polyols: 7.138
       lactose: 0
     perServing:
       fructan_g: 5.664
       gos_g: 0.217
-      excessFructose_g: 0.504
+      excessFructose_g: 0.501
       lactose_g: 0
       sorbitol_g: 0.019
       mannitol_g: 1.409

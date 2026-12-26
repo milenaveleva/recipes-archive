@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g whole-wheat flour
@@ -116,24 +116,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2475
-    protein_g: 16.1
-    fat_g: 38.2
-    satFat_g: 7.1
-    carbs_g: 49.9
-    fiber_g: 7.4
-    sugar_g: 13.1
+    energyKcal: 583
+    energyKj: 2441
+    protein_g: 15.4
+    fat_g: 38.1
+    satFat_g: 7.6
+    carbs_g: 48.9
+    fiber_g: 7.1
+    sugar_g: 12.7
     sodium_mg: 304
-    availableCarb_g: 40.7
+    availableCarb_g: 40.2
   glycemic:
-    gi: 62
+    gi: 63
     gl: 25
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -148,32 +148,32 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 50.8
-    lim: 8.3
+    nrf: 41.4
+    nr: 50.2
+    lim: 8.8
     penalties:
-      satFat: 6
+      satFat: 6.5
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 47
       - name: "oat milk"
         pct: 19
       - name: "whole-wheat flour"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 123
-    vitK: 105
+    vitK: 104
     manganese: 68
-    vitE: 42
-    copper: 31
+    vitE: 38
+    copper: 32
     phosphorus: 28
-    thiamin: 25
     vitB6: 25
+    thiamin: 24
     pantothenicAcid: 23
     folate: 23
     selenium: 22
@@ -183,29 +183,29 @@ nutrition:
     zinc: 19
     niacin: 16
     potassium: 16
-    iron: 14
     choline: 13
+    iron: 13
   processing:
     minimallyProcessedPct: 70.9
-    ultraProcessedPct: 19.2
+    ultraProcessedPct: 19.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.531
+    load: 11.457
     ratios:
-      oligos: 3.03
+      oligos: 3.037
       fructose: 1.86
-      polyols: 8.043
+      polyols: 7.965
       lactose: 0.226
     perServing:
-      fructan_g: 0.45
+      fructan_g: 0.451
       gos_g: 0.333
       excessFructose_g: 0.279
       lactose_g: 0.226
-      sorbitol_g: 0.4
+      sorbitol_g: 0.369
       mannitol_g: 2.817
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

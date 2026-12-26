@@ -54,8 +54,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1485
+    energyKcal: 364
+    energyKj: 1522
     protein_g: 2.6
     fat_g: 0.5
     satFat_g: 0.1
@@ -85,21 +85,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.5
-    nr: 54.8
-    lim: 43.3
+    nrf: 11.2
+    nr: 53.5
+    lim: 42.2
     penalties:
       satFat: 0.1
-      freeSugar: 43
+      freeSugar: 42
       sodium: 0.2
     coverage: 0.58
     energySources:
       - name: "raw honey"
-        pct: 36
-      - name: "wild blueberry juice"
-        pct: 32
+        pct: 39
       - name: "orange juice"
         pct: 32
+      - name: "wild blueberry juice"
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -118,16 +118,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.909
+    load: 26.315
     ratios:
       oligos: 0.672
-      fructose: 27.573
+      fructose: 25.979
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.134
       gos_g: 0
-      excessFructose_g: 4.136
+      excessFructose_g: 3.897
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

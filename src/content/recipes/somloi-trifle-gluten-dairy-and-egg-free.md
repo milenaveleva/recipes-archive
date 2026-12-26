@@ -144,8 +144,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 959
+    energyKcal: 235
+    energyKj: 982
     protein_g: 2.9
     fat_g: 15.9
     satFat_g: 6.9
@@ -175,19 +175,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.5
-    nr: 19.4
-    lim: 21.9
+    nrf: -2.6
+    nr: 18.8
+    lim: 21.4
     penalties:
-      satFat: 15.1
-      freeSugar: 5
+      satFat: 14.7
+      freeSugar: 4.9
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "ground walnuts"
-        pct: 41
+        pct: 40
       - name: "coconut cream"
-        pct: 14
+        pct: 15
       - name: "reduced-fat coconut milk"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -196,7 +196,7 @@ nutrition:
     copper: 35
     manganese: 32
   processing:
-    minimallyProcessedPct: 86.3
+    minimallyProcessedPct: 85.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

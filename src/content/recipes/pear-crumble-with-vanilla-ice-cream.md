@@ -72,7 +72,7 @@ ingredients:
     note: for greasing
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -83,7 +83,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 70 g quick rolled oats
@@ -134,19 +134,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2158
-    protein_g: 7.5
-    fat_g: 23
-    satFat_g: 5.3
-    carbs_g: 77.3
+    energyKcal: 508
+    energyKj: 2125
+    protein_g: 7.4
+    fat_g: 22.8
+    satFat_g: 5.5
+    carbs_g: 76.9
     fiber_g: 11.9
     sugar_g: 42.1
     sodium_mg: 18
-    availableCarb_g: 60.8
+    availableCarb_g: 58
   glycemic:
-    gi: 51
-    gl: 31
+    gi: 52
+    gl: 30
     giBand: low
     glBand: high
     glBasis: portion
@@ -165,35 +165,35 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 28.9
-    lim: 12.2
+    nrf: 17.1
+    nr: 29.6
+    lim: 12.5
     penalties:
-      satFat: 5.1
-      freeSugar: 6.9
+      satFat: 5.4
+      freeSugar: 7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "pears"
-        pct: 25
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 78
     copper: 45
-    vitE: 29
+    vitE: 31
     magnesium: 19
     riboflavin: 18
     vitK: 16
     phosphorus: 14
     zinc: 13
     thiamin: 12
-    iron: 12
     selenium: 12
+    iron: 11
     niacin: 10
     potassium: 10
   processing:
@@ -205,18 +205,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 93.833
+    load: 93.115
     ratios:
       oligos: 1.29
       fructose: 66.079
-      polyols: 26.45
+      polyols: 25.732
       lactose: 1.317
     perServing:
       fructan_g: 0.283
       gos_g: 0.104
       excessFructose_g: 9.912
       lactose_g: 1.317
-      sorbitol_g: 5.29
+      sorbitol_g: 5.146
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -228,7 +228,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

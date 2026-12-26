@@ -94,7 +94,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 75
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
   - raw: 400 ml reduced-fat coconut milk
@@ -159,24 +159,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2287
-    protein_g: 20.8
+    energyKcal: 551
+    energyKj: 2304
+    protein_g: 20.5
     fat_g: 25.4
     satFat_g: 16.1
-    carbs_g: 67.7
-    fiber_g: 13.4
+    carbs_g: 66.5
+    fiber_g: 13.2
     sugar_g: 19.3
-    sodium_mg: 399
-    availableCarb_g: 54.3
+    sodium_mg: 398
+    availableCarb_g: 53.3
   glycemic:
-    gi: 33
-    gl: 18
+    gi: 32
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: 0
@@ -191,35 +191,35 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 53.8
-    lim: 19
+    nrf: 35.2
+    nr: 54.1
+    lim: 18.9
     penalties:
-      satFat: 14.7
+      satFat: 14.6
       freeSugar: 1.1
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 29
+        pct: 31
       - name: "green lentils"
-        pct: 21
-      - name: "chickpeas"
         pct: 20
+      - name: "chickpeas"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 148
     copper: 104
-    iron: 61
+    iron: 60
     folate: 48
+    vitC: 41
     vitB6: 41
     thiamin: 40
-    vitC: 38
     magnesium: 31
-    vitE: 29
+    vitE: 30
     pantothenicAcid: 29
-    potassium: 28
+    potassium: 29
     zinc: 28
     niacin: 27
     phosphorus: 26
@@ -228,7 +228,7 @@ nutrition:
     choline: 18
     calcium: 11
   processing:
-    minimallyProcessedPct: 59
+    minimallyProcessedPct: 56.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -236,16 +236,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.767
+    load: 14.76
     ratios:
-      oligos: 11.318
-      fructose: 6.884
-      polyols: 0.014
+      oligos: 11.32
+      fructose: 6.864
+      polyols: 0.015
       lactose: 0
     perServing:
       fructan_g: 2.022
       gos_g: 0.682
-      excessFructose_g: 1.033
+      excessFructose_g: 1.03
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0

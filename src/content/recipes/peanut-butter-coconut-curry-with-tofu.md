@@ -124,19 +124,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2049
-    protein_g: 14.7
-    fat_g: 18.5
+    energyKcal: 475
+    energyKj: 1988
+    protein_g: 14.3
+    fat_g: 18.3
     satFat_g: 7
-    carbs_g: 69.1
-    fiber_g: 5
-    sugar_g: 3.4
+    carbs_g: 65.7
+    fiber_g: 4.8
+    sugar_g: 3.3
     sodium_mg: 362
-    availableCarb_g: 64.1
+    availableCarb_g: 61
   glycemic:
     gi: 68
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
@@ -156,21 +156,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.8
-    nr: 34.3
-    lim: 10.5
+    nrf: 24.2
+    nr: 35
+    lim: 10.7
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "brown basmati or jasmine rice"
-        pct: 60
+        pct: 57
       - name: "peanut butter"
-        pct: 10
+        pct: 11
       - name: "reduced-fat coconut milk"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,24 +193,24 @@ nutrition:
     riboflavin: 13
     potassium: 11
   processing:
-    minimallyProcessedPct: 79.1
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 77
+    ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.447
+    load: 7.45
     ratios:
-      oligos: 7.392
-      fructose: 0.11
+      oligos: 7.4
+      fructose: 0.1
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.384
-      gos_g: 0.159
-      excessFructose_g: 0.016
+      gos_g: 0.16
+      excessFructose_g: 0.015
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -218,7 +218,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

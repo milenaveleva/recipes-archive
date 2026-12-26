@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil, for greasing the tin
@@ -100,21 +100,21 @@ ingredients:
     note: for greasing the tin
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 857
-    energyKj: 3586
+    energyKcal: 836
+    energyKj: 3498
     protein_g: 28.7
     fat_g: 38.8
-    satFat_g: 10
+    satFat_g: 10.3
     carbs_g: 101
     fiber_g: 16.1
     sugar_g: 3
-    sodium_mg: 526
+    sodium_mg: 525
     availableCarb_g: 84.9
   glycemic:
     gi: 67
@@ -137,17 +137,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 44.6
-    lim: 8.5
+    nrf: 37.1
+    nr: 45.9
+    lim: 8.9
     penalties:
-      satFat: 5.8
+      satFat: 6.1
       freeSugar: 0
       sodium: 2.7
     coverage: 0.86
     energySources:
       - name: "whole-wheat bread flour"
-        pct: 54
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 16
       - name: "gorgonzola"
@@ -158,8 +158,8 @@ nutrition:
     manganese: 209
     copper: 81
     thiamin: 64
+    vitE: 59
     vitA: 57
-    vitE: 57
     niacin: 55
     selenium: 54
     magnesium: 52
@@ -167,7 +167,7 @@ nutrition:
     zinc: 48
     folate: 37
     vitK: 35
-    iron: 34
+    iron: 33
     riboflavin: 30
     vitB6: 29
     vitC: 28
@@ -176,7 +176,7 @@ nutrition:
     potassium: 19
     vitB12: 11
   processing:
-    minimallyProcessedPct: 74.3
+    minimallyProcessedPct: 73.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,15 +184,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.541
+    load: 9.571
     ratios:
-      oligos: 6.894
+      oligos: 6.923
       fructose: 0.167
       polyols: 4.828
       lactose: 0.3
     perServing:
       fructan_g: 1.511
-      gos_g: 0.46
+      gos_g: 0.466
       excessFructose_g: 0.025
       lactose_g: 0.3
       sorbitol_g: 0
@@ -202,6 +202,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

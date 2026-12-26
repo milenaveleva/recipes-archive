@@ -44,7 +44,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 54 g leek greens, finely chopped
@@ -149,27 +149,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1210
-    protein_g: 13.2
+    energyKcal: 271
+    energyKj: 1134
+    protein_g: 11
     fat_g: 15.4
-    satFat_g: 2
-    carbs_g: 25
-    fiber_g: 2
-    sugar_g: 2.3
+    satFat_g: 2.1
+    carbs_g: 23
+    fiber_g: 1.8
+    sugar_g: 2.2
     sodium_mg: 326
-    availableCarb_g: 23
+    availableCarb_g: 21.1
   glycemic:
-    gi: 59
-    gl: 14
+    gi: 60
+    gl: 13
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -182,27 +182,27 @@ nutrition:
     score: 5
     band: moderate
     nrf: 34.8
-    nr: 43.1
-    lim: 8.3
+    nr: 43.8
+    lim: 9
     penalties:
-      satFat: 3.4
+      satFat: 3.8
       freeSugar: 0
-      sodium: 4.9
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 32
+        pct: 34
       - name: "russet potatoes"
-        pct: 31
+        pct: 30
       - name: "garlic-infused olive oil"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 165
     vitK: 31
-    vitE: 30
     selenium: 30
+    vitE: 29
     vitB6: 25
     copper: 23
     phosphorus: 15
@@ -213,8 +213,8 @@ nutrition:
     vitA: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 68.5
-    ultraProcessedPct: 31.5
+    minimallyProcessedPct: 66.1
+    ultraProcessedPct: 33.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

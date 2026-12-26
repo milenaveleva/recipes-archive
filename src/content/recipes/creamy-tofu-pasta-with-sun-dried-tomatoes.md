@@ -42,7 +42,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 2 cloves garlic
@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 529
-    energyKj: 2215
+    energyKcal: 532
+    energyKj: 2225
     protein_g: 24.5
-    fat_g: 22.7
-    satFat_g: 3.2
-    carbs_g: 65.4
+    fat_g: 22.6
+    satFat_g: 3.4
+    carbs_g: 62.7
     fiber_g: 10.1
-    sugar_g: 4.5
+    sugar_g: 4.3
     sodium_mg: 165
-    availableCarb_g: 55.3
+    availableCarb_g: 52.6
   glycemic:
     gi: 50
-    gl: 28
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -138,20 +138,20 @@ nutrition:
     score: 5
     band: moderate
     nrf: 35.6
-    nr: 40
-    lim: 4.4
+    nr: 40.1
+    lim: 4.6
     penalties:
-      satFat: 3
+      satFat: 3.2
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 53
+        pct: 52
       - name: "olive oil"
         pct: 23
       - name: "firm tofu"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -164,14 +164,14 @@ nutrition:
     zinc: 34
     magnesium: 32
     phosphorus: 32
-    iron: 25
+    iron: 24
     riboflavin: 19
     folate: 19
+    vitE: 18
     pantothenicAcid: 17
     vitB6: 17
-    vitE: 16
   processing:
-    minimallyProcessedPct: 79.7
+    minimallyProcessedPct: 78.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,16 +179,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.41
+    load: 2.511
     ratios:
-      oligos: 1.842
-      fructose: 1.135
+      oligos: 1.846
+      fructose: 1.328
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.343
-      gos_g: 0.117
-      excessFructose_g: 0.17
+      gos_g: 0.118
+      excessFructose_g: 0.199
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -202,6 +202,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

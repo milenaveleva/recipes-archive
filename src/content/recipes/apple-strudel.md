@@ -77,7 +77,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp whole-wheat breadcrumbs
@@ -109,7 +109,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 70
-    energyKj: 291
+    energyKj: 294
     protein_g: 1.2
     fat_g: 2.9
     satFat_g: 0.4
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.8
-    nr: 18.8
-    lim: 11.1
+    nrf: 7.7
+    nr: 18.9
+    lim: 11.2
     penalties:
-      satFat: 2.8
+      satFat: 3
       freeSugar: 5.1
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "sheets filo dough"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 26
       - name: "apples"
@@ -157,26 +157,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 94.7
+    ultraProcessedPct: 5.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.881
+    load: 4.983
     ratios:
       oligos: 0.195
-      fructose: 4.559
-      polyols: 0.225
+      fructose: 4.558
+      polyols: 0.327
       lactose: 0
     perServing:
       fructan_g: 0.034
       gos_g: 0.023
       excessFructose_g: 0.684
       lactose_g: 0
-      sorbitol_g: 0.045
+      sorbitol_g: 0.065
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

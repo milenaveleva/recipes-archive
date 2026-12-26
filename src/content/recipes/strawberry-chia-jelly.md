@@ -22,7 +22,7 @@ ingredients:
     item: strawberries
     note: hulled
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp chia seeds
@@ -55,18 +55,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 34
-    energyKj: 144
+    energyKcal: 35
+    energyKj: 145
     protein_g: 0.7
-    fat_g: 1
+    fat_g: 0.9
     satFat_g: 0.1
-    carbs_g: 6.8
-    fiber_g: 1.4
-    sugar_g: 5.3
+    carbs_g: 6.5
+    fiber_g: 1.3
+    sugar_g: 5.2
     sodium_mg: 0
-    availableCarb_g: 5.4
+    availableCarb_g: 5.2
   glycemic:
-    gi: 57
+    gi: 58
     gl: 3
     giBand: medium
     glBand: low
@@ -75,34 +75,36 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.3
-    nr: 63.9
-    lim: 26.6
+    nrf: 43.8
+    nr: 70.3
+    lim: 26.4
     penalties:
       satFat: 1.2
-      freeSugar: 25.4
-      sodium: 0.1
+      freeSugar: 25.2
+      sodium: 0
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 47
+        pct: 51
       - name: "chia seeds"
-        pct: 36
+        pct: 35
       - name: "strawberries"
-        pct: 17
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -112,16 +114,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.469
+    load: 2.031
     ratios:
       oligos: 0.145
-      fructose: 2.396
+      fructose: 1.959
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.02
       gos_g: 0.024
-      excessFructose_g: 0.359
+      excessFructose_g: 0.294
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -197,19 +197,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 431
-    energyKj: 1805
-    protein_g: 42.7
-    fat_g: 10.5
+    energyKcal: 391
+    energyKj: 1636
+    protein_g: 37
+    fat_g: 10.4
     satFat_g: 2
-    carbs_g: 40
-    fiber_g: 1.8
-    sugar_g: 3
+    carbs_g: 38.1
+    fiber_g: 1.7
+    sugar_g: 2.8
     sodium_mg: 1931
-    availableCarb_g: 38.2
+    availableCarb_g: 36.4
   glycemic:
-    gi: 38
-    gl: 15
+    gi: 40
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
@@ -226,23 +226,23 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.3
-    nr: 48.2
-    lim: 21.9
+    nrf: 26.1
+    nr: 50.2
+    lim: 24.1
     penalties:
-      satFat: 2.4
+      satFat: 2.6
       freeSugar: 0
-      sodium: 19.5
+      sodium: 21.5
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 29
+        pct: 31
       - name: "fish stock"
-        pct: 27
+        pct: 28
       - name: "skinless haddock fillet"
-        pct: 18
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -263,7 +263,7 @@ nutrition:
     vitE: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 71.9
+    minimallyProcessedPct: 70.9
     ultraProcessedPct: 0.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -271,15 +271,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.562
+    load: 6.618
     ratios:
-      oligos: 6.417
+      oligos: 6.473
       fructose: 0.064
       polyols: 0.215
       lactose: 0.012
     perServing:
       fructan_g: 1.223
-      gos_g: 0.075
+      gos_g: 0.086
       excessFructose_g: 0.01
       lactose_g: 0.012
       sorbitol_g: 0.043

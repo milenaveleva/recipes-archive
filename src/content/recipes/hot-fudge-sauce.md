@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 21 g Dutch-process cocoa powder, sifted
@@ -98,15 +98,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 790
+    energyKcal: 196
+    energyKj: 822
     protein_g: 2.3
     fat_g: 11.5
-    satFat_g: 4.4
+    satFat_g: 4.5
     carbs_g: 21.7
     fiber_g: 2.1
     sugar_g: 12.4
-    sodium_mg: 8
+    sodium_mg: 7
     availableCarb_g: 19.6
   glycemic:
     gi: 58
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.2
-    nr: 24.8
-    lim: 28
+    nrf: -3.1
+    nr: 24
+    lim: 27
     penalties:
-      satFat: 11.7
-      freeSugar: 16.1
+      satFat: 11.3
+      freeSugar: 15.5
       sodium: 0.2
     coverage: 0.79
     energySources:
       - name: "semisweet chocolate"
-        pct: 27
+        pct: 29
       - name: "honey"
-        pct: 24
+        pct: 25
       - name: "baking chocolate"
-        pct: 24
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,8 +152,8 @@ nutrition:
     iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 61.1
-    ultraProcessedPct: 38.9
+    minimallyProcessedPct: 59.7
+    ultraProcessedPct: 40.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -179,6 +179,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

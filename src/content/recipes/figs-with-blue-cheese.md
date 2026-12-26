@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -57,11 +57,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1533
+    energyKcal: 365
+    energyKj: 1528
     protein_g: 11.5
     fat_g: 21.4
-    satFat_g: 10.5
+    satFat_g: 10.7
     carbs_g: 33.6
     fiber_g: 3.8
     sugar_g: 25.6
@@ -82,18 +82,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: 8.4
-    nr: 31.1
-    lim: 22.8
+    nrf: 8.5
+    nr: 31.5
+    lim: 23
     penalties:
-      satFat: 14.4
+      satFat: 14.6
       freeSugar: 1.1
       sodium: 7.3
     coverage: 1
@@ -103,7 +103,7 @@ nutrition:
       - name: "fresh figs"
         pct: 31
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -116,28 +116,28 @@ nutrition:
     zinc: 16
     copper: 16
     vitA: 15
-    vitE: 14
+    vitE: 15
     vitK: 13
     manganese: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 47.4
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 47.7
+    ultraProcessedPct: 5.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.377
+    load: 0.386
     ratios:
-      oligos: 0.377
+      oligos: 0.386
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.054
-      gos_g: 0.022
+      gos_g: 0.024
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
@@ -147,8 +147,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

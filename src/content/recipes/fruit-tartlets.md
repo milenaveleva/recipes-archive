@@ -42,7 +42,7 @@ ingredients:
     note: chilled
     grams: 128
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp oat milk, unsweetened
@@ -154,12 +154,12 @@ nutrition:
     energyKj: 1196
     protein_g: 4
     fat_g: 15.3
-    satFat_g: 2.1
-    carbs_g: 34.5
+    satFat_g: 2.4
+    carbs_g: 34.4
     fiber_g: 3.6
     sugar_g: 13.5
-    sodium_mg: 14
-    availableCarb_g: 30.8
+    sodium_mg: 13
+    availableCarb_g: 30.7
   glycemic:
     gi: 64
     gl: 20
@@ -181,26 +181,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.3
-    nr: 25.6
-    lim: 9.3
+    nrf: 16.4
+    nr: 26.2
+    lim: 9.7
     penalties:
-      satFat: 3.7
+      satFat: 4.2
       freeSugar: 5.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "whole-wheat flour"
-        pct: 27
+        pct: 26
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 40
-    vitE: 18
+    vitE: 20
     copper: 17
     vitC: 13
     vitK: 12
@@ -214,18 +214,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.606
+    load: 4.61
     ratios:
       oligos: 1.602
       fructose: 3.612
-      polyols: 0.193
+      polyols: 0.197
       lactose: 0
     perServing:
       fructan_g: 0.344
       gos_g: 0.087
       excessFructose_g: 0.542
       lactose_g: 0
-      sorbitol_g: 0.05
+      sorbitol_g: 0.052
       mannitol_g: 0.027
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

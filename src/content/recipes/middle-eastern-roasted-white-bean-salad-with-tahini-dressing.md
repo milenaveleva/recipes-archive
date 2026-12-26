@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -135,7 +135,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cumin
@@ -160,24 +160,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 831
-    energyKj: 3477
-    protein_g: 28.9
-    fat_g: 61.2
-    satFat_g: 13.6
-    carbs_g: 50.6
-    fiber_g: 13
-    sugar_g: 10.8
-    sodium_mg: 962
-    availableCarb_g: 37.6
+    energyKcal: 849
+    energyKj: 3552
+    protein_g: 29
+    fat_g: 61.3
+    satFat_g: 14.1
+    carbs_g: 51.7
+    fiber_g: 12.7
+    sugar_g: 11.5
+    sodium_mg: 960
+    availableCarb_g: 39
   glycemic:
-    gi: 26
+    gi: 25
     gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 45
   nutriScore:
     grade: B
     points: 1
@@ -192,46 +192,46 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 47.9
+    nrf: 35.7
+    nr: 49.1
     lim: 13.4
     penalties:
-      satFat: 8.2
+      satFat: 8.3
       freeSugar: 0.1
-      sodium: 5
+      sodium: 4.9
     coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
       - name: "feta cheese"
         pct: 16
-      - name: "white beans"
-        pct: 15
+      - name: "tahini"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 174
+    vitK: 173
     copper: 116
     manganese: 86
-    vitC: 63
+    vitE: 70
+    vitC: 69
     riboflavin: 63
-    vitE: 62
     thiamin: 54
     phosphorus: 51
     zinc: 48
     folate: 46
     magnesium: 44
-    iron: 39
     calcium: 38
+    iron: 37
     vitB12: 35
     vitB6: 34
+    selenium: 34
     pantothenicAcid: 33
     potassium: 31
-    selenium: 26
+    vitA: 23
     niacin: 22
-    vitA: 17
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 84.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,19 +239,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.057
+    load: 19.719
     ratios:
-      oligos: 18.008
-      fructose: 3.333
-      polyols: 0.751
+      oligos: 18.014
+      fructose: 3.341
+      polyols: 0.054
       lactose: 0.015
     perServing:
-      fructan_g: 3.267
+      fructan_g: 3.268
       gos_g: 0.828
-      excessFructose_g: 0.5
+      excessFructose_g: 0.501
       lactose_g: 0.015
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

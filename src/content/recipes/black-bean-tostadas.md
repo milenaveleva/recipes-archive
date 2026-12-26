@@ -137,19 +137,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 752
-    protein_g: 7
+    energyKcal: 168
+    energyKj: 702
+    protein_g: 6.9
     fat_g: 2
     satFat_g: 0.6
-    carbs_g: 34.7
+    carbs_g: 34
     fiber_g: 6.6
     sugar_g: 2.8
     sodium_mg: 194
-    availableCarb_g: 28.1
+    availableCarb_g: 27.4
   glycemic:
-    gi: 45
-    gl: 13
+    gi: 46
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
@@ -169,19 +169,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    nr: 56.2
-    lim: 7.2
+    nrf: 52.2
+    nr: 59.9
+    lim: 7.7
     penalties:
-      satFat: 1.7
-      freeSugar: 0.8
-      sodium: 4.7
+      satFat: 1.8
+      freeSugar: 0.9
+      sodium: 5
     coverage: 0.67
     energySources:
       - name: "black beans"
-        pct: 50
+        pct: 48
       - name: "grain-free tortillas"
-        pct: 35
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,7 +196,7 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 60.8
+    minimallyProcessedPct: 60.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -204,16 +204,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.577
+    load: 9.665
     ratios:
       oligos: 9.035
-      fructose: 1.073
+      fructose: 1.249
       polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 1.649
       gos_g: 0.417
-      excessFructose_g: 0.161
+      excessFructose_g: 0.187
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
@@ -224,8 +224,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

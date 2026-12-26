@@ -24,7 +24,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 small red onion
@@ -130,19 +130,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1827
-    protein_g: 20.6
+    energyKcal: 426
+    energyKj: 1782
+    protein_g: 20.4
     fat_g: 16.9
-    satFat_g: 4.6
-    carbs_g: 53.3
-    fiber_g: 8.4
-    sugar_g: 9.7
-    sodium_mg: 683
-    availableCarb_g: 44.6
+    satFat_g: 4.7
+    carbs_g: 52.3
+    fiber_g: 8.3
+    sugar_g: 9.3
+    sodium_mg: 682
+    availableCarb_g: 43.6
   glycemic:
     gi: 51
-    gl: 23
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
@@ -160,21 +160,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.4
-    nr: 58.4
-    lim: 12
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 59.9
+    lim: 12.5
     penalties:
-      satFat: 5.2
+      satFat: 5.5
       freeSugar: 0
-      sodium: 6.8
+      sodium: 7
     coverage: 1
     energySources:
       - name: "whole-grain sourdough bread"
         pct: 27
       - name: "chickpeas"
-        pct: 22
+        pct: 21
       - name: "eggs"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,25 +184,25 @@ nutrition:
     selenium: 62
     vitC: 61
     copper: 56
-    vitK: 49
+    vitK: 48
     riboflavin: 46
     folate: 46
     thiamin: 40
     vitB6: 36
     choline: 30
     pantothenicAcid: 28
+    vitE: 27
     phosphorus: 27
-    vitE: 26
     niacin: 26
     vitB12: 25
-    iron: 25
     zinc: 25
+    iron: 24
     vitA: 23
     magnesium: 20
     potassium: 16
     calcium: 14
   processing:
-    minimallyProcessedPct: 57.6
+    minimallyProcessedPct: 56.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

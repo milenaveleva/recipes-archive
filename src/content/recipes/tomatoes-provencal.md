@@ -58,7 +58,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -70,8 +70,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 305
+    energyKcal: 74
+    energyKj: 309
     protein_g: 2.1
     fat_g: 3.9
     satFat_g: 0.6
@@ -95,28 +95,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 102.6
-    nr: 108.5
-    lim: 5.9
+    nrf: 101.5
+    nr: 107.7
+    lim: 6.2
     penalties:
-      satFat: 3.8
+      satFat: 4.1
       freeSugar: 0.4
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "small round tomatoes"
-        pct: 43
+        pct: 44
       - name: "garlic-infused olive oil"
         pct: 41
       - name: "fresh whole-wheat breadcrumbs"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -124,10 +124,10 @@ nutrition:
     vitC: 27
     copper: 13
     manganese: 13
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 85.4
-    ultraProcessedPct: 14.6
+    minimallyProcessedPct: 86.3
+    ultraProcessedPct: 13.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -151,9 +151,10 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

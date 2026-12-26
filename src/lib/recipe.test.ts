@@ -36,6 +36,14 @@ describe('formatIngredientAmount (display unit ≠ calc basis)', () => {
     expect(formatIngredientAmount({ quantity: 3, unit: 'teaspoons' })).toBe('3 tsp');
   });
 
+  it('shows an Australian tablespoon as the four teaspoons it holds; olive oil in US tablespoons', () => {
+    expect(formatIngredientAmount({ quantity: 2, unit: 'AU tbsp', item: 'honey', grams: 57.3, milliliters: 40 })).toBe('8 tsp');
+    expect(formatIngredientAmount({ quantity: 0.5, unit: 'AU tbsp', item: 'ground cumin' })).toBe('2 tsp');
+    expect(formatIngredientAmount({ quantity: 1, quantity2: 2, unit: 'AU tbsp', item: 'red wine vinegar' })).toBe('4–8 tsp');
+    // 2 × 20 ml = 2.7 US tablespoons, to the half spoon.
+    expect(oliveOilSpoons({ quantity: 2, unit: 'AU tbsp', item: 'extra virgin olive oil' })).toBe('2½ tbsp');
+  });
+
   it('renders spoon ranges with both bounds', () => {
     expect(formatIngredientAmount({ quantity: 1, quantity2: 2, unit: 'tbsp' })).toBe('1–2 tbsp');
   });

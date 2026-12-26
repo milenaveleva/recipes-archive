@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 64
     milliliters: 70.2373
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 180 ml oat milk, unsweetened
@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 416
-    energyKj: 1741
-    protein_g: 15.9
-    fat_g: 25.3
-    satFat_g: 8.7
-    carbs_g: 31.6
+    energyKcal: 413
+    energyKj: 1728
+    protein_g: 15.8
+    fat_g: 25.2
+    satFat_g: 8.8
+    carbs_g: 31.1
     fiber_g: 3.9
     sugar_g: 8.7
     sodium_mg: 76
-    availableCarb_g: 27.7
+    availableCarb_g: 27.3
   glycemic:
     gi: 52
     gl: 14
@@ -158,7 +158,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 47
   nutriScore:
     grade: C
     points: 5
@@ -172,17 +172,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.6
+    nrf: 13.4
     nr: 27.2
-    lim: 13.6
+    lim: 13.8
     penalties:
-      satFat: 10.4
+      satFat: 10.6
       freeSugar: 2.4
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "semi-fat quark"
-        pct: 27
+        pct: 28
       - name: "oat flour"
         pct: 17
       - name: "extra virgin olive oil"
@@ -190,31 +190,33 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 36
-    copper: 26
-    magnesium: 20
-    iron: 18
-    selenium: 16
-    phosphorus: 12
+    manganese: 47
+    copper: 30
+    magnesium: 19
+    selenium: 18
+    iron: 17
+    phosphorus: 14
     calcium: 11
+    vitE: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 88
-    ultraProcessedPct: 12
+    minimallyProcessedPct: 88.3
+    ultraProcessedPct: 11.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.339
+    load: 3.347
     ratios:
-      oligos: 0.793
+      oligos: 0.807
       fructose: 1.385
-      polyols: 0
+      polyols: 0.001
       lactose: 2.25
     perServing:
-      fructan_g: 0.134
-      gos_g: 0.104
+      fructan_g: 0.139
+      gos_g: 0.103
       excessFructose_g: 0.208
       lactose_g: 2.25
       sorbitol_g: 0
@@ -226,7 +228,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -237,6 +238,7 @@ nutrition:
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

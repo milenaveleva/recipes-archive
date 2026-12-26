@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 400
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 100 g fresh strawberries
@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 250 g semi-skimmed quark
@@ -69,24 +69,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1241
-    protein_g: 15.6
-    fat_g: 14.5
-    satFat_g: 6.2
-    carbs_g: 28.6
-    fiber_g: 5.1
-    sugar_g: 11.2
-    sodium_mg: 35
-    availableCarb_g: 23.5
+    energyKcal: 284
+    energyKj: 1187
+    protein_g: 15.5
+    fat_g: 14.2
+    satFat_g: 6.1
+    carbs_g: 25.9
+    fiber_g: 4.6
+    sugar_g: 10.7
+    sodium_mg: 33
+    availableCarb_g: 21.3
   glycemic:
-    gi: 41
-    gl: 10
+    gi: 40
+    gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -100,51 +100,52 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.8
-    nr: 65.7
-    lim: 10.9
+    nrf: 65.4
+    nr: 76.7
+    lim: 11.3
     penalties:
-      satFat: 10.4
+      satFat: 10.8
       freeSugar: 0
       sodium: 0.5
     coverage: 0.98
     energySources:
       - name: "semi-skimmed quark"
-        pct: 43
+        pct: 45
       - name: "gluten-free rolled oats"
-        pct: 26
-      - name: "frozen strawberries"
+        pct: 25
+      - name: "flaked almonds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 83
+    vitC: 107
     manganese: 76
     copper: 29
     magnesium: 17
-    vitE: 14
+    vitE: 13
     calcium: 11
+    potassium: 11
+    iron: 10
     phosphorus: 10
-    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.6
+    load: 3.406
     ratios:
       oligos: 0.7
-      fructose: 5
+      fructose: 1.111
       polyols: 0
       lactose: 2.5
     perServing:
       fructan_g: 0.14
       gos_g: 0.07
-      excessFructose_g: 0.75
+      excessFructose_g: 0.167
       lactose_g: 2.5
       sorbitol_g: 0
       mannitol_g: 0
@@ -155,7 +156,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 265 g mixed nuts
@@ -106,8 +106,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 719
+    energyKcal: 179
+    energyKj: 751
     protein_g: 4.4
     fat_g: 15.3
     satFat_g: 2.3
@@ -126,23 +126,23 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 22.2
-    nr: 30.8
-    lim: 8.5
+    nrf: 20.8
+    nr: 29.2
+    lim: 8.3
     penalties:
-      satFat: 6.6
+      satFat: 6.5
       freeSugar: 1.6
       sodium: 0.3
     coverage: 1
@@ -167,15 +167,15 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.253
+    load: 1.318
     ratios:
-      oligos: 0.953
+      oligos: 1.018
       fructose: 0.596
       polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.171
-      gos_g: 0.113
+      gos_g: 0.133
       excessFructose_g: 0.089
       lactose_g: 0
       sorbitol_g: 0.001
@@ -193,6 +193,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

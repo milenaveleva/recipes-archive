@@ -95,8 +95,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1044
+    energyKcal: 251
+    energyKj: 1051
     protein_g: 5.5
     fat_g: 9.9
     satFat_g: 1.2
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 33.5
-    lim: 9.5
+    nrf: 23
+    nr: 32.4
+    lim: 9.4
     penalties:
-      satFat: 2.4
+      satFat: 2.3
       freeSugar: 0.1
       sodium: 7
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 36
+        pct: 35
       - name: "canola oil"
-        pct: 26
+        pct: 25
       - name: "buckwheat flour"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,8 +148,8 @@ nutrition:
     phosphorus: 28
     vitB6: 17
     magnesium: 15
-    vitE: 14
     calcium: 14
+    vitE: 11
     pantothenicAcid: 11
     copper: 11
     niacin: 10
@@ -162,18 +162,18 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.826
+    load: 0.836
     ratios:
       oligos: 0.773
       fructose: 0.028
-      polyols: 0.078
+      polyols: 0.099
       lactose: 0
     perServing:
       fructan_g: 0.147
       gos_g: 0.034
       excessFructose_g: 0.004
       lactose_g: 0
-      sorbitol_g: 0.004
+      sorbitol_g: 0.009
       mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -184,6 +184,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

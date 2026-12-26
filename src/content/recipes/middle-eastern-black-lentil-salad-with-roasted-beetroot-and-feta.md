@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice
@@ -160,19 +160,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 576
-    energyKj: 2408
-    protein_g: 25.4
+    energyKcal: 573
+    energyKj: 2399
+    protein_g: 25.1
     fat_g: 33.7
-    satFat_g: 8.5
-    carbs_g: 52.9
+    satFat_g: 8.8
+    carbs_g: 52
     fiber_g: 19.2
     sugar_g: 14.5
     sodium_mg: 797
-    availableCarb_g: 33.7
+    availableCarb_g: 32.8
   glycemic:
     gi: 47
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
@@ -185,24 +185,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 5
     band: moderate
-    nrf: 38.8
-    nr: 52.3
-    lim: 13.5
+    nrf: 38.9
+    nr: 52.7
+    lim: 13.8
     penalties:
-      satFat: 7.4
+      satFat: 7.7
       freeSugar: 0.1
       sodium: 6
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "beluga lentils"
-        pct: 27
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 21
       - name: "feta cheese"
@@ -210,28 +210,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 174
+    vitK: 173
     copper: 82
     manganese: 81
     riboflavin: 78
     selenium: 73
     folate: 56
     zinc: 36
-    iron: 34
+    iron: 33
     phosphorus: 32
     vitC: 31
     vitB6: 31
     magnesium: 30
     thiamin: 29
     vitB12: 26
+    vitE: 25
     pantothenicAcid: 24
-    vitE: 23
     potassium: 23
     vitA: 21
     calcium: 20
     niacin: 13
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -243,7 +243,7 @@ nutrition:
     ratios:
       oligos: 11.305
       fructose: 3.748
-      polyols: 0
+      polyols: 0.001
       lactose: 0.011
     perServing:
       fructan_g: 1.914

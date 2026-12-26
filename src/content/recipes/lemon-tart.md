@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1½ cups gluten-free oat flour
@@ -101,7 +101,7 @@ ingredients:
     quantity: 2
     item: zest of lemons
     grams: 8
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
     prep: blended
@@ -132,7 +132,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 140 g raw cashews
@@ -165,16 +165,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 754
-    energyKj: 3154
+    energyKcal: 778
+    energyKj: 3255
     protein_g: 10.5
     fat_g: 37.8
-    satFat_g: 8.9
-    carbs_g: 102.5
+    satFat_g: 9.2
+    carbs_g: 101.7
     fiber_g: 5.6
-    sugar_g: 57.5
+    sugar_g: 57.2
     sodium_mg: 16
-    availableCarb_g: 96.9
+    availableCarb_g: 96.2
   glycemic:
     gi: 57
     gl: 55
@@ -182,7 +182,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 72
   nutriScore:
     grade: D
     points: 12
@@ -196,12 +196,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1
-    nr: 21.2
-    lim: 20.1
+    nrf: 1.1
+    nr: 20.7
+    lim: 19.7
     penalties:
       satFat: 5.9
-      freeSugar: 14.2
+      freeSugar: 13.7
       sodium: 0.1
     coverage: 0.99
     energySources:
@@ -210,7 +210,7 @@ nutrition:
       - name: "raw cashews"
         pct: 17
       - name: "+ 2 tbsp raw honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -219,10 +219,10 @@ nutrition:
     magnesium: 36
     selenium: 34
     phosphorus: 28
+    vitE: 27
     zinc: 27
-    thiamin: 26
-    vitE: 24
-    iron: 24
+    thiamin: 25
+    iron: 23
     vitC: 21
     vitK: 18
     vitB6: 16
@@ -230,7 +230,7 @@ nutrition:
     niacin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 94
+    minimallyProcessedPct: 93.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,16 +238,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.031
+    load: 28.028
     ratios:
-      oligos: 3.579
-      fructose: 26.137
+      oligos: 3.587
+      fructose: 26.131
       polyols: 0.104
       lactose: 0
     perServing:
       fructan_g: 0.299
-      gos_g: 0.767
-      excessFructose_g: 3.921
+      gos_g: 0.77
+      excessFructose_g: 3.92
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.021
@@ -261,6 +261,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

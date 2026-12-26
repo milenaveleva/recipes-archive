@@ -130,7 +130,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 pinches dried chilli flakes
@@ -146,23 +146,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 334
-    energyKj: 1398
-    protein_g: 12
-    fat_g: 16.3
-    satFat_g: 2.2
-    carbs_g: 40.6
-    fiber_g: 8.3
-    sugar_g: 10.2
+    energyKj: 1397
+    protein_g: 11.8
+    fat_g: 16.2
+    satFat_g: 2.3
+    carbs_g: 39.3
+    fiber_g: 8.2
+    sugar_g: 9.9
     sodium_mg: 38
-    availableCarb_g: 32.1
+    availableCarb_g: 30.9
   glycemic:
     gi: 46
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -1
@@ -170,26 +170,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 52.3
+    nrf: 44.5
+    nr: 52.2
     lim: 7.7
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 3.9
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 34
+        pct: 35
       - name: "whole-wheat elbow pasta"
-        pct: 28
-      - name: "frozen green peas"
+        pct: 27
+      - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -197,8 +197,8 @@ nutrition:
     copper: 68
     manganese: 61
     thiamin: 59
+    selenium: 48
     vitC: 47
-    selenium: 40
     vitK: 38
     phosphorus: 27
     niacin: 25
@@ -220,18 +220,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.271
+    load: 6.263
     ratios:
-      oligos: 3.411
-      fructose: 4.005
-      polyols: 0.532
+      oligos: 3.414
+      fructose: 4.016
+      polyols: 0.51
       lactose: 0.059
     perServing:
       fructan_g: 0.551
       gos_g: 0.28
-      excessFructose_g: 0.601
+      excessFructose_g: 0.602
       lactose_g: 0.059
-      sorbitol_g: 0.113
+      sorbitol_g: 0.104
       mannitol_g: 0.1
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

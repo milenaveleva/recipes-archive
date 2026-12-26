@@ -107,7 +107,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -131,19 +131,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 563
-    energyKj: 2355
-    protein_g: 24.4
+    energyKcal: 552
+    energyKj: 2310
+    protein_g: 24.2
     fat_g: 16.5
-    satFat_g: 4.1
-    carbs_g: 87.6
-    fiber_g: 14.1
-    sugar_g: 7.3
+    satFat_g: 4.3
+    carbs_g: 83.8
+    fiber_g: 14
+    sugar_g: 6.6
     sodium_mg: 722
-    availableCarb_g: 73.4
+    availableCarb_g: 69.7
   glycemic:
     gi: 44
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -163,13 +163,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32
-    nr: 41.4
-    lim: 9.4
+    nrf: 32.6
+    nr: 42.3
+    lim: 9.8
     penalties:
-      satFat: 3.6
+      satFat: 3.9
       freeSugar: 0.2
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "whole-wheat short pasta"
@@ -190,17 +190,17 @@ nutrition:
     niacin: 33
     thiamin: 31
     folate: 27
-    iron: 25
+    iron: 24
     riboflavin: 22
     vitB6: 22
     pantothenicAcid: 20
     vitA: 19
     calcium: 19
-    vitE: 16
+    vitE: 18
     potassium: 15
-    vitK: 14
+    vitK: 13
   processing:
-    minimallyProcessedPct: 88.2
+    minimallyProcessedPct: 87.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,19 +208,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.686
+    load: 12.094
     ratios:
-      oligos: 11.149
+      oligos: 11.156
       fructose: 0.406
-      polyols: 0.65
-      lactose: 0.019
+      polyols: 1.358
+      lactose: 0.113
     perServing:
       fructan_g: 2.073
-      gos_g: 0.474
+      gos_g: 0.475
       excessFructose_g: 0.061
-      lactose_g: 0.019
-      sorbitol_g: 0
-      mannitol_g: 0.13
+      lactose_g: 0.113
+      sorbitol_g: 0.016
+      mannitol_g: 0.256
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

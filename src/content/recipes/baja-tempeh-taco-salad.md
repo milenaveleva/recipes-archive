@@ -32,7 +32,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 10 ml lime juice
@@ -209,7 +209,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 15 ml lime juice
@@ -232,24 +232,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 582
-    energyKj: 2434
-    protein_g: 27.4
+    energyKcal: 614
+    energyKj: 2570
+    protein_g: 27.3
     fat_g: 33.8
-    satFat_g: 4.4
-    carbs_g: 51.6
+    satFat_g: 4.6
+    carbs_g: 56.9
     fiber_g: 13.2
-    sugar_g: 7.8
+    sugar_g: 7.1
     sodium_mg: 136
-    availableCarb_g: 38.3
+    availableCarb_g: 43.7
   glycemic:
-    gi: 42
-    gl: 16
+    gi: 39
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -4
@@ -257,43 +257,43 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 7
     band: high
-    nrf: 52.1
-    nr: 58
-    lim: 5.9
+    nrf: 49.4
+    nr: 55.2
+    lim: 5.7
     penalties:
       satFat: 3.8
-      freeSugar: 1.1
+      freeSugar: 1
       sodium: 1
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 30
+        pct: 33
       - name: "garlic-infused olive oil"
-        pct: 21
+        pct: 20
       - name: "corn tortilla chips"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 109
     copper: 90
-    vitK: 85
+    vitK: 84
     magnesium: 48
     thiamin: 44
-    vitE: 40
+    vitE: 42
     riboflavin: 40
     phosphorus: 40
     vitC: 39
     vitA: 36
     niacin: 34
-    iron: 34
+    iron: 33
     vitB6: 31
     folate: 26
     zinc: 25
@@ -301,33 +301,34 @@ nutrition:
     pantothenicAcid: 19
     calcium: 18
   processing:
-    minimallyProcessedPct: 48.8
-    ultraProcessedPct: 20.5
+    minimallyProcessedPct: 46.9
+    ultraProcessedPct: 20.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.875
+    load: 3.476
     ratios:
-      oligos: 1.374
-      fructose: 1.997
-      polyols: 0.191
+      oligos: 1.381
+      fructose: 2.003
+      polyols: 0.782
       lactose: 0
     perServing:
-      fructan_g: 0.191
-      gos_g: 0.165
+      fructan_g: 0.192
+      gos_g: 0.166
       excessFructose_g: 0.3
       lactose_g: 0
-      sorbitol_g: 0.027
-      mannitol_g: 0.05
+      sorbitol_g: 0.053
+      mannitol_g: 0.259
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

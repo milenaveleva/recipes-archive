@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 112 g honey
@@ -94,11 +94,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 490
+    energyKcal: 122
+    energyKj: 509
     protein_g: 1.4
     fat_g: 6.7
-    satFat_g: 1.3
+    satFat_g: 1.4
     carbs_g: 14.1
     fiber_g: 0.3
     sugar_g: 7.7
@@ -125,26 +125,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.3
-    nr: 16.5
-    lim: 20.7
+    nrf: -4
+    nr: 16.4
+    lim: 20.3
     penalties:
-      satFat: 5.5
-      freeSugar: 14.4
-      sodium: 0.8
+      satFat: 5.7
+      freeSugar: 13.9
+      sodium: 0.7
     coverage: 0.9
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 38
       - name: "honey"
-        pct: 24
+        pct: 25
       - name: "brown rice flour"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 14.7
+    minimallyProcessedPct: 84.6
+    ultraProcessedPct: 15.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -169,8 +169,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp honey
@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 medium ripe banana, thinly sliced
@@ -124,19 +124,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1233
-    protein_g: 8.4
-    fat_g: 11
+    energyKcal: 293
+    energyKj: 1227
+    protein_g: 8.1
+    fat_g: 10.8
     satFat_g: 2.3
-    carbs_g: 43.1
-    fiber_g: 3.2
+    carbs_g: 42.3
+    fiber_g: 3.1
     sugar_g: 9.9
     sodium_mg: 404
-    availableCarb_g: 39.9
+    availableCarb_g: 39.2
   glycemic:
     gi: 62
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
@@ -149,45 +149,44 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.9
-    nr: 33.2
-    lim: 12.4
+    score: 2
+    band: poor
+    nrf: 20.2
+    nr: 32.8
+    lim: 12.6
     penalties:
-      satFat: 3.8
+      satFat: 4
       freeSugar: 2.6
       sodium: 6
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 30
-      - name: "rolled oats"
-        pct: 21
       - name: "extra virgin olive oil"
+        pct: 21
+      - name: "rolled oats"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 46
-    phosphorus: 32
+    manganese: 65
+    phosphorus: 36
     calcium: 20
-    vitB6: 16
-    magnesium: 16
-    riboflavin: 15
-    pantothenicAcid: 14
-    selenium: 12
-    vitE: 11
-    thiamin: 10
-    niacin: 10
+    vitB6: 18
+    pantothenicAcid: 17
+    riboflavin: 16
+    copper: 16
+    magnesium: 15
+    thiamin: 14
+    zinc: 14
+    selenium: 14
+    vitE: 12
+    niacin: 11
     vitB12: 10
-    iron: 10
-    zinc: 10
-    copper: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -197,18 +196,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.543
+    load: 4.562
     ratios:
-      oligos: 0.81
+      oligos: 0.834
       fructose: 1.615
-      polyols: 0
+      polyols: 0.014
       lactose: 3.33
     perServing:
-      fructan_g: 0.135
-      gos_g: 0.074
+      fructan_g: 0.144
+      gos_g: 0.073
       excessFructose_g: 0.242
       lactose_g: 3.33
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -221,8 +220,11 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

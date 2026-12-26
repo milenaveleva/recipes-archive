@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 160 g honey
@@ -103,15 +103,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 476
+    energyKcal: 118
+    energyKj: 495
     protein_g: 1.2
     fat_g: 5.2
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 16.9
     fiber_g: 0.7
     sugar_g: 6
-    sodium_mg: 30
+    sodium_mg: 29
     availableCarb_g: 16.2
   glycemic:
     gi: 62
@@ -123,7 +123,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 0.84
@@ -134,28 +134,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.2
-    nr: 17.5
-    lim: 17.4
+    nrf: 0.3
+    nr: 17.2
+    lim: 16.9
     penalties:
       satFat: 5.3
-      freeSugar: 11
+      freeSugar: 10.5
       sodium: 1.1
     coverage: 0.84
     energySources:
       - name: "brown rice flour"
-        pct: 31
+        pct: 30
       - name: "olive oil"
         pct: 26
       - name: "mini semisweet chocolate chips"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 18
   processing:
-    minimallyProcessedPct: 77.7
-    ultraProcessedPct: 19.3
+    minimallyProcessedPct: 76.5
+    ultraProcessedPct: 20.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -180,8 +180,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

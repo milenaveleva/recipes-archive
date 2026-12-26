@@ -64,19 +64,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1242
-    protein_g: 12.3
-    fat_g: 2.3
+    energyKcal: 274
+    energyKj: 1145
+    protein_g: 12
+    fat_g: 2.2
     satFat_g: 0.4
-    carbs_g: 57.7
-    fiber_g: 7.3
-    sugar_g: 2.7
+    carbs_g: 55.1
+    fiber_g: 7.2
+    sugar_g: 2.4
     sodium_mg: 7
-    availableCarb_g: 50.4
+    availableCarb_g: 47.9
   glycemic:
     gi: 56
-    gl: 28
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
@@ -89,14 +89,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 34.9
+    nrf: 36.7
+    nr: 37.5
     lim: 0.8
     penalties:
       satFat: 0.7
@@ -109,7 +109,7 @@ nutrition:
       - name: "chickpeas"
         pct: 14
       - name: "pinto beans"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

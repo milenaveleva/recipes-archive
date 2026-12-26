@@ -183,30 +183,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1798
-    protein_g: 23.6
-    fat_g: 9.2
+    energyKcal: 421
+    energyKj: 1762
+    protein_g: 23.1
+    fat_g: 9.1
     satFat_g: 1
-    carbs_g: 70.8
-    fiber_g: 12
-    sugar_g: 11.4
+    carbs_g: 67.6
+    fiber_g: 11.8
+    sugar_g: 11.1
     sodium_mg: 641
-    availableCarb_g: 58.7
+    availableCarb_g: 55.7
   glycemic:
-    gi: 37
-    gl: 21
+    gi: 36
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -2
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 0.79
   inflammation:
     score: -1.7
     band: anti-inflammatory
@@ -215,21 +215,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.8
-    nr: 80.9
-    lim: 8.1
+    nrf: 73.9
+    nr: 82.1
+    lim: 8.3
     penalties:
       satFat: 1.4
       freeSugar: 0.2
-      sodium: 6.5
-    coverage: 0.8
+      sodium: 6.6
+    coverage: 0.79
     energySources:
       - name: "red lentils"
-        pct: 53
+        pct: 51
       - name: "hemp seeds"
-        pct: 17
+        pct: 19
       - name: "butternut squash"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -252,7 +252,7 @@ nutrition:
     riboflavin: 12
     vitK: 11
   processing:
-    minimallyProcessedPct: 92.5
+    minimallyProcessedPct: 91.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -260,15 +260,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.214
+    load: 22.22
     ratios:
-      oligos: 17.438
+      oligos: 17.444
       fructose: 0.529
       polyols: 9.013
       lactose: 0.009
     perServing:
       fructan_g: 3.027
-      gos_g: 0.827
+      gos_g: 0.828
       excessFructose_g: 0.079
       lactose_g: 0.009
       sorbitol_g: 0

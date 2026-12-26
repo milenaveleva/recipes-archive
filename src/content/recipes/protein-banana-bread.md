@@ -126,8 +126,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1328
+    energyKcal: 327
+    energyKj: 1367
     protein_g: 22.2
     fat_g: 7
     satFat_g: 3.1
@@ -155,21 +155,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.9
-    nr: 51.1
-    lim: 11.2
+    nrf: 38.7
+    nr: 49.6
+    lim: 10.9
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "pea protein powder"
         pct: 26
       - name: "oat flour"
-        pct: 26
+        pct: 25
       - name: "Medjool dates"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,26 +186,26 @@ nutrition:
     potassium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 61.1
-    ultraProcessedPct: 38.9
+    minimallyProcessedPct: 61.4
+    ultraProcessedPct: 38.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.319
+    load: 2.336
     ratios:
       oligos: 1.985
       fructose: 0.017
-      polyols: 0.361
+      polyols: 0.395
       lactose: 0.291
     perServing:
       fructan_g: 0.304
       gos_g: 0.195
       excessFructose_g: 0.003
       lactose_g: 0.291
-      sorbitol_g: 0.072
+      sorbitol_g: 0.079
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -217,6 +217,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

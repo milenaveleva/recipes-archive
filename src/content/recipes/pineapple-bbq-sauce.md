@@ -105,16 +105,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 176
+    energyKcal: 43
+    energyKj: 179
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
-    carbs_g: 10.8
+    carbs_g: 10.7
     fiber_g: 0.1
-    sugar_g: 9.8
+    sugar_g: 9.7
     sodium_mg: 86
-    availableCarb_g: 10.7
+    availableCarb_g: 10.5
   glycemic:
     gi: 60
     gl: 6
@@ -136,25 +136,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -27.1
-    nr: 21.8
-    lim: 48.8
+    nrf: -23.4
+    nr: 26
+    lim: 49.4
     penalties:
       satFat: 0
-      freeSugar: 40
-      sodium: 8.8
+      freeSugar: 40.7
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 73
+        pct: 78
       - name: "ketchup"
-        pct: 18
+        pct: 14
       - name: "fresh pineapple"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 82.1
+    minimallyProcessedPct: 85.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -162,15 +162,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.764
+    load: 3.776
     ratios:
-      oligos: 0.136
+      oligos: 0.161
       fructose: 3.696
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.025
-      gos_g: 0.002
+      fructan_g: 0.027
+      gos_g: 0.005
       excessFructose_g: 0.554
       lactose_g: 0
       sorbitol_g: 0

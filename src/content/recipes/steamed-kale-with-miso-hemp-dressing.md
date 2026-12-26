@@ -159,53 +159,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 437
-    protein_g: 5.9
+    energyKcal: 107
+    energyKj: 446
+    protein_g: 5.8
     fat_g: 5.2
     satFat_g: 0.7
-    carbs_g: 11.6
-    fiber_g: 4
-    sugar_g: 5.7
+    carbs_g: 11.1
+    fiber_g: 3.9
+    sugar_g: 5.6
     sodium_mg: 222
-    availableCarb_g: 7.6
+    availableCarb_g: 7.2
   glycemic:
-    gi: 45
+    gi: 46
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 62
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 9
     band: excellent
-    nrf: 111.3
-    nr: 132.4
-    lim: 21.1
+    nrf: 108.6
+    nr: 129.3
+    lim: 20.7
     penalties:
       satFat: 3.3
-      freeSugar: 8.5
-      sodium: 9.2
+      freeSugar: 8.4
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 26
+        pct: 28
       - name: "pumpkin seeds"
         pct: 22
       - name: "kale"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -232,16 +232,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.903
+    load: 2.907
     ratios:
-      oligos: 1.229
-      fructose: 2.029
+      oligos: 1.231
+      fructose: 2.031
       polyols: 0.258
       lactose: 0.004
     perServing:
       fructan_g: 0.202
       gos_g: 0.094
-      excessFructose_g: 0.304
+      excessFructose_g: 0.305
       lactose_g: 0.004
       sorbitol_g: 0.052
       mannitol_g: 0
@@ -252,9 +252,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

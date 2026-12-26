@@ -133,21 +133,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 270
-    energyKj: 1128
-    protein_g: 11.8
-    fat_g: 4.1
+    energyKcal: 262
+    energyKj: 1095
+    protein_g: 11.5
+    fat_g: 3.8
     satFat_g: 0.5
-    carbs_g: 50.9
-    fiber_g: 6.9
-    sugar_g: 7.6
+    carbs_g: 48.8
+    fiber_g: 6.8
+    sugar_g: 7.5
     sodium_mg: 565
-    availableCarb_g: 44
+    availableCarb_g: 42
   glycemic:
     gi: 45
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 68
@@ -158,28 +158,28 @@ nutrition:
     version: "2023"
     coverage: 0.76
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 53.3
-    lim: 10.7
+    nrf: 43.6
+    nr: 54.5
+    lim: 11
     penalties:
       satFat: 1.2
       freeSugar: 0.4
-      sodium: 9.1
+      sodium: 9.4
     coverage: 0.76
     energySources:
       - name: "quinoa"
-        pct: 56
+        pct: 54
       - name: "black beans"
-        pct: 21
+        pct: 19
       - name: "canned sweet corn"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -198,7 +198,7 @@ nutrition:
     niacin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 80.8
+    minimallyProcessedPct: 77.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -206,18 +206,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.251
+    load: 4.255
     ratios:
-      oligos: 3.899
+      oligos: 3.903
       fructose: 0.188
       polyols: 0.516
       lactose: 0
     perServing:
       fructan_g: 0.643
-      gos_g: 0.325
+      gos_g: 0.326
       excessFructose_g: 0.028
       lactose_g: 0
-      sorbitol_g: 0.166
+      sorbitol_g: 0.167
       mannitol_g: 0.04
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

@@ -51,9 +51,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp Dijon mustard
@@ -76,16 +76,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1198
-    energyKj: 5012
-    protein_g: 72.5
-    fat_g: 85.7
+    energyKcal: 1170
+    energyKj: 4893
+    protein_g: 69.4
+    fat_g: 84.6
     satFat_g: 46.7
-    carbs_g: 35.1
+    carbs_g: 35.4
     fiber_g: 5.3
     sugar_g: 4
     sodium_mg: 1722
-    availableCarb_g: 29.8
+    availableCarb_g: 30.1
   glycemic:
     gi: 48
     gl: 14
@@ -93,7 +93,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: E
     points: 20
@@ -107,21 +107,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.4
-    nr: 38.6
-    lim: 26.2
+    nrf: 11.9
+    nr: 38.8
+    lim: 26.9
     penalties:
-      satFat: 19.5
+      satFat: 20
       freeSugar: 0.5
-      sodium: 6.3
+      sodium: 6.4
     coverage: 0.71
     energySources:
       - name: "Comté"
-        pct: 34
+        pct: 35
       - name: "Gruyère"
         pct: 26
       - name: "slices whole-grain sourdough bread"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,9 +135,9 @@ nutrition:
     riboflavin: 76
     vitA: 43
     magnesium: 35
-    vitE: 34
+    vitE: 31
     thiamin: 31
-    vitK: 26
+    vitK: 25
     niacin: 24
     pantothenicAcid: 20
     vitB6: 17
@@ -145,15 +145,15 @@ nutrition:
     iron: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 9.4
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 9
+    ultraProcessedPct: 16.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.936
+    load: 7.937
     ratios:
       oligos: 3.346
       fructose: 6.259
@@ -173,7 +173,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 avocado
@@ -148,16 +148,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1944
+    energyKcal: 460
+    energyKj: 1926
     protein_g: 19.2
     fat_g: 29.2
-    satFat_g: 11.5
-    carbs_g: 36.4
-    fiber_g: 11.4
+    satFat_g: 11.6
+    carbs_g: 37.1
+    fiber_g: 12.1
     sugar_g: 7.8
-    sodium_mg: 1238
-    availableCarb_g: 22.8
+    sodium_mg: 1237
+    availableCarb_g: 22.9
   glycemic:
     gi: 42
     gl: 10
@@ -173,26 +173,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 65.6
-    lim: 24.3
+    nrf: 42.2
+    nr: 66.9
+    lim: 24.7
     penalties:
-      satFat: 12.4
+      satFat: 12.6
       freeSugar: 0.4
-      sodium: 11.6
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "feta"
         pct: 29
       - name: "whole-wheat tortillas"
-        pct: 27
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -215,32 +215,32 @@ nutrition:
     niacin: 27
     manganese: 26
     potassium: 23
+    vitE: 22
     magnesium: 22
-    vitE: 21
     choline: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 39.9
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 41.2
+    ultraProcessedPct: 4.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.219
+    load: 14.923
     ratios:
-      oligos: 4.034
+      oligos: 4.047
       fructose: 1.842
-      polyols: 21.312
+      polyols: 11.01
       lactose: 0.096
     perServing:
-      fructan_g: 0.636
+      fructan_g: 0.638
       gos_g: 0.281
       excessFructose_g: 0.276
       lactose_g: 0.096
-      sorbitol_g: 0.007
-      mannitol_g: 4.256
+      sorbitol_g: 0.023
+      mannitol_g: 4.381
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

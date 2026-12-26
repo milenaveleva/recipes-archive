@@ -103,24 +103,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 813
-    energyKj: 3403
-    protein_g: 48.7
-    fat_g: 38.4
-    satFat_g: 7.9
-    carbs_g: 66
-    fiber_g: 3.8
+    energyKcal: 725
+    energyKj: 3035
+    protein_g: 46.3
+    fat_g: 32.8
+    satFat_g: 6.6
+    carbs_g: 62.9
+    fiber_g: 3.6
     sugar_g: 1.3
     sodium_mg: 413
-    availableCarb_g: 62.2
+    availableCarb_g: 59.3
   glycemic:
     gi: 61
-    gl: 38
+    gl: 36
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: 0
@@ -133,23 +133,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.8
-    nr: 31.9
+    nrf: 28
+    nr: 35
     lim: 7.1
     penalties:
-      satFat: 4.8
+      satFat: 4.6
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 51
+        pct: 48
       - name: "brown jasmine rice"
-        pct: 36
+        pct: 37
       - name: "sesame oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -175,7 +175,7 @@ nutrition:
     vitA: 11
     vitK: 11
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,16 +183,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.002
+    load: 7.985
     ratios:
       oligos: 7.888
-      fructose: 0.214
+      fructose: 0.181
       polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 1.511
       gos_g: 0.103
-      excessFructose_g: 0.032
+      excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
@@ -200,7 +200,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

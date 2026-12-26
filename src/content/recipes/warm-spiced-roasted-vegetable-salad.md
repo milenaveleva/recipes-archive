@@ -166,8 +166,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 362
-    energyKj: 1514
+    energyKcal: 377
+    energyKj: 1578
     protein_g: 12.5
     fat_g: 3
     satFat_g: 0.5
@@ -191,26 +191,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 10
     band: excellent
-    nrf: 217.1
-    nr: 228.9
-    lim: 11.8
+    nrf: 208.4
+    nr: 219.7
+    lim: 11.3
     penalties:
       satFat: 0.7
-      freeSugar: 8.8
-      sodium: 2.3
+      freeSugar: 8.4
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "butternut squash"
         pct: 35
       - name: "carrot"
-        pct: 15
+        pct: 13
       - name: "zucchini"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -244,19 +244,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.198
+    load: 36.585
     ratios:
-      oligos: 23.181
+      oligos: 23.186
       fructose: 12.237
-      polyols: 19.371
+      polyols: 12.755
       lactose: 0
     perServing:
-      fructan_g: 4.333
+      fructan_g: 4.334
       gos_g: 0.303
       excessFructose_g: 1.836
       lactose_g: 0
-      sorbitol_g: 0.009
-      mannitol_g: 3.865
+      sorbitol_g: 0.149
+      mannitol_g: 4.953
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

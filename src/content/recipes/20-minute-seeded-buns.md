@@ -82,9 +82,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 687
-    protein_g: 7.2
+    energyKcal: 163
+    energyKj: 682
+    protein_g: 7.1
     fat_g: 12.6
     satFat_g: 5.5
     carbs_g: 8.5
@@ -107,17 +107,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 55.1
-    lim: 22.5
+    nrf: 32.8
+    nr: 55.5
+    lim: 22.7
     penalties:
-      satFat: 16.7
+      satFat: 16.8
       freeSugar: 0
       sodium: 5.9
     coverage: 1
@@ -125,7 +125,7 @@ nutrition:
       - name: "cream cheese"
         pct: 44
       - name: "eggs"
-        pct: 29
+        pct: 28
       - name: "flaxseed"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,7 +142,7 @@ nutrition:
     pantothenicAcid: 11
     vitB12: 11
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 55.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -150,15 +150,15 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.897
+    load: 0.901
     ratios:
-      oligos: 0.308
+      oligos: 0.318
       fructose: 0
       polyols: 0
       lactose: 0.743
     perServing:
       fructan_g: 0.048
-      gos_g: 0.044
+      gos_g: 0.047
       excessFructose_g: 0
       lactose_g: 0.743
       sorbitol_g: 0
@@ -167,7 +167,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

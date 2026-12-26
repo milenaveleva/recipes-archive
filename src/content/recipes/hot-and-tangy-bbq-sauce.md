@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
   - raw: 64 g spring onion greens, finely chopped
@@ -195,7 +195,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 56
-    energyKj: 234
+    energyKj: 235
     protein_g: 0.4
     fat_g: 2.7
     satFat_g: 0.4
@@ -219,48 +219,48 @@ nutrition:
     version: "2023"
     coverage: 0.82
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 2.8
-    nr: 40.8
-    lim: 38
+    nrf: 2.9
+    nr: 41.9
+    lim: 39
     penalties:
-      satFat: 3.3
-      freeSugar: 21.7
-      sodium: 12.9
-    coverage: 0.96
+      satFat: 3.7
+      freeSugar: 22.5
+      sodium: 12.8
+    coverage: 0.85
     energySources:
       - name: "garlic-infused olive oil"
         pct: 40
       - name: "honey"
-        pct: 28
+        pct: 31
       - name: "ketchup"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 77
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.847
+    load: 2.946
     ratios:
-      oligos: 0.79
-      fructose: 2.447
+      oligos: 0.81
+      fructose: 2.536
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.149
-      gos_g: 0.009
-      excessFructose_g: 0.367
+      fructan_g: 0.15
+      gos_g: 0.012
+      excessFructose_g: 0.38
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -271,7 +271,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

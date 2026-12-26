@@ -61,9 +61,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 g whole-wheat flour
@@ -121,18 +121,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1487
-    protein_g: 17.1
-    fat_g: 17.8
-    satFat_g: 7.5
+    energyKcal: 346
+    energyKj: 1448
+    protein_g: 16.6
+    fat_g: 17.4
+    satFat_g: 7.6
     carbs_g: 33.2
     fiber_g: 4.8
     sugar_g: 7.2
     sodium_mg: 646
-    availableCarb_g: 28.3
+    availableCarb_g: 28.4
   glycemic:
-    gi: 63
+    gi: 64
     gl: 18
     giBand: medium
     glBand: low
@@ -151,27 +151,27 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 58.2
-    lim: 18.8
+    nrf: 40.2
+    nr: 59.6
+    lim: 19.4
     penalties:
-      satFat: 10.6
+      satFat: 10.9
       freeSugar: 0.3
-      sodium: 7.9
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "trappista cheese"
         pct: 38
       - name: "leeks"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 101
+    vitK: 100
     manganese: 59
     copper: 35
     calcium: 33
@@ -191,17 +191,17 @@ nutrition:
     niacin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 46.6
-    ultraProcessedPct: 14.4
+    minimallyProcessedPct: 47.1
+    ultraProcessedPct: 14
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 49.109
+    load: 49.111
     ratios:
-      oligos: 46.956
+      oligos: 46.958
       fructose: 4.205
       polyols: 0.011
       lactose: 0.09
@@ -219,9 +219,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

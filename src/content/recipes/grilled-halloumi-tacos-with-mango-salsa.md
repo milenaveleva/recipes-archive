@@ -80,7 +80,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 907
-    energyKj: 3795
-    protein_g: 30.3
-    fat_g: 62.5
-    satFat_g: 24.9
-    carbs_g: 62.4
-    fiber_g: 10.1
-    sugar_g: 17.9
+    energyKcal: 847
+    energyKj: 3543
+    protein_g: 29.3
+    fat_g: 55
+    satFat_g: 23.9
+    carbs_g: 64.4
+    fiber_g: 11.5
+    sugar_g: 18.3
     sodium_mg: 1255
-    availableCarb_g: 52.3
+    availableCarb_g: 52.9
   glycemic:
     gi: 42
     gl: 22
@@ -122,7 +122,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 10
@@ -135,48 +135,48 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
-    nr: 39.3
-    lim: 19.8
+    score: 3
+    band: low
+    nrf: 22.7
+    nr: 43.3
+    lim: 20.6
     penalties:
-      satFat: 13.7
+      satFat: 14.1
       freeSugar: 0.1
-      sodium: 6
+      sodium: 6.4
     coverage: 0.84
     energySources:
       - name: "halloumi"
-        pct: 38
+        pct: 40
       - name: "corn tortillas"
-        pct: 18
+        pct: 20
       - name: "ripe avocado"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     calcium: 74
-    phosphorus: 73
-    folate: 64
-    vitC: 60
-    copper: 50
+    phosphorus: 74
+    vitC: 72
+    folate: 65
+    copper: 51
     selenium: 45
-    vitK: 43
-    zinc: 39
-    riboflavin: 36
-    vitE: 35
+    vitK: 44
+    zinc: 40
+    riboflavin: 37
+    vitB6: 36
     vitA: 34
-    vitB6: 34
     pantothenicAcid: 32
-    magnesium: 28
-    manganese: 26
+    vitE: 29
+    magnesium: 29
+    manganese: 27
+    niacin: 21
     vitB12: 21
-    niacin: 20
-    potassium: 18
+    potassium: 19
     thiamin: 17
     iron: 11
   processing:
-    minimallyProcessedPct: 43.5
+    minimallyProcessedPct: 40.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -184,18 +184,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.265
+    load: 23.151
     ratios:
       oligos: 9.455
-      fructose: 17.81
-      polyols: 0.165
+      fructose: 17.842
+      polyols: 0.02
       lactose: 1.125
     perServing:
       fructan_g: 1.781
       gos_g: 0.11
-      excessFructose_g: 2.672
+      excessFructose_g: 2.676
       lactose_g: 1.125
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -208,7 +208,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -40,7 +40,7 @@ ingredients:
     note: divided
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: 150 g cherry tomatoes, halved
@@ -49,7 +49,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 9 g cilantro, chopped
@@ -88,18 +88,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 50
-    energyKj: 208
-    protein_g: 0.9
+    energyKcal: 53
+    energyKj: 221
+    protein_g: 1
     fat_g: 3.4
-    satFat_g: 0.4
-    carbs_g: 4.8
+    satFat_g: 0.5
+    carbs_g: 5.2
     fiber_g: 1.1
-    sugar_g: 2.5
-    sodium_mg: 2
-    availableCarb_g: 3.7
+    sugar_g: 2.7
+    sodium_mg: 1
+    availableCarb_g: 4.1
   glycemic:
-    gi: 49
+    gi: 46
     gl: 2
     giBand: low
     glBand: low
@@ -113,32 +113,32 @@ nutrition:
     version: "2023"
     coverage: 0.46
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 70.6
-    nr: 80.2
-    lim: 9.6
+    nrf: 71.2
+    nr: 81.4
+    lim: 10.1
     penalties:
-      satFat: 9.2
+      satFat: 9.8
       freeSugar: 0.2
-      sodium: 0.2
+      sodium: 0.1
     coverage: 0.46
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 53
+        pct: 51
       - name: "sweet corn kernels"
-        pct: 28
-      - name: "poblano pepper"
-        pct: 8
+        pct: 29
+      - name: "cherry tomatoes"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 23
+    vitC: 24
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -148,9 +148,9 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.904
+    load: 0.905
     ratios:
-      oligos: 0.252
+      oligos: 0.253
       fructose: 0.392
       polyols: 0.386
       lactose: 0
@@ -165,9 +165,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

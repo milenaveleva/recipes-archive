@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp chopped fresh parsley
@@ -83,16 +83,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 972
-    protein_g: 13.4
+    energyKcal: 221
+    energyKj: 926
+    protein_g: 13.1
     fat_g: 4.1
-    satFat_g: 0.6
-    carbs_g: 37.2
+    satFat_g: 0.7
+    carbs_g: 35.8
     fiber_g: 5.9
     sugar_g: 3.6
     sodium_mg: 834
-    availableCarb_g: 31.2
+    availableCarb_g: 29.9
   glycemic:
     gi: 30
     gl: 9
@@ -115,21 +115,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 40.7
-    lim: 17.5
+    nrf: 23.8
+    nr: 42.3
+    lim: 18.5
     penalties:
-      satFat: 1.4
+      satFat: 1.6
       freeSugar: 0.5
-      sodium: 15.6
+      sodium: 16.4
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 76
+        pct: 74
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
       - name: "vegetable stock"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -145,7 +145,7 @@ nutrition:
     riboflavin: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 94
+    minimallyProcessedPct: 93.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -153,15 +153,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.567
+    load: 10.577
     ratios:
-      oligos: 10.105
+      oligos: 10.115
       fructose: 0.924
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.737
-      gos_g: 0.511
+      gos_g: 0.513
       excessFructose_g: 0.139
       lactose_g: 0
       sorbitol_g: 0
@@ -170,12 +170,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

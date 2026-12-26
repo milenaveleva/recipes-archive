@@ -248,16 +248,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2052
-    protein_g: 9.3
+    energyKcal: 494
+    energyKj: 2066
+    protein_g: 9.2
     fat_g: 27.3
     satFat_g: 5.6
-    carbs_g: 60.1
-    fiber_g: 15.9
+    carbs_g: 62.8
+    fiber_g: 18.5
     sugar_g: 15
     sodium_mg: 217
-    availableCarb_g: 42.7
+    availableCarb_g: 42.8
   glycemic:
     gi: 42
     gl: 17
@@ -268,31 +268,31 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 9
     band: excellent
-    nrf: 87.4
-    nr: 95.3
+    nrf: 88.7
+    nr: 96.6
     lim: 7.9
     penalties:
-      satFat: 5.7
+      satFat: 5.6
       freeSugar: 0.3
       sodium: 1.9
     coverage: 0.91
     energySources:
       - name: "avocados"
-        pct: 49
+        pct: 50
       - name: "corn tortillas"
-        pct: 27
+        pct: 26
       - name: "orange"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -318,7 +318,7 @@ nutrition:
     zinc: 20
     choline: 11
   processing:
-    minimallyProcessedPct: 73
+    minimallyProcessedPct: 74.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -326,11 +326,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.77
+    load: 19.88
     ratios:
       oligos: 17.031
       fructose: 1.595
-      polyols: 3.884
+      polyols: 4.104
       lactose: 0
     perServing:
       fructan_g: 3.243
@@ -338,7 +338,7 @@ nutrition:
       excessFructose_g: 0.239
       lactose_g: 0
       sorbitol_g: 0.128
-      mannitol_g: 1.426
+      mannitol_g: 1.514
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

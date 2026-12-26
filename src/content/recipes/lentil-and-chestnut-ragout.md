@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sweet paprika
@@ -148,24 +148,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2763
-    protein_g: 30.8
+    energyKcal: 628
+    energyKj: 2629
+    protein_g: 30.3
     fat_g: 11
-    satFat_g: 1.7
-    carbs_g: 113.3
-    fiber_g: 17.7
-    sugar_g: 14.7
+    satFat_g: 1.9
+    carbs_g: 110.7
+    fiber_g: 17.6
+    sugar_g: 14.5
     sodium_mg: 738
-    availableCarb_g: 95.6
+    availableCarb_g: 93.1
   glycemic:
     gi: 37
-    gl: 35
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -1
@@ -180,17 +180,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 48.1
-    lim: 6.8
+    nrf: 43.1
+    nr: 50.2
+    lim: 7.2
     penalties:
-      satFat: 1.3
+      satFat: 1.5
       freeSugar: 0.6
-      sodium: 4.9
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 47
+        pct: 46
       - name: "roasted chestnuts"
         pct: 19
       - name: "slices crusty whole-wheat bread"
@@ -200,7 +200,7 @@ nutrition:
   micronutrients:
     manganese: 132
     copper: 98
-    vitK: 92
+    vitK: 91
     thiamin: 69
     folate: 67
     vitB6: 51
@@ -214,12 +214,12 @@ nutrition:
     niacin: 30
     magnesium: 24
     potassium: 24
-    vitE: 23
+    vitE: 22
     selenium: 22
     choline: 19
     calcium: 12
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 16.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,30 +227,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.202
+    load: 25.572
     ratios:
-      oligos: 22.456
+      oligos: 22.555
       fructose: 5.127
-      polyols: 0.334
+      polyols: 0.875
       lactose: 0.031
     perServing:
-      fructan_g: 3.872
-      gos_g: 1.205
+      fructan_g: 3.873
+      gos_g: 1.233
       excessFructose_g: 0.769
       lactose_g: 0.031
-      sorbitol_g: 0.007
-      mannitol_g: 0.06
+      sorbitol_g: 0.039
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

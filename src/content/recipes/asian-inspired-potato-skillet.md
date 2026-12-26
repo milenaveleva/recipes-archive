@@ -178,19 +178,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2016
-    protein_g: 13.7
-    fat_g: 1
+    energyKcal: 445
+    energyKj: 1861
+    protein_g: 13
+    fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 111.2
-    fiber_g: 14.5
-    sugar_g: 28.2
+    carbs_g: 102.9
+    fiber_g: 13.7
+    sugar_g: 27.6
     sodium_mg: 409
-    availableCarb_g: 96.7
+    availableCarb_g: 89.2
   glycemic:
     gi: 70
-    gl: 68
+    gl: 62
     giBand: high
     glBand: high
     glBasis: meal
@@ -203,26 +203,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 7
     band: high
-    nrf: 60.1
-    nr: 71.5
-    lim: 11.5
+    nrf: 64.2
+    nr: 76.6
+    lim: 12.4
     penalties:
       satFat: 0.2
-      freeSugar: 7.6
-      sodium: 3.7
+      freeSugar: 8.2
+      sodium: 4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 72
+        pct: 69
       - name: "raw honey"
-        pct: 13
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -244,7 +244,7 @@ nutrition:
     choline: 14
     selenium: 12
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -252,19 +252,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.719
+    load: 14.67
     ratios:
-      oligos: 10.414
-      fructose: 8.082
-      polyols: 0.529
+      oligos: 10.418
+      fructose: 8.072
+      polyols: 0.432
       lactose: 0
     perServing:
       fructan_g: 2.023
       gos_g: 0.06
-      excessFructose_g: 1.212
+      excessFructose_g: 1.211
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.088
+      mannitol_g: 0.069
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

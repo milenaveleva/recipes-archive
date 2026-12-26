@@ -107,8 +107,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 18
-    energyKj: 77
+    energyKcal: 20
+    energyKj: 86
     protein_g: 0
     fat_g: 0
     satFat_g: 0
@@ -132,25 +132,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -22.2
-    nr: 30
-    lim: 52.3
+    nrf: -20
+    nr: 27
+    lim: 47
     penalties:
       satFat: 0.1
-      freeSugar: 51.5
-      sodium: 0.7
+      freeSugar: 46.3
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 92
+        pct: 90
       - name: "lemon juice"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:

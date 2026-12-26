@@ -30,7 +30,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp black pepper, freshly ground
@@ -45,8 +45,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 830
+    energyKcal: 199
+    energyKj: 832
     protein_g: 4.8
     fat_g: 2.4
     satFat_g: 0.4
@@ -78,16 +78,16 @@ nutrition:
     score: 5
     band: moderate
     nrf: 39.1
-    nr: 40.3
-    lim: 1.2
+    nr: 40.4
+    lim: 1.3
     penalties:
-      satFat: 0.9
+      satFat: 1
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 90
+        pct: 89
       - name: "olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -130,6 +130,7 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

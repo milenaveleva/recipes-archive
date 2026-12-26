@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -84,24 +84,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2078
+    energyKcal: 491
+    energyKj: 2052
     protein_g: 19.1
     fat_g: 19.7
-    satFat_g: 4.5
-    carbs_g: 67.5
+    satFat_g: 4.7
+    carbs_g: 64.9
     fiber_g: 11.4
-    sugar_g: 5.1
+    sugar_g: 5
     sodium_mg: 214
-    availableCarb_g: 55.9
+    availableCarb_g: 53.4
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -1
@@ -116,19 +116,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 43.8
-    lim: 6.4
+    nrf: 37.2
+    nr: 43.9
+    lim: 6.7
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,7 +136,7 @@ nutrition:
   micronutrients:
     selenium: 122
     manganese: 115
-    vitK: 80
+    vitK: 79
     copper: 50
     vitC: 37
     niacin: 31
@@ -148,12 +148,12 @@ nutrition:
     thiamin: 25
     calcium: 19
     pantothenicAcid: 18
-    vitE: 17
     riboflavin: 17
     iron: 16
+    vitE: 15
     vitA: 10
   processing:
-    minimallyProcessedPct: 88.2
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -161,18 +161,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.167
+    load: 3.039
     ratios:
       oligos: 2.572
       fructose: 0.359
-      polyols: 0.814
+      polyols: 0.558
       lactose: 0.017
     perServing:
       fructan_g: 0.535
       gos_g: 0.035
       excessFructose_g: 0.054
       lactose_g: 0.017
-      sorbitol_g: 0.163
+      sorbitol_g: 0.112
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -184,6 +184,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

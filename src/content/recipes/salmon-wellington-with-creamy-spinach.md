@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 shallot
@@ -96,7 +96,7 @@ ingredients:
     item: lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 1 egg yolk
@@ -135,16 +135,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2439
-    protein_g: 25.9
-    fat_g: 38.1
-    satFat_g: 15.6
+    energyKcal: 553
+    energyKj: 2314
+    protein_g: 25
+    fat_g: 35.9
+    satFat_g: 15.1
     carbs_g: 33.6
     fiber_g: 2.3
-    sugar_g: 3.4
+    sugar_g: 3.2
     sodium_mg: 519
-    availableCarb_g: 31.4
+    availableCarb_g: 31.3
   glycemic:
     gi: 47
     gl: 15
@@ -160,34 +160,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 33.1
-    lim: 17.6
+    nrf: 16.3
+    nr: 34.4
+    lim: 18.1
     penalties:
-      satFat: 13.3
+      satFat: 13.6
       freeSugar: 0.4
-      sodium: 3.9
+      sodium: 4.1
     coverage: 0.68
     energySources:
       - name: "sheets puff pastry"
-        pct: 45
+        pct: 47
       - name: "salmon fillet"
-        pct: 30
+        pct: 26
       - name: "cream cheese"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 153
     vitB12: 101
-    niacin: 52
+    niacin: 51
     selenium: 49
     vitD: 44
     vitB6: 39
@@ -207,24 +207,24 @@ nutrition:
     copper: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 39.8
-    ultraProcessedPct: 45.3
+    minimallyProcessedPct: 36.9
+    ultraProcessedPct: 47.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.222
+    load: 5.218
     ratios:
-      oligos: 4.602
-      fructose: 0.23
+      oligos: 4.6
+      fructose: 0.225
       polyols: 0
       lactose: 1.009
     perServing:
-      fructan_g: 0.876
+      fructan_g: 0.875
       gos_g: 0.163
-      excessFructose_g: 0.035
+      excessFructose_g: 0.034
       lactose_g: 1.009
       sorbitol_g: 0
       mannitol_g: 0

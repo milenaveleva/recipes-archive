@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 52.5
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 300 ml oat milk, unsweetened
@@ -78,7 +78,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 350
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp honey
@@ -114,15 +114,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 545
-    energyKj: 2279
+    energyKj: 2280
     protein_g: 14.1
-    fat_g: 15.1
-    satFat_g: 2.1
-    carbs_g: 95.1
-    fiber_g: 11.7
-    sugar_g: 23.5
-    sodium_mg: 34
-    availableCarb_g: 83.4
+    fat_g: 15
+    satFat_g: 2.2
+    carbs_g: 94.2
+    fiber_g: 11.5
+    sugar_g: 23.2
+    sodium_mg: 33
+    availableCarb_g: 82.7
   glycemic:
     gi: 59
     gl: 49
@@ -130,7 +130,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 30
   nutriScore:
     grade: A
     points: 0
@@ -142,13 +142,13 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
-    nr: 34.5
-    lim: 8.8
+    nrf: 27
+    nr: 36
+    lim: 9
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 6.6
       sodium: 0.3
     coverage: 1
@@ -158,16 +158,16 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 14
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 35
     magnesium: 31
-    vitC: 28
     iron: 25
     manganese: 24
+    vitE: 17
     copper: 17
-    vitE: 16
     folate: 15
     thiamin: 13
     potassium: 12
@@ -183,16 +183,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.669
+    load: 10.308
     ratios:
       oligos: 4.509
-      fructose: 9.414
+      fructose: 8.053
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.915
       gos_g: 0.437
-      excessFructose_g: 1.412
+      excessFructose_g: 1.208
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

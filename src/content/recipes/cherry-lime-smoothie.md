@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1162
+    energyKcal: 291
+    energyKj: 1217
     protein_g: 3.5
     fat_g: 0.8
     satFat_g: 0.2
@@ -92,30 +92,30 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: E
-    points: 10
+    points: 11
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 43.6
-    lim: 9.8
+    nrf: 32.3
+    nr: 41.7
+    lim: 9.4
     penalties:
       satFat: 0.3
-      freeSugar: 9.4
-      sodium: 0.1
+      freeSugar: 9
+      sodium: 0
     coverage: 1
     energySources:
       - name: "bananas"
         pct: 38
       - name: "pitted sweet cherries"
-        pct: 35
+        pct: 34
       - name: "Medjool dates"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,18 +138,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.007
+    load: 14.848
     ratios:
       oligos: 4.494
       fructose: 0.034
-      polyols: 16.726
+      polyols: 12.567
       lactose: 0
     perServing:
       fructan_g: 0.887
       gos_g: 0.012
       excessFructose_g: 0.005
       lactose_g: 0
-      sorbitol_g: 3.345
+      sorbitol_g: 2.513
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -158,6 +158,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

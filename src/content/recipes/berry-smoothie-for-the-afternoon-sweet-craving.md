@@ -87,8 +87,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1030
+    energyKcal: 253
+    energyKj: 1059
     protein_g: 5
     fat_g: 2.3
     satFat_g: 0.5
@@ -112,26 +112,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 8
     band: high
-    nrf: 70.1
-    nr: 79.6
-    lim: 9.5
+    nrf: 68.2
+    nr: 77.5
+    lim: 9.2
     penalties:
       satFat: 0.9
-      freeSugar: 6.4
-      sodium: 2.2
+      freeSugar: 6.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "frozen or fresh blueberries"
-        pct: 44
+        pct: 45
       - name: "ripe banana"
-        pct: 29
+        pct: 30
       - name: "ground ginger"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,33 +154,33 @@ nutrition:
     thiamin: 12
     zinc: 10
   processing:
-    minimallyProcessedPct: 94.2
-    ultraProcessedPct: 5.8
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 5.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.481
+    load: 3.511
     ratios:
       oligos: 2.543
       fructose: 1.874
-      polyols: 0.002
+      polyols: 0.062
       lactose: 0
     perServing:
       fructan_g: 0.483
       gos_g: 0.037
       excessFructose_g: 0.281
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.012
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

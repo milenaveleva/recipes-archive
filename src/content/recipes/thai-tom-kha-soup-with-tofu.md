@@ -96,7 +96,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: boiled
   - raw: 30 ml lime juice
@@ -140,27 +140,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1254
-    protein_g: 20.7
-    fat_g: 21.4
-    satFat_g: 9.6
-    carbs_g: 12.3
-    fiber_g: 3.3
-    sugar_g: 6.7
+    energyKcal: 283
+    energyKj: 1183
+    protein_g: 20.6
+    fat_g: 17.6
+    satFat_g: 9
+    carbs_g: 12.4
+    fiber_g: 3.4
+    sugar_g: 7.5
     sodium_mg: 683
-    availableCarb_g: 9
+    availableCarb_g: 8.3
   glycemic:
-    gi: 23
+    gi: 24
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 37
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -172,21 +172,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
-    nr: 61.6
-    lim: 28.3
+    nrf: 37.6
+    nr: 66.5
+    lim: 28.9
     penalties:
-      satFat: 16
-      freeSugar: 2.3
-      sodium: 9.9
+      satFat: 15.9
+      freeSugar: 2.5
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 48
+        pct: 54
       - name: "reduced-fat coconut milk"
-        pct: 27
-      - name: "red chilli"
-        pct: 11
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,18 +194,19 @@ nutrition:
     selenium: 40
     vitK: 30
     riboflavin: 27
-    iron: 25
-    phosphorus: 23
+    iron: 26
+    phosphorus: 24
     magnesium: 22
     thiamin: 21
     zinc: 20
     pantothenicAcid: 18
-    niacin: 16
+    niacin: 17
     folate: 14
+    vitC: 13
+    vitB6: 13
     potassium: 13
-    vitB6: 12
   processing:
-    minimallyProcessedPct: 21.7
+    minimallyProcessedPct: 11.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -215,19 +214,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.107
+    load: 7.742
     ratios:
-      oligos: 6.142
-      fructose: 1.829
-      polyols: 2.099
+      oligos: 6.147
+      fructose: 1.431
+      polyols: 1.759
       lactose: 0
     perServing:
       fructan_g: 1.142
-      gos_g: 0.176
-      excessFructose_g: 0.274
+      gos_g: 0.177
+      excessFructose_g: 0.215
       lactose_g: 0
-      sorbitol_g: 0.059
-      mannitol_g: 0.781
+      sorbitol_g: 0.044
+      mannitol_g: 0.66
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -235,7 +234,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

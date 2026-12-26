@@ -60,7 +60,7 @@ ingredients:
   - raw: zest of 1 organic lemon
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 1 bunch fresh parsley
@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 clove garlic
@@ -100,19 +100,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2572
-    protein_g: 23
+    energyKcal: 607
+    energyKj: 2541
+    protein_g: 22.7
     fat_g: 22.9
-    satFat_g: 5.9
-    carbs_g: 87.4
-    fiber_g: 13.6
-    sugar_g: 10.9
+    satFat_g: 6.1
+    carbs_g: 84.3
+    fiber_g: 13.5
+    sugar_g: 10.3
     sodium_mg: 222
-    availableCarb_g: 73.8
+    availableCarb_g: 70.7
   glycemic:
     gi: 48
-    gl: 35
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -132,28 +132,28 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.9
-    nr: 52.6
-    lim: 6.7
+    nrf: 45.8
+    nr: 52.7
+    lim: 7
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 0.4
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "ricotta cheese"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 282
+    vitK: 281
     manganese: 161
     selenium: 134
-    copper: 72
+    copper: 73
     vitC: 65
     niacin: 46
     riboflavin: 45
@@ -165,30 +165,30 @@ nutrition:
     pantothenicAcid: 32
     folate: 31
     iron: 31
-    vitE: 26
+    vitE: 24
     potassium: 22
     calcium: 21
     vitA: 20
     vitB12: 18
   processing:
-    minimallyProcessedPct: 75.5
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 75.7
+    ultraProcessedPct: 11.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.302
+    load: 9.281
     ratios:
-      oligos: 4.214
-      fructose: 6.807
+      oligos: 4.2
+      fructose: 6.794
       polyols: 0.319
       lactose: 0.138
     perServing:
-      fructan_g: 0.85
+      fructan_g: 0.847
       gos_g: 0.093
-      excessFructose_g: 1.021
+      excessFructose_g: 1.019
       lactose_g: 0.138
       sorbitol_g: 0.077
       mannitol_g: 0.051
@@ -196,14 +196,13 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

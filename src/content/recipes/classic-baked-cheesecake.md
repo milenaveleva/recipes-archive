@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp extra virgin olive oil, for the tin
@@ -42,7 +42,7 @@ ingredients:
     note: for the tin
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -82,11 +82,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1601
-    protein_g: 9.4
+    energyKcal: 384
+    energyKj: 1605
+    protein_g: 9.2
     fat_g: 29
-    satFat_g: 14.7
+    satFat_g: 14.8
     carbs_g: 22.3
     fiber_g: 1.4
     sugar_g: 12
@@ -113,17 +113,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.8
+    nrf: -6.9
     nr: 20.6
-    lim: 27.4
+    lim: 27.5
     penalties:
-      satFat: 19.2
+      satFat: 19.3
       freeSugar: 4.9
       sodium: 3.3
     coverage: 0.89
     energySources:
       - name: "plain cream cheese"
-        pct: 61
+        pct: 60
       - name: "sugar-free wholemeal biscuits"
         pct: 13
       - name: "extra virgin olive oil"
@@ -139,7 +139,7 @@ nutrition:
     pantothenicAcid: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 39.5
+    minimallyProcessedPct: 39.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -168,6 +168,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

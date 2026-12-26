@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp honey
@@ -121,11 +121,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1242
-    protein_g: 5.8
-    fat_g: 18.7
-    satFat_g: 2.3
+    energyKcal: 296
+    energyKj: 1240
+    protein_g: 5.7
+    fat_g: 18.6
+    satFat_g: 2.6
     carbs_g: 32.5
     fiber_g: 12
     sugar_g: 18.2
@@ -153,29 +153,29 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.8
-    nr: 60.1
-    lim: 5.4
+    nrf: 55
+    nr: 60.7
+    lim: 5.8
     penalties:
-      satFat: 4
+      satFat: 4.4
       freeSugar: 1.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
       - name: "aubergines"
-        pct: 25
+        pct: 23
       - name: "pine nuts"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 77
+    vitK: 76
     manganese: 68
     copper: 48
     vitC: 34
-    vitE: 26
+    vitE: 29
     vitB6: 25
     potassium: 23
     folate: 21
@@ -196,18 +196,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.282
+    load: 16.457
     ratios:
       oligos: 15.728
       fructose: 1.458
-      polyols: 1.65
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.995
       gos_g: 0.166
       excessFructose_g: 0.219
       lactose_g: 0
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -219,6 +219,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

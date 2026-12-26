@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 ml vegetable broth
@@ -129,7 +129,7 @@ ingredients:
     note: for the bread
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g brie
@@ -143,12 +143,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2374
-    protein_g: 17.9
-    fat_g: 32.8
-    satFat_g: 9.8
-    carbs_g: 54.1
+    energyKcal: 570
+    energyKj: 2385
+    protein_g: 17.3
+    fat_g: 32.7
+    satFat_g: 10.1
+    carbs_g: 54
     fiber_g: 5.1
     sugar_g: 7.3
     sodium_mg: 1100
@@ -168,24 +168,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 35.9
-    lim: 17.3
+    nrf: 17.9
+    nr: 35.3
+    lim: 17.4
     penalties:
-      satFat: 8.7
+      satFat: 8.9
       freeSugar: 0.2
       sodium: 8.4
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 24
       - name: "brie"
@@ -201,40 +201,40 @@ nutrition:
     folate: 42
     niacin: 41
     pantothenicAcid: 37
-    vitE: 35
+    vitE: 34
     manganese: 32
     vitB6: 31
     phosphorus: 28
     zinc: 28
     calcium: 24
     vitA: 20
-    iron: 20
     magnesium: 20
+    iron: 19
     vitB12: 18
     potassium: 18
     vitC: 13
   processing:
-    minimallyProcessedPct: 38
-    ultraProcessedPct: 10
+    minimallyProcessedPct: 39.1
+    ultraProcessedPct: 10.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.555
+    load: 34.704
     ratios:
-      oligos: 31.108
+      oligos: 31.116
       fructose: 2.465
-      polyols: 4.428
+      polyols: 4.713
       lactose: 0
     perServing:
       fructan_g: 5.894
-      gos_g: 0.42
+      gos_g: 0.421
       excessFructose_g: 0.37
       lactose_g: 0
       sorbitol_g: 0.092
-      mannitol_g: 1.679
+      mannitol_g: 1.793
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

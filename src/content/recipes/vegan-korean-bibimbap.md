@@ -180,24 +180,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1884
-    protein_g: 11.6
-    fat_g: 11
+    energyKcal: 432
+    energyKj: 1808
+    protein_g: 11.2
+    fat_g: 10.7
     satFat_g: 1.7
-    carbs_g: 79.6
-    fiber_g: 7.7
+    carbs_g: 76.6
+    fiber_g: 7.6
     sugar_g: 10.5
     sodium_mg: 322
-    availableCarb_g: 71.6
+    availableCarb_g: 68.7
   glycemic:
     gi: 64
-    gl: 46
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -212,19 +212,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53
-    nr: 59.5
-    lim: 6.5
+    nrf: 54.9
+    nr: 61.7
+    lim: 6.8
     penalties:
       satFat: 1.9
-      freeSugar: 1.5
-      sodium: 3.1
+      freeSugar: 1.6
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 65
+        pct: 62
       - name: "sesame oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -256,26 +256,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.806
+    load: 8.777
     ratios:
-      oligos: 6.814
+      oligos: 6.818
       fructose: 3.363
-      polyols: 0.622
+      polyols: 0.556
       lactose: 0
     perServing:
-      fructan_g: 1.299
-      gos_g: 0.094
+      fructan_g: 1.298
+      gos_g: 0.095
       excessFructose_g: 0.504
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.108
+      sorbitol_g: 0.033
+      mannitol_g: 0.19
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

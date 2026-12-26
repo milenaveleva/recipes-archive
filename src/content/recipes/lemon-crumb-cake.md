@@ -41,7 +41,7 @@ ingredients:
     item: lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -53,7 +53,7 @@ ingredients:
     note: chilled
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 218 g brown rice flour
@@ -82,7 +82,7 @@ ingredients:
     item: olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 167 g honey, divided
@@ -102,7 +102,7 @@ ingredients:
     item: lemon zest
     grams: 9
     milliliters: 22.1802
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -176,21 +176,21 @@ ingredients:
     item: olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
-    protein_g: 4.4
+    energyKcal: 304
+    energyKj: 1271
+    protein_g: 4.3
     fat_g: 15.7
-    satFat_g: 2.7
-    carbs_g: 36.8
+    satFat_g: 2.9
+    carbs_g: 36.7
     fiber_g: 1.2
-    sugar_g: 15.9
+    sugar_g: 15.8
     sodium_mg: 63
-    availableCarb_g: 35.6
+    availableCarb_g: 35.5
   glycemic:
     gi: 63
     gl: 22
@@ -212,29 +212,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.1
-    nr: 16.7
-    lim: 15.6
+    nrf: 1.2
+    nr: 16.9
+    lim: 15.7
     penalties:
-      satFat: 4.4
-      freeSugar: 10.3
+      satFat: 4.7
+      freeSugar: 10.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 39
       - name: "brown rice flour"
-        pct: 32
+        pct: 31
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 46
-    vitE: 16
+    vitE: 18
     vitB6: 12
-    pantothenicAcid: 11
     niacin: 10
+    pantothenicAcid: 10
     phosphorus: 10
     selenium: 10
   processing:
@@ -246,17 +246,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.588
+    load: 6.638
     ratios:
-      oligos: 0.067
-      fructose: 6.45
+      oligos: 0.065
+      fructose: 6.445
       polyols: 0
-      lactose: 0.209
+      lactose: 0.321
     perServing:
       fructan_g: 0.002
       gos_g: 0.017
       excessFructose_g: 0.967
-      lactose_g: 0.209
+      lactose_g: 0.321
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -265,6 +265,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, chopped
@@ -89,24 +89,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 47
-    energyKj: 195
+    energyKcal: 46
+    energyKj: 191
     protein_g: 0.1
     fat_g: 2.3
-    satFat_g: 0.3
-    carbs_g: 6.9
-    fiber_g: 0.7
-    sugar_g: 5.3
+    satFat_g: 0.4
+    carbs_g: 6.4
+    fiber_g: 0.6
+    sugar_g: 5.1
     sodium_mg: 29
-    availableCarb_g: 6.1
+    availableCarb_g: 5.8
   glycemic:
     gi: 60
-    gl: 4
+    gl: 3
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 3
@@ -114,31 +114,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 3.1
-    nr: 25
-    lim: 21.9
+    nrf: 0.9
+    nr: 23.7
+    lim: 22.8
     penalties:
-      satFat: 3.4
-      freeSugar: 15.7
-      sodium: 2.7
+      satFat: 3.9
+      freeSugar: 16.1
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 43
+        pct: 44
       - name: "honey"
-        pct: 29
+        pct: 32
       - name: "cranberries"
-        pct: 19
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -148,7 +148,7 @@ nutrition:
     lowFodmap: false
     load: 1.97
     ratios:
-      oligos: 0.288
+      oligos: 0.289
       fructose: 1.825
       polyols: 0
       lactose: 0
@@ -165,10 +165,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

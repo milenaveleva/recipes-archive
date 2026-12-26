@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -113,19 +113,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 658
-    energyKj: 2752
-    protein_g: 26.4
+    energyKcal: 653
+    energyKj: 2731
+    protein_g: 26
     fat_g: 36
-    satFat_g: 10.6
-    carbs_g: 63.3
+    satFat_g: 10.7
+    carbs_g: 60.7
     fiber_g: 9.1
-    sugar_g: 3.4
-    sodium_mg: 478
-    availableCarb_g: 54.2
+    sugar_g: 3.3
+    sodium_mg: 477
+    availableCarb_g: 51.6
   glycemic:
     gi: 48
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -145,17 +145,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.5
+    nrf: 27.3
     nr: 38.7
-    lim: 11.2
+    lim: 11.4
     penalties:
-      satFat: 8
+      satFat: 8.2
       freeSugar: 0
       sodium: 3.2
     coverage: 0.89
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 43
+        pct: 42
       - name: "gorgonzola or other blue cheese"
         pct: 18
       - name: "walnuts"
@@ -173,8 +173,8 @@ nutrition:
     magnesium: 37
     vitA: 35
     folate: 32
-    vitE: 29
     riboflavin: 29
+    vitE: 28
     calcium: 27
     thiamin: 26
     vitB6: 23
@@ -184,25 +184,25 @@ nutrition:
     vitC: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 66.9
-    ultraProcessedPct: 8.7
+    minimallyProcessedPct: 66.7
+    ultraProcessedPct: 8.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.274
+    load: 3.311
     ratios:
       oligos: 3.044
       fructose: 0.444
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 0.509
       gos_g: 0.176
       excessFructose_g: 0.067
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

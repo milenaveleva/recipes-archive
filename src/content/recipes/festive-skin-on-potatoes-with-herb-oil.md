@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g dill, fresh
@@ -83,14 +83,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1931
+    energyKcal: 456
+    energyKj: 1910
     protein_g: 8.2
     fat_g: 19.2
-    satFat_g: 2.7
+    satFat_g: 3
     carbs_g: 67
     fiber_g: 8.4
-    sugar_g: 3.5
+    sugar_g: 3.4
     sodium_mg: 28
     availableCarb_g: 58.6
   glycemic:
@@ -115,34 +115,34 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.7
-    nr: 49.9
-    lim: 3.2
+    nrf: 47.3
+    nr: 50.9
+    lim: 3.6
     penalties:
-      satFat: 2.9
+      satFat: 3.3
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "roasting potatoes"
-        pct: 63
+        pct: 61
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 91
+    vitK: 90
     vitC: 77
     vitB6: 64
     copper: 49
     potassium: 36
     manganese: 28
     niacin: 25
+    vitE: 22
     thiamin: 22
     magnesium: 22
     pantothenicAcid: 21
-    iron: 21
-    vitE: 19
+    iron: 20
     phosphorus: 18
     folate: 17
     zinc: 11
@@ -176,7 +176,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -184,7 +183,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

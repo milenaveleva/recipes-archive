@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp dried oregano
@@ -94,24 +94,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1362
-    protein_g: 16.6
+    energyKcal: 309
+    energyKj: 1294
+    protein_g: 16.2
     fat_g: 4.6
     satFat_g: 0.7
-    carbs_g: 58.8
-    fiber_g: 9.8
-    sugar_g: 4.9
+    carbs_g: 55.6
+    fiber_g: 9.7
+    sugar_g: 4.6
     sodium_mg: 31
-    availableCarb_g: 49
+    availableCarb_g: 46
   glycemic:
-    gi: 47
-    gl: 23
+    gi: 46
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 27
   nutriScore:
     grade: A
     points: -4
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.7
-    nr: 52.1
-    lim: 1.4
+    nrf: 52.6
+    nr: 54.2
+    lim: 1.6
     penalties:
-      satFat: 1
+      satFat: 1.1
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "yellow split peas"
-        pct: 65
+        pct: 66
       - name: "potatoes"
-        pct: 18
+        pct: 16
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,26 +170,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.645
+    load: 8.952
     ratios:
-      oligos: 8.268
+      oligos: 8.272
       fructose: 0.429
-      polyols: 0.325
+      polyols: 0.93
       lactose: 0
     perServing:
-      fructan_g: 1.437
+      fructan_g: 1.438
       gos_g: 0.466
       excessFructose_g: 0.064
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.065
+      sorbitol_g: 0.035
+      mannitol_g: 0.337
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

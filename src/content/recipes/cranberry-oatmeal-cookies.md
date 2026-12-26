@@ -109,58 +109,58 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 90
-    energyKj: 375
+    energyKcal: 87
+    energyKj: 365
     protein_g: 1.8
-    fat_g: 0.9
+    fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 19.6
-    fiber_g: 1.7
-    sugar_g: 9.1
+    carbs_g: 19.3
+    fiber_g: 2.3
+    sugar_g: 8.2
     sodium_mg: 12
-    availableCarb_g: 17.9
+    availableCarb_g: 17
   glycemic:
-    gi: 59
-    gl: 11
+    gi: 60
+    gl: 10
     giBand: medium
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 63
   nutriScore:
     grade: C
-    points: 8
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.1
-    nr: 26.4
-    lim: 16.3
+    nrf: 12.8
+    nr: 29.5
+    lim: 16.7
     penalties:
       satFat: 0.9
-      freeSugar: 14.8
+      freeSugar: 15.2
       sodium: 0.6
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 32
       - name: "raw honey"
-        pct: 27
+        pct: 30
+      - name: "rolled oats"
+        pct: 29
       - name: "oat flour"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 23
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,8 +187,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp tomato paste
@@ -131,16 +131,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1461
-    protein_g: 19.8
+    energyKcal: 334
+    energyKj: 1396
+    protein_g: 19.5
     fat_g: 5.3
-    satFat_g: 0.8
-    carbs_g: 61.1
+    satFat_g: 0.9
+    carbs_g: 59.4
     fiber_g: 14.9
-    sugar_g: 5.3
+    sugar_g: 4.9
     sodium_mg: 840
-    availableCarb_g: 46.2
+    availableCarb_g: 44.5
   glycemic:
     gi: 37
     gl: 17
@@ -163,21 +163,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52
-    nr: 64.1
-    lim: 12
+    nrf: 54
+    nr: 66.7
+    lim: 12.7
     penalties:
-      satFat: 1.2
+      satFat: 1.4
       freeSugar: 0.4
-      sodium: 10.5
+      sodium: 11
     coverage: 1
     energySources:
       - name: "red kidney beans"
-        pct: 36
+        pct: 34
       - name: "white beans"
         pct: 33
       - name: "whole-wheat flour"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -200,7 +200,7 @@ nutrition:
     niacin: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 95.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,15 +208,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.438
+    load: 14.448
     ratios:
-      oligos: 13.657
+      oligos: 13.667
       fructose: 1.459
       polyols: 0.103
       lactose: 0
     perServing:
       fructan_g: 2.425
-      gos_g: 0.934
+      gos_g: 0.936
       excessFructose_g: 0.219
       lactose_g: 0
       sorbitol_g: 0.021
@@ -225,7 +225,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

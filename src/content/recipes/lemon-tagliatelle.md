@@ -65,7 +65,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 10 g fresh basil
@@ -103,24 +103,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 529
-    energyKj: 2215
+    energyKcal: 522
+    energyKj: 2184
     protein_g: 23.5
     fat_g: 22.8
-    satFat_g: 7.8
-    carbs_g: 62.1
+    satFat_g: 8
+    carbs_g: 59.5
     fiber_g: 7.8
-    sugar_g: 2.9
+    sugar_g: 2.8
     sodium_mg: 573
-    availableCarb_g: 54.3
+    availableCarb_g: 51.7
   glycemic:
     gi: 49
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 3
@@ -135,19 +135,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 35.5
-    lim: 12.3
+    nrf: 23.1
+    nr: 35.7
+    lim: 12.6
     penalties:
-      satFat: 7.4
+      satFat: 7.7
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 53
       - name: "Parmesan"
-        pct: 19
+        pct: 18
       - name: "olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,7 +155,7 @@ nutrition:
   micronutrients:
     selenium: 124
     manganese: 109
-    copper: 44
+    copper: 45
     calcium: 35
     phosphorus: 34
     niacin: 29
@@ -167,12 +167,12 @@ nutrition:
     pantothenicAcid: 16
     vitB6: 16
     iron: 15
-    vitE: 13
     folate: 13
     vitB12: 13
+    vitE: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 72.2
+    minimallyProcessedPct: 72.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -204,6 +204,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

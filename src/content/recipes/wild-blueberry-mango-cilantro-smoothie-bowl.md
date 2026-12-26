@@ -36,7 +36,7 @@ ingredients:
     item: strawberries
     note: optional
     grams: 75
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 30 g cilantro, fresh
@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 552
-    energyKj: 2311
+    energyKcal: 546
+    energyKj: 2285
     protein_g: 7.5
-    fat_g: 2.5
+    fat_g: 2.4
     satFat_g: 0.5
     carbs_g: 135.8
     fiber_g: 24.1
-    sugar_g: 93.8
-    sodium_mg: 125
-    availableCarb_g: 111.7
+    sugar_g: 94.2
+    sodium_mg: 124
+    availableCarb_g: 111.6
   glycemic:
     gi: 54
     gl: 60
@@ -145,26 +145,26 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74
-    nr: 82
-    lim: 8
+    nrf: 77.5
+    nr: 85.6
+    lim: 8.1
     penalties:
       satFat: 0.5
-      freeSugar: 6.5
+      freeSugar: 6.6
       sodium: 1
     coverage: 1
     energySources:
-      - name: "frozen wild blueberries"
-        pct: 29
       - name: "mango"
-        pct: 27
+        pct: 29
+      - name: "frozen wild blueberries"
+        pct: 25
       - name: "banana, sliced, for topping"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 411
-    vitC: 181
+    vitC: 196
     vitK: 105
     copper: 73
     vitB6: 53
@@ -173,8 +173,8 @@ nutrition:
     niacin: 33
     iron: 33
     vitA: 31
-    vitE: 30
     riboflavin: 30
+    vitE: 29
     magnesium: 29
     pantothenicAcid: 26
     thiamin: 25
@@ -191,18 +191,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 62.486
+    load: 60.82
     ratios:
       oligos: 2.175
-      fructose: 61.399
-      polyols: 0
+      fructose: 59.649
+      polyols: 0.084
       lactose: 0
     perServing:
       fructan_g: 0.448
       gos_g: 0.004
-      excessFructose_g: 9.21
+      excessFructose_g: 8.947
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -213,6 +213,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

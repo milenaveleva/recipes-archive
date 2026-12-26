@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: white mushrooms
     grams: 500
-    fdcId: 88680485
+    fdcId: 169251
     matchConfidence: medium
     cooking: boiled
   - raw: 2 onions
@@ -147,24 +147,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1952
-    protein_g: 19.1
-    fat_g: 16.8
-    satFat_g: 2.4
-    carbs_g: 63.3
-    fiber_g: 11.8
-    sugar_g: 8.8
-    sodium_mg: 103
-    availableCarb_g: 51.5
+    energyKcal: 442
+    energyKj: 1850
+    protein_g: 19
+    fat_g: 17.1
+    satFat_g: 2.5
+    carbs_g: 58.8
+    fiber_g: 10
+    sugar_g: 10.6
+    sodium_mg: 107
+    availableCarb_g: 47.2
   glycemic:
-    gi: 54
-    gl: 28
-    giBand: low
+    gi: 58
+    gl: 27
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -1
@@ -179,65 +179,66 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.5
+    nrf: 52.2
     nr: 56.1
-    lim: 3.7
+    lim: 4
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 0
-      sodium: 1
+      sodium: 1.1
     coverage: 0.96
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 39
       - name: "sunflower oil"
-        pct: 19
-      - name: "eggs"
+        pct: 21
+      - name: "oat milk"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 99
+    manganese: 102
+    copper: 88
     vitK: 77
-    vitC: 51
-    copper: 46
-    vitE: 39
-    selenium: 38
+    selenium: 57
+    riboflavin: 54
+    vitC: 52
+    niacin: 44
+    pantothenicAcid: 42
+    phosphorus: 34
+    vitE: 32
+    thiamin: 30
+    zinc: 29
     magnesium: 28
-    phosphorus: 26
-    thiamin: 24
-    iron: 24
-    zinc: 23
+    vitB6: 26
+    iron: 23
     potassium: 22
-    vitB6: 20
-    niacin: 19
-    riboflavin: 17
-    pantothenicAcid: 16
-    choline: 16
-    folate: 15
+    folate: 19
+    choline: 19
     vitA: 11
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 84.3
-    ultraProcessedPct: 15.7
+    minimallyProcessedPct: 84
+    ultraProcessedPct: 16
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.042
+    load: 20.809
     ratios:
       oligos: 18.215
       fructose: 0.616
-      polyols: 0.879
+      polyols: 4.414
       lactose: 0.158
     perServing:
       fructan_g: 3.391
       gos_g: 0.586
       excessFructose_g: 0.092
       lactose_g: 0.158
-      sorbitol_g: 0.056
-      mannitol_g: 0.295
+      sorbitol_g: 0.117
+      mannitol_g: 1.649
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

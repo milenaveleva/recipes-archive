@@ -59,8 +59,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 602
+    energyKcal: 147
+    energyKj: 615
     protein_g: 3.1
     fat_g: 8.9
     satFat_g: 2.3
@@ -90,21 +90,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.4
-    nr: 24.2
-    lim: 16.8
+    nrf: 7.3
+    nr: 23.7
+    lim: 16.4
     penalties:
-      satFat: 7.9
-      freeSugar: 8.5
+      satFat: 7.8
+      freeSugar: 8.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 53
       - name: "dark chocolate (70–85 %)"
-        pct: 23
+        pct: 22
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -112,24 +112,24 @@ nutrition:
     manganese: 21
     thiamin: 14
   processing:
-    minimallyProcessedPct: 76.9
-    ultraProcessedPct: 23.1
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 21.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.424
+    load: 2.429
     ratios:
       oligos: 0.794
-      fructose: 2.027
+      fructose: 2.032
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.102
       gos_g: 0.136
-      excessFructose_g: 0.304
+      excessFructose_g: 0.305
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

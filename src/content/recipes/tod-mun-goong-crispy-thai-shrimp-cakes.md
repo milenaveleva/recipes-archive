@@ -138,24 +138,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 958
-    energyKj: 4008
-    protein_g: 60.8
-    fat_g: 26.1
-    satFat_g: 3.9
-    carbs_g: 121
-    fiber_g: 8.6
+    energyKcal: 921
+    energyKj: 3852
+    protein_g: 58.5
+    fat_g: 25.8
+    satFat_g: 3.8
+    carbs_g: 117.8
+    fiber_g: 8.4
     sugar_g: 20.4
     sodium_mg: 1235
-    availableCarb_g: 112.4
+    availableCarb_g: 109.3
   glycemic:
     gi: 64
-    gl: 71
+    gl: 69
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -163,24 +163,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 31
-    nr: 40.8
-    lim: 9.8
+    nrf: 30.6
+    nr: 40.7
+    lim: 10.2
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 2.2
-      sodium: 5.6
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 31
+        pct: 29
       - name: "whole-wheat panko breadcrumbs"
         pct: 20
       - name: "shrimp"
@@ -191,8 +191,8 @@ nutrition:
     manganese: 186
     copper: 143
     selenium: 77
-    vitE: 75
     phosphorus: 74
+    vitE: 65
     magnesium: 61
     thiamin: 59
     zinc: 58
@@ -217,19 +217,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.743
+    load: 7.545
     ratios:
-      oligos: 7.084
+      oligos: 7.119
       fructose: 0.818
-      polyols: 0.5
+      polyols: 0.036
       lactose: 0
     perServing:
       fructan_g: 1.33
-      gos_g: 0.233
+      gos_g: 0.24
       excessFructose_g: 0.123
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.1
+      mannitol_g: 0.007
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

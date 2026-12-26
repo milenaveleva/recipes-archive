@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g sunflower oil
@@ -174,7 +174,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 150 g dark chocolate
@@ -193,29 +193,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.8627956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 207
-    energyKj: 865
+    energyKcal: 206
+    energyKj: 861
     protein_g: 3.2
     fat_g: 11.1
-    satFat_g: 3.4
-    carbs_g: 24.4
+    satFat_g: 3.5
+    carbs_g: 24.1
     fiber_g: 1.8
-    sugar_g: 15.4
+    sugar_g: 15.2
     sodium_mg: 36
-    availableCarb_g: 22.6
+    availableCarb_g: 22.3
   glycemic:
     gi: 60
-    gl: 14
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: D
     points: 13
@@ -229,46 +229,45 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.3
-    nr: 24.7
-    lim: 23.4
+    nrf: 1.4
+    nr: 25
+    lim: 23.6
     penalties:
-      satFat: 8.3
-      freeSugar: 14.4
+      satFat: 8.5
+      freeSugar: 14.3
       sodium: 0.8
-    coverage: 1
+    coverage: 0.86
     energySources:
       - name: "dark chocolate"
-        pct: 27
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "honey"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 24
     manganese: 20
-    iron: 10
   processing:
-    minimallyProcessedPct: 70.2
-    ultraProcessedPct: 29.8
+    minimallyProcessedPct: 71
+    ultraProcessedPct: 29
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.181
+    load: 5.228
     ratios:
       oligos: 0.397
-      fructose: 4.982
+      fructose: 5.029
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.087
       gos_g: 0.028
-      excessFructose_g: 0.747
+      excessFructose_g: 0.754
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -278,6 +277,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

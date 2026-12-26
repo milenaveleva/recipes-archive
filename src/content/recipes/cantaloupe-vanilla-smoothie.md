@@ -58,8 +58,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 127
-    energyKj: 533
+    energyKcal: 135
+    energyKj: 566
     protein_g: 2.4
     fat_g: 0.5
     satFat_g: 0.1
@@ -83,25 +83,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 141.7
-    nr: 166
-    lim: 24.3
+    nrf: 133.3
+    nr: 156.1
+    lim: 22.9
     penalties:
-      satFat: 0.6
-      freeSugar: 22.2
-      sodium: 1.6
+      satFat: 0.5
+      freeSugar: 20.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "cantaloupe"
         pct: 73
       - name: "raw honey"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

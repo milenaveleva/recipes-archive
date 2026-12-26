@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 115 g extra-sharp cheddar cheese, finely grated
@@ -71,16 +71,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1057
+    energyKcal: 251
+    energyKj: 1050
     protein_g: 7
     fat_g: 14.9
-    satFat_g: 4.9
-    carbs_g: 23.8
+    satFat_g: 5
+    carbs_g: 23.1
     fiber_g: 1.9
     sugar_g: 3.4
     sodium_mg: 154
-    availableCarb_g: 22
+    availableCarb_g: 21.2
   glycemic:
     gi: 61
     gl: 13
@@ -88,34 +88,34 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 30
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 12.9
-    nr: 25.2
-    lim: 12.3
+    nrf: 13
+    nr: 25.6
+    lim: 12.6
     penalties:
-      satFat: 9.6
+      satFat: 9.9
       freeSugar: 0
       sodium: 2.7
     coverage: 1
     energySources:
-      - name: "coarse yellow cornmeal"
-        pct: 31
       - name: "extra-sharp cheddar cheese"
         pct: 31
+      - name: "coarse yellow cornmeal"
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -123,14 +123,14 @@ nutrition:
   micronutrients:
     selenium: 16
     phosphorus: 13
+    vitE: 11
     calcium: 11
     zinc: 11
-    vitE: 10
     riboflavin: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 55
-    ultraProcessedPct: 14.4
+    minimallyProcessedPct: 54.6
+    ultraProcessedPct: 14.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -156,6 +156,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

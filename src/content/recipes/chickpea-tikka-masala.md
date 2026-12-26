@@ -161,16 +161,16 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1031
-    protein_g: 10.7
+    energyKcal: 245
+    energyKj: 1025
+    protein_g: 10.5
     fat_g: 9.3
     satFat_g: 6.1
-    carbs_g: 35.2
-    fiber_g: 7.6
-    sugar_g: 11.6
+    carbs_g: 34.2
+    fiber_g: 7.4
+    sugar_g: 11.3
     sodium_mg: 316
-    availableCarb_g: 26.1
+    availableCarb_g: 25.3
   glycemic:
     gi: 32
     gl: 8
@@ -178,7 +178,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 53
   nutriScore:
     grade: A
     points: -1
@@ -193,19 +193,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.2
+    nrf: 52.1
     nr: 73.7
-    lim: 21.6
+    lim: 21.7
     penalties:
-      satFat: 15.8
+      satFat: 15.9
       freeSugar: 0.2
       sodium: 5.6
     coverage: 0.78
     energySources:
       - name: "chickpeas"
-        pct: 42
+        pct: 39
       - name: "reduced-fat coconut milk"
-        pct: 24
+        pct: 26
       - name: "cauliflower rice"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -227,7 +227,7 @@ nutrition:
     zinc: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 65.9
+    minimallyProcessedPct: 62.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -235,16 +235,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.697
+    load: 22.685
     ratios:
-      oligos: 13.608
-      fructose: 0.749
-      polyols: 15.144
+      oligos: 13.617
+      fructose: 0.732
+      polyols: 15.145
       lactose: 0
     perServing:
-      fructan_g: 2.531
+      fructan_g: 2.533
       gos_g: 0.43
-      excessFructose_g: 0.112
+      excessFructose_g: 0.11
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 3.028

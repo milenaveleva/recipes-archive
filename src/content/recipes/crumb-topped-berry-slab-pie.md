@@ -33,7 +33,7 @@ ingredients:
     item: strawberries
     note: hulled and quartered
     grams: 455
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 170 g raspberries
@@ -90,7 +90,7 @@ ingredients:
     note: in pieces
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 80 g honey
@@ -117,7 +117,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 30
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp ground cinnamon
@@ -132,16 +132,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
+    energyKcal: 161
+    energyKj: 673
     protein_g: 1.8
-    fat_g: 8.4
+    fat_g: 8.3
     satFat_g: 2.8
-    carbs_g: 20.7
+    carbs_g: 20.6
     fiber_g: 1.8
-    sugar_g: 8.1
+    sugar_g: 8.2
     sodium_mg: 50
-    availableCarb_g: 18.9
+    availableCarb_g: 18.8
   glycemic:
     gi: 57
     gl: 11
@@ -163,26 +163,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.7
-    nr: 19
+    nrf: 3.1
+    nr: 20.3
     lim: 17.3
     penalties:
       satFat: 8.6
-      freeSugar: 7.4
-      sodium: 1.4
+      freeSugar: 7.3
+      sodium: 1.3
     coverage: 0.66
     energySources:
       - name: "shortcrust pastry dough"
         pct: 62
       - name: "honey"
-        pct: 14
+        pct: 15
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 12
-    vitC: 10
+    manganese: 13
+    vitC: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -192,16 +192,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.398
+    load: 3.067
     ratios:
-      oligos: 0.457
-      fructose: 3.143
+      oligos: 0.458
+      fructose: 2.811
       polyols: 0.027
       lactose: 0
     perServing:
       fructan_g: 0.08
       gos_g: 0.057
-      excessFructose_g: 0.471
+      excessFructose_g: 0.422
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.005
@@ -218,7 +218,9 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

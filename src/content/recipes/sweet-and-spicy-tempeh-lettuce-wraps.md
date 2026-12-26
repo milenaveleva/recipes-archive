@@ -96,27 +96,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1652
+    energyKcal: 427
+    energyKj: 1787
     protein_g: 24.4
     fat_g: 17
     satFat_g: 2.2
-    carbs_g: 42.7
+    carbs_g: 49.4
     fiber_g: 9.9
-    sugar_g: 25.5
+    sugar_g: 24.8
     sodium_mg: 993
-    availableCarb_g: 32.2
+    availableCarb_g: 38.8
   glycemic:
-    gi: 43
-    gl: 14
+    gi: 40
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 45
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -127,21 +127,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.5
-    nr: 76.1
-    lim: 23.6
+    nrf: 47.4
+    nr: 69.1
+    lim: 21.8
     penalties:
-      satFat: 2.8
-      freeSugar: 9.9
-      sodium: 10.9
+      satFat: 2.6
+      freeSugar: 9.1
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 51
+        pct: 53
       - name: "honey"
         pct: 16
       - name: "avocado oil"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,7 +150,7 @@ nutrition:
     copper: 77
     vitK: 57
     riboflavin: 43
-    vitE: 39
+    vitE: 34
     magnesium: 28
     phosphorus: 28
     vitB6: 27
@@ -164,7 +164,7 @@ nutrition:
     thiamin: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 37
+    minimallyProcessedPct: 35.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -172,15 +172,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.274
+    load: 8.282
     ratios:
-      oligos: 0.874
+      oligos: 0.891
       fructose: 7.731
       polyols: 0.106
       lactose: 0
     perServing:
       fructan_g: 0.156
-      gos_g: 0.072
+      gos_g: 0.075
       excessFructose_g: 1.16
       lactose_g: 0
       sorbitol_g: 0.021
@@ -191,8 +191,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

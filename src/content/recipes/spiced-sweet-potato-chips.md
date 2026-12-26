@@ -30,7 +30,7 @@ ingredients:
     note: optional
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp garlic powder
@@ -81,11 +81,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1586
+    energyKcal: 381
+    energyKj: 1593
     protein_g: 5.6
     fat_g: 7.5
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 76.4
     fiber_g: 7.5
     sugar_g: 16.5
@@ -106,24 +106,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 8
     band: high
-    nrf: 79.4
-    nr: 82.5
-    lim: 3
+    nrf: 79.2
+    nr: 82.4
+    lim: 3.2
     penalties:
-      satFat: 1.4
+      satFat: 1.5
       freeSugar: 0
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 82
+        pct: 81
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -137,12 +137,12 @@ nutrition:
     manganese: 43
     potassium: 25
     thiamin: 21
+    vitE: 17
     riboflavin: 17
-    vitE: 16
     magnesium: 15
     phosphorus: 14
     niacin: 13
-    iron: 12
+    iron: 11
     zinc: 11
     vitK: 10
   processing:
@@ -173,10 +173,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

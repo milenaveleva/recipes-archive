@@ -50,8 +50,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 603
+    energyKcal: 154
+    energyKj: 646
     protein_g: 6.3
     fat_g: 9.8
     satFat_g: 0.9
@@ -79,14 +79,14 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.9
-    nr: 47.7
-    lim: 14.8
+    score: 4
+    band: low
+    nrf: 30.7
+    nr: 44.5
+    lim: 13.8
     penalties:
-      satFat: 3.2
-      freeSugar: 11.4
+      satFat: 3
+      freeSugar: 10.6
       sodium: 0.2
     coverage: 1
     energySources:
@@ -132,7 +132,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

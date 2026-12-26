@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp red wine vinegar
@@ -96,24 +96,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 130
-    energyKj: 543
+    energyKcal: 126
+    energyKj: 525
     protein_g: 9.2
     fat_g: 5.3
-    satFat_g: 0.7
-    carbs_g: 12.1
+    satFat_g: 0.8
+    carbs_g: 11.7
     fiber_g: 2.9
-    sugar_g: 2
+    sugar_g: 1.9
     sodium_mg: 78
-    availableCarb_g: 9.3
+    availableCarb_g: 8.9
   glycemic:
-    gi: 32
+    gi: 31
     gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -4
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 46.8
-    lim: 5.4
+    nrf: 42.8
+    nr: 48.7
+    lim: 5.9
     penalties:
-      satFat: 2.8
+      satFat: 3.2
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 0.75
     energySources:
       - name: "chickpeas"
-        pct: 46
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "canned light tuna in water"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,7 +152,7 @@ nutrition:
     niacin: 19
     folate: 10
   processing:
-    minimallyProcessedPct: 81.2
+    minimallyProcessedPct: 80.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -160,16 +160,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.064
+    load: 2.142
     ratios:
       oligos: 1.653
-      fructose: 0.818
+      fructose: 0.973
       polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.276
       gos_g: 0.18
-      excessFructose_g: 0.123
+      excessFructose_g: 0.146
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.001
@@ -179,8 +179,8 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

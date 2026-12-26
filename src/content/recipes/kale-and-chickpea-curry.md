@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -148,19 +148,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2369
-    protein_g: 16
-    fat_g: 20
-    satFat_g: 9.3
-    carbs_g: 86.9
-    fiber_g: 10.3
-    sugar_g: 8.3
+    energyKcal: 550
+    energyKj: 2302
+    protein_g: 15.3
+    fat_g: 19.7
+    satFat_g: 9.4
+    carbs_g: 82.8
+    fiber_g: 10
+    sugar_g: 8
     sodium_mg: 133
-    availableCarb_g: 76.6
+    availableCarb_g: 72.8
   glycemic:
     gi: 60
-    gl: 46
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
@@ -173,38 +173,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 36
-    nr: 45.4
-    lim: 9.3
+    nrf: 36.4
+    nr: 46
+    lim: 9.6
     penalties:
-      satFat: 8.3
+      satFat: 8.5
       freeSugar: 0
-      sodium: 1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 50
-      - name: "chickpeas"
-        pct: 14
+        pct: 48
       - name: "reduced-fat coconut milk"
+        pct: 16
+      - name: "chickpeas"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 218
+    vitK: 217
     manganese: 148
     copper: 73
     niacin: 46
     vitC: 41
-    iron: 39
     magnesium: 39
+    iron: 38
     thiamin: 36
     phosphorus: 31
     folate: 29
@@ -213,12 +213,12 @@ nutrition:
     zinc: 25
     vitB6: 24
     riboflavin: 22
-    vitE: 20
+    vitE: 19
     vitA: 18
     potassium: 18
     calcium: 13
   processing:
-    minimallyProcessedPct: 83.1
+    minimallyProcessedPct: 81.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -226,16 +226,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.671
+    load: 9.655
     ratios:
       oligos: 8.986
-      fructose: 1.112
-      polyols: 0.258
+      fructose: 1.078
+      polyols: 0.259
       lactose: 0
     perServing:
       fructan_g: 1.634
       gos_g: 0.379
-      excessFructose_g: 0.167
+      excessFructose_g: 0.162
       lactose_g: 0
       sorbitol_g: 0.052
       mannitol_g: 0
@@ -248,7 +248,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

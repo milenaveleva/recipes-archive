@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -110,11 +110,11 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1232
+    energyKcal: 297
+    energyKj: 1242
     protein_g: 6.3
     fat_g: 15.6
-    satFat_g: 2.4
+    satFat_g: 2.6
     carbs_g: 35
     fiber_g: 4.3
     sugar_g: 10.4
@@ -142,27 +142,27 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.8
-    nr: 43.3
-    lim: 15.5
+    nrf: 27.7
+    nr: 43.4
+    lim: 15.7
     penalties:
-      satFat: 4
+      satFat: 4.4
       freeSugar: 2.3
-      sodium: 9.2
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 41
       - name: "whole-wheat croutons"
-        pct: 35
+        pct: 33
       - name: "tomato paste"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 33
+    vitE: 32
     vitK: 31
-    vitE: 30
     selenium: 23
     manganese: 21
     thiamin: 20
@@ -174,7 +174,7 @@ nutrition:
     potassium: 14
     vitB6: 13
   processing:
-    minimallyProcessedPct: 83
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,15 +182,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.331
+    load: 10.336
     ratios:
-      oligos: 9.819
+      oligos: 9.824
       fructose: 1.025
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.871
-      gos_g: 0.151
+      gos_g: 0.152
       excessFructose_g: 0.154
       lactose_g: 0
       sorbitol_g: 0

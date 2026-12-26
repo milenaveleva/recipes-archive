@@ -30,16 +30,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ¾ tbsp extra virgin olive oil
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11.3
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g onion, finely chopped
@@ -96,11 +96,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1105
-    protein_g: 13.5
-    fat_g: 21
-    satFat_g: 5.2
+    energyKcal: 263
+    energyKj: 1101
+    protein_g: 13.2
+    fat_g: 20.7
+    satFat_g: 5.4
     carbs_g: 6.6
     fiber_g: 1
     sugar_g: 2.5
@@ -121,18 +121,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 42
-    lim: 13.7
+    nrf: 26.9
+    nr: 41
+    lim: 14
     penalties:
-      satFat: 9.9
+      satFat: 10.3
       freeSugar: 0
       sodium: 3.7
     coverage: 1
@@ -140,14 +140,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 43
       - name: "eggs"
-        pct: 27
+        pct: 26
       - name: "parmesan"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 80
-    vitK: 62
+    vitK: 61
     copper: 61
     riboflavin: 56
     pantothenicAcid: 41
@@ -156,8 +156,8 @@ nutrition:
     niacin: 22
     vitB12: 22
     zinc: 20
-    vitE: 16
     calcium: 16
+    vitE: 14
     vitA: 13
     vitB6: 12
     potassium: 12
@@ -165,7 +165,7 @@ nutrition:
     iron: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 81.4
+    minimallyProcessedPct: 82.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -173,11 +173,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.506
+    load: 5.79
     ratios:
       oligos: 2.141
       fructose: 0
-      polyols: 4.428
+      polyols: 4.713
       lactose: 0.014
     perServing:
       fructan_g: 0.403
@@ -185,16 +185,15 @@ nutrition:
       excessFructose_g: 0
       lactose_g: 0.014
       sorbitol_g: 0.092
-      mannitol_g: 1.679
+      mannitol_g: 1.793
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 162
     milliliters: 177.4416
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -100,11 +100,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 748
+    energyKcal: 182
+    energyKj: 761
     protein_g: 2.5
     fat_g: 12
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 16.4
     fiber_g: 1.1
     sugar_g: 4.6
@@ -120,7 +120,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -131,26 +131,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 23.7
-    lim: 9.4
+    nrf: 14.2
+    nr: 23.9
+    lim: 9.7
     penalties:
-      satFat: 4.5
-      freeSugar: 4.9
+      satFat: 4.8
+      freeSugar: 4.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 40
       - name: "brown rice flour"
-        pct: 28
+        pct: 27
       - name: "almond flour"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 28
-    vitE: 19
+    vitE: 20
     copper: 10
   processing:
     minimallyProcessedPct: 100
@@ -180,7 +180,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

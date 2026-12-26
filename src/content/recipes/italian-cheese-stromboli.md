@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 ml lukewarm water
@@ -132,11 +132,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2886
-    protein_g: 34.3
-    fat_g: 31
-    satFat_g: 15.5
+    energyKcal: 666
+    energyKj: 2788
+    protein_g: 33.3
+    fat_g: 30.9
+    satFat_g: 15.6
     carbs_g: 69
     fiber_g: 10.7
     sugar_g: 2.7
@@ -144,7 +144,7 @@ nutrition:
     availableCarb_g: 58.3
   glycemic:
     gi: 65
-    gl: 37
+    gl: 38
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -164,21 +164,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 39.9
-    lim: 15.5
+    nrf: 25.1
+    nr: 41.2
+    lim: 16.1
     penalties:
-      satFat: 11.3
+      satFat: 11.7
       freeSugar: 0.4
-      sodium: 3.8
+      sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 46
       - name: "mozzarella"
         pct: 19
       - name: "Gouda"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -198,11 +198,11 @@ nutrition:
     iron: 25
     vitB6: 23
     vitK: 21
-    vitE: 18
+    vitE: 19
     pantothenicAcid: 16
     potassium: 16
   processing:
-    minimallyProcessedPct: 57.4
+    minimallyProcessedPct: 56.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -210,15 +210,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.761
+    load: 5.764
     ratios:
-      oligos: 5.526
+      oligos: 5.529
       fructose: 0.457
       polyols: 0
       lactose: 0.014
     perServing:
       fructan_g: 1.206
-      gos_g: 0.314
+      gos_g: 0.315
       excessFructose_g: 0.069
       lactose_g: 0.014
       sorbitol_g: 0

@@ -79,16 +79,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 156
-    energyKj: 654
-    protein_g: 5
+    energyKcal: 160
+    energyKj: 670
+    protein_g: 4.9
     fat_g: 10.1
     satFat_g: 1.3
-    carbs_g: 13.8
+    carbs_g: 13.7
     fiber_g: 2.5
-    sugar_g: 8.1
+    sugar_g: 8
     sodium_mg: 1
-    availableCarb_g: 11.3
+    availableCarb_g: 11.1
   glycemic:
     gi: 51
     gl: 6
@@ -104,27 +104,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.7
-    nr: 45.8
-    lim: 13.2
+    score: 4
+    band: low
+    nrf: 31.8
+    nr: 44.6
+    lim: 12.8
     penalties:
-      satFat: 4.2
-      freeSugar: 8.9
+      satFat: 4.1
+      freeSugar: 8.7
       sodium: 0
     coverage: 1
     energySources:
       - name: "unsalted almonds"
         pct: 43
       - name: "honey"
-        pct: 16
+        pct: 17
       - name: "pumpkin seeds"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,8 +135,8 @@ nutrition:
     riboflavin: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 94.9
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 95.2
+    ultraProcessedPct: 4.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

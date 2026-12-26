@@ -85,7 +85,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -139,15 +139,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1770
-    protein_g: 38.5
+    energyKcal: 411
+    energyKj: 1718
+    protein_g: 36.7
     fat_g: 21.4
-    satFat_g: 3.9
+    satFat_g: 4.1
     carbs_g: 20.3
     fiber_g: 4.5
     sugar_g: 10.5
-    sodium_mg: 325
+    sodium_mg: 324
     availableCarb_g: 15.2
   glycemic:
     gi: 12
@@ -164,26 +164,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 9
     band: excellent
-    nrf: 90.4
-    nr: 98.4
-    lim: 8
+    nrf: 91.5
+    nr: 100
+    lim: 8.5
     penalties:
-      satFat: 4.6
+      satFat: 5
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "bluefin tuna"
-        pct: 51
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 30
       - name: "canned chopped tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -198,9 +198,9 @@ nutrition:
     vitB6: 63
     copper: 44
     riboflavin: 41
-    vitE: 39
     thiamin: 39
     vitD: 38
+    vitE: 38
     pantothenicAcid: 37
     phosphorus: 37
     magnesium: 27
@@ -211,7 +211,7 @@ nutrition:
     zinc: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 92.1
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -219,9 +219,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.012
+    load: 17.013
     ratios:
-      oligos: 15.787
+      oligos: 15.788
       fructose: 2.332
       polyols: 0.118
       lactose: 0
@@ -236,13 +236,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

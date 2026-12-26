@@ -168,8 +168,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1478
+    energyKcal: 349
+    energyKj: 1460
     protein_g: 17.2
     fat_g: 6.7
     satFat_g: 0.6
@@ -193,26 +193,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 8
     band: high
-    nrf: 69
-    nr: 78.6
-    lim: 9.6
+    nrf: 69.9
+    nr: 79.6
+    lim: 9.7
     penalties:
       satFat: 0.8
-      freeSugar: 7.2
+      freeSugar: 7.3
       sodium: 1.6
     coverage: 0.89
     energySources:
       - name: "chickpea breadcrumbs"
-        pct: 45
+        pct: 42
       - name: "tomato paste"
-        pct: 20
+        pct: 22
       - name: "ground golden flaxseeds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -238,26 +238,26 @@ nutrition:
     pantothenicAcid: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 72.3
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 70.2
+    ultraProcessedPct: 2.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.414
+    load: 17.396
     ratios:
-      oligos: 5.116
-      fructose: 14.286
-      polyols: 0.571
+      oligos: 5.136
+      fructose: 14.187
+      polyols: 0.64
       lactose: 0
     perServing:
-      fructan_g: 0.892
-      gos_g: 0.234
-      excessFructose_g: 2.143
+      fructan_g: 0.891
+      gos_g: 0.241
+      excessFructose_g: 2.128
       lactose_g: 0
-      sorbitol_g: 0.114
+      sorbitol_g: 0.128
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

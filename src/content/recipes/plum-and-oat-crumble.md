@@ -81,7 +81,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 6.8
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp cinnamon
@@ -111,16 +111,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 826
+    energyKcal: 194
+    energyKj: 811
     protein_g: 4.7
-    fat_g: 9.2
+    fat_g: 9.1
     satFat_g: 1
-    carbs_g: 27.5
-    fiber_g: 7
+    carbs_g: 27.1
+    fiber_g: 6.9
     sugar_g: 12
     sodium_mg: 2
-    availableCarb_g: 19.2
+    availableCarb_g: 18.8
   glycemic:
     gi: 60
     gl: 11
@@ -128,7 +128,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 45
   nutriScore:
     grade: A
     points: -3
@@ -142,19 +142,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 46.7
-    lim: 3.9
+    nrf: 43.4
+    nr: 47.4
+    lim: 4
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 1.5
       sodium: 0
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 24
       - name: "plums"
-        pct: 23
+        pct: 24
+      - name: "rolled oats"
+        pct: 22
       - name: "walnuts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,7 +163,7 @@ nutrition:
     manganese: 69
     copper: 33
     magnesium: 14
-    vitE: 11
+    vitE: 12
     thiamin: 11
   processing:
     minimallyProcessedPct: 100
@@ -174,15 +174,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.471
+    load: 7.476
     ratios:
-      oligos: 0.677
+      oligos: 0.684
       fructose: 0.632
-      polyols: 6.501
+      polyols: 6.502
       lactose: 0
     perServing:
       fructan_g: 0.121
-      gos_g: 0.082
+      gos_g: 0.084
       excessFructose_g: 0.095
       lactose_g: 0
       sorbitol_g: 1.3

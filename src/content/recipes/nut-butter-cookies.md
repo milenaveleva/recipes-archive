@@ -70,8 +70,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 731
+    energyKcal: 181
+    energyKj: 756
     protein_g: 5.2
     fat_g: 10.4
     satFat_g: 0.8
@@ -90,7 +90,7 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.9
-    nr: 45
-    lim: 14.1
+    nrf: 29.9
+    nr: 43.5
+    lim: 13.6
     penalties:
-      satFat: 2.3
-      freeSugar: 11.4
+      satFat: 2.2
+      freeSugar: 11
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "almond butter"
         pct: 63
       - name: "raw honey"
-        pct: 21
+        pct: 22
       - name: "chickpea flour"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -130,17 +130,17 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.692
+    load: 4.561
     ratios:
-      oligos: 1.006
+      oligos: 0.745
       fructose: 4.189
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.202
+      fructan_g: 0.123
       gos_g: 0.1
       excessFructose_g: 0.628
       lactose_g: 0
@@ -151,7 +151,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

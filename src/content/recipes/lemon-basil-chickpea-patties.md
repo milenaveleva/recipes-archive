@@ -57,7 +57,7 @@ ingredients:
     item: lemon zest
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: 10 g basil leaves, fresh, roughly chopped
@@ -76,24 +76,25 @@ ingredients:
     note: for frying
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
+    eatenFraction: 0.43
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1717
-    protein_g: 19
-    fat_g: 13.5
-    satFat_g: 1.8
-    carbs_g: 56.6
+    energyKcal: 348
+    energyKj: 1454
+    protein_g: 18.8
+    fat_g: 8.4
+    satFat_g: 1.1
+    carbs_g: 55
     fiber_g: 11.6
-    sugar_g: 7.2
+    sugar_g: 6.7
     sodium_mg: 28
-    availableCarb_g: 45
+    availableCarb_g: 43.4
   glycemic:
     gi: 47
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
@@ -101,32 +102,32 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -5
+    points: -9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.4
-    nr: 39.1
-    lim: 2.7
+    nrf: 42.1
+    nr: 44.3
+    lim: 2.2
     penalties:
-      satFat: 2.1
+      satFat: 1.6
       freeSugar: 0.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 53
-      - name: "olive oil"
-        pct: 19
+        pct: 58
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 20
+      - name: "nutritional yeast"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -139,12 +140,11 @@ nutrition:
     pantothenicAcid: 23
     niacin: 22
     vitB6: 21
-    vitK: 20
-    iron: 19
     magnesium: 19
+    vitK: 18
+    iron: 18
     riboflavin: 17
     vitC: 13
-    vitE: 13
     choline: 12
     potassium: 12
   processing:
@@ -156,16 +156,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.015
+    load: 6.039
     ratios:
-      oligos: 5.618
-      fructose: 0.794
+      oligos: 5.633
+      fructose: 0.813
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.963
-      gos_g: 0.711
-      excessFructose_g: 0.119
+      gos_g: 0.715
+      excessFructose_g: 0.122
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -176,7 +176,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

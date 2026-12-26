@@ -32,7 +32,7 @@ ingredients:
     note: 4 tbsp for the base, 2½ tbsp for the sauce
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 750 g quark (túró)
@@ -140,15 +140,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2274
-    protein_g: 15.3
+    energyKcal: 555
+    energyKj: 2322
+    protein_g: 14.8
     fat_g: 27.2
-    satFat_g: 8.3
+    satFat_g: 8.5
     carbs_g: 64.6
     fiber_g: 3.8
     sugar_g: 47.4
-    sodium_mg: 71
+    sodium_mg: 70
     availableCarb_g: 60.9
   glycemic:
     gi: 57
@@ -171,53 +171,53 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.7
-    nr: 20.3
-    lim: 22
+    nrf: -1.8
+    nr: 19.9
+    lim: 21.7
     penalties:
       satFat: 7.6
-      freeSugar: 13.8
+      freeSugar: 13.5
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 24
+        pct: 25
       - name: "quark"
-        pct: 21
+        pct: 20
       - name: "oat biscuits"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 17
+    vitE: 16
     vitB6: 16
     copper: 16
-    vitE: 15
     magnesium: 14
     selenium: 11
     riboflavin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 81
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 3.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.713
+    load: 16.756
     ratios:
       oligos: 1.558
       fructose: 14.809
-      polyols: 0
+      polyols: 0.043
       lactose: 2.25
     perServing:
       fructan_g: 0.268
       gos_g: 0.072
       excessFructose_g: 2.221
       lactose_g: 2.25
-      sorbitol_g: 0
+      sorbitol_g: 0.009
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

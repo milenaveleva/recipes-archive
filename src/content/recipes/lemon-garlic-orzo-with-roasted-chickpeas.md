@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp onion powder
@@ -93,9 +93,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 ½ tbsp nutritional yeast
@@ -132,19 +132,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2103
-    protein_g: 21.7
+    energyKcal: 486
+    energyKj: 2032
+    protein_g: 21.5
     fat_g: 8.7
-    satFat_g: 1.1
-    carbs_g: 91.4
-    fiber_g: 14.4
-    sugar_g: 7.4
+    satFat_g: 1.2
+    carbs_g: 87.5
+    fiber_g: 14.3
+    sugar_g: 6.9
     sodium_mg: 21
-    availableCarb_g: 77
+    availableCarb_g: 73.2
   glycemic:
     gi: 47
-    gl: 36
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -162,21 +162,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.5
-    nr: 39.8
-    lim: 1.3
+    nrf: 39.5
+    nr: 40.9
+    lim: 1.4
     penalties:
-      satFat: 1.1
+      satFat: 1.2
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 56
+        pct: 57
       - name: "chickpeas"
-        pct: 32
+        pct: 31
       - name: "olive oil"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,13 +191,13 @@ nutrition:
     niacin: 35
     zinc: 35
     magnesium: 30
-    phosphorus: 30
+    phosphorus: 29
     vitB6: 28
     iron: 26
     pantothenicAcid: 24
     riboflavin: 19
-    vitC: 15
-    vitE: 11
+    vitC: 14
+    vitE: 12
     potassium: 10
   processing:
     minimallyProcessedPct: 100
@@ -208,16 +208,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.056
+    load: 14.051
     ratios:
-      oligos: 13.581
-      fructose: 0.92
+      oligos: 13.579
+      fructose: 0.913
       polyols: 0.031
       lactose: 0
     perServing:
-      fructan_g: 2.557
+      fructan_g: 2.556
       gos_g: 0.557
-      excessFructose_g: 0.138
+      excessFructose_g: 0.137
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0
@@ -225,14 +225,13 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

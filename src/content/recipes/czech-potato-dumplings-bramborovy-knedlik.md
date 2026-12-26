@@ -57,24 +57,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 363
-    energyKj: 1519
-    protein_g: 11.8
+    energyKcal: 333
+    energyKj: 1393
+    protein_g: 11.6
     fat_g: 7.4
     satFat_g: 1.4
-    carbs_g: 63.1
-    fiber_g: 7.9
-    sugar_g: 1.6
+    carbs_g: 58.9
+    fiber_g: 7.7
+    sugar_g: 1.5
     sodium_mg: 35
-    availableCarb_g: 55.2
+    availableCarb_g: 51.2
   glycemic:
     gi: 73
-    gl: 40
+    gl: 37
     giBand: high
     glBand: high
     glBasis: portion
@@ -91,23 +91,23 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 41.7
-    lim: 2.3
+    nrf: 42.6
+    nr: 45.2
+    lim: 2.6
     penalties:
-      satFat: 1.9
+      satFat: 2.2
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 42
       - name: "floury potatoes"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,7 +157,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

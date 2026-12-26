@@ -24,7 +24,7 @@ ingredients:
     note: divided
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 86 g chickpeas, dry
@@ -137,24 +137,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 599
-    energyKj: 2507
-    protein_g: 20
-    fat_g: 16.8
+    energyKcal: 575
+    energyKj: 2407
+    protein_g: 19.3
+    fat_g: 16.2
     satFat_g: 2.2
-    carbs_g: 98.4
-    fiber_g: 12.8
-    sugar_g: 22.8
+    carbs_g: 94.4
+    fiber_g: 12.6
+    sugar_g: 22.4
     sodium_mg: 202
-    availableCarb_g: 85.6
+    availableCarb_g: 81.8
   glycemic:
     gi: 48
-    gl: 41
+    gl: 39
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 1
@@ -169,21 +169,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 47.7
-    lim: 3.6
+    nrf: 45.2
+    nr: 49.1
+    lim: 3.8
     penalties:
-      satFat: 1.8
-      freeSugar: 0.3
+      satFat: 2
+      freeSugar: 0.4
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 48
+        pct: 46
       - name: "chickpeas"
         pct: 18
       - name: "olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -194,8 +194,8 @@ nutrition:
     folate: 50
     vitB6: 41
     phosphorus: 39
-    vitE: 35
     thiamin: 35
+    vitE: 34
     iron: 33
     potassium: 33
     zinc: 33
@@ -206,7 +206,7 @@ nutrition:
     choline: 18
     selenium: 14
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,16 +214,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.607
+    load: 19.799
     ratios:
-      oligos: 16.729
-      fructose: 5.488
+      oligos: 16.84
+      fructose: 5.652
       polyols: 0.267
       lactose: 0
     perServing:
       fructan_g: 2.993
-      gos_g: 0.692
-      excessFructose_g: 0.823
+      gos_g: 0.715
+      excessFructose_g: 0.848
       lactose_g: 0
       sorbitol_g: 0.032
       mannitol_g: 0.075

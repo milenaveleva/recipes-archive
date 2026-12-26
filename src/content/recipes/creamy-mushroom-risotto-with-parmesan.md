@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g Parmesan
@@ -114,24 +114,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 881
-    energyKj: 3685
-    protein_g: 27.2
-    fat_g: 53
-    satFat_g: 11.8
-    carbs_g: 76.2
-    fiber_g: 3.3
-    sugar_g: 5.6
+    energyKcal: 867
+    energyKj: 3629
+    protein_g: 26.8
+    fat_g: 52.8
+    satFat_g: 12.1
+    carbs_g: 72.9
+    fiber_g: 3.2
+    sugar_g: 5.5
     sodium_mg: 1538
-    availableCarb_g: 72.9
+    availableCarb_g: 69.7
   glycemic:
     gi: 61
-    gl: 44
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 3
@@ -146,21 +146,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.8
-    nr: 28.4
-    lim: 14.5
+    nrf: 12.8
+    nr: 27.6
+    lim: 14.9
     penalties:
-      satFat: 6.7
+      satFat: 7
       freeSugar: 0.2
-      sodium: 7.6
+      sodium: 7.7
     coverage: 0.72
     energySources:
       - name: "short-grain brown rice"
-        pct: 33
+        pct: 32
       - name: "Parmesan"
         pct: 22
       - name: "rapeseed oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,21 +169,21 @@ nutrition:
     phosphorus: 58
     riboflavin: 55
     calcium: 49
-    vitE: 42
     magnesium: 37
     pantothenicAcid: 36
+    vitE: 34
     vitB12: 29
     niacin: 25
-    vitK: 24
     zinc: 24
+    vitK: 23
     potassium: 18
     vitA: 16
     thiamin: 16
-    iron: 15
+    iron: 14
     vitB6: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 75.9
+    minimallyProcessedPct: 76.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,19 +191,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.804
+    load: 11.958
     ratios:
-      oligos: 9.535
+      oligos: 9.546
       fructose: 0.056
-      polyols: 4.428
+      polyols: 4.713
       lactose: 0.055
     perServing:
       fructan_g: 1.77
-      gos_g: 0.154
+      gos_g: 0.156
       excessFructose_g: 0.008
       lactose_g: 0.055
       sorbitol_g: 0.092
-      mannitol_g: 1.679
+      mannitol_g: 1.793
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -211,7 +211,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

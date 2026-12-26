@@ -76,7 +76,7 @@ ingredients:
     note: for greasing the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -92,11 +92,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1640
-    protein_g: 29
+    energyKcal: 387
+    energyKj: 1619
+    protein_g: 28
     fat_g: 27.4
-    satFat_g: 15.5
+    satFat_g: 15.6
     carbs_g: 7.9
     fiber_g: 1.1
     sugar_g: 5.8
@@ -123,13 +123,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.6
-    nr: 57.1
-    lim: 23.5
+    nrf: 33.5
+    nr: 57.3
+    lim: 23.8
     penalties:
-      satFat: 19.8
+      satFat: 20.1
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "quark"
@@ -186,7 +186,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

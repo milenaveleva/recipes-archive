@@ -69,8 +69,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 554
+    energyKcal: 135
+    energyKj: 564
     protein_g: 1.9
     fat_g: 10.7
     satFat_g: 9.5
@@ -100,19 +100,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -22.5
-    nr: 18.8
-    lim: 41.3
+    nrf: -22.1
+    nr: 18.4
+    lim: 40.5
     penalties:
-      satFat: 35.7
-      freeSugar: 5.1
+      satFat: 35
+      freeSugar: 5
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "flaked coconut"
         pct: 82
       - name: "honey"
-        pct: 9
+        pct: 10
       - name: "brown rice flour"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 100 g shelled hazelnuts
@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 204
-    energyKj: 854
+    energyKcal: 203
+    energyKj: 848
     protein_g: 2.9
     fat_g: 16.6
     satFat_g: 7.2
@@ -94,21 +94,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.7
-    nr: 32.4
-    lim: 22.7
+    nrf: 9.8
+    nr: 32.7
+    lim: 22.9
     penalties:
-      satFat: 17.5
-      freeSugar: 5
+      satFat: 17.7
+      freeSugar: 5.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 63
+        pct: 61
       - name: "shelled hazelnuts"
-        pct: 22
-      - name: "extra virgin olive oil"
-        pct: 7
+        pct: 23
+      - name: "reduced-fat coconut milk"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -118,8 +118,8 @@ nutrition:
     magnesium: 15
     vitE: 10
   processing:
-    minimallyProcessedPct: 30.2
-    ultraProcessedPct: 62.8
+    minimallyProcessedPct: 31.5
+    ultraProcessedPct: 61
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -143,7 +143,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

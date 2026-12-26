@@ -88,8 +88,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1871
+    energyKcal: 464
+    energyKj: 1940
     protein_g: 7.2
     fat_g: 1
     satFat_g: 0.2
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.9
-    nr: 64.8
-    lim: 13.9
+    nrf: 49
+    nr: 62.4
+    lim: 13.4
     penalties:
       satFat: 0.2
-      freeSugar: 13.3
+      freeSugar: 12.9
       sodium: 0.4
     coverage: 0.87
     energySources:
       - name: "dried mulberries"
-        pct: 36
+        pct: 35
       - name: "bananas"
-        pct: 23
+        pct: 24
       - name: "raw honey"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,26 +156,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 52.123
+    load: 53.369
     ratios:
       oligos: 2.071
-      fructose: 48.743
-      polyols: 2.344
+      fructose: 48.845
+      polyols: 3.489
       lactose: 0
     perServing:
       fructan_g: 0.414
       gos_g: 0
-      excessFructose_g: 7.311
+      excessFructose_g: 7.327
       lactose_g: 0
-      sorbitol_g: 0.469
+      sorbitol_g: 0.698
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

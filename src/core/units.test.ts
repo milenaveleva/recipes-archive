@@ -6,6 +6,10 @@ import {
   volumeToMilliliters,
   toMetric,
   fahrenheitToCelsius,
+  isSpoonUnit,
+  AU_TABLESPOON,
+  AU_TABLESPOON_ML,
+  TABLESPOON_ML,
 } from './units';
 
 describe('canonicalUnit', () => {
@@ -61,6 +65,18 @@ describe('volumeToMilliliters', () => {
   });
   it('returns null for non-volume units', () => {
     expect(volumeToMilliliters(1, 'ounce')).toBeNull();
+  });
+  it('knows the Australian tablespoon: 20 ml, four teaspoons', () => {
+    expect(canonicalUnit('AU tbsp')).toBe(AU_TABLESPOON);
+    expect(canonicalUnit('Australian tablespoon')).toBe(AU_TABLESPOON);
+    expect(canonicalUnit('au tablespoons')).toBe(AU_TABLESPOON);
+    expect(volumeToMilliliters(2, 'AU tbsp')).toBe(40);
+    expect(AU_TABLESPOON_ML / TABLESPOON_ML).toBeCloseTo(1.3526, 3);
+    expect(volumeToMilliliters(1, 'AU tbsp')!).toBeCloseTo(4 * 5, 10);
+    expect(classifyUnit('AU tbsp')).toBe('volume');
+    expect(isSpoonUnit('AU tbsp')).toBe(true);
+    expect(isSpoonUnit('tbsp')).toBe(true);
+    expect(isSpoonUnit('cup')).toBe(false);
   });
 });
 

@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 onion
@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp extra virgin olive oil, for the pan
@@ -100,7 +100,7 @@ ingredients:
     note: for the pan
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -124,53 +124,53 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1474
-    protein_g: 8.2
+    energyKcal: 351
+    energyKj: 1467
+    protein_g: 8.1
     fat_g: 9.5
-    satFat_g: 1.5
-    carbs_g: 64.5
+    satFat_g: 1.6
+    carbs_g: 62.5
     fiber_g: 8.5
-    sugar_g: 11.2
+    sugar_g: 11.1
     sodium_mg: 266
-    availableCarb_g: 56
+    availableCarb_g: 53.9
   glycemic:
-    gi: 53
-    gl: 29
+    gi: 52
+    gl: 28
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 13
+    measuredGiPct: 14
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
+    nrf: 32.3
     nr: 39.5
-    lim: 7.1
+    lim: 7.2
     penalties:
-      satFat: 2.1
-      freeSugar: 1.6
+      satFat: 2.3
+      freeSugar: 1.7
       sodium: 3.3
     coverage: 1
     energySources:
       - name: "whole-grain polenta"
-        pct: 61
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
       - name: "canned tomatoes"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -192,7 +192,7 @@ nutrition:
     potassium: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 82.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -204,7 +204,7 @@ nutrition:
     ratios:
       oligos: 6.154
       fructose: 3.311
-      polyols: 0.67
+      polyols: 0.671
       lactose: 0
     perServing:
       fructan_g: 1.162

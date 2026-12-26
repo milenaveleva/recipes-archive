@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
@@ -123,19 +123,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 694
-    energyKj: 2903
+    energyKcal: 688
+    energyKj: 2880
     protein_g: 21.8
     fat_g: 35.3
-    satFat_g: 9
-    carbs_g: 79.8
+    satFat_g: 9.2
+    carbs_g: 77.2
     fiber_g: 12.9
-    sugar_g: 12.1
-    sodium_mg: 186
-    availableCarb_g: 66.1
+    sugar_g: 12
+    sodium_mg: 185
+    availableCarb_g: 64.4
   glycemic:
     gi: 50
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -155,19 +155,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 30.4
-    lim: 8.1
+    nrf: 22.6
+    nr: 30.9
+    lim: 8.3
     penalties:
-      satFat: 6.5
+      satFat: 6.7
       freeSugar: 0.4
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "soft goat cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,13 +186,13 @@ nutrition:
     thiamin: 28
     riboflavin: 23
     pantothenicAcid: 22
-    vitE: 18
+    vitE: 20
     iron: 18
     potassium: 16
     vitA: 14
     vitC: 11
   processing:
-    minimallyProcessedPct: 84.4
+    minimallyProcessedPct: 84.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,11 +200,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.59
+    load: 4.591
     ratios:
       oligos: 3.566
       fructose: 1.47
-      polyols: 0
+      polyols: 0.001
       lactose: 0.578
     perServing:
       fructan_g: 0.718

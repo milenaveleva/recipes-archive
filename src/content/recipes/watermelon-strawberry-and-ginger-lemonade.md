@@ -30,7 +30,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -81,14 +81,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 521
+    energyKcal: 136
+    energyKj: 568
     protein_g: 2.2
     fat_g: 0.6
     satFat_g: 0.1
     carbs_g: 31.7
     fiber_g: 2.1
-    sugar_g: 25.3
+    sugar_g: 25.6
     sodium_mg: 6
     availableCarb_g: 28.9
   glycemic:
@@ -106,19 +106,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 8
     band: high
-    nrf: 72
-    nr: 88.6
-    lim: 16.5
+    nrf: 71.5
+    nr: 86.7
+    lim: 15.2
     penalties:
-      satFat: 0.3
-      freeSugar: 16.1
+      satFat: 0.2
+      freeSugar: 14.8
       sodium: 0.2
     coverage: 1
     energySources:
@@ -127,11 +127,11 @@ nutrition:
       - name: "raw honey"
         pct: 13
       - name: "strawberries"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 61
+    vitC: 68
     copper: 18
     pantothenicAcid: 15
     manganese: 12
@@ -145,19 +145,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 44.624
+    load: 40.134
     ratios:
       oligos: 4.597
-      fructose: 38.725
-      polyols: 3.6
+      fructose: 37.835
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.919
       gos_g: 0
-      excessFructose_g: 5.809
+      excessFructose_g: 5.675
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.72
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -165,6 +165,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

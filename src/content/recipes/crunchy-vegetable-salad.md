@@ -62,7 +62,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 33
-    energyKj: 138
+    energyKj: 140
     protein_g: 1.1
     fat_g: 0.2
     satFat_g: 0.1
@@ -86,15 +86,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 10
     band: excellent
-    nrf: 283.1
-    nr: 287.3
+    nrf: 282.1
+    nr: 286.2
     lim: 4.1
     penalties:
       satFat: 0.8
@@ -103,11 +103,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "carrots"
-        pct: 37
+        pct: 35
       - name: "red bell pepper"
         pct: 31
       - name: "Persian cucumbers"
-        pct: 23
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -121,29 +121,27 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.996
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.59
     ratios:
-      oligos: 0.367
+      oligos: 0.37
       fructose: 0.473
-      polyols: 0.339
+      polyols: 0.932
       lactose: 0
     perServing:
-      fructan_g: 0.07
+      fructan_g: 0.071
       gos_g: 0.003
       excessFructose_g: 0.071
       lactose_g: 0
-      sorbitol_g: 0.026
-      mannitol_g: 0.11
+      sorbitol_g: 0.058
+      mannitol_g: 0.315
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

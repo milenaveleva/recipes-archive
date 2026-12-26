@@ -20,9 +20,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g dark chocolate
@@ -92,11 +92,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1526
+    energyKcal: 362
+    energyKj: 1515
     protein_g: 9.9
-    fat_g: 22.9
-    satFat_g: 10.4
+    fat_g: 23.1
+    satFat_g: 10.5
     carbs_g: 30.6
     fiber_g: 3.9
     sugar_g: 22.1
@@ -117,27 +117,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 2.6
-    nr: 29.8
-    lim: 27.1
+    nrf: 2.7
+    nr: 30.1
+    lim: 27.4
     penalties:
-      satFat: 14.3
-      freeSugar: 11.9
+      satFat: 14.5
+      freeSugar: 12
       sodium: 1
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 55
+        pct: 53
+      - name: "honey"
+        pct: 15
       - name: "egg yolks"
         pct: 15
-      - name: "honey"
-        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -153,8 +153,8 @@ nutrition:
     zinc: 15
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 43
-    ultraProcessedPct: 57
+    minimallyProcessedPct: 44.5
+    ultraProcessedPct: 55.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -180,6 +180,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g prawns, peeled and deveined
@@ -57,7 +57,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 2 g thyme, fresh
@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp black pepper
@@ -132,16 +132,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 957
-    protein_g: 13.6
+    energyKcal: 239
+    energyKj: 1000
+    protein_g: 13.2
     fat_g: 8
-    satFat_g: 1.4
-    carbs_g: 30.1
-    fiber_g: 6.8
-    sugar_g: 13.7
-    sodium_mg: 167
-    availableCarb_g: 23.3
+    satFat_g: 1.5
+    carbs_g: 31.8
+    fiber_g: 6.5
+    sugar_g: 14.5
+    sodium_mg: 165
+    availableCarb_g: 25.3
   glycemic:
     gi: 18
     gl: 4
@@ -152,49 +152,50 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 8
     band: high
-    nrf: 69.5
-    nr: 77.7
-    lim: 8.2
+    nrf: 71.8
+    nr: 79.8
+    lim: 8
     penalties:
-      satFat: 3.1
-      freeSugar: 1.9
-      sodium: 3.2
+      satFat: 3.2
+      freeSugar: 1.8
+      sodium: 3
     coverage: 1
     energySources:
       - name: "spaghetti squash"
         pct: 41
       - name: "prawns"
-        pct: 23
-      - name: "extra virgin olive oil"
         pct: 22
+      - name: "extra virgin olive oil"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 34
+    vitC: 39
     manganese: 31
     vitB6: 25
+    vitE: 24
     pantothenicAcid: 24
     copper: 23
     niacin: 20
-    iron: 20
     magnesium: 20
-    vitE: 17
-    potassium: 17
+    potassium: 18
+    iron: 17
     thiamin: 14
     calcium: 14
     folate: 12
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -204,14 +205,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.804
+    load: 17.807
     ratios:
-      oligos: 8.107
+      oligos: 8.112
       fructose: 1.813
-      polyols: 11.937
+      polyols: 11.938
       lactose: 0
     perServing:
-      fructan_g: 1.555
+      fructan_g: 1.556
       gos_g: 0.066
       excessFructose_g: 0.272
       lactose_g: 0
@@ -226,6 +227,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs, at room temperature
@@ -96,8 +96,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 415
+    energyKcal: 100
+    energyKj: 419
     protein_g: 2.1
     fat_g: 4
     satFat_g: 0.9
@@ -116,28 +116,28 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 26.3
-    lim: 11.8
+    nrf: 13.7
+    nr: 25.6
+    lim: 11.9
     penalties:
-      satFat: 4.4
-      freeSugar: 5.2
-      sodium: 2.3
+      satFat: 4.6
+      freeSugar: 5.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 23
       - name: "honey"
@@ -148,8 +148,8 @@ nutrition:
     manganese: 24
     copper: 12
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 91
+    ultraProcessedPct: 9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -175,6 +175,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

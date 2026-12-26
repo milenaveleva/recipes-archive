@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil, for the ramekins
@@ -89,7 +89,7 @@ ingredients:
     note: for the ramekins
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -122,18 +122,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1503
-    protein_g: 17.1
+    energyKcal: 357
+    energyKj: 1495
+    protein_g: 16.6
     fat_g: 25.3
-    satFat_g: 9
+    satFat_g: 9.2
     carbs_g: 17.3
     fiber_g: 2.1
     sugar_g: 6.4
     sodium_mg: 367
     availableCarb_g: 14
   glycemic:
-    gi: 19
+    gi: 21
     gl: 3
     giBand: low
     glBand: low
@@ -154,19 +154,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.6
-    nr: 95.7
-    lim: 17.1
+    nrf: 78.8
+    nr: 96.3
+    lim: 17.4
     penalties:
-      satFat: 12.6
+      satFat: 12.8
       freeSugar: 0.1
-      sodium: 4.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "ricotta"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "eggs"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,7 +176,7 @@ nutrition:
     riboflavin: 44
     vitA: 42
     selenium: 36
-    vitE: 34
+    vitE: 35
     vitB6: 31
     vitB12: 27
     calcium: 26
@@ -194,7 +194,7 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 44.8
+    minimallyProcessedPct: 45.2
     ultraProcessedPct: 14.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -202,17 +202,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.35
+    load: 2.397
     ratios:
       oligos: 1.956
       fructose: 0.379
       polyols: 0.222
-      lactose: 0.188
+      lactose: 0.281
     perServing:
       fructan_g: 0.299
       gos_g: 0.101
       excessFructose_g: 0.057
-      lactose_g: 0.188
+      lactose_g: 0.281
       sorbitol_g: 0.044
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -126,24 +126,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 595
-    energyKj: 2490
-    protein_g: 28.7
-    fat_g: 17.2
+    energyKcal: 584
+    energyKj: 2445
+    protein_g: 28.2
+    fat_g: 16.9
     satFat_g: 2.6
-    carbs_g: 89.1
-    fiber_g: 12.7
+    carbs_g: 86
+    fiber_g: 11.4
     sugar_g: 11.9
     sodium_mg: 729
-    availableCarb_g: 74.9
+    availableCarb_g: 73.2
   glycemic:
-    gi: 63
-    gl: 47
+    gi: 62
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -1
@@ -158,21 +158,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
+    nrf: 45.2
     nr: 53.3
-    lim: 8
+    lim: 8.2
     penalties:
       satFat: 2.2
       freeSugar: 0.5
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 49
+        pct: 46
       - name: "extra-firm tofu"
-        pct: 24
+        pct: 26
       - name: "frozen mixed vegetables"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,7 +196,7 @@ nutrition:
     vitE: 15
     vitC: 14
   processing:
-    minimallyProcessedPct: 69.5
+    minimallyProcessedPct: 67.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -204,16 +204,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.257
+    load: 19.278
     ratios:
-      oligos: 16.97
-      fructose: 0.801
+      oligos: 16.998
+      fructose: 0.786
       polyols: 3.773
       lactose: 0
     perServing:
-      fructan_g: 3.133
-      gos_g: 0.368
-      excessFructose_g: 0.12
+      fructan_g: 3.136
+      gos_g: 0.37
+      excessFructose_g: 0.118
       lactose_g: 0
       sorbitol_g: 0.16
       mannitol_g: 1.349
@@ -221,7 +221,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

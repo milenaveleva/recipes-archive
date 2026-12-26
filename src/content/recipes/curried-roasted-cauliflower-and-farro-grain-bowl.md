@@ -100,7 +100,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g cashew yogurt, unsweetened
@@ -180,19 +180,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 529
-    energyKj: 2215
-    protein_g: 22.1
-    fat_g: 11.4
+    energyKcal: 516
+    energyKj: 2157
+    protein_g: 21.4
+    fat_g: 11.1
     satFat_g: 1.5
-    carbs_g: 94.2
-    fiber_g: 15
-    sugar_g: 14.8
+    carbs_g: 90.6
+    fiber_g: 14.7
+    sugar_g: 14.3
     sodium_mg: 47
-    availableCarb_g: 77.2
+    availableCarb_g: 73.9
   glycemic:
     gi: 54
-    gl: 42
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
@@ -203,30 +203,30 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 0.9
   inflammation:
-    score: -1.8
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 61.1
-    nr: 63
+    nrf: 62.4
+    nr: 64.3
     lim: 1.9
     penalties:
       satFat: 1.4
       freeSugar: 0.1
       sodium: 0.4
-    coverage: 0.92
+    coverage: 0.9
     energySources:
       - name: "farro"
         pct: 52
       - name: "chickpeas"
         pct: 20
       - name: "cauliflower florets"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -244,29 +244,29 @@ nutrition:
     vitB6: 35
     iron: 32
     potassium: 25
+    selenium: 21
     riboflavin: 20
-    selenium: 20
     choline: 18
     vitE: 15
     calcium: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 94.3
-    ultraProcessedPct: 5.7
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.906
+    load: 29.912
     ratios:
-      oligos: 17.365
-      fructose: 1.034
+      oligos: 17.375
+      fructose: 1.036
       polyols: 20.189
       lactose: 0
     perServing:
-      fructan_g: 3.268
+      fructan_g: 3.27
       gos_g: 0.829
       excessFructose_g: 0.155
       lactose_g: 0
@@ -285,6 +285,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

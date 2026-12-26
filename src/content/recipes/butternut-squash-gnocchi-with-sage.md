@@ -54,9 +54,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 10 fresh sage leaves
@@ -69,24 +69,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1754
+    energyKcal: 404
+    energyKj: 1688
     protein_g: 14.7
-    fat_g: 9.2
+    fat_g: 8.8
     satFat_g: 2
-    carbs_g: 74.1
+    carbs_g: 71.3
     fiber_g: 9.8
     sugar_g: 2.6
     sodium_mg: 81
-    availableCarb_g: 64.3
+    availableCarb_g: 61.5
   glycemic:
     gi: 58
-    gl: 37
+    gl: 35
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 13
+    measuredGiPct: 14
   nutriScore:
     grade: A
     points: -3
@@ -100,19 +100,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.8
-    nr: 55.1
-    lim: 3.3
+    nrf: 53.6
+    nr: 57
+    lim: 3.4
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 74
+        pct: 73
       - name: "butternut squash"
-        pct: 9
+        pct: 10
       - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -121,8 +121,8 @@ nutrition:
     vitA: 53
     magnesium: 31
     iron: 23
-    vitE: 18
     vitC: 17
+    vitE: 17
     potassium: 15
     pantothenicAcid: 10
     calcium: 10
@@ -154,7 +154,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

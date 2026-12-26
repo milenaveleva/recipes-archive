@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg yolk
@@ -99,7 +99,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 100 g feta
@@ -129,7 +129,7 @@ ingredients:
     note: for greasing the tin
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -145,24 +145,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1675
-    protein_g: 15.3
+    energyKcal: 395
+    energyKj: 1653
+    protein_g: 15.2
     fat_g: 25.9
-    satFat_g: 8.2
-    carbs_g: 27.1
+    satFat_g: 8.4
+    carbs_g: 27.4
     fiber_g: 4.4
-    sugar_g: 2
+    sugar_g: 2.2
     sodium_mg: 453
-    availableCarb_g: 22.7
+    availableCarb_g: 23.1
   glycemic:
-    gi: 60
-    gl: 13
+    gi: 59
+    gl: 14
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 6
@@ -176,19 +176,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.4
-    nr: 35.6
-    lim: 15.2
+    nrf: 21.4
+    nr: 37
+    lim: 15.6
     penalties:
-      satFat: 10.2
+      satFat: 10.7
       freeSugar: 0
-      sodium: 4.9
+      sodium: 5
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 30
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
+      - name: "whole-wheat flour"
+        pct: 29
       - name: "cheddar"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,32 +200,32 @@ nutrition:
     copper: 26
     phosphorus: 24
     zinc: 23
+    vitE: 21
     vitK: 20
     vitB12: 20
-    vitE: 18
     calcium: 17
     thiamin: 16
+    vitA: 15
     magnesium: 15
-    vitA: 14
-    vitC: 13
+    vitC: 14
     niacin: 13
     vitB6: 13
     pantothenicAcid: 12
-    iron: 12
+    iron: 11
     folate: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 68.4
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 68.3
+    ultraProcessedPct: 3.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.19
+    load: 2.191
     ratios:
-      oligos: 1.846
+      oligos: 1.847
       fructose: 0.6
       polyols: 0
       lactose: 0.088
@@ -245,6 +245,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

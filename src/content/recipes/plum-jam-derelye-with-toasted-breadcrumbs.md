@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g honey
@@ -92,19 +92,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 708
-    energyKj: 2964
+    energyKcal: 679
+    energyKj: 2842
     protein_g: 20.3
     fat_g: 15.4
-    satFat_g: 2.5
-    carbs_g: 123.3
+    satFat_g: 2.7
+    carbs_g: 121
     fiber_g: 12.3
     sugar_g: 37.4
     sodium_mg: 298
-    availableCarb_g: 111
+    availableCarb_g: 108.7
   glycemic:
     gi: 67
-    gl: 74
+    gl: 72
     giBand: medium
     glBand: high
     glBasis: portion
@@ -117,23 +117,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 28.4
-    lim: 14
+    nrf: 14.7
+    nr: 29.4
+    lim: 14.7
     penalties:
-      satFat: 1.8
-      freeSugar: 10.4
-      sodium: 1.8
+      satFat: 2
+      freeSugar: 10.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 39
+        pct: 37
       - name: "thick plum jam"
         pct: 20
       - name: "whole-wheat breadcrumbs"
@@ -150,18 +150,18 @@ nutrition:
     phosphorus: 34
     zinc: 33
     iron: 27
-    vitE: 25
+    vitE: 24
     riboflavin: 22
     vitB6: 20
     pantothenicAcid: 19
     folate: 14
     choline: 13
     calcium: 11
-    potassium: 11
     vitK: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 59.9
-    ultraProcessedPct: 20.4
+    minimallyProcessedPct: 59.4
+    ultraProcessedPct: 20.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -186,8 +186,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

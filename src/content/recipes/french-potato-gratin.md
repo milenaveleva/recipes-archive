@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 49.2844044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 28 g garlic
@@ -76,11 +76,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1229
+    energyKcal: 292
+    energyKj: 1220
     protein_g: 5.2
     fat_g: 15.3
-    satFat_g: 2.2
+    satFat_g: 2.4
     carbs_g: 35.4
     fiber_g: 4.4
     sugar_g: 2
@@ -108,19 +108,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38
-    nr: 42
-    lim: 4
+    nrf: 38.5
+    nr: 42.8
+    lim: 4.3
     penalties:
-      satFat: 3.7
+      satFat: 4.1
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "waxy potatoes"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "plant-based cooking cream"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -129,7 +129,7 @@ nutrition:
     vitB6: 37
     vitC: 33
     copper: 29
-    vitE: 20
+    vitE: 21
     manganese: 20
     potassium: 18
     thiamin: 12
@@ -140,8 +140,8 @@ nutrition:
     vitK: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 87.1
-    ultraProcessedPct: 12.9
+    minimallyProcessedPct: 86.8
+    ultraProcessedPct: 13.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -167,6 +167,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -105,7 +105,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -135,7 +135,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -150,11 +150,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2012
-    protein_g: 20.3
+    energyKcal: 469
+    energyKj: 1964
+    protein_g: 19.7
     fat_g: 26.2
-    satFat_g: 12.7
+    satFat_g: 12.8
     carbs_g: 43.6
     fiber_g: 9.7
     sugar_g: 7.4
@@ -175,38 +175,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.4
-    nr: 65.6
-    lim: 20.2
+    score: 7
+    band: high
+    nrf: 46.6
+    nr: 67.4
+    lim: 20.8
     penalties:
-      satFat: 13.2
-      freeSugar: 0.7
-      sodium: 6.3
+      satFat: 13.6
+      freeSugar: 0.8
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 45
+        pct: 43
       - name: "mozzarella"
         pct: 32
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 177
-    vitC: 87
+    vitK: 176
+    vitC: 88
     thiamin: 57
     selenium: 55
     folate: 44
     riboflavin: 43
-    vitA: 39
+    vitA: 40
     phosphorus: 37
     copper: 35
     calcium: 34
@@ -214,13 +214,13 @@ nutrition:
     zinc: 31
     niacin: 29
     magnesium: 25
+    vitE: 23
     vitB12: 23
-    vitE: 22
     iron: 19
     manganese: 17
     potassium: 15
   processing:
-    minimallyProcessedPct: 22.8
+    minimallyProcessedPct: 24.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -228,16 +228,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.522
+    load: 7.528
     ratios:
-      oligos: 6.958
-      fructose: 1.063
+      oligos: 6.96
+      fructose: 1.072
       polyols: 0.064
       lactose: 0
     perServing:
       fructan_g: 1.306
       gos_g: 0.206
-      excessFructose_g: 0.159
+      excessFructose_g: 0.161
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0
@@ -248,10 +248,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 8½ tbsp extra virgin olive oil
@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 114.7
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 g honey
@@ -138,11 +138,11 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1243
+    energyKcal: 295
+    energyKj: 1233
     protein_g: 5.8
     fat_g: 18.5
-    satFat_g: 3.2
+    satFat_g: 3.4
     carbs_g: 28.1
     fiber_g: 3.7
     sugar_g: 8
@@ -169,19 +169,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.2
-    nr: 23
-    lim: 10.8
+    nrf: 12.4
+    nr: 23.7
+    lim: 11.3
     penalties:
-      satFat: 5.4
-      freeSugar: 4.9
+      satFat: 5.8
+      freeSugar: 5
       sodium: 0.4
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 29
       - name: "walnuts"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,16 +189,16 @@ nutrition:
   micronutrients:
     manganese: 53
     copper: 29
+    vitE: 16
     selenium: 16
-    vitE: 14
     thiamin: 12
     magnesium: 12
     zinc: 12
     phosphorus: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 90.1
-    ultraProcessedPct: 8.8
+    minimallyProcessedPct: 90.3
+    ultraProcessedPct: 8.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -58,7 +58,7 @@ ingredients:
     item: strawberries
     note: quartered
     grams: 50
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 60 g banana, sliced
@@ -90,27 +90,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2107
-    protein_g: 14.4
-    fat_g: 17.4
+    energyKcal: 494
+    energyKj: 2066
+    protein_g: 14
+    fat_g: 17.2
     satFat_g: 12.2
-    carbs_g: 77.2
-    fiber_g: 7.2
-    sugar_g: 13.1
-    sodium_mg: 39
-    availableCarb_g: 70
+    carbs_g: 74.4
+    fiber_g: 7.1
+    sugar_g: 13.2
+    sodium_mg: 38
+    availableCarb_g: 67.3
   glycemic:
-    gi: 74
-    gl: 52
+    gi: 73
+    gl: 49
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -121,19 +121,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13
-    nr: 27.8
-    lim: 14.8
+    nrf: 14
+    nr: 29
+    lim: 15
     penalties:
-      satFat: 12.1
+      satFat: 12.3
       freeSugar: 2.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "hulled millet"
-        pct: 56
+        pct: 54
       - name: "dried shredded coconut"
-        pct: 26
+        pct: 27
       - name: "soy milk"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -145,36 +145,36 @@ nutrition:
     niacin: 29
     magnesium: 29
     zinc: 27
+    vitC: 24
     thiamin: 23
     vitB6: 23
     phosphorus: 23
-    vitC: 20
     folate: 20
     iron: 19
     pantothenicAcid: 18
     riboflavin: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 93.3
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 93.2
+    ultraProcessedPct: 6.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.108
+    load: 5.827
     ratios:
       oligos: 4.513
-      fructose: 3.19
-      polyols: 0
+      fructose: 2.606
+      polyols: 0.021
       lactose: 0
     perServing:
       fructan_g: 0.804
       gos_g: 0.499
-      excessFructose_g: 0.478
+      excessFructose_g: 0.391
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -182,9 +182,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

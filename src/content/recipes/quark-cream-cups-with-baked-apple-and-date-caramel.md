@@ -118,8 +118,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 672
-    energyKj: 2812
+    energyKcal: 682
+    energyKj: 2855
     protein_g: 20.8
     fat_g: 30.7
     satFat_g: 12.4
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.6
-    nr: 26.9
-    lim: 15.3
+    nrf: 11.4
+    nr: 26.5
+    lim: 15.1
     penalties:
-      satFat: 9.2
+      satFat: 9.1
       freeSugar: 4
       sodium: 2.1
     coverage: 0.9
     energySources:
       - name: "whole-wheat biscuits"
-        pct: 28
+        pct: 27
       - name: "quark"
         pct: 19
       - name: "Medjool dates"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -181,7 +181,7 @@ nutrition:
     phosphorus: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 85
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 7.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,18 +189,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.784
+    load: 33.599
     ratios:
       oligos: 2.222
       fructose: 27.764
-      polyols: 2.614
+      polyols: 3.429
       lactose: 2.59
     perServing:
       fructan_g: 0.295
       gos_g: 0.264
       excessFructose_g: 4.165
       lactose_g: 2.59
-      sorbitol_g: 0.523
+      sorbitol_g: 0.686
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -214,6 +214,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

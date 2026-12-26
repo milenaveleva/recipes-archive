@@ -53,7 +53,7 @@ ingredients:
     note: for the stock
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g plant-based sour cream
@@ -168,19 +168,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1157
-    protein_g: 9.9
-    fat_g: 6.2
+    energyKcal: 257
+    energyKj: 1075
+    protein_g: 9.6
+    fat_g: 6.1
     satFat_g: 0.9
-    carbs_g: 48.3
-    fiber_g: 9.9
-    sugar_g: 11.4
+    carbs_g: 45.5
+    fiber_g: 9.3
+    sugar_g: 10.6
     sodium_mg: 190
-    availableCarb_g: 37.4
+    availableCarb_g: 36.1
   glycemic:
     gi: 63
-    gl: 24
+    gl: 23
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -200,21 +200,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.8
-    nr: 66.2
-    lim: 5.4
+    nrf: 64
+    nr: 69.9
+    lim: 5.9
     penalties:
-      satFat: 1.6
-      freeSugar: 0.8
-      sodium: 3
+      satFat: 1.8
+      freeSugar: 0.9
+      sodium: 3.2
     coverage: 0.98
     energySources:
-      - name: "parsnips"
-        pct: 27
       - name: "slices whole-wheat sourdough bread"
-        pct: 27
+        pct: 28
+      - name: "parsnips"
+        pct: 26
       - name: "potato"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -231,46 +231,45 @@ nutrition:
     phosphorus: 17
     selenium: 16
     pantothenicAcid: 14
-    iron: 14
     riboflavin: 13
+    iron: 13
     zinc: 13
     vitE: 12
     vitA: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 64.6
-    ultraProcessedPct: 35.4
+    minimallyProcessedPct: 63.8
+    ultraProcessedPct: 36.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.315
+    load: 12.314
     ratios:
-      oligos: 10.673
-      fructose: 2.647
-      polyols: 0.545
+      oligos: 10.674
+      fructose: 2.58
+      polyols: 0.607
       lactose: 0.093
     perServing:
       fructan_g: 2
       gos_g: 0.214
-      excessFructose_g: 0.397
+      excessFructose_g: 0.387
       lactose_g: 0.093
-      sorbitol_g: 0.007
-      mannitol_g: 0.102
+      sorbitol_g: 0.018
+      mannitol_g: 0.104
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

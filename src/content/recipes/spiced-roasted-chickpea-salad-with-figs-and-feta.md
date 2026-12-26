@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cumin
@@ -114,21 +114,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 674
-    energyKj: 2822
-    protein_g: 21.2
+    energyKcal: 671
+    energyKj: 2809
+    protein_g: 21
     fat_g: 44.7
-    satFat_g: 11.3
-    carbs_g: 51.8
+    satFat_g: 11.7
+    carbs_g: 50.7
     fiber_g: 8.7
-    sugar_g: 22.5
-    sodium_mg: 967
-    availableCarb_g: 43
+    sugar_g: 22.2
+    sodium_mg: 966
+    availableCarb_g: 41.9
   glycemic:
     gi: 46
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
@@ -146,19 +146,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 35.8
-    lim: 17.3
+    nrf: 18.6
+    nr: 36.2
+    lim: 17.7
     penalties:
-      satFat: 8.4
+      satFat: 8.7
       freeSugar: 2.7
-      sodium: 6.2
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "chickpeas"
-        pct: 24
+        pct: 23
       - name: "feta"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,7 +171,7 @@ nutrition:
     riboflavin: 48
     vitB6: 36
     vitB12: 35
-    vitE: 31
+    vitE: 34
     zinc: 30
     vitA: 28
     thiamin: 27
@@ -186,7 +186,7 @@ nutrition:
     choline: 13
     niacin: 11
   processing:
-    minimallyProcessedPct: 80
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

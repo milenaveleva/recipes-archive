@@ -147,7 +147,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 160 g honey
@@ -161,11 +161,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 946
-    energyKj: 3959
+    energyKcal: 954
+    energyKj: 3993
     protein_g: 14
     fat_g: 66.8
-    satFat_g: 14.8
+    satFat_g: 15
     carbs_g: 76.2
     fiber_g: 6.5
     sugar_g: 48.1
@@ -193,8 +193,8 @@ nutrition:
     score: 1
     band: poor
     nrf: 4.7
-    nr: 22.2
-    lim: 17.6
+    nr: 22.1
+    lim: 17.5
     penalties:
       satFat: 7.8
       freeSugar: 8.3
@@ -202,16 +202,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 29
+        pct: 28
       - name: "cream cheese"
         pct: 18
       - name: "honey"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 89
-    vitE: 51
+    vitE: 53
     copper: 51
     vitA: 46
     selenium: 34
@@ -231,7 +231,7 @@ nutrition:
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 81.6
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,19 +239,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.814
+    load: 21.374
     ratios:
-      oligos: 2.128
+      oligos: 2.132
       fructose: 18.558
-      polyols: 0.301
+      polyols: 0.859
       lactose: 1.782
     perServing:
-      fructan_g: 0.46
+      fructan_g: 0.461
       gos_g: 0.136
       excessFructose_g: 2.784
       lactose_g: 1.782
-      sorbitol_g: 0
-      mannitol_g: 0.06
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

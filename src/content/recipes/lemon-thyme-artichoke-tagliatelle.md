@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g Parmesan, grated
@@ -94,27 +94,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 693
-    energyKj: 2898
-    protein_g: 21.3
+    energyKcal: 690
+    energyKj: 2889
+    protein_g: 21.2
     fat_g: 39.8
-    satFat_g: 7.8
-    carbs_g: 70.6
+    satFat_g: 8.4
+    carbs_g: 68
     fiber_g: 12.4
-    sugar_g: 4.6
-    sodium_mg: 673
-    availableCarb_g: 58.2
+    sugar_g: 4.5
+    sodium_mg: 672
+    availableCarb_g: 55.6
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.8
-    nr: 35.9
-    lim: 10.1
+    nrf: 24.8
+    nr: 35.3
+    lim: 10.5
     penalties:
-      satFat: 5.6
+      satFat: 6.1
       freeSugar: 0.2
       sodium: 4.2
     coverage: 1
     energySources:
-      - name: "whole-wheat tagliatelle"
-        pct: 41
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 42
+      - name: "whole-wheat tagliatelle"
+        pct: 40
       - name: "Parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,23 +147,23 @@ nutrition:
     selenium: 122
     manganese: 119
     copper: 55
-    vitE: 45
+    vitE: 40
     phosphorus: 34
     vitC: 32
     niacin: 32
     zinc: 31
     folate: 30
     magnesium: 30
-    vitK: 26
+    vitK: 25
     calcium: 23
     thiamin: 22
     riboflavin: 20
     pantothenicAcid: 19
-    iron: 19
     vitB6: 18
+    iron: 18
     vitB12: 10
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 84.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -171,14 +171,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 57.335
+    load: 57.117
     ratios:
-      oligos: 57.036
+      oligos: 56.818
       fructose: 0.576
       polyols: 0
       lactose: 0.022
     perServing:
-      fructan_g: 9.152
+      fructan_g: 9.108
       gos_g: 2.311
       excessFructose_g: 0.086
       lactose_g: 0.022
@@ -196,6 +196,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

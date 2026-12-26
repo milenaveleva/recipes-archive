@@ -143,7 +143,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 45 ml lemon juice
@@ -199,24 +199,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1487
-    protein_g: 19
+    energyKcal: 344
+    energyKj: 1439
+    protein_g: 18.6
     fat_g: 8.5
-    satFat_g: 1.1
-    carbs_g: 54.6
+    satFat_g: 1.2
+    carbs_g: 53.1
     fiber_g: 9.8
-    sugar_g: 6.2
+    sugar_g: 6.8
     sodium_mg: 42
-    availableCarb_g: 44.9
+    availableCarb_g: 43.3
   glycemic:
     gi: 36
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -6
@@ -231,28 +231,28 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.2
-    nr: 59.5
-    lim: 2.3
+    nrf: 58.9
+    nr: 61.4
+    lim: 2.5
     penalties:
-      satFat: 1.6
+      satFat: 1.8
       freeSugar: 0.2
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 64
+        pct: 62
       - name: "olive oil"
-        pct: 11
-      - name: "yellow onion"
-        pct: 5
+        pct: 12
+      - name: "hemp seeds"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 79
+    copper: 80
     manganese: 77
     vitC: 52
-    iron: 34
+    iron: 33
     zinc: 25
     thiamin: 24
     phosphorus: 22
@@ -261,6 +261,7 @@ nutrition:
     folate: 18
     potassium: 15
     vitK: 13
+    vitE: 10
   processing:
     minimallyProcessedPct: 99.9
     ultraProcessedPct: 0
@@ -270,16 +271,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.422
+    load: 16.417
     ratios:
       oligos: 15.913
-      fructose: 0.971
+      fructose: 0.96
       polyols: 0.044
       lactose: 0.002
     perServing:
       fructan_g: 2.782
       gos_g: 0.712
-      excessFructose_g: 0.146
+      excessFructose_g: 0.144
       lactose_g: 0.002
       sorbitol_g: 0.009
       mannitol_g: 0

@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g honey
@@ -215,16 +215,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1893
+    energyKcal: 454
+    energyKj: 1899
     protein_g: 7.5
     fat_g: 28
     satFat_g: 8
-    carbs_g: 45.1
-    fiber_g: 3.9
-    sugar_g: 30.9
+    carbs_g: 44.6
+    fiber_g: 3.7
+    sugar_g: 30.5
     sodium_mg: 178
-    availableCarb_g: 41.3
+    availableCarb_g: 40.9
   glycemic:
     gi: 61
     gl: 25
@@ -240,14 +240,14 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 4.3
-    nr: 27.3
+    nrf: 4.1
+    nr: 27.2
     lim: 23.1
     penalties:
       satFat: 8.8
@@ -260,12 +260,12 @@ nutrition:
       - name: "sunflower oil"
         pct: 15
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 43
     manganese: 43
-    vitE: 42
     copper: 42
     phosphorus: 17
     selenium: 17
@@ -302,7 +302,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

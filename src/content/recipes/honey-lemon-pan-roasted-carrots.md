@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp honey
@@ -80,11 +80,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 83
-    energyKj: 349
-    protein_g: 0.8
+    energyKcal: 84
+    energyKj: 352
+    protein_g: 0.7
     fat_g: 3.6
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 13.4
     fiber_g: 2.2
     sugar_g: 9.5
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 92.2
-    nr: 111.9
-    lim: 19.8
+    nrf: 90.4
+    nr: 110.3
+    lim: 20
     penalties:
-      satFat: 3
-      freeSugar: 14.1
-      sodium: 2.8
+      satFat: 3.3
+      freeSugar: 13.9
+      sodium: 2.7
     coverage: 1
     energySources:
-      - name: "slender carrots"
-        pct: 37
       - name: "extra virgin olive oil"
         pct: 36
+      - name: "slender carrots"
+        pct: 35
       - name: "honey"
-        pct: 26
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -138,30 +138,31 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 3.683
+    load: 5.099
     ratios:
-      oligos: 0.922
+      oligos: 0.93
       fructose: 2.464
-      polyols: 0.758
+      polyols: 2.17
       lactose: 0
     perServing:
-      fructan_g: 0.178
+      fructan_g: 0.18
       gos_g: 0.006
       excessFructose_g: 0.37
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.152
+      sorbitol_g: 0.081
+      mannitol_g: 0.786
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

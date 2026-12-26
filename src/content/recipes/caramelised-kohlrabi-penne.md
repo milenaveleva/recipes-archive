@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -84,9 +84,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -101,27 +101,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 521
-    energyKj: 2182
-    protein_g: 19.3
-    fat_g: 22
-    satFat_g: 4.8
-    carbs_g: 68.1
+    energyKcal: 511
+    energyKj: 2137
+    protein_g: 19.1
+    fat_g: 21.4
+    satFat_g: 5
+    carbs_g: 65.5
     fiber_g: 10.2
-    sugar_g: 6.2
+    sugar_g: 6.1
     sodium_mg: 204
-    availableCarb_g: 57.7
+    availableCarb_g: 55.2
   glycemic:
-    gi: 47
-    gl: 27
+    gi: 46
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -134,10 +134,10 @@ nutrition:
     score: 5
     band: moderate
     nrf: 39.3
-    nr: 45.6
-    lim: 6.3
+    nr: 45.9
+    lim: 6.6
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0.1
       sodium: 1.7
     coverage: 1
@@ -161,15 +161,15 @@ nutrition:
     zinc: 26
     vitB6: 24
     thiamin: 23
-    vitE: 18
     pantothenicAcid: 18
     calcium: 18
-    iron: 17
+    vitE: 16
     riboflavin: 16
+    iron: 16
     folate: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 88.7
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -24,7 +24,7 @@ ingredients:
     note: in pieces
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 120 g honey
@@ -92,7 +92,7 @@ ingredients:
     note: in pieces
     grams: 256.5
     milliliters: 280.9492
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 223 g honey
@@ -154,11 +154,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 954
+    energyKcal: 233
+    energyKj: 975
     protein_g: 2.5
     fat_g: 12.7
-    satFat_g: 1.9
+    satFat_g: 2.1
     carbs_g: 27.5
     fiber_g: 1
     sugar_g: 11.4
@@ -185,29 +185,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.4
-    nr: 16.2
-    lim: 15.8
+    nrf: 0.5
+    nr: 16.4
+    lim: 15.9
     penalties:
-      satFat: 4.1
-      freeSugar: 9.9
-      sodium: 1.8
+      satFat: 4.5
+      freeSugar: 9.7
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 44
       - name: "brown rice flour"
-        pct: 31
+        pct: 30
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 37
-    vitE: 13
+    vitE: 15
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -235,6 +235,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

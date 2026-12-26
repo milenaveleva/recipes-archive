@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp honey
@@ -133,9 +133,9 @@ nutrition:
   perServing:
     energyKcal: 435
     energyKj: 1820
-    protein_g: 7
+    protein_g: 6.8
     fat_g: 28.2
-    satFat_g: 4
+    satFat_g: 4.4
     carbs_g: 45.9
     fiber_g: 14.7
     sugar_g: 25.3
@@ -163,29 +163,29 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 58.3
-    lim: 17.9
+    nrf: 40.5
+    nr: 58.9
+    lim: 18.4
     penalties:
-      satFat: 4.6
+      satFat: 5.1
       freeSugar: 1.6
       sodium: 11.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 56
       - name: "aubergines"
-        pct: 17
+        pct: 16
       - name: "onions"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 141
+    vitK: 140
     vitC: 63
     manganese: 56
     copper: 51
-    vitE: 40
+    vitE: 44
     vitB6: 37
     potassium: 31
     folate: 28
@@ -194,8 +194,8 @@ nutrition:
     niacin: 20
     magnesium: 20
     riboflavin: 16
-    iron: 14
     phosphorus: 14
+    iron: 13
     vitA: 11
     zinc: 11
   processing:
@@ -207,18 +207,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.444
+    load: 32.619
     ratios:
       oligos: 31.152
       fructose: 2.936
-      polyols: 1.65
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 5.914
       gos_g: 0.317
       excessFructose_g: 0.44
       lactose_g: 0
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -230,6 +230,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

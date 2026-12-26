@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp ground black pepper
@@ -118,19 +118,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1977
-    protein_g: 21.6
+    energyKcal: 441
+    energyKj: 1847
+    protein_g: 21.2
     fat_g: 15.5
-    satFat_g: 2.2
-    carbs_g: 67.6
+    satFat_g: 2.4
+    carbs_g: 65.8
     fiber_g: 22.7
-    sugar_g: 7.1
+    sugar_g: 7
     sodium_mg: 251
-    availableCarb_g: 44.6
+    availableCarb_g: 42.8
   glycemic:
     gi: 39
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
@@ -143,28 +143,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65
-    nr: 70.1
-    lim: 5
+    nrf: 69.5
+    nr: 75.1
+    lim: 5.5
     penalties:
-      satFat: 2.4
-      freeSugar: 0.3
-      sodium: 2.3
+      satFat: 2.7
+      freeSugar: 0.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "great northern beans"
-        pct: 62
+        pct: 58
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "Kalamata olives"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,7 +178,7 @@ nutrition:
     thiamin: 34
     phosphorus: 31
     potassium: 29
-    vitE: 25
+    vitE: 27
     selenium: 22
     vitB6: 21
     zinc: 19
@@ -187,7 +187,7 @@ nutrition:
     riboflavin: 16
     niacin: 12
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 88.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -212,11 +212,11 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

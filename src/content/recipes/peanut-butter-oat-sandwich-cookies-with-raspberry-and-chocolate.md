@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 210 g peanut butter (190 g for the dough, 20 g for the ganache)
@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp baking soda
@@ -135,7 +135,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 170 g frozen raspberries
@@ -168,27 +168,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 958
-    protein_g: 5.2
+    energyKcal: 230
+    energyKj: 962
+    protein_g: 5.1
     fat_g: 14.3
-    satFat_g: 3.8
-    carbs_g: 22
-    fiber_g: 2.9
-    sugar_g: 11.7
+    satFat_g: 3.9
+    carbs_g: 21.5
+    fiber_g: 2.8
+    sugar_g: 11.6
     sodium_mg: 44
-    availableCarb_g: 19
+    availableCarb_g: 18.7
   glycemic:
-    gi: 57
+    gi: 58
     gl: 11
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -199,47 +199,46 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.4
-    nr: 28.2
+    nrf: 9.9
+    nr: 27.8
     lim: 17.9
     penalties:
-      satFat: 8.3
+      satFat: 8.4
       freeSugar: 8.7
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 27
+        pct: 29
       - name: "dark chocolate"
-        pct: 20
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 25
-    copper: 24
-    vitE: 13
+    manganese: 31
+    copper: 26
+    vitE: 14
     magnesium: 12
-    niacin: 10
-    iron: 10
+    niacin: 11
   processing:
-    minimallyProcessedPct: 77.4
-    ultraProcessedPct: 22.6
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 21.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.116
+    load: 4.12
     ratios:
-      oligos: 0.671
+      oligos: 0.678
       fructose: 3.738
       polyols: 0.043
       lactose: 0
     perServing:
-      fructan_g: 0.135
+      fructan_g: 0.137
       gos_g: 0.057
       excessFructose_g: 0.561
       lactose_g: 0
@@ -252,11 +251,14 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

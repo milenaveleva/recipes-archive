@@ -47,7 +47,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 3½ tbsp extra virgin olive oil
@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
@@ -92,24 +92,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2096
-    protein_g: 15.7
-    fat_g: 23
-    satFat_g: 5.5
-    carbs_g: 63.4
+    energyKcal: 463
+    energyKj: 1938
+    protein_g: 15.8
+    fat_g: 19.2
+    satFat_g: 5.1
+    carbs_g: 61.2
     fiber_g: 8.8
-    sugar_g: 4.9
+    sugar_g: 5
     sodium_mg: 378
-    availableCarb_g: 54.6
+    availableCarb_g: 52.3
   glycemic:
     gi: 48
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 2
@@ -124,43 +124,43 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.2
-    nr: 34.9
-    lim: 8.7
+    nrf: 30.1
+    nr: 39.1
+    lim: 9
     penalties:
-      satFat: 5.4
+      satFat: 5.5
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 56
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
       - name: "aged pecorino"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 113
-    manganese: 110
+    manganese: 111
     vitK: 65
-    copper: 48
-    niacin: 32
-    magnesium: 25
+    copper: 49
+    niacin: 33
+    vitC: 27
+    magnesium: 26
     zinc: 24
     thiamin: 22
-    vitC: 21
     phosphorus: 21
     vitE: 20
-    vitB6: 17
+    vitB6: 18
     pantothenicAcid: 15
     folate: 15
     iron: 15
     calcium: 14
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 88.2
+    minimallyProcessedPct: 87.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -168,30 +168,30 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.22
+    load: 3.192
     ratios:
       oligos: 2.601
-      fructose: 1.156
-      polyols: 0.082
+      fructose: 1.172
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.541
       gos_g: 0.035
-      excessFructose_g: 0.173
+      excessFructose_g: 0.176
       lactose_g: 0
-      sorbitol_g: 0.016
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

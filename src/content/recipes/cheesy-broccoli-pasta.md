@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 red onion
@@ -121,19 +121,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2658
-    protein_g: 25.4
+    energyKcal: 630
+    energyKj: 2635
+    protein_g: 25.2
     fat_g: 30
-    satFat_g: 9.3
-    carbs_g: 73.1
-    fiber_g: 10.2
-    sugar_g: 7.5
-    sodium_mg: 646
-    availableCarb_g: 62.6
+    satFat_g: 9.4
+    carbs_g: 70
+    fiber_g: 10
+    sugar_g: 7.3
+    sodium_mg: 645
+    availableCarb_g: 59.7
   glycemic:
     gi: 47
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
@@ -154,12 +154,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 35.6
-    nr: 47.5
-    lim: 11.9
+    nr: 47.6
+    lim: 12
     penalties:
-      satFat: 7.3
+      satFat: 7.5
       freeSugar: 0.1
-      sodium: 4.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -175,10 +175,10 @@ nutrition:
     manganese: 125
     vitK: 66
     vitC: 63
-    copper: 60
+    copper: 61
     phosphorus: 42
     zinc: 41
-    vitE: 39
+    vitE: 38
     niacin: 33
     magnesium: 32
     riboflavin: 31
@@ -191,26 +191,26 @@ nutrition:
     iron: 19
     potassium: 12
   processing:
-    minimallyProcessedPct: 55.6
-    ultraProcessedPct: 19.7
+    minimallyProcessedPct: 54.8
+    ultraProcessedPct: 20.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.578
+    load: 13.524
     ratios:
-      oligos: 12.053
+      oligos: 12.057
       fructose: 1.347
-      polyols: 1.5
+      polyols: 1.384
       lactose: 0.203
     perServing:
       fructan_g: 1.986
-      gos_g: 0.486
+      gos_g: 0.487
       excessFructose_g: 0.202
       lactose_g: 0.203
-      sorbitol_g: 0.3
+      sorbitol_g: 0.277
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"

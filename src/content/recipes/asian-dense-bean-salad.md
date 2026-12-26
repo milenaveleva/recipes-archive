@@ -132,7 +132,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp honey
@@ -147,16 +147,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 709
-    energyKj: 2967
-    protein_g: 37.8
-    fat_g: 27.3
-    satFat_g: 3.3
-    carbs_g: 89.5
-    fiber_g: 24.3
-    sugar_g: 19.5
-    sodium_mg: 1176
-    availableCarb_g: 65.2
+    energyKcal: 688
+    energyKj: 2877
+    protein_g: 36.5
+    fat_g: 26.9
+    satFat_g: 3.4
+    carbs_g: 87
+    fiber_g: 24
+    sugar_g: 18.6
+    sodium_mg: 1175
+    availableCarb_g: 63
   glycemic:
     gi: 36
     gl: 23
@@ -164,7 +164,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: -5
@@ -178,20 +178,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.4
-    nr: 66.8
-    lim: 10.4
+    nrf: 57.7
+    nr: 68.5
+    lim: 10.8
     penalties:
-      satFat: 2.3
+      satFat: 2.5
       freeSugar: 0.9
-      sodium: 7.2
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 23
+        pct: 22
       - name: "cannellini beans"
         pct: 17
-      - name: "shelled edamame"
+      - name: "almonds, roasted and chopped"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -204,7 +204,7 @@ nutrition:
     magnesium: 56
     vitA: 54
     riboflavin: 48
-    vitE: 45
+    vitE: 46
     thiamin: 45
     iron: 45
     zinc: 45
@@ -217,7 +217,7 @@ nutrition:
     calcium: 20
     selenium: 17
   processing:
-    minimallyProcessedPct: 91.5
+    minimallyProcessedPct: 91.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -225,30 +225,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.661
+    load: 16.317
     ratios:
-      oligos: 14.157
+      oligos: 14.163
       fructose: 2.611
-      polyols: 0.398
+      polyols: 1.697
       lactose: 0
     perServing:
-      fructan_g: 2.354
+      fructan_g: 2.355
       gos_g: 1.327
       excessFructose_g: 0.392
       lactose_g: 0
-      sorbitol_g: 0.049
-      mannitol_g: 0.11
+      sorbitol_g: 0.108
+      mannitol_g: 0.57
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -90,7 +90,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -104,27 +104,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1144
-    energyKj: 4786
-    protein_g: 41.7
-    fat_g: 55.8
-    satFat_g: 11.3
-    carbs_g: 134.6
-    fiber_g: 21.9
-    sugar_g: 33.7
+    energyKcal: 1140
+    energyKj: 4769
+    protein_g: 40.9
+    fat_g: 55.5
+    satFat_g: 11.7
+    carbs_g: 130
+    fiber_g: 21.6
+    sugar_g: 33.1
     sodium_mg: 744
-    availableCarb_g: 112.7
+    availableCarb_g: 108.4
   glycemic:
     gi: 55
-    gl: 61
+    gl: 59
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -137,26 +137,26 @@ nutrition:
     score: 5
     band: moderate
     nrf: 35.3
-    nr: 43.2
-    lim: 7.9
+    nr: 43.4
+    lim: 8.1
     penalties:
-      satFat: 4.9
+      satFat: 5.1
       freeSugar: 0.1
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 24
-      - name: "chickpeas"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
+        pct: 22
+      - name: "chickpeas"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 320
     copper: 182
-    vitK: 91
+    vitK: 90
     magnesium: 74
     folate: 72
     niacin: 67
@@ -166,16 +166,16 @@ nutrition:
     potassium: 58
     phosphorus: 57
     pantothenicAcid: 52
-    vitE: 47
+    vitE: 51
     vitC: 42
     vitB6: 40
     riboflavin: 39
     calcium: 37
     choline: 25
     selenium: 23
-    vitA: 12
+    vitA: 13
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -206,6 +206,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

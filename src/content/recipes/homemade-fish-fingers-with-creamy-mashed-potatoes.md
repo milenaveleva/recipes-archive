@@ -76,9 +76,9 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 7.5
+    grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 400 ml sunflower oil, for frying
@@ -103,19 +103,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3237
-    protein_g: 40.5
-    fat_g: 29.9
+    energyKcal: 733
+    energyKj: 3068
+    protein_g: 39.1
+    fat_g: 29.6
     satFat_g: 4.1
-    carbs_g: 87.4
-    fiber_g: 10.7
-    sugar_g: 6.5
+    carbs_g: 82.8
+    fiber_g: 10.3
+    sugar_g: 6.3
     sodium_mg: 331
-    availableCarb_g: 76.7
+    availableCarb_g: 72.5
   glycemic:
     gi: 72
-    gl: 55
+    gl: 52
     giBand: high
     glBand: high
     glBasis: meal
@@ -128,32 +128,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 46.3
-    lim: 4.9
+    nrf: 41.3
+    nr: 46.4
+    lim: 5.2
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0.4
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "floury potatoes"
-        pct: 27
+        pct: 25
       - name: "sunflower oil"
-        pct: 23
-      - name: "cod fillet"
-        pct: 12
+        pct: 25
+      - name: "whole-wheat breadcrumbs"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 95
-    vitE: 75
+    vitE: 61
     vitB6: 58
     copper: 58
     vitC: 45
@@ -169,28 +169,28 @@ nutrition:
     riboflavin: 23
     choline: 21
     folate: 16
-    vitK: 11
     calcium: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 84
-    ultraProcessedPct: 16
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 16.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.96
+    load: 1.995
     ratios:
       oligos: 1.895
       fructose: 0
       polyols: 0
-      lactose: 0.13
+      lactose: 0.2
     perServing:
       fructan_g: 0.389
       gos_g: 0.18
       excessFructose_g: 0
-      lactose_g: 0.13
+      lactose_g: 0.2
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -198,12 +198,12 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 135
     milliliters: 147.868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 6 g finely chopped ginger
@@ -91,15 +91,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1685
-    protein_g: 22
-    fat_g: 34.4
-    satFat_g: 4.8
+    energyKcal: 405
+    energyKj: 1695
+    protein_g: 20.9
+    fat_g: 34.3
+    satFat_g: 5.4
     carbs_g: 3.3
     fiber_g: 0.3
     sugar_g: 1.3
-    sodium_mg: 130
+    sodium_mg: 129
     availableCarb_g: 3
   glycemic:
     gi: 28
@@ -111,37 +111,37 @@ nutrition:
     measuredGiPct: 35
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 31.5
-    lim: 7.9
+    nrf: 20.9
+    nr: 29.5
+    lim: 8.6
     penalties:
-      satFat: 5.9
+      satFat: 6.6
       freeSugar: 0.6
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 74
+        pct: 75
       - name: "head-on prawns"
-        pct: 23
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 49
-    vitE: 40
-    vitK: 20
+    vitE: 36
+    vitK: 19
     phosphorus: 19
     vitC: 14
     zinc: 14
@@ -155,16 +155,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.277
+    load: 2.272
     ratios:
       oligos: 2.074
-      fructose: 0.404
+      fructose: 0.394
       polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.407
       gos_g: 0.008
-      excessFructose_g: 0.061
+      excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0

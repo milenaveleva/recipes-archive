@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp chili powder
@@ -102,16 +102,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2594
-    protein_g: 26.9
+    energyKcal: 594
+    energyKj: 2484
+    protein_g: 26.4
     fat_g: 18.2
-    satFat_g: 7.8
-    carbs_g: 92.7
+    satFat_g: 7.9
+    carbs_g: 91.7
     fiber_g: 21.6
     sugar_g: 20.5
     sodium_mg: 1207
-    availableCarb_g: 71.2
+    availableCarb_g: 70.2
   glycemic:
     gi: 41
     gl: 29
@@ -119,7 +119,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 37
   nutriScore:
     grade: B
     points: 1
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.2
-    nr: 67.6
-    lim: 15.4
+    nrf: 54.2
+    nr: 70.4
+    lim: 16.1
     penalties:
-      satFat: 6.3
+      satFat: 6.7
       freeSugar: 0.6
-      sodium: 8.5
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 38
+        pct: 37
       - name: "red kidney beans"
-        pct: 24
+        pct: 22
       - name: "canned chopped tomatoes"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -173,7 +173,7 @@ nutrition:
     pantothenicAcid: 24
     choline: 17
   processing:
-    minimallyProcessedPct: 42.9
+    minimallyProcessedPct: 42
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -181,27 +181,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.396
+    load: 20.054
     ratios:
-      oligos: 15.733
+      oligos: 15.746
       fructose: 5.107
-      polyols: 0.726
+      polyols: 2.016
       lactose: 1.493
     perServing:
-      fructan_g: 2.851
-      gos_g: 0.758
+      fructan_g: 2.853
+      gos_g: 0.759
       excessFructose_g: 0.766
       lactose_g: 1.493
-      sorbitol_g: 0.005
-      mannitol_g: 0.14
+      sorbitol_g: 0.08
+      mannitol_g: 0.726
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

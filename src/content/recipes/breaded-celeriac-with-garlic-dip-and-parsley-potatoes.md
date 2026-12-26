@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 20 g parsley, fresh
@@ -110,7 +110,7 @@ ingredients:
     milliliters: 200
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.2
+    eatenFraction: 0.353
     cooking: fried
   - raw: 1 pinch ground black pepper
     group: Basics
@@ -124,19 +124,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 654
-    energyKj: 2737
-    protein_g: 23.9
-    fat_g: 22.2
-    satFat_g: 3.6
-    carbs_g: 92.4
-    fiber_g: 13.7
-    sugar_g: 7.9
-    sodium_mg: 534
-    availableCarb_g: 74.3
+    energyKcal: 680
+    energyKj: 2844
+    protein_g: 23.5
+    fat_g: 29.3
+    satFat_g: 4.4
+    carbs_g: 89
+    fiber_g: 13.5
+    sugar_g: 7.7
+    sodium_mg: 533
+    availableCarb_g: 71.2
   glycemic:
     gi: 64
-    gl: 48
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
@@ -156,21 +156,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 52.5
-    lim: 6.9
+    nrf: 44.3
+    nr: 51.6
+    lim: 7.2
     penalties:
-      satFat: 2.8
+      satFat: 3.2
       freeSugar: 0.6
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
-      - name: "potatoes"
-        pct: 24
-      - name: "whole-wheat breadcrumbs"
+      - name: "sunflower oil"
         pct: 21
-      - name: "celeriac"
-        pct: 13
+      - name: "potatoes"
+        pct: 20
+      - name: "whole-wheat breadcrumbs"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,8 +180,8 @@ nutrition:
     vitB6: 67
     vitC: 59
     selenium: 59
+    vitE: 58
     phosphorus: 50
-    vitE: 49
     thiamin: 43
     niacin: 42
     pantothenicAcid: 40
@@ -195,37 +195,37 @@ nutrition:
     calcium: 18
     vitB12: 12
   processing:
-    minimallyProcessedPct: 75.1
-    ultraProcessedPct: 24.9
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 22.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.415
+    load: 16.253
     ratios:
       oligos: 3.802
-      fructose: 1.358
-      polyols: 12.1
+      fructose: 2.691
+      polyols: 11.605
       lactose: 0.112
     perServing:
       fructan_g: 0.611
       gos_g: 0.375
-      excessFructose_g: 0.204
+      excessFructose_g: 0.404
       lactose_g: 0.112
-      sorbitol_g: 0.44
+      sorbitol_g: 0.242
       mannitol_g: 4.4
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

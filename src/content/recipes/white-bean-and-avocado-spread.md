@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1061
-    protein_g: 8.4
+    energyKcal: 256
+    energyKj: 1070
+    protein_g: 8.3
     fat_g: 15.1
     satFat_g: 2.5
-    carbs_g: 25.7
-    fiber_g: 8.3
-    sugar_g: 3.2
+    carbs_g: 26.3
+    fiber_g: 9.5
+    sugar_g: 2.9
     sodium_mg: 61
-    availableCarb_g: 17.4
+    availableCarb_g: 16.8
   glycemic:
     gi: 30
     gl: 5
@@ -131,10 +131,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -146,19 +146,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.1
-    nr: 54.5
-    lim: 6.4
+    nrf: 49.2
+    nr: 55.6
+    lim: 6.3
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 0.3
       sodium: 1
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 42
+        pct: 43
       - name: "white beans"
-        pct: 32
+        pct: 31
       - name: "avocado oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,34 +181,33 @@ nutrition:
     phosphorus: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 99.2
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 99.3
+    ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.325
+    load: 6.208
     ratios:
-      oligos: 5.84
-      fructose: 0.708
-      polyols: 0.263
+      oligos: 5.843
+      fructose: 0.711
+      polyols: 0.019
       lactose: 0
     perServing:
       fructan_g: 1.044
-      gos_g: 0.333
-      excessFructose_g: 0.106
+      gos_g: 0.334
+      excessFructose_g: 0.107
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.053
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

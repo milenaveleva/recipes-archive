@@ -107,8 +107,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 7
-    energyKj: 29
+    energyKcal: 8
+    energyKj: 31
     protein_g: 0.2
     fat_g: 0.2
     satFat_g: 0
@@ -127,32 +127,32 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 81.5
-    nr: 116.8
-    lim: 35.3
+    nrf: 75.8
+    nr: 108.5
+    lim: 32.8
     penalties:
-      satFat: 1.7
-      freeSugar: 26.8
-      sodium: 6.7
+      satFat: 1.6
+      freeSugar: 24.9
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "honey"
         pct: 50
-      - name: "ground ancho chilli powder"
-        pct: 16
       - name: "smoked paprika"
+        pct: 16
+      - name: "ground ancho chilli powder"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -186,7 +186,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

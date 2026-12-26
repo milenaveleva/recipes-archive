@@ -51,7 +51,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     prep: blended
@@ -87,8 +87,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1405
+    energyKcal: 352
+    energyKj: 1475
     protein_g: 3.3
     fat_g: 10.1
     satFat_g: 8.6
@@ -107,7 +107,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -118,17 +118,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.4
-    nr: 29
-    lim: 23.6
+    nrf: 5.1
+    nr: 27.6
+    lim: 22.5
     penalties:
-      satFat: 12.8
-      freeSugar: 10.7
+      satFat: 12.2
+      freeSugar: 10.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 45
+        pct: 46
       - name: "shredded coconut"
         pct: 29
       - name: "peaches"
@@ -153,10 +153,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.24
+    load: 7.239
     ratios:
-      oligos: 3.272
-      fructose: 3.698
+      oligos: 3.271
+      fructose: 3.697
       polyols: 1.907
       lactose: 0
     perServing:
@@ -174,7 +174,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

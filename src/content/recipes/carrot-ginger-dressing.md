@@ -31,7 +31,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 80 ml rice vinegar
@@ -82,11 +82,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 877
+    energyKcal: 211
+    energyKj: 882
     protein_g: 0.4
-    fat_g: 19.3
-    satFat_g: 2.7
+    fat_g: 19.2
+    satFat_g: 3
     carbs_g: 9.5
     fiber_g: 0.9
     sugar_g: 6
@@ -114,17 +114,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 27.8
-    lim: 11.2
+    nrf: 16.8
+    nr: 28.6
+    lim: 11.8
     penalties:
-      satFat: 6.4
+      satFat: 7
       freeSugar: 4.3
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 71
+        pct: 72
       - name: "toasted sesame oil"
         pct: 10
       - name: "honey"
@@ -133,37 +133,38 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 26
-    vitE: 18
-    vitK: 12
+    vitE: 20
+    vitK: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.359
+    load: 2.855
     ratios:
-      oligos: 0.353
-      fructose: 1.907
-      polyols: 0.275
+      oligos: 0.356
+      fructose: 1.89
+      polyols: 0.787
       lactose: 0
     perServing:
-      fructan_g: 0.067
+      fructan_g: 0.068
       gos_g: 0.004
-      excessFructose_g: 0.286
+      excessFructose_g: 0.284
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.055
+      sorbitol_g: 0.03
+      mannitol_g: 0.285
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables

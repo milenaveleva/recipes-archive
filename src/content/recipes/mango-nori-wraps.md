@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1160
+    energyKcal: 293
+    energyKj: 1224
     protein_g: 12.1
     fat_g: 2.3
     satFat_g: 0.5
     carbs_g: 63.4
     fiber_g: 15.2
-    sugar_g: 41.2
+    sugar_g: 41.3
     sodium_mg: 235
-    availableCarb_g: 48.1
+    availableCarb_g: 48.2
   glycemic:
     gi: 36
     gl: 17
@@ -106,7 +106,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: -4
@@ -114,27 +114,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 167.1
-    nr: 172.3
-    lim: 5.2
+    nrf: 158.1
+    nr: 163
+    lim: 4.9
     penalties:
-      satFat: 0.9
+      satFat: 0.8
       freeSugar: 0.6
-      sodium: 3.7
-    coverage: 1
+      sodium: 3.5
+    coverage: 0.98
     energySources:
       - name: "mango"
         pct: 43
       - name: "cucumber"
-        pct: 16
+        pct: 18
       - name: "tomatoes"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,7 +152,7 @@ nutrition:
     potassium: 41
     pantothenicAcid: 36
     thiamin: 33
-    vitE: 29
+    vitE: 28
     niacin: 28
     phosphorus: 22
     zinc: 22
@@ -168,11 +168,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 49.517
+    load: 48.124
     ratios:
       oligos: 14.927
       fructose: 40.553
-      polyols: 1.501
+      polyols: 0.108
       lactose: 0
     perServing:
       fructan_g: 2.92
@@ -180,14 +180,13 @@ nutrition:
       excessFructose_g: 6.083
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.3
+      mannitol_g: 0.021
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

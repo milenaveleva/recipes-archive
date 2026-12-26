@@ -54,16 +54,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 807
-    protein_g: 6.5
-    fat_g: 0.9
+    energyKcal: 163
+    energyKj: 681
+    protein_g: 5.8
+    fat_g: 0.8
     satFat_g: 0.3
-    carbs_g: 43.6
-    fiber_g: 12.3
-    sugar_g: 20.5
+    carbs_g: 39.7
+    fiber_g: 11.5
+    sugar_g: 18.5
     sodium_mg: 249
-    availableCarb_g: 29
+    availableCarb_g: 26.1
   glycemic:
     gi: 15
     gl: 4
@@ -79,28 +79,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 9
     band: excellent
-    nrf: 90.5
-    nr: 96.9
-    lim: 6.4
+    nrf: 104.7
+    nr: 112.2
+    lim: 7.5
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 5.6
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "onions"
-        pct: 66
+        pct: 70
       - name: "radishes"
-        pct: 19
+        pct: 18
       - name: "celery"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,25 +128,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 58.11
+    load: 57.61
     ratios:
       oligos: 54.92
       fructose: 0
-      polyols: 6.38
+      polyols: 5.378
       lactose: 0
     perServing:
       fructan_g: 10.328
       gos_g: 0.656
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.322
-      mannitol_g: 2.23
+      sorbitol_g: 0.151
+      mannitol_g: 2
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

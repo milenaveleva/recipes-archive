@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -82,11 +82,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1165
-    protein_g: 26.5
+    energyKcal: 270
+    energyKj: 1128
+    protein_g: 25.3
     fat_g: 12.5
-    satFat_g: 2
+    satFat_g: 2.2
     carbs_g: 15.5
     fiber_g: 2.9
     sugar_g: 3.6
@@ -107,28 +107,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 8
     band: high
-    nrf: 76
-    nr: 81.5
-    lim: 5.6
+    nrf: 76.6
+    nr: 82.7
+    lim: 6
     penalties:
-      satFat: 3.6
+      satFat: 4
       freeSugar: 0.1
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "squid tubes"
-        pct: 50
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 34
       - name: "shallots"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,8 +141,8 @@ nutrition:
     phosphorus: 32
     vitA: 31
     vitC: 30
-    vitE: 30
     folate: 30
+    vitE: 29
     magnesium: 26
     zinc: 26
     niacin: 23

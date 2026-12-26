@@ -108,7 +108,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -123,19 +123,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2258
-    protein_g: 17.5
-    fat_g: 21.9
-    satFat_g: 4.8
-    carbs_g: 74.7
-    fiber_g: 9
-    sugar_g: 6.9
+    energyKcal: 530
+    energyKj: 2218
+    protein_g: 16.9
+    fat_g: 21.7
+    satFat_g: 5
+    carbs_g: 73.1
+    fiber_g: 12.8
+    sugar_g: 6.6
     sodium_mg: 705
-    availableCarb_g: 65.7
+    availableCarb_g: 60.3
   glycemic:
-    gi: 55
-    gl: 36
+    gi: 54
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
@@ -155,19 +155,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
-    nr: 43
-    lim: 10.3
+    nrf: 35.2
+    nr: 45.8
+    lim: 10.6
     penalties:
-      satFat: 4.4
-      freeSugar: 0.1
-      sodium: 5.7
+      satFat: 4.7
+      freeSugar: 0.2
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 49
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "parmesan"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,7 +184,7 @@ nutrition:
     riboflavin: 26
     thiamin: 24
     zinc: 24
-    vitE: 23
+    vitE: 21
     iron: 20
     vitB6: 19
     potassium: 18
@@ -200,19 +200,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.299
+    load: 17.906
     ratios:
-      oligos: 14.855
-      fructose: 0.034
-      polyols: 4.675
+      oligos: 14.862
+      fructose: 1.368
+      polyols: 4.543
       lactose: 0.179
     perServing:
       fructan_g: 3.434
-      gos_g: 0.21
-      excessFructose_g: 0.005
+      gos_g: 0.212
+      excessFructose_g: 0.205
       lactose_g: 0.179
       sorbitol_g: 0.018
-      mannitol_g: 0.917
+      mannitol_g: 0.89
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -220,7 +220,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -121,18 +121,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 883
-    energyKj: 3695
-    protein_g: 44.7
-    fat_g: 41
+    energyKj: 3693
+    protein_g: 44.3
+    fat_g: 40.7
     satFat_g: 5.1
-    carbs_g: 93.7
-    fiber_g: 11.1
+    carbs_g: 90.2
+    fiber_g: 11
     sugar_g: 15.1
     sodium_mg: 626
-    availableCarb_g: 82.6
+    availableCarb_g: 79.2
   glycemic:
     gi: 59
-    gl: 49
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
@@ -145,15 +145,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
-    band: high
-    nrf: 47.6
-    nr: 55
+    score: 6
+    band: moderate
+    nrf: 45.9
+    nr: 53.3
     lim: 7.4
     penalties:
       satFat: 2.9
@@ -162,11 +162,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 33
+        pct: 35
       - name: "brown jasmine rice"
-        pct: 33
+        pct: 31
       - name: "sunflower oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -175,10 +175,10 @@ nutrition:
     calcium: 109
     selenium: 90
     vitK: 73
-    vitE: 69
     thiamin: 64
     magnesium: 59
     phosphorus: 57
+    vitE: 55
     zinc: 50
     niacin: 47
     vitB6: 47
@@ -190,7 +190,7 @@ nutrition:
     pantothenicAcid: 24
     vitA: 12
   processing:
-    minimallyProcessedPct: 66.4
+    minimallyProcessedPct: 64
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

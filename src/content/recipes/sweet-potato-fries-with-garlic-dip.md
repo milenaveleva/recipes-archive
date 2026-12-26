@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp garlic granules
@@ -84,11 +84,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1295
+    energyKcal: 311
+    energyKj: 1299
     protein_g: 6
     fat_g: 8.1
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 56.5
     fiber_g: 6.2
     sugar_g: 11.9
@@ -109,18 +109,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 8
     band: high
-    nrf: 74.7
+    nrf: 74.6
     nr: 78
-    lim: 3.3
+    lim: 3.5
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 0
       sodium: 1.5
     coverage: 1
@@ -128,7 +128,7 @@ nutrition:
       - name: "sweet potatoes"
         pct: 69
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "plant-based sour cream"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,8 +141,8 @@ nutrition:
     pantothenicAcid: 38
     vitB6: 34
     potassium: 20
+    vitE: 16
     thiamin: 16
-    vitE: 15
     riboflavin: 13
     magnesium: 13
     phosphorus: 12
@@ -150,8 +150,8 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

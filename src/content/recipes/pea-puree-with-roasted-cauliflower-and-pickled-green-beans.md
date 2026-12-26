@@ -100,7 +100,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g green beans
@@ -163,16 +163,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 626
-    energyKj: 2619
-    protein_g: 11.9
-    fat_g: 42.7
-    satFat_g: 5.9
-    carbs_g: 53.4
-    fiber_g: 11.4
-    sugar_g: 33
-    sodium_mg: 201
-    availableCarb_g: 39.9
+    energyKcal: 610
+    energyKj: 2553
+    protein_g: 11.1
+    fat_g: 42.6
+    satFat_g: 6.5
+    carbs_g: 51.9
+    fiber_g: 10.9
+    sugar_g: 32.1
+    sodium_mg: 200
+    availableCarb_g: 38.9
   glycemic:
     gi: 51
     gl: 20
@@ -195,60 +195,60 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.6
-    nr: 50.3
-    lim: 11.7
+    nrf: 37.6
+    nr: 50.1
+    lim: 12.5
     penalties:
-      satFat: 4.7
-      freeSugar: 5.6
+      satFat: 5.3
+      freeSugar: 5.8
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 53
+        pct: 55
       - name: "frozen green peas"
-        pct: 13
+        pct: 11
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 119
-    vitK: 75
-    vitE: 50
+    vitK: 74
+    vitE: 45
     manganese: 45
-    copper: 40
+    copper: 41
     vitB6: 35
     folate: 34
     thiamin: 32
     pantothenicAcid: 25
     riboflavin: 23
-    iron: 21
     potassium: 21
     niacin: 20
+    iron: 20
     magnesium: 20
     phosphorus: 19
     zinc: 19
     choline: 18
     vitA: 10
   processing:
-    minimallyProcessedPct: 89.9
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 89.6
+    ultraProcessedPct: 10
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.436
+    load: 31.443
     ratios:
-      oligos: 19.819
+      oligos: 19.831
       fructose: 10.644
-      polyols: 10.883
+      polyols: 10.884
       lactose: 0
     perServing:
-      fructan_g: 3.733
-      gos_g: 0.242
+      fructan_g: 3.735
+      gos_g: 0.243
       excessFructose_g: 1.597
       lactose_g: 0
       sorbitol_g: 0.077
@@ -260,7 +260,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

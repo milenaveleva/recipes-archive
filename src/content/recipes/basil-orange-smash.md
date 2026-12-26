@@ -59,8 +59,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 34
-    energyKj: 141
+    energyKcal: 35
+    energyKj: 148
     protein_g: 0.3
     fat_g: 0
     satFat_g: 0
@@ -90,19 +90,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.2
-    nr: 85.5
-    lim: 31.3
+    nrf: 51.6
+    nr: 81.4
+    lim: 29.8
     penalties:
       satFat: 0.1
-      freeSugar: 30.8
-      sodium: 0.5
+      freeSugar: 29.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 57
+        pct: 59
       - name: "navel orange segments"
-        pct: 42
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -136,6 +136,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -71,19 +71,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1296
-    protein_g: 17.4
+    energyKcal: 292
+    energyKj: 1221
+    protein_g: 16.9
     fat_g: 1
     satFat_g: 0.3
-    carbs_g: 64.1
-    fiber_g: 13.9
-    sugar_g: 5.7
+    carbs_g: 60.5
+    fiber_g: 13.6
+    sugar_g: 4.8
     sodium_mg: 688
-    availableCarb_g: 50.2
+    availableCarb_g: 46.9
   glycemic:
-    gi: 45
-    gl: 22
+    gi: 44
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.4
-    nr: 80.8
-    lim: 10.4
+    nrf: 74.2
+    nr: 85.2
+    lim: 11
     penalties:
       satFat: 0.4
       freeSugar: 0.3
-      sodium: 9.6
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "white beans (cannellini)"
-        pct: 65
+        pct: 67
       - name: "potatoes"
-        pct: 25
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -138,7 +138,7 @@ nutrition:
     calcium: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -146,31 +146,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.468
+    load: 7.833
     ratios:
-      oligos: 7.345
+      oligos: 7.356
       fructose: 0.018
-      polyols: 0.227
+      polyols: 0.936
       lactose: 0
     perServing:
-      fructan_g: 1.233
-      gos_g: 0.748
+      fructan_g: 1.234
+      gos_g: 0.749
       excessFructose_g: 0.003
       lactose_g: 0
-      sorbitol_g: 0.031
-      mannitol_g: 0.06
+      sorbitol_g: 0.063
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

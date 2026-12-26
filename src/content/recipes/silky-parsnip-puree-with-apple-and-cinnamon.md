@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 121.5
     milliliters: 133.0812
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 130 g onion
@@ -76,27 +76,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1686
-    protein_g: 2.5
-    fat_g: 31
-    satFat_g: 4.2
-    carbs_g: 33.3
-    fiber_g: 6.8
-    sugar_g: 19.2
-    sodium_mg: 23
-    availableCarb_g: 25.2
+    energyKcal: 396
+    energyKj: 1657
+    protein_g: 2.3
+    fat_g: 30.9
+    satFat_g: 4.7
+    carbs_g: 30.4
+    fiber_g: 6.2
+    sugar_g: 17.6
+    sodium_mg: 22
+    availableCarb_g: 24
   glycemic:
     gi: 48
-    gl: 12
+    gl: 11
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -108,26 +108,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 25.4
-    lim: 8.5
+    nrf: 16.8
+    nr: 26.2
+    lim: 9.3
     penalties:
-      satFat: 5.2
+      satFat: 6
       freeSugar: 3.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 67
+        pct: 69
       - name: "parsnips"
-        pct: 19
-      - name: "apple"
+        pct: 17
+      - name: "honey"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 40
-    vitE: 30
+    vitK: 39
+    vitE: 35
     folate: 16
     vitC: 13
     potassium: 13
@@ -144,29 +144,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.31
+    load: 17.616
     ratios:
       oligos: 7.261
       fructose: 13.005
-      polyols: 0.675
+      polyols: 0.98
       lactose: 0
     perServing:
       fructan_g: 1.373
       gos_g: 0.08
       excessFructose_g: 1.951
       lactose_g: 0
-      sorbitol_g: 0.135
+      sorbitol_g: 0.196
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

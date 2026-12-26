@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 113 g canned artichoke hearts, drained and quartered
@@ -106,51 +106,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 653
-    energyKj: 2731
-    protein_g: 26.8
+    energyKcal: 648
+    energyKj: 2713
+    protein_g: 26.6
     fat_g: 29.4
-    satFat_g: 7.1
-    carbs_g: 79.1
+    satFat_g: 7.3
+    carbs_g: 76.3
     fiber_g: 13.8
-    sugar_g: 7.3
+    sugar_g: 7.1
     sodium_mg: 617
-    availableCarb_g: 65.3
+    availableCarb_g: 62.5
   glycemic:
     gi: 47
-    gl: 31
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 0.83
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 5
-    band: moderate
-    nrf: 32
-    nr: 41.5
-    lim: 9.5
+    score: 4
+    band: low
+    nrf: 31.6
+    nr: 41.4
+    lim: 9.8
     penalties:
-      satFat: 5.4
+      satFat: 5.6
       freeSugar: 0
       sodium: 4.1
-    coverage: 0.84
+    coverage: 0.83
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 43
+        pct: 42
       - name: "garlic-infused olive oil"
-        pct: 18
+        pct: 19
       - name: "Parmesan"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,17 +166,17 @@ nutrition:
     vitK: 36
     calcium: 29
     thiamin: 27
-    vitE: 26
     folate: 26
-    iron: 26
+    iron: 25
     vitC: 24
+    vitE: 24
     riboflavin: 24
     pantothenicAcid: 22
     vitB6: 17
     potassium: 16
     vitB12: 15
   processing:
-    minimallyProcessedPct: 82
+    minimallyProcessedPct: 82.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,17 +184,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.598
+    load: 25.836
     ratios:
-      oligos: 22.771
-      fructose: 5.617
+      oligos: 22.683
+      fructose: 6.081
       polyols: 0
-      lactose: 0.038
+      lactose: 0.225
     perServing:
-      fructan_g: 3.646
+      fructan_g: 3.628
       gos_g: 1.065
-      excessFructose_g: 0.843
-      lactose_g: 0.038
+      excessFructose_g: 0.912
+      lactose_g: 0.225
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -206,6 +206,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

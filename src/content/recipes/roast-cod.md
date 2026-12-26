@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp black pepper, freshly ground
@@ -45,9 +45,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 488
-    protein_g: 20.3
+    energyKcal: 113
+    energyKj: 471
+    protein_g: 19.3
     fat_g: 3.9
     satFat_g: 0.6
     carbs_g: 0.1
@@ -62,26 +62,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: 0
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 53.5
-    nr: 58.8
-    lim: 5.3
+    nrf: 53.8
+    nr: 59.5
+    lim: 5.7
     penalties:
-      satFat: 2.5
+      satFat: 2.8
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "fresh cod loin"
-        pct: 74
+        pct: 73
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -110,6 +110,7 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

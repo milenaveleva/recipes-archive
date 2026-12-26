@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 50 g olives
@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice, plus the zest of 1 organic lemon
@@ -133,19 +133,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2713
-    protein_g: 28.4
-    fat_g: 29.2
-    satFat_g: 4.4
-    carbs_g: 73.2
-    fiber_g: 9.9
-    sugar_g: 6.8
-    sodium_mg: 796
-    availableCarb_g: 63.3
+    energyKcal: 642
+    energyKj: 2688
+    protein_g: 28.1
+    fat_g: 29.1
+    satFat_g: 4.7
+    carbs_g: 71.6
+    fiber_g: 9.4
+    sugar_g: 7.6
+    sodium_mg: 794
+    availableCarb_g: 62.2
   glycemic:
-    gi: 52
-    gl: 33
+    gi: 50
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 41.8
-    lim: 8.9
+    nrf: 34.9
+    nr: 44.1
+    lim: 9.2
     penalties:
-      satFat: 3.4
+      satFat: 3.7
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 28
       - name: "tuna in oil"
@@ -187,25 +187,25 @@ nutrition:
     selenium: 85
     niacin: 74
     manganese: 64
-    copper: 56
-    vitC: 52
+    vitC: 57
+    copper: 57
     vitB12: 51
     phosphorus: 36
-    iron: 32
+    vitE: 35
+    iron: 31
     zinc: 31
-    vitE: 29
-    magnesium: 29
+    magnesium: 28
     folate: 21
     vitD: 19
     thiamin: 19
-    potassium: 17
+    potassium: 18
+    vitA: 15
     pantothenicAcid: 15
     vitB6: 13
     riboflavin: 12
-    vitA: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 78.1
+    minimallyProcessedPct: 78.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,9 +213,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.235
+    load: 14.24
     ratios:
-      oligos: 13.4
+      oligos: 13.404
       fructose: 1.67
       polyols: 0.001
       lactose: 0
@@ -235,9 +235,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

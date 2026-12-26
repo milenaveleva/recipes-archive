@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
@@ -102,15 +102,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2317
-    protein_g: 33.4
+    energyKcal: 539
+    energyKj: 2253
+    protein_g: 33
     fat_g: 29.4
-    satFat_g: 11.8
+    satFat_g: 11.9
     carbs_g: 38.6
     fiber_g: 6.2
     sugar_g: 4.8
-    sodium_mg: 1451
+    sodium_mg: 1450
     availableCarb_g: 32.4
   glycemic:
     gi: 57
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 46.4
-    lim: 23.1
+    nrf: 23.8
+    nr: 47.6
+    lim: 23.8
     penalties:
-      satFat: 10.7
+      satFat: 11
       freeSugar: 1.1
-      sodium: 11.4
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
@@ -148,7 +148,7 @@ nutrition:
       - name: "eggs"
         pct: 26
       - name: "bryndza"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,7 +166,7 @@ nutrition:
     calcium: 32
     vitA: 31
     vitB6: 31
-    vitE: 29
+    vitE: 30
     iron: 28
     niacin: 27
     folate: 27
@@ -175,8 +175,8 @@ nutrition:
     vitD: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 35.2
-    ultraProcessedPct: 40.4
+    minimallyProcessedPct: 35.6
+    ultraProcessedPct: 39.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -200,10 +200,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cumin
@@ -135,16 +135,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 549
-    energyKj: 2295
-    protein_g: 19.3
+    energyKcal: 548
+    energyKj: 2293
+    protein_g: 19.1
     fat_g: 32.8
-    satFat_g: 9.1
-    carbs_g: 49
+    satFat_g: 9.3
+    carbs_g: 48.4
     fiber_g: 8.6
-    sugar_g: 6.9
+    sugar_g: 6.8
     sodium_mg: 749
-    availableCarb_g: 40.5
+    availableCarb_g: 39.8
   glycemic:
     gi: 41
     gl: 16
@@ -152,7 +152,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 59
   nutriScore:
     grade: C
     points: 5
@@ -167,11 +167,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
-    nr: 49.1
-    lim: 14.3
+    nrf: 34.8
+    nr: 49.4
+    lim: 14.5
     penalties:
-      satFat: 8.3
+      satFat: 8.5
       freeSugar: 0.1
       sodium: 5.9
     coverage: 1
@@ -181,7 +181,7 @@ nutrition:
       - name: "sweet potatoes"
         pct: 20
       - name: "feta"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -199,12 +199,12 @@ nutrition:
     zinc: 31
     folate: 26
     vitB12: 26
-    iron: 25
+    iron: 24
     calcium: 21
+    vitE: 20
+    selenium: 20
     potassium: 19
-    vitE: 18
     niacin: 16
-    selenium: 15
   processing:
     minimallyProcessedPct: 81.5
     ultraProcessedPct: 0
@@ -214,10 +214,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.499
+    load: 5.501
     ratios:
       oligos: 5.428
-      fructose: 0.13
+      fructose: 0.134
       polyols: 0
       lactose: 0.011
     perServing:

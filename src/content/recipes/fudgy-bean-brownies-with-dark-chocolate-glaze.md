@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp ground cinnamon
@@ -99,21 +99,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 857
+    energyKcal: 200
+    energyKj: 836
     protein_g: 7.4
     fat_g: 10.1
-    satFat_g: 3.8
-    carbs_g: 22.9
+    satFat_g: 3.9
+    carbs_g: 22.6
     fiber_g: 5.4
-    sugar_g: 8.3
+    sugar_g: 8.2
     sodium_mg: 90
-    availableCarb_g: 17.5
+    availableCarb_g: 17.2
   glycemic:
     gi: 47
     gl: 8
@@ -135,21 +135,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.5
-    nr: 44.4
-    lim: 18.9
+    nrf: 26.1
+    nr: 45.6
+    lim: 19.5
     penalties:
-      satFat: 9.4
-      freeSugar: 7.6
-      sodium: 1.9
+      satFat: 9.8
+      freeSugar: 7.8
+      sodium: 2
     coverage: 1
     energySources:
-      - name: "red kidney beans"
-        pct: 25
       - name: "dark chocolate"
         pct: 24
+      - name: "red kidney beans"
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,19 +161,19 @@ nutrition:
     selenium: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 75.7
-    ultraProcessedPct: 24.3
+    minimallyProcessedPct: 76
+    ultraProcessedPct: 24
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.053
+    load: 3.054
     ratios:
       oligos: 1.204
       fructose: 2.451
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.19
@@ -187,8 +187,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

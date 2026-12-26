@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: whole-grain toast bread
     grams: 80
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: medium
     cooking: baked
   - raw: 1 carrot, cut into sticks
@@ -125,24 +125,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1052
-    protein_g: 13.3
-    fat_g: 11.2
-    satFat_g: 3.1
-    carbs_g: 26.4
-    fiber_g: 3.6
-    sugar_g: 3.8
-    sodium_mg: 342
-    availableCarb_g: 22.9
+    energyKcal: 241
+    energyKj: 1007
+    protein_g: 13.7
+    fat_g: 11.9
+    satFat_g: 3.2
+    carbs_g: 21.4
+    fiber_g: 3.5
+    sugar_g: 4
+    sodium_mg: 384
+    availableCarb_g: 18
   glycemic:
-    gi: 51
-    gl: 12
-    giBand: low
+    gi: 60
+    gl: 11
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 1
@@ -155,71 +155,71 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.5
-    nr: 57.6
-    lim: 13
+    score: 7
+    band: high
+    nrf: 48.4
+    nr: 63.2
+    lim: 14.9
     penalties:
-      satFat: 6.1
-      freeSugar: 1
-      sodium: 5.9
+      satFat: 6.7
+      freeSugar: 1.2
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-grain toast bread"
-        pct: 42
+        pct: 40
       - name: "smoked tofu"
-        pct: 30
+        pct: 31
       - name: "cream cheese"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 79
-    manganese: 58
-    selenium: 35
+    vitK: 81
+    manganese: 65
     vitA: 33
-    copper: 30
-    magnesium: 25
-    thiamin: 15
-    iron: 15
-    phosphorus: 15
+    copper: 27
+    magnesium: 26
+    selenium: 21
+    thiamin: 16
+    phosphorus: 16
+    vitE: 14
+    niacin: 14
+    iron: 14
     zinc: 14
-    pantothenicAcid: 12
-    vitB6: 11
-    niacin: 10
+    pantothenicAcid: 10
+    vitB6: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 14.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 14.8
+    ultraProcessedPct: 39.9
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 9
+    band: high
     lowFodmap: false
-    load: 2.495
+    load: 4.829
     ratios:
-      oligos: 1.583
-      fructose: 1.162
-      polyols: 0.3
-      lactose: 0.362
+      oligos: 1.497
+      fructose: 3.042
+      polyols: 0.858
+      lactose: 0.36
     perServing:
-      fructan_g: 0.254
-      gos_g: 0.161
-      excessFructose_g: 0.174
-      lactose_g: 0.362
-      sorbitol_g: 0
-      mannitol_g: 0.06
+      fructan_g: 0.239
+      gos_g: 0.15
+      excessFructose_g: 0.456
+      lactose_g: 0.36
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

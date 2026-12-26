@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1004
+    energyKcal: 250
+    energyKj: 1044
     protein_g: 2.4
     fat_g: 4.6
     satFat_g: 3.9
@@ -120,19 +120,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.5
-    nr: 31.1
-    lim: 17.6
+    nrf: 13
+    nr: 29.9
+    lim: 16.9
     penalties:
-      satFat: 8
-      freeSugar: 9.4
+      satFat: 7.7
+      freeSugar: 9
       sodium: 0.2
     coverage: 0.97
     energySources:
       - name: "Medjool dates"
-        pct: 42
+        pct: 43
       - name: "raisins"
-        pct: 27
+        pct: 29
       - name: "shredded coconut"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,16 +152,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.794
+    load: 8.686
     ratios:
       oligos: 0.687
-      fructose: 8.052
+      fructose: 7.943
       polyols: 0.399
       lactose: 0
     perServing:
       fructan_g: 0.115
       gos_g: 0.039
-      excessFructose_g: 1.208
+      excessFructose_g: 1.191
       lactose_g: 0
       sorbitol_g: 0.135
       mannitol_g: 0.025

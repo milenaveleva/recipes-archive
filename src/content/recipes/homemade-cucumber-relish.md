@@ -114,24 +114,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 35
-    energyKj: 147
+    energyKcal: 36
+    energyKj: 150
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 8.8
+    carbs_g: 8.6
     fiber_g: 0.4
-    sugar_g: 7.3
+    sugar_g: 7.2
     sodium_mg: 78
-    availableCarb_g: 8.3
+    availableCarb_g: 8.1
   glycemic:
-    gi: 50
+    gi: 51
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 2
@@ -146,21 +146,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.1
-    nr: 47.1
-    lim: 45
+    nrf: 1.6
+    nr: 45.9
+    lim: 44.3
     penalties:
       satFat: 0.4
-      freeSugar: 34.9
-      sodium: 9.6
+      freeSugar: 34.4
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 65
+        pct: 69
       - name: "cucumber"
-        pct: 14
+        pct: 15
       - name: "onion"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -172,11 +172,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.761
+    load: 3.604
     ratios:
       oligos: 1.289
       fructose: 2.938
-      polyols: 0.178
+      polyols: 0.021
       lactose: 0
     perServing:
       fructan_g: 0.243
@@ -184,14 +184,13 @@ nutrition:
       excessFructose_g: 0.441
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.034
+      mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

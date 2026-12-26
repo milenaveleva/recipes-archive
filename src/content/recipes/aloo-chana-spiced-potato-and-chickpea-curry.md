@@ -151,19 +151,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 619
-    energyKj: 2590
-    protein_g: 19.2
-    fat_g: 12.3
+    energyKcal: 589
+    energyKj: 2465
+    protein_g: 18.5
+    fat_g: 12
     satFat_g: 1.5
-    carbs_g: 113.5
-    fiber_g: 12.7
-    sugar_g: 11.2
+    carbs_g: 107.9
+    fiber_g: 12.4
+    sugar_g: 10.9
     sodium_mg: 207
-    availableCarb_g: 100.8
+    availableCarb_g: 95.5
   glycemic:
-    gi: 61
-    gl: 61
+    gi: 60
+    gl: 58
     giBand: medium
     glBand: high
     glBasis: meal
@@ -176,16 +176,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 43.2
-    lim: 2.7
+    nrf: 41.4
+    nr: 44.2
+    lim: 2.8
     penalties:
       satFat: 1.2
       freeSugar: 0
@@ -193,9 +193,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 46
+        pct: 45
       - name: "chickpeas"
-        pct: 22
+        pct: 21
       - name: "potatoes"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -211,8 +211,8 @@ nutrition:
     vitC: 34
     folate: 34
     phosphorus: 34
-    vitE: 33
     pantothenicAcid: 32
+    vitE: 28
     zinc: 28
     selenium: 28
     potassium: 25
@@ -220,7 +220,7 @@ nutrition:
     riboflavin: 12
     choline: 12
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 94.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -228,16 +228,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.915
+    load: 10.898
     ratios:
       oligos: 9.842
-      fructose: 2.145
-      polyols: 0.001
+      fructose: 2.112
+      polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 1.756
       gos_g: 0.516
-      excessFructose_g: 0.322
+      excessFructose_g: 0.317
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

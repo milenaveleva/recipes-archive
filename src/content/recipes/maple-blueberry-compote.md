@@ -36,15 +36,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 49
-    energyKj: 204
+    energyKj: 205
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 12.9
-    fiber_g: 0.7
-    sugar_g: 11.6
+    carbs_g: 12.1
+    fiber_g: 0.6
+    sugar_g: 11.1
     sodium_mg: 1
-    availableCarb_g: 12.2
+    availableCarb_g: 11.5
   glycemic:
     gi: 59
     gl: 7
@@ -55,30 +55,30 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -19.8
-    nr: 16.7
-    lim: 36.4
+    nrf: -20.6
+    nr: 15.5
+    lim: 36.1
     penalties:
       satFat: 0.1
-      freeSugar: 36.3
+      freeSugar: 36
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 67
+        pct: 72
       - name: "fresh blueberries"
-        pct: 33
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -108,7 +108,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

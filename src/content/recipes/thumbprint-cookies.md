@@ -40,7 +40,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 23 g honey
@@ -87,11 +87,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 857
+    energyKcal: 207
+    energyKj: 867
     protein_g: 1.7
     fat_g: 9.1
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 29.9
     fiber_g: 1
     sugar_g: 11.9
@@ -107,39 +107,39 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -1.2
-    nr: 13.9
-    lim: 15.1
+    nrf: -1
+    nr: 14.2
+    lim: 15.2
     penalties:
-      satFat: 3.4
-      freeSugar: 11.5
+      satFat: 3.7
+      freeSugar: 11.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 35
       - name: "brown rice flour"
-        pct: 34
+        pct: 33
       - name: "strawberry jam"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 33
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 81
+    minimallyProcessedPct: 81.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -166,7 +166,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

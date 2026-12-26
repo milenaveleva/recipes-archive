@@ -81,8 +81,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 58
-    energyKj: 243
+    energyKcal: 60
+    energyKj: 250
     protein_g: 1.9
     fat_g: 0.4
     satFat_g: 0.1
@@ -106,24 +106,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 10
     band: excellent
-    nrf: 157.7
-    nr: 186.4
-    lim: 28.7
+    nrf: 151.9
+    nr: 179.8
+    lim: 27.9
     penalties:
-      satFat: 0.6
-      freeSugar: 27
+      satFat: 0.5
+      freeSugar: 26.3
       sodium: 1.1
-    coverage: 1
+    coverage: 0.64
     energySources:
       - name: "orange"
-        pct: 67
+        pct: 66
       - name: "piece fresh turmeric"
         pct: 10
       - name: "green leaf lettuce"
@@ -131,8 +131,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 86
     vitC: 56
+    vitK: 42
     vitA: 20
     folate: 14
     copper: 14
@@ -147,16 +147,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.339
+    load: 3.26
     ratios:
       oligos: 1.55
-      fructose: 2.563
+      fructose: 2.484
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.278
       gos_g: 0.032
-      excessFructose_g: 0.384
+      excessFructose_g: 0.373
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

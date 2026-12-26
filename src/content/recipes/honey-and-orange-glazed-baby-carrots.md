@@ -18,11 +18,11 @@ lists:
 ingredients:
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 40.5
-    milliliters: 44.3604
-    fdcId: 171413
+    grams: 54.8
+    milliliters: 60
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 250 g baby carrots, trimmed and scrubbed
@@ -71,11 +71,11 @@ ingredients:
     cooking: boiled
   - raw: 1 tbsp Dijon mustard (optional)
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: Dijon mustard
     note: optional
     grams: 20
-    milliliters: 14.7868
+    milliliters: 20
     fdcId: 82011013
     matchConfidence: medium
     cooking: boiled
@@ -90,16 +90,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
+    energyKcal: 252
+    energyKj: 1056
     protein_g: 1.1
-    fat_g: 10.9
-    satFat_g: 1.5
-    carbs_g: 31.6
-    fiber_g: 2.3
-    sugar_g: 28.3
+    fat_g: 14.4
+    satFat_g: 2.2
+    carbs_g: 30.7
+    fiber_g: 2.2
+    sugar_g: 27.4
     sodium_mg: 164
-    availableCarb_g: 29.3
+    availableCarb_g: 28.5
   glycemic:
     gi: 56
     gl: 16
@@ -107,7 +107,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: C
     points: 8
@@ -122,29 +122,29 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.8
-    nr: 47.5
-    lim: 29.7
+    nrf: 17.2
+    nr: 43.9
+    lim: 26.7
     penalties:
-      satFat: 3.4
-      freeSugar: 23
-      sodium: 3.3
+      satFat: 4.4
+      freeSugar: 19.5
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 49
       - name: "honey"
-        pct: 38
+        pct: 36
       - name: "baby carrots"
-        pct: 10
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 44
-    vitK: 28
+    vitK: 29
     vitC: 21
-    vitE: 10
-    copper: 10
+    vitE: 18
+    copper: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -154,14 +154,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.139
+    load: 12.142
     ratios:
-      oligos: 0.713
+      oligos: 0.719
       fructose: 10.309
       polyols: 1.474
       lactose: 0
     perServing:
-      fructan_g: 0.138
+      fructan_g: 0.139
       gos_g: 0.004
       excessFructose_g: 1.546
       lactose_g: 0
@@ -176,6 +176,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

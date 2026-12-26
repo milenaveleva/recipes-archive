@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -93,7 +93,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 41
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 90 g honey
@@ -138,10 +138,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 192
-    energyKj: 805
+    energyKj: 803
     protein_g: 4.7
     fat_g: 7.1
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 28.8
     fiber_g: 3.3
     sugar_g: 8.8
@@ -168,19 +168,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 27.7
-    lim: 12.2
+    nrf: 15.6
+    nr: 28.1
+    lim: 12.4
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 8.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 29
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "whole spelt flour"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -218,6 +218,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

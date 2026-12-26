@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -100,27 +100,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1093
-    energyKj: 4573
+    energyKcal: 1099
+    energyKj: 4597
     protein_g: 37.5
     fat_g: 70.6
-    satFat_g: 24.3
-    carbs_g: 88.8
+    satFat_g: 24.8
+    carbs_g: 86.3
     fiber_g: 15.8
-    sugar_g: 16.8
+    sugar_g: 16.7
     sodium_mg: 383
-    availableCarb_g: 73
+    availableCarb_g: 70.4
   glycemic:
-    gi: 44
-    gl: 32
+    gi: 43
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -132,19 +132,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 40.1
-    lim: 12.7
+    nrf: 27.5
+    nr: 40.3
+    lim: 12.8
     penalties:
-      satFat: 11.1
+      satFat: 11.3
       freeSugar: 0
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "burrata cheeses"
-        pct: 34
+        pct: 33
       - name: "whole-wheat orzo pasta"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,8 +155,8 @@ nutrition:
     selenium: 117
     copper: 88
     vitC: 80
-    vitE: 48
-    magnesium: 46
+    vitE: 52
+    magnesium: 48
     niacin: 42
     folate: 40
     calcium: 39
@@ -165,12 +165,12 @@ nutrition:
     phosphorus: 36
     thiamin: 32
     pantothenicAcid: 31
-    iron: 30
+    iron: 29
     potassium: 26
     riboflavin: 24
     vitB6: 24
   processing:
-    minimallyProcessedPct: 66.5
+    minimallyProcessedPct: 66.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

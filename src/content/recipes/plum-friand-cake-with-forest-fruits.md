@@ -89,8 +89,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1275
+    energyKcal: 307
+    energyKj: 1286
     protein_g: 11.6
     fat_g: 15.2
     satFat_g: 2.2
@@ -120,21 +120,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
-    nr: 50
-    lim: 13.5
+    nrf: 36.1
+    nr: 49.5
+    lim: 13.4
     penalties:
       satFat: 3.6
-      freeSugar: 8.1
+      freeSugar: 8
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "ground almonds"
         pct: 40
       - name: "eggs"
-        pct: 20
+        pct: 19
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,7 +160,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.608
+    load: 9.609
     ratios:
       oligos: 0.986
       fructose: 5.865
@@ -178,7 +178,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

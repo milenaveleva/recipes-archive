@@ -44,7 +44,7 @@ ingredients:
     milliliters: 59.1472
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.6
+    eatenFraction: 0.27
     cooking: fried
   - raw: 150 g pineapple
     group: Sweet and sour vegetables and sauce
@@ -163,24 +163,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 799
-    energyKj: 3343
-    protein_g: 45.4
-    fat_g: 20.3
-    satFat_g: 2.4
-    carbs_g: 112.1
-    fiber_g: 6.6
+    energyKcal: 692
+    energyKj: 2897
+    protein_g: 43.3
+    fat_g: 11
+    satFat_g: 1.5
+    carbs_g: 108.5
+    fiber_g: 6.4
     sugar_g: 31.5
     sodium_mg: 1104
-    availableCarb_g: 104.8
+    availableCarb_g: 101.3
   glycemic:
     gi: 61
-    gl: 64
+    gl: 62
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 2
@@ -195,32 +195,32 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 55.4
-    lim: 12
+    nrf: 45.8
+    nr: 59
+    lim: 13.1
     penalties:
-      satFat: 1.5
-      freeSugar: 4.5
-      sodium: 6
+      satFat: 1
+      freeSugar: 5.2
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 37
+        pct: 39
       - name: "cod fillet"
-        pct: 19
+        pct: 21
       - name: "sunflower oil"
-        pct: 18
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 146
     vitC: 138
-    vitE: 70
     vitK: 58
     copper: 51
     vitB6: 47
     magnesium: 47
     niacin: 45
+    vitE: 41
     thiamin: 39
     potassium: 31
     selenium: 31
@@ -232,7 +232,7 @@ nutrition:
     vitA: 17
     folate: 17
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -240,15 +240,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.046
+    load: 15.051
     ratios:
-      oligos: 10.052
+      oligos: 10.057
       fructose: 9.855
       polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 1.947
-      gos_g: 0.106
+      gos_g: 0.107
       excessFructose_g: 1.478
       lactose_g: 0
       sorbitol_g: 0.027

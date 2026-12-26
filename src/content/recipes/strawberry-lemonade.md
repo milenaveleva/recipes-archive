@@ -21,7 +21,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 225
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -64,14 +64,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 212
+    energyKcal: 56
+    energyKj: 236
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 13.8
     fiber_g: 0.5
-    sugar_g: 11.9
+    sugar_g: 12
     sodium_mg: 3
     availableCarb_g: 13.3
   glycemic:
@@ -93,46 +93,46 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.3
-    nr: 67.1
-    lim: 44.8
+    nrf: 26.5
+    nr: 66.8
+    lim: 40.2
     penalties:
-      satFat: 0.2
-      freeSugar: 44.3
-      sodium: 0.3
+      satFat: 0.1
+      freeSugar: 39.9
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 75
+        pct: 73
       - name: "lemon juice"
-        pct: 13
+        pct: 17
       - name: "strawberries"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 26
+    vitC: 29
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.934
+    load: 1.77
     ratios:
       oligos: 0.054
-      fructose: 1.907
+      fructose: 1.743
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0
-      excessFructose_g: 0.763
+      excessFructose_g: 0.697
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

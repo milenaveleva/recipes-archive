@@ -86,8 +86,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1084
+    energyKcal: 270
+    energyKj: 1129
     protein_g: 4.5
     fat_g: 8.3
     satFat_g: 0.7
@@ -111,17 +111,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 35.2
-    nr: 37.9
-    lim: 2.7
+    nrf: 33.8
+    nr: 36.4
+    lim: 2.6
     penalties:
-      satFat: 1.3
+      satFat: 1.2
       freeSugar: 0
       sodium: 1.4
     coverage: 1
@@ -131,7 +131,7 @@ nutrition:
       - name: "Medjool dates"
         pct: 29
       - name: "gluten-free all-purpose flour"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,28 +152,28 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.125
+    load: 2.138
     ratios:
       oligos: 1.825
       fructose: 0.099
-      polyols: 0.501
+      polyols: 0.527
       lactose: 0
     perServing:
       fructan_g: 0.392
       gos_g: 0.071
       excessFructose_g: 0.015
       lactose_g: 0
-      sorbitol_g: 0.1
+      sorbitol_g: 0.105
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

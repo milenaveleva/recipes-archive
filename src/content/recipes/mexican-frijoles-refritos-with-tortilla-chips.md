@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -100,16 +100,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1973
-    protein_g: 11
+    energyKcal: 478
+    energyKj: 2001
+    protein_g: 10.9
     fat_g: 29.1
-    satFat_g: 5.5
-    carbs_g: 46.7
+    satFat_g: 5.7
+    carbs_g: 46.3
     fiber_g: 6.4
     sugar_g: 1.7
     sodium_mg: 378
-    availableCarb_g: 40.3
+    availableCarb_g: 39.9
   glycemic:
     gi: 40
     gl: 16
@@ -117,10 +117,10 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 73
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -132,25 +132,25 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.7
-    nr: 27
-    lim: 9.4
+    nrf: 16.8
+    nr: 26.2
+    lim: 9.5
     penalties:
-      satFat: 5.8
+      satFat: 6
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "tortilla chips"
-        pct: 51
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 22
-      - name: "black beans"
-        pct: 12
+      - name: "feta"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 27
+    vitE: 25
     riboflavin: 16
     iron: 15
     copper: 15
@@ -163,8 +163,8 @@ nutrition:
     folate: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 37.9
-    ultraProcessedPct: 50.7
+    minimallyProcessedPct: 36.6
+    ultraProcessedPct: 52.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

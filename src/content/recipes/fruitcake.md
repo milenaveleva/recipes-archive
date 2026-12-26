@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 98 g honey
@@ -139,16 +139,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 100
-    energyKj: 419
+    energyKcal: 101
+    energyKj: 424
     protein_g: 0.8
     fat_g: 3.6
     satFat_g: 0.5
     carbs_g: 17
-    fiber_g: 0.9
-    sugar_g: 13.1
+    fiber_g: 1.4
+    sugar_g: 12.6
     sodium_mg: 8
-    availableCarb_g: 16.1
+    availableCarb_g: 15.6
   glycemic:
     gi: 61
     gl: 10
@@ -156,42 +156,42 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 54
   nutriScore:
     grade: D
-    points: 18
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -4.3
-    nr: 16.2
-    lim: 20.5
+    nrf: -2.7
+    nr: 17.7
+    lim: 20.4
     penalties:
-      satFat: 2.3
-      freeSugar: 17.8
+      satFat: 2.5
+      freeSugar: 17.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "candied mixed citrus peel"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 16
       - name: "pecans"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 12
   processing:
-    minimallyProcessedPct: 76.4
-    ultraProcessedPct: 23.6
+    minimallyProcessedPct: 77.1
+    ultraProcessedPct: 22.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

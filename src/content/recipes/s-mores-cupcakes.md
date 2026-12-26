@@ -43,7 +43,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g brown rice flour
@@ -195,11 +195,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1024
+    energyKcal: 249
+    energyKj: 1044
     protein_g: 2.9
     fat_g: 10.5
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 36.5
     fiber_g: 2
     sugar_g: 20.5
@@ -215,7 +215,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -226,29 +226,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.8
-    nr: 16.4
-    lim: 23.2
+    nrf: -6.6
+    nr: 16.1
+    lim: 22.8
     penalties:
       satFat: 4.3
-      freeSugar: 16.6
+      freeSugar: 16.3
       sodium: 2.2
     coverage: 0.86
     energySources:
       - name: "honey"
-        pct: 26
+        pct: 28
       - name: "brown rice flour"
         pct: 20
       - name: "canola oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 30
     copper: 18
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 7.3
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 6.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

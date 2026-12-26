@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 g plant-based sour cream
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 836
-    protein_g: 7.8
+    energyKcal: 189
+    energyKj: 791
+    protein_g: 7.3
     fat_g: 8.1
-    satFat_g: 1.1
-    carbs_g: 27.1
-    fiber_g: 7.2
-    sugar_g: 10.6
-    sodium_mg: 434
-    availableCarb_g: 19.5
+    satFat_g: 1.2
+    carbs_g: 25.3
+    fiber_g: 6.9
+    sugar_g: 9.7
+    sodium_mg: 433
+    availableCarb_g: 18.2
   glycemic:
     gi: 31
     gl: 6
@@ -127,7 +127,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 36
   nutriScore:
     grade: A
     points: -1
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 116.4
-    nr: 128.9
-    lim: 12.5
+    nrf: 120.9
+    nr: 134.4
+    lim: 13.5
     penalties:
-      satFat: 2.8
+      satFat: 3.3
       freeSugar: 0.3
-      sodium: 9.4
+      sodium: 10
     coverage: 1
     energySources:
-      - name: "kohlrabi"
-        pct: 30
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 32
+      - name: "kohlrabi"
+        pct: 28
       - name: "whole-wheat flour"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,39 +171,37 @@ nutrition:
     magnesium: 15
     folate: 12
     phosphorus: 12
-    vitE: 11
     niacin: 11
+    vitE: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 88.7
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 8.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.899
+    load: 9.499
     ratios:
-      oligos: 8.247
+      oligos: 8.257
       fructose: 0.238
-      polyols: 1
+      polyols: 2.181
       lactose: 0.068
     perServing:
-      fructan_g: 1.514
-      gos_g: 0.191
+      fructan_g: 1.515
+      gos_g: 0.192
       excessFructose_g: 0.036
       lactose_g: 0.068
-      sorbitol_g: 0.3
-      mannitol_g: 0.1
+      sorbitol_g: 0.354
+      mannitol_g: 0.519
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

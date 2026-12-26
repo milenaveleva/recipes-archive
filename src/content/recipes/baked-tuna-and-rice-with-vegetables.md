@@ -63,7 +63,7 @@ ingredients:
     item: grated lemon zest
     grams: 12
     milliliters: 29.5736
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 20 g grated Parmesan
@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -131,19 +131,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2304
-    protein_g: 25.8
-    fat_g: 13.1
-    satFat_g: 2.7
-    carbs_g: 83.4
-    fiber_g: 6
+    energyKcal: 527
+    energyKj: 2204
+    protein_g: 25.3
+    fat_g: 12.9
+    satFat_g: 2.8
+    carbs_g: 80.6
+    fiber_g: 6.1
     sugar_g: 7.9
     sodium_mg: 361
-    availableCarb_g: 77.1
+    availableCarb_g: 74.1
   glycemic:
     gi: 66
-    gl: 51
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
@@ -161,23 +161,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 37.2
-    lim: 5.3
+    score: 5
+    band: moderate
+    nrf: 33.9
+    nr: 39.5
+    lim: 5.6
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 53
+        pct: 51
       - name: "canned tuna in water"
         pct: 12
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,36 +193,36 @@ nutrition:
     vitA: 26
     zinc: 25
     pantothenicAcid: 21
+    vitE: 18
     vitK: 18
     riboflavin: 18
-    iron: 18
-    vitE: 17
+    iron: 17
+    vitC: 15
     potassium: 15
-    vitC: 13
-    folate: 10
+    folate: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 76.3
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 8.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.31
+    load: 6.113
     ratios:
-      oligos: 4.854
-      fructose: 0.779
-      polyols: 2.125
-      lactose: 0.008
+      oligos: 4.861
+      fructose: 0.807
+      polyols: 1.653
+      lactose: 0.045
     perServing:
-      fructan_g: 0.887
+      fructan_g: 0.888
       gos_g: 0.169
-      excessFructose_g: 0.117
-      lactose_g: 0.008
-      sorbitol_g: 0
-      mannitol_g: 0.425
+      excessFructose_g: 0.121
+      lactose_g: 0.045
+      sorbitol_g: 0.027
+      mannitol_g: 0.634
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -230,7 +230,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

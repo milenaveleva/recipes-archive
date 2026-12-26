@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 270 g mini marshmallows
@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 255
+    energyKcal: 60
+    energyKj: 252
     protein_g: 0.7
     fat_g: 2.7
     satFat_g: 0.9
@@ -101,7 +101,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -112,17 +112,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.5
-    nr: 14.5
-    lim: 14
+    nrf: -0.1
+    nr: 14.3
+    lim: 14.4
     penalties:
-      satFat: 7.4
-      freeSugar: 6.4
+      satFat: 7.7
+      freeSugar: 6.5
       sodium: 0.2
     coverage: 0.43
     energySources:
       - name: "brown rice crisps cereal"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 24
       - name: "milk chocolate"
@@ -130,8 +130,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 66.9
-    ultraProcessedPct: 33.1
+    minimallyProcessedPct: 66.6
+    ultraProcessedPct: 33.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -156,9 +156,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

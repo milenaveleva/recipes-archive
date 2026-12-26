@@ -163,8 +163,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2046
+    energyKcal: 513
+    energyKj: 2148
     protein_g: 4.9
     fat_g: 6.5
     satFat_g: 5.3
@@ -194,21 +194,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18
-    nr: 38.5
-    lim: 20.5
+    nrf: 17.2
+    nr: 36.7
+    lim: 19.5
     penalties:
-      satFat: 5.4
-      freeSugar: 14.9
+      satFat: 5.2
+      freeSugar: 14.2
       sodium: 0.2
     coverage: 0.95
     energySources:
       - name: "frozen bananas"
         pct: 27
       - name: "raw honey"
-        pct: 23
+        pct: 24
       - name: "pitted Medjool dates"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -224,7 +224,7 @@ nutrition:
     riboflavin: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 95.2
+    minimallyProcessedPct: 95.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -232,27 +232,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.321
+    load: 16.46
     ratios:
       oligos: 3.058
-      fructose: 14.088
-      polyols: 0.704
+      fructose: 14.121
+      polyols: 0.81
       lactose: 0
     perServing:
       fructan_g: 0.602
       gos_g: 0.03
-      excessFructose_g: 2.113
+      excessFructose_g: 2.118
       lactose_g: 0
-      sorbitol_g: 0.141
+      sorbitol_g: 0.162
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

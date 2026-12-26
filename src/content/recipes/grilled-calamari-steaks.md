@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: black pepper, to taste
@@ -62,11 +62,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 921
-    protein_g: 26.6
+    energyKcal: 207
+    energyKj: 864
+    protein_g: 25.3
     fat_g: 9.2
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 5.8
     fiber_g: 0.2
     sugar_g: 0.2
@@ -82,7 +82,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -94,19 +94,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.6
-    nr: 57.7
-    lim: 5.1
+    nrf: 54.9
+    nr: 60.6
+    lim: 5.7
     penalties:
-      satFat: 3.5
+      satFat: 4.1
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "calamari steaks"
-        pct: 71
+        pct: 69
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -117,8 +117,8 @@ nutrition:
     phosphorus: 30
     vitK: 29
     zinc: 24
+    vitE: 22
     niacin: 22
-    vitE: 21
     choline: 20
     vitC: 15
     pantothenicAcid: 14
@@ -149,8 +149,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

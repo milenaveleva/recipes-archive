@@ -29,7 +29,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 600
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 640 g red onion, diced
@@ -134,18 +134,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1095
-    protein_g: 14.5
-    fat_g: 3.5
-    satFat_g: 0.4
-    carbs_g: 45
-    fiber_g: 10.4
-    sugar_g: 13.5
-    sodium_mg: 56
-    availableCarb_g: 34.4
+    energyKcal: 259
+    energyKj: 1082
+    protein_g: 14.7
+    fat_g: 3.6
+    satFat_g: 0.5
+    carbs_g: 47
+    fiber_g: 10.1
+    sugar_g: 14.6
+    sodium_mg: 54
+    availableCarb_g: 36.7
   glycemic:
-    gi: 40
+    gi: 39
     gl: 14
     giBand: low
     glBand: low
@@ -159,15 +159,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 9
     band: excellent
-    nrf: 87.4
-    nr: 89.4
+    nrf: 94.5
+    nr: 96.5
     lim: 2
     penalties:
       satFat: 0.9
@@ -176,15 +176,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 68
+        pct: 64
       - name: "red onion"
         pct: 14
       - name: "cherry tomatoes"
-        pct: 9
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 77
+    vitC: 83
     folate: 64
     copper: 64
     manganese: 52
@@ -193,12 +193,14 @@ nutrition:
     vitB6: 28
     magnesium: 27
     potassium: 23
-    iron: 22
+    iron: 21
     phosphorus: 21
     pantothenicAcid: 18
     zinc: 18
+    vitE: 12
     niacin: 11
     selenium: 11
+    vitA: 10
     riboflavin: 10
   processing:
     minimallyProcessedPct: 100
@@ -209,18 +211,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.659
+    load: 30.22
     ratios:
-      oligos: 30.763
+      oligos: 28.361
       fructose: 2.742
-      polyols: 0.95
+      polyols: 0.877
       lactose: 0.1
     perServing:
-      fructan_g: 5.634
+      fructan_g: 4.913
       gos_g: 1
       excessFructose_g: 0.411
       lactose_g: 0.1
-      sorbitol_g: 0.19
+      sorbitol_g: 0.175
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

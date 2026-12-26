@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 5 tbsp garlic-infused olive oil
@@ -30,7 +30,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 80 ml apple cider vinegar
@@ -70,11 +70,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 215
+    energyKcal: 52
+    energyKj: 217
     protein_g: 0
     fat_g: 5.6
-    satFat_g: 0.8
+    satFat_g: 0.9
     carbs_g: 0.3
     fiber_g: 0
     sugar_g: 0.3
@@ -90,31 +90,31 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: 3.3
-    nr: 11.8
-    lim: 8.5
+    nrf: 3.6
+    nr: 13
+    lim: 9.4
     penalties:
-      satFat: 7.6
+      satFat: 8.4
       freeSugar: 0.9
       sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 49
       - name: "garlic-infused olive oil"
-        pct: 48
+        pct: 49
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -145,7 +145,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

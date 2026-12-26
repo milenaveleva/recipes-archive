@@ -66,9 +66,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -170,24 +170,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1041
-    protein_g: 21.1
-    fat_g: 13.6
+    energyKcal: 235
+    energyKj: 984
+    protein_g: 17.9
+    fat_g: 13.4
     satFat_g: 1.9
-    carbs_g: 12
-    fiber_g: 1.9
-    sugar_g: 6.6
+    carbs_g: 11.7
+    fiber_g: 1.8
+    sugar_g: 6.4
     sodium_mg: 843
-    availableCarb_g: 10.1
+    availableCarb_g: 9.8
   glycemic:
-    gi: 16
-    gl: 2
+    gi: 15
+    gl: 1
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 19
   nutriScore:
     grade: B
     points: 1
@@ -195,33 +195,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 7
     band: high
-    nrf: 48.7
-    nr: 68.9
-    lim: 20.3
+    nrf: 48.9
+    nr: 70.5
+    lim: 21.5
     penalties:
-      satFat: 3.8
-      freeSugar: 1.7
-      sodium: 14.7
+      satFat: 4.1
+      freeSugar: 1.8
+      sodium: 15.6
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 31
-      - name: "cod fillet"
-        pct: 19
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 19
+      - name: "peeled prawns"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 34
-    vitE: 33
+    vitE: 34
     copper: 14
     vitK: 13
     magnesium: 13
@@ -231,27 +231,27 @@ nutrition:
     vitB6: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 64.8
-    ultraProcessedPct: 30.5
+    minimallyProcessedPct: 62.1
+    ultraProcessedPct: 32.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.309
+    load: 10.472
     ratios:
-      oligos: 9.774
+      oligos: 9.786
       fructose: 0.257
-      polyols: 0.813
+      polyols: 1.115
       lactose: 0
     perServing:
-      fructan_g: 1.703
-      gos_g: 0.252
+      fructan_g: 1.704
+      gos_g: 0.253
       excessFructose_g: 0.039
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.16
+      sorbitol_g: 0.035
+      mannitol_g: 0.411
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -260,6 +260,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

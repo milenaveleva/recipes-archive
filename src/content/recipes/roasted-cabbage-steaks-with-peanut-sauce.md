@@ -126,24 +126,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 586
-    energyKj: 2454
-    protein_g: 21.8
-    fat_g: 23.8
-    satFat_g: 4
-    carbs_g: 80.3
-    fiber_g: 13.3
-    sugar_g: 16.5
+    energyKcal: 577
+    energyKj: 2413
+    protein_g: 21.3
+    fat_g: 23.3
+    satFat_g: 3.9
+    carbs_g: 77.1
+    fiber_g: 13.1
+    sugar_g: 16.4
     sodium_mg: 446
-    availableCarb_g: 66.7
+    availableCarb_g: 63.7
   glycemic:
-    gi: 50
-    gl: 33
+    gi: 49
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 1
@@ -158,21 +158,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.1
-    nr: 55.5
-    lim: 8.4
+    nrf: 47.7
+    nr: 56.1
+    lim: 8.5
     penalties:
       satFat: 3.4
       freeSugar: 1.7
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 49
+        pct: 46
       - name: "smooth peanut butter"
-        pct: 22
-      - name: "savoy cabbage"
-        pct: 9
+        pct: 23
+      - name: "roasted cashews"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -197,26 +197,26 @@ nutrition:
     vitA: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 96.2
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 96.5
+    ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.329
+    load: 4.221
     ratios:
-      oligos: 3.014
-      fructose: 1.721
-      polyols: 0.909
+      oligos: 3.017
+      fructose: 1.704
+      polyols: 0.704
       lactose: 0
     perServing:
       fructan_g: 0.354
       gos_g: 0.531
-      excessFructose_g: 0.258
+      excessFructose_g: 0.256
       lactose_g: 0
-      sorbitol_g: 0.289
+      sorbitol_g: 0.207
       mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
@@ -232,6 +232,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

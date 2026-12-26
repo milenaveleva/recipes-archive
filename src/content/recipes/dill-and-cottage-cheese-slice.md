@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 g dill, fresh
@@ -76,18 +76,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2707
-    protein_g: 30.5
-    fat_g: 36.2
-    satFat_g: 12
+    energyKcal: 633
+    energyKj: 2647
+    protein_g: 29.7
+    fat_g: 36.1
+    satFat_g: 12.3
     carbs_g: 50.7
     fiber_g: 7.1
-    sugar_g: 4.7
-    sodium_mg: 303
+    sugar_g: 4.5
+    sodium_mg: 302
     availableCarb_g: 43.5
   glycemic:
-    gi: 59
+    gi: 60
     gl: 26
     giBand: medium
     glBand: medium
@@ -107,21 +107,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.2
-    nr: 33.5
-    lim: 11.3
+    nrf: 22.5
+    nr: 34.3
+    lim: 11.8
     penalties:
-      satFat: 9.3
+      satFat: 9.7
       freeSugar: 0
-      sodium: 2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "quark"
-        pct: 29
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,10 +131,10 @@ nutrition:
     copper: 39
     calcium: 29
     magnesium: 27
-    vitE: 24
+    vitE: 26
     zinc: 23
     thiamin: 22
-    iron: 22
+    iron: 21
     niacin: 20
     riboflavin: 15
     choline: 14
@@ -144,8 +144,8 @@ nutrition:
     potassium: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 3.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -170,7 +170,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

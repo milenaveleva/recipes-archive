@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 429
+    energyKcal: 104
+    energyKj: 434
     protein_g: 5.5
     fat_g: 4.1
     satFat_g: 1.7
@@ -95,27 +95,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.9
-    nr: 46.6
-    lim: 12.7
+    nrf: 33.5
+    nr: 46
+    lim: 12.5
     penalties:
-      satFat: 8.2
+      satFat: 8.1
       freeSugar: 2
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "plain yoghurt"
-        pct: 43
+        pct: 42
       - name: "soy milk"
         pct: 29
       - name: "ripe banana"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -126,33 +126,32 @@ nutrition:
     vitB12: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 71
-    ultraProcessedPct: 29
+    minimallyProcessedPct: 71.4
+    ultraProcessedPct: 28.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.095
+    load: 3.104
     ratios:
       oligos: 2.141
       fructose: 0.06
-      polyols: 0
+      polyols: 0.018
       lactose: 1.847
     perServing:
       fructan_g: 0.193
       gos_g: 0.407
       excessFructose_g: 0.009
       lactose_g: 1.847
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

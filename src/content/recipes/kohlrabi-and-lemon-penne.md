@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1⅔ tbsp extra virgin olive oil
@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch chilli flakes
@@ -111,19 +111,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2018
-    protein_g: 18.5
+    energyKcal: 476
+    energyKj: 1994
+    protein_g: 18.3
     fat_g: 18
-    satFat_g: 3.9
-    carbs_g: 68
+    satFat_g: 4.1
+    carbs_g: 65.5
     fiber_g: 10.2
-    sugar_g: 6.2
+    sugar_g: 6.1
     sodium_mg: 177
-    availableCarb_g: 57.6
+    availableCarb_g: 55
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -131,7 +131,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -143,11 +143,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 49.2
-    lim: 5.7
+    nrf: 43.7
+    nr: 49.7
+    lim: 6
     penalties:
-      satFat: 4.1
+      satFat: 4.4
       freeSugar: 0
       sodium: 1.6
     coverage: 1
@@ -180,7 +180,7 @@ nutrition:
     folate: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -205,7 +205,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

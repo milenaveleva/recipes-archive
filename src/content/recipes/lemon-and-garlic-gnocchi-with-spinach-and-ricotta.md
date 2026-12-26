@@ -50,7 +50,7 @@ ingredients:
     item: grated organic lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g Parmesan, grated
@@ -100,19 +100,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 847
-    energyKj: 3543
-    protein_g: 26.3
-    fat_g: 38
-    satFat_g: 12.2
-    carbs_g: 104.5
+    energyKcal: 833
+    energyKj: 3484
+    protein_g: 26.1
+    fat_g: 37.9
+    satFat_g: 12.6
+    carbs_g: 100.1
     fiber_g: 6.8
-    sugar_g: 8.9
-    sodium_mg: 910
-    availableCarb_g: 97.7
+    sugar_g: 8.5
+    sodium_mg: 909
+    availableCarb_g: 93.3
   glycemic:
     gi: 55
-    gl: 54
+    gl: 51
     giBand: low
     glBand: high
     glBasis: meal
@@ -132,36 +132,36 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.3
-    nr: 30.3
-    lim: 12
+    nrf: 18.1
+    nr: 30.5
+    lim: 12.4
     penalties:
-      satFat: 7.2
+      satFat: 7.6
       freeSugar: 0.1
       sodium: 4.7
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "ricotta"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 213
+    vitK: 212
     vitA: 42
     riboflavin: 34
     calcium: 34
-    vitE: 28
     vitB12: 27
+    vitE: 25
     magnesium: 24
     vitC: 23
     phosphorus: 23
     manganese: 21
+    selenium: 19
     folate: 18
-    selenium: 18
     potassium: 17
     vitB6: 13
     iron: 12
@@ -169,7 +169,7 @@ nutrition:
     zinc: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 23.4
+    minimallyProcessedPct: 24.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -177,16 +177,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.701
+    load: 10.707
     ratios:
-      oligos: 10.41
-      fructose: 0.295
+      oligos: 10.412
+      fructose: 0.305
       polyols: 0
       lactose: 0.287
     perServing:
       fructan_g: 2.072
       gos_g: 0.01
-      excessFructose_g: 0.044
+      excessFructose_g: 0.046
       lactose_g: 0.287
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,7 +196,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

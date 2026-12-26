@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, for the dough
@@ -97,10 +97,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 215
-    energyKj: 898
+    energyKj: 902
     protein_g: 5.7
     fat_g: 7.5
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 32.6
     fiber_g: 2.8
     sugar_g: 10.2
@@ -127,17 +127,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
+    nrf: 42.1
     nr: 56.6
-    lim: 14.4
+    lim: 14.5
     penalties:
-      satFat: 2.8
+      satFat: 3
       freeSugar: 8.9
       sodium: 2.7
     coverage: 0.83
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 21
       - name: "strawberry or raspberry fruit spread"
@@ -149,7 +149,7 @@ nutrition:
     phosphorus: 13
   processing:
     minimallyProcessedPct: 79.5
-    ultraProcessedPct: 6.6
+    ultraProcessedPct: 6.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -175,6 +175,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

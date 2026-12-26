@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic, chopped
@@ -124,16 +124,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 677
-    protein_g: 6
-    fat_g: 10.9
-    satFat_g: 4
-    carbs_g: 13.7
-    fiber_g: 4.4
-    sugar_g: 5.3
+    energyKcal: 163
+    energyKj: 682
+    protein_g: 5.7
+    fat_g: 10.8
+    satFat_g: 4.1
+    carbs_g: 13
+    fiber_g: 4.2
+    sugar_g: 4.9
     sodium_mg: 591
-    availableCarb_g: 8.9
+    availableCarb_g: 8.5
   glycemic:
     gi: 21
     gl: 2
@@ -143,34 +143,34 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 8
     band: high
-    nrf: 80.5
-    nr: 109.4
-    lim: 28.8
+    nrf: 78.1
+    nr: 107
+    lim: 28.9
     penalties:
-      satFat: 12.5
+      satFat: 12.7
       freeSugar: 0.5
-      sodium: 15.9
+      sodium: 15.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 37
       - name: "reduced-fat coconut milk"
-        pct: 18
+        pct: 20
       - name: "broccoli florets"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -184,7 +184,7 @@ nutrition:
     copper: 18
     vitA: 16
     pantothenicAcid: 15
-    vitE: 14
+    vitE: 13
     magnesium: 13
     potassium: 13
     niacin: 12
@@ -192,7 +192,7 @@ nutrition:
     phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 75.9
+    minimallyProcessedPct: 74.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,18 +200,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.34
+    load: 9.303
     ratios:
-      oligos: 7.351
-      fructose: 2.445
-      polyols: 1.391
+      oligos: 7.361
+      fructose: 2.454
+      polyols: 1.287
       lactose: 0.142
     perServing:
       fructan_g: 1.313
-      gos_g: 0.167
-      excessFructose_g: 0.367
+      gos_g: 0.17
+      excessFructose_g: 0.368
       lactose_g: 0.142
-      sorbitol_g: 0.278
+      sorbitol_g: 0.257
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
@@ -219,9 +219,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

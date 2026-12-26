@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -92,19 +92,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 676
-    energyKj: 2826
-    protein_g: 20.5
-    fat_g: 19.1
-    satFat_g: 2.7
-    carbs_g: 108
-    fiber_g: 15.7
-    sugar_g: 6.5
+    energyKcal: 637
+    energyKj: 2663
+    protein_g: 20.2
+    fat_g: 19
+    satFat_g: 3
+    carbs_g: 103.7
+    fiber_g: 15.3
+    sugar_g: 6.3
     sodium_mg: 49
-    availableCarb_g: 92.2
+    availableCarb_g: 88.4
   glycemic:
-    gi: 69
-    gl: 63
+    gi: 68
+    gl: 60
     giBand: medium
     glBand: high
     glBasis: meal
@@ -124,11 +124,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 44
-    lim: 2.3
+    nrf: 43.3
+    nr: 46
+    lim: 2.7
     penalties:
-      satFat: 2
+      satFat: 2.3
       freeSugar: 0
       sodium: 0.3
     coverage: 1
@@ -136,9 +136,9 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 41
       - name: "potatoes"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,17 +152,17 @@ nutrition:
     niacin: 41
     phosphorus: 37
     selenium: 36
-    iron: 33
     zinc: 33
+    iron: 32
     potassium: 32
-    vitE: 21
     pantothenicAcid: 21
     folate: 21
+    vitE: 19
     riboflavin: 15
     choline: 11
   processing:
-    minimallyProcessedPct: 95
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 4.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -186,10 +186,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

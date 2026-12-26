@@ -125,8 +125,8 @@ describe('pooled dish composition', () => {
   });
 
   it('grades sugar by dose: a spoon of honey in a fruit bowl moves it less than a cup', () => {
-    const spoon = scoreComposition([item('Strawberries, raw', 300), item('Honey', 7)])!.tag;
-    const cup = scoreComposition([item('Strawberries, raw', 300), item('Honey', 340)])!.tag;
+    const spoon = scoreComposition([item('Strawberry, raw', 300), item('Honey', 7)])!.tag;
+    const cup = scoreComposition([item('Strawberry, raw', 300), item('Honey', 340)])!.tag;
     expect(spoon).toBeLessThan(cup);
   });
 
@@ -152,7 +152,7 @@ describe('evidence-based orderings (face validity, the report’s golden pairs)'
   // Each pair is ordered by human trial evidence; the score must agree (more anti first).
   const pairs: [string, string, string][] = [
     ['Fish, salmon, Atlantic, farmed, raw', 'Butter, plain, no added salt', 'oily fish < butter (EPA + DHA; saturated fat)'],
-    ['Oil, olive, salad or cooking', 'Butter, plain, no added salt', 'olive oil < butter'],
+    ['Oil, olive', 'Butter, plain, no added salt', 'olive oil < butter'],
     ['Blueberries, raw', 'Bananas, raw', 'berries < banana (anthocyanins)'],
     ['Bananas, raw', 'Honey', 'whole fruit < honey (free sugar)'],
     ['Dates, medjool', 'Sugars, granulated', 'dates (intact sugar) < table sugar'],

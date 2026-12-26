@@ -102,7 +102,7 @@ nutrition:
     nr: 38.8
     lim: 37.3
     penalties:
-      satFat: 24.4
+      satFat: 24.3
       freeSugar: 0.2
       sodium: 12.8
     coverage: 1
@@ -121,25 +121,25 @@ nutrition:
     riboflavin: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 16
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 16.3
+    ultraProcessedPct: 4.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.744
+    load: 0.872
     ratios:
       oligos: 0.135
       fructose: 0.038
       polyols: 0
-      lactose: 0.658
+      lactose: 0.785
     perServing:
       fructan_g: 0.004
       gos_g: 0.036
       excessFructose_g: 0.006
-      lactose_g: 0.658
+      lactose_g: 0.785
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

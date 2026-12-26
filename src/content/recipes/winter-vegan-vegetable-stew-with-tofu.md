@@ -54,8 +54,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ¾ tsp black pepper
@@ -69,11 +69,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 789
+    energyKcal: 201
+    energyKj: 843
     protein_g: 10.2
-    fat_g: 16.7
-    satFat_g: 2.5
+    fat_g: 17.1
+    satFat_g: 2.8
     carbs_g: 2.2
     fiber_g: 1.2
     sugar_g: 1
@@ -101,19 +101,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 47.6
+    nrf: 35.3
+    nr: 45.5
     lim: 10.1
     penalties:
-      satFat: 6.7
+      satFat: 6.9
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 53
       - name: "tofu"
-        pct: 44
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -123,11 +123,11 @@ nutrition:
     copper: 24
     calcium: 22
     pantothenicAcid: 18
+    vitE: 13
     iron: 13
-    vitE: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 54.7
+    minimallyProcessedPct: 54.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -135,9 +135,9 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.794
+    load: 0.796
     ratios:
-      oligos: 0.79
+      oligos: 0.791
       fructose: 0.009
       polyols: 0
       lactose: 0
@@ -152,9 +152,10 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -74,7 +74,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: ½ tsp chilli powder
@@ -98,11 +98,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2182
+    energyKcal: 541
+    energyKj: 2262
     protein_g: 13.7
     fat_g: 46.4
-    satFat_g: 8.1
+    satFat_g: 8.2
     carbs_g: 18.5
     fiber_g: 2.9
     sugar_g: 9.5
@@ -130,17 +130,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.9
-    nr: 23.5
-    lim: 17.6
+    nrf: 5.7
+    nr: 22.8
+    lim: 17.1
     penalties:
-      satFat: 7.7
-      freeSugar: 1.5
-      sodium: 8.4
+      satFat: 7.6
+      freeSugar: 1.4
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "smooth natural peanut butter"
-        pct: 57
+        pct: 58
       - name: "toasted sesame oil"
         pct: 23
       - name: "garlic-infused olive oil"
@@ -150,7 +150,7 @@ nutrition:
   micronutrients:
     manganese: 49
     niacin: 44
-    vitE: 40
+    vitE: 41
     copper: 26
     magnesium: 25
     vitB6: 17
@@ -168,16 +168,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.509
+    load: 2.484
     ratios:
       oligos: 1.592
-      fructose: 1.706
+      fructose: 1.681
       polyols: 0.006
       lactose: 0
     perServing:
       fructan_g: 0.397
       gos_g: 0.076
-      excessFructose_g: 0.256
+      excessFructose_g: 0.252
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -186,7 +186,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables

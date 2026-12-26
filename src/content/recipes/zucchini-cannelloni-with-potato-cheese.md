@@ -175,24 +175,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 757
-    protein_g: 6.8
+    energyKcal: 177
+    energyKj: 742
+    protein_g: 6.6
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 40.6
-    fiber_g: 8
-    sugar_g: 11.3
+    carbs_g: 39.3
+    fiber_g: 7.8
+    sugar_g: 11.1
     sodium_mg: 267
-    availableCarb_g: 32.5
+    availableCarb_g: 31.4
   glycemic:
-    gi: 56
-    gl: 18
-    giBand: medium
+    gi: 55
+    gl: 17
+    giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -2
@@ -207,21 +207,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 113.8
-    nr: 121.1
-    lim: 7.2
+    nrf: 115.6
+    nr: 123
+    lim: 7.4
     penalties:
       satFat: 0.6
       freeSugar: 0.2
-      sodium: 6.4
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 48
+        pct: 45
       - name: "crushed tomatoes"
-        pct: 21
+        pct: 23
       - name: "zucchini"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -243,7 +243,7 @@ nutrition:
     phosphorus: 14
     zinc: 12
   processing:
-    minimallyProcessedPct: 76.8
+    minimallyProcessedPct: 74.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -251,19 +251,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.713
+    load: 14.012
     ratios:
-      oligos: 11.193
+      oligos: 11.194
       fructose: 4.698
-      polyols: 0.341
+      polyols: 0.938
       lactose: 0
     perServing:
       fructan_g: 2.164
       gos_g: 0.075
       excessFructose_g: 0.705
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.065
+      sorbitol_g: 0.038
+      mannitol_g: 0.337
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

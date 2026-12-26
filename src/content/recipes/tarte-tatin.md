@@ -22,7 +22,7 @@ ingredients:
     note: for the pastry
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 5½ tbsp extra virgin olive oil, for the caramel
@@ -32,7 +32,7 @@ ingredients:
     note: for the caramel
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 300 g whole-wheat flour
@@ -85,7 +85,7 @@ nutrition:
     energyKj: 2373
     protein_g: 7.9
     fat_g: 29.7
-    satFat_g: 4.1
+    satFat_g: 4.6
     carbs_g: 71.5
     fiber_g: 8.2
     sugar_g: 32
@@ -112,35 +112,35 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.3
-    nr: 21.2
-    lim: 10.9
+    nrf: 10.5
+    nr: 21.8
+    lim: 11.3
     penalties:
-      satFat: 3.6
+      satFat: 4.1
       freeSugar: 7.2
       sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 31
       - name: "honey"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 83
-    vitE: 31
+    vitE: 35
     copper: 30
     selenium: 22
     thiamin: 18
     magnesium: 18
-    vitK: 17
+    vitK: 16
     niacin: 16
     zinc: 16
     phosphorus: 15
-    iron: 13
+    iron: 12
     vitB6: 10
   processing:
     minimallyProcessedPct: 100
@@ -151,18 +151,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.522
+    load: 37.257
     ratios:
       oligos: 2.368
       fructose: 33.713
-      polyols: 1.625
+      polyols: 2.36
       lactose: 0
     perServing:
       fructan_g: 0.534
       gos_g: 0.176
       excessFructose_g: 5.057
       lactose_g: 0
-      sorbitol_g: 0.325
+      sorbitol_g: 0.472
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -170,9 +170,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

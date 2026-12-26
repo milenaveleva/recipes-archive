@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 150 g plant-based sour cream
@@ -121,11 +121,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1582
+    energyKcal: 376
+    energyKj: 1571
     protein_g: 18.1
-    fat_g: 21.9
-    satFat_g: 5
+    fat_g: 21.8
+    satFat_g: 5.2
     carbs_g: 28.2
     fiber_g: 3
     sugar_g: 7.2
@@ -153,11 +153,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 40
-    lim: 12.7
+    nrf: 27.5
+    nr: 40.5
+    lim: 13
     penalties:
-      satFat: 6.7
+      satFat: 6.9
       freeSugar: 2
       sodium: 4.1
     coverage: 1
@@ -172,11 +172,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 52
-    vitK: 42
+    vitK: 41
     riboflavin: 35
     vitB12: 35
     choline: 34
-    vitE: 29
+    vitE: 30
     pantothenicAcid: 22
     phosphorus: 18
     vitA: 16
@@ -189,25 +189,25 @@ nutrition:
     vitB6: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 94.8
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 95
+    ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.161
+    load: 2.635
     ratios:
       oligos: 0.993
       fructose: 1.13
-      polyols: 0.011
-      lactose: 1.046
+      polyols: 0.012
+      lactose: 1.568
     perServing:
       fructan_g: 0.118
       gos_g: 0.179
       excessFructose_g: 0.169
-      lactose_g: 1.046
+      lactose_g: 1.568
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -216,7 +216,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

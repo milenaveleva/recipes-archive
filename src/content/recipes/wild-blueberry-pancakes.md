@@ -126,24 +126,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 697
-    energyKj: 2917
-    protein_g: 12.1
-    fat_g: 5.9
-    satFat_g: 1.1
-    carbs_g: 157.8
-    fiber_g: 14.9
-    sugar_g: 85.1
+    energyKcal: 680
+    energyKj: 2847
+    protein_g: 11.5
+    fat_g: 5.4
+    satFat_g: 1
+    carbs_g: 153.5
+    fiber_g: 14
+    sugar_g: 84.3
     sodium_mg: 697
-    availableCarb_g: 142.9
+    availableCarb_g: 139.5
   glycemic:
     gi: 59
-    gl: 84
+    gl: 82
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 8
@@ -151,27 +151,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 6.5
-    nr: 31.4
-    lim: 25
+    nrf: 6.1
+    nr: 31.6
+    lim: 25.5
     penalties:
       satFat: 0.8
-      freeSugar: 19.8
-      sodium: 4.3
+      freeSugar: 20.3
+      sodium: 4.5
     coverage: 1
     energySources:
-      - name: "gluten-free rolled oats"
-        pct: 43
       - name: "raw honey"
-        pct: 37
-      - name: "wild blueberries"
-        pct: 9
+        pct: 41
+      - name: "gluten-free rolled oats"
+        pct: 40
+      - name: "banana"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,26 +191,26 @@ nutrition:
     niacin: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 98.3
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.258
+    load: 33.3
     ratios:
       oligos: 3.045
       fructose: 31.735
-      polyols: 0
+      polyols: 0.042
       lactose: 0
     perServing:
-      fructan_g: 0.533
+      fructan_g: 0.534
       gos_g: 0.279
       excessFructose_g: 4.76
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.008
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -220,6 +220,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
@@ -103,27 +103,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2514
-    protein_g: 19.6
-    fat_g: 28
-    satFat_g: 6.5
-    carbs_g: 76.3
-    fiber_g: 10.1
-    sugar_g: 17.3
-    sodium_mg: 460
-    availableCarb_g: 64.1
+    energyKcal: 597
+    energyKj: 2498
+    protein_g: 19.1
+    fat_g: 27.7
+    satFat_g: 6.7
+    carbs_g: 73.5
+    fiber_g: 9.8
+    sugar_g: 17
+    sodium_mg: 459
+    availableCarb_g: 61.5
   glycemic:
     gi: 60
-    gl: 38
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -136,16 +136,16 @@ nutrition:
     score: 5
     band: moderate
     nrf: 37.3
-    nr: 46.1
-    lim: 8.8
+    nr: 46.3
+    lim: 9
     penalties:
-      satFat: 5.4
+      satFat: 5.6
       freeSugar: 0
       sodium: 3.3
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 20
       - name: "aged pecorino"
@@ -155,7 +155,7 @@ nutrition:
   micronutrients:
     manganese: 135
     vitC: 72
-    copper: 62
+    copper: 63
     vitK: 46
     zinc: 38
     magnesium: 37
@@ -165,15 +165,15 @@ nutrition:
     phosphorus: 32
     thiamin: 29
     folate: 29
-    vitE: 25
+    vitE: 27
     calcium: 22
-    iron: 22
+    iron: 21
     potassium: 20
     selenium: 19
     riboflavin: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 86.9
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,14 +181,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.681
+    load: 27.687
     ratios:
-      oligos: 4.684
+      oligos: 4.694
       fructose: 4.211
       polyols: 21.128
       lactose: 0
     perServing:
-      fructan_g: 0.94
+      fructan_g: 0.942
       gos_g: 0.378
       excessFructose_g: 0.632
       lactose_g: 0
@@ -206,7 +206,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

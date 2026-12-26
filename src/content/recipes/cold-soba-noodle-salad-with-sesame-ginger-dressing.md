@@ -110,46 +110,46 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 563
-    energyKj: 2356
+    energyKcal: 585
+    energyKj: 2448
     protein_g: 17.7
     fat_g: 24.5
     satFat_g: 3.6
-    carbs_g: 77.7
+    carbs_g: 74.7
     fiber_g: 2.7
     sugar_g: 11
     sodium_mg: 770
-    availableCarb_g: 75
+    availableCarb_g: 72
   glycemic:
     gi: 50
-    gl: 38
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 11
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.42
+    coverage: 0.31
   inflammation:
     score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 10.3
-    nr: 26.7
-    lim: 16.4
+    nrf: 7.4
+    nr: 25.7
+    lim: 18.4
     penalties:
-      satFat: 3.2
-      freeSugar: 7.3
-      sodium: 5.9
-    coverage: 0.42
+      satFat: 3.1
+      freeSugar: 9.6
+      sodium: 5.7
+    coverage: 0.31
     energySources:
       - name: "soba noodles"
         pct: 48
@@ -176,7 +176,7 @@ nutrition:
     iron: 14
     vitE: 13
   processing:
-    minimallyProcessedPct: 80
+    minimallyProcessedPct: 79.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,16 +184,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.396
+    load: 4.376
     ratios:
       oligos: 1.127
-      fructose: 3.495
+      fructose: 3.475
       polyols: 0.337
       lactose: 0
     perServing:
       fructan_g: 0.293
       gos_g: 0.038
-      excessFructose_g: 0.524
+      excessFructose_g: 0.521
       lactose_g: 0
       sorbitol_g: 0.054
       mannitol_g: 0.081
@@ -203,10 +203,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

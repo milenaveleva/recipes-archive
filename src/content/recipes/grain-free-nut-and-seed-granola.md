@@ -105,8 +105,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 362
-    energyKj: 1513
+    energyKcal: 373
+    energyKj: 1559
     protein_g: 13.3
     fat_g: 28.6
     satFat_g: 3.7
@@ -136,28 +136,28 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37
-    nr: 46.2
-    lim: 9.1
+    nrf: 35.9
+    nr: 44.8
+    lim: 8.8
     penalties:
-      satFat: 5.1
-      freeSugar: 3.9
+      satFat: 4.9
+      freeSugar: 3.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 30
+        pct: 31
       - name: "sesame seeds"
         pct: 13
-      - name: "flaxseeds"
-        pct: 12
+      - name: "walnuts"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 92
     manganese: 86
     magnesium: 54
-    selenium: 32
+    selenium: 33
     phosphorus: 31
     zinc: 31
     iron: 21
@@ -174,15 +174,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.357
+    load: 4.37
     ratios:
-      oligos: 2.704
-      fructose: 3.005
+      oligos: 2.727
+      fructose: 3.006
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.406
-      gos_g: 0.405
+      gos_g: 0.412
       excessFructose_g: 0.451
       lactose_g: 0
       sorbitol_g: 0

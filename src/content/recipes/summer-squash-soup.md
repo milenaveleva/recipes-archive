@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 64 g spring onion greens, finely chopped
@@ -154,24 +154,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1307
-    protein_g: 6.8
-    fat_g: 15.2
-    satFat_g: 5.1
-    carbs_g: 41.6
-    fiber_g: 7.3
-    sugar_g: 9.4
+    energyKcal: 301
+    energyKj: 1258
+    protein_g: 6.4
+    fat_g: 15.1
+    satFat_g: 5.3
+    carbs_g: 38.1
+    fiber_g: 6.9
+    sugar_g: 8.7
     sodium_mg: 738
-    availableCarb_g: 34.3
+    availableCarb_g: 31.2
   glycemic:
-    gi: 61
-    gl: 21
+    gi: 60
+    gl: 19
     giBand: medium
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 1
@@ -186,21 +186,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.2
-    nr: 73.9
-    lim: 18.8
+    nrf: 55.8
+    nr: 75.6
+    lim: 19.8
     penalties:
-      satFat: 8.2
+      satFat: 8.8
       freeSugar: 0.3
-      sodium: 10.3
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "yellow potatoes"
-        pct: 37
+        pct: 34
       - name: "garlic-infused olive oil"
-        pct: 29
+        pct: 30
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -215,14 +215,14 @@ nutrition:
     magnesium: 22
     niacin: 21
     iron: 21
-    vitE: 16
     folate: 15
     phosphorus: 15
+    vitE: 14
     riboflavin: 14
     pantothenicAcid: 14
     zinc: 12
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 83.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -230,19 +230,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.887
+    load: 8.309
     ratios:
-      oligos: 5.586
+      oligos: 5.593
       fructose: 4.138
-      polyols: 0.464
+      polyols: 1.295
       lactose: 0
     perServing:
       fructan_g: 1.075
-      gos_g: 0.054
+      gos_g: 0.056
       excessFructose_g: 0.621
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.09
+      sorbitol_g: 0.051
+      mannitol_g: 0.467
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

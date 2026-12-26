@@ -63,9 +63,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g shelled walnuts
@@ -96,19 +96,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1096
-    energyKj: 4587
+    energyKcal: 1075
+    energyKj: 4497
     protein_g: 35.4
-    fat_g: 63.3
+    fat_g: 62.1
     satFat_g: 17.5
-    carbs_g: 102.7
+    carbs_g: 98.3
     fiber_g: 9.6
-    sugar_g: 10.3
+    sugar_g: 9.9
     sodium_mg: 1216
-    availableCarb_g: 93.1
+    availableCarb_g: 88.7
   glycemic:
     gi: 57
-    gl: 53
+    gl: 50
     giBand: medium
     glBand: high
     glBasis: meal
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 36
-    lim: 12.8
+    nrf: 23.4
+    nr: 36.4
+    lim: 13
     penalties:
-      satFat: 8
+      satFat: 8.1
       freeSugar: 0
-      sodium: 4.8
+      sodium: 4.9
     coverage: 0.91
     energySources:
       - name: "potato gnocchi"
-        pct: 40
+        pct: 39
       - name: "gorgonzola"
         pct: 22
       - name: "shelled walnuts"
@@ -151,7 +151,7 @@ nutrition:
     vitA: 77
     copper: 71
     folate: 55
-    vitE: 54
+    vitE: 52
     magnesium: 43
     riboflavin: 35
     calcium: 34
@@ -167,7 +167,7 @@ nutrition:
     vitB12: 13
   processing:
     minimallyProcessedPct: 27.7
-    ultraProcessedPct: 10.4
+    ultraProcessedPct: 10.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -194,6 +194,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

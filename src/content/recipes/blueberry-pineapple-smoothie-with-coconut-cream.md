@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1745
+    energyKcal: 435
+    energyKj: 1822
     protein_g: 7.5
     fat_g: 27.5
     satFat_g: 14.8
@@ -102,31 +102,31 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 24.8
-    nr: 47
-    lim: 22.2
+    nrf: 23.4
+    nr: 44.6
+    lim: 21.3
     penalties:
-      satFat: 17.7
-      freeSugar: 2.4
+      satFat: 17
+      freeSugar: 2.3
       sodium: 2
     coverage: 1
     energySources:
       - name: "coconut cream"
         pct: 36
       - name: "almond butter"
-        pct: 24
-      - name: "almond milk"
+        pct: 23
+      - name: "blueberries"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -134,7 +134,7 @@ nutrition:
     manganese: 93
     copper: 60
     vitC: 56
-    vitE: 40
+    vitE: 38
     magnesium: 23
     riboflavin: 20
     vitB6: 18
@@ -148,34 +148,34 @@ nutrition:
     folate: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 90.4
-    ultraProcessedPct: 9.6
+    minimallyProcessedPct: 90.8
+    ultraProcessedPct: 9.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.493
+    load: 3.522
     ratios:
       oligos: 1.925
       fructose: 2.53
-      polyols: 0.001
+      polyols: 0.03
       lactose: 0
     perServing:
       fructan_g: 0.423
       gos_g: 0.087
       excessFructose_g: 0.38
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

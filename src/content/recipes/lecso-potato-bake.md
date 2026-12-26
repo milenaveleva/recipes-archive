@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sweet paprika
@@ -112,9 +112,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 431
-    energyKj: 1804
-    protein_g: 16.1
+    energyKcal: 422
+    energyKj: 1767
+    protein_g: 15.6
     fat_g: 16.6
     satFat_g: 8.8
     carbs_g: 57.2
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 0.86
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63
-    nr: 78
-    lim: 15
+    nrf: 63.9
+    nr: 79.3
+    lim: 15.4
     penalties:
-      satFat: 11.8
+      satFat: 12.1
       freeSugar: 0
       sodium: 3.2
     coverage: 0.86
     energySources:
       - name: "waxy potatoes"
-        pct: 45
+        pct: 44
       - name: "trappista cheese"
-        pct: 34
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,7 +183,7 @@ nutrition:
     selenium: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 65.8
+    minimallyProcessedPct: 65.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -208,13 +208,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

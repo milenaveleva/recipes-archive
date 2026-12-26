@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 64 g spring onion greens, chopped
@@ -69,11 +69,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 309
+    energyKcal: 78
+    energyKj: 324
     protein_g: 2.2
     fat_g: 3.8
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 10
     fiber_g: 2.6
     sugar_g: 6
@@ -94,26 +94,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 81.7
-    nr: 99.8
-    lim: 18.1
+    nrf: 76.7
+    nr: 94.3
+    lim: 17.6
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 0
-      sodium: 14.5
+      sodium: 13.8
     coverage: 1
     energySources:
       - name: "canned diced tomatoes"
-        pct: 57
+        pct: 59
       - name: "garlic-infused olive oil"
-        pct: 40
+        pct: 39
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -126,7 +126,7 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 42.7
+    minimallyProcessedPct: 41.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -152,9 +152,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

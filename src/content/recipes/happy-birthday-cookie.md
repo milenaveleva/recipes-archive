@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 213 g honey
@@ -103,11 +103,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 872
+    energyKcal: 218
+    energyKj: 914
     protein_g: 2
     fat_g: 10.5
-    satFat_g: 2.5
+    satFat_g: 2.6
     carbs_g: 29.2
     fiber_g: 1.1
     sugar_g: 10.9
@@ -128,34 +128,34 @@ nutrition:
     version: "2023"
     coverage: 0.78
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -6
-    nr: 14.8
-    lim: 20.7
+    nrf: -5.6
+    nr: 14.4
+    lim: 20
     penalties:
-      satFat: 6.1
-      freeSugar: 13.2
+      satFat: 6
+      freeSugar: 12.6
       sodium: 1.4
     coverage: 0.78
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
-      - name: "brown rice flour"
         pct: 26
       - name: "mini semisweet chocolate chips"
+        pct: 26
+      - name: "brown rice flour"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 26
   processing:
-    minimallyProcessedPct: 75.7
-    ultraProcessedPct: 24.3
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 25.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -181,7 +181,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

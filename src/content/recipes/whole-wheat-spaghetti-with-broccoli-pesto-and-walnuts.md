@@ -65,8 +65,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 g fresh baby spinach
@@ -103,19 +103,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2112
-    protein_g: 18.8
-    fat_g: 21.1
-    satFat_g: 3.8
-    carbs_g: 66.9
-    fiber_g: 10.4
-    sugar_g: 4
+    energyKcal: 501
+    energyKj: 2095
+    protein_g: 18.6
+    fat_g: 21.4
+    satFat_g: 4
+    carbs_g: 63.8
+    fiber_g: 10.3
+    sugar_g: 3.8
     sodium_mg: 150
-    availableCarb_g: 56.1
+    availableCarb_g: 53.3
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -135,19 +135,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 48.5
-    lim: 5.1
+    nrf: 43.6
+    nr: 49
+    lim: 5.4
     penalties:
-      satFat: 3.8
+      satFat: 4
       freeSugar: 0.1
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 56
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
       - name: "walnuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -167,11 +167,11 @@ nutrition:
     vitB6: 24
     riboflavin: 22
     pantothenicAcid: 22
+    vitE: 19
     iron: 19
-    vitE: 17
     calcium: 15
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,18 +179,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.52
+    load: 4.396
     ratios:
       oligos: 2.822
       fructose: 1.419
-      polyols: 1.6
+      polyols: 1.476
       lactose: 0.179
     perServing:
       fructan_g: 0.471
       gos_g: 0.166
       excessFructose_g: 0.213
       lactose_g: 0.179
-      sorbitol_g: 0.32
+      sorbitol_g: 0.295
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"

@@ -167,23 +167,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 373
-    energyKj: 1560
-    protein_g: 10.7
+    energyKj: 1561
+    protein_g: 10.6
     fat_g: 8.5
     satFat_g: 1.4
-    carbs_g: 68.5
-    fiber_g: 11.3
-    sugar_g: 9.4
+    carbs_g: 69.8
+    fiber_g: 11.9
+    sugar_g: 9.3
     sodium_mg: 73
-    availableCarb_g: 56.6
+    availableCarb_g: 57.3
   glycemic:
-    gi: 59
-    gl: 33
+    gi: 60
+    gl: 34
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 41
   nutriScore:
     grade: A
     points: -3
@@ -191,15 +191,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 8
     band: high
-    nrf: 72.6
-    nr: 75.4
+    nrf: 73.1
+    nr: 75.9
     lim: 2.8
     penalties:
       satFat: 1.9
@@ -208,9 +208,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 26
+        pct: 28
       - name: "chickpeas"
-        pct: 25
+        pct: 24
       - name: "avocado, thinly sliced"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -244,11 +244,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.571
+    load: 15.625
     ratios:
-      oligos: 14.101
+      oligos: 14.1
       fructose: 1.145
-      polyols: 1.794
+      polyols: 1.904
       lactose: 0
     perServing:
       fructan_g: 2.615
@@ -256,7 +256,7 @@ nutrition:
       excessFructose_g: 0.172
       lactose_g: 0
       sorbitol_g: 0.067
-      mannitol_g: 0.65
+      mannitol_g: 0.694
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -132,18 +132,18 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 9
     band: excellent
-    nrf: 124.1
-    nr: 129.8
-    lim: 5.7
+    nrf: 121.7
+    nr: 127.3
+    lim: 5.6
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 0
       sodium: 1.1
     coverage: 0.94
@@ -171,7 +171,7 @@ nutrition:
     ratios:
       oligos: 0.024
       fructose: 0
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0
@@ -184,7 +184,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

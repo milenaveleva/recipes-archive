@@ -141,9 +141,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1010
-    protein_g: 7.5
+    energyKcal: 246
+    energyKj: 1031
+    protein_g: 7.4
     fat_g: 9
     satFat_g: 3.2
     carbs_g: 35.5
@@ -172,19 +172,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 40.7
-    lim: 13
+    nrf: 27.1
+    nr: 39.8
+    lim: 12.7
     penalties:
-      satFat: 6.6
+      satFat: 6.4
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "maize flour"
-        pct: 29
+        pct: 28
       - name: "tapioca flour"
-        pct: 22
+        pct: 21
       - name: "feta"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -204,8 +204,8 @@ nutrition:
     vitE: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 12.9
+    minimallyProcessedPct: 69.7
+    ultraProcessedPct: 12.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -241,6 +241,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

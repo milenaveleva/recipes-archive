@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 96 g brown rice flour
@@ -133,9 +133,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 649
-    protein_g: 2.9
+    energyKcal: 157
+    energyKj: 657
+    protein_g: 2.8
     fat_g: 10.6
     satFat_g: 3.9
     carbs_g: 12.9
@@ -158,18 +158,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -0.5
-    nr: 21.9
-    lim: 22.4
+    nrf: -0.4
+    nr: 21.8
+    lim: 22.3
     penalties:
-      satFat: 12.5
-      freeSugar: 8.6
+      satFat: 12.6
+      freeSugar: 8.5
       sodium: 1.2
     coverage: 1
     energySources:
@@ -177,7 +177,7 @@ nutrition:
         pct: 20
       - name: "cream cheese"
         pct: 20
-      - name: "chocolate"
+      - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -185,7 +185,7 @@ nutrition:
     manganese: 17
     copper: 16
   processing:
-    minimallyProcessedPct: 75.5
+    minimallyProcessedPct: 76
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,9 +211,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

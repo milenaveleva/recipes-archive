@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp curry powder
@@ -110,24 +110,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1924
-    protein_g: 18.9
-    fat_g: 13.1
+    energyKcal: 440
+    energyKj: 1839
+    protein_g: 18.3
+    fat_g: 12.9
     satFat_g: 3.4
-    carbs_g: 71.2
-    fiber_g: 8.5
-    sugar_g: 8.8
+    carbs_g: 66.8
+    fiber_g: 8
+    sugar_g: 7.6
     sodium_mg: 106
-    availableCarb_g: 61.8
+    availableCarb_g: 58
   glycemic:
     gi: 57
-    gl: 35
+    gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 11
   nutriScore:
     grade: A
     points: 0
@@ -141,17 +141,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.6
-    nr: 41.2
-    lim: 4.7
+    nrf: 37.7
+    nr: 42.6
+    lim: 5
     penalties:
-      satFat: 3.7
+      satFat: 3.9
       freeSugar: 0
       sodium: 1
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 60
+        pct: 59
       - name: "eggs"
         pct: 16
       - name: "extra virgin olive oil"
@@ -161,7 +161,7 @@ nutrition:
   micronutrients:
     vitK: 63
     manganese: 60
-    copper: 39
+    copper: 40
     selenium: 37
     vitC: 33
     choline: 32
@@ -178,7 +178,7 @@ nutrition:
     potassium: 14
     vitB6: 13
     vitA: 12
-    vitE: 10
+    vitE: 11
     calcium: 10
   processing:
     minimallyProcessedPct: 100
@@ -189,14 +189,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.889
+    load: 13.891
     ratios:
-      oligos: 4.161
+      oligos: 4.165
       fructose: 2.451
-      polyols: 8.803
+      polyols: 8.804
       lactose: 1.108
     perServing:
-      fructan_g: 0.915
+      fructan_g: 0.916
       gos_g: 0.295
       excessFructose_g: 0.368
       lactose_g: 1.108

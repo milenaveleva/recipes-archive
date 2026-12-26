@@ -115,19 +115,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 376
-    energyKj: 1575
-    protein_g: 8
+    energyKcal: 361
+    energyKj: 1510
+    protein_g: 7.9
     fat_g: 3
-    satFat_g: 0.1
-    carbs_g: 81.6
-    fiber_g: 4.2
-    sugar_g: 1.7
+    satFat_g: 0
+    carbs_g: 77.6
+    fiber_g: 4.1
+    sugar_g: 1.6
     sodium_mg: 21
-    availableCarb_g: 77.4
+    availableCarb_g: 73.5
   glycemic:
     gi: 55
-    gl: 43
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
@@ -140,24 +140,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
     score: 3
     band: low
-    nrf: 24.2
-    nr: 24.5
+    nrf: 25
+    nr: 25.4
     lim: 0.4
     penalties:
       satFat: 0.1
-      freeSugar: 0.1
+      freeSugar: 0
       sodium: 0.2
     coverage: 0.38
     energySources:
       - name: "gluten-free elbow pasta"
-        pct: 78
+        pct: 79
       - name: "potatoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,27 +179,25 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.131
+    load: 4.487
     ratios:
-      oligos: 3.959
+      oligos: 3.96
       fructose: 0.19
-      polyols: 0.156
+      polyols: 0.864
       lactose: 0
     perServing:
       fructan_g: 0.73
       gos_g: 0.079
       excessFructose_g: 0.028
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.03
+      sorbitol_g: 0.017
+      mannitol_g: 0.156
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

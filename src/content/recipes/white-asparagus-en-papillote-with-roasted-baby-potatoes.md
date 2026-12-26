@@ -45,7 +45,7 @@ ingredients:
     note: for the asparagus
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: steamed
   - raw: 1 tbsp extra virgin olive oil
@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g dill, fresh
@@ -75,24 +75,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1357
-    protein_g: 7.2
+    energyKcal: 326
+    energyKj: 1365
+    protein_g: 7
     fat_g: 20.7
-    satFat_g: 2.9
-    carbs_g: 31.6
-    fiber_g: 6.7
-    sugar_g: 5.7
+    satFat_g: 3.3
+    carbs_g: 31.2
+    fiber_g: 6.4
+    sugar_g: 5.3
     sodium_mg: 34
-    availableCarb_g: 24.8
+    availableCarb_g: 24.7
   glycemic:
-    gi: 65
+    gi: 66
     gl: 16
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -107,28 +107,28 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.4
+    nrf: 50.9
     nr: 56.4
-    lim: 5
+    lim: 5.5
     penalties:
-      satFat: 4.5
+      satFat: 5
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 56
       - name: "baby potatoes"
         pct: 32
       - name: "white asparagus (about 500 g)"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 73
-    copper: 62
-    vitE: 34
-    iron: 31
+    vitK: 72
+    copper: 63
+    vitE: 37
+    iron: 30
     folate: 29
     thiamin: 28
     vitC: 26
@@ -152,24 +152,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.144
+    load: 20.037
     ratios:
-      oligos: 17.534
+      oligos: 17.414
       fructose: 4.375
-      polyols: 0.844
+      polyols: 0.871
       lactose: 0
     perServing:
-      fructan_g: 3.507
+      fructan_g: 3.483
       gos_g: 0
       excessFructose_g: 0.656
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.169
+      mannitol_g: 0.174
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

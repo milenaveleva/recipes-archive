@@ -59,7 +59,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g kale, finely chopped
@@ -96,15 +96,15 @@ ingredients:
     grams: 43
     fdcId: 170556
     matchConfidence: medium
-    cooking: raw
+    cooking: baked
   - raw: 5 tbsp extra virgin olive oil
     group: For the dressing
     quantity: 5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 72
+    grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 25 ml red wine vinegar
@@ -165,27 +165,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2815
+    energyKcal: 668
+    energyKj: 2795
     protein_g: 24.1
-    fat_g: 33.5
-    satFat_g: 4.9
-    carbs_g: 78.2
+    fat_g: 32.3
+    satFat_g: 5.1
+    carbs_g: 75.6
     fiber_g: 10.7
-    sugar_g: 11.1
+    sugar_g: 10.9
     sodium_mg: 27
-    availableCarb_g: 67.5
+    availableCarb_g: 64.9
   glycemic:
-    gi: 50
-    gl: 34
+    gi: 51
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -197,19 +197,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
-    nr: 38.9
-    lim: 5.5
+    nrf: 33.6
+    nr: 39.3
+    lim: 5.7
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 1.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "extra-firm tofu"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,25 +217,25 @@ nutrition:
   micronutrients:
     manganese: 159
     selenium: 132
-    vitK: 90
+    vitK: 88
     copper: 86
     magnesium: 46
-    phosphorus: 39
     zinc: 38
+    phosphorus: 37
     niacin: 35
     thiamin: 30
     calcium: 30
-    iron: 30
-    vitE: 26
+    iron: 29
+    vitE: 28
     pantothenicAcid: 22
     vitB6: 20
-    folate: 19
     riboflavin: 18
+    folate: 18
     vitC: 17
     vitA: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 89.4
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -243,7 +243,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.585
+    load: 8.586
     ratios:
       oligos: 7.174
       fructose: 2.81

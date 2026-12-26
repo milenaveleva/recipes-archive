@@ -29,7 +29,7 @@ ingredients:
     note: optional
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 160 g onion, diced
@@ -160,24 +160,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1708
-    protein_g: 10.5
-    fat_g: 5
+    energyKcal: 391
+    energyKj: 1636
+    protein_g: 10.2
+    fat_g: 4.8
     satFat_g: 0.9
-    carbs_g: 83.5
-    fiber_g: 6.5
-    sugar_g: 8
+    carbs_g: 80.2
+    fiber_g: 6.4
+    sugar_g: 7.9
     sodium_mg: 562
-    availableCarb_g: 76.7
+    availableCarb_g: 73.4
   glycemic:
     gi: 61
-    gl: 47
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -192,17 +192,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 51
-    lim: 7.3
+    nrf: 45.3
+    nr: 52.9
+    lim: 7.6
     penalties:
       satFat: 1.1
       freeSugar: 0.3
-      sodium: 6
+      sodium: 6.3
     coverage: 0.6
     energySources:
       - name: "short-grain brown rice"
-        pct: 71
+        pct: 70
       - name: "chickpeas"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -225,7 +225,7 @@ nutrition:
     niacin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 95.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -233,15 +233,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.549
+    load: 14.555
     ratios:
-      oligos: 13.763
+      oligos: 13.769
       fructose: 1.484
       polyols: 0.089
       lactose: 0
     perServing:
       fructan_g: 2.574
-      gos_g: 0.265
+      gos_g: 0.267
       excessFructose_g: 0.223
       lactose_g: 0
       sorbitol_g: 0.018
@@ -250,7 +250,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

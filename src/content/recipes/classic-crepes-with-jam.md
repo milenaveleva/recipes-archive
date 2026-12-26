@@ -48,9 +48,9 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 80 g fruit jam, for spreading
@@ -86,10 +86,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1558
+    energyKcal: 360
+    energyKj: 1505
     protein_g: 11.6
-    fat_g: 8.9
+    fat_g: 8.6
     satFat_g: 1.7
     carbs_g: 61.7
     fiber_g: 5.5
@@ -117,21 +117,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.2
-    nr: 27.7
-    lim: 10.6
+    nrf: 17.3
+    nr: 28.3
+    lim: 11
     penalties:
-      satFat: 2.2
-      freeSugar: 7.4
-      sodium: 0.9
+      satFat: 2.3
+      freeSugar: 7.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 48
       - name: "fruit jam"
         pct: 15
       - name: "oat milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -146,12 +146,12 @@ nutrition:
     riboflavin: 15
     choline: 14
     iron: 14
-    vitE: 13
     pantothenicAcid: 12
+    vitE: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 72.9
-    ultraProcessedPct: 12.2
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 12.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -177,6 +177,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

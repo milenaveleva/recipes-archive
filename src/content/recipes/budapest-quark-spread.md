@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 150 g red kápia pepper
@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp sweet paprika
@@ -67,11 +67,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1286
+    energyKcal: 311
+    energyKj: 1303
     protein_g: 8.6
     fat_g: 28.4
-    satFat_g: 7.2
+    satFat_g: 7.6
     carbs_g: 6.1
     fiber_g: 1
     sugar_g: 4.1
@@ -92,20 +92,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 5
-    band: moderate
-    nrf: 32
-    nr: 44.1
-    lim: 12.1
+    score: 4
+    band: low
+    nrf: 31.9
+    nr: 44.4
+    lim: 12.5
     penalties:
-      satFat: 11.7
+      satFat: 12.2
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -116,9 +116,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 60
-    vitE: 27
+    vitE: 30
     vitK: 13
-    vitA: 10
+    vitA: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -145,6 +145,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Atkinson 2021 GI tables

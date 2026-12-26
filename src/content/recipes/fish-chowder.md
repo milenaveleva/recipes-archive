@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 36 g leek greens, finely chopped
@@ -152,27 +152,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1176
-    protein_g: 21.3
-    fat_g: 9.1
+    energyKcal: 255
+    energyKj: 1066
+    protein_g: 16.9
+    fat_g: 9
     satFat_g: 1.1
-    carbs_g: 30.1
-    fiber_g: 3.4
-    sugar_g: 6.7
+    carbs_g: 28.2
+    fiber_g: 3.2
+    sugar_g: 6.4
     sodium_mg: 439
-    availableCarb_g: 26.3
+    availableCarb_g: 24.9
   glycemic:
-    gi: 52
-    gl: 14
+    gi: 54
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 61
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -184,25 +184,25 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 55.8
-    lim: 10.7
+    nrf: 45.8
+    nr: 57.6
+    lim: 11.8
     penalties:
-      satFat: 2
-      freeSugar: 1.9
-      sodium: 6.8
+      satFat: 2.2
+      freeSugar: 2.1
+      sodium: 7.5
     coverage: 1
     energySources:
-      - name: "haddock fillets"
-        pct: 26
       - name: "plant-based cooking cream"
+        pct: 24
+      - name: "haddock fillets"
         pct: 22
       - name: "russet potatoes"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 33
+    vitK: 32
     vitB6: 22
     vitA: 21
     copper: 20
@@ -215,27 +215,27 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 64.4
-    ultraProcessedPct: 21.6
+    minimallyProcessedPct: 60.8
+    ultraProcessedPct: 24.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.985
+    load: 5.932
     ratios:
-      oligos: 2.597
-      fructose: 2.95
-      polyols: 0.737
+      oligos: 2.599
+      fructose: 3.784
+      polyols: 0.848
       lactose: 0
     perServing:
       fructan_g: 0.372
       gos_g: 0.147
-      excessFructose_g: 0.443
+      excessFructose_g: 0.568
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.147
+      sorbitol_g: 0.022
+      mannitol_g: 0.318
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -243,7 +243,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

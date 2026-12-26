@@ -60,8 +60,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 834
+    energyKcal: 205
+    energyKj: 857
     protein_g: 5.6
     fat_g: 7.8
     satFat_g: 0.8
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 49.3
-    lim: 6.8
+    nrf: 41.4
+    nr: 48
+    lim: 6.6
     penalties:
       satFat: 1.9
-      freeSugar: 4
+      freeSugar: 3.9
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 46
+        pct: 45
       - name: "Medjool dates"
-        pct: 33
+        pct: 35
       - name: "oat milk"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -119,8 +119,8 @@ nutrition:
     calcium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 81.8
-    ultraProcessedPct: 18.2
+    minimallyProcessedPct: 82.3
+    ultraProcessedPct: 17.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

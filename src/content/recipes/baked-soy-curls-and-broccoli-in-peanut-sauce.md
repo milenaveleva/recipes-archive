@@ -48,7 +48,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp sesame oil
@@ -150,16 +150,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1995
+    energyKcal: 493
+    energyKj: 2064
     protein_g: 33.6
     fat_g: 27.1
     satFat_g: 4.5
-    carbs_g: 33.2
+    carbs_g: 33.1
     fiber_g: 8.7
     sugar_g: 13
     sodium_mg: 1108
-    availableCarb_g: 24.5
+    availableCarb_g: 24.4
   glycemic:
     gi: 33
     gl: 8
@@ -182,17 +182,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.5
-    nr: 75.2
-    lim: 18.7
+    nrf: 54.6
+    nr: 72.7
+    lim: 18.1
     penalties:
-      satFat: 4.7
-      freeSugar: 3.9
-      sodium: 10.1
+      satFat: 4.6
+      freeSugar: 3.7
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "soy curls"
-        pct: 29
+        pct: 28
       - name: "smooth peanut butter"
         pct: 27
       - name: "sesame oil"
@@ -201,7 +201,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 135
-    vitE: 41
+    vitE: 42
     iron: 28
     magnesium: 23
     manganese: 23
@@ -210,8 +210,8 @@ nutrition:
     copper: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 95.5
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 95.9
+    ultraProcessedPct: 1.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -220,14 +220,14 @@ nutrition:
     lowFodmap: false
     load: 14.791
     ratios:
-      oligos: 10.345
-      fructose: 6.512
+      oligos: 10.349
+      fructose: 6.505
       polyols: 2.379
       lactose: 0
     perServing:
       fructan_g: 1.722
       gos_g: 0.807
-      excessFructose_g: 0.977
+      excessFructose_g: 0.976
       lactose_g: 0
       sorbitol_g: 0.476
       mannitol_g: 0

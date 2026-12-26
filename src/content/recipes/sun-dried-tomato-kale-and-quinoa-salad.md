@@ -135,41 +135,41 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2631
-    protein_g: 22.7
-    fat_g: 29.7
-    satFat_g: 4.5
-    carbs_g: 78.9
-    fiber_g: 18.3
-    sugar_g: 10.7
+    energyKcal: 618
+    energyKj: 2586
+    protein_g: 22.1
+    fat_g: 29.2
+    satFat_g: 4.4
+    carbs_g: 76.5
+    fiber_g: 19.5
+    sugar_g: 10.5
     sodium_mg: 126
-    availableCarb_g: 60.6
+    availableCarb_g: 57
   glycemic:
     gi: 48
-    gl: 29
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.8
-    nr: 71.4
-    lim: 4.6
+    nrf: 68.5
+    nr: 73.2
+    lim: 4.7
     penalties:
       satFat: 3.6
       freeSugar: 0.2
@@ -177,9 +177,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 45
+        pct: 43
       - name: "avocado"
-        pct: 19
+        pct: 20
       - name: "salted pistachios"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -203,10 +203,10 @@ nutrition:
     iron: 34
     vitA: 33
     calcium: 25
-    selenium: 18
+    selenium: 23
     choline: 16
   processing:
-    minimallyProcessedPct: 86.4
+    minimallyProcessedPct: 85.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,16 +214,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.658
+    load: 12.66
     ratios:
       oligos: 10.96
-      fructose: 2.922
+      fructose: 2.926
       polyols: 0.474
       lactose: 0
     perServing:
       fructan_g: 1.537
       gos_g: 1.087
-      excessFructose_g: 0.438
+      excessFructose_g: 0.439
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 0.075

@@ -131,24 +131,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 305
-    protein_g: 3.8
+    energyKcal: 75
+    energyKj: 312
+    protein_g: 3.7
     fat_g: 4.6
     satFat_g: 0.6
-    carbs_g: 5.3
+    carbs_g: 5.1
     fiber_g: 0.8
-    sugar_g: 2.2
+    sugar_g: 2.3
     sodium_mg: 713
-    availableCarb_g: 4.3
+    availableCarb_g: 4.1
   glycemic:
-    gi: 31
+    gi: 32
     gl: 1
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 14
+    measuredGiPct: 15
   nutriScore:
     grade: C
     points: 3
@@ -156,28 +156,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 2
     band: poor
-    nrf: 17.7
-    nr: 67
-    lim: 49.4
+    nrf: 15.9
+    nr: 64.1
+    lim: 48.2
     penalties:
-      satFat: 3.8
-      freeSugar: 3
-      sodium: 42.5
+      satFat: 3.7
+      freeSugar: 2.9
+      sodium: 41.6
     coverage: 1
     energySources:
       - name: "rapeseed oil"
         pct: 33
       - name: "firm tofu"
-        pct: 26
+        pct: 28
       - name: "vegetable broth"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -187,7 +187,7 @@ nutrition:
     manganese: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 57.3
+    minimallyProcessedPct: 55.2
     ultraProcessedPct: 0.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -195,19 +195,19 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.302
+    load: 3.147
     ratios:
-      oligos: 2.406
-      fructose: 0.43
-      polyols: 1.362
+      oligos: 2.415
+      fructose: 0.314
+      polyols: 1.152
       lactose: 0
     perServing:
       fructan_g: 0.453
-      gos_g: 0.037
-      excessFructose_g: 0.065
+      gos_g: 0.039
+      excessFructose_g: 0.047
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.255
+      mannitol_g: 0.213
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -215,7 +215,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

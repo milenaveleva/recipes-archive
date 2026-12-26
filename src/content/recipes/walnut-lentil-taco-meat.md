@@ -152,16 +152,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
-    protein_g: 8.1
+    energyKcal: 215
+    energyKj: 901
+    protein_g: 8
     fat_g: 13.5
     satFat_g: 1.3
-    carbs_g: 17.9
+    carbs_g: 17.4
     fiber_g: 4.1
     sugar_g: 3.2
     sodium_mg: 167
-    availableCarb_g: 13.7
+    availableCarb_g: 13.3
   glycemic:
     gi: 39
     gl: 5
@@ -169,7 +169,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: -2
@@ -184,21 +184,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.9
-    nr: 36.5
-    lim: 6.6
+    nrf: 30.2
+    nr: 36.9
+    lim: 6.7
     penalties:
       satFat: 2.9
       freeSugar: 0.4
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 63
+        pct: 64
       - name: "French lentils"
-        pct: 27
+        pct: 25
       - name: "tomato paste"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -212,7 +212,7 @@ nutrition:
     zinc: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 93.9
+    minimallyProcessedPct: 93.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -228,7 +228,7 @@ nutrition:
       lactose: 0
     perServing:
       fructan_g: 0.747
-      gos_g: 0.202
+      gos_g: 0.203
       excessFructose_g: 0.07
       lactose_g: 0
       sorbitol_g: 0.001

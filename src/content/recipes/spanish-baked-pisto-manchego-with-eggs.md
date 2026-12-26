@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -133,11 +133,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1285
-    protein_g: 12
+    energyKcal: 308
+    energyKj: 1288
+    protein_g: 11.8
     fat_g: 17.4
-    satFat_g: 3.4
+    satFat_g: 3.6
     carbs_g: 30.7
     fiber_g: 8.6
     sugar_g: 16.7
@@ -158,28 +158,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 9
     band: excellent
-    nrf: 110.8
-    nr: 120.2
-    lim: 9.4
+    nrf: 109.5
+    nr: 119.2
+    lim: 9.7
     penalties:
-      satFat: 5.6
+      satFat: 5.9
       freeSugar: 0
-      sodium: 3.9
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "eggs"
         pct: 23
-      - name: "onions"
-        pct: 10
+      - name: "canned chopped tomatoes"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -189,7 +189,7 @@ nutrition:
     copper: 49
     riboflavin: 39
     manganese: 39
-    vitE: 35
+    vitE: 34
     pantothenicAcid: 32
     selenium: 31
     choline: 28
@@ -204,7 +204,7 @@ nutrition:
     zinc: 16
     vitB12: 15
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -212,24 +212,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.152
+    load: 17.943
     ratios:
-      oligos: 16.014
+      oligos: 16.012
       fructose: 3.638
-      polyols: 0.638
+      polyols: 0.225
       lactose: 0
     perServing:
       fructan_g: 3.042
       gos_g: 0.161
       excessFructose_g: 0.546
       lactose_g: 0
-      sorbitol_g: 0.128
+      sorbitol_g: 0.045
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

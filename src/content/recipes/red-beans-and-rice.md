@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium yellow onion, finely diced
@@ -169,19 +169,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 608
-    energyKj: 2543
-    protein_g: 24.7
-    fat_g: 6
+    energyKcal: 559
+    energyKj: 2339
+    protein_g: 24
+    fat_g: 5.8
     satFat_g: 1
-    carbs_g: 115.9
-    fiber_g: 16.5
-    sugar_g: 5.4
+    carbs_g: 111.1
+    fiber_g: 16.4
+    sugar_g: 5.3
     sodium_mg: 685
-    availableCarb_g: 98.9
+    availableCarb_g: 94.3
   glycemic:
     gi: 56
-    gl: 55
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: meal
@@ -194,26 +194,26 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.1
-    nr: 43
-    lim: 5.9
+    nrf: 40
+    nr: 46.4
+    lim: 6.4
     penalties:
-      satFat: 0.8
-      freeSugar: 0.1
-      sodium: 4.9
+      satFat: 0.9
+      freeSugar: 0.2
+      sodium: 5.3
     coverage: 0.98
     energySources:
       - name: "brown rice"
         pct: 48
       - name: "red kidney beans"
-        pct: 42
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -234,9 +234,8 @@ nutrition:
     riboflavin: 22
     vitK: 21
     choline: 13
-    vitE: 10
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -244,15 +243,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.595
+    load: 16.602
     ratios:
-      oligos: 15.445
+      oligos: 15.452
       fructose: 0.115
       polyols: 2.184
       lactose: 0
     perServing:
       fructan_g: 2.713
-      gos_g: 0.978
+      gos_g: 0.979
       excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0.01
@@ -261,7 +260,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

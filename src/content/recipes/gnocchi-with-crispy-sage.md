@@ -19,9 +19,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.5
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 500 g potato gnocchi
@@ -69,19 +69,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 674
-    energyKj: 2822
+    energyKcal: 673
+    energyKj: 2814
     protein_g: 17.6
-    fat_g: 26.2
-    satFat_g: 5.7
-    carbs_g: 95.9
+    fat_g: 27.7
+    satFat_g: 6.2
+    carbs_g: 91.5
     fiber_g: 6.6
-    sugar_g: 8
-    sodium_mg: 763
-    availableCarb_g: 89.3
+    sugar_g: 7.6
+    sodium_mg: 762
+    availableCarb_g: 84.9
   glycemic:
     gi: 59
-    gl: 52
+    gl: 50
     giBand: medium
     glBand: high
     glBasis: meal
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -101,31 +101,31 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.3
-    nr: 19.4
-    lim: 9.1
+    nrf: 9.7
+    nr: 19.2
+    lim: 9.5
     penalties:
-      satFat: 4.2
+      satFat: 4.6
       freeSugar: 0
       sodium: 4.9
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 65
+        pct: 63
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 27
       - name: "Parmesan"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 20
     manganese: 19
+    vitE: 18
     calcium: 16
     vitK: 15
     magnesium: 12
   processing:
-    minimallyProcessedPct: 26
+    minimallyProcessedPct: 28.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -152,7 +152,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 5 g herbs, fresh, thyme, rosemary, sage
@@ -45,9 +45,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic, crushed
@@ -61,15 +61,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2291
-    protein_g: 31
-    fat_g: 45.9
-    satFat_g: 8.1
+    energyKcal: 548
+    energyKj: 2293
+    protein_g: 29.5
+    fat_g: 47.2
+    satFat_g: 8.8
     carbs_g: 1.7
     fiber_g: 0.5
     sugar_g: 0.1
-    sodium_mg: 90
+    sodium_mg: 89
     availableCarb_g: 1.2
   glycemic:
     gi: 46
@@ -86,26 +86,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 30.5
-    lim: 8.2
+    nrf: 20.6
+    nr: 29.4
+    lim: 8.7
     penalties:
-      satFat: 7.4
+      satFat: 8
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "skin-on salmon fillets"
-        pct: 57
+        pct: 54
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -114,7 +114,7 @@ nutrition:
     vitD: 66
     selenium: 66
     vitB6: 54
-    vitE: 53
+    vitE: 51
     pantothenicAcid: 38
     phosphorus: 30
     thiamin: 23
@@ -122,7 +122,7 @@ nutrition:
     riboflavin: 20
     vitK: 13
     potassium: 12
-    copper: 11
+    copper: 12
     vitC: 10
     magnesium: 10
   processing:

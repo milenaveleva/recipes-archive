@@ -118,16 +118,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 908
+    energyKcal: 214
+    energyKj: 896
     protein_g: 4
     fat_g: 3.4
     satFat_g: 0.4
-    carbs_g: 45.3
-    fiber_g: 3.1
-    sugar_g: 25.4
+    carbs_g: 43.2
+    fiber_g: 2.9
+    sugar_g: 24
     sodium_mg: 101
-    availableCarb_g: 41.8
+    availableCarb_g: 40.1
   glycemic:
     gi: 56
     gl: 23
@@ -135,13 +135,13 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 53
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 0.97
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory
@@ -149,25 +149,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.6
-    nr: 22
-    lim: 19.4
+    nrf: 2.2
+    nr: 21.9
+    lim: 19.7
     penalties:
       satFat: 0.9
-      freeSugar: 16.5
+      freeSugar: 16.7
       sodium: 2
-    coverage: 0.85
+    coverage: 0.86
     energySources:
       - name: "whole-wheat sponge base"
         pct: 30
       - name: "honey"
-        pct: 26
+        pct: 28
       - name: "flaked almonds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 94.4
+    minimallyProcessedPct: 93.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -175,18 +175,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.803
+    load: 19.085
     ratios:
       oligos: 0.916
       fructose: 17.717
-      polyols: 0.625
+      polyols: 0.908
       lactose: 0.006
     perServing:
       fructan_g: 0.17
       gos_g: 0.07
       excessFructose_g: 2.658
       lactose_g: 0.006
-      sorbitol_g: 0.125
+      sorbitol_g: 0.182
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

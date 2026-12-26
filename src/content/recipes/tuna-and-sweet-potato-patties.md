@@ -108,24 +108,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1930
-    protein_g: 35
+    energyKcal: 455
+    energyKj: 1902
+    protein_g: 34.7
     fat_g: 13.5
     satFat_g: 3.6
-    carbs_g: 53.5
-    fiber_g: 7.5
-    sugar_g: 10.3
+    carbs_g: 52.1
+    fiber_g: 7.3
+    sugar_g: 10
     sodium_mg: 595
-    availableCarb_g: 46
+    availableCarb_g: 44.8
   glycemic:
     gi: 52
-    gl: 24
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.6
-    nr: 67.8
-    lim: 10.2
+    nrf: 58
+    nr: 68.4
+    lim: 10.4
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 0.7
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
-        pct: 24
+        pct: 23
       - name: "canned tuna in water"
         pct: 20
       - name: "sweet potato"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,8 +170,8 @@ nutrition:
     vitB6: 40
     copper: 40
     vitC: 36
-    vitE: 34
     phosphorus: 34
+    vitE: 33
     magnesium: 28
     zinc: 27
     thiamin: 26
@@ -183,33 +183,34 @@ nutrition:
     choline: 15
     folate: 11
   processing:
-    minimallyProcessedPct: 47.8
-    ultraProcessedPct: 23.9
+    minimallyProcessedPct: 48.6
+    ultraProcessedPct: 23
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.655
+    load: 5.483
     ratios:
-      oligos: 2.758
+      oligos: 2.76
       fructose: 0.032
-      polyols: 7.233
+      polyols: 4.059
       lactose: 0.023
     perServing:
       fructan_g: 0.481
       gos_g: 0.169
       excessFructose_g: 0.005
       lactose_g: 0.023
-      sorbitol_g: 0
-      mannitol_g: 1.447
+      sorbitol_g: 0.02
+      mannitol_g: 1.604
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

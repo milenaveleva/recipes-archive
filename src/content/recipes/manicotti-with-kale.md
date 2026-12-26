@@ -33,7 +33,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 16 g spring onion greens, chopped
@@ -143,27 +143,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2255
-    protein_g: 28.7
+    energyKcal: 528
+    energyKj: 2208
+    protein_g: 27.7
     fat_g: 29.8
-    satFat_g: 15.1
-    carbs_g: 41.3
+    satFat_g: 15.2
+    carbs_g: 40.2
     fiber_g: 6.1
     sugar_g: 8.5
     sodium_mg: 586
-    availableCarb_g: 35.2
+    availableCarb_g: 34.1
   glycemic:
-    gi: 41
-    gl: 14
+    gi: 43
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 59
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -175,13 +175,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 48.3
-    lim: 20.5
+    nrf: 27.8
+    nr: 48.8
+    lim: 21
     penalties:
-      satFat: 14
+      satFat: 14.4
       freeSugar: 1.8
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat manicotti shells"
@@ -215,7 +215,7 @@ nutrition:
     thiamin: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 34.5
+    minimallyProcessedPct: 34.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -223,17 +223,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.534
+    load: 2.59
     ratios:
       oligos: 2.289
       fructose: 0.217
       polyols: 0.058
-      lactose: 0.214
+      lactose: 0.326
     perServing:
       fructan_g: 0.608
       gos_g: 0.046
       excessFructose_g: 0.033
-      lactose_g: 0.214
+      lactose_g: 0.326
       sorbitol_g: 0.012
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -245,7 +245,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

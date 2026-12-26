@@ -194,24 +194,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1217
-    protein_g: 16.2
+    energyKcal: 275
+    energyKj: 1152
+    protein_g: 15.9
     fat_g: 1.6
     satFat_g: 0.3
-    carbs_g: 56
+    carbs_g: 54.2
     fiber_g: 9.1
-    sugar_g: 11.3
+    sugar_g: 11.8
     sodium_mg: 32
-    availableCarb_g: 46.9
+    availableCarb_g: 44.6
   glycemic:
-    gi: 41
+    gi: 42
     gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -6
@@ -226,21 +226,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.9
-    nr: 57.3
-    lim: 5.4
+    nrf: 54.6
+    nr: 60.2
+    lim: 5.7
     penalties:
       satFat: 0.5
-      freeSugar: 4.4
+      freeSugar: 4.6
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "brown lentils"
         pct: 58
       - name: "gluten-free rolled oats"
-        pct: 17
+        pct: 16
       - name: "raw honey"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -257,13 +257,13 @@ nutrition:
     zinc: 20
     niacin: 19
     phosphorus: 19
-    potassium: 16
+    potassium: 15
     selenium: 15
     vitC: 14
     magnesium: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 95.5
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -271,19 +271,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.811
+    load: 12.801
     ratios:
-      oligos: 10.032
-      fructose: 3.903
-      polyols: 1.656
+      oligos: 10.034
+      fructose: 3.593
+      polyols: 1.939
       lactose: 0
     perServing:
-      fructan_g: 1.726
+      fructan_g: 1.727
       gos_g: 0.528
-      excessFructose_g: 0.585
+      excessFructose_g: 0.539
       lactose_g: 0
-      sorbitol_g: 0.034
-      mannitol_g: 0.629
+      sorbitol_g: 0.056
+      mannitol_g: 0.719
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -291,7 +291,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -134,16 +134,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1272
-    protein_g: 20.7
-    fat_g: 6.8
+    energyKcal: 297
+    energyKj: 1243
+    protein_g: 19.8
+    fat_g: 6.7
     satFat_g: 0.9
-    carbs_g: 49
-    fiber_g: 14.6
-    sugar_g: 10.8
+    carbs_g: 46.7
+    fiber_g: 14.1
+    sugar_g: 9.9
     sodium_mg: 958
-    availableCarb_g: 33.6
+    availableCarb_g: 31.9
   glycemic:
     gi: 31
     gl: 10
@@ -166,21 +166,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 120.6
-    nr: 136.5
-    lim: 15.8
+    nrf: 122.3
+    nr: 138.5
+    lim: 16.2
     penalties:
       satFat: 1.5
       freeSugar: 0.6
-      sodium: 13.7
+      sodium: 14
     coverage: 1
     energySources:
       - name: "white beans"
         pct: 30
       - name: "heads broccoli"
-        pct: 22
+        pct: 21
       - name: "hemp seeds"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -205,7 +205,7 @@ nutrition:
     vitE: 13
     choline: 13
   processing:
-    minimallyProcessedPct: 95.1
+    minimallyProcessedPct: 94.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,18 +213,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.394
+    load: 26.262
     ratios:
-      oligos: 22.295
-      fructose: 3.759
-      polyols: 4.012
+      oligos: 22.313
+      fructose: 3.769
+      polyols: 3.702
       lactose: 0.427
     perServing:
       fructan_g: 3.871
-      gos_g: 0.875
-      excessFructose_g: 0.564
+      gos_g: 0.879
+      excessFructose_g: 0.565
       lactose_g: 0.427
-      sorbitol_g: 0.802
+      sorbitol_g: 0.74
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

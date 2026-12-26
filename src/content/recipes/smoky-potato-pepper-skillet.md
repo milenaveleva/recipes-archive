@@ -109,19 +109,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 941
-    protein_g: 6.4
-    fat_g: 1
+    energyKcal: 202
+    energyKj: 844
+    protein_g: 6.1
+    fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 50.8
-    fiber_g: 7.4
-    sugar_g: 7.1
+    carbs_g: 46.1
+    fiber_g: 7
+    sugar_g: 6.4
     sodium_mg: 19
-    availableCarb_g: 42.6
+    availableCarb_g: 38.4
   glycemic:
     gi: 68
-    gl: 29
+    gl: 26
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -141,17 +141,17 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 120.7
-    nr: 121.5
+    nrf: 133.4
+    nr: 134.4
     lim: 0.9
     penalties:
-      satFat: 0.4
-      freeSugar: 0.1
+      satFat: 0.5
+      freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 77
+        pct: 76
       - name: "red bell pepper"
         pct: 9
       - name: "onion"
@@ -188,7 +188,7 @@ nutrition:
     ratios:
       oligos: 8.225
       fructose: 0.866
-      polyols: 0.186
+      polyols: 0.187
       lactose: 0
     perServing:
       fructan_g: 1.556

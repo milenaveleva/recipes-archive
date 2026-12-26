@@ -103,24 +103,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1105
-    protein_g: 3.9
+    energyKcal: 257
+    energyKj: 1075
+    protein_g: 3.7
     fat_g: 12.4
     satFat_g: 8.2
-    carbs_g: 38
-    fiber_g: 4.5
-    sugar_g: 9.7
+    carbs_g: 34.7
+    fiber_g: 4.3
+    sugar_g: 8.9
     sodium_mg: 402
-    availableCarb_g: 33.4
+    availableCarb_g: 30.4
   glycemic:
     gi: 42
-    gl: 14
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 2
@@ -135,21 +135,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37
-    nr: 59.3
-    lim: 22.3
+    nrf: 37.6
+    nr: 60.5
+    lim: 22.9
     penalties:
-      satFat: 15.5
+      satFat: 15.9
       freeSugar: 0.2
-      sodium: 6.6
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 49
+        pct: 45
       - name: "reduced-fat coconut milk"
-        pct: 30
+        pct: 33
       - name: "vegetable oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,7 +166,7 @@ nutrition:
     riboflavin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 68
+    minimallyProcessedPct: 64.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -174,15 +174,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.221
+    load: 8.226
     ratios:
-      oligos: 8.125
+      oligos: 8.13
       fructose: 0.182
-      polyols: 0.01
+      polyols: 0.011
       lactose: 0
     perServing:
       fructan_g: 1.566
-      gos_g: 0.087
+      gos_g: 0.088
       excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0.002

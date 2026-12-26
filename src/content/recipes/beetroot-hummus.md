@@ -50,7 +50,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1-2 cloves garlic
@@ -85,11 +85,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 396
-    energyKj: 1657
+    energyKcal: 392
+    energyKj: 1639
     protein_g: 12.6
-    fat_g: 21.1
-    satFat_g: 2.8
+    fat_g: 21
+    satFat_g: 3.1
     carbs_g: 43
     fiber_g: 9.9
     sugar_g: 13.9
@@ -110,27 +110,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 5
     band: moderate
-    nrf: 33
-    nr: 38
-    lim: 5.1
+    nrf: 33.4
+    nr: 38.8
+    lim: 5.4
     penalties:
-      satFat: 3.6
+      satFat: 3.9
       freeSugar: 0.1
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 39
+        pct: 38
       - name: "olive oil"
-        pct: 30
-      - name: "beetroot"
+        pct: 31
+      - name: "tahini"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -143,10 +143,10 @@ nutrition:
     pantothenicAcid: 19
     phosphorus: 19
     zinc: 19
+    vitE: 18
     iron: 18
     magnesium: 18
     potassium: 17
-    vitE: 16
     riboflavin: 15
     vitC: 14
     niacin: 11
@@ -160,16 +160,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.533
+    load: 12.535
     ratios:
       oligos: 11.56
-      fructose: 1.946
+      fructose: 1.95
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.991
       gos_g: 0.815
-      excessFructose_g: 0.292
+      excessFructose_g: 0.293
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -183,6 +183,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

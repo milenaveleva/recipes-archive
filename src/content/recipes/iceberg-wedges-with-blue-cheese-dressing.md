@@ -30,7 +30,7 @@ ingredients:
     quantity: 2
     item: slices whole-wheat sandwich bread
     grams: 56
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: baked
   - raw: 200 g gorgonzola
@@ -94,7 +94,7 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp mint, fresh, finely chopped
@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp chives, finely chopped
@@ -141,24 +141,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1288
-    protein_g: 14.9
-    fat_g: 21.4
-    satFat_g: 9.5
-    carbs_g: 16.3
+    energyKcal: 307
+    energyKj: 1284
+    protein_g: 15.1
+    fat_g: 21.7
+    satFat_g: 9.6
+    carbs_g: 14.6
     fiber_g: 3.3
-    sugar_g: 5.7
-    sodium_mg: 467
-    availableCarb_g: 13
+    sugar_g: 5.8
+    sodium_mg: 482
+    availableCarb_g: 11.3
   glycemic:
-    gi: 40
+    gi: 43
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 46
   nutriScore:
     grade: C
     points: 3
@@ -173,59 +173,60 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20
-    nr: 42.2
-    lim: 22.2
+    nrf: 20.3
+    nr: 43.1
+    lim: 22.8
     penalties:
-      satFat: 15.3
-      freeSugar: 0.3
-      sodium: 6.6
+      satFat: 15.7
+      freeSugar: 0.4
+      sodium: 6.8
     coverage: 0.82
     energySources:
       - name: "gorgonzola"
         pct: 52
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "slices whole-wheat sandwich bread"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 37
-    manganese: 25
+    manganese: 28
     vitA: 22
-    calcium: 21
-    riboflavin: 20
+    calcium: 22
+    riboflavin: 21
+    phosphorus: 21
     folate: 20
-    phosphorus: 20
     vitB12: 18
-    pantothenicAcid: 16
     zinc: 16
-    copper: 16
+    niacin: 15
+    pantothenicAcid: 15
+    copper: 15
     thiamin: 14
-    vitB6: 14
-    selenium: 14
-    niacin: 13
-    vitE: 10
+    vitB6: 13
+    vitE: 11
+    vitC: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 32.7
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 33.5
+    ultraProcessedPct: 14.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.329
+    load: 8.63
     ratios:
-      oligos: 6.854
-      fructose: 1.524
+      oligos: 6.823
+      fructose: 2.186
       polyols: 0
       lactose: 1.427
     perServing:
-      fructan_g: 1.225
-      gos_g: 0.193
-      excessFructose_g: 0.229
+      fructan_g: 1.219
+      gos_g: 0.189
+      excessFructose_g: 0.328
       lactose_g: 1.427
       sorbitol_g: 0
       mannitol_g: 0
@@ -236,7 +237,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -248,6 +248,7 @@ nutrition:
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

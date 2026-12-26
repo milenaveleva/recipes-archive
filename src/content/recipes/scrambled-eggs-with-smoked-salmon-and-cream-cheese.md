@@ -37,7 +37,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 225 g cold-smoked salmon, torn into bite-sized pieces, divided
@@ -78,11 +78,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1235
+    energyKcal: 292
+    energyKj: 1220
     protein_g: 23.7
-    fat_g: 20.9
-    satFat_g: 7.7
+    fat_g: 20.8
+    satFat_g: 7.8
     carbs_g: 2.3
     fiber_g: 0.1
     sugar_g: 1.5
@@ -110,14 +110,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.4
-    nr: 38.1
-    lim: 26.7
+    nrf: 11.2
+    nr: 38.4
+    lim: 27.2
     penalties:
-      satFat: 13.1
+      satFat: 13.3
       freeSugar: 0.3
-      sodium: 13.3
-    coverage: 0.75
+      sodium: 13.5
+    coverage: 0.74
     energySources:
       - name: "eggs"
         pct: 48
@@ -141,7 +141,7 @@ nutrition:
     vitB6: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 58.8
+    minimallyProcessedPct: 58.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -167,7 +167,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

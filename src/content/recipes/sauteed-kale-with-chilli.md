@@ -29,7 +29,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: ¼ tsp chilli flakes
@@ -53,16 +53,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 352
+    energyKcal: 83
+    energyKj: 349
     protein_g: 2.4
     fat_g: 7.3
-    satFat_g: 1
-    carbs_g: 4.3
+    satFat_g: 1.1
+    carbs_g: 3.8
     fiber_g: 3.5
     sugar_g: 0.9
     sodium_mg: 31
-    availableCarb_g: 0.8
+    availableCarb_g: 0.3
   glycemic:
     gi: 10
     gl: 0
@@ -78,25 +78,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 138.6
-    nr: 146.3
-    lim: 7.7
+    nrf: 138.3
+    nr: 146.7
+    lim: 8.5
     penalties:
-      satFat: 6.1
+      satFat: 6.8
       freeSugar: 0
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 71
+        pct: 73
       - name: "kale"
-        pct: 29
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -105,8 +105,8 @@ nutrition:
     manganese: 30
     vitA: 19
     riboflavin: 19
-    vitE: 11
     calcium: 11
+    vitE: 10
     folate: 10
   processing:
     minimallyProcessedPct: 100
@@ -136,7 +136,7 @@ nutrition:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Swiss Food Composition Database (FSVO)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

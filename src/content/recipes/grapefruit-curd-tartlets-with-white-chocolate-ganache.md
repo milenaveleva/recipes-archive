@@ -60,7 +60,7 @@ ingredients:
     note: chilled
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 65 g honey
@@ -80,7 +80,7 @@ ingredients:
     note: for greasing the moulds
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -139,7 +139,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 90 ml grapefruit juice
@@ -189,21 +189,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2515
+    energyKcal: 603
+    energyKj: 2522
     protein_g: 12.5
     fat_g: 37.6
-    satFat_g: 10.2
-    carbs_g: 56.1
-    fiber_g: 4.2
-    sugar_g: 34.3
+    satFat_g: 10.6
+    carbs_g: 55.7
+    fiber_g: 4.1
+    sugar_g: 33.8
     sodium_mg: 75
-    availableCarb_g: 52
+    availableCarb_g: 51.5
   glycemic:
     gi: 64
     gl: 33
@@ -219,34 +219,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 3
-    nr: 23.3
-    lim: 20.3
+    nrf: 3.2
+    nr: 23.6
+    lim: 20.4
     penalties:
-      satFat: 8.5
-      freeSugar: 11.2
+      satFat: 8.8
+      freeSugar: 11.1
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "white chocolate"
-        pct: 22
+        pct: 23
       - name: "whole-wheat flour"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
     selenium: 41
     copper: 37
-    vitE: 32
+    vitE: 35
     choline: 27
     riboflavin: 23
     phosphorus: 22
@@ -254,16 +254,16 @@ nutrition:
     pantothenicAcid: 19
     zinc: 18
     magnesium: 17
-    iron: 15
-    vitK: 13
+    iron: 14
     thiamin: 13
+    vitK: 12
     niacin: 11
     vitB6: 11
     vitA: 10
     vitC: 10
   processing:
-    minimallyProcessedPct: 76.6
-    ultraProcessedPct: 23.4
+    minimallyProcessedPct: 76.3
+    ultraProcessedPct: 23.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -289,6 +289,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

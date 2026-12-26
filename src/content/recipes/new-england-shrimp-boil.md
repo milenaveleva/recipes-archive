@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp fennel seeds
@@ -88,7 +88,7 @@ ingredients:
     note: for dipping
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp hot sauce, plus extra to serve
@@ -103,11 +103,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 647
-    protein_g: 13.7
+    energyKcal: 143
+    energyKj: 598
+    protein_g: 10.3
     fat_g: 9.9
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 3.3
     fiber_g: 0.3
     sugar_g: 3
@@ -123,36 +123,36 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 53
-    lim: 13.2
+    nrf: 40.7
+    nr: 55.5
+    lim: 14.8
     penalties:
-      satFat: 5.1
-      freeSugar: 3.7
-      sodium: 4.4
+      satFat: 6
+      freeSugar: 4
+      sodium: 4.7
     coverage: 1
     energySources:
-      - name: "shell-on prawns"
-        pct: 46
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 42
+      - name: "shell-on prawns"
+        pct: 40
       - name: "garlic-infused olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 19
+    vitE: 23
     iron: 10
   processing:
     minimallyProcessedPct: 99.9
@@ -163,7 +163,7 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.025
+    load: 0.026
     ratios:
       oligos: 0.024
       fructose: 0.001
@@ -181,9 +181,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

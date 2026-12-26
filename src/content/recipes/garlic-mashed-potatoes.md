@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
   - raw: black pepper, to taste
@@ -43,19 +43,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 501
-    protein_g: 2.4
+    energyKcal: 112
+    energyKj: 468
+    protein_g: 2.3
     fat_g: 3.5
-    satFat_g: 0.5
-    carbs_g: 20.6
-    fiber_g: 1.5
-    sugar_g: 0.7
+    satFat_g: 0.6
+    carbs_g: 18.6
+    fiber_g: 1.4
+    sugar_g: 0.6
     sodium_mg: 5
-    availableCarb_g: 19.1
+    availableCarb_g: 17.2
   glycemic:
     gi: 73
-    gl: 14
+    gl: 13
     giBand: high
     glBand: medium
     glBasis: portion
@@ -73,21 +73,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
-    nr: 33.7
-    lim: 2.3
+    score: 5
+    band: moderate
+    nrf: 33.2
+    nr: 35.9
+    lim: 2.7
     penalties:
-      satFat: 2.1
+      satFat: 2.5
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 75
+        pct: 73
       - name: "garlic-infused olive oil"
-        pct: 25
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -119,6 +119,7 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

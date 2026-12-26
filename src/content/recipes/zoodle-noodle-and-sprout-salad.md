@@ -78,7 +78,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 60 ml low-sodium soy sauce
@@ -162,16 +162,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1458
+    energyKcal: 350
+    energyKj: 1466
     protein_g: 18.2
     fat_g: 20.8
-    satFat_g: 3.2
-    carbs_g: 26.5
+    satFat_g: 3.3
+    carbs_g: 25.8
     fiber_g: 6.4
-    sugar_g: 6.1
+    sugar_g: 6
     sodium_mg: 272
-    availableCarb_g: 20.2
+    availableCarb_g: 19.5
   glycemic:
     gi: 39
     gl: 8
@@ -179,7 +179,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -194,19 +194,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 50.9
-    lim: 8.6
+    nrf: 42.1
+    nr: 50.8
+    lim: 8.7
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0.6
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "chickpea spaghetti"
-        pct: 30
+        pct: 28
       - name: "extra-firm tofu"
-        pct: 21
+        pct: 22
       - name: "garlic-infused olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -219,8 +219,8 @@ nutrition:
     magnesium: 19
     iron: 17
     selenium: 17
+    vitE: 16
     vitA: 15
-    vitE: 15
     vitC: 13
     folate: 13
     phosphorus: 13
@@ -231,7 +231,7 @@ nutrition:
     vitB6: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 76.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,26 +239,27 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.152
+    load: 3.401
     ratios:
-      oligos: 2.244
-      fructose: 1.666
-      polyols: 0.15
+      oligos: 2.245
+      fructose: 1.42
+      polyols: 0.858
       lactose: 0
     perServing:
       fructan_g: 0.214
       gos_g: 0.411
-      excessFructose_g: 0.25
+      excessFructose_g: 0.213
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.03
+      sorbitol_g: 0.016
+      mannitol_g: 0.156
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

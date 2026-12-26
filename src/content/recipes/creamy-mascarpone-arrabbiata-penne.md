@@ -48,7 +48,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -102,24 +102,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 628
-    energyKj: 2627
-    protein_g: 19.7
-    fat_g: 33.5
-    satFat_g: 14
-    carbs_g: 68.3
-    fiber_g: 9.4
-    sugar_g: 7.8
+    energyKcal: 592
+    energyKj: 2478
+    protein_g: 19.8
+    fat_g: 29.8
+    satFat_g: 13.5
+    carbs_g: 66
+    fiber_g: 9.5
+    sugar_g: 7.9
     sodium_mg: 348
-    availableCarb_g: 58.8
+    availableCarb_g: 56.5
   glycemic:
     gi: 46
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 4
@@ -127,53 +127,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 2
-    band: poor
-    nrf: 20
-    nr: 33.5
-    lim: 13.5
+    score: 3
+    band: low
+    nrf: 22
+    nr: 35.9
+    lim: 14
     penalties:
-      satFat: 11.1
+      satFat: 11.4
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 45
+        pct: 46
       - name: "mascarpone"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 120
-    manganese: 115
+    manganese: 116
     copper: 63
     niacin: 37
     phosphorus: 32
     zinc: 30
     magnesium: 29
-    vitE: 26
     thiamin: 26
     vitK: 24
+    vitB6: 23
+    vitE: 22
     riboflavin: 22
     pantothenicAcid: 22
-    vitB6: 22
     vitA: 21
     iron: 21
     calcium: 20
+    vitC: 16
     folate: 14
-    vitC: 11
     vitB12: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 65.1
+    minimallyProcessedPct: 62.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -181,18 +181,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.446
+    load: 4.417
     ratios:
       oligos: 2.625
-      fructose: 2.423
-      polyols: 0.083
+      fructose: 2.439
+      polyols: 0.01
       lactose: 1.135
     perServing:
       fructan_g: 0.546
       gos_g: 0.035
-      excessFructose_g: 0.363
+      excessFructose_g: 0.366
       lactose_g: 1.135
-      sorbitol_g: 0.017
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -204,6 +204,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

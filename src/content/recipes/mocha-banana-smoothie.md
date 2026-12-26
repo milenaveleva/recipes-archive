@@ -74,8 +74,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 468
+    energyKcal: 115
+    energyKj: 482
     protein_g: 3.9
     fat_g: 7.3
     satFat_g: 1.4
@@ -99,25 +99,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 51.7
-    lim: 9.5
+    nrf: 41
+    nr: 50.2
+    lim: 9.2
     penalties:
-      satFat: 6.4
+      satFat: 6.2
       freeSugar: 1.1
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 43
+        pct: 44
       - name: "chia seeds"
-        pct: 22
+        pct: 21
       - name: "frozen ripe banana"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -128,26 +128,26 @@ nutrition:
     magnesium: 13
     niacin: 11
   processing:
-    minimallyProcessedPct: 91.1
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 91.3
+    ultraProcessedPct: 8.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.915
+    load: 0.922
     ratios:
       oligos: 0.915
       fructose: 0
-      polyols: 0
+      polyols: 0.014
       lactose: 0
     perServing:
       fructan_g: 0.174
       gos_g: 0.066
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"

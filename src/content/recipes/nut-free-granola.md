@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 198
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 35 g sunflower seeds
@@ -115,15 +115,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 220
-    energyKj: 919
-    protein_g: 6.8
-    fat_g: 10.4
+    energyKj: 921
+    protein_g: 6.6
+    fat_g: 10.2
     satFat_g: 1.2
-    carbs_g: 28.1
-    fiber_g: 4
+    carbs_g: 27.2
+    fiber_g: 3.8
     sugar_g: 11.7
     sodium_mg: 2
-    availableCarb_g: 24.2
+    availableCarb_g: 23.3
   glycemic:
     gi: 58
     gl: 14
@@ -145,8 +145,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.6
-    nr: 42
+    nrf: 28.3
+    nr: 40.7
     lim: 12.4
     penalties:
       satFat: 2.7
@@ -155,22 +155,23 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 34
+        pct: 31
       - name: "honey"
-        pct: 18
+        pct: 19
       - name: "sunflower seed butter"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 32
-    manganese: 28
-    magnesium: 25
+    manganese: 51
+    copper: 39
+    magnesium: 24
     vitE: 21
-    selenium: 17
-    iron: 11
-    phosphorus: 10
-    zinc: 10
+    selenium: 19
+    phosphorus: 15
+    zinc: 14
+    thiamin: 12
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -180,15 +181,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.059
+    load: 5.076
     ratios:
-      oligos: 1.151
+      oligos: 1.183
       fructose: 4.483
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.206
-      gos_g: 0.14
+      fructan_g: 0.216
+      gos_g: 0.139
       excessFructose_g: 0.672
       lactose_g: 0.001
       sorbitol_g: 0
@@ -208,8 +209,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

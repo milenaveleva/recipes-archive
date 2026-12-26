@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g gluten-free oat flour
@@ -150,7 +150,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
@@ -175,11 +175,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2049
-    protein_g: 5.8
+    energyKcal: 500
+    energyKj: 2091
+    protein_g: 5.7
     fat_g: 14.5
-    satFat_g: 2.1
+    satFat_g: 2.3
     carbs_g: 88.2
     fiber_g: 4.2
     sugar_g: 42.7
@@ -206,19 +206,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.4
+    nrf: -2.3
     nr: 17.8
-    lim: 20.2
+    lim: 20
     penalties:
-      satFat: 2.2
-      freeSugar: 15.8
+      satFat: 2.3
+      freeSugar: 15.5
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 29
+        pct: 31
       - name: "brown rice flour"
-        pct: 25
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -228,13 +228,13 @@ nutrition:
     phosphorus: 28
     copper: 23
     thiamin: 20
+    vitE: 18
     magnesium: 17
-    vitE: 16
     vitB6: 16
     zinc: 16
     niacin: 15
     selenium: 14
-    iron: 12
+    iron: 11
     calcium: 10
   processing:
     minimallyProcessedPct: 97
@@ -268,6 +268,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -107,7 +107,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice, plus wedges (from 1 lime)
@@ -133,24 +133,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 864
-    energyKj: 3616
-    protein_g: 44.6
-    fat_g: 42.8
-    satFat_g: 18.6
-    carbs_g: 79.3
-    fiber_g: 3.8
-    sugar_g: 12.3
-    sodium_mg: 1368
-    availableCarb_g: 75.6
+    energyKcal: 757
+    energyKj: 3168
+    protein_g: 35.6
+    fat_g: 35
+    satFat_g: 17.3
+    carbs_g: 76.9
+    fiber_g: 3.7
+    sugar_g: 12.7
+    sodium_mg: 1369
+    availableCarb_g: 73.2
   glycemic:
-    gi: 61
+    gi: 63
     gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 3
@@ -158,66 +158,67 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 2
     band: poor
-    nrf: 12.5
-    nr: 32.2
-    lim: 19.8
+    nrf: 12.6
+    nr: 34.4
+    lim: 21.7
     penalties:
-      satFat: 10.8
-      freeSugar: 2.1
-      sodium: 6.9
+      satFat: 11.5
+      freeSugar: 2.4
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 34
-      - name: "cod fillet"
-        pct: 18
+        pct: 36
       - name: "reduced-fat coconut milk"
-        pct: 18
+        pct: 23
+      - name: "sunflower oil"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 132
-    vitE: 56
-    copper: 51
-    magnesium: 48
-    niacin: 38
-    thiamin: 31
-    vitB6: 29
-    iron: 28
-    selenium: 27
+    copper: 52
+    magnesium: 49
+    vitE: 43
+    niacin: 39
+    thiamin: 32
+    vitB6: 31
+    iron: 29
+    selenium: 28
     phosphorus: 26
-    potassium: 23
+    potassium: 24
+    vitC: 21
     zinc: 21
     pantothenicAcid: 17
-    vitK: 14
+    vitK: 15
   processing:
-    minimallyProcessedPct: 78.7
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 74.2
+    ultraProcessedPct: 2.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.593
+    load: 7.531
     ratios:
-      oligos: 5.623
-      fructose: 3.776
-      polyols: 0.165
+      oligos: 5.642
+      fructose: 3.758
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 1.094
-      gos_g: 0.103
-      excessFructose_g: 0.566
+      gos_g: 0.107
+      excessFructose_g: 0.564
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

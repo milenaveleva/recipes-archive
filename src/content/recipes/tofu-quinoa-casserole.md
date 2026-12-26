@@ -67,7 +67,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 170 g quinoa, dry
@@ -117,24 +117,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1725
-    protein_g: 27.4
-    fat_g: 18
+    energyKcal: 415
+    energyKj: 1736
+    protein_g: 27.1
+    fat_g: 17.7
     satFat_g: 2.5
-    carbs_g: 42.2
-    fiber_g: 7.5
-    sugar_g: 8.7
+    carbs_g: 40.4
+    fiber_g: 7.4
+    sugar_g: 8.6
     sodium_mg: 532
-    availableCarb_g: 34.7
+    availableCarb_g: 33
   glycemic:
-    gi: 48
-    gl: 17
+    gi: 47
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: 0
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.3
-    nr: 67.4
+    nrf: 57.5
+    nr: 66.6
     lim: 9.1
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0.5
       sodium: 5.6
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 40
+        pct: 42
       - name: "quinoa"
-        pct: 37
-      - name: "olive oil"
-        pct: 7
+        pct: 34
+      - name: "sun-dried tomatoes"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -186,7 +186,7 @@ nutrition:
     niacin: 12
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 56.9
+    minimallyProcessedPct: 54.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -194,16 +194,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.235
+    load: 11.496
     ratios:
-      oligos: 10.287
-      fructose: 1.733
+      oligos: 10.291
+      fructose: 2.247
       polyols: 0.164
       lactose: 0
     perServing:
       fructan_g: 1.808
       gos_g: 0.396
-      excessFructose_g: 0.26
+      excessFructose_g: 0.337
       lactose_g: 0
       sorbitol_g: 0.026
       mannitol_g: 0.04
@@ -216,7 +216,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

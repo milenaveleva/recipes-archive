@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking powder
@@ -94,11 +94,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1611
+    energyKcal: 386
+    energyKj: 1616
     protein_g: 12.6
     fat_g: 25.6
-    satFat_g: 6.5
+    satFat_g: 6.6
     carbs_g: 30.6
     fiber_g: 8.6
     sugar_g: 14.2
@@ -126,7 +126,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 35
-    nr: 48.1
+    nr: 48
     lim: 13.1
     penalties:
       satFat: 8.5
@@ -135,11 +135,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "hazelnut butter"
-        pct: 24
+        pct: 25
       - name: "dark chocolate"
-        pct: 23
+        pct: 22
       - name: "eggs"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,26 +162,26 @@ nutrition:
     potassium: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 75
-    ultraProcessedPct: 25
+    minimallyProcessedPct: 76
+    ultraProcessedPct: 24
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.367
+    load: 2.388
     ratios:
       oligos: 2.053
       fructose: 0.6
-      polyols: 0
+      polyols: 0.042
       lactose: 0.027
     perServing:
       fructan_g: 0.382
       gos_g: 0.131
       excessFructose_g: 0.09
       lactose_g: 0.027
-      sorbitol_g: 0
+      sorbitol_g: 0.008
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

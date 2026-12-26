@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 eggs
@@ -135,11 +135,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1863
+    energyKcal: 452
+    energyKj: 1892
     protein_g: 11.3
     fat_g: 19.6
-    satFat_g: 3.5
+    satFat_g: 3.7
     carbs_g: 59
     fiber_g: 5.1
     sugar_g: 35.6
@@ -166,28 +166,28 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 34
-    lim: 18.2
+    nrf: 15.1
+    nr: 33.2
+    lim: 18.1
     penalties:
-      satFat: 3.9
-      freeSugar: 11.2
+      satFat: 4.1
+      freeSugar: 11
       sodium: 3.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 20
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 48
     phosphorus: 40
     selenium: 39
-    vitE: 27
+    vitE: 26
     choline: 23
     riboflavin: 21
     calcium: 21
@@ -202,15 +202,15 @@ nutrition:
     vitK: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.902
+    load: 11.903
     ratios:
       oligos: 1.343
       fructose: 11.143

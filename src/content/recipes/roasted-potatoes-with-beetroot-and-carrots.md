@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 sprigs rosemary, fresh
@@ -100,11 +100,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1444
+    energyKcal: 337
+    energyKj: 1410
     protein_g: 8.7
     fat_g: 11.6
-    satFat_g: 1.6
+    satFat_g: 1.8
     carbs_g: 54.2
     fiber_g: 9.7
     sugar_g: 11.9
@@ -130,21 +130,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.6
-    nr: 70.6
-    lim: 4
+    nrf: 68.3
+    nr: 72.7
+    lim: 4.4
     penalties:
-      satFat: 2.4
+      satFat: 2.7
       freeSugar: 0
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "beetroot"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,37 +158,37 @@ nutrition:
     potassium: 31
     folate: 29
     magnesium: 20
-    vitK: 18
     thiamin: 18
     niacin: 18
     pantothenicAcid: 18
-    iron: 17
+    vitK: 17
     phosphorus: 17
-    vitE: 14
+    iron: 16
+    vitE: 15
     zinc: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.247
+    load: 17.836
     ratios:
-      oligos: 16.36
+      oligos: 16.367
       fructose: 1.059
-      polyols: 0.625
+      polyols: 1.788
       lactose: 0.09
     perServing:
-      fructan_g: 2.999
+      fructan_g: 3
       gos_g: 0.319
       excessFructose_g: 0.159
       lactose_g: 0.09
-      sorbitol_g: 0
-      mannitol_g: 0.125
+      sorbitol_g: 0.067
+      mannitol_g: 0.648
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

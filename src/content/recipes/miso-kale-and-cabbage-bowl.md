@@ -49,7 +49,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp onion powder
@@ -185,19 +185,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 602
-    energyKj: 2518
+    energyKcal: 617
+    energyKj: 2582
     protein_g: 30.5
     fat_g: 19
     satFat_g: 2.6
-    carbs_g: 90
-    fiber_g: 11.1
+    carbs_g: 86.7
+    fiber_g: 11.2
     sugar_g: 12.3
     sodium_mg: 655
-    availableCarb_g: 78.8
+    availableCarb_g: 75.5
   glycemic:
     gi: 47
-    gl: 37
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -208,34 +208,34 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.63
+    coverage: 0.51
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 53.4
-    nr: 62.6
-    lim: 9.2
+    nrf: 51.6
+    nr: 61.1
+    lim: 9.6
     penalties:
-      satFat: 2.2
-      freeSugar: 2.3
-      sodium: 4.7
-    coverage: 0.63
+      satFat: 2.1
+      freeSugar: 2.8
+      sodium: 4.6
+    coverage: 0.51
     energySources:
       - name: "soba noodles"
         pct: 45
       - name: "unsalted peanuts"
-        pct: 17
+        pct: 18
       - name: "frozen shelled edamame"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 249
+    vitK: 248
     manganese: 127
     vitC: 107
     folate: 82
@@ -263,16 +263,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.95
+    load: 12.938
     ratios:
       oligos: 11.07
-      fructose: 3.231
+      fructose: 3.206
       polyols: 0.529
       lactose: 0
     perServing:
       fructan_g: 2.007
       gos_g: 0.433
-      excessFructose_g: 0.485
+      excessFructose_g: 0.481
       lactose_g: 0
       sorbitol_g: 0.131
       mannitol_g: 0.081
@@ -284,7 +284,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 rice paper sheet
@@ -96,7 +96,7 @@ ingredients:
     quantity: 1
     item: red chili
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: boiled
   - raw: 500 ml vegetable broth
@@ -150,16 +150,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 605
-    energyKj: 2529
-    protein_g: 35
-    fat_g: 46.6
-    satFat_g: 15.7
-    carbs_g: 16
-    fiber_g: 1.8
-    sugar_g: 6.7
-    sodium_mg: 2260
-    availableCarb_g: 14.3
+    energyKcal: 548
+    energyKj: 2294
+    protein_g: 33.5
+    fat_g: 39.1
+    satFat_g: 14.6
+    carbs_g: 16.4
+    fiber_g: 1.9
+    sugar_g: 7
+    sodium_mg: 2261
+    availableCarb_g: 14.6
   glycemic:
     gi: 29
     gl: 4
@@ -175,41 +175,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: 0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 2
     band: poor
-    nrf: 10.6
-    nr: 40.1
-    lim: 29.4
+    nrf: 10.8
+    nr: 42.3
+    lim: 31.4
     penalties:
-      satFat: 13
+      satFat: 13.3
       freeSugar: 0.2
-      sodium: 16.3
+      sodium: 17.9
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 29
+        pct: 33
       - name: "skin-on cod fillet"
-        pct: 22
+        pct: 23
       - name: "reduced-fat coconut milk"
-        pct: 20
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 74
+    vitE: 56
+    manganese: 29
     magnesium: 28
-    manganese: 28
-    copper: 25
+    copper: 26
     potassium: 22
+    vitC: 21
     iron: 20
-    vitB6: 14
-    vitC: 11
+    vitB6: 16
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 72.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,29 +217,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.983
+    load: 16.944
     ratios:
-      oligos: 16.584
-      fructose: 0.633
-      polyols: 0.165
+      oligos: 16.602
+      fructose: 0.665
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 3.257
-      gos_g: 0.102
-      excessFructose_g: 0.095
+      gos_g: 0.105
+      excessFructose_g: 0.1
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

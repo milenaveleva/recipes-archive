@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, finely chopped
@@ -109,7 +109,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 8 g flat-leaf parsley, finely chopped
@@ -133,19 +133,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2111
-    protein_g: 28.7
+    energyKcal: 500
+    energyKj: 2093
+    protein_g: 27.9
     fat_g: 14.8
-    satFat_g: 2.3
-    carbs_g: 71.5
-    fiber_g: 9.9
-    sugar_g: 10.8
+    satFat_g: 2.5
+    carbs_g: 68.9
+    fiber_g: 9.8
+    sugar_g: 10.7
     sodium_mg: 512
-    availableCarb_g: 61.7
+    availableCarb_g: 59
   glycemic:
     gi: 44
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -158,24 +158,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 50.7
-    lim: 8.2
+    nrf: 43
+    nr: 51.4
+    lim: 8.4
     penalties:
-      satFat: 2.3
+      satFat: 2.5
       freeSugar: 1.4
-      sodium: 4.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "whole-wheat capellini"
-        pct: 56
+        pct: 55
       - name: "garlic-infused olive oil"
         pct: 18
       - name: "large shrimp"
@@ -186,10 +186,10 @@ nutrition:
     manganese: 115
     selenium: 114
     copper: 63
-    vitK: 55
+    vitK: 54
+    vitE: 38
     niacin: 37
     magnesium: 37
-    vitE: 35
     iron: 33
     thiamin: 26
     zinc: 25
@@ -202,7 +202,7 @@ nutrition:
     folate: 15
     calcium: 15
   processing:
-    minimallyProcessedPct: 93
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,9 +210,9 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.878
+    load: 3.879
     ratios:
-      oligos: 2.025
+      oligos: 2.027
       fructose: 2.852
       polyols: 0.013
       lactose: 0
@@ -227,12 +227,12 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

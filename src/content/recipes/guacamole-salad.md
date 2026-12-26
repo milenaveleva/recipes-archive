@@ -48,7 +48,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 225
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 150 g red bell pepper, diced
@@ -114,24 +114,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 270
-    energyKj: 1131
-    protein_g: 5.7
-    fat_g: 17.7
+    energyKcal: 287
+    energyKj: 1199
+    protein_g: 6
+    fat_g: 17.8
     satFat_g: 3.3
-    carbs_g: 27.9
-    fiber_g: 11
-    sugar_g: 13.2
-    sodium_mg: 26
-    availableCarb_g: 16.1
+    carbs_g: 32.2
+    fiber_g: 12.7
+    sugar_g: 14.4
+    sodium_mg: 24
+    availableCarb_g: 18.7
   glycemic:
-    gi: 26
+    gi: 25
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 16
   nutriScore:
     grade: A
     points: -5
@@ -146,39 +146,39 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 141.5
-    nr: 150.5
-    lim: 8.9
+    nrf: 142.4
+    nr: 150.8
+    lim: 8.4
     penalties:
-      satFat: 6.1
-      freeSugar: 2.3
+      satFat: 5.8
+      freeSugar: 2.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 67
+        pct: 64
       - name: "cherry tomatoes"
-        pct: 9
+        pct: 12
       - name: "red bell pepper"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 183
+    vitC: 191
     vitK: 148
+    vitA: 78
     folate: 76
-    vitA: 71
     pantothenicAcid: 46
     copper: 46
     vitB6: 42
-    potassium: 30
+    vitE: 34
+    potassium: 31
     manganese: 30
-    vitE: 29
     riboflavin: 29
     niacin: 24
     thiamin: 23
-    magnesium: 19
-    iron: 17
+    magnesium: 18
+    iron: 16
     phosphorus: 13
     zinc: 13
   processing:
@@ -190,14 +190,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.171
+    load: 9.174
     ratios:
-      oligos: 4.499
+      oligos: 4.506
       fructose: 6.78
       polyols: 0.141
       lactose: 0
     perServing:
-      fructan_g: 0.79
+      fructan_g: 0.792
       gos_g: 0.109
       excessFructose_g: 1.017
       lactose_g: 0
@@ -209,7 +209,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

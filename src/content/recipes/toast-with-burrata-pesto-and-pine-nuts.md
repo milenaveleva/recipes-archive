@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 30
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 20 g basil, fresh
@@ -127,7 +127,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -141,24 +141,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 991
-    energyKj: 4146
+    energyKcal: 993
+    energyKj: 4153
     protein_g: 46.1
     fat_g: 74.7
-    satFat_g: 35.1
-    carbs_g: 36.5
-    fiber_g: 6.4
-    sugar_g: 6.5
-    sodium_mg: 1367
-    availableCarb_g: 30.2
+    satFat_g: 35.4
+    carbs_g: 37.1
+    fiber_g: 6.3
+    sugar_g: 6.8
+    sodium_mg: 1366
+    availableCarb_g: 30.8
   glycemic:
-    gi: 36
-    gl: 10
+    gi: 35
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 61
   nutriScore:
     grade: D
     points: 14
@@ -173,11 +173,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.7
-    nr: 45.8
-    lim: 24.1
+    nrf: 22.4
+    nr: 46.6
+    lim: 24.2
     penalties:
-      satFat: 17.7
+      satFat: 17.8
       freeSugar: 0.4
       sodium: 6
     coverage: 1
@@ -185,7 +185,7 @@ nutrition:
       - name: "burrata"
         pct: 37
       - name: "slice whole-grain sourdough bread"
-        pct: 13
+        pct: 12
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -193,17 +193,17 @@ nutrition:
   micronutrients:
     vitK: 335
     manganese: 128
-    vitA: 86
+    vitA: 88
     calcium: 77
     copper: 53
     folate: 49
-    vitE: 42
-    magnesium: 42
-    vitC: 40
+    vitE: 46
+    magnesium: 44
+    vitC: 42
     selenium: 40
     riboflavin: 34
     phosphorus: 33
-    iron: 32
+    iron: 31
     thiamin: 28
     zinc: 28
     vitB6: 23
@@ -213,25 +213,25 @@ nutrition:
     vitB12: 16
     choline: 10
   processing:
-    minimallyProcessedPct: 24
-    ultraProcessedPct: 12.7
+    minimallyProcessedPct: 25.1
+    ultraProcessedPct: 12.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.59
+    load: 8.661
     ratios:
-      oligos: 5.588
+      oligos: 5.59
       fructose: 4.646
-      polyols: 0
-      lactose: 1.357
+      polyols: 0.001
+      lactose: 1.496
     perServing:
       fructan_g: 1.05
       gos_g: 0.167
       excessFructose_g: 0.697
-      lactose_g: 1.357
+      lactose_g: 1.496
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

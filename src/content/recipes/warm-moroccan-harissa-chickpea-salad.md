@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -154,24 +154,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 835
-    energyKj: 3494
-    protein_g: 32.4
+    energyKcal: 834
+    energyKj: 3491
+    protein_g: 32.1
     fat_g: 45.2
-    satFat_g: 11.4
-    carbs_g: 85.1
+    satFat_g: 11.6
+    carbs_g: 83.3
     fiber_g: 16.8
-    sugar_g: 32.5
-    sodium_mg: 1112
-    availableCarb_g: 68.3
+    sugar_g: 32.1
+    sodium_mg: 1111
+    availableCarb_g: 66.4
   glycemic:
     gi: 42
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -179,52 +179,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 51
-    lim: 14.3
+    nrf: 36.3
+    nr: 50.7
+    lim: 14.4
     penalties:
-      satFat: 6.8
+      satFat: 6.9
       freeSugar: 1.7
       sodium: 5.8
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 33
+        pct: 30
       - name: "feta cheese"
         pct: 16
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 353
+    vitK: 352
     manganese: 185
-    copper: 104
+    copper: 105
     folate: 85
     riboflavin: 73
-    vitE: 59
+    vitE: 58
     thiamin: 49
     vitB6: 47
     vitC: 46
-    iron: 46
     phosphorus: 46
     zinc: 46
     vitA: 45
+    iron: 45
     magnesium: 43
     vitB12: 35
     calcium: 35
     pantothenicAcid: 34
     potassium: 27
     niacin: 24
+    selenium: 23
     choline: 19
-    selenium: 17
   processing:
     minimallyProcessedPct: 82.9
     ultraProcessedPct: 0
@@ -234,16 +234,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.672
+    load: 12.679
     ratios:
-      oligos: 10.632
-      fructose: 3.569
-      polyols: 0.495
+      oligos: 10.636
+      fructose: 3.574
+      polyols: 0.496
       lactose: 0.015
     perServing:
       fructan_g: 1.82
-      gos_g: 1.004
-      excessFructose_g: 0.535
+      gos_g: 1.005
+      excessFructose_g: 0.536
       lactose_g: 0.015
       sorbitol_g: 0.099
       mannitol_g: 0

@@ -118,24 +118,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1819
+    energyKcal: 427
+    energyKj: 1786
     protein_g: 13.5
     fat_g: 4.1
     satFat_g: 0.2
-    carbs_g: 92.3
+    carbs_g: 89.2
     fiber_g: 10.5
     sugar_g: 14.9
     sodium_mg: 79
-    availableCarb_g: 81.7
+    availableCarb_g: 78.6
   glycemic:
     gi: 47
-    gl: 38
+    gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 5
+    measuredGiPct: 6
   nutriScore:
     grade: A
     points: -2
@@ -150,8 +150,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.4
-    nr: 70.5
+    nrf: 70.7
+    nr: 71.8
     lim: 1.1
     penalties:
       satFat: 0.3
@@ -160,9 +160,9 @@ nutrition:
     coverage: 0.74
     energySources:
       - name: "brown rice pasta"
-        pct: 68
+        pct: 67
       - name: "cherry tomatoes"
-        pct: 9
+        pct: 10
       - name: "carrot"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -195,19 +195,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.121
+    load: 36.603
     ratios:
-      oligos: 33.184
+      oligos: 33.146
       fructose: 4.925
-      polyols: 0.948
+      polyols: 1.99
       lactose: 0
     perServing:
-      fructan_g: 6.373
+      fructan_g: 6.365
       gos_g: 0.281
       excessFructose_g: 0.739
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.189
+      sorbitol_g: 0.07
+      mannitol_g: 0.726
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -63,9 +63,9 @@ ingredients:
     quantity: 1.25
     unit: tbsp
     item: extra virgin olive oil
-    grams: 16
+    grams: 16.9
     milliliters: 18.4835
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic (7 g)
@@ -97,16 +97,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 490
+    energyKcal: 120
+    energyKj: 502
     protein_g: 8.2
-    fat_g: 7
-    satFat_g: 2.4
+    fat_g: 7.1
+    satFat_g: 2.5
     carbs_g: 6.2
     fiber_g: 0.7
     sugar_g: 4.3
     sodium_mg: 57
-    availableCarb_g: 5.4
+    availableCarb_g: 5.5
   glycemic:
     gi: 12
     gl: 1
@@ -117,7 +117,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.6
-    nr: 44.1
+    nrf: 30.7
+    nr: 43.2
     lim: 12.5
     penalties:
-      satFat: 10.2
+      satFat: 10.3
       freeSugar: 0.1
       sodium: 2.1
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "Greek yogurt"
-        pct: 69
+        pct: 67
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "cucumber"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,19 +161,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.544
+    load: 4.588
     ratios:
       oligos: 2.007
       fructose: 0.484
-      polyols: 0.25
-      lactose: 2.173
+      polyols: 0.018
+      lactose: 3.333
     perServing:
       fructan_g: 0.397
       gos_g: 0.004
       excessFructose_g: 0.073
-      lactose_g: 2.173
+      lactose_g: 3.333
       sorbitol_g: 0
-      mannitol_g: 0.05
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -181,7 +181,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

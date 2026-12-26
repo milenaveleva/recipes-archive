@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -114,11 +114,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1121
+    energyKcal: 272
+    energyKj: 1139
     protein_g: 6.7
     fat_g: 14.1
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 30.8
     fiber_g: 2.3
     sugar_g: 16.3
@@ -145,25 +145,25 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 32.5
-    lim: 16.4
+    nrf: 15.9
+    nr: 32.2
+    lim: 16.3
     penalties:
-      satFat: 3.8
-      freeSugar: 11.1
+      satFat: 4
+      freeSugar: 10.9
       sodium: 1.5
     coverage: 0.89
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 24
+        pct: 23
       - name: "honey"
-        pct: 20
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 24
+    vitE: 25
     copper: 14
     riboflavin: 13
     magnesium: 13
@@ -196,7 +196,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

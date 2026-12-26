@@ -151,16 +151,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1145
-    protein_g: 19.3
+    energyKcal: 253
+    energyKj: 1058
+    protein_g: 18.8
     fat_g: 2.7
     satFat_g: 0.5
-    carbs_g: 45.6
+    carbs_g: 44.2
     fiber_g: 11.5
-    sugar_g: 6.6
+    sugar_g: 6.4
     sodium_mg: 454
-    availableCarb_g: 34
+    availableCarb_g: 32.5
   glycemic:
     gi: 39
     gl: 13
@@ -176,26 +176,26 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -1.3
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 8
     band: high
-    nrf: 73.8
-    nr: 81.9
-    lim: 8.2
+    nrf: 79.5
+    nr: 88.3
+    lim: 8.9
     penalties:
       satFat: 1
       freeSugar: 0
-      sodium: 7.2
+      sodium: 7.8
     coverage: 0.96
     energySources:
       - name: "split yellow mung beans"
-        pct: 79
+        pct: 77
       - name: "soy milk"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -204,7 +204,7 @@ nutrition:
     manganese: 45
     vitK: 42
     vitC: 40
-    thiamin: 36
+    thiamin: 35
     phosphorus: 33
     magnesium: 31
     iron: 27
@@ -218,24 +218,24 @@ nutrition:
     choline: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 87.6
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 86.8
+    ultraProcessedPct: 11.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.341
+    load: 16.136
     ratios:
-      oligos: 15.026
-      fructose: 2.584
+      oligos: 15.028
+      fructose: 2.169
       polyols: 0.046
       lactose: 0
     perServing:
       fructan_g: 2.678
       gos_g: 1.633
-      excessFructose_g: 0.388
+      excessFructose_g: 0.325
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0

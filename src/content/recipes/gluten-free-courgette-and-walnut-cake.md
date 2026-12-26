@@ -50,7 +50,7 @@ ingredients:
     note: for the cake
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 74 g almond flour
@@ -140,7 +140,7 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -152,7 +152,7 @@ ingredients:
     note: for the frosting
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 225 g cream cheese
@@ -185,11 +185,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1902
+    energyKcal: 465
+    energyKj: 1945
     protein_g: 8.3
     fat_g: 34.1
-    satFat_g: 8.8
+    satFat_g: 9
     carbs_g: 31.3
     fiber_g: 1.9
     sugar_g: 27.8
@@ -216,25 +216,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.5
-    nr: 22.3
-    lim: 22.8
+    nrf: -0.4
+    nr: 22.2
+    lim: 22.5
     penalties:
       satFat: 9.7
-      freeSugar: 11.3
+      freeSugar: 11
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "honey"
-        pct: 21
+        pct: 22
       - name: "cream cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 31
+    vitE: 33
     copper: 30
     manganese: 27
     riboflavin: 19
@@ -244,7 +244,7 @@ nutrition:
     magnesium: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 78.5
+    minimallyProcessedPct: 79
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -254,9 +254,9 @@ nutrition:
     lowFodmap: false
     load: 11.807
     ratios:
-      oligos: 0.467
+      oligos: 0.466
       fructose: 11.072
-      polyols: 0
+      polyols: 0.001
       lactose: 1.002
     perServing:
       fructan_g: 0.107

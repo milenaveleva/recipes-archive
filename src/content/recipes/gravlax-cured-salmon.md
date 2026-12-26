@@ -73,14 +73,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1221
+    energyKcal: 286
+    energyKj: 1198
     protein_g: 27.5
     fat_g: 18
     satFat_g: 4.1
     carbs_g: 3.7
     fiber_g: 0.2
-    sugar_g: 3
+    sugar_g: 2.9
     sodium_mg: 1608
     availableCarb_g: 3.5
   glycemic:
@@ -105,17 +105,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 48.1
-    lim: 32.9
+    nrf: 15.5
+    nr: 49
+    lim: 33.5
     penalties:
-      satFat: 7
-      freeSugar: 1.9
-      sodium: 24
+      satFat: 7.1
+      freeSugar: 2
+      sodium: 24.4
     coverage: 1
     energySources:
       - name: "skin-on salmon fillet"
-        pct: 95
+        pct: 94
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

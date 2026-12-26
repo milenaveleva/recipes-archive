@@ -86,12 +86,12 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 763
+    energyKcal: 187
+    energyKj: 783
     protein_g: 3.4
     fat_g: 8.9
     satFat_g: 1.7
-    carbs_g: 23.4
+    carbs_g: 23.3
     fiber_g: 0.1
     sugar_g: 19.4
     sodium_mg: 35
@@ -118,20 +118,20 @@ nutrition:
     score: 1
     band: poor
     nrf: -2
-    nr: 21.9
-    lim: 23.9
+    nr: 21.3
+    lim: 23.3
     penalties:
-      satFat: 4.7
-      freeSugar: 18.4
+      satFat: 4.6
+      freeSugar: 17.9
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 34
+        pct: 36
       - name: "plant-based cream"
         pct: 31
       - name: "egg yolks"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -139,8 +139,8 @@ nutrition:
     choline: 13
     selenium: 11
   processing:
-    minimallyProcessedPct: 55.4
-    ultraProcessedPct: 44.6
+    minimallyProcessedPct: 56.2
+    ultraProcessedPct: 43.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

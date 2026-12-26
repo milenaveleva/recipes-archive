@@ -108,7 +108,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -129,49 +129,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1448
-    protein_g: 13.5
-    fat_g: 5.4
-    satFat_g: 0.7
-    carbs_g: 66.2
-    fiber_g: 8.3
-    sugar_g: 10.5
+    energyKcal: 331
+    energyKj: 1387
+    protein_g: 12.9
+    fat_g: 4.9
+    satFat_g: 0.6
+    carbs_g: 63
+    fiber_g: 8.1
+    sugar_g: 10.3
     sodium_mg: 8
-    availableCarb_g: 57.6
+    availableCarb_g: 54.6
   glycemic:
     gi: 46
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 9
     band: excellent
-    nrf: 103.8
-    nr: 105.1
+    nrf: 107.9
+    nr: 109.2
     lim: 1.2
     penalties:
-      satFat: 1
+      satFat: 0.9
       freeSugar: 0.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 82
+        pct: 80
       - name: "tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -205,11 +205,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.328
+    load: 4.239
     ratios:
-      oligos: 3.189
-      fructose: 1.75
-      polyols: 0.527
+      oligos: 3.188
+      fructose: 1.747
+      polyols: 0.353
       lactose: 0
     perServing:
       fructan_g: 0.515
@@ -217,7 +217,7 @@ nutrition:
       excessFructose_g: 0.262
       lactose_g: 0
       sorbitol_g: 0.061
-      mannitol_g: 0.15
+      mannitol_g: 0.08
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

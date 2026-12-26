@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¾ cup raw honey
@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp alcohol-free vanilla extract
@@ -169,15 +169,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1198
+    energyKcal: 293
+    energyKj: 1225
     protein_g: 4.1
     fat_g: 7.7
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 52.6
     fiber_g: 2.6
     sugar_g: 22.7
-    sodium_mg: 71
+    sodium_mg: 70
     availableCarb_g: 50
   glycemic:
     gi: 62
@@ -200,21 +200,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.5
-    nr: 26.9
-    lim: 18.4
+    nrf: 8.4
+    nr: 26.6
+    lim: 18.1
     penalties:
-      satFat: 2.1
-      freeSugar: 15.2
-      sodium: 1.1
+      satFat: 2.2
+      freeSugar: 14.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 31
+        pct: 30
       - name: "raw honey"
-        pct: 28
+        pct: 30
       - name: "gluten-free oat flour"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -229,7 +229,7 @@ nutrition:
     vitE: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -255,7 +255,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -63,8 +63,8 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
-    fdcId: 171413
+    grams: 27
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 600 ml vegetable broth
@@ -104,45 +104,45 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2631
-    protein_g: 34.9
-    fat_g: 24.1
+    energyKcal: 617
+    energyKj: 2582
+    protein_g: 34.7
+    fat_g: 23.4
     satFat_g: 10.2
-    carbs_g: 75.7
+    carbs_g: 73.1
     fiber_g: 12
-    sugar_g: 8.3
+    sugar_g: 8.2
     sodium_mg: 1284
-    availableCarb_g: 63.4
+    availableCarb_g: 61
   glycemic:
-    gi: 48
-    gl: 30
+    gi: 47
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26
-    nr: 43.1
-    lim: 17.1
+    nrf: 26.2
+    nr: 43.6
+    lim: 17.4
     penalties:
-      satFat: 8.1
+      satFat: 8.2
       freeSugar: 0.1
-      sodium: 8.9
+      sodium: 9
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -150,7 +150,7 @@ nutrition:
       - name: "Parmesan cheese"
         pct: 33
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,9 +171,8 @@ nutrition:
     vitB12: 16
     potassium: 16
     vitA: 15
-    vitE: 11
   processing:
-    minimallyProcessedPct: 65.9
+    minimallyProcessedPct: 65.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -181,19 +180,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.823
+    load: 25.035
     ratios:
-      oligos: 23.929
+      oligos: 23.934
       fructose: 1.151
-      polyols: 0.562
-      lactose: 0.075
+      polyols: 0.602
+      lactose: 0.45
     perServing:
       fructan_g: 4.711
-      gos_g: 0.13
+      gos_g: 0.131
       excessFructose_g: 0.173
-      lactose_g: 0.075
+      lactose_g: 0.45
       sorbitol_g: 0.041
-      mannitol_g: 0.184
+      mannitol_g: 0.2
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -206,6 +205,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

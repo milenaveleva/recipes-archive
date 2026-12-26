@@ -39,6 +39,50 @@ describe('usda-foods.json nutrient data', () => {
     expect(bad).toEqual([]);
   });
 
+  it('keeps fibre inside total carbohydrate and plausible against it', () => {
+    // carbs_g is total carbohydrate including fibre (EU 1169/2011 basis), so fibre never exceeds it.
+    const over = FOODS.filter((f) => f.n.fiber_g != null && f.n.carbs_g != null && f.n.fiber_g > f.n.carbs_g + 0.01);
+    expect(over.map((f) => `${f.fdcId} ${f.description}: fibre ${f.n.fiber_g} > carbs ${f.n.carbs_g}`)).toEqual([]);
+    // A raw starchy tuber's carbohydrate is mostly starch: classic (AOAC 985.29/991.43) fibre is
+    // under a third of it; a higher share is the AOAC 2011.25 value, which counts the raw
+    // tuber's resistant starch (scripts/lib/fdc.mjs skips it for raw tubers).
+    const tuber = /^(potato(e?s)?|sweet potato(es)?|cassava|yams?|taro)\b(?!.*\b(flour|starch|dried|leaves|shoots|stems?|vine|chips|flakes?|powder|canned)\b)/i;
+    const raw = FOODS.filter((f) => tuber.test(f.description) && /\braw\b/i.test(f.description) && (f.n.carbs_g ?? 0) > 5);
+    expect(raw.length).toBeGreaterThan(10);
+    expect(raw.filter((f) => (f.n.fiber_g ?? 0) > f.n.carbs_g / 3).map((f) => `${f.fdcId} ${f.description}: fibre ${f.n.fiber_g} of carbs ${f.n.carbs_g}`)).toEqual([]);
+  });
+
+  it('gives the gold potato a classic fibre value, not the AOAC 2011.25 one', () => {
+    const gold = FOODS.find((f) => f.fdcId === 2346403)!;
+    expect(gold.n.fiber_g).toBeGreaterThan(1);
+    expect(gold.n.fiber_g).toBeLessThan(3);
+  });
+
+  it('tags every AOAC 2011.25 fibre value with its method', () => {
+    const tagged = (FOODS as (Food & { fiberMethod?: string })[]).filter((f) => f.fiberMethod);
+    expect(tagged.every((f) => f.fiberMethod === 'AOAC 2011.25')).toBe(true);
+    expect(tagged.every((f) => !/\braw\b/i.test(f.description) || !/^(potato|sweet potato|cassava|yam|taro)/i.test(f.description))).toBe(true);
+  });
+
+  it('puts every food on the EU 1169/2011 energy factors', () => {
+    // protein 4, available carbohydrate 4, fat 9, fibre 2, polyols 2.4, alcohol 7 kcal/g; carbs_g holds the fibre and polyols.
+    const off = FOODS.filter((f) => f.n.protein_g != null && f.n.fat_g != null && f.n.carbs_g != null).filter((f) => {
+      const n = f.n;
+      const fibre = n.fiber_g ?? 0;
+      const polyol = n.polyol_g ?? 0;
+      const eu = 4 * n.protein_g + 4 * Math.max(0, n.carbs_g - fibre - polyol) + 9 * n.fat_g + 2 * fibre + 2.4 * polyol + 7 * (n.alcohol_g ?? 0);
+      return Math.abs(n.energyKcal - eu) > 0.5 + 0.002 * eu;
+    });
+    expect(off.map((f) => `${f.fdcId} ${f.description}: ${f.n.energyKcal} kcal`)).toEqual([]);
+  });
+
+  it('keeps one record for a food the tables publish under several names', () => {
+    // Folded twins (scripts/lib/tables/merge-overrides.json): rolled oats, tahini, button mushroom, olive oil.
+    const ids = new Set(FOODS.map((f) => f.fdcId));
+    for (const gone of [86000480, 81005042, 89011087, 84009076, 88107668, 171413]) expect(ids.has(gone), String(gone)).toBe(false);
+    for (const home of [84006143, 169410, 169251, 84006177]) expect(ids.has(home), String(home)).toBe(true);
+  });
+
   it('carries no salted food that is not desalted (the recipes use unsalted foods only)', () => {
     const salted = FOODS.filter((f) => /\bsalted\b/i.test(f.description) && !/\bdesalted\b/i.test(f.description)).map((f) => `${f.fdcId} ${f.description}`);
     expect(salted).toEqual([]);

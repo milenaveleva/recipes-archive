@@ -108,19 +108,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2654
-    protein_g: 33.6
-    fat_g: 25.6
-    satFat_g: 7.4
-    carbs_g: 66.5
-    fiber_g: 4.6
-    sugar_g: 2.5
+    energyKcal: 540
+    energyKj: 2259
+    protein_g: 27.4
+    fat_g: 20.8
+    satFat_g: 6.4
+    carbs_g: 62.9
+    fiber_g: 4.2
+    sugar_g: 2.2
     sodium_mg: 795
-    availableCarb_g: 61.5
+    availableCarb_g: 58.4
   glycemic:
-    gi: 64
-    gl: 39
+    gi: 65
+    gl: 38
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 44.6
-    lim: 11.3
+    nrf: 37.5
+    nr: 49.8
+    lim: 12.3
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 5.4
+      sodium: 6.4
     coverage: 0.95
     energySources:
       - name: "brown jasmine rice"
-        pct: 46
+        pct: 49
       - name: "skinless salmon fillet"
-        pct: 37
+        pct: 31
       - name: "feta"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,7 +180,7 @@ nutrition:
     iron: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 85.5
+    minimallyProcessedPct: 83
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

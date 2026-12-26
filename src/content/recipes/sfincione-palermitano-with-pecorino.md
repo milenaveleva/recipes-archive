@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp dried oregano
@@ -121,11 +121,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 847
-    energyKj: 3544
-    protein_g: 33
+    energyKcal: 817
+    energyKj: 3417
+    protein_g: 32.6
     fat_g: 30.1
-    satFat_g: 9.8
+    satFat_g: 10
     carbs_g: 113.1
     fiber_g: 18.5
     sugar_g: 9.6
@@ -146,28 +146,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 40.2
-    lim: 12
+    nrf: 29.2
+    nr: 41.8
+    lim: 12.5
     penalties:
-      satFat: 5.8
+      satFat: 6.1
       freeSugar: 0.5
-      sodium: 5.7
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 53
       - name: "aged pecorino"
         pct: 17
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,11 +179,11 @@ nutrition:
     magnesium: 55
     phosphorus: 44
     zinc: 44
-    iron: 42
+    iron: 41
     calcium: 39
+    vitE: 35
     vitB6: 35
     folate: 34
-    vitE: 33
     riboflavin: 24
     pantothenicAcid: 23
     vitK: 22
@@ -191,23 +191,23 @@ nutrition:
     vitC: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 73.1
-    ultraProcessedPct: 5.7
+    minimallyProcessedPct: 72.8
+    ultraProcessedPct: 5.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.028
+    load: 17.031
     ratios:
-      oligos: 15.687
+      oligos: 15.69
       fructose: 2.681
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 3.173
-      gos_g: 0.585
+      gos_g: 0.586
       excessFructose_g: 0.402
       lactose_g: 0
       sorbitol_g: 0
@@ -218,8 +218,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

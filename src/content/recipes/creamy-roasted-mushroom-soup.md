@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 720 ml vegetable broth, low-sodium
@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1864
-    protein_g: 17.1
+    energyKcal: 457
+    energyKj: 1912
+    protein_g: 17
     fat_g: 25.7
-    satFat_g: 4.1
-    carbs_g: 44
+    satFat_g: 4.3
+    carbs_g: 43.5
     fiber_g: 8.3
     sugar_g: 12.3
     sodium_mg: 285
-    availableCarb_g: 35.6
+    availableCarb_g: 35.2
   glycemic:
     gi: 37
     gl: 13
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.9
-    nr: 42.6
-    lim: 7.7
+    nrf: 34.1
+    nr: 41.8
+    lim: 7.8
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0.4
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "cashews"
         pct: 33
       - name: "extra virgin olive oil"
         pct: 27
-      - name: "butter beans"
-        pct: 15
+      - name: "cremini mushrooms"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -181,12 +181,12 @@ nutrition:
     potassium: 35
     iron: 27
     folate: 26
-    vitE: 16
+    vitE: 18
     vitK: 16
     choline: 14
     vitB12: 10
   processing:
-    minimallyProcessedPct: 95.3
+    minimallyProcessedPct: 95.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -194,19 +194,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.139
+    load: 41.622
     ratios:
-      oligos: 35.687
+      oligos: 35.85
       fructose: 0.94
-      polyols: 9.964
+      polyols: 10.603
       lactose: 0
     perServing:
       fructan_g: 5.964
-      gos_g: 1.865
+      gos_g: 1.898
       excessFructose_g: 0.141
       lactose_g: 0
       sorbitol_g: 0.207
-      mannitol_g: 3.778
+      mannitol_g: 4.035
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

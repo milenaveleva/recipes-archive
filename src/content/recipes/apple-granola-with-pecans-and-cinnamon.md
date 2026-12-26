@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 200
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 50 g pecans
@@ -73,19 +73,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1407
-    protein_g: 8.6
-    fat_g: 13.7
-    satFat_g: 1.5
-    carbs_g: 50.2
-    fiber_g: 9
-    sugar_g: 10.5
+    energyKcal: 324
+    energyKj: 1354
+    protein_g: 8.1
+    fat_g: 13.2
+    satFat_g: 1.4
+    carbs_g: 47.7
+    fiber_g: 8.7
+    sugar_g: 10.4
     sodium_mg: 3
-    availableCarb_g: 40.8
+    availableCarb_g: 38.6
   glycemic:
-    gi: 55
-    gl: 22
+    gi: 54
+    gl: 21
     giBand: low
     glBand: high
     glBasis: portion
@@ -93,39 +93,44 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 32.3
-    lim: 4.7
+    nrf: 26.6
+    nr: 31.4
+    lim: 4.8
     penalties:
       satFat: 2.2
-      freeSugar: 2.4
+      freeSugar: 2.5
       sodium: 0
     coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 57
+        pct: 54
       - name: "pecans"
-        pct: 26
+        pct: 28
       - name: "apples"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 43
-    magnesium: 24
-    copper: 23
-    iron: 16
+    manganese: 101
+    copper: 41
+    magnesium: 21
+    thiamin: 20
+    zinc: 18
+    phosphorus: 15
+    iron: 14
+    selenium: 13
+    pantothenicAcid: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -135,31 +140,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.808
+    load: 15.188
     ratios:
-      oligos: 1.504
+      oligos: 1.584
       fructose: 13.306
-      polyols: 0.75
+      polyols: 1.09
       lactose: 0
     perServing:
-      fructan_g: 0.268
-      gos_g: 0.183
+      fructan_g: 0.294
+      gos_g: 0.182
       excessFructose_g: 1.996
       lactose_g: 0
-      sorbitol_g: 0.15
+      sorbitol_g: 0.218
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

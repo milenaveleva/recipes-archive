@@ -39,7 +39,7 @@ ingredients:
     item: grated lemon zest
     grams: 8
     milliliters: 19.71568
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: 30 ml lemon juice
@@ -77,13 +77,13 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1822
+    energyKcal: 447
+    energyKj: 1871
     protein_g: 14.5
     fat_g: 37.8
     satFat_g: 3.2
     carbs_g: 16.6
-    fiber_g: 8.8
+    fiber_g: 8.9
     sugar_g: 3.4
     sodium_mg: 2
     availableCarb_g: 7.8
@@ -102,16 +102,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 7
     band: high
-    nrf: 58.7
-    nr: 62.5
-    lim: 3.7
+    nrf: 57.5
+    nr: 61.1
+    lim: 3.6
     penalties:
       satFat: 3.6
       freeSugar: 0.1
@@ -125,7 +125,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 116
+    vitE: 115
     copper: 79
     manganese: 67
     riboflavin: 57
@@ -135,7 +135,7 @@ nutrition:
     niacin: 15
     iron: 15
     calcium: 14
-    vitC: 11
+    vitC: 12
     thiamin: 11
     potassium: 11
     vitB6: 10
@@ -148,16 +148,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.262
+    load: 5.271
     ratios:
-      oligos: 5.194
-      fructose: 0.124
+      oligos: 5.196
+      fructose: 0.136
       polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 1.105
       gos_g: 0.094
-      excessFructose_g: 0.019
+      excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
@@ -168,7 +168,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

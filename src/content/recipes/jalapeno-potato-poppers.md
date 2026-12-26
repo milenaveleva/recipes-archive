@@ -61,27 +61,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1609
-    protein_g: 11
+    energyKcal: 361
+    energyKj: 1511
+    protein_g: 10.5
     fat_g: 1.8
     satFat_g: 0.3
-    carbs_g: 86.3
-    fiber_g: 13.5
-    sugar_g: 5.2
+    carbs_g: 82.3
+    fiber_g: 12.9
+    sugar_g: 5
     sodium_mg: 34
-    availableCarb_g: 72.8
+    availableCarb_g: 69.3
   glycemic:
     gi: 77
-    gl: 56
+    gl: 53
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -93,19 +93,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.9
-    nr: 81.8
-    lim: 0.8
+    nrf: 85.3
+    nr: 86.2
+    lim: 0.9
     penalties:
-      satFat: 0.4
+      satFat: 0.5
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 90
+        pct: 88
       - name: "paprika"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,7 +155,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

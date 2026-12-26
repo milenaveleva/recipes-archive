@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 600
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 1 yellow onion, cut into wedges
@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper to taste
@@ -131,24 +131,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1964
-    protein_g: 19.7
-    fat_g: 8.1
-    satFat_g: 1.2
-    carbs_g: 85.6
-    fiber_g: 12.8
-    sugar_g: 11.7
-    sodium_mg: 197
-    availableCarb_g: 72.8
+    energyKcal: 471
+    energyKj: 1969
+    protein_g: 19.9
+    fat_g: 8.3
+    satFat_g: 1.3
+    carbs_g: 85.4
+    fiber_g: 12.5
+    sugar_g: 12.9
+    sodium_mg: 199
+    availableCarb_g: 73
   glycemic:
-    gi: 47
+    gi: 46
     gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -1
@@ -163,20 +163,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.9
-    nr: 55
-    lim: 3.1
+    nrf: 55.7
+    nr: 58.9
+    lim: 3.2
     penalties:
-      satFat: 1.3
+      satFat: 1.4
       freeSugar: 0
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 60
-      - name: "silken tofu"
-        pct: 11
+        pct: 58
       - name: "sweet potato"
+        pct: 10
+      - name: "silken tofu"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -185,22 +185,22 @@ nutrition:
     selenium: 115
     copper: 81
     thiamin: 58
-    vitC: 45
-    magnesium: 44
+    vitC: 52
+    magnesium: 43
     niacin: 37
     phosphorus: 33
     zinc: 33
     pantothenicAcid: 32
+    vitA: 31
     vitB6: 28
     folate: 28
-    iron: 24
-    vitA: 23
-    potassium: 20
+    iron: 22
+    potassium: 21
     riboflavin: 18
+    vitE: 17
     vitK: 16
-    vitE: 11
   processing:
-    minimallyProcessedPct: 86.5
+    minimallyProcessedPct: 87
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,16 +208,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.491
+    load: 11.507
     ratios:
-      oligos: 10.006
-      fructose: 2.968
+      oligos: 10.018
+      fructose: 2.976
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 1.783
-      gos_g: 0.369
-      excessFructose_g: 0.445
+      fructan_g: 1.785
+      gos_g: 0.37
+      excessFructose_g: 0.446
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -234,6 +234,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

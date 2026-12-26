@@ -138,7 +138,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 160 g couscous, dry
@@ -179,7 +179,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 8 g parsley, fresh
@@ -215,16 +215,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 669
-    energyKj: 2800
-    protein_g: 42.2
+    energyKcal: 633
+    energyKj: 2649
+    protein_g: 34.7
     fat_g: 19
-    satFat_g: 3
-    carbs_g: 85.6
-    fiber_g: 8.7
-    sugar_g: 12.6
-    sodium_mg: 239
-    availableCarb_g: 76.4
+    satFat_g: 3.2
+    carbs_g: 85.4
+    fiber_g: 8.6
+    sugar_g: 13.4
+    sodium_mg: 237
+    availableCarb_g: 76.3
   glycemic:
     gi: 52
     gl: 40
@@ -232,10 +232,10 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 72
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -245,49 +245,49 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.9
-    nr: 70.8
-    lim: 3.9
+    nrf: 70.1
+    nr: 74.3
+    lim: 4.3
     penalties:
-      satFat: 2.2
+      satFat: 2.6
       freeSugar: 0.1
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "couscous"
-        pct: 42
+        pct: 43
       - name: "squid tentacles"
-        pct: 25
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 348
-    vitC: 187
+    vitC: 193
     selenium: 140
     vitK: 66
     riboflavin: 63
     vitB12: 59
     manganese: 52
+    vitE: 46
     niacin: 46
-    vitE: 44
     phosphorus: 41
     pantothenicAcid: 40
     zinc: 39
     vitB6: 36
     magnesium: 36
-    iron: 31
-    potassium: 28
+    iron: 30
+    potassium: 29
+    vitA: 25
     folate: 24
     thiamin: 23
     choline: 23
-    vitA: 19
     calcium: 13
   processing:
-    minimallyProcessedPct: 97.1
+    minimallyProcessedPct: 97
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -295,14 +295,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.157
+    load: 17.16
     ratios:
-      oligos: 15.514
+      oligos: 15.517
       fructose: 3.109
       polyols: 0.176
       lactose: 0
     perServing:
-      fructan_g: 3.069
+      fructan_g: 3.07
       gos_g: 0.412
       excessFructose_g: 0.466
       lactose_g: 0
@@ -319,6 +319,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

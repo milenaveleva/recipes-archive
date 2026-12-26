@@ -53,8 +53,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 701
+    energyKcal: 170
+    energyKj: 713
     protein_g: 1.2
     fat_g: 0.4
     satFat_g: 0.1
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28
-    nr: 39.4
-    lim: 11.4
+    nrf: 27.5
+    nr: 38.7
+    lim: 11.2
     penalties:
       satFat: 0.2
-      freeSugar: 10.3
+      freeSugar: 10.2
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "red apple"
-        pct: 56
+        pct: 55
       - name: "Medjool date, pitted"
-        pct: 40
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -114,18 +114,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 44.331
+    load: 44.942
     ratios:
       oligos: 0.225
       fructose: 41.643
-      polyols: 2.575
+      polyols: 3.186
       lactose: 0
     perServing:
       fructan_g: 0.03
       gos_g: 0.015
       excessFructose_g: 6.246
       lactose_g: 0
-      sorbitol_g: 0.63
+      sorbitol_g: 0.874
       mannitol_g: 0.4
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -135,6 +135,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

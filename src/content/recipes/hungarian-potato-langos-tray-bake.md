@@ -49,7 +49,7 @@ ingredients:
     note: for the tray and brushing
     grams: 50.6
     milliliters: 55.4505
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.9
     cooking: baked
@@ -92,27 +92,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 646
-    energyKj: 2702
-    protein_g: 24.9
+    energyKcal: 616
+    energyKj: 2579
+    protein_g: 24.7
     fat_g: 27.8
-    satFat_g: 10.5
-    carbs_g: 75.4
-    fiber_g: 10.7
-    sugar_g: 3.4
+    satFat_g: 10.7
+    carbs_g: 72
+    fiber_g: 10.4
+    sugar_g: 3.2
     sodium_mg: 343
-    availableCarb_g: 64.7
+    availableCarb_g: 61.6
   glycemic:
     gi: 72
-    gl: 47
+    gl: 44
     giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -124,21 +124,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 40.6
-    lim: 10.5
+    nrf: 31.4
+    nr: 42.5
+    lim: 11.1
     penalties:
-      satFat: 8.2
+      satFat: 8.7
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 29
-      - name: "floury potatoes"
-        pct: 24
+        pct: 28
       - name: "trappista cheese"
-        pct: 23
+        pct: 24
+      - name: "floury potatoes"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,13 +158,13 @@ nutrition:
     potassium: 24
     riboflavin: 23
     pantothenicAcid: 20
-    vitE: 16
+    vitE: 18
     folate: 16
     choline: 14
     vitK: 13
   processing:
-    minimallyProcessedPct: 72.9
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 71.8
+    ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

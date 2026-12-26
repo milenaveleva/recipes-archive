@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 tsp dried oregano
@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2470
-    protein_g: 47.4
+    energyKcal: 596
+    energyKj: 2493
+    protein_g: 46
     fat_g: 22.4
-    satFat_g: 5.8
+    satFat_g: 6.1
     carbs_g: 55.3
     fiber_g: 5.4
-    sugar_g: 16.8
+    sugar_g: 16.5
     sodium_mg: 568
-    availableCarb_g: 49.8
+    availableCarb_g: 49.9
   glycemic:
     gi: 36
     gl: 18
@@ -133,41 +133,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 54
-    lim: 12
+    nrf: 42.5
+    nr: 54.5
+    lim: 12.1
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 2.8
-      sodium: 4.2
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
         pct: 29
       - name: "shrimp"
-        pct: 24
-      - name: "Greek yogurt"
-        pct: 21
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 76
     manganese: 63
+    vitE: 46
     vitB12: 39
     iron: 38
     magnesium: 38
-    vitE: 37
     riboflavin: 37
     calcium: 35
     copper: 34
-    vitK: 31
+    vitK: 30
     pantothenicAcid: 28
     vitC: 27
     phosphorus: 27
@@ -178,7 +178,7 @@ nutrition:
     niacin: 15
     folate: 14
   processing:
-    minimallyProcessedPct: 71.3
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -186,19 +186,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.782
+    load: 9.304
     ratios:
       oligos: 5.17
       fructose: 3.205
-      polyols: 0.75
-      lactose: 3.268
+      polyols: 0.054
+      lactose: 5.008
     perServing:
       fructan_g: 0.99
       gos_g: 0.154
       excessFructose_g: 0.481
-      lactose_g: 3.268
+      lactose_g: 5.008
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -207,10 +207,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

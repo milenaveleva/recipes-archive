@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp grated lemon zest (from 3 lemons)
@@ -126,7 +126,7 @@ ingredients:
     note: from 3 lemons
     grams: 18
     milliliters: 44.3604
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
     prep: blended
@@ -185,22 +185,22 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2230
+    energyKcal: 540
+    energyKj: 2259
     protein_g: 12.1
     fat_g: 29.6
-    satFat_g: 8.8
-    carbs_g: 58.7
-    fiber_g: 5.2
+    satFat_g: 8.9
+    carbs_g: 58.8
+    fiber_g: 5.3
     sugar_g: 34.3
     sodium_mg: 183
-    availableCarb_g: 53.6
+    availableCarb_g: 53.5
   glycemic:
     gi: 62
     gl: 33
@@ -208,10 +208,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -222,19 +222,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 39.6
-    lim: 20.9
+    nrf: 18.7
+    nr: 39.5
+    lim: 20.8
     penalties:
       satFat: 8.2
-      freeSugar: 11.2
+      freeSugar: 11.1
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 21
+        pct: 22
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
       - name: "mascarpone"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -242,7 +242,7 @@ nutrition:
   micronutrients:
     vitK: 175
     manganese: 70
-    vitE: 47
+    vitE: 48
     vitA: 37
     selenium: 33
     copper: 31
@@ -250,9 +250,9 @@ nutrition:
     riboflavin: 24
     folate: 24
     magnesium: 21
+    vitC: 20
     choline: 19
     iron: 19
-    vitC: 18
     zinc: 18
     pantothenicAcid: 16
     thiamin: 15
@@ -262,7 +262,7 @@ nutrition:
     niacin: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 79.6
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -270,16 +270,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.135
+    load: 15.15
     ratios:
-      oligos: 2.068
-      fructose: 13.789
+      oligos: 2.07
+      fructose: 13.803
       polyols: 0
       lactose: 0.625
     perServing:
-      fructan_g: 0.377
+      fructan_g: 0.378
       gos_g: 0.177
-      excessFructose_g: 2.068
+      excessFructose_g: 2.07
       lactose_g: 0.625
       sorbitol_g: 0
       mannitol_g: 0
@@ -290,7 +290,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -115,24 +115,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1767
-    protein_g: 19.8
-    fat_g: 24.6
+    energyKcal: 417
+    energyKj: 1747
+    protein_g: 18.7
+    fat_g: 24
     satFat_g: 3.2
-    carbs_g: 38.5
-    fiber_g: 10.3
-    sugar_g: 13.2
+    carbs_g: 36.6
+    fiber_g: 10.1
+    sugar_g: 12.9
     sodium_mg: 408
-    availableCarb_g: 28.2
+    availableCarb_g: 26.6
   glycemic:
-    gi: 43
+    gi: 44
     gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -1
@@ -148,20 +148,20 @@ nutrition:
     score: 7
     band: high
     nrf: 62
-    nr: 74.3
-    lim: 12.3
+    nr: 74.4
+    lim: 12.4
     penalties:
       satFat: 3.8
-      freeSugar: 4.3
-      sodium: 4.2
+      freeSugar: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "toasted sesame oil"
-        pct: 28
+        pct: 29
       - name: "shelled edamame"
-        pct: 23
+        pct: 21
       - name: "quinoa"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,7 +185,7 @@ nutrition:
     vitE: 16
     choline: 12
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,16 +193,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.517
+    load: 6.484
     ratios:
       oligos: 2.031
-      fructose: 5.01
+      fructose: 4.976
       polyols: 0.488
       lactose: 0.007
     perServing:
       fructan_g: 0.167
       gos_g: 0.431
-      excessFructose_g: 0.751
+      excessFructose_g: 0.746
       lactose_g: 0.007
       sorbitol_g: 0.078
       mannitol_g: 0.02
@@ -213,9 +213,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

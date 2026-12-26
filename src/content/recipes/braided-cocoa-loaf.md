@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg yolk
@@ -101,14 +101,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 869
+    energyKcal: 205
+    energyKj: 859
     protein_g: 5.6
     fat_g: 7.1
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 31.7
     fiber_g: 4.3
-    sugar_g: 6
+    sugar_g: 5.9
     sodium_mg: 6
     availableCarb_g: 27.4
   glycemic:
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.8
-    nr: 30.5
-    lim: 8.7
+    nrf: 22.1
+    nr: 31.1
+    lim: 9
     penalties:
-      satFat: 3.3
+      satFat: 3.6
       freeSugar: 5.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "whole spelt flour"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -184,6 +184,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

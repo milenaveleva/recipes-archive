@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp ground cinnamon
@@ -122,24 +122,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1937
-    protein_g: 12.3
+    energyKcal: 446
+    energyKj: 1866
+    protein_g: 12.2
     fat_g: 16.8
-    satFat_g: 2.5
-    carbs_g: 68.6
-    fiber_g: 7.4
-    sugar_g: 27.2
-    sodium_mg: 65
-    availableCarb_g: 59.5
+    satFat_g: 2.6
+    carbs_g: 65.7
+    fiber_g: 7.1
+    sugar_g: 24.7
+    sodium_mg: 64
+    availableCarb_g: 57.3
   glycemic:
     gi: 67
-    gl: 40
+    gl: 38
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 1
@@ -153,28 +153,28 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.7
+    nrf: 23.3
     nr: 32.1
-    lim: 8.4
+    lim: 8.8
     penalties:
-      satFat: 2.7
-      freeSugar: 5.1
+      satFat: 2.9
+      freeSugar: 5.3
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 39
       - name: "sunflower oil"
-        pct: 13
-      - name: "plums"
-        pct: 12
+        pct: 14
+      - name: "honey"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 90
     copper: 38
     selenium: 36
-    vitE: 32
+    vitE: 28
     thiamin: 21
     phosphorus: 21
     magnesium: 20
@@ -188,8 +188,8 @@ nutrition:
     vitC: 11
     vitK: 11
   processing:
-    minimallyProcessedPct: 92.6
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 92.4
+    ultraProcessedPct: 7.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

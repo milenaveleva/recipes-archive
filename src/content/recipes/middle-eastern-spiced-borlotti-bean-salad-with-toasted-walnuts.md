@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 lemon
@@ -138,18 +138,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2157
-    protein_g: 19.6
-    fat_g: 33.1
-    satFat_g: 8.5
-    carbs_g: 38.3
-    fiber_g: 14
-    sugar_g: 8.2
-    sodium_mg: 705
-    availableCarb_g: 24.3
+    energyKcal: 504
+    energyKj: 2110
+    protein_g: 19.5
+    fat_g: 33.2
+    satFat_g: 8.7
+    carbs_g: 38.9
+    fiber_g: 13.9
+    sugar_g: 8.9
+    sodium_mg: 703
+    availableCarb_g: 25
   glycemic:
-    gi: 36
+    gi: 35
     gl: 9
     giBand: low
     glBand: low
@@ -168,23 +168,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 4
-    band: low
-    nrf: 30
-    nr: 44.3
-    lim: 14.2
+    score: 5
+    band: moderate
+    nrf: 32.7
+    nr: 47.5
+    lim: 14.8
     penalties:
-      satFat: 8.2
+      satFat: 8.6
       freeSugar: 0.1
-      sodium: 5.9
-    coverage: 1
+      sodium: 6.1
+    coverage: 0.99
     energySources:
-      - name: "borlotti beans"
-        pct: 26
       - name: "extra virgin olive oil"
+        pct: 24
+      - name: "borlotti beans"
         pct: 23
       - name: "walnuts"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -192,22 +192,23 @@ nutrition:
     manganese: 53
     folate: 43
     riboflavin: 35
-    vitC: 30
+    vitC: 34
     thiamin: 30
     zinc: 29
     phosphorus: 28
     vitB6: 26
     vitB12: 26
     vitK: 24
-    iron: 23
+    vitE: 23
     magnesium: 23
+    iron: 22
     selenium: 22
     calcium: 19
-    vitE: 18
     pantothenicAcid: 18
     potassium: 17
+    vitA: 14
   processing:
-    minimallyProcessedPct: 80.4
+    minimallyProcessedPct: 79.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,14 +216,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.372
+    load: 10.376
     ratios:
-      oligos: 9.088
+      oligos: 9.092
       fructose: 2.557
-      polyols: 0
+      polyols: 0.001
       lactose: 0.011
     perServing:
-      fructan_g: 1.632
+      fructan_g: 1.633
       gos_g: 0.522
       excessFructose_g: 0.384
       lactose_g: 0.011

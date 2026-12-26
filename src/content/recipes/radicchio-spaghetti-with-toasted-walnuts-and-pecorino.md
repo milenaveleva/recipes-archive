@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g aged pecorino
@@ -113,19 +113,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2139
+    energyKcal: 504
+    energyKj: 2107
     protein_g: 16.5
     fat_g: 23.4
-    satFat_g: 4.8
-    carbs_g: 63.6
+    satFat_g: 4.9
+    carbs_g: 61
     fiber_g: 8.6
-    sugar_g: 3.2
+    sugar_g: 3.1
     sodium_mg: 511
-    availableCarb_g: 55
+    availableCarb_g: 52.4
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -145,11 +145,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 30.3
-    lim: 9.1
+    nrf: 21
+    nr: 30.4
+    lim: 9.4
     penalties:
-      satFat: 4.7
+      satFat: 4.9
       freeSugar: 0.1
       sodium: 4.4
     coverage: 1
@@ -172,7 +172,7 @@ nutrition:
     magnesium: 27
     thiamin: 23
     phosphorus: 23
-    vitE: 21
+    vitE: 19
     folate: 18
     pantothenicAcid: 17
     vitB6: 17
@@ -188,15 +188,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.233
+    load: 4.236
     ratios:
-      oligos: 3.828
+      oligos: 3.83
       fructose: 0.811
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.74
-      gos_g: 0.098
+      gos_g: 0.099
       excessFructose_g: 0.122
       lactose_g: 0
       sorbitol_g: 0

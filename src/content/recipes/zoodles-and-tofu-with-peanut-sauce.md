@@ -82,7 +82,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1/2 tsp cayenne pepper
@@ -151,7 +151,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 4 g coriander leaves, fresh
@@ -176,11 +176,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2018
+    energyKcal: 502
+    energyKj: 2101
     protein_g: 21.5
     fat_g: 39
-    satFat_g: 6.6
+    satFat_g: 6.7
     carbs_g: 18.6
     fiber_g: 4.6
     sugar_g: 9.9
@@ -201,28 +201,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 5
     band: moderate
-    nrf: 38.1
-    nr: 52.2
-    lim: 14.1
+    nrf: 36.5
+    nr: 50.2
+    lim: 13.7
     penalties:
-      satFat: 6.8
-      freeSugar: 1.1
-      sodium: 6.2
+      satFat: 6.7
+      freeSugar: 1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 41
+        pct: 42
       - name: "firm tofu"
         pct: 20
       - name: "toasted sesame oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -246,36 +246,39 @@ nutrition:
     vitK: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 77.9
+    minimallyProcessedPct: 77.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.39
+    load: 3.667
     ratios:
-      oligos: 2.299
-      fructose: 1.942
-      polyols: 0.239
+      oligos: 2.3
+      fructose: 1.926
+      polyols: 0.591
       lactose: 0
     perServing:
       fructan_g: 0.441
       gos_g: 0.17
-      excessFructose_g: 0.291
+      excessFructose_g: 0.289
       lactose_g: 0
-      sorbitol_g: 0.008
-      mannitol_g: 0.04
+      sorbitol_g: 0.029
+      mannitol_g: 0.207
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

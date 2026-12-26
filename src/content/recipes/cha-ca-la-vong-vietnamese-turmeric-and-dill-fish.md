@@ -135,29 +135,29 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2770
-    protein_g: 37.1
-    fat_g: 25.8
-    satFat_g: 3.3
-    carbs_g: 72.6
-    fiber_g: 5.1
-    sugar_g: 7.1
+    energyKcal: 608
+    energyKj: 2544
+    protein_g: 35.5
+    fat_g: 21.8
+    satFat_g: 2.6
+    carbs_g: 69.9
+    fiber_g: 5
+    sugar_g: 7
     sodium_mg: 1173
-    availableCarb_g: 67.5
+    availableCarb_g: 64.8
   glycemic:
     gi: 63
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 1
@@ -165,50 +165,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 4
     band: low
-    nrf: 27.8
-    nr: 39.3
-    lim: 11.5
+    nrf: 29.4
+    nr: 41.4
+    lim: 12
     penalties:
-      satFat: 2.5
-      freeSugar: 1.3
-      sodium: 7.7
+      satFat: 2.2
+      freeSugar: 1.4
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "brown rice noodles"
         pct: 44
       - name: "sunflower oil"
-        pct: 18
+        pct: 20
       - name: "cod fillets"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 124
-    vitE: 57
-    copper: 46
-    vitK: 44
+    copper: 47
+    vitE: 45
+    vitK: 45
+    magnesium: 45
     niacin: 44
-    magnesium: 44
-    thiamin: 36
-    vitB6: 31
+    thiamin: 37
+    vitB6: 32
     selenium: 30
     phosphorus: 24
     potassium: 22
     zinc: 21
+    vitC: 20
+    pantothenicAcid: 19
     iron: 19
-    pantothenicAcid: 18
     folate: 17
-    vitC: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,18 +216,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.723
+    load: 9.685
     ratios:
-      oligos: 8.629
-      fructose: 2.104
-      polyols: 0.083
+      oligos: 8.636
+      fructose: 2.087
+      polyols: 0.011
       lactose: 0
     perServing:
       fructan_g: 1.671
-      gos_g: 0.095
-      excessFructose_g: 0.316
+      gos_g: 0.096
+      excessFructose_g: 0.313
       lactose_g: 0
-      sorbitol_g: 0.017
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -236,7 +236,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

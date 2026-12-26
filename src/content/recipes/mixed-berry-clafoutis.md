@@ -32,9 +32,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -68,9 +68,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: finely grated lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 120 g frozen mixed berries (or fresh)
@@ -85,12 +85,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 667
+    energyKcal: 158
+    energyKj: 659
     protein_g: 5.2
-    fat_g: 5.9
-    satFat_g: 1.2
-    carbs_g: 22.6
+    fat_g: 5.6
+    satFat_g: 1.3
+    carbs_g: 22.5
     fiber_g: 2
     sugar_g: 10.2
     sodium_mg: 51
@@ -116,12 +116,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 30.6
-    lim: 13.9
+    nrf: 16.9
+    nr: 31
+    lim: 14.1
     penalties:
-      satFat: 3.9
-      freeSugar: 8.6
+      satFat: 4
+      freeSugar: 8.7
       sodium: 1.4
     coverage: 1
     energySources:
@@ -130,7 +130,7 @@ nutrition:
       - name: "eggs"
         pct: 22
       - name: "runny honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -138,24 +138,24 @@ nutrition:
     choline: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 88.1
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 12
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.651
+    load: 3.654
     ratios:
       oligos: 0.723
-      fructose: 3.289
+      fructose: 3.292
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.146
       gos_g: 0.069
-      excessFructose_g: 0.493
+      excessFructose_g: 0.494
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -165,7 +165,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

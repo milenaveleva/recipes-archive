@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 g basil, fresh
@@ -116,16 +116,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1114
+    energyKcal: 265
+    energyKj: 1108
     protein_g: 9.5
-    fat_g: 15.9
-    satFat_g: 3.1
+    fat_g: 15.8
+    satFat_g: 3.3
     carbs_g: 25.1
     fiber_g: 8.1
     sugar_g: 4.8
@@ -153,19 +153,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.3
-    nr: 63.8
-    lim: 9.5
+    nrf: 54.8
+    nr: 64.8
+    lim: 10
     penalties:
-      satFat: 5.8
+      satFat: 6.3
       freeSugar: 0.4
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 43
       - name: "whole-wheat tortillas"
-        pct: 29
+        pct: 27
       - name: "nutritional yeast flakes"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,15 +182,15 @@ nutrition:
     copper: 21
     pantothenicAcid: 20
     manganese: 20
+    vitE: 18
     selenium: 18
-    vitE: 17
     magnesium: 17
     zinc: 17
-    iron: 13
     potassium: 13
+    iron: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 70.9
+    minimallyProcessedPct: 72.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,26 +198,25 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.124
+    load: 2.178
     ratios:
-      oligos: 1.282
-      fructose: 1.238
-      polyols: 0.245
+      oligos: 1.304
+      fructose: 1.269
+      polyols: 0.257
       lactose: 0
     perServing:
       fructan_g: 0.23
-      gos_g: 0.069
-      excessFructose_g: 0.186
+      gos_g: 0.074
+      excessFructose_g: 0.19
       lactose_g: 0
       sorbitol_g: 0.048
-      mannitol_g: 0.05
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

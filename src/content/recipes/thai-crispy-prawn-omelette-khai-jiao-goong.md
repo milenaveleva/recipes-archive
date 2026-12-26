@@ -90,7 +90,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.2
+    eatenFraction: 0.147
     cooking: fried
   - raw: 160 g brown jasmine rice, dry
     group: To serve
@@ -123,24 +123,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 642
-    energyKj: 2686
-    protein_g: 40.6
-    fat_g: 22
-    satFat_g: 4.7
-    carbs_g: 70.6
-    fiber_g: 4.1
+    energyKcal: 593
+    energyKj: 2482
+    protein_g: 39.3
+    fat_g: 19.3
+    satFat_g: 4.4
+    carbs_g: 67.5
+    fiber_g: 3.9
     sugar_g: 4.2
     sodium_mg: 1058
-    availableCarb_g: 66.5
+    availableCarb_g: 63.6
   glycemic:
     gi: 59
-    gl: 39
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -155,21 +155,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.4
-    nr: 41.2
-    lim: 10.9
+    nrf: 30.7
+    nr: 42.2
+    lim: 11.5
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 7.2
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
         pct: 46
       - name: "eggs"
-        pct: 22
+        pct: 23
       - name: "peeled prawns"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,16 +178,16 @@ nutrition:
     selenium: 83
     phosphorus: 56
     choline: 51
-    vitK: 48
+    vitK: 47
     pantothenicAcid: 46
     riboflavin: 44
-    vitE: 43
     magnesium: 43
     zinc: 43
     vitB6: 38
     thiamin: 36
     niacin: 36
     vitB12: 33
+    vitE: 31
     iron: 22
     vitA: 19
     potassium: 19
@@ -195,32 +195,31 @@ nutrition:
     calcium: 13
     vitC: 10
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.94
+    load: 4.596
     ratios:
-      oligos: 3.953
+      oligos: 3.958
       fructose: 1.223
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0
     perServing:
       fructan_g: 0.742
-      gos_g: 0.07
+      gos_g: 0.071
       excessFructose_g: 0.183
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

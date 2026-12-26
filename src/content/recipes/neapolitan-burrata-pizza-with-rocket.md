@@ -77,7 +77,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g rocket
@@ -111,16 +111,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1891
-    energyKj: 7911
-    protein_g: 86.4
-    fat_g: 83.6
-    satFat_g: 40.6
-    carbs_g: 203.3
-    fiber_g: 33.2
-    sugar_g: 13
-    sodium_mg: 1202
-    availableCarb_g: 170.2
+    energyKcal: 1848
+    energyKj: 7734
+    protein_g: 85.4
+    fat_g: 83.7
+    satFat_g: 40.9
+    carbs_g: 204.8
+    fiber_g: 33
+    sugar_g: 13.8
+    sodium_mg: 1200
+    availableCarb_g: 171.9
   glycemic:
     gi: 64
     gl: 109
@@ -128,7 +128,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 2
@@ -142,47 +142,47 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 40.8
-    lim: 13.5
+    nrf: 28.6
+    nr: 42.5
+    lim: 13.9
     penalties:
-      satFat: 10.7
+      satFat: 11.1
       freeSugar: 0
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 49
+        pct: 47
       - name: "burrata"
-        pct: 19
+        pct: 20
       - name: "mozzarella"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 414
-    copper: 174
+    copper: 175
     thiamin: 129
     selenium: 123
     zinc: 113
     phosphorus: 108
-    magnesium: 104
+    magnesium: 106
     niacin: 101
     riboflavin: 82
-    iron: 81
-    vitA: 76
+    vitA: 81
+    iron: 79
     folate: 74
     calcium: 74
     vitB6: 66
-    vitK: 63
-    vitE: 54
-    vitC: 49
+    vitK: 62
+    vitE: 61
+    vitC: 54
     vitB12: 49
     pantothenicAcid: 47
-    potassium: 41
+    potassium: 42
     choline: 19
   processing:
-    minimallyProcessedPct: 60.2
+    minimallyProcessedPct: 59.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,15 +190,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.93
+    load: 14.941
     ratios:
-      oligos: 12.113
+      oligos: 12.124
       fructose: 5.633
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.702
-      gos_g: 0.905
+      fructan_g: 2.703
+      gos_g: 0.906
       excessFructose_g: 0.845
       lactose_g: 0
       sorbitol_g: 0
@@ -210,8 +210,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

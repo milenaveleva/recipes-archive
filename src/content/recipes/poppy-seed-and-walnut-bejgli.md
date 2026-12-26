@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 300
     milliliters: 325.3096
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g honey
@@ -153,7 +153,7 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp whole-wheat breadcrumbs
@@ -229,7 +229,7 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 1 egg, separated, for glazing
@@ -243,15 +243,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 330
+    energyKcal: 331
     energyKj: 1383
     protein_g: 7.3
     fat_g: 18.9
-    satFat_g: 2.3
+    satFat_g: 2.4
     carbs_g: 35.4
     fiber_g: 5.2
     sugar_g: 15.3
-    sodium_mg: 17
+    sodium_mg: 16
     availableCarb_g: 30.2
   glycemic:
     gi: 64
@@ -275,16 +275,16 @@ nutrition:
     score: 2
     band: poor
     nrf: 17.2
-    nr: 28.8
-    lim: 11.6
+    nr: 29
+    lim: 11.7
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 7.8
       sodium: 0.2
     coverage: 0.96
     energySources:
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 22
       - name: "ground walnuts"
         pct: 22
       - name: "extra virgin olive oil"
@@ -301,20 +301,20 @@ nutrition:
     selenium: 15
     calcium: 13
     iron: 13
-    vitE: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 96.3
-    ultraProcessedPct: 3.3
+    ultraProcessedPct: 3.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.756
+    load: 6.754
     ratios:
       oligos: 1.681
-      fructose: 5.699
+      fructose: 5.698
       polyols: 0.216
       lactose: 0.001
     perServing:

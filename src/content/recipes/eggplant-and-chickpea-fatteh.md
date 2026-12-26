@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cumin
@@ -140,16 +140,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 877
-    energyKj: 3671
-    protein_g: 32.7
+    energyKcal: 878
+    energyKj: 3674
+    protein_g: 32.5
     fat_g: 47.4
-    satFat_g: 7.6
-    carbs_g: 91.1
+    satFat_g: 7.9
+    carbs_g: 90
     fiber_g: 18.8
-    sugar_g: 22.5
+    sugar_g: 22.3
     sodium_mg: 288
-    availableCarb_g: 72.1
+    availableCarb_g: 71
   glycemic:
     gi: 43
     gl: 31
@@ -157,7 +157,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -2
@@ -173,45 +173,45 @@ nutrition:
     score: 4
     band: low
     nrf: 29.6
-    nr: 35.9
-    lim: 6.3
+    nr: 36.1
+    lim: 6.5
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 0.5
       sodium: 1.4
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
+        pct: 21
+      - name: "whole-wheat pitas"
         pct: 20
       - name: "chickpeas"
-        pct: 19
-      - name: "whole-wheat pitas"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 220
     copper: 118
-    selenium: 71
+    selenium: 76
     thiamin: 59
     folate: 52
     riboflavin: 47
     phosphorus: 47
     zinc: 43
+    vitE: 42
     pantothenicAcid: 41
     magnesium: 40
-    vitE: 39
     vitB6: 37
     iron: 37
     niacin: 34
     vitB12: 31
-    vitK: 30
+    vitK: 29
     potassium: 26
     calcium: 22
     choline: 18
     vitC: 16
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -219,18 +219,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.82
+    load: 10.969
     ratios:
       oligos: 7.21
-      fructose: 3.503
-      polyols: 1.1
-      lactose: 2.616
+      fructose: 3.509
+      polyols: 0.001
+      lactose: 4.008
     perServing:
       fructan_g: 1.223
       gos_g: 0.796
       excessFructose_g: 0.526
-      lactose_g: 2.616
-      sorbitol_g: 0.22
+      lactose_g: 4.008
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 65
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 49 g brown rice flour
@@ -71,7 +71,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 g coconut flakes, unsweetened
@@ -155,16 +155,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 876
-    protein_g: 2.1
+    energyKcal: 215
+    energyKj: 901
+    protein_g: 2
     fat_g: 8.9
-    satFat_g: 2.3
-    carbs_g: 33.5
+    satFat_g: 2.4
+    carbs_g: 33.2
     fiber_g: 2.8
-    sugar_g: 19.8
+    sugar_g: 19.7
     sodium_mg: 5
-    availableCarb_g: 30.6
+    availableCarb_g: 30.4
   glycemic:
     gi: 58
     gl: 18
@@ -175,7 +175,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 0.99
@@ -184,31 +184,30 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.4
-    nr: 36.6
-    lim: 16.3
+    score: 2
+    band: poor
+    nrf: 19.6
+    nr: 35.6
+    lim: 16.1
     penalties:
-      satFat: 5.5
-      freeSugar: 10.7
+      satFat: 5.6
+      freeSugar: 10.4
       sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "olive oil"
-        pct: 29
+        pct: 28
       - name: "honey"
-        pct: 19
+        pct: 21
       - name: "ripe bananas"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 34
     vitC: 32
-    manganese: 27
-    copper: 16
+    copper: 18
     vitB6: 11
-    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -218,24 +217,25 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.603
+    load: 5.628
     ratios:
-      oligos: 0.707
+      oligos: 0.714
       fructose: 5.25
-      polyols: 0
+      polyols: 0.021
       lactose: 0
     perServing:
-      fructan_g: 0.136
+      fructan_g: 0.139
       gos_g: 0.022
       excessFructose_g: 0.787
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -243,7 +243,9 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

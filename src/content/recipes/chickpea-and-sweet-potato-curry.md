@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium onion, diced
@@ -179,16 +179,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1390
-    protein_g: 13.5
+    energyKcal: 329
+    energyKj: 1378
+    protein_g: 13.3
     fat_g: 14.2
     satFat_g: 2.5
-    carbs_g: 42.7
-    fiber_g: 8.4
-    sugar_g: 12.5
+    carbs_g: 41.3
+    fiber_g: 8.3
+    sugar_g: 12.2
     sodium_mg: 271
-    availableCarb_g: 34.1
+    availableCarb_g: 32.8
   glycemic:
     gi: 36
     gl: 12
@@ -196,7 +196,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: 0
@@ -211,19 +211,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.5
-    nr: 62.8
-    lim: 7.3
+    nrf: 55.6
+    nr: 63
+    lim: 7.5
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 39
+        pct: 37
       - name: "peanut butter"
-        pct: 31
+        pct: 33
       - name: "canned diced tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -248,7 +248,7 @@ nutrition:
     vitK: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 91.8
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -256,16 +256,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.877
+    load: 9.874
     ratios:
-      oligos: 8.901
-      fructose: 1.895
+      oligos: 8.902
+      fructose: 1.887
       polyols: 0.056
       lactose: 0
     perServing:
       fructan_g: 1.635
       gos_g: 0.45
-      excessFructose_g: 0.284
+      excessFructose_g: 0.283
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0

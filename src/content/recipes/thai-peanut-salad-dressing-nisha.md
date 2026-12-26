@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 827
+    energyKcal: 207
+    energyKj: 868
     protein_g: 5.9
     fat_g: 11.1
     satFat_g: 2.2
@@ -121,20 +121,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 32.4
-    lim: 16.6
+    nrf: 15
+    nr: 30.9
+    lim: 15.9
     penalties:
-      satFat: 5.7
+      satFat: 5.4
       freeSugar: 0.4
-      sodium: 10.5
+      sodium: 10
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
@@ -151,24 +151,24 @@ nutrition:
     magnesium: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 97
+    ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.081
+    load: 2.074
     ratios:
-      oligos: 1.768
-      fructose: 0.252
+      oligos: 1.769
+      fructose: 0.235
       polyols: 0.376
       lactose: 0
     perServing:
       fructan_g: 0.366
       gos_g: 0.048
-      excessFructose_g: 0.038
+      excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0.075
       mannitol_g: 0
@@ -176,7 +176,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

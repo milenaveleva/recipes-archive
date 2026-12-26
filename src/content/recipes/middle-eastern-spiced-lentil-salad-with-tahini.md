@@ -116,7 +116,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -151,24 +151,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2327
-    protein_g: 21
+    energyKcal: 546
+    energyKj: 2284
+    protein_g: 20.6
     fat_g: 28.7
-    satFat_g: 3.6
-    carbs_g: 58.9
+    satFat_g: 3.8
+    carbs_g: 57.2
     fiber_g: 11.8
-    sugar_g: 9.5
-    sodium_mg: 21
-    availableCarb_g: 47
+    sugar_g: 9.4
+    sodium_mg: 20
+    availableCarb_g: 45.4
   glycemic:
     gi: 34
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -5
@@ -181,40 +181,40 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 5
-    band: moderate
-    nrf: 32
-    nr: 35.5
-    lim: 3.5
+    score: 4
+    band: low
+    nrf: 31.9
+    nr: 35.6
+    lim: 3.8
     penalties:
-      satFat: 3.2
+      satFat: 3.5
       freeSugar: 0.1
       sodium: 0.2
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "brown lentils"
-        pct: 40
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 89
-    vitK: 84
+    vitK: 83
     manganese: 77
     thiamin: 48
     folate: 48
-    iron: 30
+    iron: 29
     zinc: 27
     vitB6: 25
     phosphorus: 25
     vitC: 23
     pantothenicAcid: 23
-    vitE: 18
     riboflavin: 17
     magnesium: 17
+    vitE: 16
     niacin: 14
     potassium: 14
     choline: 13
@@ -227,11 +227,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.318
+    load: 16.32
     ratios:
       oligos: 14.572
-      fructose: 3.491
-      polyols: 0
+      fructose: 3.495
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 2.496

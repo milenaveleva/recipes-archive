@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 2 tsp Worcestershire sauce
@@ -72,16 +72,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 45
+    energyKcal: 46
     energyKj: 190
     protein_g: 1
     fat_g: 2.7
     satFat_g: 0.4
-    carbs_g: 4.7
+    carbs_g: 4.6
     fiber_g: 0.4
     sugar_g: 0.3
     sodium_mg: 16
-    availableCarb_g: 4.3
+    availableCarb_g: 4.2
   glycemic:
     gi: 74
     gl: 3
@@ -104,20 +104,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 17.1
-    nr: 24.1
-    lim: 7
+    nr: 24.2
+    lim: 7.1
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 1
       sodium: 1.5
     coverage: 0.34
     energySources:
       - name: "mixed nuts"
-        pct: 39
+        pct: 41
       - name: "puffed rice cereal squares"
-        pct: 32
+        pct: 30
       - name: "garlic-infused olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -129,15 +129,15 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.178
+    load: 0.187
     ratios:
-      oligos: 0.169
+      oligos: 0.178
       fructose: 0.018
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.029
-      gos_g: 0.021
+      gos_g: 0.024
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
@@ -149,6 +149,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

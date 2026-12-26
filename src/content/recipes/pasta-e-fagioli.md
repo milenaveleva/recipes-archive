@@ -32,7 +32,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium yellow onion, chopped
@@ -183,9 +183,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 10 ml lemon juice
@@ -214,24 +214,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1604
-    protein_g: 17.6
-    fat_g: 8
-    satFat_g: 1.1
-    carbs_g: 67.4
-    fiber_g: 12.2
-    sugar_g: 12
+    energyKcal: 373
+    energyKj: 1561
+    protein_g: 17.2
+    fat_g: 7.9
+    satFat_g: 1.2
+    carbs_g: 64.3
+    fiber_g: 12
+    sugar_g: 11.7
     sodium_mg: 789
-    availableCarb_g: 55
+    availableCarb_g: 52.1
   glycemic:
-    gi: 48
-    gl: 26
+    gi: 47
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: -1
@@ -239,20 +239,20 @@ nutrition:
     version: "2023"
     coverage: 0.76
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 7
     band: high
-    nrf: 55.5
-    nr: 66.7
-    lim: 11.2
+    nrf: 56.2
+    nr: 67.8
+    lim: 11.7
     penalties:
-      satFat: 1.8
+      satFat: 2.1
       freeSugar: 0.4
-      sodium: 9
+      sodium: 9.2
     coverage: 0.76
     energySources:
       - name: "small whole-wheat pasta"
@@ -260,11 +260,11 @@ nutrition:
       - name: "French lentils"
         pct: 16
       - name: "medium-large russet potato"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 149
+    vitK: 148
     manganese: 62
     copper: 52
     selenium: 41
@@ -275,16 +275,16 @@ nutrition:
     magnesium: 29
     potassium: 28
     vitC: 25
-    folate: 24
+    folate: 23
     phosphorus: 23
     niacin: 22
     zinc: 20
     riboflavin: 16
-    vitE: 15
+    vitE: 14
     pantothenicAcid: 14
     calcium: 12
   processing:
-    minimallyProcessedPct: 87.5
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -292,31 +292,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.991
+    load: 13.066
     ratios:
-      oligos: 12.237
-      fructose: 0.416
-      polyols: 1.092
+      oligos: 12.246
+      fructose: 0.413
+      polyols: 1.226
       lactose: 0
     perServing:
       fructan_g: 2.345
-      gos_g: 0.432
+      gos_g: 0.434
       excessFructose_g: 0.062
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.218
+      sorbitol_g: 0.032
+      mannitol_g: 0.459
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

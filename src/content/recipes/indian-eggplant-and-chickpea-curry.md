@@ -141,24 +141,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2269
-    protein_g: 15.1
-    fat_g: 15.8
-    satFat_g: 5.1
-    carbs_g: 90.3
-    fiber_g: 10.6
-    sugar_g: 11.8
+    energyKcal: 524
+    energyKj: 2194
+    protein_g: 14.6
+    fat_g: 15.6
+    satFat_g: 5
+    carbs_g: 86.8
+    fiber_g: 10.5
+    sugar_g: 11.6
     sodium_mg: 200
-    availableCarb_g: 79.6
+    availableCarb_g: 76.2
   glycemic:
     gi: 58
-    gl: 47
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -1
@@ -173,19 +173,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
-    nr: 38.4
-    lim: 6.3
+    nrf: 32.6
+    nr: 39
+    lim: 6.4
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 52
+        pct: 51
       - name: "chickpeas"
-        pct: 15
+        pct: 14
       - name: "rapeseed oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -203,13 +203,13 @@ nutrition:
     selenium: 27
     folate: 26
     zinc: 25
-    vitE: 23
+    vitE: 21
     vitK: 20
     potassium: 19
     vitC: 16
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 86.7
+    minimallyProcessedPct: 85.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,18 +217,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.087
+    load: 9.865
     ratios:
       oligos: 8.811
-      fructose: 2.14
-      polyols: 0.413
+      fructose: 2.107
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.602
       gos_g: 0.362
-      excessFructose_g: 0.321
+      excessFructose_g: 0.316
       lactose_g: 0
-      sorbitol_g: 0.083
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

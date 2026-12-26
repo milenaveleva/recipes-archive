@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 30
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 65 g plain low-fat Greek yoghurt
@@ -90,16 +90,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1210
-    protein_g: 9.3
-    fat_g: 5.2
+    energyKcal: 291
+    energyKj: 1216
+    protein_g: 9.2
+    fat_g: 5.1
     satFat_g: 1.6
-    carbs_g: 54.3
+    carbs_g: 53.8
     fiber_g: 6.3
-    sugar_g: 20.9
+    sugar_g: 20.8
     sodium_mg: 102
-    availableCarb_g: 48
+    availableCarb_g: 47.5
   glycemic:
     gi: 51
     gl: 24
@@ -119,66 +119,74 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.2
-    nr: 40.8
-    lim: 8.6
+    score: 4
+    band: low
+    nrf: 30.9
+    nr: 39.4
+    lim: 8.5
     penalties:
       satFat: 2.7
-      freeSugar: 4.4
+      freeSugar: 4.3
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 40
+        pct: 38
       - name: "firm banana"
-        pct: 34
+        pct: 36
       - name: "plain low-fat Greek yoghurt"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 24
-    magnesium: 21
-    manganese: 18
+    manganese: 52
+    vitB6: 28
+    copper: 25
+    magnesium: 20
+    pantothenicAcid: 15
     potassium: 14
-    copper: 14
-    iron: 13
+    thiamin: 13
     vitC: 11
+    iron: 11
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 92.8
     ultraProcessedPct: 7.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.601
+    load: 4.685
     ratios:
-      oligos: 2.727
+      oligos: 2.771
       fructose: 1.212
-      polyols: 0
+      polyols: 0.081
       lactose: 2.535
     perServing:
-      fructan_g: 0.515
-      gos_g: 0.114
+      fructan_g: 0.53
+      gos_g: 0.112
       excessFructose_g: 0.182
       lactose_g: 2.535
-      sorbitol_g: 0
+      sorbitol_g: 0.016
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

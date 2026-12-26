@@ -103,27 +103,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
+    energyKcal: 477
+    energyKj: 1996
     protein_g: 5.3
     fat_g: 12.3
     satFat_g: 1.4
-    carbs_g: 94
-    fiber_g: 12.7
-    sugar_g: 73.1
+    carbs_g: 93.8
+    fiber_g: 14.5
+    sugar_g: 70.8
     sodium_mg: 25
-    availableCarb_g: 79.5
+    availableCarb_g: 77.6
   glycemic:
     gi: 45
-    gl: 36
+    gl: 35
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.5
-    nr: 27.8
-    lim: 6.2
+    nrf: 22.4
+    nr: 28.5
+    lim: 6.1
     penalties:
-      satFat: 1.5
+      satFat: 1.4
       freeSugar: 4.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 38
+        pct: 40
       - name: "red apples"
-        pct: 27
+        pct: 26
       - name: "walnuts, finely chopped"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,18 +173,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 61.003
+    load: 62.635
     ratios:
       oligos: 1.34
-      fructose: 55.531
-      polyols: 4.802
+      fructose: 55.534
+      polyols: 6.431
       lactose: 0
     perServing:
       fructan_g: 0.197
       gos_g: 0.149
       excessFructose_g: 8.33
       lactose_g: 0
-      sorbitol_g: 0.96
+      sorbitol_g: 1.286
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

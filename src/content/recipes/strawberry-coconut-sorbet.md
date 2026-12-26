@@ -20,7 +20,7 @@ ingredients:
     item: strawberries
     note: halved and frozen
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 240 ml coconut cream, frozen in cubes
@@ -62,15 +62,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 808
-    protein_g: 1.8
+    energyKcal: 204
+    energyKj: 854
+    protein_g: 1.9
     fat_g: 14
     satFat_g: 12.3
-    carbs_g: 17.8
-    fiber_g: 1.9
-    sugar_g: 15.5
-    sodium_mg: 3
+    carbs_g: 17.9
+    fiber_g: 2
+    sugar_g: 15.8
+    sodium_mg: 2
     availableCarb_g: 15.9
   glycemic:
     gi: 52
@@ -93,25 +93,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.6
-    nr: 33.7
-    lim: 43.3
+    nrf: -4.9
+    nr: 36.1
+    lim: 41
     penalties:
-      satFat: 31.9
-      freeSugar: 11.4
-      sodium: 0.1
+      satFat: 30.1
+      freeSugar: 10.8
+      sodium: 0
     coverage: 1
     energySources:
       - name: "coconut cream"
         pct: 68
       - name: "honey"
-        pct: 21
+        pct: 22
       - name: "strawberries"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 35
+    vitC: 45
     manganese: 32
     copper: 20
   processing:
@@ -120,19 +120,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.368
+    load: 5.202
     ratios:
       oligos: 0.471
-      fructose: 6.132
+      fructose: 4.966
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.117
       gos_g: 0.024
-      excessFructose_g: 0.92
+      excessFructose_g: 0.745
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

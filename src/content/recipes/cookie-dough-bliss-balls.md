@@ -33,10 +33,10 @@ ingredients:
     cooking: raw
   - raw: 3 tbsp honey
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: honey
-    grams: 63.6
-    milliliters: 44.3604
+    grams: 86
+    milliliters: 60
     fdcId: 169640
     matchConfidence: high
     cooking: raw
@@ -59,81 +59,81 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 947
+    energyKcal: 240
+    energyKj: 1005
     protein_g: 7.2
     fat_g: 17.8
     satFat_g: 3.4
-    carbs_g: 13
+    carbs_g: 14.5
     fiber_g: 2.7
-    sugar_g: 9
+    sugar_g: 10.5
     sodium_mg: 5
-    availableCarb_g: 8.7
+    availableCarb_g: 10.2
   glycemic:
-    gi: 45
-    gl: 4
+    gi: 48
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 58
   nutriScore:
     grade: D
-    points: 16
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.2
-    nr: 40.6
-    lim: 13.4
+    nrf: 24.4
+    nr: 38.3
+    lim: 13.9
     penalties:
-      satFat: 7.4
-      freeSugar: 5.9
+      satFat: 7
+      freeSugar: 6.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "peanut butter"
         pct: 44
       - name: "almond flour"
-        pct: 38
-      - name: "dark chocolate chips"
+        pct: 36
+      - name: "honey"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 34
-    copper: 23
+    copper: 24
     manganese: 23
     magnesium: 18
     niacin: 17
     riboflavin: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 89.8
-    ultraProcessedPct: 10.2
+    minimallyProcessedPct: 90.4
+    ultraProcessedPct: 9.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.202
+    load: 2.848
     ratios:
       oligos: 0.737
-      fructose: 1.834
+      fructose: 2.48
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.188
       gos_g: 0.033
-      excessFructose_g: 0.275
+      excessFructose_g: 0.372
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

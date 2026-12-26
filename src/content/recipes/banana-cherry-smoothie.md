@@ -62,8 +62,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1598
+    energyKcal: 395
+    energyKj: 1654
     protein_g: 5.4
     fat_g: 1.1
     satFat_g: 0.3
@@ -87,27 +87,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 43.4
-    lim: 9.4
+    nrf: 32.8
+    nr: 41.9
+    lim: 9.1
     penalties:
       satFat: 0.4
-      freeSugar: 8.7
+      freeSugar: 8.4
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 55
+        pct: 56
       - name: "frozen sweet cherries"
-        pct: 26
+        pct: 25
       - name: "Medjool date"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -132,18 +132,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.009
+    load: 15.934
     ratios:
       oligos: 6.55
       fructose: 0.008
-      polyols: 16.726
+      polyols: 12.651
       lactose: 0
     perServing:
       fructan_g: 1.309
       gos_g: 0.014
       excessFructose_g: 0.001
       lactose_g: 0
-      sorbitol_g: 3.345
+      sorbitol_g: 2.53
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -151,6 +151,7 @@ nutrition:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

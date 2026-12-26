@@ -220,12 +220,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 80
-    energyKj: 334
+    energyKcal: 87
+    energyKj: 364
     protein_g: 2.7
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 18.9
+    carbs_g: 18.8
     fiber_g: 2.4
     sugar_g: 13.9
     sodium_mg: 1417
@@ -251,21 +251,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -18.1
-    nr: 84.9
-    lim: 102.9
+    nrf: -16.8
+    nr: 77.6
+    lim: 94.4
     penalties:
       satFat: 1.1
-      freeSugar: 24.7
-      sodium: 77.1
+      freeSugar: 22.6
+      sodium: 70.8
     coverage: 1
     energySources:
       - name: "raw honey"
         pct: 40
       - name: "vegetable broth"
-        pct: 30
+        pct: 29
       - name: "zucchini"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -279,7 +279,7 @@ nutrition:
     manganese: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 70.3
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -287,26 +287,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.115
+    load: 7.059
     ratios:
-      oligos: 4.137
+      oligos: 4.152
       fructose: 4.709
-      polyols: 0.337
+      polyols: 0.274
       lactose: 0
     perServing:
-      fructan_g: 0.792
-      gos_g: 0.036
+      fructan_g: 0.791
+      gos_g: 0.039
       excessFructose_g: 0.706
       lactose_g: 0
       sorbitol_g: 0.009
-      mannitol_g: 0.058
+      mannitol_g: 0.045
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

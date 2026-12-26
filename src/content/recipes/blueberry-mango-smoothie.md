@@ -74,8 +74,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 881
+    energyKcal: 217
+    energyKj: 906
     protein_g: 4.8
     fat_g: 8.1
     satFat_g: 0.8
@@ -99,27 +99,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 55.2
-    nr: 62
-    lim: 6.8
+    nrf: 53.7
+    nr: 60.3
+    lim: 6.6
     penalties:
-      satFat: 1.9
-      freeSugar: 4
+      satFat: 1.8
+      freeSugar: 3.9
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 26
+        pct: 25
       - name: "frozen mango chunks"
-        pct: 23
+        pct: 24
       - name: "almond butter"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -134,8 +134,8 @@ nutrition:
     phosphorus: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 74.1
-    ultraProcessedPct: 25.9
+    minimallyProcessedPct: 74.8
+    ultraProcessedPct: 25.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

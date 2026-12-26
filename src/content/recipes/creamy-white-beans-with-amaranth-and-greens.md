@@ -189,24 +189,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1789
-    protein_g: 24.2
-    fat_g: 13.6
-    satFat_g: 1.7
-    carbs_g: 60.2
-    fiber_g: 12
-    sugar_g: 6.4
+    energyKcal: 426
+    energyKj: 1781
+    protein_g: 23.8
+    fat_g: 13.4
+    satFat_g: 1.6
+    carbs_g: 58.3
+    fiber_g: 11.9
+    sugar_g: 5.9
     sodium_mg: 364
-    availableCarb_g: 48.2
+    availableCarb_g: 46.5
   glycemic:
     gi: 46
-    gl: 22
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 37
   nutriScore:
     grade: A
     points: -2
@@ -231,17 +231,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 29
+        pct: 28
       - name: "hemp hearts"
-        pct: 26
+        pct: 28
       - name: "amaranth"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 158
     copper: 98
-    thiamin: 69
+    thiamin: 68
     magnesium: 68
     vitK: 57
     phosphorus: 55
@@ -254,10 +254,10 @@ nutrition:
     riboflavin: 22
     niacin: 21
     vitC: 17
-    pantothenicAcid: 16
+    pantothenicAcid: 15
     calcium: 14
   processing:
-    minimallyProcessedPct: 88.1
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 5.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -265,16 +265,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.518
+    load: 27.647
     ratios:
-      oligos: 26.616
-      fructose: 1.746
+      oligos: 26.741
+      fructose: 1.753
       polyols: 0.044
       lactose: 0.014
     perServing:
       fructan_g: 4.791
-      gos_g: 1.218
-      excessFructose_g: 0.262
+      gos_g: 1.243
+      excessFructose_g: 0.263
       lactose_g: 0.014
       sorbitol_g: 0.009
       mannitol_g: 0
@@ -287,7 +287,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

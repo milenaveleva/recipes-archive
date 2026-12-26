@@ -59,16 +59,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 716
+    energyKcal: 167
+    energyKj: 698
     protein_g: 4.9
     fat_g: 11.3
     satFat_g: 1.1
-    carbs_g: 14
+    carbs_g: 13.6
     fiber_g: 3.2
-    sugar_g: 5.7
+    sugar_g: 5.6
     sodium_mg: 65
-    availableCarb_g: 9.4
+    availableCarb_g: 9.2
   glycemic:
     gi: 25
     gl: 2
@@ -76,7 +76,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 44
   nutriScore:
     grade: A
     points: 0
@@ -90,20 +90,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 38
-    lim: 5.2
+    nrf: 33.5
+    nr: 38.8
+    lim: 5.3
     penalties:
       satFat: 3.2
-      freeSugar: 0.3
+      freeSugar: 0.4
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 62
+        pct: 63
       - name: "plant-based sour cream"
         pct: 13
-      - name: "celeriac"
+      - name: "apple"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -116,26 +116,26 @@ nutrition:
     phosphorus: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 86.9
-    ultraProcessedPct: 13.1
+    minimallyProcessedPct: 87.4
+    ultraProcessedPct: 12.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.835
+    load: 13.171
     ratios:
       oligos: 0.78
-      fructose: 9.093
-      polyols: 3.306
+      fructose: 9.427
+      polyols: 3.31
       lactose: 0.09
     perServing:
       fructan_g: 0.066
       gos_g: 0.161
-      excessFructose_g: 1.364
+      excessFructose_g: 1.414
       lactose_g: 0.09
-      sorbitol_g: 0.222
+      sorbitol_g: 0.224
       mannitol_g: 1.1
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -144,7 +144,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

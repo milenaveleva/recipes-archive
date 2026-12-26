@@ -196,24 +196,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1490
+    energyKcal: 366
+    energyKj: 1531
     protein_g: 23.3
     fat_g: 20.8
     satFat_g: 3
-    carbs_g: 24.3
+    carbs_g: 23.9
     fiber_g: 4.8
     sugar_g: 8.5
     sodium_mg: 965
-    availableCarb_g: 19.5
+    availableCarb_g: 19.1
   glycemic:
     gi: 39
-    gl: 8
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 41
+    measuredGiPct: 42
   nutriScore:
     grade: C
     points: 4
@@ -226,23 +226,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.8
-    nr: 52.7
-    lim: 19.8
+    score: 4
+    band: low
+    nrf: 31.9
+    nr: 51.2
+    lim: 19.3
     penalties:
-      satFat: 4.2
-      freeSugar: 3.8
-      sodium: 11.8
+      satFat: 4.1
+      freeSugar: 3.7
+      sodium: 11.5
     coverage: 0.93
     energySources:
       - name: "extra-firm tofu"
-        pct: 40
+        pct: 42
       - name: "sesame seeds"
         pct: 24
-      - name: "cornstarch"
-        pct: 9
+      - name: "sesame oil"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -260,24 +260,24 @@ nutrition:
     vitB6: 13
     niacin: 10
   processing:
-    minimallyProcessedPct: 51.9
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 50.4
+    ultraProcessedPct: 2.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.128
+    load: 5.117
     ratios:
       oligos: 3.691
-      fructose: 2.875
+      fructose: 2.851
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.579
-      gos_g: 0.363
-      excessFructose_g: 0.431
+      gos_g: 0.364
+      excessFructose_g: 0.428
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

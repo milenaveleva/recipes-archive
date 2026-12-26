@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g radish sprouts, to garnish
@@ -102,15 +102,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1073
-    energyKj: 4488
-    protein_g: 52.8
+    energyKj: 4490
+    protein_g: 50.9
     fat_g: 79.5
-    satFat_g: 9.7
-    carbs_g: 39.9
-    fiber_g: 4.9
+    satFat_g: 9.8
+    carbs_g: 40.9
+    fiber_g: 4.8
     sugar_g: 7.6
     sodium_mg: 846
-    availableCarb_g: 35
+    availableCarb_g: 36.1
   glycemic:
     gi: 40
     gl: 14
@@ -118,7 +118,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 71
   nutriScore:
     grade: B
     points: 1
@@ -126,33 +126,33 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 5
     band: moderate
-    nrf: 35.2
-    nr: 43.3
-    lim: 8
+    nrf: 33.1
+    nr: 41.2
+    lim: 8.1
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0.1
       sodium: 3.4
     coverage: 0.99
     energySources:
       - name: "plant-based cooking cream"
-        pct: 28
+        pct: 29
       - name: "gilthead sea bream fillets"
-        pct: 25
+        pct: 24
       - name: "sunflower oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 188
-    vitE: 164
+    vitE: 147
     niacin: 105
     vitB6: 105
     phosphorus: 62
@@ -173,26 +173,26 @@ nutrition:
     vitA: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 70.8
-    ultraProcessedPct: 28.3
+    minimallyProcessedPct: 70.6
+    ultraProcessedPct: 28.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.719
+    load: 13.721
     ratios:
       oligos: 13.654
       fructose: 0.095
-      polyols: 0.037
+      polyols: 0.039
       lactose: 0
     perServing:
       fructan_g: 1.942
       gos_g: 0.788
       excessFructose_g: 0.014
       lactose_g: 0
-      sorbitol_g: 0.007
+      sorbitol_g: 0.008
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -200,9 +200,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

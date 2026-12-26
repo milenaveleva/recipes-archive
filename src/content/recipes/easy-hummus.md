@@ -71,7 +71,7 @@ ingredients:
     note: to serve
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: pinch of sumac, to serve
@@ -85,16 +85,16 @@ ingredients:
     excludeFromNutrition: true
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 701
-    protein_g: 6.9
+    energyKcal: 164
+    energyKj: 684
+    protein_g: 6.8
     fat_g: 8
     satFat_g: 1.1
-    carbs_g: 18.8
+    carbs_g: 18.2
     fiber_g: 4
-    sugar_g: 2.9
+    sugar_g: 2.7
     sodium_mg: 13
-    availableCarb_g: 14.8
+    availableCarb_g: 14.2
   glycemic:
     gi: 36
     gl: 5
@@ -102,7 +102,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -6
@@ -117,19 +117,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.9
-    nr: 32.6
-    lim: 3.6
+    nrf: 29.5
+    nr: 33.4
+    lim: 3.8
     penalties:
-      satFat: 3.1
+      satFat: 3.3
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 56
+        pct: 54
       - name: "tahini"
-        pct: 34
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,16 +150,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.944
+    load: 2.946
     ratios:
       oligos: 2.916
-      fructose: 0.055
+      fructose: 0.059
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.462
       gos_g: 0.378
-      excessFructose_g: 0.008
+      excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -173,6 +173,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

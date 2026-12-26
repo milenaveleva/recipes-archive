@@ -47,7 +47,7 @@ ingredients:
     group: Ingredients
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp extra virgin olive oil
@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 4 cloves garlic
@@ -101,19 +101,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2170
+    energyKcal: 515
+    energyKj: 2155
     protein_g: 19.6
     fat_g: 21.9
-    satFat_g: 5.1
-    carbs_g: 68.3
-    fiber_g: 11.6
-    sugar_g: 5.3
-    sodium_mg: 293
-    availableCarb_g: 56.5
+    satFat_g: 5.3
+    carbs_g: 65.9
+    fiber_g: 11.8
+    sugar_g: 5.2
+    sodium_mg: 292
+    availableCarb_g: 54
   glycemic:
     gi: 48
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -133,19 +133,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.3
-    nr: 43.7
-    lim: 7.4
+    nrf: 36.6
+    nr: 44.3
+    lim: 7.7
     penalties:
-      satFat: 4.9
+      satFat: 5.2
       freeSugar: 0
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 54
+        pct: 53
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "Parmesan cheese"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,21 +153,21 @@ nutrition:
   micronutrients:
     selenium: 122
     manganese: 119
-    vitK: 82
+    vitK: 81
     copper: 51
-    vitC: 38
+    vitC: 39
     phosphorus: 32
     niacin: 31
     folate: 31
     magnesium: 31
-    zinc: 29
+    zinc: 30
     vitB6: 28
-    thiamin: 25
-    vitE: 20
+    thiamin: 26
     calcium: 20
+    vitE: 19
     pantothenicAcid: 19
     riboflavin: 18
-    iron: 17
+    iron: 16
     vitA: 11
   processing:
     minimallyProcessedPct: 88
@@ -178,30 +178,30 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.873
+    load: 3.799
     ratios:
-      oligos: 3.259
-      fructose: 0.383
-      polyols: 0.822
-      lactose: 0.023
+      oligos: 3.251
+      fructose: 0.397
+      polyols: 0.565
+      lactose: 0.135
     perServing:
-      fructan_g: 0.67
+      fructan_g: 0.668
       gos_g: 0.038
-      excessFructose_g: 0.057
-      lactose_g: 0.023
-      sorbitol_g: 0.164
+      excessFructose_g: 0.06
+      lactose_g: 0.135
+      sorbitol_g: 0.113
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

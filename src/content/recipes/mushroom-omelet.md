@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ¾ tbsp extra virgin olive oil
@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 75 g oyster mushrooms, cleaned and chopped
@@ -69,16 +69,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1454
-    protein_g: 15.1
+    energyKcal: 349
+    energyKj: 1458
+    protein_g: 15
     fat_g: 30
-    satFat_g: 6
+    satFat_g: 6.3
     carbs_g: 5.6
     fiber_g: 1.9
     sugar_g: 1.2
     sodium_mg: 156
-    availableCarb_g: 3.4
+    availableCarb_g: 3.6
   glycemic:
     gi: 10
     gl: 0
@@ -94,28 +94,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 33.7
-    lim: 10.5
+    nrf: 21.7
+    nr: 32.7
+    lim: 11
     penalties:
-      satFat: 8.6
+      satFat: 9.1
       freeSugar: 0
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 52
       - name: "eggs"
-        pct: 41
+        pct: 40
       - name: "oyster mushrooms"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -125,7 +125,7 @@ nutrition:
     pantothenicAcid: 42
     vitB12: 32
     copper: 29
-    vitE: 26
+    vitE: 23
     phosphorus: 23
     niacin: 21
     vitA: 18
@@ -146,11 +146,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.377
+    load: 0.452
     ratios:
       oligos: 0
       fructose: 0
-      polyols: 0.377
+      polyols: 0.452
       lactose: 0
     perServing:
       fructan_g: 0
@@ -158,13 +158,14 @@ nutrition:
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.031
-      mannitol_g: 0.12
+      mannitol_g: 0.15
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

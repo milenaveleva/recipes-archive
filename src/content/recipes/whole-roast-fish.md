@@ -32,7 +32,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, freshly ground, to taste
@@ -79,15 +79,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 907
-    protein_g: 23.6
-    fat_g: 12
-    satFat_g: 1.8
+    energyKcal: 203
+    energyKj: 849
+    protein_g: 22.5
+    fat_g: 11.9
+    satFat_g: 2
     carbs_g: 1.8
     fiber_g: 0.5
     sugar_g: 1
-    sodium_mg: 76
+    sodium_mg: 75
     availableCarb_g: 1.3
   glycemic:
     gi: 10
@@ -99,7 +99,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -111,21 +111,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.7
-    nr: 55.3
-    lim: 5.7
+    nrf: 52.2
+    nr: 58.6
+    lim: 6.4
     penalties:
-      satFat: 4.1
+      satFat: 4.8
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole red snapper"
-        pct: 52
+        pct: 50
       - name: "garlic-infused olive oil"
-        pct: 41
-      - name: "lemon"
-        pct: 5
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -134,7 +132,7 @@ nutrition:
     vitD: 52
     vitK: 45
     vitB6: 25
-    vitE: 19
+    vitE: 20
     phosphorus: 19
     vitC: 18
     pantothenicAcid: 16
@@ -167,8 +165,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

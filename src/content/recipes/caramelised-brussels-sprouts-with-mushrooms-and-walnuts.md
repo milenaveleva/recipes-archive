@@ -65,9 +65,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried thyme
@@ -101,15 +101,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2585
-    protein_g: 19
-    fat_g: 46.7
+    energyKcal: 613
+    energyKj: 2564
+    protein_g: 18.2
+    fat_g: 45.2
     satFat_g: 5.2
     carbs_g: 41.4
     fiber_g: 16.2
     sugar_g: 14.8
-    sodium_mg: 28
+    sodium_mg: 27
     availableCarb_g: 25
   glycemic:
     gi: 19
@@ -126,39 +126,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
     score: 9
     band: excellent
-    nrf: 87.8
-    nr: 92.2
+    nrf: 86.2
+    nr: 90.7
     lim: 4.4
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 28
+        pct: 29
+      - name: "sunflower oil"
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 21
-      - name: "Brussels sprouts"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 386
+    vitK: 385
     vitC: 289
     copper: 153
     manganese: 95
     selenium: 82
     riboflavin: 75
-    vitE: 69
     pantothenicAcid: 60
+    vitE: 56
     vitB6: 54
     thiamin: 45
     niacin: 45
@@ -167,7 +167,7 @@ nutrition:
     phosphorus: 36
     zinc: 34
     magnesium: 28
-    iron: 23
+    iron: 22
     choline: 16
     calcium: 12
   processing:
@@ -179,19 +179,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.591
+    load: 23.804
     ratios:
       oligos: 19.737
       fructose: 0.073
-      polyols: 7.636
+      polyols: 8.063
       lactose: 0
     perServing:
       fructan_g: 3.792
       gos_g: 0.197
       excessFructose_g: 0.011
       lactose_g: 0
-      sorbitol_g: 0.536
-      mannitol_g: 2.519
+      sorbitol_g: 0.535
+      mannitol_g: 2.69
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

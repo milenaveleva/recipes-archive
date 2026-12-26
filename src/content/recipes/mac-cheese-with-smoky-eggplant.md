@@ -188,19 +188,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1931
-    protein_g: 11.9
+    energyKcal: 438
+    energyKj: 1832
+    protein_g: 11.5
     fat_g: 3.6
     satFat_g: 0.1
-    carbs_g: 99.3
-    fiber_g: 9.7
-    sugar_g: 12.2
+    carbs_g: 94.7
+    fiber_g: 9.4
+    sugar_g: 11.8
     sodium_mg: 41
-    availableCarb_g: 89.5
+    availableCarb_g: 85.2
   glycemic:
     gi: 53
-    gl: 48
+    gl: 45
     giBand: low
     glBand: high
     glBasis: meal
@@ -220,21 +220,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 36.7
-    lim: 2.5
+    nrf: 35.6
+    nr: 38.2
+    lim: 2.6
     penalties:
       satFat: 0.1
-      freeSugar: 2
+      freeSugar: 2.1
       sodium: 0.4
     coverage: 0.6
     energySources:
       - name: "brown rice elbow pasta"
-        pct: 64
+        pct: 65
       - name: "potatoes"
         pct: 14
       - name: "green peas"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -256,26 +256,26 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 99.1
-    ultraProcessedPct: 0.6
+    ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.766
+    load: 9.066
     ratios:
-      oligos: 7.044
+      oligos: 7.046
       fructose: 3.156
-      polyols: 0.288
+      polyols: 0.883
       lactose: 0
     perServing:
       fructan_g: 1.303
       gos_g: 0.126
       excessFructose_g: 0.473
       lactose_g: 0
-      sorbitol_g: 0.085
-      mannitol_g: 0.031
+      sorbitol_g: 0.019
+      mannitol_g: 0.158
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -283,7 +283,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -154,24 +154,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 535
-    protein_g: 5.1
+    energyKcal: 122
+    energyKj: 509
+    protein_g: 5
     fat_g: 2.3
     satFat_g: 0.3
-    carbs_g: 23.5
-    fiber_g: 3.6
-    sugar_g: 3.1
+    carbs_g: 21.9
+    fiber_g: 3.5
+    sugar_g: 3
     sodium_mg: 476
-    availableCarb_g: 19.9
+    availableCarb_g: 18.4
   glycemic:
-    gi: 64
-    gl: 13
+    gi: 63
+    gl: 12
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 74
   nutriScore:
     grade: C
     points: 4
@@ -179,26 +179,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 7
     band: high
-    nrf: 62
-    nr: 79.5
-    lim: 17.5
+    nrf: 64.8
+    nr: 83.2
+    lim: 18.4
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 16.2
+      sodium: 17
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 52
+        pct: 50
       - name: "tahini"
-        pct: 17
+        pct: 18
       - name: "nutritional yeast"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,7 +217,7 @@ nutrition:
     riboflavin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 93.9
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -225,19 +225,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.608
+    load: 3.721
     ratios:
-      oligos: 3.187
-      fructose: 0.65
-      polyols: 0.192
+      oligos: 3.195
+      fructose: 0.661
+      polyols: 0.391
       lactose: 0
     perServing:
-      fructan_g: 0.603
-      gos_g: 0.06
-      excessFructose_g: 0.098
+      fructan_g: 0.604
+      gos_g: 0.062
+      excessFructose_g: 0.099
       lactose_g: 0
-      sorbitol_g: 0.013
-      mannitol_g: 0.025
+      sorbitol_g: 0.027
+      mannitol_g: 0.13
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -246,7 +246,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

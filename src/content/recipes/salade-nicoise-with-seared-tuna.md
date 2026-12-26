@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g cherry tomatoes
@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 bell pepper
@@ -159,27 +159,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 846
-    energyKj: 3540
-    protein_g: 50.7
+    energyKcal: 822
+    energyKj: 3438
+    protein_g: 48.7
     fat_g: 50.9
-    satFat_g: 8.9
-    carbs_g: 48.3
-    fiber_g: 9.6
-    sugar_g: 12.3
-    sodium_mg: 747
-    availableCarb_g: 39
+    satFat_g: 9.5
+    carbs_g: 46.8
+    fiber_g: 9.1
+    sugar_g: 12.5
+    sodium_mg: 746
+    availableCarb_g: 37.6
   glycemic:
-    gi: 40
-    gl: 15
+    gi: 38
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 56
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -191,40 +191,40 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.2
-    nr: 72.3
-    lim: 9.1
+    nrf: 64.4
+    nr: 74.1
+    lim: 9.7
     penalties:
-      satFat: 5.3
+      satFat: 5.8
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.9
     coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 37
       - name: "bluefin tuna steak"
-        pct: 26
+        pct: 24
       - name: "potatoes"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 549
-    vitC: 177
+    vitC: 180
     selenium: 141
     niacin: 111
-    vitA: 107
+    vitA: 110
     vitB6: 95
     riboflavin: 65
-    vitE: 60
-    copper: 59
+    copper: 60
+    vitE: 58
     pantothenicAcid: 56
     phosphorus: 54
     vitK: 53
     thiamin: 49
     choline: 47
     vitD: 44
-    iron: 42
+    iron: 41
     magnesium: 41
     potassium: 36
     manganese: 32
@@ -232,7 +232,7 @@ nutrition:
     zinc: 26
     calcium: 13
   processing:
-    minimallyProcessedPct: 93.8
+    minimallyProcessedPct: 93.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -240,24 +240,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.046
+    load: 11.991
     ratios:
-      oligos: 10.903
+      oligos: 10.906
       fructose: 1.614
-      polyols: 0.673
+      polyols: 0.557
       lactose: 0
     perServing:
-      fructan_g: 2.064
+      fructan_g: 2.065
       gos_g: 0.116
       excessFructose_g: 0.242
       lactose_g: 0
       sorbitol_g: 0.143
-      mannitol_g: 0.126
+      mannitol_g: 0.08
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

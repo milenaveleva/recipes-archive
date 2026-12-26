@@ -129,19 +129,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 559
-    energyKj: 2339
-    protein_g: 26.1
-    fat_g: 17.4
-    satFat_g: 3.6
-    carbs_g: 77.7
+    energyKcal: 545
+    energyKj: 2282
+    protein_g: 25.8
+    fat_g: 17.2
+    satFat_g: 3.5
+    carbs_g: 74.6
     fiber_g: 5.4
     sugar_g: 7.5
     sodium_mg: 503
-    availableCarb_g: 72.2
+    availableCarb_g: 69.2
   glycemic:
     gi: 63
-    gl: 46
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
@@ -160,17 +160,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 47.1
-    lim: 7.5
+    nrf: 40.2
+    nr: 47.8
+    lim: 7.7
     penalties:
       satFat: 3.2
       freeSugar: 0.4
-      sodium: 3.9
+      sodium: 4
     coverage: 0.62
     energySources:
       - name: "brown short-grain rice"
-        pct: 52
+        pct: 50
       - name: "eggs"
         pct: 13
       - name: "sesame oil"
@@ -193,39 +193,38 @@ nutrition:
     pantothenicAcid: 26
     copper: 20
     potassium: 18
-    vitE: 17
     manganese: 17
+    vitE: 15
     zinc: 15
     thiamin: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.231
+    load: 3.659
     ratios:
-      oligos: 0.948
+      oligos: 0.957
       fructose: 2.069
-      polyols: 0.591
-      lactose: 0.196
+      polyols: 0.962
+      lactose: 0.3
     perServing:
-      fructan_g: 0.145
-      gos_g: 0.062
+      fructan_g: 0.146
+      gos_g: 0.063
       excessFructose_g: 0.31
-      lactose_g: 0.196
-      sorbitol_g: 0.025
-      mannitol_g: 0.211
+      lactose_g: 0.3
+      sorbitol_g: 0.058
+      mannitol_g: 0.327
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

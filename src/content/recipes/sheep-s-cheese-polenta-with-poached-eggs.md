@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -106,49 +106,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 678
-    energyKj: 2839
+    energyKcal: 668
+    energyKj: 2795
     protein_g: 27.2
     fat_g: 39.1
-    satFat_g: 15.1
-    carbs_g: 57.7
+    satFat_g: 15.3
+    carbs_g: 55.3
     fiber_g: 6.8
-    sugar_g: 2.2
+    sugar_g: 2.1
     sodium_mg: 1474
-    availableCarb_g: 50.9
+    availableCarb_g: 48.5
   glycemic:
     gi: 54
-    gl: 28
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 14
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 10.6
-    nr: 31.2
-    lim: 20.6
+    nrf: 10.8
+    nr: 31.9
+    lim: 21.1
     penalties:
-      satFat: 11.1
+      satFat: 11.5
       freeSugar: 0
-      sodium: 9.4
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
-        pct: 38
+        pct: 37
       - name: "sheep's curd cheese"
         pct: 30
       - name: "extra virgin olive oil"
@@ -170,14 +170,14 @@ nutrition:
     choline: 26
     magnesium: 25
     manganese: 24
-    iron: 23
+    vitE: 23
+    iron: 22
     vitA: 21
-    vitE: 21
     niacin: 21
     folate: 18
   processing:
-    minimallyProcessedPct: 66.9
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 66.5
+    ultraProcessedPct: 3.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -202,6 +202,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

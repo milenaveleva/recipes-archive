@@ -195,16 +195,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 578
-    energyKj: 2417
+    energyKcal: 594
+    energyKj: 2485
     protein_g: 9.7
     fat_g: 27.4
     satFat_g: 4.4
-    carbs_g: 81.7
-    fiber_g: 10.5
+    carbs_g: 83
+    fiber_g: 11.8
     sugar_g: 22.3
     sodium_mg: 570
-    availableCarb_g: 71.1
+    availableCarb_g: 71.2
   glycemic:
     gi: 47
     gl: 33
@@ -220,7 +220,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
@@ -228,12 +228,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 32.3
-    nr: 45.4
-    lim: 13.1
+    nr: 45
+    lim: 12.7
     penalties:
-      satFat: 3.8
-      freeSugar: 5
-      sodium: 4.3
+      satFat: 3.7
+      freeSugar: 4.8
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "tahini"
@@ -262,9 +262,10 @@ nutrition:
     potassium: 23
     calcium: 18
     iron: 18
+    selenium: 15
     vitE: 14
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -272,19 +273,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.641
+    load: 9.191
     ratios:
-      oligos: 3.769
-      fructose: 6.131
-      polyols: 0.626
+      oligos: 3.773
+      fructose: 6.125
+      polyols: 1.18
       lactose: 0
     perServing:
-      fructan_g: 0.605
+      fructan_g: 0.606
       gos_g: 0.338
-      excessFructose_g: 0.92
+      excessFructose_g: 0.919
       lactose_g: 0
-      sorbitol_g: 0.083
-      mannitol_g: 0.168
+      sorbitol_g: 0.104
+      mannitol_g: 0.368
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

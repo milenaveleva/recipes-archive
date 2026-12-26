@@ -103,8 +103,8 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: olive oil
-    grams: 1.8
-    fdcId: 171413
+    grams: 2.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 250 ml vegetable broth
@@ -154,24 +154,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 613
-    energyKj: 2565
-    protein_g: 27.8
-    fat_g: 15.4
-    satFat_g: 2
-    carbs_g: 97.4
-    fiber_g: 13.9
-    sugar_g: 11.9
+    energyKcal: 591
+    energyKj: 2473
+    protein_g: 27.4
+    fat_g: 15.7
+    satFat_g: 2.1
+    carbs_g: 92.1
+    fiber_g: 13.8
+    sugar_g: 10.3
     sodium_mg: 465
-    availableCarb_g: 83
+    availableCarb_g: 78
   glycemic:
     gi: 52
-    gl: 43
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 27
   nutriScore:
     grade: A
     points: -1
@@ -179,35 +179,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 48.1
+    nrf: 43.5
+    nr: 49.7
     lim: 6.3
     penalties:
-      satFat: 1.6
-      freeSugar: 1.3
-      sodium: 3.3
+      satFat: 1.7
+      freeSugar: 1.1
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "cornmeal"
-        pct: 36
+        pct: 34
       - name: "white beans"
         pct: 20
       - name: "plain tofu"
-        pct: 12
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 105
     copper: 93
     thiamin: 70
-    vitK: 46
+    vitK: 47
     folate: 46
     selenium: 46
     iron: 39
@@ -225,24 +225,24 @@ nutrition:
     vitE: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 84.8
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 83.1
+    ultraProcessedPct: 2.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.123
+    load: 33.139
     ratios:
-      oligos: 30.348
-      fructose: 3.53
+      oligos: 30.359
+      fructose: 3.54
       polyols: 2.02
       lactose: 0
     perServing:
       fructan_g: 5.741
-      gos_g: 0.697
-      excessFructose_g: 0.53
+      gos_g: 0.699
+      excessFructose_g: 0.531
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.4

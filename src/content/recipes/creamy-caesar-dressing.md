@@ -41,7 +41,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 216
     milliliters: 236.5888
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 66 g Parmesan, grated
@@ -91,24 +91,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 838
+    energyKcal: 203
+    energyKj: 850
     protein_g: 3.3
     fat_g: 20.1
-    satFat_g: 3.6
-    carbs_g: 2.2
+    satFat_g: 3.9
+    carbs_g: 2.3
     fiber_g: 0.1
     sugar_g: 1
-    sodium_mg: 281
+    sodium_mg: 280
     availableCarb_g: 2.1
   glycemic:
-    gi: 32
+    gi: 31
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 38
   nutriScore:
     grade: E
     points: 19
@@ -123,44 +123,43 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.3
-    nr: 21.8
-    lim: 15.5
+    nrf: 6.5
+    nr: 22.5
+    lim: 16
     penalties:
-      satFat: 8.9
+      satFat: 9.5
       freeSugar: 0.5
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 79
+        pct: 80
       - name: "Parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 19
-    vitK: 10
+    vitE: 21
   processing:
-    minimallyProcessedPct: 81.8
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 82.3
+    ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.099
+    load: 0.121
     ratios:
-      oligos: 0.069
+      oligos: 0.071
       fructose: 0.05
       polyols: 0
-      lactose: 0.008
+      lactose: 0.05
     perServing:
       fructan_g: 0.013
       gos_g: 0.004
       excessFructose_g: 0.02
-      lactose_g: 0.008
+      lactose_g: 0.05
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -170,7 +169,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

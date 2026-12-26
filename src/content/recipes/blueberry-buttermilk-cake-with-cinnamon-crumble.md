@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp ground cinnamon
@@ -97,10 +97,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 386
-    energyKj: 1616
+    energyKj: 1615
     protein_g: 9
     fat_g: 13.3
-    satFat_g: 1.8
+    satFat_g: 1.9
     carbs_g: 60.8
     fiber_g: 6.7
     sugar_g: 26
@@ -128,18 +128,18 @@ nutrition:
     score: 2
     band: poor
     nrf: 16.9
-    nr: 30.8
-    lim: 14
+    nr: 31
+    lim: 14.1
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 9.2
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 39
       - name: "honey"
-        pct: 17
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -149,14 +149,14 @@ nutrition:
     phosphorus: 32
     copper: 28
     selenium: 25
-    vitK: 18
-    vitE: 17
+    vitE: 18
+    vitK: 17
     thiamin: 17
     calcium: 16
     magnesium: 16
     zinc: 16
     niacin: 15
-    iron: 14
+    iron: 13
     riboflavin: 12
     vitB6: 10
   processing:

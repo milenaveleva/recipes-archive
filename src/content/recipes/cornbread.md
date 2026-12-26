@@ -34,10 +34,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp baking powder
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: baking powder
-    grams: 13.8
-    milliliters: 14.7868
+    grams: 18.7
+    milliliters: 20
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, lightly whisked
@@ -86,16 +86,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1182
-    protein_g: 4.9
+    energyKcal: 283
+    energyKj: 1184
+    protein_g: 4.8
     fat_g: 11.9
-    satFat_g: 1.9
-    carbs_g: 41
+    satFat_g: 2.1
+    carbs_g: 40.6
     fiber_g: 2.9
     sugar_g: 7.8
-    sodium_mg: 188
-    availableCarb_g: 38.1
+    sodium_mg: 226
+    availableCarb_g: 37.8
   glycemic:
     gi: 64
     gl: 24
@@ -103,10 +103,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -117,13 +117,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.3
-    nr: 22.6
-    lim: 10.4
+    nrf: 12.8
+    nr: 24
+    lim: 11.2
     penalties:
-      satFat: 3.4
+      satFat: 3.7
       freeSugar: 4.1
-      sodium: 2.9
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -131,33 +131,34 @@ nutrition:
       - name: "brown rice flour"
         pct: 29
       - name: "polenta"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 41
-    phosphorus: 19
-    vitE: 13
+    phosphorus: 23
+    vitE: 14
+    calcium: 11
     vitB6: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 89
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 89.1
+    ultraProcessedPct: 3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.185
+    load: 5.191
     ratios:
-      oligos: 0.126
+      oligos: 0.138
       fructose: 5.122
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.013
-      gos_g: 0.025
+      fructan_g: 0.015
+      gos_g: 0.027
       excessFructose_g: 0.768
       lactose_g: 0
       sorbitol_g: 0
@@ -168,6 +169,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

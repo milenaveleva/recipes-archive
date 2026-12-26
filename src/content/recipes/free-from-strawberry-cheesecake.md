@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 500 g plant-based mascarpone alternative
@@ -88,7 +88,7 @@ ingredients:
     quantity: 1
     item: finely grated zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -126,18 +126,18 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 361
-    energyKj: 1509
+    energyKcal: 365
+    energyKj: 1526
     protein_g: 5.4
     fat_g: 26.2
-    satFat_g: 12.2
+    satFat_g: 12.4
     carbs_g: 27.7
-    fiber_g: 2.1
+    fiber_g: 2.2
     sugar_g: 14.5
     sodium_mg: 156
     availableCarb_g: 25.5
@@ -162,17 +162,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 35.6
-    lim: 25.5
+    nrf: 10.7
+    nr: 36.1
+    lim: 25.4
     penalties:
-      satFat: 17
-      freeSugar: 6.7
+      satFat: 16.9
+      freeSugar: 6.6
       sodium: 1.9
     coverage: 0.91
     energySources:
       - name: "plant-based mascarpone alternative"
-        pct: 43
+        pct: 42
       - name: "whole-wheat crackers"
         pct: 20
       - name: "extra virgin olive oil"
@@ -180,31 +180,31 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 55
+    vitC: 58
     manganese: 21
     vitA: 18
-    vitE: 15
+    vitE: 16
     copper: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 24.1
-    ultraProcessedPct: 50
+    minimallyProcessedPct: 24.8
+    ultraProcessedPct: 49.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.334
+    load: 4.044
     ratios:
-      oligos: 0.819
-      fructose: 3.287
+      oligos: 0.82
+      fructose: 2.997
       polyols: 0
       lactose: 1.276
     perServing:
       fructan_g: 0.083
       gos_g: 0.136
-      excessFructose_g: 0.493
+      excessFructose_g: 0.449
       lactose_g: 1.276
       sorbitol_g: 0
       mannitol_g: 0
@@ -215,7 +215,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

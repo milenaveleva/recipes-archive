@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 400 g Gouda
@@ -109,18 +109,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1860
-    protein_g: 19.5
+    energyKcal: 438
+    energyKj: 1834
+    protein_g: 18.9
     fat_g: 32.2
-    satFat_g: 13.3
+    satFat_g: 13.5
     carbs_g: 20
     fiber_g: 3.3
     sugar_g: 1.1
     sodium_mg: 429
     availableCarb_g: 16.6
   glycemic:
-    gi: 52
+    gi: 53
     gl: 9
     giBand: low
     glBand: low
@@ -134,27 +134,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 17.3
-    nr: 36.5
-    lim: 19.2
+    nrf: 17.4
+    nr: 37
+    lim: 19.6
     penalties:
-      satFat: 15
+      satFat: 15.4
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "Gouda"
         pct: 44
       - name: "whole-wheat flour"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -165,32 +165,32 @@ nutrition:
     zinc: 29
     riboflavin: 27
     copper: 26
+    vitE: 23
     vitB12: 23
-    vitE: 22
     pantothenicAcid: 22
     vitA: 15
     niacin: 15
     thiamin: 14
     magnesium: 14
-    iron: 13
+    iron: 12
     vitC: 11
     vitB6: 11
     folate: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 46.9
-    ultraProcessedPct: 8.5
+    minimallyProcessedPct: 46.5
+    ultraProcessedPct: 8.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.947
+    load: 1.914
     ratios:
       oligos: 1.71
       fructose: 0.113
-      polyols: 0.361
+      polyols: 0.294
       lactose: 0
     perServing:
       fructan_g: 0.287
@@ -198,15 +198,16 @@ nutrition:
       excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0.011
-      mannitol_g: 0.061
+      mannitol_g: 0.048
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

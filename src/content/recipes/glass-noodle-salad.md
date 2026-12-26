@@ -168,19 +168,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 801
-    energyKj: 3353
-    protein_g: 25
-    fat_g: 36.6
-    satFat_g: 5
-    carbs_g: 101.8
-    fiber_g: 11.8
-    sugar_g: 15.8
-    sodium_mg: 624
-    availableCarb_g: 89.4
+    energyKcal: 787
+    energyKj: 3293
+    protein_g: 23.9
+    fat_g: 36.1
+    satFat_g: 4.9
+    carbs_g: 97.7
+    fiber_g: 11.4
+    sugar_g: 15.5
+    sodium_mg: 620
+    availableCarb_g: 85.6
   glycemic:
     gi: 36
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -188,7 +188,7 @@ nutrition:
     measuredGiPct: 10
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -200,9 +200,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 52.8
-    lim: 8
+    nrf: 44.9
+    nr: 52.9
+    lim: 8.1
     penalties:
       satFat: 3.1
       freeSugar: 1.5
@@ -210,36 +210,36 @@ nutrition:
     coverage: 1
     energySources:
       - name: "glass noodles"
-        pct: 35
+        pct: 33
       - name: "roasted peanuts"
-        pct: 26
+        pct: 28
       - name: "shelled edamame"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 125
-    copper: 100
+    copper: 99
     manganese: 88
     folate: 87
     vitK: 83
     vitA: 53
-    thiamin: 49
-    niacin: 44
+    thiamin: 46
+    niacin: 43
     magnesium: 40
     vitE: 38
-    iron: 38
     riboflavin: 36
-    vitB6: 36
-    pantothenicAcid: 31
+    vitB6: 35
+    iron: 35
     phosphorus: 31
     zinc: 31
+    pantothenicAcid: 30
     choline: 29
     potassium: 25
     selenium: 19
     calcium: 12
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -247,28 +247,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.233
+    load: 15.706
     ratios:
-      oligos: 12.939
-      fructose: 4.325
-      polyols: 0.263
+      oligos: 12.943
+      fructose: 4.303
+      polyols: 1.223
       lactose: 0
     perServing:
-      fructan_g: 1.695
+      fructan_g: 1.696
       gos_g: 1.518
-      excessFructose_g: 0.649
+      excessFructose_g: 0.645
       lactose_g: 0
-      sorbitol_g: 0.024
-      mannitol_g: 0.081
+      sorbitol_g: 0.067
+      mannitol_g: 0.422
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

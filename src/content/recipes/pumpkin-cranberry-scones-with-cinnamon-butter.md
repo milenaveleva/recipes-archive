@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp honey
@@ -152,7 +152,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 118 g canned pumpkin purée
@@ -195,11 +195,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1634
+    energyKcal: 397
+    energyKj: 1661
     protein_g: 3.6
     fat_g: 22.9
-    satFat_g: 3.4
+    satFat_g: 3.8
     carbs_g: 45.3
     fiber_g: 2.2
     sugar_g: 14
@@ -228,11 +228,11 @@ nutrition:
     score: 2
     band: poor
     nrf: 9.4
-    nr: 20.5
-    lim: 11.1
+    nr: 20.8
+    lim: 11.4
     penalties:
-      satFat: 4.3
-      freeSugar: 5.1
+      satFat: 4.7
+      freeSugar: 5
       sodium: 1.6
     coverage: 1
     energySources:
@@ -241,12 +241,12 @@ nutrition:
       - name: "brown rice flour"
         pct: 34
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 72
-    vitE: 24
+    vitE: 28
     phosphorus: 20
     vitB6: 15
     niacin: 13
@@ -257,7 +257,7 @@ nutrition:
     thiamin: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 95.2
+    minimallyProcessedPct: 95.3
     ultraProcessedPct: 0.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -289,7 +289,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

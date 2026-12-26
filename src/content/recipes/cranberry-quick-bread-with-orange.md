@@ -76,7 +76,7 @@ ingredients:
     note: cooled
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 ml orange juice
@@ -134,16 +134,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 984
-    protein_g: 3.2
+    energyKcal: 237
+    energyKj: 993
+    protein_g: 3.1
     fat_g: 9.2
-    satFat_g: 1.3
+    satFat_g: 1.4
     carbs_g: 36.8
-    fiber_g: 1.9
-    sugar_g: 13.1
+    fiber_g: 2.6
+    sugar_g: 12.1
     sodium_mg: 85
-    availableCarb_g: 34.9
+    availableCarb_g: 34.2
   glycemic:
     gi: 63
     gl: 22
@@ -151,10 +151,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -163,37 +163,36 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.5
-    nr: 21.2
-    lim: 12.7
+    nrf: 9.6
+    nr: 22.4
+    lim: 12.8
     penalties:
-      satFat: 2.8
-      freeSugar: 8.3
+      satFat: 3
+      freeSugar: 8.2
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 40
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 23
       - name: "honey"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 54
     copper: 15
     phosphorus: 13
+    vitE: 12
     vitB6: 12
-    vitE: 11
-    thiamin: 10
     niacin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

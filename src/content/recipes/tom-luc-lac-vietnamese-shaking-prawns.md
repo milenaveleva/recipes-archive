@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp sunflower oil
@@ -127,7 +127,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: "60 ml lime juice (2 limes: one juiced for the dip, one in wedges)"
@@ -144,24 +144,24 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 726
-    energyKj: 3039
-    protein_g: 38.3
-    fat_g: 24.3
+    energyKcal: 714
+    energyKj: 2987
+    protein_g: 36.8
+    fat_g: 24.1
     satFat_g: 3.5
-    carbs_g: 92.6
-    fiber_g: 7.4
-    sugar_g: 20.7
-    sodium_mg: 1106
-    availableCarb_g: 85.2
+    carbs_g: 91.1
+    fiber_g: 7.1
+    sugar_g: 21.5
+    sodium_mg: 1104
+    availableCarb_g: 84
   glycemic:
-    gi: 59
-    gl: 51
+    gi: 58
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 1
@@ -169,26 +169,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 53.4
-    lim: 13.1
+    nrf: 41.6
+    nr: 55
+    lim: 13.4
     penalties:
-      satFat: 2.4
-      freeSugar: 4.1
-      sodium: 6.6
+      satFat: 2.5
+      freeSugar: 4.2
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 40
+        pct: 38
       - name: "prawns"
-        pct: 20
+        pct: 19
       - name: "sunflower oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -196,11 +196,11 @@ nutrition:
   micronutrients:
     manganese: 138
     vitE: 71
-    magnesium: 62
+    magnesium: 61
     copper: 46
-    vitC: 40
+    vitC: 45
     vitB6: 39
-    iron: 39
+    iron: 38
     thiamin: 37
     niacin: 37
     potassium: 31
@@ -209,11 +209,11 @@ nutrition:
     calcium: 26
     zinc: 24
     pantothenicAcid: 22
+    vitA: 21
     folate: 20
     riboflavin: 17
-    vitA: 16
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -221,15 +221,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.009
+    load: 23.017
     ratios:
-      oligos: 20.066
+      oligos: 20.074
       fructose: 5.885
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.9
-      gos_g: 0.147
+      fructan_g: 3.901
+      gos_g: 0.148
       excessFructose_g: 0.883
       lactose_g: 0
       sorbitol_g: 0
@@ -242,9 +242,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

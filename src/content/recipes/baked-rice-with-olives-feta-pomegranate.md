@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 100 g Castelvetrano olives, pitted and coarsely chopped
@@ -82,7 +82,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp garlic-infused olive oil, for drizzling
@@ -93,7 +93,7 @@ ingredients:
     note: for drizzling
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: 10 g mint, fresh, coarsely chopped
@@ -136,16 +136,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1272
-    protein_g: 6.9
-    fat_g: 19.9
-    satFat_g: 4.8
-    carbs_g: 26
+    energyKcal: 300
+    energyKj: 1254
+    protein_g: 6.6
+    fat_g: 19.8
+    satFat_g: 4.9
+    carbs_g: 24.8
     fiber_g: 2.1
     sugar_g: 1.9
     sodium_mg: 477
-    availableCarb_g: 23.8
+    availableCarb_g: 22.8
   glycemic:
     gi: 69
     gl: 16
@@ -169,16 +169,16 @@ nutrition:
     score: 1
     band: poor
     nrf: 8.4
-    nr: 23.1
-    lim: 14.7
+    nr: 23.5
+    lim: 15.2
     penalties:
-      satFat: 7.9
+      satFat: 8.2
       freeSugar: 0
-      sodium: 6.8
-    coverage: 1
+      sodium: 6.9
+    coverage: 0.99
     energySources:
       - name: "brown basmati rice"
-        pct: 36
+        pct: 34
       - name: "garlic-infused olive oil"
         pct: 20
       - name: "feta cheese"
@@ -189,16 +189,16 @@ nutrition:
     manganese: 29
     copper: 25
     vitK: 16
+    vitE: 15
     niacin: 15
     selenium: 15
-    vitE: 14
     phosphorus: 14
     riboflavin: 13
     thiamin: 12
     magnesium: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 79.4
+    minimallyProcessedPct: 79.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

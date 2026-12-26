@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 100 g rocket
@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g feta cheese
@@ -129,24 +129,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2040
-    protein_g: 24.9
-    fat_g: 20.9
-    satFat_g: 8.9
-    carbs_g: 62
-    fiber_g: 15.3
-    sugar_g: 32.5
-    sodium_mg: 982
-    availableCarb_g: 44.5
+    energyKcal: 514
+    energyKj: 2151
+    protein_g: 25.2
+    fat_g: 21
+    satFat_g: 9
+    carbs_g: 64.5
+    fiber_g: 15
+    sugar_g: 33.9
+    sodium_mg: 980
+    availableCarb_g: 47.4
   glycemic:
-    gi: 31
+    gi: 30
     gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 32
   nutriScore:
     grade: A
     points: -5
@@ -154,71 +154,71 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 10
     band: excellent
-    nrf: 188.2
-    nr: 206
-    lim: 17.8
+    nrf: 185.9
+    nr: 203
+    lim: 17
     penalties:
-      satFat: 9.1
+      satFat: 8.7
       freeSugar: 0
-      sodium: 8.8
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 28
+        pct: 26
       - name: "Hokkaido pumpkin"
-        pct: 13
-      - name: "Brussels sprouts"
+        pct: 15
+      - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 608
+    vitC: 616
     vitK: 253
-    vitA: 169
+    vitA: 177
     vitB6: 104
     riboflavin: 102
     copper: 87
     folate: 80
     manganese: 80
-    vitE: 68
-    potassium: 64
+    vitE: 75
+    potassium: 65
     pantothenicAcid: 59
     thiamin: 54
     phosphorus: 47
     niacin: 42
     magnesium: 41
     zinc: 41
-    iron: 37
     vitB12: 35
-    calcium: 34
+    iron: 35
+    calcium: 33
     selenium: 21
     choline: 16
   processing:
-    minimallyProcessedPct: 67.7
-    ultraProcessedPct: 4.6
+    minimallyProcessedPct: 69.6
+    ultraProcessedPct: 4.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.315
+    load: 19.649
     ratios:
-      oligos: 8.256
-      fructose: 6.417
+      oligos: 8.257
+      fructose: 9.75
       polyols: 5.718
       lactose: 0.105
     perServing:
-      fructan_g: 1.469
+      fructan_g: 1.47
       gos_g: 0.228
-      excessFructose_g: 0.962
+      excessFructose_g: 1.462
       lactose_g: 0.105
       sorbitol_g: 0.298
       mannitol_g: 1.989
@@ -232,6 +232,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

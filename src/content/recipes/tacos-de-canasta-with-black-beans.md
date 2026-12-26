@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2064
-    protein_g: 11.9
+    energyKcal: 486
+    energyKj: 2033
+    protein_g: 11.7
     fat_g: 25.3
     satFat_g: 2.7
-    carbs_g: 58.7
+    carbs_g: 57.9
     fiber_g: 10.3
     sugar_g: 3.4
     sodium_mg: 16
-    availableCarb_g: 48.4
+    availableCarb_g: 47.6
   glycemic:
     gi: 43
     gl: 21
@@ -120,7 +120,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -3
@@ -128,32 +128,32 @@ nutrition:
     version: "2023"
     coverage: 0.72
   inflammation:
-    score: -1.3
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.5
-    nr: 43.4
-    lim: 2.9
+    nrf: 37.8
+    nr: 40.7
+    lim: 3
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0.1
       sodium: 0.1
     coverage: 0.72
     energySources:
       - name: "sunflower oil"
-        pct: 41
+        pct: 43
       - name: "corn tortillas"
-        pct: 29
+        pct: 30
       - name: "black beans"
-        pct: 23
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 68
+    vitE: 52
     folate: 49
     copper: 41
     manganese: 33
@@ -169,7 +169,7 @@ nutrition:
     riboflavin: 11
     niacin: 11
   processing:
-    minimallyProcessedPct: 70.8
+    minimallyProcessedPct: 70.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -51,9 +51,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp honey
@@ -125,10 +125,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1458
-    energyKj: 6100
-    protein_g: 33.3
-    fat_g: 106.9
+    energyKcal: 1446
+    energyKj: 6050
+    protein_g: 32.3
+    fat_g: 106.7
     satFat_g: 47.5
     carbs_g: 96.9
     fiber_g: 15.6
@@ -157,11 +157,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.1
+    nrf: 3.9
     nr: 24.9
-    lim: 20.8
+    lim: 21
     penalties:
-      satFat: 16.3
+      satFat: 16.4
       freeSugar: 1.8
       sodium: 2.7
     coverage: 1
@@ -170,12 +170,10 @@ nutrition:
         pct: 67
       - name: "camembert cheeses"
         pct: 20
-      - name: "red onions"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 58
+    vitE: 57
     vitA: 54
     calcium: 43
     riboflavin: 39
@@ -184,7 +182,7 @@ nutrition:
     vitB12: 31
     magnesium: 31
     pantothenicAcid: 27
-    iron: 26
+    iron: 25
     zinc: 25
     potassium: 20
     manganese: 19
@@ -192,19 +190,19 @@ nutrition:
     vitB6: 16
     folate: 16
   processing:
-    minimallyProcessedPct: 12.9
-    ultraProcessedPct: 66.7
+    minimallyProcessedPct: 12.7
+    ultraProcessedPct: 67.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.657
+    load: 47.658
     ratios:
       oligos: 44.901
       fructose: 5.511
-      polyols: 0.001
+      polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 8.408

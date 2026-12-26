@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the moulds
@@ -41,7 +41,7 @@ ingredients:
     note: for greasing the moulds
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -81,15 +81,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1896
+    energyKcal: 452
+    energyKj: 1892
     protein_g: 8.7
     fat_g: 28.9
-    satFat_g: 9.3
+    satFat_g: 9.6
     carbs_g: 41.5
     fiber_g: 4.3
     sugar_g: 26.7
-    sodium_mg: 61
+    sodium_mg: 60
     availableCarb_g: 37.2
   glycemic:
     gi: 58
@@ -106,36 +106,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 2.4
-    nr: 25
-    lim: 22.6
+    nrf: 2.5
+    nr: 25.4
+    lim: 22.9
     penalties:
-      satFat: 10.3
+      satFat: 10.6
       freeSugar: 11.7
       sodium: 0.6
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "dark chocolate"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 60
     manganese: 43
     selenium: 30
-    iron: 26
+    iron: 25
+    vitE: 20
     magnesium: 19
-    vitE: 18
     choline: 17
     riboflavin: 16
     phosphorus: 16
@@ -143,8 +143,8 @@ nutrition:
     vitB12: 14
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 67
-    ultraProcessedPct: 33
+    minimallyProcessedPct: 68.1
+    ultraProcessedPct: 31.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -169,8 +169,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

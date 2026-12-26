@@ -125,8 +125,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1811
+    energyKcal: 455
+    energyKj: 1903
     protein_g: 37.9
     fat_g: 24.9
     satFat_g: 3.6
@@ -145,7 +145,7 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 0.96
@@ -157,19 +157,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.6
-    nr: 72.1
-    lim: 11.6
+    nrf: 57.7
+    nr: 68.7
+    lim: 11
     penalties:
-      satFat: 4.1
-      freeSugar: 3.7
-      sodium: 3.8
+      satFat: 3.9
+      freeSugar: 3.5
+      sodium: 3.6
     coverage: 0.96
     energySources:
       - name: "extra-firm tofu"
-        pct: 67
+        pct: 68
       - name: "tahini"
-        pct: 20
+        pct: 19
       - name: "honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,7 +178,7 @@ nutrition:
     manganese: 119
     copper: 115
     calcium: 113
-    selenium: 65
+    selenium: 70
     thiamin: 44
     phosphorus: 41
     iron: 38
@@ -191,7 +191,7 @@ nutrition:
     niacin: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 28.8
+    minimallyProcessedPct: 28.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -199,11 +199,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.748
+    load: 7.751
     ratios:
       oligos: 6.453
-      fructose: 2.571
-      polyols: 0.019
+      fructose: 2.576
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 1.016

@@ -45,11 +45,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1408
-    protein_g: 30.3
-    fat_g: 23
-    satFat_g: 4.8
+    energyKcal: 287
+    energyKj: 1199
+    protein_g: 28.8
+    fat_g: 19
+    satFat_g: 3.8
     carbs_g: 0
     fiber_g: 0
     sugar_g: 0
@@ -57,7 +57,7 @@ nutrition:
     availableCarb_g: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 0.99
@@ -66,21 +66,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27
-    nr: 38.8
-    lim: 11.7
+    score: 5
+    band: moderate
+    nrf: 32.3
+    nr: 44.5
+    lim: 12.2
     penalties:
-      satFat: 7.1
+      satFat: 6.8
       freeSugar: 0
-      sodium: 4.6
+      sodium: 5.4
     coverage: 0.99
     energySources:
       - name: "salmon fillet"
-        pct: 92
+        pct: 90
       - name: "canola oil"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -126,7 +126,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Nutri-Score 2023

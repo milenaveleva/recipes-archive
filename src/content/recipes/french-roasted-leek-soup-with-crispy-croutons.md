@@ -50,7 +50,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 41.1
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 ml vegetable broth (with a squeeze of lemon juice)
@@ -89,8 +89,8 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
-    fdcId: 171413
+    grams: 27
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp thyme
@@ -123,11 +123,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 529
-    energyKj: 2212
+    energyKcal: 520
+    energyKj: 2175
     protein_g: 11
-    fat_g: 24.6
-    satFat_g: 3.2
+    fat_g: 23.9
+    satFat_g: 3.4
     carbs_g: 68.9
     fiber_g: 7.1
     sugar_g: 8.3
@@ -155,31 +155,31 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.9
-    nr: 40.6
-    lim: 10.6
+    nrf: 30.5
+    nr: 41.5
+    lim: 11
     penalties:
-      satFat: 3
+      satFat: 3.3
       freeSugar: 0.2
-      sodium: 7.4
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 29
       - name: "whole-wheat baguette"
         pct: 28
       - name: "leeks"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 73
+    vitK: 72
     copper: 51
     folate: 44
+    vitE: 43
     thiamin: 43
     vitB6: 43
     manganese: 43
-    vitE: 41
     selenium: 40
     vitC: 30
     iron: 26
@@ -193,23 +193,23 @@ nutrition:
     pantothenicAcid: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 59
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 59.1
+    ultraProcessedPct: 11.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 51.828
+    load: 51.835
     ratios:
-      oligos: 49.795
+      oligos: 49.803
       fructose: 4.065
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 9.524
-      gos_g: 0.527
+      gos_g: 0.529
       excessFructose_g: 0.61
       lactose_g: 0
       sorbitol_g: 0

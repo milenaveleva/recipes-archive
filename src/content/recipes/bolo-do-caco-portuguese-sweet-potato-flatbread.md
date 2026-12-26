@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -84,18 +84,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1725
+    energyKcal: 391
+    energyKj: 1638
     protein_g: 13.9
     fat_g: 8.6
-    satFat_g: 1.2
-    carbs_g: 70.7
-    fiber_g: 10.3
-    sugar_g: 2.7
+    satFat_g: 1.3
+    carbs_g: 69.7
+    fiber_g: 10.2
+    sugar_g: 2.4
     sodium_mg: 21
-    availableCarb_g: 60.5
+    availableCarb_g: 59.5
   glycemic:
-    gi: 66
+    gi: 67
     gl: 40
     giBand: medium
     glBand: high
@@ -109,26 +109,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 41.1
-    lim: 1.7
+    nrf: 41.4
+    nr: 43.4
+    lim: 1.9
     penalties:
-      satFat: 1.5
+      satFat: 1.7
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat bread flour"
-        pct: 75
+        pct: 74
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
       - name: "sweet potato"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,7 +150,7 @@ nutrition:
     folate: 15
     riboflavin: 14
     vitC: 12
-    vitE: 11
+    vitE: 12
     potassium: 10
   processing:
     minimallyProcessedPct: 100
@@ -187,6 +187,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -177,16 +177,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2717
-    protein_g: 48.3
+    energyKcal: 644
+    energyKj: 2696
+    protein_g: 46.2
     fat_g: 36.5
     satFat_g: 4
-    carbs_g: 34
+    carbs_g: 33
     fiber_g: 2.3
     sugar_g: 7
     sodium_mg: 1809
-    availableCarb_g: 31.6
+    availableCarb_g: 30.7
   glycemic:
     gi: 32
     gl: 10
@@ -200,49 +200,50 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 0.88
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 41.8
-    lim: 16.1
+    nrf: 24.2
+    nr: 40.5
+    lim: 16.2
     penalties:
-      satFat: 3
-      freeSugar: 0.9
-      sodium: 12.1
-    coverage: 0.92
+      satFat: 3.1
+      freeSugar: 1
+      sodium: 12.2
+    coverage: 0.88
     energySources:
       - name: "canola oil"
         pct: 29
       - name: "skin-on cod fillets"
-        pct: 27
+        pct: 25
       - name: "soba noodles"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 42
+    vitE: 35
     manganese: 31
     magnesium: 29
+    vitB6: 28
     potassium: 28
     vitC: 24
     vitA: 23
     vitK: 20
     copper: 20
+    thiamin: 18
     folate: 17
+    riboflavin: 14
     iron: 13
-    thiamin: 12
-    vitB6: 11
     zinc: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 0.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -250,16 +251,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.302
+    load: 4.483
     ratios:
-      oligos: 4.031
-      fructose: 0.307
+      oligos: 4.285
+      fructose: 0.16
       polyols: 0.236
       lactose: 0
     perServing:
-      fructan_g: 0.74
-      gos_g: 0.098
-      excessFructose_g: 0.046
+      fructan_g: 0.739
+      gos_g: 0.149
+      excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0.026
@@ -267,10 +268,10 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

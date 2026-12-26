@@ -22,7 +22,7 @@ ingredients:
     quantity: 4
     item: round zucchini
     grams: 600
-    fdcId: 2685568
+    fdcId: 169291
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -80,7 +80,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -92,18 +92,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1928
-    protein_g: 20.5
-    fat_g: 9.6
-    satFat_g: 1.6
-    carbs_g: 83.9
-    fiber_g: 16.5
-    sugar_g: 17.2
-    sodium_mg: 22
-    availableCarb_g: 67.4
+    energyKcal: 469
+    energyKj: 1962
+    protein_g: 21
+    fat_g: 9.9
+    satFat_g: 1.8
+    carbs_g: 82.5
+    fiber_g: 17.3
+    sugar_g: 16.7
+    sodium_mg: 46
+    availableCarb_g: 65.2
   glycemic:
-    gi: 47
+    gi: 48
     gl: 31
     giBand: low
     glBand: medium
@@ -117,50 +117,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65.7
-    nr: 67.6
-    lim: 2
+    nrf: 68
+    nr: 70.3
+    lim: 2.3
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 0
-      sodium: 0.2
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "buckwheat groats"
-        pct: 38
+        pct: 37
       - name: "white beans"
-        pct: 27
+        pct: 25
       - name: "olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 113
-    manganese: 107
-    magnesium: 58
-    vitC: 52
+    manganese: 111
+    copper: 110
+    vitC: 60
+    magnesium: 60
     vitB6: 49
-    vitK: 47
-    folate: 42
-    potassium: 40
+    vitK: 46
+    folate: 43
+    potassium: 42
     riboflavin: 39
-    phosphorus: 36
-    thiamin: 35
-    zinc: 34
+    phosphorus: 37
+    thiamin: 36
+    zinc: 36
+    iron: 34
     niacin: 33
     pantothenicAcid: 33
-    iron: 31
     selenium: 21
-    choline: 17
-    calcium: 14
-    vitE: 11
+    choline: 18
+    vitE: 12
+    calcium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -170,16 +170,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.714
+    load: 26.944
     ratios:
-      oligos: 20.452
-      fructose: 12.183
-      polyols: 0.342
+      oligos: 20.524
+      fructose: 12.499
+      polyols: 0.343
       lactose: 0
     perServing:
-      fructan_g: 3.8
+      fructan_g: 3.814
       gos_g: 0.738
-      excessFructose_g: 1.827
+      excessFructose_g: 1.875
       lactose_g: 0
       sorbitol_g: 0.019
       mannitol_g: 0.05

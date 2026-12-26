@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -138,24 +138,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1788
-    protein_g: 40.4
-    fat_g: 16
-    satFat_g: 2.7
-    carbs_g: 33.4
+    energyKcal: 392
+    energyKj: 1640
+    protein_g: 33.4
+    fat_g: 15.9
+    satFat_g: 2.8
+    carbs_g: 32.4
     fiber_g: 7.3
-    sugar_g: 8.3
+    sugar_g: 8.1
     sodium_mg: 634
-    availableCarb_g: 26.1
+    availableCarb_g: 25.1
   glycemic:
-    gi: 24
+    gi: 26
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: -2
@@ -163,41 +163,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 7
     band: high
-    nrf: 55.5
-    nr: 65.2
-    lim: 9.7
+    nrf: 56.3
+    nr: 67
+    lim: 10.8
     penalties:
-      satFat: 3.1
+      satFat: 3.6
       freeSugar: 0.1
-      sodium: 6.4
+      sodium: 7
     coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 32
-      - name: "cod fillet"
-        pct: 27
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
+      - name: "cod fillet"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 213
+    vitK: 212
     manganese: 93
     folate: 43
     copper: 41
     vitA: 34
-    vitE: 31
+    vitE: 30
     magnesium: 27
-    iron: 26
     riboflavin: 25
     vitB6: 25
+    iron: 25
     potassium: 25
     choline: 21
     thiamin: 19
@@ -209,7 +209,7 @@ nutrition:
     niacin: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 93.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,9 +217,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.093
+    load: 12.098
     ratios:
-      oligos: 11.471
+      oligos: 11.475
       fructose: 1.233
       polyols: 0.011
       lactose: 0

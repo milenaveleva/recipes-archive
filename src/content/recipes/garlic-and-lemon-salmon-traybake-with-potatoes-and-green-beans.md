@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp dried dill
@@ -89,7 +89,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice
@@ -114,19 +114,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2328
-    protein_g: 35.1
-    fat_g: 33
-    satFat_g: 6.4
-    carbs_g: 30.5
+    energyKcal: 507
+    energyKj: 2123
+    protein_g: 33.6
+    fat_g: 29
+    satFat_g: 5.7
+    carbs_g: 30.6
     fiber_g: 5.1
-    sugar_g: 4.1
+    sugar_g: 3.8
     sodium_mg: 106
     availableCarb_g: 25.4
   glycemic:
-    gi: 49
-    gl: 12
+    gi: 50
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
@@ -134,33 +134,33 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 48.7
+    nrf: 46.5
+    nr: 53.2
     lim: 6.7
     penalties:
-      satFat: 5.7
-      freeSugar: 0.1
-      sodium: 0.8
+      satFat: 5.6
+      freeSugar: 0.2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 56
+        pct: 52
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 22
       - name: "floury potatoes"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,9 +170,9 @@ nutrition:
     vitB6: 82
     selenium: 68
     vitD: 66
-    vitC: 51
+    vitC: 52
     pantothenicAcid: 48
-    vitE: 43
+    vitE: 45
     thiamin: 38
     phosphorus: 38
     copper: 32
@@ -181,8 +181,8 @@ nutrition:
     choline: 27
     magnesium: 23
     folate: 20
-    manganese: 20
-    iron: 18
+    manganese: 19
+    iron: 17
     vitA: 13
     zinc: 11
   processing:
@@ -194,16 +194,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.18
+    load: 2.184
     ratios:
-      oligos: 1.895
-      fructose: 0.146
+      oligos: 1.896
+      fructose: 0.152
       polyols: 0.425
       lactose: 0
     perServing:
-      fructan_g: 0.369
+      fructan_g: 0.37
       gos_g: 0.01
-      excessFructose_g: 0.022
+      excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0.102
       mannitol_g: 0.068
@@ -211,7 +211,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

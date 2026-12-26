@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 400
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 30 g capers, drained
@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 20 g basil, fresh
@@ -105,24 +105,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2006
-    protein_g: 17
-    fat_g: 19.1
-    satFat_g: 4.1
-    carbs_g: 65.6
-    fiber_g: 9.5
-    sugar_g: 5.8
-    sodium_mg: 332
-    availableCarb_g: 56.1
+    energyKcal: 483
+    energyKj: 2021
+    protein_g: 17.1
+    fat_g: 19.2
+    satFat_g: 4.3
+    carbs_g: 65.1
+    fiber_g: 9.2
+    sugar_g: 6.8
+    sodium_mg: 330
+    availableCarb_g: 55.8
   glycemic:
-    gi: 48
-    gl: 27
+    gi: 46
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -130,24 +130,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
-    nr: 39.8
-    lim: 7.3
+    nrf: 34.7
+    nr: 42.2
+    lim: 7.5
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 0
       sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 59
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 25
       - name: "Parmesan"
@@ -158,22 +158,23 @@ nutrition:
     selenium: 119
     manganese: 114
     copper: 52
+    vitC: 35
     niacin: 32
-    vitC: 29
     phosphorus: 29
     vitK: 27
     magnesium: 27
     zinc: 27
     thiamin: 23
-    vitE: 18
+    vitE: 21
     pantothenicAcid: 18
-    iron: 18
     vitB6: 17
+    iron: 17
     riboflavin: 16
     folate: 15
     calcium: 15
+    vitA: 13
   processing:
-    minimallyProcessedPct: 89.4
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,14 +182,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.477
+    load: 4.483
     ratios:
-      oligos: 3.283
+      oligos: 3.289
       fructose: 2.371
       polyols: 0.002
       lactose: 0.014
     perServing:
-      fructan_g: 0.675
+      fructan_g: 0.676
       gos_g: 0.038
       excessFructose_g: 0.356
       lactose_g: 0.014
@@ -198,13 +199,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

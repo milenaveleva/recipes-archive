@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -115,8 +115,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 349
+    energyKcal: 86
+    energyKj: 360
     protein_g: 1.5
     fat_g: 6.1
     satFat_g: 0.7
@@ -135,7 +135,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -146,21 +146,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 27.7
-    lim: 11.9
+    nrf: 15.3
+    nr: 27.1
+    lim: 11.7
     penalties:
       satFat: 4.3
-      freeSugar: 7.4
+      freeSugar: 7.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "hazelnuts"
-        pct: 39
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 16
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,7 +193,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 172
     milliliters: 188.5317
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g honey
@@ -84,11 +84,11 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 646
+    energyKcal: 153
+    energyKj: 640
     protein_g: 2.5
     fat_g: 9.2
-    satFat_g: 2.6
+    satFat_g: 2.7
     carbs_g: 16
     fiber_g: 1.9
     sugar_g: 7.3
@@ -104,56 +104,56 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 6.2
-    nr: 24.2
-    lim: 18
+    nrf: 6.4
+    nr: 24.9
+    lim: 18.5
     penalties:
-      satFat: 8.3
+      satFat: 8.7
       freeSugar: 9.2
       sodium: 0.5
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "dark chocolate chips"
-        pct: 26
+        pct: 25
       - name: "whole-wheat flour"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
     copper: 19
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 25.8
+    minimallyProcessedPct: 74.9
+    ultraProcessedPct: 25.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.592
+    load: 2.58
     ratios:
       oligos: 0.477
-      fructose: 2.353
+      fructose: 2.341
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.107
       gos_g: 0.036
-      excessFructose_g: 0.353
+      excessFructose_g: 0.351
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -162,7 +162,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g fat-free Greek yogurt
@@ -126,16 +126,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 712
-    protein_g: 2.7
+    energyKcal: 167
+    energyKj: 699
+    protein_g: 2.6
     fat_g: 9.7
-    satFat_g: 2.7
-    carbs_g: 19.8
-    fiber_g: 3.3
-    sugar_g: 12.5
+    satFat_g: 2.8
+    carbs_g: 18.8
+    fiber_g: 3.1
+    sugar_g: 12
     sodium_mg: 633
-    availableCarb_g: 16.5
+    availableCarb_g: 15.7
   glycemic:
     gi: 37
     gl: 6
@@ -143,7 +143,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
     grade: C
     points: 3
@@ -158,19 +158,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.8
-    nr: 88.7
-    lim: 29.9
+    nrf: 58.4
+    nr: 89.1
+    lim: 30.8
     penalties:
-      satFat: 8
+      satFat: 8.5
       freeSugar: 5.8
-      sodium: 16.2
+      sodium: 16.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "carrots"
-        pct: 24
+        pct: 21
       - name: "fat-free Greek yogurt"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,30 +179,30 @@ nutrition:
     vitA: 89
     vitK: 17
     vitC: 11
-    vitE: 11
     vitB6: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 0.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.675
+    load: 9.623
     ratios:
-      oligos: 7.224
+      oligos: 7.242
       fructose: 1.893
-      polyols: 1.001
+      polyols: 2.862
       lactose: 0.007
     perServing:
-      fructan_g: 1.367
-      gos_g: 0.082
+      fructan_g: 1.369
+      gos_g: 0.083
       excessFructose_g: 0.284
       lactose_g: 0.007
-      sorbitol_g: 0
-      mannitol_g: 0.2
+      sorbitol_g: 0.108
+      mannitol_g: 1.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -210,7 +210,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

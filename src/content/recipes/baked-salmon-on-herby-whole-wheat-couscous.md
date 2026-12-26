@@ -73,9 +73,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice
@@ -121,19 +121,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2663
-    protein_g: 42.9
-    fat_g: 26
-    satFat_g: 5.3
-    carbs_g: 61.1
-    fiber_g: 7.9
-    sugar_g: 3
+    energyKcal: 581
+    energyKj: 2431
+    protein_g: 41.3
+    fat_g: 22
+    satFat_g: 4.4
+    carbs_g: 58.5
+    fiber_g: 8
+    sugar_g: 2.9
     sodium_mg: 100
-    availableCarb_g: 53.1
+    availableCarb_g: 50.5
   glycemic:
     gi: 44
-    gl: 23
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
@@ -152,19 +152,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 40.5
-    lim: 5
+    nrf: 39.1
+    nr: 43.8
+    lim: 4.7
     penalties:
-      satFat: 4.2
+      satFat: 3.8
       freeSugar: 0.1
       sodium: 0.7
-    coverage: 1
+    coverage: 0.99
     energySources:
-      - name: "salmon fillet"
-        pct: 49
       - name: "whole-wheat couscous"
-        pct: 44
+        pct: 47
+      - name: "salmon fillet"
+        pct: 45
       - name: "plant-based cooking cream"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,24 +192,24 @@ nutrition:
     potassium: 16
     vitA: 11
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.296
+    load: 1.299
     ratios:
-      oligos: 1.08
-      fructose: 0.433
+      oligos: 1.079
+      fructose: 0.44
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.165
       gos_g: 0.107
-      excessFructose_g: 0.065
+      excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -217,10 +217,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

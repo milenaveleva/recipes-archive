@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 45 g fennel bulb, coarsely chopped
@@ -98,24 +98,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 78
-    energyKj: 327
-    protein_g: 2.3
+    energyKcal: 73
+    energyKj: 305
+    protein_g: 2.2
     fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 15.8
-    fiber_g: 2.6
-    sugar_g: 4.2
+    carbs_g: 14.9
+    fiber_g: 2.4
+    sugar_g: 4.4
     sodium_mg: 523
-    availableCarb_g: 13.2
+    availableCarb_g: 12.4
   glycemic:
-    gi: 57
+    gi: 56
     gl: 7
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 70
   nutriScore:
     grade: B
     points: 2
@@ -123,28 +123,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 8
     band: high
-    nrf: 80.1
-    nr: 111.3
-    lim: 31.2
+    nrf: 84.9
+    nr: 118.4
+    lim: 33.6
     penalties:
-      satFat: 1.2
-      freeSugar: 0.9
-      sodium: 29.1
+      satFat: 1.4
+      freeSugar: 1
+      sodium: 31.2
     coverage: 1
     energySources:
       - name: "yellow potatoes"
-        pct: 42
+        pct: 40
       - name: "carrots"
-        pct: 24
+        pct: 22
       - name: "plain soy yogurt"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -154,42 +154,41 @@ nutrition:
     vitC: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.223
+    load: 2.588
     ratios:
-      oligos: 1.857
-      fructose: 0.01
-      polyols: 0.722
+      oligos: 1.868
+      fructose: 0
+      polyols: 1.441
       lactose: 0
     perServing:
-      fructan_g: 0.352
-      gos_g: 0.019
-      excessFructose_g: 0.001
+      fructan_g: 0.353
+      gos_g: 0.021
+      excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.144
+      sorbitol_g: 0.049
+      mannitol_g: 0.527
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

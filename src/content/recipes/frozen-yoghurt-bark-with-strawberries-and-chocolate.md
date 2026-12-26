@@ -30,7 +30,7 @@ ingredients:
     item: strawberries
     note: chopped
     grams: 90
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 23 g pumpkin seeds
@@ -52,14 +52,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 140
+    energyKcal: 141
     energyKj: 588
     protein_g: 5.9
     fat_g: 8.8
     satFat_g: 4.2
     carbs_g: 10
     fiber_g: 1.3
-    sugar_g: 6.9
+    sugar_g: 7
     sodium_mg: 53
     availableCarb_g: 8.7
   glycemic:
@@ -83,53 +83,53 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
-    nr: 51.2
+    nrf: 35
+    nr: 53.7
     lim: 18.7
     penalties:
       satFat: 15
       freeSugar: 2
-      sodium: 1.7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "plain yoghurt"
         pct: 52
       - name: "dark chocolate"
-        pct: 26
+        pct: 25
       - name: "pumpkin seeds"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 21
     vitB12: 17
     manganese: 17
+    vitC: 16
     phosphorus: 14
-    vitC: 13
     magnesium: 13
     riboflavin: 12
     calcium: 11
     zinc: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 74.5
-    ultraProcessedPct: 25.5
+    minimallyProcessedPct: 75.4
+    ultraProcessedPct: 24.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.473
+    load: 3.263
     ratios:
       oligos: 0.253
-      fructose: 0.546
+      fructose: 0.126
       polyols: 0
       lactose: 3.073
     perServing:
       fructan_g: 0.034
       gos_g: 0.042
-      excessFructose_g: 0.082
+      excessFructose_g: 0.019
       lactose_g: 3.073
       sorbitol_g: 0
       mannitol_g: 0

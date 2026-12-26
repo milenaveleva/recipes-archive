@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp Dijon mustard
@@ -132,16 +132,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1381
+    energyKcal: 328
+    energyKj: 1371
     protein_g: 7
     fat_g: 22.5
-    satFat_g: 3.4
-    carbs_g: 27.3
-    fiber_g: 6.5
+    satFat_g: 3.7
+    carbs_g: 27.8
+    fiber_g: 7
     sugar_g: 8.8
-    sodium_mg: 583
-    availableCarb_g: 20.7
+    sodium_mg: 582
+    availableCarb_g: 20.9
   glycemic:
     gi: 67
     gl: 14
@@ -152,7 +152,7 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -164,28 +164,28 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 35.6
-    lim: 13.6
+    nrf: 22.8
+    nr: 36.9
+    lim: 14.1
     penalties:
-      satFat: 5.1
+      satFat: 5.6
       freeSugar: 0.8
       sodium: 7.7
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "slices whole-wheat bread"
-        pct: 27
+        pct: 26
       - name: "beetroot"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
     folate: 32
+    vitE: 29
     copper: 27
-    vitE: 26
     selenium: 19
     vitK: 17
     thiamin: 17
@@ -193,23 +193,23 @@ nutrition:
     pantothenicAcid: 15
     magnesium: 15
     vitB6: 14
-    iron: 12
     potassium: 12
     riboflavin: 11
+    iron: 11
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 72.8
-    ultraProcessedPct: 26.7
+    minimallyProcessedPct: 73.7
+    ultraProcessedPct: 25.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.089
+    load: 7.092
     ratios:
-      oligos: 5.054
+      oligos: 5.056
       fructose: 4.067
       polyols: 0.001
       lactose: 0.003

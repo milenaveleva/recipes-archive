@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 g honey
@@ -106,7 +106,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 23 g honey
@@ -120,13 +120,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 969
-    energyKj: 4056
-    protein_g: 41.4
+    energyKcal: 946
+    energyKj: 3958
+    protein_g: 40.6
     fat_g: 35.6
-    satFat_g: 12.2
+    satFat_g: 12.4
     carbs_g: 121.4
-    fiber_g: 14.2
+    fiber_g: 14.3
     sugar_g: 24.1
     sodium_mg: 130
     availableCarb_g: 107.2
@@ -140,7 +140,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -151,17 +151,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 29.2
-    lim: 10.4
+    nrf: 19.2
+    nr: 30
+    lim: 10.8
     penalties:
-      satFat: 6.3
-      freeSugar: 3.5
+      satFat: 6.6
+      freeSugar: 3.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 46
       - name: "quark"
         pct: 20
       - name: "extra virgin olive oil"
@@ -172,16 +172,16 @@ nutrition:
     manganese: 199
     selenium: 76
     copper: 70
-    thiamin: 55
+    thiamin: 54
     magnesium: 49
     zinc: 48
     niacin: 45
     phosphorus: 44
     iron: 34
-    riboflavin: 30
-    pantothenicAcid: 28
+    riboflavin: 31
+    vitE: 27
+    pantothenicAcid: 27
     folate: 25
-    vitE: 24
     vitB6: 24
     choline: 23
     potassium: 17
@@ -189,24 +189,24 @@ nutrition:
     vitB12: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 97.1
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 97
+    ultraProcessedPct: 3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.265
+    load: 12.27
     ratios:
-      oligos: 6.42
-      fructose: 7.179
-      polyols: 0
+      oligos: 6.421
+      fructose: 7.184
+      polyols: 0.001
       lactose: 3.75
     perServing:
       fructan_g: 1.436
       gos_g: 0.49
-      excessFructose_g: 1.077
+      excessFructose_g: 1.078
       lactose_g: 3.75
       sorbitol_g: 0
       mannitol_g: 0
@@ -216,6 +216,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

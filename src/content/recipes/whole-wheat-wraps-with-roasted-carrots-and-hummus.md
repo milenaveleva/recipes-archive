@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp smoked paprika
@@ -92,8 +92,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1379
+    energyKcal: 319
+    energyKj: 1333
     protein_g: 9.6
     fat_g: 15.9
     satFat_g: 4.3
@@ -123,21 +123,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 57.4
-    lim: 14.7
+    nrf: 44.1
+    nr: 59.5
+    lim: 15.3
     penalties:
-      satFat: 6.5
+      satFat: 6.8
       freeSugar: 0.6
-      sodium: 7.6
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 56
+        pct: 55
       - name: "hummus"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -146,7 +146,7 @@ nutrition:
     vitA: 47
     copper: 38
     folate: 31
-    vitK: 25
+    vitK: 24
     niacin: 24
     phosphorus: 24
     manganese: 23
@@ -159,37 +159,36 @@ nutrition:
     calcium: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 17.5
+    minimallyProcessedPct: 17.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.264
+    load: 4.816
     ratios:
-      oligos: 3.81
+      oligos: 3.816
       fructose: 0.531
-      polyols: 0.376
+      polyols: 1.469
       lactose: 0
     perServing:
-      fructan_g: 0.683
+      fructan_g: 0.684
       gos_g: 0.395
       excessFructose_g: 0.08
       lactose_g: 0
-      sorbitol_g: 0.03
-      mannitol_g: 0.12
+      sorbitol_g: 0.069
+      mannitol_g: 0.519
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 9
-    energyKj: 38
+    energyKcal: 10
+    energyKj: 41
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
@@ -97,25 +97,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 156
-    nr: 157
+    nrf: 152.7
+    nr: 153.7
     lim: 1
     penalties:
       satFat: 0.3
-      freeSugar: 0.5
+      freeSugar: 0.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "pineapple"
         pct: 77
       - name: "red bell pepper"
-        pct: 15
+        pct: 14
+      - name: "lime juice"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

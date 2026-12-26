@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp sunflower oil
@@ -139,24 +139,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2969
-    protein_g: 27.2
-    fat_g: 30.2
-    satFat_g: 10.7
-    carbs_g: 86.6
-    fiber_g: 10.1
-    sugar_g: 11.6
+    energyKcal: 689
+    energyKj: 2883
+    protein_g: 26.3
+    fat_g: 30
+    satFat_g: 10.8
+    carbs_g: 83.6
+    fiber_g: 9.9
+    sugar_g: 11.5
     sodium_mg: 392
-    availableCarb_g: 76.2
+    availableCarb_g: 73.3
   glycemic:
-    gi: 58
-    gl: 44
+    gi: 57
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -171,21 +171,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.6
-    nr: 57.6
-    lim: 9.9
+    nrf: 48.1
+    nr: 58.4
+    lim: 10.3
     penalties:
-      satFat: 7.5
+      satFat: 7.8
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 41
+        pct: 39
       - name: "trappista cheese"
         pct: 21
       - name: "kohlrabi"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -202,8 +202,8 @@ nutrition:
     magnesium: 47
     zinc: 44
     thiamin: 41
-    vitE: 37
     potassium: 36
+    vitE: 33
     calcium: 32
     iron: 24
     folate: 23
@@ -211,19 +211,19 @@ nutrition:
     vitA: 16
     choline: 16
   processing:
-    minimallyProcessedPct: 74.5
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 4.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.834
+    load: 11.976
     ratios:
       oligos: 8.752
       fructose: 0.74
-      polyols: 5.289
+      polyols: 5.573
       lactose: 0.135
     perServing:
       fructan_g: 1.484
@@ -231,12 +231,11 @@ nutrition:
       excessFructose_g: 0.111
       lactose_g: 0.135
       sorbitol_g: 0.436
-      mannitol_g: 1.679
+      mannitol_g: 1.793
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

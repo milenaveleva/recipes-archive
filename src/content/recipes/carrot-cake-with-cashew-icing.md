@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¾ cup raw honey
@@ -214,15 +214,15 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2659
+    energyKcal: 659
+    energyKj: 2757
     protein_g: 10.6
     fat_g: 28
-    satFat_g: 4.7
+    satFat_g: 4.9
     carbs_g: 94.2
     fiber_g: 6.5
     sugar_g: 53.1
-    sodium_mg: 128
+    sodium_mg: 127
     availableCarb_g: 87.7
   glycemic:
     gi: 57
@@ -246,21 +246,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.9
-    nr: 28.2
-    lim: 18.3
+    nrf: 9.6
+    nr: 27.4
+    lim: 17.8
     penalties:
       satFat: 3.7
-      freeSugar: 13.7
-      sodium: 0.9
+      freeSugar: 13.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 25
+        pct: 27
       - name: "cashews"
-        pct: 20
+        pct: 21
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -272,9 +272,9 @@ nutrition:
     zinc: 27
     thiamin: 26
     selenium: 25
-    iron: 24
+    iron: 23
     vitB6: 22
-    vitE: 17
+    vitE: 18
     vitK: 16
     niacin: 15
     pantothenicAcid: 13
@@ -290,19 +290,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.01
+    load: 23.698
     ratios:
-      oligos: 3.943
+      oligos: 3.954
       fructose: 20.672
-      polyols: 0.367
+      polyols: 1.049
       lactose: 0
     perServing:
       fructan_g: 0.364
-      gos_g: 0.767
+      gos_g: 0.769
       excessFructose_g: 3.101
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.073
+      sorbitol_g: 0.039
+      mannitol_g: 0.38
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

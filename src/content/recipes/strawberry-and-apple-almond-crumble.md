@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 400
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 2 apples
@@ -48,7 +48,7 @@ ingredients:
     item: rolled oats
     note: chopped
     grams: 85
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 85 g almonds (35 g ground for the crumble, 50 g whole for the top)
@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp extra virgin olive oil (for the dishes)
@@ -79,7 +79,7 @@ ingredients:
     note: for the dishes
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -94,16 +94,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2013
-    protein_g: 8.4
-    fat_g: 25.2
-    satFat_g: 3
-    carbs_g: 60.4
-    fiber_g: 6.4
-    sugar_g: 29.6
-    sodium_mg: 5
-    availableCarb_g: 53.6
+    energyKcal: 483
+    energyKj: 2021
+    protein_g: 8.2
+    fat_g: 25
+    satFat_g: 3.3
+    carbs_g: 59.7
+    fiber_g: 6.3
+    sugar_g: 29.9
+    sodium_mg: 4
+    availableCarb_g: 52.9
   glycemic:
     gi: 55
     gl: 29
@@ -111,7 +111,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: C
     points: 4
@@ -125,12 +125,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.9
-    nr: 35
-    lim: 11.2
+    nrf: 25.7
+    nr: 37
+    lim: 11.3
     penalties:
-      satFat: 3.1
-      freeSugar: 8
+      satFat: 3.4
+      freeSugar: 7.9
       sodium: 0
     coverage: 0.93
     energySources:
@@ -143,14 +143,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 41
-    vitC: 37
-    manganese: 24
-    magnesium: 23
-    copper: 22
-    iron: 14
+    vitC: 48
+    vitE: 43
+    manganese: 40
+    copper: 27
+    magnesium: 22
+    iron: 13
     riboflavin: 11
     vitK: 10
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -160,29 +161,35 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.717
+    load: 24.579
     ratios:
-      oligos: 1.707
-      fructose: 23.964
-      polyols: 0.9
+      oligos: 1.728
+      fructose: 22.408
+      polyols: 1.307
       lactose: 0
     perServing:
-      fructan_g: 0.355
-      gos_g: 0.157
-      excessFructose_g: 3.595
+      fructan_g: 0.362
+      gos_g: 0.156
+      excessFructose_g: 3.361
       lactose_g: 0
-      sorbitol_g: 0.18
+      sorbitol_g: 0.261
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp honey
@@ -103,11 +103,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2395
-    protein_g: 11.4
+    energyKcal: 571
+    energyKj: 2390
+    protein_g: 11.1
     fat_g: 38.3
-    satFat_g: 11.2
+    satFat_g: 11.3
     carbs_g: 47.6
     fiber_g: 3.7
     sugar_g: 10.2
@@ -128,18 +128,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 46.9
-    lim: 12.7
+    nrf: 33.9
+    nr: 46.7
+    lim: 12.8
     penalties:
-      satFat: 9.8
+      satFat: 9.9
       freeSugar: 0.5
       sodium: 2.4
     coverage: 1
@@ -149,7 +149,7 @@ nutrition:
       - name: "soft goat cheese"
         pct: 12
       - name: "extra virgin olive oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,15 +162,15 @@ nutrition:
     niacin: 25
     vitB6: 24
     vitA: 22
-    vitE: 21
+    vitE: 20
     copper: 18
     vitK: 17
     calcium: 15
     iron: 14
     magnesium: 10
   processing:
-    minimallyProcessedPct: 21.9
-    ultraProcessedPct: 66.2
+    minimallyProcessedPct: 22.2
+    ultraProcessedPct: 66.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

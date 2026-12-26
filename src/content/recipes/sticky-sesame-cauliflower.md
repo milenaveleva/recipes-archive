@@ -170,19 +170,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1763
+    energyKcal: 428
+    energyKj: 1791
     protein_g: 5.6
     fat_g: 3.4
     satFat_g: 0.6
-    carbs_g: 96.8
+    carbs_g: 98.8
     fiber_g: 7.9
     sugar_g: 30.9
     sodium_mg: 1368
-    availableCarb_g: 86.1
+    availableCarb_g: 88.1
   glycemic:
     gi: 65
-    gl: 56
+    gl: 57
     giBand: medium
     glBand: high
     glBasis: meal
@@ -202,19 +202,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.3
-    nr: 48.2
-    lim: 23.8
+    nrf: 23.9
+    nr: 47.4
+    lim: 23.4
     penalties:
       satFat: 0.7
-      freeSugar: 9
-      sodium: 14.1
+      freeSugar: 8.9
+      sodium: 13.9
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 46
+        pct: 47
       - name: "coconut aminos"
-        pct: 20
+        pct: 18
       - name: "cauliflower"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -237,7 +237,7 @@ nutrition:
     phosphorus: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 79
+    minimallyProcessedPct: 80.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -245,16 +245,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.694
+    load: 37.688
     ratios:
-      oligos: 9.131
-      fructose: 6.127
+      oligos: 9.144
+      fructose: 6.113
       polyols: 27.002
       lactose: 0
     perServing:
-      fructan_g: 1.756
+      fructan_g: 1.759
       gos_g: 0.121
-      excessFructose_g: 0.919
+      excessFructose_g: 0.917
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 5.399

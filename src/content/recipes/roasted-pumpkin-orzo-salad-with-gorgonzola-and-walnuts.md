@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
@@ -123,26 +123,26 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 652
-    energyKj: 2726
+    energyKj: 2729
     protein_g: 21.2
     fat_g: 32.6
-    satFat_g: 7.9
-    carbs_g: 76.2
+    satFat_g: 8.1
+    carbs_g: 73.6
     fiber_g: 10.1
-    sugar_g: 12.1
+    sugar_g: 12
     sodium_mg: 239
-    availableCarb_g: 66.1
+    availableCarb_g: 63.5
   glycemic:
-    gi: 51
-    gl: 34
+    gi: 52
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -155,16 +155,16 @@ nutrition:
     score: 5
     band: moderate
     nrf: 34.6
-    nr: 43.6
-    lim: 9
+    nr: 43.8
+    lim: 9.1
     penalties:
-      satFat: 6.1
+      satFat: 6.2
       freeSugar: 1.3
       sodium: 1.6
-    coverage: 0.93
+    coverage: 0.92
     energySources:
       - name: "whole-wheat orzo"
-        pct: 43
+        pct: 42
       - name: "walnuts"
         pct: 16
       - name: "extra virgin olive oil"
@@ -174,8 +174,8 @@ nutrition:
   micronutrients:
     manganese: 147
     selenium: 116
-    vitK: 110
-    copper: 88
+    vitK: 109
+    copper: 89
     vitA: 68
     niacin: 40
     magnesium: 36
@@ -185,14 +185,14 @@ nutrition:
     folate: 32
     riboflavin: 31
     thiamin: 29
-    vitE: 26
+    vitE: 28
     pantothenicAcid: 26
-    iron: 25
+    iron: 24
     vitC: 19
     calcium: 16
     potassium: 16
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 85.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,16 +200,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.521
+    load: 10.854
     ratios:
       oligos: 5.617
-      fructose: 2.732
-      polyols: 3.979
+      fructose: 4.066
+      polyols: 3.98
       lactose: 0
     perServing:
       fructan_g: 1.096
       gos_g: 0.108
-      excessFructose_g: 0.41
+      excessFructose_g: 0.61
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.796

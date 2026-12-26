@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp red wine vinegar
@@ -52,7 +52,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g cucumber, chopped
@@ -136,24 +136,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1487
-    protein_g: 20.5
-    fat_g: 22.7
-    satFat_g: 5
-    carbs_g: 20.4
-    fiber_g: 4.8
-    sugar_g: 6
-    sodium_mg: 485
-    availableCarb_g: 15.6
+    energyKcal: 363
+    energyKj: 1517
+    protein_g: 20.6
+    fat_g: 22.6
+    satFat_g: 5.3
+    carbs_g: 21.4
+    fiber_g: 4.5
+    sugar_g: 6.8
+    sodium_mg: 484
+    availableCarb_g: 16.8
   glycemic:
-    gi: 29
+    gi: 28
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: 0
@@ -167,46 +167,46 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.7
-    nr: 66.8
-    lim: 13
+    nrf: 56.1
+    nr: 69.2
+    lim: 13.1
     penalties:
-      satFat: 7.1
+      satFat: 7.3
       freeSugar: 0
-      sodium: 5.9
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
-      - name: "quinoa"
-        pct: 15
+        pct: 33
       - name: "canned tuna in water"
-        pct: 15
+        pct: 14
+      - name: "quinoa"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 85
     vitK: 79
     vitB12: 74
-    vitA: 53
+    vitA: 58
     niacin: 48
     manganese: 40
     copper: 36
-    vitC: 30
+    vitC: 35
     folate: 29
     phosphorus: 29
     vitB6: 28
     magnesium: 28
+    vitE: 26
     riboflavin: 24
     zinc: 22
-    vitE: 21
-    iron: 20
+    iron: 19
     thiamin: 17
     pantothenicAcid: 16
     potassium: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 74.1
+    minimallyProcessedPct: 74.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,19 +214,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.195
+    load: 4.469
     ratios:
-      oligos: 1.155
+      oligos: 1.163
       fructose: 2.971
-      polyols: 0.644
+      polyols: 0.914
       lactose: 0.005
     perServing:
-      fructan_g: 0.156
+      fructan_g: 0.157
       gos_g: 0.14
       excessFructose_g: 0.446
       lactose_g: 0.005
-      sorbitol_g: 0.005
-      mannitol_g: 0.124
+      sorbitol_g: 0.038
+      mannitol_g: 0.328
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -239,6 +239,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

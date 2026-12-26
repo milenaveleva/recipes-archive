@@ -21,7 +21,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 60 ml canola oil
@@ -51,11 +51,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 131
-    energyKj: 546
+    energyKcal: 132
+    energyKj: 550
     protein_g: 0.3
     fat_g: 14.4
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 0.1
     fiber_g: 0
     sugar_g: 0
@@ -70,8 +70,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -82,11 +82,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.3
-    nr: 13.7
-    lim: 6.4
+    nrf: 7.4
+    nr: 14.2
+    lim: 6.8
     penalties:
-      satFat: 6.3
+      satFat: 6.7
       freeSugar: 0
       sodium: 0
     coverage: 1
@@ -100,7 +100,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 15
+    vitE: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

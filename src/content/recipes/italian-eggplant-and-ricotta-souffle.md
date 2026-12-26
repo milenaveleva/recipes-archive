@@ -86,7 +86,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
@@ -94,8 +94,8 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
-    fdcId: 171413
+    grams: 13.5
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 30 g whole-wheat breadcrumbs
@@ -129,19 +129,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1807
-    protein_g: 21
-    fat_g: 30.4
-    satFat_g: 10.7
+    energyKcal: 422
+    energyKj: 1764
+    protein_g: 20.3
+    fat_g: 30
+    satFat_g: 10.8
     carbs_g: 20.3
     fiber_g: 5.4
     sugar_g: 6.7
     sodium_mg: 523
     availableCarb_g: 14.8
   glycemic:
-    gi: 23
-    gl: 3
+    gi: 26
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
@@ -159,15 +159,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26.1
-    nr: 44
-    lim: 17.8
+    nrf: 26.5
+    nr: 44.9
+    lim: 18.4
     penalties:
-      satFat: 12.4
+      satFat: 12.8
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "ricotta cheese"
@@ -186,7 +186,7 @@ nutrition:
     manganese: 32
     vitK: 30
     vitB12: 30
-    vitE: 27
+    vitE: 29
     copper: 27
     pantothenicAcid: 25
     vitA: 23
@@ -197,29 +197,29 @@ nutrition:
     folate: 14
     potassium: 14
     thiamin: 11
-    iron: 11
     niacin: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 43.6
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 43.1
+    ultraProcessedPct: 15.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.566
+    load: 2.228
     ratios:
       oligos: 2.042
       fructose: 0.024
-      polyols: 0.825
-      lactose: 0.199
+      polyols: 0
+      lactose: 0.349
     perServing:
       fructan_g: 0.314
       gos_g: 0.112
       excessFructose_g: 0.004
-      lactose_g: 0.199
-      sorbitol_g: 0.165
+      lactose_g: 0.349
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"

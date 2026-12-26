@@ -22,7 +22,7 @@ ingredients:
     note: divided
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium yellow onion, thinly sliced
@@ -75,24 +75,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1095
-    protein_g: 10.2
-    fat_g: 4.5
+    energyKcal: 240
+    energyKj: 1003
+    protein_g: 10
+    fat_g: 4.4
     satFat_g: 0.6
-    carbs_g: 45.7
-    fiber_g: 6.8
-    sugar_g: 5.3
+    carbs_g: 43.2
+    fiber_g: 6.6
+    sugar_g: 5.2
     sodium_mg: 29
-    availableCarb_g: 38.9
+    availableCarb_g: 36.6
   glycemic:
-    gi: 63
-    gl: 24
+    gi: 62
+    gl: 23
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -2
@@ -107,19 +107,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.5
-    nr: 50
-    lim: 1.6
+    nrf: 52.2
+    nr: 54
+    lim: 1.8
     penalties:
-      satFat: 1.1
+      satFat: 1.3
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 45
+        pct: 46
       - name: "potatoes"
-        pct: 44
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -144,17 +144,17 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.35
+    load: 4.745
     ratios:
-      oligos: 6.35
+      oligos: 4.745
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.113
+      fructan_g: 0.631
       gos_g: 0.478
       excessFructose_g: 0
       lactose_g: 0
@@ -167,7 +167,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

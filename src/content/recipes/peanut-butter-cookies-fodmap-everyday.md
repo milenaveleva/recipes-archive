@@ -72,8 +72,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 576
+    energyKcal: 143
+    energyKj: 597
     protein_g: 3.4
     fat_g: 8.7
     satFat_g: 2.4
@@ -103,20 +103,20 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.3
-    nr: 26.3
-    lim: 21.1
+    nrf: 5.1
+    nr: 25.4
+    lim: 20.3
     penalties:
-      satFat: 8.5
-      freeSugar: 12.4
+      satFat: 8.2
+      freeSugar: 12
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "smooth natural peanut butter"
-        pct: 56
-      - name: "mini dark chocolate chips"
-        pct: 18
+        pct: 57
       - name: "honey"
+        pct: 16
+      - name: "mini dark chocolate chips"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -125,23 +125,23 @@ nutrition:
     manganese: 14
     niacin: 11
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 76.7
+    ultraProcessedPct: 16.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.628
+    load: 2.63
     ratios:
-      oligos: 0.347
+      oligos: 0.349
       fructose: 2.455
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.087
-      gos_g: 0.017
+      gos_g: 0.018
       excessFructose_g: 0.368
       lactose_g: 0
       sorbitol_g: 0

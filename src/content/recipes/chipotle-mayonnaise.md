@@ -43,15 +43,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 37
-    energyKj: 156
+    energyKcal: 38
+    energyKj: 157
     protein_g: 2.6
     fat_g: 1.4
     satFat_g: 0.7
-    carbs_g: 3.5
+    carbs_g: 3.6
     fiber_g: 0.1
-    sugar_g: 3
-    sodium_mg: 58
+    sugar_g: 3.1
+    sodium_mg: 63
     availableCarb_g: 3.5
   glycemic:
     gi: 39
@@ -63,7 +63,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -74,13 +74,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.9
-    nr: 30.1
-    lim: 25.3
+    nrf: 3.8
+    nr: 29.7
+    lim: 25.9
     penalties:
-      satFat: 9.1
-      freeSugar: 9.4
-      sodium: 6.8
+      satFat: 9
+      freeSugar: 9.5
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "Greek yogurt"
@@ -95,27 +95,27 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.906
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.19
     ratios:
-      oligos: 0.114
-      fructose: 0.225
+      oligos: 0.119
+      fructose: 0.001
       polyols: 0
-      lactose: 0.737
+      lactose: 1.13
     perServing:
       fructan_g: 0.021
-      gos_g: 0.002
-      excessFructose_g: 0.034
-      lactose_g: 0.737
+      gos_g: 0.003
+      excessFructose_g: 0
+      lactose_g: 1.13
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

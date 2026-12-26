@@ -105,10 +105,10 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp low-sodium soy sauce
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: low-sodium soy sauce
-    grams: 13.5
-    milliliters: 14.7868
+    grams: 18.3
+    milliliters: 20
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
@@ -118,21 +118,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 578
-    protein_g: 5.8
+    energyKcal: 132
+    energyKj: 551
+    protein_g: 5.7
     fat_g: 4.1
     satFat_g: 1.3
-    carbs_g: 19.9
+    carbs_g: 19.2
     fiber_g: 2.5
     sugar_g: 2
-    sodium_mg: 180
-    availableCarb_g: 17.3
+    sodium_mg: 202
+    availableCarb_g: 16.7
   glycemic:
     gi: 71
     gl: 12
@@ -140,10 +140,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -155,17 +155,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48
-    nr: 58.9
-    lim: 10.9
+    nrf: 49.1
+    nr: 61.3
+    lim: 12.2
     penalties:
-      satFat: 4.7
+      satFat: 5
       freeSugar: 0.5
-      sodium: 5.7
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 35
+        pct: 34
       - name: "whole-wheat breadcrumbs"
         pct: 16
       - name: "parmesan, shaved"
@@ -180,38 +180,40 @@ nutrition:
     copper: 14
     selenium: 11
     vitA: 10
+    niacin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 69.4
+    minimallyProcessedPct: 69.1
     ultraProcessedPct: 15.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.84
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.28
     ratios:
-      oligos: 0.44
-      fructose: 0.523
-      polyols: 0.094
+      oligos: 0.448
+      fructose: 0.517
+      polyols: 0.536
       lactose: 0.006
     perServing:
-      fructan_g: 0.083
-      gos_g: 0.021
-      excessFructose_g: 0.078
+      fructan_g: 0.084
+      gos_g: 0.022
+      excessFructose_g: 0.077
       lactose_g: 0.006
-      sorbitol_g: 0
-      mannitol_g: 0.019
+      sorbitol_g: 0.01
+      mannitol_g: 0.097
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

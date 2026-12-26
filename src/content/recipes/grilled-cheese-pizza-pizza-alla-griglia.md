@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 250 g mozzarella
@@ -132,19 +132,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1261
-    energyKj: 5276
-    protein_g: 63.5
+    energyKcal: 1222
+    energyKj: 5114
+    protein_g: 61.6
     fat_g: 57.9
-    satFat_g: 28.9
+    satFat_g: 29.2
     carbs_g: 123
     fiber_g: 18.4
     sugar_g: 4.6
-    sodium_mg: 1111
+    sodium_mg: 1110
     availableCarb_g: 104.6
   glycemic:
-    gi: 61
-    gl: 64
+    gi: 63
+    gl: 65
     giBand: medium
     glBand: high
     glBasis: meal
@@ -164,21 +164,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.4
-    nr: 40
-    lim: 15.6
+    nrf: 24.9
+    nr: 41.1
+    lim: 16.2
     penalties:
-      satFat: 11.5
+      satFat: 11.9
       freeSugar: 0.3
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 43
       - name: "mozzarella"
-        pct: 25
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -197,13 +197,13 @@ nutrition:
     folate: 56
     vitB6: 44
     iron: 41
-    vitE: 34
-    vitK: 33
+    vitE: 36
     pantothenicAcid: 33
+    vitK: 32
     potassium: 29
     choline: 13
   processing:
-    minimallyProcessedPct: 55.1
+    minimallyProcessedPct: 54.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,17 +211,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.618
+    load: 7.717
     ratios:
-      oligos: 7.169
+      oligos: 7.175
       fructose: 0.657
       polyols: 0
-      lactose: 0.24
+      lactose: 0.428
     perServing:
       fructan_g: 1.615
-      gos_g: 0.529
+      gos_g: 0.531
       excessFructose_g: 0.099
-      lactose_g: 0.24
+      lactose_g: 0.428
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -230,7 +230,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

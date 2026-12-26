@@ -47,7 +47,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp extra virgin olive oil
@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp red wine vinegar
@@ -112,7 +112,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g rocket
@@ -126,19 +126,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 898
-    energyKj: 3756
-    protein_g: 45.4
-    fat_g: 73.3
-    satFat_g: 13.3
-    carbs_g: 15.7
-    fiber_g: 7.1
-    sugar_g: 5.5
-    sodium_mg: 153
-    availableCarb_g: 8.6
+    energyKcal: 830
+    energyKj: 3475
+    protein_g: 43.7
+    fat_g: 65.9
+    satFat_g: 12.5
+    carbs_g: 19.7
+    fiber_g: 8.2
+    sugar_g: 7
+    sodium_mg: 151
+    availableCarb_g: 11.5
   glycemic:
     gi: 15
-    gl: 1
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
@@ -151,51 +151,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.7
-    nr: 45.8
-    lim: 8.2
+    nrf: 44.8
+    nr: 53.2
+    lim: 8.4
     penalties:
-      satFat: 7.4
+      satFat: 7.6
       freeSugar: 0.1
-      sodium: 0.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 46
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 29
       - name: "ripe avocado"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 299
     vitB12: 202
-    niacin: 122
-    vitB6: 89
+    niacin: 123
+    vitC: 100
+    vitB6: 91
     selenium: 89
     vitD: 88
-    vitE: 83
-    vitC: 82
+    vitE: 88
     pantothenicAcid: 82
-    folate: 52
+    folate: 53
     phosphorus: 48
-    copper: 45
+    copper: 46
     thiamin: 43
     riboflavin: 40
-    potassium: 37
+    potassium: 38
+    vitA: 37
     choline: 33
-    vitA: 31
     magnesium: 30
-    manganese: 29
-    iron: 21
+    manganese: 30
+    iron: 20
     zinc: 17
     calcium: 12
   processing:
@@ -207,18 +207,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.107
+    load: 4.057
     ratios:
-      oligos: 2.996
-      fructose: 2.059
-      polyols: 0.165
+      oligos: 3.002
+      fructose: 2.09
+      polyols: 0.02
       lactose: 0
     perServing:
-      fructan_g: 0.541
+      fructan_g: 0.542
       gos_g: 0.058
-      excessFructose_g: 0.309
+      excessFructose_g: 0.314
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

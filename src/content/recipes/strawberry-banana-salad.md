@@ -21,7 +21,7 @@ ingredients:
     item: strawberries
     note: chopped
     grams: 660
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 4 bananas, roughly chopped
@@ -74,19 +74,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1589
-    protein_g: 7.1
-    fat_g: 2.1
-    satFat_g: 0.4
-    carbs_g: 93.8
-    fiber_g: 14.2
-    sugar_g: 56.3
-    sodium_mg: 54
-    availableCarb_g: 79.6
+    energyKcal: 391
+    energyKj: 1638
+    protein_g: 7.2
+    fat_g: 1.8
+    satFat_g: 0.3
+    carbs_g: 93.9
+    fiber_g: 14.6
+    sugar_g: 58.3
+    sodium_mg: 51
+    availableCarb_g: 79.3
   glycemic:
     gi: 49
-    gl: 39
+    gl: 38
     giBand: low
     glBand: high
     glBasis: portion
@@ -99,45 +99,45 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 129.4
-    nr: 136.3
-    lim: 6.9
+    nrf: 142.4
+    nr: 149
+    lim: 6.6
     penalties:
-      satFat: 0.5
-      freeSugar: 5.8
+      satFat: 0.4
+      freeSugar: 5.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 55
+        pct: 56
       - name: "strawberries"
-        pct: 28
+        pct: 26
       - name: "orange juice"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 293
+    vitC: 356
     vitK: 259
     manganese: 109
     vitB6: 70
     folate: 66
     copper: 52
+    potassium: 41
     magnesium: 39
-    potassium: 39
     vitA: 34
     riboflavin: 28
     pantothenicAcid: 28
     niacin: 22
-    iron: 21
+    iron: 22
     thiamin: 20
-    vitE: 16
+    vitE: 14
     phosphorus: 14
     choline: 11
     calcium: 11
@@ -151,18 +151,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.359
+    load: 8.828
     ratios:
       oligos: 4.4
-      fructose: 14.159
-      polyols: 0
+      fructose: 6.459
+      polyols: 0.169
       lactose: 0
     perServing:
       fructan_g: 0.88
       gos_g: 0
-      excessFructose_g: 2.124
+      excessFructose_g: 0.969
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.034
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -172,6 +172,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

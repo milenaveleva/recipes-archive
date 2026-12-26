@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1/2 tsp ground black pepper
@@ -112,24 +112,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 612
-    energyKj: 2562
-    protein_g: 19.9
+    energyKcal: 604
+    energyKj: 2529
+    protein_g: 19.8
     fat_g: 29.5
-    satFat_g: 5.3
-    carbs_g: 72.9
+    satFat_g: 5.6
+    carbs_g: 70.3
     fiber_g: 10.9
-    sugar_g: 9.2
+    sugar_g: 9.1
     sodium_mg: 222
-    availableCarb_g: 62
+    availableCarb_g: 59.4
   glycemic:
     gi: 50
-    gl: 31
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: 0
@@ -144,11 +144,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.9
+    nrf: 23.6
     nr: 29.8
-    lim: 5.9
+    lim: 6.2
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0
       sodium: 1.6
     coverage: 1
@@ -156,7 +156,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 46
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,7 +164,7 @@ nutrition:
   micronutrients:
     manganese: 136
     selenium: 121
-    copper: 76
+    copper: 77
     phosphorus: 34
     vitB6: 33
     zinc: 32
@@ -174,7 +174,7 @@ nutrition:
     pantothenicAcid: 19
     iron: 19
     calcium: 18
-    vitE: 17
+    vitE: 15
     riboflavin: 15
     folate: 15
     potassium: 10
@@ -187,17 +187,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.527
+    load: 26.574
     ratios:
       oligos: 25.954
       fructose: 1.125
-      polyols: 0.001
-      lactose: 0.019
+      polyols: 0.002
+      lactose: 0.113
     perServing:
       fructan_g: 4.951
       gos_g: 0.321
       excessFructose_g: 0.169
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

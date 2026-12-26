@@ -81,16 +81,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 628
-    protein_g: 6.2
+    energyKcal: 148
+    energyKj: 618
+    protein_g: 6.1
     fat_g: 6.9
     satFat_g: 0.9
-    carbs_g: 17.5
+    carbs_g: 17.1
     fiber_g: 3.5
-    sugar_g: 4.9
+    sugar_g: 4.8
     sodium_mg: 308
-    availableCarb_g: 14
+    availableCarb_g: 13.6
   glycemic:
     gi: 41
     gl: 6
@@ -98,10 +98,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -110,21 +110,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20.3
-    nr: 35.8
-    lim: 15.5
+    score: 3
+    band: low
+    nrf: 20.5
+    nr: 36.3
+    lim: 15.8
     penalties:
       satFat: 3.1
       freeSugar: 3.6
-      sodium: 8.9
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 46
+        pct: 48
       - name: "chickpeas"
-        pct: 43
+        pct: 41
       - name: "hot sauce"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,24 +136,24 @@ nutrition:
     folate: 14
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 93.8
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 93.9
+    ultraProcessedPct: 4.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.208
+    load: 3.214
     ratios:
-      oligos: 2.426
-      fructose: 1.56
+      oligos: 2.43
+      fructose: 1.564
       polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0.381
       gos_g: 0.317
-      excessFructose_g: 0.234
+      excessFructose_g: 0.235
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -165,6 +165,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

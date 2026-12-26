@@ -91,7 +91,7 @@ ingredients:
     item: frozen strawberries
     grams: 150
     milliliters: 236.588
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp warm water
@@ -107,16 +107,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1660
+    energyKcal: 412
+    energyKj: 1725
     protein_g: 6.6
-    fat_g: 5.2
+    fat_g: 5.1
     satFat_g: 4
     carbs_g: 91.4
     fiber_g: 12.9
-    sugar_g: 62.1
+    sugar_g: 62.3
     sodium_mg: 28
-    availableCarb_g: 78.6
+    availableCarb_g: 78.5
   glycemic:
     gi: 53
     gl: 42
@@ -132,17 +132,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 67.1
-    nr: 72.5
-    lim: 5.4
+    nrf: 66.4
+    nr: 71.5
+    lim: 5.1
     penalties:
-      satFat: 5
+      satFat: 4.8
       freeSugar: 0
       sodium: 0.3
     coverage: 0.86
@@ -152,16 +152,16 @@ nutrition:
       - name: "dried mulberries"
         pct: 28
       - name: "frozen bananas"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 145
+    vitC: 152
     manganese: 39
     copper: 36
     vitB6: 34
     iron: 31
-    potassium: 22
+    potassium: 23
     pantothenicAcid: 17
     magnesium: 16
     niacin: 11
@@ -176,18 +176,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.349
+    load: 3.76
     ratios:
       oligos: 2.594
-      fructose: 2.23
-      polyols: 0.822
+      fructose: 1.427
+      polyols: 0.906
       lactose: 0
     perServing:
       fructan_g: 0.504
       gos_g: 0.031
-      excessFructose_g: 0.335
+      excessFructose_g: 0.214
       lactose_g: 0
-      sorbitol_g: 0.164
+      sorbitol_g: 0.181
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -197,6 +197,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

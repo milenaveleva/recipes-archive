@@ -111,15 +111,15 @@ ingredients:
     milliliters: 500
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.15
+    eatenFraction: 0.131
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 770
-    energyKj: 3223
-    protein_g: 32
-    fat_g: 37.2
-    satFat_g: 13.2
+    energyKcal: 728
+    energyKj: 3047
+    protein_g: 31.2
+    fat_g: 35.1
+    satFat_g: 13
     carbs_g: 77.6
     fiber_g: 11.2
     sugar_g: 1.2
@@ -135,44 +135,44 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 3
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 37.9
-    lim: 10.8
+    nrf: 26.3
+    nr: 37.6
+    lim: 11.3
     penalties:
-      satFat: 8.6
+      satFat: 8.9
       freeSugar: 0.2
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 48
       - name: "sunflower oil"
-        pct: 20
-      - name: "mozzarella"
+        pct: 19
+      - name: "ricotta"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 157
     selenium: 59
-    vitE: 54
     copper: 53
     phosphorus: 52
     thiamin: 46
     zinc: 46
     riboflavin: 43
     magnesium: 39
+    vitE: 37
     niacin: 35
     calcium: 35
     vitB12: 30
@@ -184,7 +184,7 @@ nutrition:
     vitK: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 69
+    minimallyProcessedPct: 67.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,9 +192,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.972
+    load: 4.975
     ratios:
-      oligos: 4.747
+      oligos: 4.75
       fructose: 0.268
       polyols: 0
       lactose: 0.183
@@ -211,7 +211,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

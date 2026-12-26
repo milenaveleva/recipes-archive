@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -148,8 +148,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1393
+    energyKcal: 334
+    energyKj: 1396
     protein_g: 7.7
     fat_g: 22.2
     satFat_g: 7.4
@@ -180,10 +180,10 @@ nutrition:
     score: 1
     band: poor
     nrf: 6.9
-    nr: 26.5
+    nr: 26.6
     lim: 19.7
     penalties:
-      satFat: 11
+      satFat: 11.1
       freeSugar: 7.7
       sodium: 0.9
     coverage: 1
@@ -193,7 +193,7 @@ nutrition:
       - name: "mascarpone"
         pct: 18
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -205,25 +205,25 @@ nutrition:
     selenium: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 50.9
-    ultraProcessedPct: 7.6
+    minimallyProcessedPct: 51.3
+    ultraProcessedPct: 7.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.368
+    load: 5.415
     ratios:
       oligos: 1.013
       fructose: 4.526
       polyols: 0
-      lactose: 0.672
+      lactose: 0.765
     perServing:
       fructan_g: 0.153
       gos_g: 0.115
       excessFructose_g: 0.679
-      lactose_g: 0.672
+      lactose_g: 0.765
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -233,7 +233,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

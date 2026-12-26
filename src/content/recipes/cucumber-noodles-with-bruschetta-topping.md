@@ -28,7 +28,7 @@ ingredients:
     item: cherry tomatoes
     note: diced
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic, finely chopped
@@ -88,27 +88,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 710
-    protein_g: 6.4
-    fat_g: 0.6
+    energyKcal: 208
+    energyKj: 870
+    protein_g: 7
+    fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 40.5
-    fiber_g: 8.1
-    sugar_g: 24.2
-    sodium_mg: 28
-    availableCarb_g: 32.2
+    carbs_g: 46.5
+    fiber_g: 7.2
+    sugar_g: 27.5
+    sodium_mg: 22
+    availableCarb_g: 39.3
   glycemic:
-    gi: 27
-    gl: 9
+    gi: 25
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 18
+    measuredGiPct: 15
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -118,41 +118,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 142.3
-    nr: 150.8
-    lim: 8.5
+    nrf: 139.5
+    nr: 146.5
+    lim: 6.9
     penalties:
-      satFat: 0.5
-      freeSugar: 7.2
-      sodium: 0.7
+      satFat: 0.6
+      freeSugar: 5.9
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "cherry tomatoes"
-        pct: 40
+        pct: 45
       - name: "English cucumber"
-        pct: 35
+        pct: 33
       - name: "raw honey"
-        pct: 13
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 110
+    vitC: 130
     vitK: 83
     copper: 42
     manganese: 40
     pantothenicAcid: 34
-    potassium: 32
+    potassium: 34
+    vitA: 32
     folate: 28
     vitB6: 27
     thiamin: 25
-    magnesium: 25
-    iron: 19
+    magnesium: 24
+    vitE: 20
     phosphorus: 17
     riboflavin: 16
+    iron: 16
     zinc: 15
-    vitA: 12
     niacin: 11
     calcium: 10
   processing:
@@ -164,19 +165,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.403
+    load: 16.554
     ratios:
-      oligos: 9.631
+      oligos: 9.649
       fructose: 11.579
-      polyols: 2.008
+      polyols: 0.15
       lactose: 0
     perServing:
-      fructan_g: 1.858
+      fructan_g: 1.862
       gos_g: 0.068
       excessFructose_g: 1.737
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.4
+      mannitol_g: 0.028
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

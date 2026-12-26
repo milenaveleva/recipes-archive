@@ -101,16 +101,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1233
-    protein_g: 6.1
-    fat_g: 7.3
+    energyKcal: 288
+    energyKj: 1204
+    protein_g: 5.9
+    fat_g: 7.1
     satFat_g: 2.9
-    carbs_g: 56
-    fiber_g: 9.7
-    sugar_g: 26.8
+    carbs_g: 55
+    fiber_g: 9.6
+    sugar_g: 26.7
     sodium_mg: 5
-    availableCarb_g: 46.2
+    availableCarb_g: 45.3
   glycemic:
     gi: 53
     gl: 24
@@ -118,7 +118,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 2
@@ -130,21 +130,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
-    nr: 46.2
-    lim: 20.3
+    nrf: 26.2
+    nr: 47
+    lim: 20.8
     penalties:
-      satFat: 5
-      freeSugar: 15.3
+      satFat: 5.1
+      freeSugar: 15.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "white quinoa"
-        pct: 37
+        pct: 35
       - name: "honey"
-        pct: 25
+        pct: 28
       - name: "dark chocolate"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,19 +161,19 @@ nutrition:
     riboflavin: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 79.7
-    ultraProcessedPct: 20.3
+    minimallyProcessedPct: 80
+    ultraProcessedPct: 20
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.434
+    load: 11.435
     ratios:
       oligos: 0.252
       fructose: 10.933
-      polyols: 0.375
+      polyols: 0.376
       lactose: 0
     perServing:
       fructan_g: 0.06

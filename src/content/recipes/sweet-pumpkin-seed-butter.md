@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 611
+    energyKcal: 155
+    energyKj: 647
     protein_g: 5.3
     fat_g: 8.2
     satFat_g: 1.4
@@ -88,25 +88,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 42.7
-    lim: 5.2
+    nrf: 35.5
+    nr: 40.4
+    lim: 4.9
     penalties:
-      satFat: 4.9
+      satFat: 4.6
       freeSugar: 0
-      sodium: 0.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
         pct: 62
       - name: "Medjool dates"
-        pct: 30
+        pct: 31
       - name: "oat milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -118,8 +118,8 @@ nutrition:
     phosphorus: 17
     zinc: 12
   processing:
-    minimallyProcessedPct: 93.8
-    ultraProcessedPct: 6.2
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -149,16 +149,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 476
-    energyKj: 1992
-    protein_g: 21.4
+    energyKcal: 475
+    energyKj: 1988
+    protein_g: 20.6
     fat_g: 15.4
     satFat_g: 1.7
-    carbs_g: 66.6
+    carbs_g: 66.2
     fiber_g: 5.4
-    sugar_g: 12.5
+    sugar_g: 12.6
     sodium_mg: 1587
-    availableCarb_g: 61.2
+    availableCarb_g: 60.8
   glycemic:
     gi: 55
     gl: 34
@@ -166,7 +166,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: C
     points: 5
@@ -174,21 +174,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 6
     band: moderate
-    nrf: 44.3
-    nr: 63.3
+    nrf: 42
+    nr: 61
     lim: 19
     penalties:
       satFat: 1.8
       freeSugar: 2.7
       sodium: 14.5
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "sunflower oil"
         pct: 26
@@ -203,7 +203,7 @@ nutrition:
     manganese: 92
     vitA: 69
     copper: 68
-    vitE: 50
+    vitE: 41
     vitC: 37
     vitB6: 35
     magnesium: 31
@@ -226,18 +226,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.201
+    load: 4.207
     ratios:
-      oligos: 2.397
+      oligos: 2.407
       fructose: 2.996
-      polyols: 0.007
+      polyols: 0.008
       lactose: 0
     perServing:
       fructan_g: 0.424
-      gos_g: 0.075
+      gos_g: 0.077
       excessFructose_g: 0.449
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"

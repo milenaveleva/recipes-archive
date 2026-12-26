@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp sweet paprika
@@ -127,24 +127,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1683
+    energyKcal: 392
+    energyKj: 1641
     protein_g: 25.4
     fat_g: 23.6
-    satFat_g: 6
-    carbs_g: 22.9
+    satFat_g: 6.1
+    carbs_g: 22.7
     fiber_g: 6.2
     sugar_g: 7
     sodium_mg: 251
-    availableCarb_g: 16.7
+    availableCarb_g: 16.4
   glycemic:
-    gi: 25
+    gi: 24
     gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 27
   nutriScore:
     grade: A
     points: 0
@@ -159,13 +159,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.1
-    nr: 75.1
-    lim: 11
+    nrf: 65.3
+    nr: 76.7
+    lim: 11.4
     penalties:
-      satFat: 8.3
+      satFat: 8.7
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.8
     coverage: 0.9
     energySources:
       - name: "eggs"
@@ -185,11 +185,11 @@ nutrition:
     vitB12: 47
     vitA: 46
     pantothenicAcid: 44
+    copper: 37
     manganese: 37
-    copper: 36
     phosphorus: 33
-    vitE: 31
     vitB6: 31
+    vitE: 30
     iron: 28
     zinc: 26
     folate: 23
@@ -199,8 +199,8 @@ nutrition:
     thiamin: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 92
+    ultraProcessedPct: 8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -224,12 +224,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

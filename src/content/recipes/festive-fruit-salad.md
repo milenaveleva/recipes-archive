@@ -49,8 +49,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1566
+    energyKcal: 389
+    energyKj: 1627
     protein_g: 5.9
     fat_g: 2.5
     satFat_g: 0.3
@@ -74,14 +74,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 110.6
-    nr: 111.2
+    nrf: 106.5
+    nr: 107.1
     lim: 0.6
     penalties:
       satFat: 0.4
@@ -124,18 +124,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.358
+    load: 11.442
     ratios:
       oligos: 2.975
       fructose: 9.87
-      polyols: 0
+      polyols: 0.084
       lactose: 0
     perServing:
       fructan_g: 0.595
       gos_g: 0
       excessFructose_g: 1.48
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -144,6 +144,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g feta
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -123,15 +123,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 586
-    energyKj: 2453
-    protein_g: 17.5
+    energyKcal: 578
+    energyKj: 2419
+    protein_g: 17.1
     fat_g: 38.4
-    satFat_g: 11
+    satFat_g: 11.5
     carbs_g: 44.8
     fiber_g: 6.6
     sugar_g: 4.6
-    sodium_mg: 730
+    sodium_mg: 729
     availableCarb_g: 37.2
   glycemic:
     gi: 60
@@ -155,19 +155,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 54.9
-    lim: 14.8
+    nrf: 40.3
+    nr: 55.7
+    lim: 15.4
     penalties:
-      satFat: 9.4
+      satFat: 9.9
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 39
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 30
       - name: "feta"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,10 +176,10 @@ nutrition:
     vitC: 134
     manganese: 85
     riboflavin: 47
-    vitE: 38
+    vitE: 40
     selenium: 38
     vitB6: 33
-    copper: 32
+    copper: 33
     phosphorus: 31
     zinc: 29
     vitA: 25
@@ -187,14 +187,14 @@ nutrition:
     niacin: 24
     vitB12: 21
     magnesium: 21
-    vitK: 20
+    vitK: 19
     pantothenicAcid: 19
     calcium: 18
-    iron: 16
     folate: 15
+    iron: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 76.3
+    minimallyProcessedPct: 76.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

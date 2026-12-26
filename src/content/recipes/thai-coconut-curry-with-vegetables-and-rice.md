@@ -219,19 +219,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 670
-    energyKj: 2802
-    protein_g: 18.7
-    fat_g: 33.3
+    energyKcal: 658
+    energyKj: 2752
+    protein_g: 18.3
+    fat_g: 33
     satFat_g: 10.3
-    carbs_g: 78.9
-    fiber_g: 6.7
-    sugar_g: 7.5
+    carbs_g: 75.2
+    fiber_g: 6.5
+    sugar_g: 7.2
     sodium_mg: 669
-    availableCarb_g: 71.9
+    availableCarb_g: 68.5
   glycemic:
     gi: 63
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
@@ -249,23 +249,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32
-    nr: 44.2
-    lim: 12.2
+    score: 4
+    band: low
+    nrf: 31.2
+    nr: 43.6
+    lim: 12.4
     penalties:
-      satFat: 7.7
+      satFat: 7.8
       freeSugar: 0.2
-      sodium: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 44
+        pct: 41
       - name: "canola oil"
         pct: 14
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -278,8 +278,8 @@ nutrition:
     selenium: 43
     niacin: 41
     magnesium: 41
-    vitE: 40
     phosphorus: 35
+    vitE: 33
     calcium: 31
     zinc: 29
     iron: 26
@@ -288,7 +288,7 @@ nutrition:
     folate: 18
     potassium: 16
   processing:
-    minimallyProcessedPct: 75.8
+    minimallyProcessedPct: 73.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -296,16 +296,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.71
+    load: 10.679
     ratios:
-      oligos: 10.418
-      fructose: 0.397
+      oligos: 10.42
+      fructose: 0.33
       polyols: 0.187
       lactose: 0
     perServing:
       fructan_g: 1.942
       gos_g: 0.241
-      excessFructose_g: 0.06
+      excessFructose_g: 0.05
       lactose_g: 0
       sorbitol_g: 0.037
       mannitol_g: 0
@@ -313,7 +313,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

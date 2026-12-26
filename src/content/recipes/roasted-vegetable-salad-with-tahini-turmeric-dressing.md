@@ -59,7 +59,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 1/2 tsp curry powder
@@ -174,16 +174,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1892
-    protein_g: 13.3
-    fat_g: 22.6
+    energyKcal: 460
+    energyKj: 1926
+    protein_g: 13.1
+    fat_g: 22.5
     satFat_g: 3.5
-    carbs_g: 57.2
+    carbs_g: 56.3
     fiber_g: 9.8
     sugar_g: 19.3
     sodium_mg: 59
-    availableCarb_g: 47.4
+    availableCarb_g: 46.5
   glycemic:
     gi: 46
     gl: 22
@@ -199,28 +199,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 7
-    band: high
-    nrf: 47
-    nr: 54.6
-    lim: 7.6
+    score: 6
+    band: moderate
+    nrf: 46.1
+    nr: 53.7
+    lim: 7.5
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 3.2
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 26
+        pct: 27
       - name: "tahini"
         pct: 23
       - name: "quinoa"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -238,11 +238,11 @@ nutrition:
     riboflavin: 25
     pantothenicAcid: 24
     iron: 23
+    selenium: 21
     potassium: 18
     niacin: 15
     calcium: 15
-    selenium: 14
-    vitE: 13
+    vitE: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -255,7 +255,7 @@ nutrition:
     load: 15.955
     ratios:
       oligos: 13.088
-      fructose: 5.363
+      fructose: 5.362
       polyols: 0.372
       lactose: 0
     perServing:

@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 lemon
@@ -127,19 +127,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2449
-    protein_g: 24.4
+    energyKcal: 578
+    energyKj: 2418
+    protein_g: 24.1
     fat_g: 29.8
-    satFat_g: 7.2
-    carbs_g: 60
+    satFat_g: 7.4
+    carbs_g: 58.4
     fiber_g: 10
     sugar_g: 14.7
-    sodium_mg: 586
-    availableCarb_g: 50
+    sodium_mg: 585
+    availableCarb_g: 48.3
   glycemic:
     gi: 38
-    gl: 19
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
@@ -147,7 +147,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -159,19 +159,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.5
-    nr: 42.1
-    lim: 10.6
+    nrf: 31.8
+    nr: 42.7
+    lim: 10.9
     penalties:
-      satFat: 6.2
+      satFat: 6.4
       freeSugar: 0.1
-      sodium: 4.3
-    coverage: 1
+      sodium: 4.4
+    coverage: 0.99
     energySources:
       - name: "brown lentils"
-        pct: 38
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "walnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,8 +189,8 @@ nutrition:
     vitC: 30
     phosphorus: 27
     pantothenicAcid: 25
+    vitE: 23
     vitA: 22
-    vitE: 21
     vitB12: 21
     magnesium: 19
     calcium: 17
@@ -199,7 +199,7 @@ nutrition:
     niacin: 13
     selenium: 10
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 86
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,7 +211,7 @@ nutrition:
     ratios:
       oligos: 8.95
       fructose: 5.924
-      polyols: 0
+      polyols: 0.001
       lactose: 0.009
     perServing:
       fructan_g: 1.466

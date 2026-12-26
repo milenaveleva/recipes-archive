@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey, for the crumble
@@ -103,15 +103,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2271
+    energyKcal: 550
+    energyKj: 2301
     protein_g: 9.1
     fat_g: 26.5
-    satFat_g: 5.7
+    satFat_g: 5.9
     carbs_g: 72.3
     fiber_g: 7.1
     sugar_g: 44.5
-    sodium_mg: 99
+    sodium_mg: 98
     availableCarb_g: 65.2
   glycemic:
     gi: 62
@@ -134,27 +134,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.7
+    nrf: 6.8
     nr: 26.2
     lim: 19.4
     penalties:
-      satFat: 5.2
-      freeSugar: 13.4
+      satFat: 5.4
+      freeSugar: 13.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "whole-wheat flour"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 72
     copper: 57
-    vitE: 35
+    vitE: 37
     magnesium: 24
     selenium: 21
     iron: 20
@@ -167,8 +167,8 @@ nutrition:
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 77.7
-    ultraProcessedPct: 22.3
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 21.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -194,8 +194,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

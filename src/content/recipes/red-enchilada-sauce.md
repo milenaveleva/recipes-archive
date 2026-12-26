@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 4 tbsp brown rice flour
@@ -80,24 +80,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 131
-    energyKj: 550
+    energyKcal: 134
+    energyKj: 559
     protein_g: 1.9
     fat_g: 9.5
-    satFat_g: 1.3
-    carbs_g: 11.3
+    satFat_g: 1.5
+    carbs_g: 11
     fiber_g: 1.7
     sugar_g: 3.5
     sodium_mg: 356
-    availableCarb_g: 9.6
+    availableCarb_g: 9.3
   glycemic:
-    gi: 42
+    gi: 41
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 52
   nutriScore:
     grade: B
     points: 2
@@ -105,36 +105,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 24.9
-    nr: 42.1
-    lim: 17.1
+    nrf: 22.9
+    nr: 40.3
+    lim: 17.4
     penalties:
-      satFat: 5.1
+      satFat: 5.6
       freeSugar: 0.2
-      sodium: 11.8
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 61
-      - name: "brown rice flour"
-        pct: 18
       - name: "canned diced tomatoes"
+        pct: 18
+      - name: "brown rice flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 18
     copper: 17
-    vitE: 16
+    vitE: 14
   processing:
-    minimallyProcessedPct: 80.3
+    minimallyProcessedPct: 79.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -142,9 +142,9 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.799
+    load: 1.801
     ratios:
-      oligos: 0.669
+      oligos: 0.671
       fructose: 1.461
       polyols: 0.004
       lactose: 0
@@ -160,9 +160,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

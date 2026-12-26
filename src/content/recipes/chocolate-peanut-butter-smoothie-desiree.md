@@ -68,14 +68,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1120
+    energyKcal: 281
+    energyKj: 1175
     protein_g: 11.9
     fat_g: 21.6
     satFat_g: 3.4
     carbs_g: 11.4
     fiber_g: 3.7
-    sugar_g: 4.2
+    sugar_g: 4.1
     sodium_mg: 199
     availableCarb_g: 7.7
   glycemic:
@@ -99,21 +99,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 51.8
-    lim: 9.6
+    nrf: 40.2
+    nr: 49.4
+    lim: 9.2
     penalties:
-      satFat: 6.4
+      satFat: 6.1
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 41
+        pct: 42
       - name: "natural peanut butter"
         pct: 36
       - name: "almond milk"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -130,8 +130,8 @@ nutrition:
     riboflavin: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 85.1
-    ultraProcessedPct: 14.9
+    minimallyProcessedPct: 85.7
+    ultraProcessedPct: 14.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

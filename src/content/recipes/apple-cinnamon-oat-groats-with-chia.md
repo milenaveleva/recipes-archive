@@ -113,52 +113,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1630
-    protein_g: 16.3
-    fat_g: 13
+    energyKcal: 367
+    energyKj: 1537
+    protein_g: 15.9
+    fat_g: 12.8
     satFat_g: 1.6
-    carbs_g: 59.2
-    fiber_g: 11.7
-    sugar_g: 20.8
+    carbs_g: 52.9
+    fiber_g: 10.8
+    sugar_g: 16.8
     sodium_mg: 44
-    availableCarb_g: 46.6
+    availableCarb_g: 41.4
   glycemic:
-    gi: 49
-    gl: 23
+    gi: 50
+    gl: 21
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 39
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 43.7
-    lim: 2.6
+    nrf: 42.5
+    nr: 45.2
+    lim: 2.7
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "oat groats"
-        pct: 41
-      - name: "apples"
-        pct: 15
+        pct: 40
       - name: "hemp hearts"
-        pct: 14
+        pct: 16
+      - name: "apples"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,36 +167,36 @@ nutrition:
     magnesium: 40
     phosphorus: 26
     iron: 22
-    thiamin: 21
+    thiamin: 20
     zinc: 17
     potassium: 14
     selenium: 14
-    vitB6: 13
     riboflavin: 12
     niacin: 12
+    vitB6: 12
     folate: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 89.3
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 11.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.683
+    load: 30.445
     ratios:
-      oligos: 3.823
+      oligos: 3.833
       fructose: 25.87
-      polyols: 1.898
+      polyols: 2.655
       lactose: 0.007
     perServing:
       fructan_g: 0.416
-      gos_g: 0.72
+      gos_g: 0.723
       excessFructose_g: 3.881
       lactose_g: 0.007
-      sorbitol_g: 0.38
+      sorbitol_g: 0.531
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

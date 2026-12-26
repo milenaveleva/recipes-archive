@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 125 g mozzarella
@@ -132,7 +132,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 pinches salt
@@ -147,19 +147,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1115
-    energyKj: 4664
-    protein_g: 79.7
-    fat_g: 62.1
-    satFat_g: 34
-    carbs_g: 70.4
-    fiber_g: 18.4
-    sugar_g: 44.8
-    sodium_mg: 2579
-    availableCarb_g: 52
+    energyKcal: 1128
+    energyKj: 4720
+    protein_g: 77.5
+    fat_g: 62.2
+    satFat_g: 34.1
+    carbs_g: 73.4
+    fiber_g: 18
+    sugar_g: 46.5
+    sodium_mg: 2576
+    availableCarb_g: 55.5
   glycemic:
-    gi: 11
-    gl: 6
+    gi: 12
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
@@ -172,32 +172,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
     score: 8
     band: high
-    nrf: 71.4
-    nr: 96.7
-    lim: 25.3
+    nrf: 72.1
+    nr: 97.1
+    lim: 25
     penalties:
-      satFat: 15.2
+      satFat: 15.1
       freeSugar: 0
-      sodium: 10.1
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 29
+        pct: 28
       - name: "parmesan"
-        pct: 26
-      - name: "eggs"
+        pct: 25
+      - name: "courgettes"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 359
+    vitC: 368
     riboflavin: 166
     vitB6: 143
     calcium: 130
@@ -206,21 +206,21 @@ nutrition:
     manganese: 118
     vitK: 117
     selenium: 107
+    vitA: 104
     vitB12: 101
     zinc: 99
-    vitA: 95
     pantothenicAcid: 87
     folate: 83
-    potassium: 81
+    potassium: 82
     magnesium: 74
     thiamin: 65
     choline: 65
-    iron: 59
-    vitE: 55
+    vitE: 62
+    iron: 57
     niacin: 51
     vitD: 11
   processing:
-    minimallyProcessedPct: 39.4
+    minimallyProcessedPct: 40.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -228,17 +228,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.222
+    load: 39.462
     ratios:
-      oligos: 27.051
+      oligos: 27.028
       fructose: 24.036
-      polyols: 0.201
-      lactose: 0.105
+      polyols: 0.202
+      lactose: 0.63
     perServing:
-      fructan_g: 5.183
+      fructan_g: 5.179
       gos_g: 0.227
       excessFructose_g: 3.605
-      lactose_g: 0.105
+      lactose_g: 0.63
       sorbitol_g: 0.04
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -248,7 +248,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

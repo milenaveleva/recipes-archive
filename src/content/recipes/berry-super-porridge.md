@@ -66,7 +66,7 @@ ingredients:
     item: "mixed berries: strawberries"
     note: raspberries, blackberries, blueberries, currants
     grams: 75
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: extra nuts and seeds (optional)
@@ -79,16 +79,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1763
-    protein_g: 11.3
+    energyKcal: 427
+    energyKj: 1789
+    protein_g: 11.4
     fat_g: 23.5
     satFat_g: 5.9
     carbs_g: 47.9
-    fiber_g: 10.3
-    sugar_g: 9.2
+    fiber_g: 10.4
+    sugar_g: 9.7
     sodium_mg: 41
-    availableCarb_g: 37.6
+    availableCarb_g: 37.5
   glycemic:
     gi: 55
     gl: 20
@@ -104,17 +104,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 47.3
-    lim: 7.5
+    nrf: 42.8
+    nr: 50.1
+    lim: 7.3
     penalties:
-      satFat: 7
+      satFat: 6.9
       freeSugar: 0
       sodium: 0.4
     coverage: 1
@@ -131,37 +131,37 @@ nutrition:
     manganese: 160
     copper: 95
     selenium: 94
-    vitC: 50
+    vitC: 64
     magnesium: 32
     thiamin: 26
     phosphorus: 25
     zinc: 22
-    vitE: 21
+    vitE: 20
     pantothenicAcid: 19
     iron: 19
     folate: 16
     vitB6: 13
     niacin: 12
-    potassium: 10
+    potassium: 11
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 10.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.725
+    load: 2.879
     ratios:
-      oligos: 2.6
-      fructose: 2.25
+      oligos: 2.629
+      fructose: 0.5
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.481
-      gos_g: 0.299
-      excessFructose_g: 0.337
+      gos_g: 0.308
+      excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

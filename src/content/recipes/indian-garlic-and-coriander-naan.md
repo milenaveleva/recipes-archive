@@ -72,9 +72,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 10 g coriander, fresh
@@ -128,10 +128,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1416
-    protein_g: 12.7
-    fat_g: 6.8
+    energyKcal: 321
+    energyKj: 1344
+    protein_g: 12.6
+    fat_g: 6.6
     satFat_g: 1.4
     carbs_g: 57
     fiber_g: 8.1
@@ -160,11 +160,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
-    nr: 36.1
-    lim: 2.8
+    nrf: 34.9
+    nr: 37.9
+    lim: 2.9
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 0.4
       sodium: 0.3
     coverage: 1
@@ -172,7 +172,7 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 80
       - name: "extra virgin olive oil"
-        pct: 7
+        pct: 6
       - name: "plain yogurt"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,17 +191,17 @@ nutrition:
     folate: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 96.5
+    ultraProcessedPct: 3.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.133
+    load: 5.134
     ratios:
-      oligos: 4.605
+      oligos: 4.606
       fructose: 0.314
       polyols: 0.004
       lactose: 0.739

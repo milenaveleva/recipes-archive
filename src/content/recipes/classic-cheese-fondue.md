@@ -127,19 +127,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2441
-    protein_g: 37.5
+    energyKcal: 572
+    energyKj: 2393
+    protein_g: 37.4
     fat_g: 33.1
     satFat_g: 19.3
-    carbs_g: 34.4
+    carbs_g: 33.4
     fiber_g: 4.8
-    sugar_g: 3.7
+    sugar_g: 3.6
     sodium_mg: 939
-    availableCarb_g: 29.5
+    availableCarb_g: 28.5
   glycemic:
     gi: 53
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
@@ -152,27 +152,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 28
-    nr: 52.3
-    lim: 24.3
+    nrf: 28.5
+    nr: 53.3
+    lim: 24.8
     penalties:
-      satFat: 16.5
+      satFat: 16.9
       freeSugar: 0.7
-      sodium: 7
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "Gruyère"
-        pct: 35
+        pct: 36
       - name: "Emmental"
         pct: 33
       - name: "fresh whole-wheat bread"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -197,26 +197,26 @@ nutrition:
     iron: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 9.7
-    ultraProcessedPct: 21.6
+    minimallyProcessedPct: 9.1
+    ultraProcessedPct: 21
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.387
+    load: 5.349
     ratios:
-      oligos: 1.37
+      oligos: 1.372
       fructose: 4.173
-      polyols: 0.5
+      polyols: 0.461
       lactose: 0.057
     perServing:
       fructan_g: 0.214
       gos_g: 0.136
       excessFructose_g: 0.626
       lactose_g: 0.057
-      sorbitol_g: 0.1
+      sorbitol_g: 0.092
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -224,12 +224,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

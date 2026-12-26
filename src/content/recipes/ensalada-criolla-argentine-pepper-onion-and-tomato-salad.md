@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp red wine vinegar
@@ -91,15 +91,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 578
-    energyKj: 2419
+    energyKcal: 579
+    energyKj: 2421
     protein_g: 3.5
     fat_g: 54.5
-    satFat_g: 7.6
+    satFat_g: 8.5
     carbs_g: 21.5
     fiber_g: 4.5
     sugar_g: 12.3
-    sodium_mg: 12
+    sodium_mg: 11
     availableCarb_g: 15.4
   glycemic:
     gi: 17
@@ -123,25 +123,25 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.2
-    nr: 76.9
-    lim: 6.7
+    nrf: 70.5
+    nr: 78
+    lim: 7.5
     penalties:
-      satFat: 6.6
+      satFat: 7.4
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 83
+        pct: 84
       - name: "red bell pepper"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 276
-    vitE: 73
-    vitK: 42
+    vitE: 81
+    vitK: 41
     vitB6: 40
     vitA: 34
     folate: 26
@@ -162,11 +162,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.025
+    load: 13.026
     ratios:
       oligos: 12.139
       fructose: 1.487
-      polyols: 0.285
+      polyols: 0.286
       lactose: 0
     perServing:
       fructan_g: 2.309
@@ -181,7 +181,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

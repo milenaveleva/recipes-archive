@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 cloves garlic
@@ -111,11 +111,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2607
-    protein_g: 30.4
+    energyKcal: 613
+    energyKj: 2567
+    protein_g: 29.1
     fat_g: 46.4
-    satFat_g: 19.7
+    satFat_g: 20
     carbs_g: 25.5
     fiber_g: 11.3
     sugar_g: 14
@@ -144,33 +144,33 @@ nutrition:
     score: 3
     band: low
     nrf: 21.1
-    nr: 49.4
-    lim: 28.3
+    nr: 50.1
+    lim: 29
     penalties:
-      satFat: 15.8
+      satFat: 16.3
       freeSugar: 0
-      sodium: 12.5
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 41
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "Parmesan"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     calcium: 51
     manganese: 50
-    vitK: 49
+    vitK: 48
     riboflavin: 47
     vitB12: 44
     vitA: 42
     phosphorus: 42
-    copper: 41
+    copper: 42
     zinc: 37
-    vitE: 33
+    vitE: 36
     vitB6: 28
     vitC: 26
     potassium: 24
@@ -180,28 +180,27 @@ nutrition:
     magnesium: 21
     niacin: 18
     thiamin: 16
-    iron: 10
   processing:
-    minimallyProcessedPct: 46.2
+    minimallyProcessedPct: 46.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.438
+    load: 4.613
     ratios:
       oligos: 4.066
       fructose: 1.073
-      polyols: 1.65
+      polyols: 0
       lactose: 0.022
     perServing:
       fructan_g: 0.798
       gos_g: 0.016
       excessFructose_g: 0.161
       lactose_g: 0.022
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -210,7 +209,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

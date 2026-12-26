@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 64 g spring onion greens, roughly chopped
@@ -101,24 +101,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1271
-    protein_g: 5.9
+    energyKcal: 283
+    energyKj: 1184
+    protein_g: 5.5
     fat_g: 11.7
-    satFat_g: 1.6
-    carbs_g: 47.8
-    fiber_g: 9.9
-    sugar_g: 13.2
+    satFat_g: 1.7
+    carbs_g: 43.7
+    fiber_g: 9.3
+    sugar_g: 12.1
     sodium_mg: 616
-    availableCarb_g: 36.8
+    availableCarb_g: 34.4
   glycemic:
-    gi: 60
-    gl: 22
+    gi: 59
+    gl: 20
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 1
@@ -133,25 +133,25 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60
-    nr: 71.7
-    lim: 11.7
+    nrf: 62.4
+    nr: 75.2
+    lim: 12.8
     penalties:
-      satFat: 2.6
-      freeSugar: 0.2
-      sodium: 8.8
+      satFat: 3.1
+      freeSugar: 0.3
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 29
+        pct: 32
       - name: "yellow potatoes"
-        pct: 29
+        pct: 27
       - name: "parsnips"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 86
+    vitK: 85
     vitA: 56
     vitC: 37
     vitB6: 33
@@ -162,44 +162,42 @@ nutrition:
     manganese: 21
     thiamin: 18
     magnesium: 17
-    vitE: 16
     riboflavin: 15
+    vitE: 14
     pantothenicAcid: 14
     phosphorus: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 93.3
+    ultraProcessedPct: 3.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.383
+    load: 6.954
     ratios:
-      oligos: 5.827
+      oligos: 5.84
       fructose: 0.512
-      polyols: 0.6
+      polyols: 1.717
       lactose: 0
     perServing:
-      fructan_g: 1.108
-      gos_g: 0.066
+      fructan_g: 1.109
+      gos_g: 0.067
       excessFructose_g: 0.077
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.12
+      sorbitol_g: 0.064
+      mannitol_g: 0.622
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -154,7 +154,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 15 g coriander, fresh
@@ -179,24 +179,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2278
-    protein_g: 11.9
-    fat_g: 17.9
-    satFat_g: 2.4
-    carbs_g: 89
-    fiber_g: 10.3
-    sugar_g: 15.7
+    energyKcal: 493
+    energyKj: 2062
+    protein_g: 11.5
+    fat_g: 13.9
+    satFat_g: 1.8
+    carbs_g: 85.7
+    fiber_g: 10
+    sugar_g: 15.5
     sodium_mg: 879
-    availableCarb_g: 78
+    availableCarb_g: 75
   glycemic:
-    gi: 58
-    gl: 45
+    gi: 57
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: 0
@@ -209,33 +209,33 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 61.5
-    nr: 71
-    lim: 9.5
+    nrf: 67.7
+    nr: 77.6
+    lim: 9.8
     penalties:
-      satFat: 2.2
+      satFat: 1.8
       freeSugar: 0.3
-      sodium: 7
+      sodium: 7.8
     coverage: 0.96
     energySources:
       - name: "long-grain brown rice"
-        pct: 54
+        pct: 55
       - name: "sunflower oil"
-        pct: 17
+        pct: 19
       - name: "canned chopped peeled tomatoes"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 135
+    vitC: 141
     manganese: 124
     copper: 66
-    vitE: 62
-    vitB6: 57
+    vitB6: 58
+    vitE: 53
     niacin: 53
-    thiamin: 48
+    thiamin: 49
     vitA: 38
     magnesium: 36
     pantothenicAcid: 29
@@ -243,12 +243,12 @@ nutrition:
     phosphorus: 28
     selenium: 28
     riboflavin: 27
-    potassium: 25
+    potassium: 26
     zinc: 24
     iron: 22
     folate: 18
   processing:
-    minimallyProcessedPct: 90.9
+    minimallyProcessedPct: 89.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -256,18 +256,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.945
+    load: 12.925
     ratios:
-      oligos: 10.852
-      fructose: 3.911
-      polyols: 0.275
+      oligos: 10.86
+      fructose: 3.927
+      polyols: 0.203
       lactose: 0
     perServing:
       fructan_g: 2.028
-      gos_g: 0.159
-      excessFructose_g: 0.587
+      gos_g: 0.161
+      excessFructose_g: 0.589
       lactose_g: 0
-      sorbitol_g: 0.055
+      sorbitol_g: 0.041
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -78,7 +78,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 73
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ¾ tsp ground black pepper
@@ -92,27 +92,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 627
-    energyKj: 2622
+    energyKcal: 624
+    energyKj: 2610
     protein_g: 20.5
     fat_g: 35.1
-    satFat_g: 7.3
-    carbs_g: 63.5
+    satFat_g: 7.6
+    carbs_g: 61
     fiber_g: 9
-    sugar_g: 3.7
+    sugar_g: 3.6
     sodium_mg: 390
-    availableCarb_g: 54.5
+    availableCarb_g: 52
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -124,17 +124,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 31.6
-    lim: 8.6
+    nrf: 23.3
+    nr: 32.1
+    lim: 8.9
     penalties:
-      satFat: 5.8
+      satFat: 6.1
       freeSugar: 0.1
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 26
       - name: "walnuts"
@@ -150,9 +150,9 @@ nutrition:
     phosphorus: 31
     zinc: 31
     niacin: 30
+    vitE: 25
     calcium: 25
     thiamin: 23
-    vitE: 22
     folate: 22
     pantothenicAcid: 19
     riboflavin: 18
@@ -160,7 +160,7 @@ nutrition:
     iron: 18
     vitC: 11
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -168,17 +168,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.075
+    load: 2.122
     ratios:
       oligos: 1.856
       fructose: 0.419
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.366
       gos_g: 0.082
       excessFructose_g: 0.063
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

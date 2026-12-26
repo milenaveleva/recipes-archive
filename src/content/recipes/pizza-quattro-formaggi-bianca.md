@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g mozzarella
@@ -122,59 +122,59 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1162
-    energyKj: 4861
-    protein_g: 56.2
+    energyKcal: 1127
+    energyKj: 4713
+    protein_g: 54.6
     fat_g: 54.6
-    satFat_g: 26
+    satFat_g: 26.3
     carbs_g: 112.6
     fiber_g: 16.8
     sugar_g: 0.8
     sodium_mg: 749
     availableCarb_g: 95.8
   glycemic:
-    gi: 66
-    gl: 63
+    gi: 67
+    gl: 64
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 3
     band: low
-    nrf: 21.7
-    nr: 35.7
-    lim: 14
+    nrf: 22.1
+    nr: 36.7
+    lim: 14.5
     penalties:
-      satFat: 11.2
+      satFat: 11.7
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 0.89
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 46
       - name: "mozzarella"
         pct: 17
-      - name: "gorgonzola"
+      - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 236
+    copper: 80
     selenium: 79
-    copper: 79
     thiamin: 77
     phosphorus: 76
     zinc: 75
@@ -188,12 +188,12 @@ nutrition:
     iron: 34
     folate: 33
     pantothenicAcid: 32
-    vitE: 23
+    vitE: 25
     potassium: 17
     vitK: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 59.1
+    minimallyProcessedPct: 58.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -213,24 +213,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 847
-    energyKj: 3544
-    protein_g: 30.6
-    fat_g: 35.5
+    energyKcal: 840
+    energyKj: 3513
+    protein_g: 30
+    fat_g: 35.3
     satFat_g: 6
-    carbs_g: 113.1
-    fiber_g: 20.4
+    carbs_g: 111.4
+    fiber_g: 21.6
     sugar_g: 25.2
     sodium_mg: 663
-    availableCarb_g: 92.2
+    availableCarb_g: 89.4
   glycemic:
     gi: 59
-    gl: 54
+    gl: 52
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -1
@@ -243,21 +243,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 41.5
+    score: 5
+    band: moderate
+    nrf: 32.6
+    nr: 42.2
     lim: 9.6
     penalties:
       satFat: 3.6
-      freeSugar: 2.6
+      freeSugar: 2.7
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 35
+        pct: 32
       - name: "avocado"
-        pct: 14
+        pct: 15
       - name: "shelled frozen edamame"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -283,7 +283,7 @@ nutrition:
     choline: 18
     calcium: 10
   processing:
-    minimallyProcessedPct: 95.8
+    minimallyProcessedPct: 95.7
     ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -291,19 +291,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.514
+    load: 10.976
     ratios:
-      oligos: 4.872
-      fructose: 6.876
-      polyols: 2.203
+      oligos: 4.879
+      fructose: 6.856
+      polyols: 1.681
       lactose: 0
     perServing:
       fructan_g: 0.689
-      gos_g: 0.501
-      excessFructose_g: 1.031
+      gos_g: 0.503
+      excessFructose_g: 1.028
       lactose_g: 0
       sorbitol_g: 0.076
-      mannitol_g: 0.805
+      mannitol_g: 0.596
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-06-30"
   dataSources:
@@ -311,7 +311,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

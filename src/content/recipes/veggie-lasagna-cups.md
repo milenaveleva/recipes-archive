@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 cloves garlic, unpeeled
@@ -124,8 +124,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1437
+    energyKcal: 355
+    energyKj: 1486
     protein_g: 10.4
     fat_g: 18.1
     satFat_g: 3.2
@@ -149,26 +149,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 52.2
-    lim: 6.6
+    nrf: 44.1
+    nr: 50.5
+    lim: 6.5
     penalties:
-      satFat: 4.6
-      freeSugar: 1.8
+      satFat: 4.5
+      freeSugar: 1.7
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 56
+        pct: 57
       - name: "Yukon Gold potatoes"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,14 +199,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.888
+    load: 10.885
     ratios:
-      oligos: 9.121
+      oligos: 9.118
       fructose: 3.478
       polyols: 0.056
       lactose: 0
     perServing:
-      fructan_g: 1.217
+      fructan_g: 1.216
       gos_g: 1.005
       excessFructose_g: 0.522
       lactose_g: 0

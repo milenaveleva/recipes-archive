@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 426
+    energyKcal: 101
+    energyKj: 424
     protein_g: 2.2
     fat_g: 7.3
     satFat_g: 3.1
@@ -93,10 +93,10 @@ nutrition:
     score: 1
     band: poor
     nrf: 1.5
-    nr: 23.7
-    lim: 22.1
+    nr: 23.8
+    lim: 22.2
     penalties:
-      satFat: 15.2
+      satFat: 15.3
       freeSugar: 5.5
       sodium: 1.5
     coverage: 1
@@ -110,7 +110,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 13
+    minimallyProcessedPct: 13.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -136,7 +136,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

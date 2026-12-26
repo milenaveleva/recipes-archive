@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp balsamic vinegar
@@ -133,15 +133,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2241
-    protein_g: 14.4
+    energyKcal: 531
+    energyKj: 2222
+    protein_g: 14
     fat_g: 28
-    satFat_g: 7.4
+    satFat_g: 7.7
     carbs_g: 58.9
     fiber_g: 6.1
     sugar_g: 16.6
-    sodium_mg: 936
+    sodium_mg: 935
     availableCarb_g: 52.8
   glycemic:
     gi: 50
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.8
-    nr: 28.1
-    lim: 16.3
+    nrf: 11.1
+    nr: 27.8
+    lim: 16.7
     penalties:
-      satFat: 6.9
+      satFat: 7.2
       freeSugar: 1.8
-      sodium: 7.6
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 24
       - name: "goat cheese"
@@ -188,7 +188,7 @@ nutrition:
     vitB6: 31
     copper: 31
     folate: 30
-    vitE: 29
+    vitE: 27
     riboflavin: 24
     phosphorus: 20
     niacin: 18
@@ -197,26 +197,26 @@ nutrition:
     vitA: 15
     vitC: 13
     zinc: 13
-    vitK: 12
+    vitK: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 43.6
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 44.1
+    ultraProcessedPct: 10.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.865
+    load: 40.871
     ratios:
-      oligos: 39.442
+      oligos: 39.449
       fructose: 2.382
-      polyols: 0
+      polyols: 0.001
       lactose: 0.462
     perServing:
       fructan_g: 7.321
-      gos_g: 0.659
+      gos_g: 0.661
       excessFructose_g: 0.357
       lactose_g: 0.462
       sorbitol_g: 0

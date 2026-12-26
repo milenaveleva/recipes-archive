@@ -123,24 +123,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1110
-    protein_g: 10
-    fat_g: 2.7
+    energyKcal: 247
+    energyKj: 1035
+    protein_g: 9.6
+    fat_g: 2.5
     satFat_g: 0.4
-    carbs_g: 52.8
-    fiber_g: 7.5
-    sugar_g: 2.3
+    carbs_g: 50.3
+    fiber_g: 7.4
+    sugar_g: 2.2
     sodium_mg: 83
-    availableCarb_g: 45.3
+    availableCarb_g: 42.9
   glycemic:
     gi: 60
-    gl: 27
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -1
@@ -153,23 +153,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.4
-    nr: 40
-    lim: 2.6
+    nrf: 39.7
+    nr: 42.4
+    lim: 2.7
     penalties:
       satFat: 0.7
       freeSugar: 0.5
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 51
+        pct: 50
+      - name: "French green lentils"
+        pct: 23
       - name: "quinoa"
         pct: 23
-      - name: "French green lentils"
-        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -187,7 +187,7 @@ nutrition:
     pantothenicAcid: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -195,15 +195,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.969
+    load: 4.101
     ratios:
-      oligos: 3.861
+      oligos: 3.994
       fructose: 0.082
       polyols: 0.134
       lactose: 0
     perServing:
       fructan_g: 0.614
-      gos_g: 0.273
+      gos_g: 0.299
       excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0.011
@@ -217,7 +217,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

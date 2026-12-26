@@ -111,14 +111,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1192
+    energyKcal: 283
+    energyKj: 1184
     protein_g: 15.9
     fat_g: 8.1
     satFat_g: 1.3
     carbs_g: 38.7
     fiber_g: 4.3
-    sugar_g: 2.5
+    sugar_g: 2.4
     sodium_mg: 223
     availableCarb_g: 34.4
   glycemic:
@@ -143,8 +143,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 48.6
+    nrf: 42.6
+    nr: 48.5
     lim: 5.9
     penalties:
       satFat: 2.3
@@ -153,17 +153,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 30
       - name: "buckwheat flour"
-        pct: 28
+        pct: 27
       - name: "salmon roe"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 44
     magnesium: 25
-    vitE: 21
+    vitE: 20
     selenium: 17
     copper: 17
     iron: 15
@@ -173,8 +173,8 @@ nutrition:
     vitA: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 89.2
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 89.4
+    ultraProcessedPct: 10.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

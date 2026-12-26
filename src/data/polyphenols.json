@@ -50,14 +50,6 @@
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 09315 (Soursop, raw)"
  },
- "167762": {
-  "anthocyanidins_mg": 27.01,
-  "flavan3ols_mg": 4.6,
-  "flavanones_mg": 0.26,
-  "flavones_mg": 0,
-  "flavonols_mg": 1.65,
-  "source": "USDA Flavonoid R3.3 NDB 09316 (Strawberries, raw)"
- },
  "167765": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
@@ -1104,10 +1096,6 @@
   "tyrosols_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
- "171413": {
-  "flavones_mg": 0.21,
-  "source": "USDA Flavonoid R3.3 NDB 04053 (Oil, olive, salad or cooking)"
- },
  "171686": {
   "anthocyanidins_mg": 22.55,
   "flavones_mg": 0,
@@ -1741,11 +1729,6 @@
   "flavonols_mg": 2.63,
   "source": "USDA Flavonoid R3.3 NDB 09070 (Cherries, sweet, raw)"
  },
- "2685568": {
-  "flavan3ols_mg": 0,
-  "flavonols_mg": 0.66,
-  "source": "USDA Flavonoid R3.3 NDB 11477 (Squash, summer, zucchini, includes skin, raw; reviewed: zucchini with skin, raw)"
- },
  "2685572": {
   "flavan3ols_mg": 0,
   "flavones_mg": 0.33,
@@ -1790,12 +1773,6 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 09445 (identical description)"
- },
- "81008031": {
-  "flavan3ols_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 11260 (Mushrooms, white, raw)"
  },
  "81013025": {
   "anthocyanidins_mg": 0,
@@ -1891,10 +1868,6 @@
   "flavonols_mg": 3.87,
   "source": "USDA Flavonoid R3.3 NDB 09500 (Apples, Red Delicious, raw. with skin)"
  },
- "84000155": {
-  "flavonols_mg": 21.07,
-  "source": "USDA Flavonoid R3.3 NDB 11011 (Asparagus, raw; reviewed: green asparagus, raw → asparagus, raw)"
- },
  "84001971": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
@@ -1934,6 +1907,10 @@
   "tyrosols_mg": 0,
   "source": "Phenol-Explorer tyrosols (Rape seed, oil)"
  },
+ "84006177": {
+  "flavones_mg": 0.21,
+  "source": "USDA Flavonoid R3.3 NDB 04053 (Oil, olive, salad or cooking)"
+ },
  "84006328": {
   "flavones_mg": 0,
   "flavonols_mg": 0.99,
@@ -1943,6 +1920,14 @@
   "flavones_mg": 0.74,
   "flavonols_mg": 10.7,
   "source": "USDA Flavonoid R3.3 NDB 11457 (Spinach, raw; reviewed: baby spinach → spinach, raw)"
+ },
+ "84008952": {
+  "anthocyanidins_mg": 27.01,
+  "flavan3ols_mg": 4.6,
+  "flavanones_mg": 0.26,
+  "flavones_mg": 0,
+  "flavonols_mg": 1.65,
+  "source": "USDA Flavonoid R3.3 NDB 09316 (Strawberries, raw)"
  },
  "84009571": {
   "anthocyanidins_mg": 19.27,

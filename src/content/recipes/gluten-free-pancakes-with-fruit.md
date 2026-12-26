@@ -115,9 +115,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 730
-    energyKj: 3053
-    protein_g: 25.6
+    energyKcal: 737
+    energyKj: 3085
+    protein_g: 25.5
     fat_g: 52.8
     satFat_g: 5.7
     carbs_g: 45.1
@@ -135,36 +135,36 @@ nutrition:
     measuredGiPct: 49
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 52.7
-    lim: 9.2
+    nrf: 42.5
+    nr: 51.6
+    lim: 9.1
     penalties:
-      satFat: 3.9
-      freeSugar: 2.3
-      sodium: 3.1
+      satFat: 3.8
+      freeSugar: 2.2
+      sodium: 3
     coverage: 1
     energySources:
       - name: "almond flour"
         pct: 50
-      - name: "eggs"
-        pct: 10
       - name: "pecans"
+        pct: 10
+      - name: "eggs"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 130
+    vitE: 125
     copper: 95
     manganese: 88
     phosphorus: 74
@@ -184,8 +184,8 @@ nutrition:
     folate: 14
     vitB6: 11
   processing:
-    minimallyProcessedPct: 92.6
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 92.9
+    ultraProcessedPct: 7.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

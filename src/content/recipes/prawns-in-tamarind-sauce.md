@@ -99,19 +99,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 587
-    energyKj: 2456
-    protein_g: 47.9
-    fat_g: 10.4
+    energyKcal: 561
+    energyKj: 2346
+    protein_g: 45.5
+    fat_g: 10.2
     satFat_g: 1.7
-    carbs_g: 76.3
-    fiber_g: 3.1
+    carbs_g: 73.3
+    fiber_g: 3
     sugar_g: 14.8
     sodium_mg: 2363
-    availableCarb_g: 73.2
+    availableCarb_g: 70.3
   glycemic:
     gi: 61
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
@@ -131,21 +131,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 39.2
-    lim: 23.4
+    nrf: 15.5
+    nr: 40
+    lim: 24.5
     penalties:
       satFat: 1.5
-      freeSugar: 4.4
-      sodium: 17.5
+      freeSugar: 4.7
+      sodium: 18.3
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 50
+        pct: 48
       - name: "prawns"
         pct: 29
       - name: "vegetable oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,31 +158,31 @@ nutrition:
     thiamin: 30
     vitB6: 30
     selenium: 30
-    vitE: 21
+    vitE: 20
     potassium: 18
     pantothenicAcid: 14
     iron: 13
     vitK: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.352
+    load: 6.343
     ratios:
-      oligos: 1.567
-      fructose: 5.559
+      oligos: 1.582
+      fructose: 5.542
       polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.272
-      gos_g: 0.059
-      excessFructose_g: 0.834
+      gos_g: 0.062
+      excessFructose_g: 0.831
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0

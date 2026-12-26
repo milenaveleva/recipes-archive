@@ -169,16 +169,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1231
+    energyKcal: 296
+    energyKj: 1238
     protein_g: 1.9
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 72.5
-    fiber_g: 4.9
+    carbs_g: 71.8
+    fiber_g: 4.7
     sugar_g: 15.4
     sodium_mg: 18
-    availableCarb_g: 67.6
+    availableCarb_g: 67.1
   glycemic:
     gi: 65
     gl: 44
@@ -201,9 +201,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.5
-    nr: 27.1
-    lim: 9.7
+    nrf: 17.1
+    nr: 26.7
+    lim: 9.6
     penalties:
       satFat: 0.3
       freeSugar: 9
@@ -212,10 +212,10 @@ nutrition:
     energySources:
       - name: "cassava flour"
         pct: 54
-      - name: "arrowroot flour"
-        pct: 18
       - name: "raw honey"
-        pct: 16
+        pct: 18
+      - name: "arrowroot flour"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -233,19 +233,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.39
+    load: 12.491
     ratios:
-      oligos: 9.316
-      fructose: 5.819
-      polyols: 0.329
+      oligos: 9.318
+      fructose: 5.813
+      polyols: 0.533
       lactose: 0
     perServing:
       fructan_g: 1.811
       gos_g: 0.076
-      excessFructose_g: 0.873
+      excessFructose_g: 0.872
       lactose_g: 0
-      sorbitol_g: 0.005
-      mannitol_g: 0.061
+      sorbitol_g: 0.023
+      mannitol_g: 0.19
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

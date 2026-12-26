@@ -51,14 +51,14 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 234
+    energyKcal: 60
+    energyKj: 249
     protein_g: 1.6
     fat_g: 0.5
     satFat_g: 0.1
     carbs_g: 12.3
     fiber_g: 0.4
-    sugar_g: 11.9
+    sugar_g: 11.6
     sodium_mg: 28
     availableCarb_g: 11.8
   glycemic:
@@ -71,25 +71,25 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 149.9
-    nr: 193.7
-    lim: 43.9
+    nrf: 128
+    nr: 169.2
+    lim: 41.3
     penalties:
-      satFat: 0.9
-      freeSugar: 40.8
-      sodium: 2.2
-    coverage: 1
+      satFat: 0.8
+      freeSugar: 38.4
+      sodium: 2
+    coverage: 0.08
     energySources:
       - name: "mango"
         pct: 84
@@ -100,7 +100,6 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 84
     vitC: 49
     folate: 23
     vitA: 20
@@ -120,7 +119,7 @@ nutrition:
     ratios:
       oligos: 0.079
       fructose: 14.738
-      polyols: 0.33
+      polyols: 0.331
       lactose: 0
     perServing:
       fructan_g: 0.015
@@ -134,7 +133,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables

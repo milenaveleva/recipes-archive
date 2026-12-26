@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp Dijon mustard
@@ -208,24 +208,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2048
+    energyKcal: 513
+    energyKj: 2147
     protein_g: 16.8
-    fat_g: 35.2
-    satFat_g: 10.8
-    carbs_g: 33.6
-    fiber_g: 10.4
-    sugar_g: 13.1
+    fat_g: 35.1
+    satFat_g: 11
+    carbs_g: 37.8
+    fiber_g: 10.7
+    sugar_g: 12.7
     sodium_mg: 699
-    availableCarb_g: 23.2
+    availableCarb_g: 27
   glycemic:
-    gi: 40
-    gl: 9
+    gi: 37
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 16
   nutriScore:
     grade: B
     points: 1
@@ -238,30 +238,30 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.9
-    nr: 53.7
-    lim: 20.7
+    score: 4
+    band: low
+    nrf: 31.2
+    nr: 51.2
+    lim: 20.1
     penalties:
-      satFat: 12.7
-      freeSugar: 1.8
-      sodium: 6.2
+      satFat: 12.4
+      freeSugar: 1.7
+      sodium: 5.9
     coverage: 0.86
     energySources:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "tempeh"
-        pct: 22
+        pct: 23
       - name: "plant-based feta"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 133
     copper: 59
     manganese: 59
-    vitA: 57
+    vitA: 58
     folate: 49
     vitE: 36
     riboflavin: 35
@@ -269,7 +269,7 @@ nutrition:
     vitB6: 25
     phosphorus: 24
     niacin: 23
-    iron: 23
+    iron: 22
     potassium: 21
     thiamin: 20
     vitC: 16
@@ -277,27 +277,27 @@ nutrition:
     zinc: 16
     calcium: 11
   processing:
-    minimallyProcessedPct: 59.7
-    ultraProcessedPct: 17.8
+    minimallyProcessedPct: 58.4
+    ultraProcessedPct: 17.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.261
+    load: 8.819
     ratios:
-      oligos: 3.166
-      fructose: 5.936
-      polyols: 0.742
+      oligos: 3.167
+      fructose: 6.064
+      polyols: 1.172
       lactose: 0
     perServing:
       fructan_g: 0.291
       gos_g: 0.37
-      excessFructose_g: 0.89
+      excessFructose_g: 0.91
       lactose_g: 0
-      sorbitol_g: 0.229
-      mannitol_g: 0.068
+      sorbitol_g: 0.23
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -314,6 +314,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

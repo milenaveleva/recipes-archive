@@ -111,7 +111,7 @@ ingredients:
     unit: g
     item: strawberry or raspberry jam
     grams: 140
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: fried
   - raw: 1 l canola oil, for deep-frying and greasing
@@ -123,20 +123,20 @@ ingredients:
     milliliters: 1000
     fdcId: 84006159
     matchConfidence: high
-    eatenFraction: 0.05
+    eatenFraction: 0.064
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 453
+    energyKcal: 116
+    energyKj: 484
     protein_g: 1.7
-    fat_g: 3.8
+    fat_g: 4.5
     satFat_g: 0.4
     carbs_g: 17.7
-    fiber_g: 1
+    fiber_g: 1.1
     sugar_g: 5
     sodium_mg: 42
-    availableCarb_g: 16.7
+    availableCarb_g: 16.6
   glycemic:
     gi: 64
     gl: 11
@@ -147,7 +147,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 5
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -158,19 +158,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13
-    nr: 25
-    lim: 12
+    nrf: 12.8
+    nr: 24.3
+    lim: 11.5
     penalties:
       satFat: 1.9
-      freeSugar: 8.5
-      sodium: 1.7
+      freeSugar: 8
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 51
+        pct: 48
       - name: "canola oil"
-        pct: 25
+        pct: 29
       - name: "honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,16 +187,16 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.834
+    load: 0.772
     ratios:
       oligos: 0.056
-      fructose: 0.805
+      fructose: 0.744
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.004
       gos_g: 0.013
-      excessFructose_g: 0.322
+      excessFructose_g: 0.298
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -208,7 +208,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 90
     milliliters: 98.5835956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 45 ml ice-cold water
@@ -108,11 +108,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1121
-    protein_g: 7.4
+    energyKcal: 264
+    energyKj: 1106
+    protein_g: 7.3
     fat_g: 18.4
-    satFat_g: 3.8
+    satFat_g: 4
     carbs_g: 18.8
     fiber_g: 2.7
     sugar_g: 3.6
@@ -128,7 +128,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 0.96
@@ -141,18 +141,18 @@ nutrition:
     score: 3
     band: low
     nrf: 23
-    nr: 31.3
-    lim: 8.4
+    nr: 31.9
+    lim: 8.9
     penalties:
-      satFat: 7.1
+      satFat: 7.5
       freeSugar: 0
       sodium: 1.3
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 25
       - name: "fresh goat cheese"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,7 +164,7 @@ nutrition:
     selenium: 15
     magnesium: 11
   processing:
-    minimallyProcessedPct: 89.4
+    minimallyProcessedPct: 89.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,11 +190,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

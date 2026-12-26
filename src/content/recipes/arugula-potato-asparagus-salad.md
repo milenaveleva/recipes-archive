@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1140
-    protein_g: 10.2
+    energyKcal: 264
+    energyKj: 1104
+    protein_g: 9.8
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 61.2
-    fiber_g: 10.1
-    sugar_g: 16.5
+    carbs_g: 58.8
+    fiber_g: 9.6
+    sugar_g: 16.2
     sodium_mg: 36
-    availableCarb_g: 51
+    availableCarb_g: 49.1
   glycemic:
     gi: 67
-    gl: 34
+    gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -139,26 +139,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 9
     band: excellent
-    nrf: 104.8
-    nr: 112.4
-    lim: 7.5
+    nrf: 107.3
+    nr: 115
+    lim: 7.8
     penalties:
-      satFat: 0.3
-      freeSugar: 6.6
+      satFat: 0.4
+      freeSugar: 6.8
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 64
+        pct: 61
       - name: "raw honey"
-        pct: 12
+        pct: 13
       - name: "Brussels sprouts"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,19 +192,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.171
+    load: 14.131
     ratios:
-      oligos: 11.216
+      oligos: 11.172
       fructose: 5.575
-      polyols: 0.331
+      polyols: 0.336
       lactose: 0.006
     perServing:
-      fructan_g: 2.135
+      fructan_g: 2.126
       gos_g: 0.108
       excessFructose_g: 0.836
       lactose_g: 0.006
       sorbitol_g: 0.072
-      mannitol_g: 0.061
+      mannitol_g: 0.063
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -212,13 +212,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

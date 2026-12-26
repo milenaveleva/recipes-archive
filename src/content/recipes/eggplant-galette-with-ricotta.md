@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -123,51 +123,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 597
-    energyKj: 2498
-    protein_g: 19.5
-    fat_g: 37.6
-    satFat_g: 10
+    energyKcal: 585
+    energyKj: 2447
+    protein_g: 19
+    fat_g: 37.5
+    satFat_g: 10.4
     carbs_g: 47
     fiber_g: 8.4
     sugar_g: 4
-    sodium_mg: 238
+    sodium_mg: 237
     availableCarb_g: 38.5
   glycemic:
-    gi: 58
-    gl: 22
+    gi: 59
+    gl: 23
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 32.4
-    lim: 10.1
+    nrf: 22.7
+    nr: 33.4
+    lim: 10.7
     penalties:
-      satFat: 8.4
+      satFat: 8.9
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 39
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 30
       - name: "ricotta"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,11 +175,11 @@ nutrition:
   micronutrients:
     manganese: 90
     selenium: 41
-    copper: 38
+    copper: 39
+    vitE: 34
     phosphorus: 33
-    vitE: 30
     riboflavin: 29
-    vitK: 26
+    vitK: 25
     magnesium: 25
     calcium: 24
     zinc: 24
@@ -188,7 +188,7 @@ nutrition:
     vitB12: 19
     pantothenicAcid: 18
     vitB6: 17
-    iron: 16
+    iron: 15
     vitA: 14
     potassium: 13
     folate: 11
@@ -202,18 +202,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.09
+    load: 3.815
     ratios:
       oligos: 3.712
       fructose: 0.024
-      polyols: 0.55
+      polyols: 0
       lactose: 0.183
     perServing:
       fructan_g: 0.798
       gos_g: 0.181
       excessFructose_g: 0.004
       lactose_g: 0.183
-      sorbitol_g: 0.11
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -221,7 +221,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

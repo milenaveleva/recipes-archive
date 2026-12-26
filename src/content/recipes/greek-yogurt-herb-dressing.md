@@ -38,9 +38,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp Dijon mustard
@@ -95,7 +95,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -106,15 +106,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 392
+    energyKcal: 95
+    energyKj: 397
     protein_g: 4.8
     fat_g: 6.8
     satFat_g: 1.8
     carbs_g: 3.8
     fiber_g: 0.3
-    sugar_g: 2.7
-    sodium_mg: 106
+    sugar_g: 2.6
+    sodium_mg: 105
     availableCarb_g: 3.5
   glycemic:
     gi: 17
@@ -131,24 +131,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 3
-    band: low
-    nrf: 20.7
-    nr: 36.2
-    lim: 15.5
+    score: 2
+    band: poor
+    nrf: 19.9
+    nr: 35.6
+    lim: 15.7
     penalties:
-      satFat: 9.4
+      satFat: 9.7
       freeSugar: 1.2
-      sodium: 4.9
-    coverage: 1
+      sodium: 4.8
+    coverage: 0.99
     energySources:
       - name: "Greek yogurt"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 38
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,25 +157,25 @@ nutrition:
     vitB12: 15
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.022
+    load: 2.701
     ratios:
-      oligos: 1.176
-      fructose: 0.311
+      oligos: 1.175
+      fructose: 0.307
       polyols: 0
-      lactose: 1.278
+      lactose: 1.96
     perServing:
-      fructan_g: 0.231
+      fructan_g: 0.23
       gos_g: 0.005
-      excessFructose_g: 0.047
-      lactose_g: 1.278
+      excessFructose_g: 0.046
+      lactose_g: 1.96
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -184,10 +184,8 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

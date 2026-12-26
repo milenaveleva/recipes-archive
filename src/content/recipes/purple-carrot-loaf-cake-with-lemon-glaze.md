@@ -59,9 +59,9 @@ ingredients:
     unit: tbsp
     item: grated lemon zest
     note: from 1 lemon
-    grams: 13.3
+    grams: 6
     milliliters: 14.7868
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 25 g Dutch-process cocoa powder (20 g for the batter, a little for dusting the tin)
@@ -91,7 +91,7 @@ ingredients:
     note: for the batter
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil (for the tin)
@@ -102,7 +102,7 @@ ingredients:
     note: for the tin
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -180,7 +180,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 20 g honey
@@ -213,16 +213,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2037
-    protein_g: 9.4
-    fat_g: 28
-    satFat_g: 6.2
+    energyKcal: 496
+    energyKj: 2075
+    protein_g: 9.3
+    fat_g: 27.9
+    satFat_g: 6.4
     carbs_g: 54.4
     fiber_g: 5.2
     sugar_g: 31.2
     sodium_mg: 84
-    availableCarb_g: 49.2
+    availableCarb_g: 49.1
   glycemic:
     gi: 58
     gl: 29
@@ -245,11 +245,11 @@ nutrition:
     score: 2
     band: poor
     nrf: 9.6
-    nr: 28.7
-    lim: 19.1
+    nr: 28.6
+    lim: 19
     penalties:
-      satFat: 6.3
-      freeSugar: 12
+      satFat: 6.5
+      freeSugar: 11.8
       sodium: 0.7
     coverage: 0.94
     energySources:
@@ -258,18 +258,18 @@ nutrition:
       - name: "mixed nuts"
         pct: 16
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 57
     manganese: 48
-    vitE: 23
+    vitE: 25
     magnesium: 22
     phosphorus: 19
     selenium: 19
     vitA: 18
-    iron: 18
+    iron: 17
     riboflavin: 15
     zinc: 15
     vitK: 11
@@ -277,27 +277,27 @@ nutrition:
     thiamin: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 89.8
-    ultraProcessedPct: 10.2
+    minimallyProcessedPct: 90.3
+    ultraProcessedPct: 9.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.676
+    load: 13.487
     ratios:
-      oligos: 1.849
-      fructose: 11.444
-      polyols: 0.167
+      oligos: 1.887
+      fructose: 11.449
+      polyols: 0.954
       lactose: 0.282
     perServing:
-      fructan_g: 0.376
-      gos_g: 0.156
+      fructan_g: 0.377
+      gos_g: 0.167
       excessFructose_g: 1.717
       lactose_g: 0.282
-      sorbitol_g: 0
-      mannitol_g: 0.033
+      sorbitol_g: 0.018
+      mannitol_g: 0.173
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -305,7 +305,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -62,24 +62,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 302
+    energyKcal: 71
+    energyKj: 298
     protein_g: 2.7
     fat_g: 3.6
     satFat_g: 0.9
     carbs_g: 7.8
-    fiber_g: 1.1
+    fiber_g: 1.3
     sugar_g: 1
     sodium_mg: 74
-    availableCarb_g: 6.7
+    availableCarb_g: 6.4
   glycemic:
-    gi: 44
+    gi: 43
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 10
+    measuredGiPct: 11
   nutriScore:
     grade: A
     points: 0
@@ -93,21 +93,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.8
-    nr: 60.4
-    lim: 10.7
+    nrf: 51.6
+    nr: 62.4
+    lim: 10.8
     penalties:
-      satFat: 6.2
+      satFat: 6.3
       freeSugar: 0
       sodium: 4.5
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 33
-      - name: "rice paper sheets"
-        pct: 28
+        pct: 32
       - name: "ripe avocado"
-        pct: 28
+        pct: 29
+      - name: "rice paper sheets"
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -120,28 +120,26 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.427
+    load: 0.822
     ratios:
-      oligos: 0.149
+      oligos: 0.15
       fructose: 0.169
-      polyols: 0.183
+      polyols: 0.578
       lactose: 0
     perServing:
-      fructan_g: 0.023
+      fructan_g: 0.024
       gos_g: 0.006
       excessFructose_g: 0.025
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.037
+      sorbitol_g: 0.011
+      mannitol_g: 0.105
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

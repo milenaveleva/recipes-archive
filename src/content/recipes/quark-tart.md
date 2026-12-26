@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 82
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 6 g lemon zest
@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: lemon zest
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 40 g cornstarch
@@ -100,24 +100,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1309
-    protein_g: 12.1
+    energyKcal: 308
+    energyKj: 1290
+    protein_g: 11.7
     fat_g: 15.3
-    satFat_g: 5
-    carbs_g: 32.3
+    satFat_g: 5.1
+    carbs_g: 32
     fiber_g: 2.8
     sugar_g: 10.8
     sodium_mg: 42
-    availableCarb_g: 29.5
+    availableCarb_g: 29.3
   glycemic:
-    gi: 62
+    gi: 63
     gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 5
@@ -132,29 +132,28 @@ nutrition:
     score: 2
     band: poor
     nrf: 9.9
-    nr: 24.2
-    lim: 14.4
+    nr: 24.7
+    lim: 14.8
     penalties:
-      satFat: 8
-      freeSugar: 5.8
+      satFat: 8.4
+      freeSugar: 5.9
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 28
       - name: "quark"
         pct: 24
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 39
     selenium: 19
-    copper: 14
-    vitE: 10
+    copper: 15
+    vitE: 11
     magnesium: 10
-    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -164,10 +163,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.186
+    load: 5.183
     ratios:
-      oligos: 1.243
-      fructose: 3.814
+      oligos: 1.242
+      fructose: 3.812
       polyols: 0
       lactose: 1.5
     perServing:
@@ -182,10 +181,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

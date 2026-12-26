@@ -139,19 +139,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 424
-    energyKj: 1774
-    protein_g: 22.1
+    energyKcal: 405
+    energyKj: 1694
+    protein_g: 21.6
     fat_g: 9.7
     satFat_g: 1.2
-    carbs_g: 66.4
-    fiber_g: 11.6
-    sugar_g: 8.9
+    carbs_g: 63.5
+    fiber_g: 11.5
+    sugar_g: 8.4
     sodium_mg: 461
-    availableCarb_g: 54.8
+    availableCarb_g: 52
   glycemic:
     gi: 34
-    gl: 18
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -171,21 +171,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.1
-    nr: 70.4
-    lim: 6.3
+    nrf: 65.6
+    nr: 72.2
+    lim: 6.6
     penalties:
-      satFat: 1.4
+      satFat: 1.5
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 5
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 63
+        pct: 62
       - name: "sunflower oil"
-        pct: 14
+        pct: 15
       - name: "pumpkin"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -194,9 +194,9 @@ nutrition:
     manganese: 74
     vitK: 65
     iron: 35
-    vitE: 32
     thiamin: 30
     zinc: 28
+    vitE: 27
     folate: 26
     vitB6: 25
     vitC: 24
@@ -207,38 +207,38 @@ nutrition:
     niacin: 13
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 3.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.924
+    load: 19.925
     ratios:
-      oligos: 17.345
-      fructose: 0.74
-      polyols: 4.351
+      oligos: 17.354
+      fructose: 2.073
+      polyols: 3.002
       lactose: 0.068
     perServing:
-      fructan_g: 2.945
-      gos_g: 0.901
-      excessFructose_g: 0.111
+      fructan_g: 2.946
+      gos_g: 0.902
+      excessFructose_g: 0.311
       lactose_g: 0.068
-      sorbitol_g: 0.004
-      mannitol_g: 0.866
+      sorbitol_g: 0.042
+      mannitol_g: 1.159
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 1/2 tbsp olive oil, to finish
@@ -41,7 +41,7 @@ ingredients:
     note: to finish
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 54 g leek greens, very finely chopped
@@ -152,16 +152,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 962
-    protein_g: 6.9
+    energyKcal: 232
+    energyKj: 971
+    protein_g: 6.8
     fat_g: 11.2
-    satFat_g: 1.7
-    carbs_g: 29
+    satFat_g: 1.8
+    carbs_g: 28.4
     fiber_g: 4.7
     sugar_g: 2.2
     sodium_mg: 131
-    availableCarb_g: 24.1
+    availableCarb_g: 23.6
   glycemic:
     gi: 50
     gl: 12
@@ -169,34 +169,34 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 49
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 36.2
-    lim: 6.2
+    nrf: 28.9
+    nr: 35.4
+    lim: 6.5
     penalties:
-      satFat: 3.6
+      satFat: 3.9
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 32
+        pct: 33
       - name: "whole-wheat farfalle"
-        pct: 29
+        pct: 28
       - name: "coarse toasted buckwheat groats"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -213,11 +213,11 @@ nutrition:
     phosphorus: 14
     thiamin: 13
     zinc: 13
-    vitE: 11
     iron: 11
+    vitE: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 99.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -225,11 +225,11 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.283
+    load: 2.313
     ratios:
-      oligos: 1.957
+      oligos: 1.958
       fructose: 0.32
-      polyols: 0.334
+      polyols: 0.39
       lactose: 0
     perServing:
       fructan_g: 0.392
@@ -237,7 +237,7 @@ nutrition:
       excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0.029
-      mannitol_g: 0.105
+      mannitol_g: 0.127
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -247,6 +247,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

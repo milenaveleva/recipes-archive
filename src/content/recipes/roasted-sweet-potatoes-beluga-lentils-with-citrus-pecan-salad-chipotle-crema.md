@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil
@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 oranges, peeled and roughly chopped
@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 723
-    energyKj: 3024
-    protein_g: 21.4
+    energyKcal: 725
+    energyKj: 3031
+    protein_g: 21.2
     fat_g: 38.7
-    satFat_g: 6.7
-    carbs_g: 83.8
+    satFat_g: 7
+    carbs_g: 82.9
     fiber_g: 19.8
     sugar_g: 20.7
     sodium_mg: 160
-    availableCarb_g: 63.7
+    availableCarb_g: 62.9
   glycemic:
     gi: 42
     gl: 27
@@ -129,7 +129,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: 0
@@ -144,11 +144,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.1
+    nrf: 51
     nr: 56.7
-    lim: 5.6
+    lim: 5.8
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0
       sodium: 1
     coverage: 1
@@ -172,8 +172,8 @@ nutrition:
     pantothenicAcid: 41
     vitK: 38
     vitB6: 37
+    vitE: 35
     zinc: 33
-    vitE: 32
     magnesium: 30
     phosphorus: 27
     folate: 26
@@ -182,7 +182,7 @@ nutrition:
     niacin: 14
     calcium: 14
   processing:
-    minimallyProcessedPct: 79.8
+    minimallyProcessedPct: 79.9
     ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,9 +190,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.878
+    load: 7.879
     ratios:
-      oligos: 6.896
+      oligos: 6.897
       fructose: 1.758
       polyols: 0
       lactose: 0.207

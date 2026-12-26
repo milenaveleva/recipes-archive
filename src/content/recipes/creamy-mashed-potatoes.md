@@ -39,24 +39,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1969
-    protein_g: 7.6
+    energyKcal: 452
+    energyKj: 1890
+    protein_g: 7.3
     fat_g: 29.8
-    satFat_g: 3.9
-    carbs_g: 45.2
-    fiber_g: 5.3
-    sugar_g: 3.3
+    satFat_g: 4.2
+    carbs_g: 41
+    fiber_g: 4.9
+    sugar_g: 3
     sodium_mg: 33
-    availableCarb_g: 40
+    availableCarb_g: 36.2
   glycemic:
-    gi: 76
-    gl: 30
+    gi: 75
+    gl: 27
     giBand: high
     glBand: high
     glBasis: portion
@@ -75,25 +75,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 38.1
-    lim: 4.4
+    nrf: 34.9
+    nr: 39.8
+    lim: 4.9
     penalties:
-      satFat: 4.1
+      satFat: 4.6
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "floury potatoes"
-        pct: 41
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 37
       - name: "plant-based cooking cream"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 44
+    vitE: 47
     vitB6: 44
     vitC: 41
     copper: 38
@@ -108,8 +108,8 @@ nutrition:
     iron: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 75.8
-    ultraProcessedPct: 24.2
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 25.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -134,7 +134,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

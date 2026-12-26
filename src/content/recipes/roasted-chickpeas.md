@@ -31,24 +31,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 557
-    protein_g: 4.8
+    energyKcal: 128
+    energyKj: 535
+    protein_g: 4.7
     fat_g: 6.5
-    satFat_g: 0.8
-    carbs_g: 14.7
+    satFat_g: 0.9
+    carbs_g: 14.1
     fiber_g: 2.9
-    sugar_g: 2.5
+    sugar_g: 2.4
     sodium_mg: 5
-    availableCarb_g: 11.9
+    availableCarb_g: 11.3
   glycemic:
     gi: 38
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
@@ -61,25 +61,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 25.1
-    nr: 28.4
-    lim: 3.3
+    nrf: 26.1
+    nr: 29.9
+    lim: 3.8
     penalties:
-      satFat: 3.2
+      satFat: 3.6
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 66
+        pct: 64
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -113,6 +113,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

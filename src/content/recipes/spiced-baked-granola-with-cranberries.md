@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 250
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 100 g dried cranberries
@@ -109,27 +109,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2317
-    protein_g: 14.2
-    fat_g: 23.6
-    satFat_g: 2.6
-    carbs_g: 78.8
-    fiber_g: 10.2
-    sugar_g: 33.1
-    sodium_mg: 2
-    availableCarb_g: 68.5
+    energyKcal: 540
+    energyKj: 2259
+    protein_g: 13.7
+    fat_g: 23.1
+    satFat_g: 2.5
+    carbs_g: 75.9
+    fiber_g: 13.4
+    sugar_g: 28.4
+    sodium_mg: 3
+    availableCarb_g: 62.5
   glycemic:
     gi: 58
-    gl: 39
+    gl: 36
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 76
   nutriScore:
-    grade: C
-    points: 7
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -141,35 +141,38 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 39.7
-    lim: 9.6
+    nrf: 31.9
+    nr: 41.7
+    lim: 9.8
     penalties:
       satFat: 2.3
-      freeSugar: 7.3
+      freeSugar: 7.5
       sodium: 0
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 35
+        pct: 32
       - name: "almonds"
-        pct: 21
+        pct: 22
       - name: "honey"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 116
     vitE: 72
-    manganese: 58
-    copper: 51
-    magnesium: 42
-    iron: 22
+    copper: 69
+    magnesium: 40
+    phosphorus: 25
+    zinc: 24
+    thiamin: 23
     riboflavin: 21
-    phosphorus: 14
-    zinc: 13
-    pantothenicAcid: 11
-    thiamin: 10
+    pantothenicAcid: 20
+    iron: 20
+    niacin: 11
+    vitB6: 11
     potassium: 10
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -179,15 +182,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.519
+    load: 14.556
     ratios:
-      oligos: 2.01
+      oligos: 2.083
       fructose: 13.514
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.373
-      gos_g: 0.229
+      fructan_g: 0.398
+      gos_g: 0.225
       excessFructose_g: 2.027
       lactose_g: 0
       sorbitol_g: 0
@@ -197,13 +200,17 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

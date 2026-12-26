@@ -22,7 +22,7 @@ ingredients:
     note: divided
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 45 g walnut halves, chopped
@@ -94,16 +94,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 925
+    energyKcal: 220
+    energyKj: 922
     protein_g: 7.4
     fat_g: 17.2
-    satFat_g: 2.9
-    carbs_g: 10
+    satFat_g: 3
+    carbs_g: 9.8
     fiber_g: 1.6
     sugar_g: 2.7
     sodium_mg: 52
-    availableCarb_g: 8.4
+    availableCarb_g: 8.1
   glycemic:
     gi: 27
     gl: 2
@@ -111,10 +111,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 56
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -126,17 +126,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.3
-    nr: 24.9
-    lim: 7.6
+    nrf: 17.4
+    nr: 25.3
+    lim: 7.9
     penalties:
-      satFat: 6.5
+      satFat: 6.8
       freeSugar: 0.1
       sodium: 1
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 27
+        pct: 28
       - name: "walnut halves"
         pct: 24
       - name: "plain Greek yogurt"
@@ -148,27 +148,27 @@ nutrition:
     manganese: 18
     vitB12: 13
     riboflavin: 12
-    vitE: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.51
+    load: 2.105
     ratios:
-      oligos: 0.603
+      oligos: 0.61
       fructose: 0.2
       polyols: 0
-      lactose: 1.108
+      lactose: 1.7
     perServing:
       fructan_g: 0.078
-      gos_g: 0.096
+      gos_g: 0.098
       excessFructose_g: 0.03
-      lactose_g: 1.108
+      lactose_g: 1.7
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

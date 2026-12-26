@@ -189,24 +189,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 270
-    energyKj: 1131
-    protein_g: 15.6
+    energyKcal: 253
+    energyKj: 1058
+    protein_g: 15.2
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 52.8
-    fiber_g: 12.5
-    sugar_g: 11.9
+    carbs_g: 51
+    fiber_g: 12.4
+    sugar_g: 11.6
     sodium_mg: 567
-    availableCarb_g: 40.1
+    availableCarb_g: 38.4
   glycemic:
     gi: 35
-    gl: 14
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -3
@@ -221,19 +221,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.7
-    nr: 87.3
-    lim: 10.6
+    nrf: 81.6
+    nr: 92.9
+    lim: 11.3
     penalties:
-      satFat: 0.4
-      freeSugar: 1
-      sodium: 9.1
+      satFat: 0.5
+      freeSugar: 1.1
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "kidney beans"
-        pct: 65
+        pct: 63
       - name: "crushed tomatoes"
-        pct: 11
+        pct: 12
       - name: "onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -258,7 +258,7 @@ nutrition:
     pantothenicAcid: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 80
+    minimallyProcessedPct: 77.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -266,24 +266,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.883
+    load: 16.153
     ratios:
-      oligos: 14.537
+      oligos: 14.541
       fructose: 2.232
-      polyols: 0.461
+      polyols: 0.993
       lactose: 0
     perServing:
       fructan_g: 2.633
       gos_g: 0.683
       excessFructose_g: 0.335
       lactose_g: 0
-      sorbitol_g: 0.007
-      mannitol_g: 0.085
+      sorbitol_g: 0.019
+      mannitol_g: 0.179
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

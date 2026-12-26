@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 8 green asparagus spears
@@ -68,19 +68,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 729
-    energyKj: 3052
-    protein_g: 35.1
-    fat_g: 43.5
-    satFat_g: 8.7
-    carbs_g: 50.5
+    energyKcal: 689
+    energyKj: 2884
+    protein_g: 34
+    fat_g: 40.8
+    satFat_g: 8.2
+    carbs_g: 48.3
     fiber_g: 3.6
-    sugar_g: 6.4
-    sodium_mg: 590
-    availableCarb_g: 46.9
+    sugar_g: 6.2
+    sodium_mg: 589
+    availableCarb_g: 44.7
   glycemic:
     gi: 50
-    gl: 23
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
@@ -93,32 +93,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 32.4
-    lim: 9.5
+    nrf: 24.4
+    nr: 34.1
+    lim: 9.7
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 30
+        pct: 31
       - name: "salmon fillet"
-        pct: 29
+        pct: 25
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 118
-    vitE: 68
+    vitE: 69
     niacin: 57
     selenium: 51
     vitD: 44
@@ -126,7 +126,7 @@ nutrition:
     phosphorus: 33
     pantothenicAcid: 31
     copper: 27
-    vitK: 25
+    vitK: 24
     thiamin: 23
     riboflavin: 20
     magnesium: 18
@@ -135,36 +135,37 @@ nutrition:
     calcium: 15
     potassium: 15
     folate: 14
-    iron: 12
     zinc: 12
+    iron: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 41.9
-    ultraProcessedPct: 20.8
+    minimallyProcessedPct: 39.7
+    ultraProcessedPct: 22.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.162
+    load: 10.186
     ratios:
-      oligos: 9.596
+      oligos: 9.571
       fructose: 0.933
-      polyols: 0.18
-      lactose: 0.019
+      polyols: 0.186
+      lactose: 0.113
     perServing:
-      fructan_g: 1.579
+      fructan_g: 1.574
       gos_g: 0.34
       excessFructose_g: 0.14
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
-      mannitol_g: 0.036
+      mannitol_g: 0.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -112,7 +112,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 250 ml plant-based cooking cream
@@ -126,15 +126,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 853
-    energyKj: 3567
-    protein_g: 19.6
+    energyKcal: 856
+    energyKj: 3583
+    protein_g: 19.5
     fat_g: 75.5
-    satFat_g: 9.4
+    satFat_g: 10
     carbs_g: 28.9
     fiber_g: 8.4
     sugar_g: 10.7
-    sodium_mg: 996
+    sodium_mg: 995
     availableCarb_g: 20.5
   glycemic:
     gi: 18
@@ -151,18 +151,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
     score: 3
     band: low
-    nrf: 25.5
-    nr: 36.2
-    lim: 10.7
+    nrf: 23.4
+    nr: 34.5
+    lim: 11.1
     penalties:
-      satFat: 5.5
+      satFat: 5.9
       freeSugar: 0.1
       sodium: 5.1
     coverage: 1
@@ -172,17 +172,17 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 22
       - name: "plant-based fillet steaks"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 131
+    vitE: 118
     copper: 82
     manganese: 79
-    vitK: 38
+    vitK: 37
     magnesium: 28
     phosphorus: 26
-    iron: 24
+    iron: 23
     potassium: 23
     vitB6: 20
     zinc: 20
@@ -194,23 +194,23 @@ nutrition:
     niacin: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 23.6
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 23.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.971
+    load: 25.978
     ratios:
-      oligos: 24.233
+      oligos: 24.24
       fructose: 3.475
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 3.561
-      gos_g: 1.655
+      gos_g: 1.657
       excessFructose_g: 0.521
       lactose_g: 0
       sorbitol_g: 0

@@ -165,19 +165,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 644
-    energyKj: 2695
-    protein_g: 21
-    fat_g: 15.3
+    energyKcal: 607
+    energyKj: 2540
+    protein_g: 20.4
+    fat_g: 15.1
     satFat_g: 2.5
-    carbs_g: 108.4
-    fiber_g: 12.6
-    sugar_g: 12.9
+    carbs_g: 103.7
+    fiber_g: 12.4
+    sugar_g: 12.3
     sodium_mg: 59
-    availableCarb_g: 95.8
+    availableCarb_g: 91.3
   glycemic:
     gi: 57
-    gl: 54
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
@@ -197,9 +197,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 42.6
-    lim: 2.5
+    nrf: 41.9
+    nr: 44.5
+    lim: 2.6
     penalties:
       satFat: 2
       freeSugar: 0.1
@@ -207,7 +207,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 46
+        pct: 44
       - name: "chickpeas"
         pct: 29
       - name: "canola oil"
@@ -231,7 +231,7 @@ nutrition:
     iron: 29
     riboflavin: 22
     potassium: 22
-    vitE: 21
+    vitE: 19
     vitA: 16
     choline: 16
     calcium: 11
@@ -244,16 +244,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.353
+    load: 19.346
     ratios:
       oligos: 17.916
-      fructose: 1.385
-      polyols: 0.011
+      fructose: 1.371
+      polyols: 0.012
       lactose: 1.478
     perServing:
       fructan_g: 3.3
       gos_g: 0.698
-      excessFructose_g: 0.208
+      excessFructose_g: 0.206
       lactose_g: 1.478
       sorbitol_g: 0.002
       mannitol_g: 0

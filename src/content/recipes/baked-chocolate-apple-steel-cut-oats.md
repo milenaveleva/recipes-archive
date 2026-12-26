@@ -127,16 +127,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1496
-    protein_g: 17.8
-    fat_g: 10.5
+    energyKcal: 348
+    energyKj: 1457
+    protein_g: 17.4
+    fat_g: 10.3
     satFat_g: 1.1
-    carbs_g: 51.7
-    fiber_g: 9.3
+    carbs_g: 50.6
+    fiber_g: 9.1
     sugar_g: 19.5
     sodium_mg: 215
-    availableCarb_g: 42.1
+    availableCarb_g: 41.1
   glycemic:
     gi: 46
     gl: 19
@@ -147,7 +147,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 0.85
@@ -158,19 +158,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 47.3
-    lim: 4.4
+    nrf: 43.6
+    nr: 48.1
+    lim: 4.5
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 0.85
     energySources:
       - name: "steel-cut oats"
-        pct: 35
+        pct: 32
       - name: "Medjool dates"
-        pct: 15
+        pct: 17
       - name: "soy milk"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,26 +190,26 @@ nutrition:
     vitB6: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 79.9
-    ultraProcessedPct: 20.1
+    minimallyProcessedPct: 79.3
+    ultraProcessedPct: 20.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.398
+    load: 14.744
     ratios:
-      oligos: 3.572
+      oligos: 3.589
       fructose: 11.492
-      polyols: 1.121
+      polyols: 1.458
       lactose: 0
     perServing:
       fructan_g: 0.362
-      gos_g: 0.692
+      gos_g: 0.697
       excessFructose_g: 1.724
       lactose_g: 0
-      sorbitol_g: 0.224
+      sorbitol_g: 0.292
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

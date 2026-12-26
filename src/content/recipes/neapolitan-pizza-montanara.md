@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 500 ml sunflower oil, for frying (about 40 g absorbed)
@@ -126,11 +126,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3097
-    protein_g: 30.6
+    energyKcal: 716
+    energyKj: 2996
+    protein_g: 29.9
     fat_g: 33.4
-    satFat_g: 11.2
+    satFat_g: 11.3
     carbs_g: 80.2
     fiber_g: 12.2
     sugar_g: 3.9
@@ -157,31 +157,31 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.8
+    nrf: 29.4
     nr: 40.6
-    lim: 10.8
+    lim: 11.2
     penalties:
-      satFat: 7.6
+      satFat: 7.9
       freeSugar: 0.5
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 49
       - name: "mozzarella"
-        pct: 17
+        pct: 18
       - name: "sunflower oil, for frying"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 162
     copper: 63
     selenium: 54
-    vitE: 51
     thiamin: 51
     phosphorus: 49
     zinc: 47
+    vitE: 43
     magnesium: 41
     niacin: 39
     riboflavin: 35
@@ -195,7 +195,7 @@ nutrition:
     potassium: 20
     pantothenicAcid: 18
   processing:
-    minimallyProcessedPct: 72
+    minimallyProcessedPct: 71.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,9 +203,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.102
+    load: 5.105
     ratios:
-      oligos: 4.792
+      oligos: 4.795
       fructose: 0.605
       polyols: 0
       lactose: 0.014
@@ -222,7 +222,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

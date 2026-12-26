@@ -30,7 +30,7 @@ ingredients:
     note: for the dough
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4.5 tbsp extra virgin olive oil, for brushing and the tins
@@ -40,7 +40,7 @@ ingredients:
     note: for brushing and the tins
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.85
     cooking: baked
@@ -73,11 +73,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 959
+    energyKcal: 221
+    energyKj: 926
     protein_g: 6.4
     fat_g: 9.4
-    satFat_g: 1.3
+    satFat_g: 1.5
     carbs_g: 30
     fiber_g: 4.6
     sugar_g: 0.2
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.5
-    nr: 29.4
-    lim: 2.9
+    nrf: 27.5
+    nr: 30.9
+    lim: 3.4
     penalties:
-      satFat: 2.9
+      satFat: 3.3
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 67
+        pct: 66
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,8 +128,7 @@ nutrition:
     magnesium: 14
     zinc: 14
     phosphorus: 12
-    vitE: 10
-    iron: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -160,6 +159,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

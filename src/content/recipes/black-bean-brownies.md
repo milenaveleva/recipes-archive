@@ -140,16 +140,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1219
-    protein_g: 9.6
+    energyKcal: 292
+    energyKj: 1223
+    protein_g: 9.5
     fat_g: 13.9
     satFat_g: 2
-    carbs_g: 35.7
+    carbs_g: 35.5
     fiber_g: 8.8
-    sugar_g: 19.1
+    sugar_g: 19
     sodium_mg: 77
-    availableCarb_g: 26.9
+    availableCarb_g: 26.7
   glycemic:
     gi: 45
     gl: 12
@@ -171,8 +171,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 51.4
+    nrf: 43.3
+    nr: 51.2
     lim: 7.9
     penalties:
       satFat: 3.4
@@ -183,7 +183,7 @@ nutrition:
       - name: "almond flour"
         pct: 27
       - name: "Medjool dates"
-        pct: 23
+        pct: 24
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

@@ -59,16 +59,16 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp chili flakes
@@ -119,19 +119,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2578
-    protein_g: 20.8
-    fat_g: 26.3
-    satFat_g: 5.5
-    carbs_g: 81.1
+    energyKcal: 603
+    energyKj: 2524
+    protein_g: 20.7
+    fat_g: 25.8
+    satFat_g: 5.7
+    carbs_g: 78.5
     fiber_g: 11.3
-    sugar_g: 5.4
+    sugar_g: 5.2
     sodium_mg: 424
-    availableCarb_g: 67.6
+    availableCarb_g: 65
   glycemic:
     gi: 49
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -151,13 +151,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.7
-    nr: 37.5
-    lim: 7.8
+    nrf: 29.6
+    nr: 37.7
+    lim: 8.2
     penalties:
-      satFat: 4.4
+      satFat: 4.7
       freeSugar: 0.4
-      sodium: 3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -169,7 +169,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 150
+    vitK: 149
     manganese: 139
     selenium: 132
     copper: 58
@@ -178,48 +178,48 @@ nutrition:
     magnesium: 33
     zinc: 33
     thiamin: 31
-    vitE: 29
     vitB6: 28
+    vitE: 26
     pantothenicAcid: 25
-    iron: 24
     vitC: 23
+    iron: 23
     riboflavin: 22
     calcium: 21
     folate: 17
     potassium: 12
   processing:
-    minimallyProcessedPct: 82.2
-    ultraProcessedPct: 9.4
+    minimallyProcessedPct: 82.3
+    ultraProcessedPct: 9.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.513
+    load: 9.979
     ratios:
       oligos: 4.601
-      fructose: 1.149
-      polyols: 6.055
-      lactose: 0.019
+      fructose: 1.815
+      polyols: 5.807
+      lactose: 0.113
     perServing:
       fructan_g: 0.906
       gos_g: 0.104
-      excessFructose_g: 0.172
-      lactose_g: 0.019
-      sorbitol_g: 0.222
+      excessFructose_g: 0.272
+      lactose_g: 0.113
+      sorbitol_g: 0.123
       mannitol_g: 2.2
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -54,9 +54,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 8 cloves garlic
@@ -106,19 +106,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 979
-    energyKj: 4096
-    protein_g: 41.3
-    fat_g: 21.7
-    satFat_g: 6.2
-    carbs_g: 158.9
+    energyKcal: 921
+    energyKj: 3855
+    protein_g: 41.2
+    fat_g: 22.4
+    satFat_g: 6.5
+    carbs_g: 153.2
     fiber_g: 28.8
     sugar_g: 9.5
-    sodium_mg: 302
-    availableCarb_g: 130
+    sodium_mg: 301
+    availableCarb_g: 124.3
   glycemic:
     gi: 64
-    gl: 83
+    gl: 79
     giBand: medium
     glBand: high
     glBasis: meal
@@ -138,21 +138,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 47.2
-    lim: 4.5
+    nrf: 45.1
+    nr: 50.1
+    lim: 4.9
     penalties:
-      satFat: 3.2
+      satFat: 3.5
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 71
+        pct: 68
+      - name: "extra virgin olive oil"
+        pct: 10
       - name: "Parmesan"
         pct: 10
-      - name: "Hokkaido pumpkin"
-        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,14 +171,14 @@ nutrition:
     calcium: 34
     potassium: 34
     vitA: 32
-    vitE: 30
+    vitE: 29
     vitC: 27
     folate: 27
     choline: 16
     vitK: 13
     vitB12: 13
   processing:
-    minimallyProcessedPct: 90
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -186,7 +186,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.106
+    load: 24.107
     ratios:
       oligos: 17.896
       fructose: 0.151
@@ -212,7 +212,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

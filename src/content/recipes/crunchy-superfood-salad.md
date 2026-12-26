@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp apple cider vinegar
@@ -161,23 +161,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 291
-    energyKj: 1217
+    energyKj: 1219
     protein_g: 8.8
-    fat_g: 21
-    satFat_g: 6.6
-    carbs_g: 22.9
-    fiber_g: 9.7
-    sugar_g: 11.2
+    fat_g: 20.9
+    satFat_g: 6.7
+    carbs_g: 22.4
+    fiber_g: 9.8
+    sugar_g: 11.1
     sodium_mg: 77
-    availableCarb_g: 12.2
+    availableCarb_g: 11.2
   glycemic:
-    gi: 43
+    gi: 44
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 51
   nutriScore:
     grade: A
     points: 0
@@ -185,37 +185,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 8
     band: high
-    nrf: 78
-    nr: 91.5
-    lim: 13.5
+    nrf: 78.1
+    nr: 91.7
+    lim: 13.7
     penalties:
-      satFat: 11.3
+      satFat: 11.5
       freeSugar: 1
-      sodium: 1.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 21
       - name: "pumpkin seeds"
-        pct: 17
+        pct: 18
       - name: "desiccated coconut"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 334
+    vitK: 333
     vitC: 82
     manganese: 80
     copper: 48
     riboflavin: 31
-    vitE: 29
+    vitE: 30
     vitA: 28
     magnesium: 28
     folate: 23
@@ -237,18 +237,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.432
+    load: 20.291
     ratios:
       oligos: 2.627
       fructose: 13.53
-      polyols: 5.588
+      polyols: 5.448
       lactose: 0
     perServing:
       fructan_g: 0.482
       gos_g: 0.139
       excessFructose_g: 2.03
       lactose_g: 0
-      sorbitol_g: 1.118
+      sorbitol_g: 1.09
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -257,9 +257,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

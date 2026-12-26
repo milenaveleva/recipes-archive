@@ -63,14 +63,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 471
+    energyKcal: 117
+    energyKj: 491
     protein_g: 2.4
     fat_g: 8.6
     satFat_g: 0.8
     carbs_g: 8.4
     fiber_g: 2
-    sugar_g: 5.3
+    sugar_g: 5.2
     sodium_mg: 5
     availableCarb_g: 6.4
   glycemic:
@@ -94,11 +94,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.2
-    nr: 38.8
-    lim: 3.6
+    nrf: 33.8
+    nr: 37.2
+    lim: 3.4
     penalties:
-      satFat: 3.4
+      satFat: 3.3
       freeSugar: 0
       sodium: 0.2
     coverage: 1
@@ -106,7 +106,7 @@ nutrition:
       - name: "hazelnuts"
         pct: 75
       - name: "Deglet Noor dates"
-        pct: 15
+        pct: 16
       - name: "oat milk"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -116,8 +116,8 @@ nutrition:
     copper: 33
     vitE: 14
   processing:
-    minimallyProcessedPct: 95.2
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 95.4
+    ultraProcessedPct: 4.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

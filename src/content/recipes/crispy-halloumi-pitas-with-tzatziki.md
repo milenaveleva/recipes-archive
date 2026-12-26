@@ -64,7 +64,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -102,7 +102,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch salt
@@ -127,16 +127,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 836
-    energyKj: 3499
-    protein_g: 44.8
+    energyKcal: 845
+    energyKj: 3537
+    protein_g: 43.6
     fat_g: 50.7
-    satFat_g: 26.1
-    carbs_g: 55.7
-    fiber_g: 7.4
-    sugar_g: 15.2
-    sodium_mg: 1723
-    availableCarb_g: 48.2
+    satFat_g: 26.3
+    carbs_g: 57.2
+    fiber_g: 7.2
+    sugar_g: 15.9
+    sodium_mg: 1721
+    availableCarb_g: 50
   glycemic:
     gi: 39
     gl: 19
@@ -144,7 +144,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 63
   nutriScore:
     grade: C
     points: 4
@@ -159,17 +159,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.8
-    nr: 42.9
-    lim: 25.1
+    nrf: 18.4
+    nr: 43.3
+    lim: 24.9
     penalties:
       satFat: 15.6
       freeSugar: 0.5
-      sodium: 9
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 46
+        pct: 45
       - name: "whole-wheat pitas"
         pct: 20
       - name: "extra virgin olive oil"
@@ -185,20 +185,20 @@ nutrition:
     riboflavin: 53
     zinc: 49
     copper: 45
-    vitC: 38
+    vitC: 43
+    vitA: 36
     pantothenicAcid: 33
-    vitA: 31
     magnesium: 30
     thiamin: 29
     vitK: 28
     vitB6: 26
-    iron: 21
+    iron: 20
     potassium: 20
-    vitE: 18
+    vitE: 19
     folate: 18
     niacin: 17
   processing:
-    minimallyProcessedPct: 33.7
+    minimallyProcessedPct: 34.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -206,24 +206,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.725
+    load: 20.077
     ratios:
-      oligos: 15.136
+      oligos: 15.14
       fructose: 4.561
-      polyols: 0.75
-      lactose: 3.866
+      polyols: 0.054
+      lactose: 5.258
     perServing:
-      fructan_g: 2.858
+      fructan_g: 2.859
       gos_g: 0.279
       excessFructose_g: 0.684
-      lactose_g: 3.866
+      lactose_g: 5.258
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

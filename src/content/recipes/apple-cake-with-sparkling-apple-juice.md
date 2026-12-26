@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -89,17 +89,17 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 881
+    energyKcal: 209
+    energyKj: 876
     protein_g: 4.4
-    fat_g: 9.4
-    satFat_g: 1.5
+    fat_g: 9.3
+    satFat_g: 1.6
     carbs_g: 28.3
     fiber_g: 3.1
     sugar_g: 12.4
@@ -126,29 +126,30 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 24.9
-    lim: 11.9
+    nrf: 13.3
+    nr: 25.6
+    lim: 12.3
     penalties:
-      satFat: 3.5
+      satFat: 3.9
       freeSugar: 7.7
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 33
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 33
     selenium: 14
     copper: 13
+    vitE: 11
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -156,27 +157,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.551
+    load: 16.849
     ratios:
       oligos: 0.952
       fructose: 15.27
-      polyols: 0.805
+      polyols: 1.103
       lactose: 0
     perServing:
       fructan_g: 0.215
       gos_g: 0.071
       excessFructose_g: 2.291
       lactose_g: 0
-      sorbitol_g: 0.161
+      sorbitol_g: 0.221
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 180 ml lukewarm water
@@ -112,16 +112,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1360
-    energyKj: 5692
-    protein_g: 54.7
+    energyKcal: 1328
+    energyKj: 5558
+    protein_g: 53.3
     fat_g: 74.2
-    satFat_g: 33.9
-    carbs_g: 121.1
+    satFat_g: 34
+    carbs_g: 121
     fiber_g: 18.3
     sugar_g: 11.2
     sodium_mg: 742
-    availableCarb_g: 102.8
+    availableCarb_g: 102.7
   glycemic:
     gi: 67
     gl: 69
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 31.3
-    lim: 16.1
+    nrf: 15.3
+    nr: 31.9
+    lim: 16.6
     penalties:
-      satFat: 12.5
+      satFat: 12.8
       freeSugar: 1.3
       sodium: 2.4
     coverage: 0.84
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 39
       - name: "mozzarella"
         pct: 14
       - name: "gorgonzola"
@@ -178,11 +178,11 @@ nutrition:
     vitB6: 38
     iron: 37
     pantothenicAcid: 35
-    vitE: 23
+    vitE: 25
     potassium: 18
     choline: 10
   processing:
-    minimallyProcessedPct: 60.9
+    minimallyProcessedPct: 60.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,7 +190,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.928
+    load: 9.929
     ratios:
       oligos: 7.497
       fructose: 3.668

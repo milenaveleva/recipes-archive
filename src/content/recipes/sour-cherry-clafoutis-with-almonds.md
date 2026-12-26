@@ -79,7 +79,7 @@ ingredients:
     note: for the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -114,11 +114,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 362
-    energyKj: 1513
+    energyKcal: 363
+    energyKj: 1517
     protein_g: 11.7
     fat_g: 15.7
-    satFat_g: 2.5
+    satFat_g: 2.6
     carbs_g: 45
     fiber_g: 3.7
     sugar_g: 23.9
@@ -149,16 +149,16 @@ nutrition:
     nr: 36.3
     lim: 11.3
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 6.7
       sodium: 1
     coverage: 0.97
     energySources:
       - name: "whole-wheat flour"
-        pct: 20
-      - name: "eggs"
-        pct: 15
+        pct: 19
       - name: "pitted sour cherries"
+        pct: 14
+      - name: "eggs"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -188,18 +188,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.553
+    load: 12.619
     ratios:
       oligos: 2.916
       fructose: 5.095
-      polyols: 5
+      polyols: 6.066
       lactose: 0
     perServing:
       fructan_g: 0.525
       gos_g: 0.185
       excessFructose_g: 0.764
       lactose_g: 0
-      sorbitol_g: 1
+      sorbitol_g: 1.213
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -207,7 +207,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

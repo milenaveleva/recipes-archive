@@ -88,13 +88,13 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 673
+    energyKcal: 160
+    energyKj: 671
     protein_g: 3.3
     fat_g: 10.9
     satFat_g: 4.3
@@ -125,16 +125,16 @@ nutrition:
     score: 1
     band: poor
     nrf: 7.4
-    nr: 28.9
-    lim: 21.6
+    nr: 29.1
+    lim: 21.7
     penalties:
-      satFat: 13.4
-      freeSugar: 7.8
+      satFat: 13.5
+      freeSugar: 7.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 53
+        pct: 51
       - name: "tahini"
         pct: 24
       - name: "honey"
@@ -147,25 +147,25 @@ nutrition:
     iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 47.3
-    ultraProcessedPct: 52.7
+    minimallyProcessedPct: 49.1
+    ultraProcessedPct: 50.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.628
+    load: 1.7
     ratios:
       oligos: 0.392
-      fructose: 1.302
+      fructose: 1.304
       polyols: 0
-      lactose: 0.261
+      lactose: 0.4
     perServing:
       fructan_g: 0.051
       gos_g: 0.067
-      excessFructose_g: 0.195
-      lactose_g: 0.261
+      excessFructose_g: 0.196
+      lactose_g: 0.4
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -173,7 +173,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables

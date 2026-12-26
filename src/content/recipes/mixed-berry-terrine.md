@@ -22,7 +22,7 @@ ingredients:
     item: fresh strawberries
     note: hulled and sliced
     grams: 455
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 170 g fresh blueberries
@@ -89,23 +89,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 73
-    energyKj: 304
+    energyKj: 307
     protein_g: 1.8
-    fat_g: 0.4
+    fat_g: 0.3
     satFat_g: 0
-    carbs_g: 17.3
+    carbs_g: 16.9
     fiber_g: 2.1
-    sugar_g: 13.3
-    sodium_mg: 7
-    availableCarb_g: 15.2
+    sugar_g: 13.4
+    sodium_mg: 6
+    availableCarb_g: 14.7
   glycemic:
-    gi: 49
+    gi: 50
     gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -2
@@ -113,31 +113,31 @@ nutrition:
     version: "2023"
     coverage: 0.8
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 54.5
-    nr: 79.5
-    lim: 25
+    nrf: 66.9
+    nr: 91.1
+    lim: 24.2
     penalties:
       satFat: 0.1
-      freeSugar: 24.5
+      freeSugar: 23.8
       sodium: 0.4
-    coverage: 0.8
+    coverage: 0.78
     energySources:
       - name: "honey"
-        pct: 41
+        pct: 44
       - name: "fresh strawberries"
-        pct: 20
+        pct: 19
       - name: "fresh blueberries"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 36
+    vitC: 44
     manganese: 16
   processing:
     minimallyProcessedPct: 100
@@ -145,19 +145,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.026
+    load: 1.628
     ratios:
       oligos: 0.003
-      fructose: 1.967
+      fructose: 1.569
       polyols: 0.057
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0
-      excessFructose_g: 0.787
+      excessFructose_g: 0.627
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.012
@@ -169,7 +169,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

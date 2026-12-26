@@ -70,19 +70,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 65
-    energyKj: 272
+    energyKcal: 64
+    energyKj: 268
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 17.3
-    fiber_g: 1.4
-    sugar_g: 14.1
+    carbs_g: 16.2
+    fiber_g: 1.2
+    sugar_g: 13.6
     sodium_mg: 2
-    availableCarb_g: 15.8
+    availableCarb_g: 15
   glycemic:
     gi: 60
-    gl: 10
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
@@ -90,7 +90,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.6
-    nr: 34.7
-    lim: 38.4
+    nrf: -4.8
+    nr: 33.7
+    lim: 38.5
     penalties:
       satFat: 0.1
-      freeSugar: 38.2
+      freeSugar: 38.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 66
+        pct: 73
       - name: "cranberries"
-        pct: 26
+        pct: 21
       - name: "freshly squeezed orange juice"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -148,7 +148,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 250 g ricotta
@@ -118,27 +118,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 728
-    energyKj: 3048
-    protein_g: 44.9
-    fat_g: 30.9
-    satFat_g: 12.1
-    carbs_g: 70.9
-    fiber_g: 9.9
+    energyKcal: 695
+    energyKj: 2907
+    protein_g: 41.5
+    fat_g: 30.6
+    satFat_g: 12.2
+    carbs_g: 68.1
+    fiber_g: 9.7
     sugar_g: 2.2
     sodium_mg: 1181
-    availableCarb_g: 60.9
+    availableCarb_g: 58.4
   glycemic:
     gi: 50
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 40
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -150,25 +150,25 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.8
-    nr: 66.4
-    lim: 15.5
+    nrf: 52.3
+    nr: 68.6
+    lim: 16.3
     penalties:
-      satFat: 8.3
+      satFat: 8.8
       freeSugar: 0.2
-      sodium: 7
-    coverage: 0.91
+      sodium: 7.4
+    coverage: 0.94
     energySources:
       - name: "ricotta"
-        pct: 26
+        pct: 27
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
       - name: "whole-wheat durum semolina"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 615
+    vitK: 614
     manganese: 121
     vitA: 105
     riboflavin: 74
@@ -182,15 +182,15 @@ nutrition:
     choline: 42
     vitC: 41
     calcium: 37
+    vitE: 36
     potassium: 36
-    vitE: 35
     vitB6: 35
     pantothenicAcid: 33
     zinc: 33
     thiamin: 26
     niacin: 20
   processing:
-    minimallyProcessedPct: 64.2
+    minimallyProcessedPct: 64.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

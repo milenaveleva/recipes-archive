@@ -105,15 +105,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1315
+    energyKcal: 315
+    energyKj: 1319
     protein_g: 15.6
     fat_g: 12.3
     satFat_g: 3
     carbs_g: 38.8
     fiber_g: 9.8
-    sugar_g: 25.3
-    sodium_mg: 43
+    sugar_g: 25.2
+    sodium_mg: 50
     availableCarb_g: 29
   glycemic:
     gi: 41
@@ -130,25 +130,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 52.7
-    lim: 8.7
+    nrf: 43.8
+    nr: 52.6
+    lim: 8.8
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 3.4
-      sodium: 0.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 28
+        pct: 30
       - name: "silken tofu"
-        pct: 23
+        pct: 22
       - name: "flaxseed meal"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,25 +171,25 @@ nutrition:
     calcium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 69.4
-    ultraProcessedPct: 7.6
-    band: moderately-processed
+    minimallyProcessedPct: 70.6
+    ultraProcessedPct: 7.5
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.251
+    load: 4.556
     ratios:
-      oligos: 3.429
+      oligos: 3.455
       fructose: 0
-      polyols: 0.601
-      lactose: 1.043
+      polyols: 0.602
+      lactose: 1.6
     perServing:
       fructan_g: 0.214
-      gos_g: 0.787
+      gos_g: 0.795
       excessFructose_g: 0
-      lactose_g: 1.043
+      lactose_g: 1.6
       sorbitol_g: 0.12
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

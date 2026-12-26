@@ -29,11 +29,11 @@ ingredients:
   - raw: 2 tbsp extra virgin olive oil
     group: Base
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 250 g reduced-fat cream cheese
@@ -80,7 +80,7 @@ ingredients:
     item: lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -122,16 +122,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 785
-    protein_g: 4
-    fat_g: 10
-    satFat_g: 4.1
+    energyKcal: 197
+    energyKj: 823
+    protein_g: 3.9
+    fat_g: 10.8
+    satFat_g: 4.2
     carbs_g: 21.3
     fiber_g: 1
     sugar_g: 11.1
     sodium_mg: 178
-    availableCarb_g: 20.4
+    availableCarb_g: 20.3
   glycemic:
     gi: 58
     gl: 12
@@ -147,31 +147,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -5.1
-    nr: 18.6
-    lim: 23.6
+    nrf: -4.5
+    nr: 18.5
+    lim: 23
     penalties:
-      satFat: 10.8
-      freeSugar: 8.7
-      sodium: 4.1
-    coverage: 0.8
+      satFat: 10.7
+      freeSugar: 8.3
+      sodium: 3.9
+    coverage: 0.81
     energySources:
       - name: "plain sweet biscuits"
-        pct: 41
+        pct: 39
       - name: "reduced-fat cream cheese"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 76.9
+    minimallyProcessedPct: 78.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,16 +179,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.199
+    load: 3.204
     ratios:
-      oligos: 0.413
-      fructose: 2.401
+      oligos: 0.414
+      fructose: 2.405
       polyols: 0
       lactose: 1.184
     perServing:
       fructan_g: 0.073
       gos_g: 0.051
-      excessFructose_g: 0.36
+      excessFructose_g: 0.361
       lactose_g: 1.184
       sorbitol_g: 0
       mannitol_g: 0
@@ -198,6 +198,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

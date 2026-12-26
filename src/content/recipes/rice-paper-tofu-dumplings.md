@@ -154,9 +154,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1593
-    protein_g: 16.9
+    energyKcal: 385
+    energyKj: 1613
+    protein_g: 16.8
     fat_g: 10.4
     satFat_g: 1.5
     carbs_g: 59.9
@@ -186,21 +186,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.6
-    nr: 83
-    lim: 21.4
+    nrf: 60.8
+    nr: 81.9
+    lim: 21.1
     penalties:
       satFat: 2
       freeSugar: 3.6
-      sodium: 15.7
+      sodium: 15.5
     coverage: 1
     energySources:
       - name: "rice paper wrappers"
         pct: 33
       - name: "extra-firm tofu"
-        pct: 22
+        pct: 23
       - name: "heads napa cabbage"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -221,27 +221,27 @@ nutrition:
     vitE: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 73.3
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 71.6
+    ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.254
+    load: 6.689
     ratios:
-      oligos: 3.132
-      fructose: 3.108
-      polyols: 0.58
+      oligos: 3.141
+      fructose: 3.098
+      polyols: 2.02
       lactose: 0
     perServing:
-      fructan_g: 0.542
+      fructan_g: 0.544
       gos_g: 0.167
-      excessFructose_g: 0.466
+      excessFructose_g: 0.465
       lactose_g: 0
-      sorbitol_g: 0.11
-      mannitol_g: 0.122
+      sorbitol_g: 0.176
+      mannitol_g: 0.633
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -249,7 +249,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

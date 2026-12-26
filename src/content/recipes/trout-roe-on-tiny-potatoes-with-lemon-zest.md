@@ -31,7 +31,7 @@ ingredients:
     note: divided
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp thyme leaves, fresh
@@ -82,14 +82,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 302
-    energyKj: 1263
+    energyKj: 1266
     protein_g: 10.6
     fat_g: 17.3
-    satFat_g: 2.5
+    satFat_g: 2.7
     carbs_g: 27.9
     fiber_g: 3.5
     sugar_g: 1.7
-    sodium_mg: 195
+    sodium_mg: 194
     availableCarb_g: 24.4
   glycemic:
     gi: 74
@@ -113,37 +113,37 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 48.3
-    lim: 7
+    nrf: 41.2
+    nr: 48.6
+    lim: 7.4
     penalties:
-      satFat: 4.1
+      satFat: 4.4
       freeSugar: 0.1
       sodium: 2.8
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
         pct: 40
       - name: "fingerling potatoes"
-        pct: 39
+        pct: 38
       - name: "trout roe"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 35
-    vitE: 26
+    vitE: 27
     vitB6: 26
     copper: 22
     potassium: 16
     vitK: 15
     magnesium: 14
     manganese: 13
-    iron: 11
     niacin: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

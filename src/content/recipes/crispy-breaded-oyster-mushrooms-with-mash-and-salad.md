@@ -106,9 +106,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 180 g mixed salad leaves
@@ -126,7 +126,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 50
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g rocket
@@ -143,31 +143,31 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 9
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2466
-    protein_g: 23.8
-    fat_g: 16.4
-    satFat_g: 3.9
-    carbs_g: 94.5
-    fiber_g: 14.5
-    sugar_g: 11.7
-    sodium_mg: 167
-    availableCarb_g: 79.2
+    energyKcal: 572
+    energyKj: 2392
+    protein_g: 23.3
+    fat_g: 16.2
+    satFat_g: 4
+    carbs_g: 90.3
+    fiber_g: 14.1
+    sugar_g: 11.6
+    sodium_mg: 166
+    availableCarb_g: 76
   glycemic:
-    gi: 64
-    gl: 51
+    gi: 63
+    gl: 48
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: 0
@@ -182,19 +182,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.8
-    nr: 59.3
-    lim: 4.5
+    nrf: 56.6
+    nr: 61.3
+    lim: 4.7
     penalties:
-      satFat: 3.3
+      satFat: 3.5
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "floury potatoes"
-        pct: 35
+        pct: 32
       - name: "corn breadcrumbs"
-        pct: 19
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -205,44 +205,44 @@ nutrition:
     niacin: 76
     vitB6: 69
     pantothenicAcid: 65
-    vitC: 55
+    vitC: 57
     manganese: 54
-    potassium: 50
+    potassium: 51
     phosphorus: 49
     magnesium: 48
-    thiamin: 47
+    thiamin: 46
     vitK: 41
     folate: 41
-    iron: 41
+    iron: 40
     selenium: 37
     zinc: 34
     choline: 31
-    vitA: 21
+    vitA: 22
     vitB12: 20
+    vitE: 18
     calcium: 18
-    vitE: 16
   processing:
-    minimallyProcessedPct: 93.6
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 93.4
+    ultraProcessedPct: 6.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.62
+    load: 3.632
     ratios:
-      oligos: 0.367
+      oligos: 0.368
       fructose: 0.542
-      polyols: 0.846
-      lactose: 1.743
+      polyols: 1.013
+      lactose: 2.671
     perServing:
       fructan_g: 0.032
       gos_g: 0.061
       excessFructose_g: 0.081
-      lactose_g: 1.743
+      lactose_g: 2.671
       sorbitol_g: 0.072
-      mannitol_g: 0.267
+      mannitol_g: 0.333
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -252,8 +252,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

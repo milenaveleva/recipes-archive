@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried marjoram
@@ -80,30 +80,30 @@ ingredients:
     unit: g
     item: whole-wheat bread croutons
     grams: 30
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: medium
     cooking: baked
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 552
+    energyKcal: 125
+    energyKj: 521
     protein_g: 3.6
-    fat_g: 3.8
-    satFat_g: 0.6
-    carbs_g: 22.1
-    fiber_g: 2.5
+    fat_g: 3.9
+    satFat_g: 0.7
+    carbs_g: 19.9
+    fiber_g: 2.4
     sugar_g: 2.5
-    sodium_mg: 861
-    availableCarb_g: 19.6
+    sodium_mg: 869
+    availableCarb_g: 17.5
   glycemic:
-    gi: 65
-    gl: 13
+    gi: 67
+    gl: 12
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 75
   nutriScore:
     grade: B
     points: 2
@@ -118,48 +118,48 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.6
-    nr: 46.5
-    lim: 31.9
+    nrf: 15.1
+    nr: 49.6
+    lim: 34.5
     penalties:
-      satFat: 2.3
-      freeSugar: 1.3
-      sodium: 28.3
+      satFat: 2.7
+      freeSugar: 1.4
+      sodium: 30.3
     coverage: 1
     energySources:
       - name: "waxy potatoes"
-        pct: 44
+        pct: 41
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "whole-wheat bread croutons"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB6: 21
-    manganese: 18
+    manganese: 19
     copper: 17
     vitC: 14
     thiamin: 12
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 73.6
+    ultraProcessedPct: 14.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.676
+    load: 9.845
     ratios:
-      oligos: 9.502
-      fructose: 0.347
+      oligos: 9.495
+      fructose: 0.7
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 1.848
+      fructan_g: 1.846
       gos_g: 0.065
-      excessFructose_g: 0.052
+      excessFructose_g: 0.105
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -167,10 +167,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

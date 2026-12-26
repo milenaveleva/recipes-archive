@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1649
+    energyKcal: 389
+    energyKj: 1627
     protein_g: 3
     fat_g: 1.3
     satFat_g: 0.2
@@ -86,14 +86,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 41.7
+    nrf: 41.9
+    nr: 42.3
     lim: 0.4
     penalties:
       satFat: 0.3
@@ -102,7 +102,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 96
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -123,27 +123,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 174.071
+    load: 176.504
     ratios:
       oligos: 0
       fructose: 168.417
-      polyols: 5.654
+      polyols: 8.088
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 25.263
       lactose_g: 0
-      sorbitol_g: 2.194
-      mannitol_g: 0.067
+      sorbitol_g: 3.182
+      mannitol_g: 0.053
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

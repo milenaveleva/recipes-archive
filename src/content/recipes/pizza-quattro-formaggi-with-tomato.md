@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g canned chopped tomatoes
@@ -123,15 +123,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1657
-    energyKj: 6935
-    protein_g: 80.6
+    energyKcal: 1599
+    energyKj: 6689
+    protein_g: 78.6
     fat_g: 66.4
-    satFat_g: 32.3
+    satFat_g: 32.5
     carbs_g: 186.3
     fiber_g: 29.2
     sugar_g: 4.4
-    sodium_mg: 1333
+    sodium_mg: 1332
     availableCarb_g: 157.2
   glycemic:
     gi: 68
@@ -155,21 +155,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.3
-    nr: 38.6
-    lim: 13.2
+    nrf: 26
+    nr: 39.8
+    lim: 13.8
     penalties:
-      satFat: 9.7
+      satFat: 10.2
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.6
     coverage: 0.92
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 55
       - name: "mozzarella"
         pct: 12
       - name: "gouda"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -189,12 +189,12 @@ nutrition:
     folate: 52
     vitA: 51
     pantothenicAcid: 48
-    vitE: 35
+    vitE: 37
     vitK: 35
     potassium: 29
     choline: 17
   processing:
-    minimallyProcessedPct: 63.8
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -221,8 +221,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

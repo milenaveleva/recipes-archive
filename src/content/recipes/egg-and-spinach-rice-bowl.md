@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: white button mushrooms
     grams: 15
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: fried
   - raw: 10 g rapeseed oil
@@ -93,24 +93,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2078
-    protein_g: 16.4
-    fat_g: 17.7
+    energyKcal: 472
+    energyKj: 1977
+    protein_g: 16
+    fat_g: 17.4
     satFat_g: 2.8
-    carbs_g: 68.6
-    fiber_g: 5.5
-    sugar_g: 2.9
-    sodium_mg: 651
-    availableCarb_g: 63
+    carbs_g: 65.7
+    fiber_g: 5.2
+    sugar_g: 3.1
+    sodium_mg: 650
+    availableCarb_g: 60.1
   glycemic:
     gi: 68
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 2
@@ -125,31 +125,31 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.1
-    nr: 42.6
-    lim: 8.6
+    nrf: 34.9
+    nr: 43.8
+    lim: 8.9
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0
-      sodium: 5.7
+      sodium: 6
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
-        pct: 59
+        pct: 57
       - name: "rapeseed oil"
-        pct: 18
+        pct: 19
       - name: "egg"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 153
     manganese: 124
-    selenium: 61
-    copper: 45
+    selenium: 58
+    copper: 44
     niacin: 40
-    riboflavin: 37
     thiamin: 36
+    riboflavin: 36
     vitB6: 36
     vitC: 35
     pantothenicAcid: 35
@@ -159,12 +159,12 @@ nutrition:
     folate: 26
     zinc: 26
     vitA: 24
-    vitE: 24
+    vitE: 21
     iron: 19
     vitB12: 16
     potassium: 15
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,27 +172,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.609
+    load: 9.603
     ratios:
       oligos: 8.94
       fructose: 0.46
-      polyols: 0.814
+      polyols: 0.803
       lactose: 0.063
     perServing:
       fructan_g: 1.62
       gos_g: 0.205
       excessFructose_g: 0.069
       lactose_g: 0.063
-      sorbitol_g: 0.131
-      mannitol_g: 0.195
+      sorbitol_g: 0.123
+      mannitol_g: 0.198
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

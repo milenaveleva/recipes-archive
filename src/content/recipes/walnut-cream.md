@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 751
+    energyKcal: 182
+    energyKj: 760
     protein_g: 3.2
     fat_g: 13.5
     satFat_g: 1.2
@@ -93,8 +93,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.5
-    nr: 20.5
+    nrf: 16.2
+    nr: 20.2
     lim: 4
     penalties:
       satFat: 3.4
@@ -103,7 +103,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 77
+        pct: 76
       - name: "Medjool dates"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)

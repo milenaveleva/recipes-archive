@@ -185,30 +185,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1815
-    protein_g: 20.2
-    fat_g: 5.9
+    energyKcal: 420
+    energyKj: 1759
+    protein_g: 19.5
+    fat_g: 5.6
     satFat_g: 0.6
-    carbs_g: 83.4
-    fiber_g: 14.2
-    sugar_g: 21.3
+    carbs_g: 80.4
+    fiber_g: 14
+    sugar_g: 20.9
     sodium_mg: 650
-    availableCarb_g: 68.5
+    availableCarb_g: 65.7
   glycemic:
     gi: 41
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 0.75
   inflammation:
     score: -1.7
     band: anti-inflammatory
@@ -217,21 +217,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.8
-    nr: 77
-    lim: 8.2
+    nrf: 70.6
+    nr: 79
+    lim: 8.4
     penalties:
-      satFat: 1
+      satFat: 0.9
       freeSugar: 0.7
-      sodium: 6.5
-    coverage: 0.76
+      sodium: 6.7
+    coverage: 0.75
     energySources:
       - name: "quinoa"
-        pct: 47
+        pct: 45
       - name: "cannellini beans"
         pct: 19
       - name: "canned diced tomatoes"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -256,7 +256,7 @@ nutrition:
     vitE: 16
     choline: 14
   processing:
-    minimallyProcessedPct: 85.9
+    minimallyProcessedPct: 84.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -264,19 +264,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.347
+    load: 24.374
     ratios:
-      oligos: 21.39
-      fructose: 1.564
-      polyols: 2.351
+      oligos: 21.693
+      fructose: 1.57
+      polyols: 3.791
       lactose: 0
     perServing:
       fructan_g: 3.901
-      gos_g: 0.665
-      excessFructose_g: 0.235
+      gos_g: 0.726
+      excessFructose_g: 0.236
       lactose_g: 0
-      sorbitol_g: 0.032
-      mannitol_g: 0.908
+      sorbitol_g: 0.097
+      mannitol_g: 1.419
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -286,7 +286,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

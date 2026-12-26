@@ -72,7 +72,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 14
-    energyKj: 57
+    energyKj: 58
     protein_g: 0.4
     fat_g: 1.3
     satFat_g: 0.2
@@ -100,23 +100,23 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.8
-    nr: 46.5
-    lim: 6.7
+    nrf: 38.8
+    nr: 45.3
+    lim: 6.5
     penalties:
-      satFat: 6.4
+      satFat: 6.2
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "black sesame seeds"
-        pct: 36
+        pct: 37
       - name: "white sesame seeds"
-        pct: 36
+        pct: 37
       - name: "poppy seeds"
-        pct: 27
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:

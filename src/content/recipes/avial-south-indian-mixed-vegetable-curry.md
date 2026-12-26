@@ -139,33 +139,33 @@ ingredients:
     cooking: boiled
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1766
-    protein_g: 5.9
-    fat_g: 33.3
-    satFat_g: 18.7
-    carbs_g: 30.7
-    fiber_g: 10.5
-    sugar_g: 6.3
+    energyKcal: 460
+    energyKj: 1923
+    protein_g: 5.7
+    fat_g: 38
+    satFat_g: 19.7
+    carbs_g: 28.9
+    fiber_g: 10.1
+    sugar_g: 6.2
     sodium_mg: 44
-    availableCarb_g: 20.2
+    availableCarb_g: 18.7
   glycemic:
     gi: 55
-    gl: 11
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 54
   nutriScore:
     grade: C
     points: 7
@@ -180,31 +180,31 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.5
-    nr: 48.5
-    lim: 25
+    nrf: 22.7
+    nr: 44.5
+    lim: 21.8
     penalties:
-      satFat: 24.5
+      satFat: 21.4
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.4
     coverage: 0.86
     energySources:
       - name: "fresh coconut"
-        pct: 46
+        pct: 43
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 36
       - name: "yam"
-        pct: 7
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 76
     manganese: 52
     copper: 42
+    vitE: 18
+    vitK: 18
     potassium: 18
     iron: 17
-    vitE: 16
-    vitK: 16
     magnesium: 16
     vitB6: 15
     selenium: 13
@@ -222,16 +222,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.852
+    load: 3.016
     ratios:
       oligos: 2.279
-      fructose: 0.072
-      polyols: 0.483
+      fructose: 0.401
+      polyols: 0.484
       lactose: 0.591
     perServing:
       fructan_g: 0.476
       gos_g: 0.054
-      excessFructose_g: 0.011
+      excessFructose_g: 0.06
       lactose_g: 0.591
       sorbitol_g: 0.047
       mannitol_g: 0.146
@@ -241,9 +241,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

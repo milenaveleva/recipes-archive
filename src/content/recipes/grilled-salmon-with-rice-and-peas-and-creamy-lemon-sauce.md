@@ -53,8 +53,8 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
-    fdcId: 171413
+    grams: 13.5
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 160 g frozen peas
@@ -94,8 +94,8 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: olive oil
-    grams: 9.1
-    fdcId: 171413
+    grams: 6.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp Dijon mustard
@@ -118,19 +118,19 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 1091
-    energyKj: 4563
-    protein_g: 59.2
-    fat_g: 59.6
-    satFat_g: 10.6
-    carbs_g: 77.5
-    fiber_g: 8.1
-    sugar_g: 7.7
+    energyKcal: 967
+    energyKj: 4045
+    protein_g: 56.2
+    fat_g: 51.5
+    satFat_g: 9.1
+    carbs_g: 73.5
+    fiber_g: 7.6
+    sugar_g: 7.2
     sodium_mg: 487
-    availableCarb_g: 69.4
+    availableCarb_g: 65.9
   glycemic:
     gi: 55
-    gl: 38
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -138,7 +138,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -148,23 +148,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 4
-    band: low
-    nrf: 30.7
-    nr: 37.6
-    lim: 6.9
+    score: 5
+    band: moderate
+    nrf: 34.6
+    nr: 41.6
+    lim: 7
     penalties:
-      satFat: 4.9
+      satFat: 4.7
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 42
+        pct: 40
       - name: "brown basmati rice"
-        pct: 27
+        pct: 28
       - name: "plant-based cooking cream"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,35 +178,35 @@ nutrition:
     thiamin: 85
     pantothenicAcid: 73
     phosphorus: 73
-    copper: 68
+    copper: 69
     magnesium: 48
     riboflavin: 43
     vitC: 42
     choline: 39
     zinc: 35
     folate: 30
-    vitK: 29
     potassium: 29
+    vitK: 27
     vitA: 23
     iron: 21
   processing:
-    minimallyProcessedPct: 85.7
-    ultraProcessedPct: 13.9
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 15.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.299
+    load: 8.303
     ratios:
-      oligos: 7.557
+      oligos: 7.56
       fructose: 1.484
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.069
-      gos_g: 0.459
+      gos_g: 0.46
       excessFructose_g: 0.223
       lactose_g: 0
       sorbitol_g: 0

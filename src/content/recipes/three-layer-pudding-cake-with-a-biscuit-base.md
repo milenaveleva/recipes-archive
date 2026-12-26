@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 800 ml oat milk, unsweetened (150 ml for the base, 650 ml for the pudding)
@@ -83,24 +83,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1251
+    energyKcal: 294
+    energyKj: 1231
     protein_g: 3.5
     fat_g: 15.1
-    satFat_g: 2.8
-    carbs_g: 37.6
+    satFat_g: 2.9
+    carbs_g: 36.8
     fiber_g: 2.5
     sugar_g: 10.8
     sodium_mg: 55
-    availableCarb_g: 35.1
+    availableCarb_g: 34.3
   glycemic:
     gi: 62
-    gl: 22
+    gl: 21
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 36
   nutriScore:
     grade: C
     points: 3
@@ -108,17 +108,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 5.7
-    nr: 15.8
-    lim: 10.1
+    nrf: 5.9
+    nr: 16.4
+    lim: 10.5
     penalties:
-      satFat: 4.7
+      satFat: 5
       freeSugar: 4.7
       sodium: 0.8
     coverage: 1
@@ -126,19 +126,19 @@ nutrition:
       - name: "whole-wheat biscuits"
         pct: 31
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "cornstarch"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 13
-    vitE: 10
+    vitE: 11
     magnesium: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 53.5
-    ultraProcessedPct: 15.2
+    minimallyProcessedPct: 53.2
+    ultraProcessedPct: 15.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -147,7 +147,7 @@ nutrition:
     lowFodmap: false
     load: 2.151
     ratios:
-      oligos: 0.634
+      oligos: 0.635
       fructose: 1.834
       polyols: 0
       lactose: 0
@@ -164,6 +164,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

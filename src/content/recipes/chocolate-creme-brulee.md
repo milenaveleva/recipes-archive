@@ -78,8 +78,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 403
+    energyKcal: 101
+    energyKj: 423
     protein_g: 1.8
     fat_g: 6.8
     satFat_g: 1.6
@@ -98,7 +98,7 @@ nutrition:
     measuredGiPct: 45
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 0.84
@@ -109,28 +109,28 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.7
-    nr: 27.2
-    lim: 17.6
+    nrf: 9.2
+    nr: 25.9
+    lim: 16.7
     penalties:
-      satFat: 8.5
-      freeSugar: 8.6
+      satFat: 8.1
+      freeSugar: 8.2
       sodium: 0.4
     coverage: 0.84
     energySources:
       - name: "plant-based cooking cream"
-        pct: 42
+        pct: 40
       - name: "semisweet chocolate"
-        pct: 31
-      - name: "egg yolks"
-        pct: 13
+        pct: 33
+      - name: "honey"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 10
   processing:
-    minimallyProcessedPct: 26.5
-    ultraProcessedPct: 73.5
+    minimallyProcessedPct: 26.2
+    ultraProcessedPct: 73.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

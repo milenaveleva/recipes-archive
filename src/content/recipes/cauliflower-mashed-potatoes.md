@@ -43,26 +43,26 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 948
-    protein_g: 11
+    energyKcal: 212
+    energyKj: 888
+    protein_g: 10.4
     fat_g: 2
     satFat_g: 0.4
-    carbs_g: 47.8
-    fiber_g: 11.1
-    sugar_g: 8.6
+    carbs_g: 45.3
+    fiber_g: 10.4
+    sugar_g: 8.2
     sodium_mg: 33
-    availableCarb_g: 31.7
+    availableCarb_g: 30.1
   glycemic:
     gi: 68
-    gl: 22
+    gl: 21
     giBand: medium
     glBand: high
     glBasis: portion
@@ -82,19 +82,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 146.3
-    nr: 147.8
-    lim: 1.4
+    nrf: 154.7
+    nr: 156.2
+    lim: 1.6
     penalties:
-      satFat: 0.8
+      satFat: 0.9
       freeSugar: 0
-      sodium: 0.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 58
+        pct: 57
       - name: "head cauliflower"
-        pct: 36
+        pct: 37
+      - name: "extra virgin olive oil"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -123,14 +125,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 53.599
+    load: 53.611
     ratios:
-      oligos: 4.352
+      oligos: 4.376
       fructose: 2.125
       polyols: 49.298
       lactose: 0
     perServing:
-      fructan_g: 0.815
+      fructan_g: 0.82
       gos_g: 0.055
       excessFructose_g: 0.319
       lactose_g: 0

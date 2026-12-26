@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -74,14 +74,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 555
-    energyKj: 2324
+    energyKj: 2321
     protein_g: 23.4
     fat_g: 26.5
-    satFat_g: 9.1
+    satFat_g: 9.3
     carbs_g: 58.6
     fiber_g: 5.6
     sugar_g: 27.1
-    sodium_mg: 404
+    sodium_mg: 403
     availableCarb_g: 53
   glycemic:
     gi: 62
@@ -105,30 +105,30 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.7
-    nr: 30.3
-    lim: 18.7
+    nrf: 11.8
+    nr: 30.6
+    lim: 18.9
     penalties:
-      satFat: 8.2
-      freeSugar: 7.3
+      satFat: 8.4
+      freeSugar: 7.4
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
-        pct: 36
+        pct: 35
       - name: "quark"
         pct: 27
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 80
     selenium: 38
+    vitE: 31
     vitK: 30
-    vitE: 29
     thiamin: 27
-    copper: 26
+    copper: 27
     niacin: 24
     calcium: 19
     magnesium: 19
@@ -141,15 +141,15 @@ nutrition:
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 36.3
-    ultraProcessedPct: 36.3
+    minimallyProcessedPct: 37.9
+    ultraProcessedPct: 34.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.742
+    load: 15.743
     ratios:
       oligos: 1.646
       fructose: 13.415

@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey, for the base
@@ -92,7 +92,7 @@ ingredients:
     note: from the organic lemon
     grams: 6
     milliliters: 14.7868
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey, to finish
@@ -112,18 +112,18 @@ ingredients:
     item: organic lemon
     note: for the zest
     grams: 92
-    fdcId: 86000021
+    fdcId: 167749
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1372
+    energyKcal: 335
+    energyKj: 1400
     protein_g: 7.3
     fat_g: 11.6
-    satFat_g: 2.1
-    carbs_g: 51.7
+    satFat_g: 2.2
+    carbs_g: 51.8
     fiber_g: 3
     sugar_g: 31.8
     sodium_mg: 38
@@ -149,19 +149,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.6
-    nr: 23.5
-    lim: 22.9
+    nrf: 0.9
+    nr: 23.6
+    lim: 22.7
     penalties:
-      satFat: 3.2
-      freeSugar: 19.3
+      satFat: 3.3
+      freeSugar: 18.9
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 35
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,11 +171,11 @@ nutrition:
     selenium: 26
     copper: 17
     choline: 13
+    vitC: 12
+    vitE: 12
     riboflavin: 12
     phosphorus: 12
     zinc: 12
-    vitC: 11
-    vitE: 11
     thiamin: 10
     pantothenicAcid: 10
     magnesium: 10
@@ -188,16 +188,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.861
+    load: 13.869
     ratios:
-      oligos: 1.29
-      fructose: 13.216
+      oligos: 1.292
+      fructose: 13.223
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.29
       gos_g: 0.092
-      excessFructose_g: 1.982
+      excessFructose_g: 1.983
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -206,8 +206,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 clove garlic
@@ -94,27 +94,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1893
-    protein_g: 19.2
+    energyKcal: 443
+    energyKj: 1853
+    protein_g: 19.1
     fat_g: 20.3
-    satFat_g: 3.1
-    carbs_g: 53.1
+    satFat_g: 3.3
+    carbs_g: 51.6
     fiber_g: 10.4
-    sugar_g: 9.2
+    sugar_g: 9
     sodium_mg: 17
-    availableCarb_g: 42
+    availableCarb_g: 40.4
   glycemic:
     gi: 37
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.6
-    nr: 63.2
-    lim: 3.7
+    nrf: 60.4
+    nr: 64.3
+    lim: 3.9
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "chickpeas"
-        pct: 27
-      - name: "chickpea pasta"
-        pct: 26
       - name: "plain cashews"
+        pct: 28
+      - name: "chickpeas"
         pct: 26
+      - name: "chickpea pasta"
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,7 +155,7 @@ nutrition:
     iron: 24
     zinc: 23
     phosphorus: 21
-    vitE: 19
+    vitE: 18
     pantothenicAcid: 18
     riboflavin: 16
     potassium: 14
@@ -170,16 +170,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.608
+    load: 7.485
     ratios:
-      oligos: 7.155
-      fructose: 0.772
+      oligos: 7.162
+      fructose: 0.513
       polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 0.749
-      gos_g: 1.304
-      excessFructose_g: 0.116
+      gos_g: 1.305
+      excessFructose_g: 0.077
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0
@@ -187,12 +187,13 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

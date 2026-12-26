@@ -32,7 +32,7 @@ ingredients:
     note: divided
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 74 g green cabbage, cored and finely shredded
@@ -81,19 +81,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1166
-    protein_g: 5.5
+    energyKcal: 264
+    energyKj: 1104
+    protein_g: 5.3
     fat_g: 9.7
-    satFat_g: 1.4
-    carbs_g: 44.5
-    fiber_g: 3.9
-    sugar_g: 3.7
+    satFat_g: 1.5
+    carbs_g: 40.7
+    fiber_g: 3.7
+    sugar_g: 3.6
     sodium_mg: 30
-    availableCarb_g: 40.6
+    availableCarb_g: 36.9
   glycemic:
     gi: 71
-    gl: 29
+    gl: 26
     giBand: high
     glBand: high
     glBasis: portion
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
-    nr: 40.2
-    lim: 3
+    nrf: 38.1
+    nr: 41.5
+    lim: 3.4
     penalties:
-      satFat: 2.5
+      satFat: 2.9
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 61
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 31
       - name: "oat milk"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -140,13 +140,13 @@ nutrition:
     thiamin: 14
     niacin: 14
     magnesium: 13
-    vitE: 11
     iron: 11
+    vitE: 10
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 92.8
+    ultraProcessedPct: 7.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -171,6 +171,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

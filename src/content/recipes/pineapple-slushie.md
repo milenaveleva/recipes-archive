@@ -55,8 +55,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 752
+    energyKcal: 191
+    energyKj: 797
     protein_g: 1.2
     fat_g: 0.3
     satFat_g: 0
@@ -75,32 +75,32 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: E
-    points: 10
+    points: 11
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 39.4
-    nr: 70.4
-    lim: 30.9
+    nrf: 37.2
+    nr: 66.4
+    lim: 29.2
     penalties:
       satFat: 0.1
-      freeSugar: 30.8
+      freeSugar: 29
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen pineapple chunks"
         pct: 46
       - name: "raw honey"
-        pct: 36
+        pct: 37
       - name: "fresh pineapple juice"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -111,7 +111,7 @@ nutrition:
     thiamin: 14
     folate: 10
   processing:
-    minimallyProcessedPct: 81.7
+    minimallyProcessedPct: 82.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

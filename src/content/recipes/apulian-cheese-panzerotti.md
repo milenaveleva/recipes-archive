@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 250 g mozzarella
@@ -130,15 +130,15 @@ ingredients:
     milliliters: 500
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.1
+    eatenFraction: 0.169
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 919
-    energyKj: 3846
-    protein_g: 37.6
-    fat_g: 42.4
-    satFat_g: 16.1
+    energyKcal: 962
+    energyKj: 4024
+    protein_g: 36.7
+    fat_g: 50.4
+    satFat_g: 17
     carbs_g: 97.7
     fiber_g: 14.7
     sugar_g: 2.7
@@ -154,43 +154,43 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 3
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 3
     band: low
-    nrf: 25.8
-    nr: 37.8
-    lim: 12
+    nrf: 24.8
+    nr: 36.7
+    lim: 11.9
     penalties:
-      satFat: 8.7
+      satFat: 8.8
       freeSugar: 0.2
-      sodium: 3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
-      - name: "mozzarella"
-        pct: 17
+        pct: 45
       - name: "sunflower oil"
-        pct: 11
+        pct: 18
+      - name: "mozzarella"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 200
     copper: 71
     selenium: 65
+    vitE: 60
     thiamin: 60
     zinc: 56
     phosphorus: 55
-    vitE: 52
     magnesium: 49
     niacin: 47
     riboflavin: 46
@@ -204,9 +204,9 @@ nutrition:
     potassium: 20
     vitK: 12
   processing:
-    minimallyProcessedPct: 69.1
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
@@ -231,6 +231,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

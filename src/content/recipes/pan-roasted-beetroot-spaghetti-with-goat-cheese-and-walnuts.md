@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 5 ml lemon juice (from an organic lemon)
@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2378
-    protein_g: 19.2
+    energyKcal: 561
+    energyKj: 2349
+    protein_g: 19.1
     fat_g: 26.5
-    satFat_g: 7.1
-    carbs_g: 69.5
+    satFat_g: 7.3
+    carbs_g: 66.9
     fiber_g: 10.6
-    sugar_g: 8.9
-    sodium_mg: 200
-    availableCarb_g: 58.9
+    sugar_g: 8.8
+    sodium_mg: 199
+    availableCarb_g: 56.3
   glycemic:
     gi: 51
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
@@ -136,17 +136,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.8
-    nr: 29.5
-    lim: 7.8
+    nrf: 21.6
+    nr: 29.6
+    lim: 8
     penalties:
-      satFat: 6.2
+      satFat: 6.5
       freeSugar: 0
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 16
       - name: "soft goat cheese"
@@ -167,11 +167,11 @@ nutrition:
     vitB6: 18
     iron: 18
     pantothenicAcid: 17
-    vitE: 14
+    vitE: 12
     vitA: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

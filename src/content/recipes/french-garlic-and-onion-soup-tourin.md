@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 15 g whole-wheat flour
@@ -129,16 +129,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1302
+    energyKcal: 305
+    energyKj: 1278
     protein_g: 10.5
     fat_g: 16.5
-    satFat_g: 2.9
-    carbs_g: 31.1
+    satFat_g: 3.1
+    carbs_g: 30.9
     fiber_g: 4.5
     sugar_g: 6.4
     sodium_mg: 913
-    availableCarb_g: 26.6
+    availableCarb_g: 26.4
   glycemic:
     gi: 53
     gl: 14
@@ -149,7 +149,7 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -161,19 +161,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17
+    nrf: 16.3
     nr: 35.7
-    lim: 18.7
+    lim: 19.4
     penalties:
-      satFat: 4.7
+      satFat: 5.1
       freeSugar: 1.3
-      sodium: 12.8
+      sodium: 13
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "slices whole-wheat sourdough bread"
-        pct: 32
+        pct: 31
       - name: "eggs"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,35 +183,35 @@ nutrition:
     selenium: 37
     copper: 23
     thiamin: 22
-    vitE: 21
     riboflavin: 20
+    vitE: 19
     vitB6: 19
     pantothenicAcid: 17
     niacin: 15
     phosphorus: 15
     choline: 14
     zinc: 13
-    iron: 12
     magnesium: 12
     vitK: 11
+    iron: 11
   processing:
-    minimallyProcessedPct: 63.9
-    ultraProcessedPct: 32.4
+    minimallyProcessedPct: 64.5
+    ultraProcessedPct: 31.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.401
+    load: 22.409
     ratios:
-      oligos: 20.83
+      oligos: 20.839
       fructose: 3.137
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 3.969
-      gos_g: 0.275
+      gos_g: 0.276
       excessFructose_g: 0.471
       lactose_g: 0.004
       sorbitol_g: 0
@@ -222,7 +222,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

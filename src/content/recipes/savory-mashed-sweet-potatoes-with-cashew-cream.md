@@ -109,19 +109,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1436
-    protein_g: 8.5
+    energyKcal: 331
+    energyKj: 1386
+    protein_g: 8.4
     fat_g: 10.6
     satFat_g: 1.9
-    carbs_g: 57.9
-    fiber_g: 5.8
-    sugar_g: 12.1
+    carbs_g: 53.3
+    fiber_g: 5.5
+    sugar_g: 11.1
     sodium_mg: 148
-    availableCarb_g: 52.1
+    availableCarb_g: 47.8
   glycemic:
     gi: 43
-    gl: 23
+    gl: 21
     giBand: low
     glBand: high
     glBasis: portion
@@ -141,9 +141,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.6
-    nr: 66.3
-    lim: 4.7
+    nrf: 63.4
+    nr: 68.2
+    lim: 4.8
     penalties:
       satFat: 2.8
       freeSugar: 0
@@ -151,9 +151,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 57
+        pct: 53
       - name: "cashews"
-        pct: 38
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -174,7 +174,7 @@ nutrition:
     selenium: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,16 +182,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.383
+    load: 10.385
     ratios:
-      oligos: 10.255
-      fructose: 0.255
+      oligos: 10.256
+      fructose: 0.257
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.624
-      gos_g: 0.692
-      excessFructose_g: 0.038
+      gos_g: 0.693
+      excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -116,23 +116,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 463
-    energyKj: 1936
-    protein_g: 25.3
+    energyKj: 1938
+    protein_g: 25.1
     fat_g: 25.6
     satFat_g: 4.4
-    carbs_g: 41.1
+    carbs_g: 40.3
     fiber_g: 14.7
-    sugar_g: 4.6
+    sugar_g: 4.5
     sodium_mg: 132
-    availableCarb_g: 26.5
+    availableCarb_g: 25.7
   glycemic:
-    gi: 26
+    gi: 25
     gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -5
@@ -147,8 +147,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 47.6
+    nrf: 41.3
+    nr: 47.5
     lim: 6.2
     penalties:
       satFat: 4.7
@@ -156,12 +156,12 @@ nutrition:
       sodium: 1.2
     coverage: 1
     energySources:
-      - name: "red lentils"
-        pct: 25
       - name: "tahini"
         pct: 25
       - name: "chia seeds"
         pct: 24
+      - name: "red lentils"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -173,11 +173,11 @@ nutrition:
     zinc: 39
     riboflavin: 29
     iron: 27
+    selenium: 27
     niacin: 26
     calcium: 25
     vitB12: 24
     folate: 21
-    selenium: 19
     vitB6: 15
     potassium: 13
     pantothenicAcid: 11
@@ -191,17 +191,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.435
+    load: 6.966
     ratios:
       oligos: 5.247
-      fructose: 0.399
+      fructose: 0.406
       polyols: 0
-      lactose: 1.978
+      lactose: 3.031
     perServing:
       fructan_g: 0.722
       gos_g: 0.759
-      excessFructose_g: 0.06
-      lactose_g: 1.978
+      excessFructose_g: 0.061
+      lactose_g: 3.031
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

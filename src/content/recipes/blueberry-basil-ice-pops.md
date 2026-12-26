@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 332
+    energyKcal: 84
+    energyKj: 350
     protein_g: 0.8
     fat_g: 0.3
     satFat_g: 0
@@ -77,25 +77,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27
-    nr: 42.1
-    lim: 15.1
+    nrf: 25.6
+    nr: 39.9
+    lim: 14.3
     penalties:
       satFat: 0.2
-      freeSugar: 14.8
+      freeSugar: 14
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "blueberries"
-        pct: 72
+        pct: 71
       - name: "honey"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

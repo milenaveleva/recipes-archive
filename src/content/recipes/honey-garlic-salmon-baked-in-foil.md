@@ -99,16 +99,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1551
-    protein_g: 26.1
-    fat_g: 24.1
-    satFat_g: 4.4
-    carbs_g: 11.4
+    energyKcal: 331
+    energyKj: 1385
+    protein_g: 24.8
+    fat_g: 20.8
+    satFat_g: 3.6
+    carbs_g: 11.5
     fiber_g: 0.5
     sugar_g: 9.4
     sodium_mg: 104
-    availableCarb_g: 10.9
+    availableCarb_g: 11
   glycemic:
     gi: 39
     gl: 4
@@ -119,7 +119,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -129,23 +129,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.4
-    nr: 36.4
-    lim: 12
+    nrf: 27.7
+    nr: 39.9
+    lim: 12.3
     penalties:
-      satFat: 5.9
-      freeSugar: 4.9
-      sodium: 1.2
+      satFat: 5.5
+      freeSugar: 5.4
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 70
+        pct: 66
       - name: "rapeseed oil"
-        pct: 17
+        pct: 19
       - name: "honey"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,11 +172,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.031
+    load: 6.032
     ratios:
       oligos: 4.079
       fructose: 3.9
-      polyols: 0.005
+      polyols: 0.006
       lactose: 0
     perServing:
       fructan_g: 0.8

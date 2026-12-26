@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -112,24 +112,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1355
-    protein_g: 14.4
+    energyKcal: 317
+    energyKj: 1327
+    protein_g: 14.1
     fat_g: 15.1
-    satFat_g: 2.1
-    carbs_g: 35.8
+    satFat_g: 2.3
+    carbs_g: 34.5
     fiber_g: 6.8
     sugar_g: 1
     sodium_mg: 15
-    availableCarb_g: 29
+    availableCarb_g: 27.7
   glycemic:
     gi: 31
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -7
@@ -137,28 +137,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 34
-    lim: 3.7
+    nrf: 30.9
+    nr: 34.8
+    lim: 4
     penalties:
-      satFat: 3.3
+      satFat: 3.6
       freeSugar: 0.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 53
+        pct: 51
       - name: "tahini"
-        pct: 26
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,16 +179,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.187
+    load: 4.19
     ratios:
       oligos: 3.997
-      fructose: 0.379
+      fructose: 0.384
       polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0.53
       gos_g: 0.577
-      excessFructose_g: 0.057
+      excessFructose_g: 0.058
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

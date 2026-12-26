@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil, for the mustard and thyme
@@ -39,7 +39,7 @@ ingredients:
     note: for the mustard and thyme
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp Dijon mustard
@@ -120,24 +120,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 924
-    protein_g: 6.4
+    energyKcal: 214
+    energyKj: 894
+    protein_g: 6.3
     fat_g: 8.4
-    satFat_g: 1.3
-    carbs_g: 31.3
-    fiber_g: 4.4
-    sugar_g: 10.6
+    satFat_g: 1.4
+    carbs_g: 30.3
+    fiber_g: 4.3
+    sugar_g: 10.1
     sodium_mg: 860
-    availableCarb_g: 26.9
+    availableCarb_g: 26
   glycemic:
-    gi: 47
+    gi: 48
     gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 61
   nutriScore:
     grade: B
     points: 2
@@ -152,21 +152,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 40.9
-    lim: 24.2
+    nrf: 16.2
+    nr: 41.4
+    lim: 25.2
     penalties:
-      satFat: 3
-      freeSugar: 4.2
-      sodium: 16.9
+      satFat: 3.4
+      freeSugar: 4.4
+      sodium: 17.5
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
-        pct: 40
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "onions"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,29 +176,29 @@ nutrition:
     selenium: 18
     copper: 18
     vitB6: 14
-    vitE: 13
+    vitE: 12
     niacin: 12
     riboflavin: 11
     iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 55
-    ultraProcessedPct: 39.9
+    minimallyProcessedPct: 55.1
+    ultraProcessedPct: 39.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.753
+    load: 24.761
     ratios:
-      oligos: 22.791
+      oligos: 22.799
       fructose: 3.919
-      polyols: 0
+      polyols: 0.001
       lactose: 0.003
     perServing:
       fructan_g: 4.301
-      gos_g: 0.31
+      gos_g: 0.311
       excessFructose_g: 0.588
       lactose_g: 0.003
       sorbitol_g: 0
@@ -209,9 +209,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

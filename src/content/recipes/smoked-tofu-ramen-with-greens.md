@@ -103,27 +103,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1736
-    protein_g: 16
+    energyKcal: 398
+    energyKj: 1664
+    protein_g: 15.8
     fat_g: 14.9
     satFat_g: 1.9
-    carbs_g: 55.2
-    fiber_g: 4.6
-    sugar_g: 2.6
+    carbs_g: 52.4
+    fiber_g: 4.5
+    sugar_g: 2.5
     sodium_mg: 1050
-    availableCarb_g: 50.6
+    availableCarb_g: 47.9
   glycemic:
     gi: 50
-    gl: 25
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 0.99
@@ -135,29 +135,29 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 40.9
-    lim: 13.3
+    nrf: 27.3
+    nr: 41.2
+    lim: 13.9
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0
-      sodium: 11
-    coverage: 0.46
+      sodium: 11.5
+    coverage: 0.41
     energySources:
       - name: "blocks brown rice ramen noodles"
-        pct: 58
+        pct: 56
       - name: "smoked tofu"
-        pct: 20
+        pct: 21
       - name: "avocado oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 183
     manganese: 49
-    vitE: 26
     vitC: 25
     magnesium: 23
+    vitE: 21
     copper: 19
     vitA: 15
     riboflavin: 14
@@ -166,24 +166,24 @@ nutrition:
     calcium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 76.1
+    ultraProcessedPct: 1.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.407
+    load: 2.41
     ratios:
-      oligos: 2.119
-      fructose: 0.37
+      oligos: 2.127
+      fructose: 0.36
       polyols: 0.206
       lactose: 0
     perServing:
       fructan_g: 0.335
-      gos_g: 0.137
-      excessFructose_g: 0.056
+      gos_g: 0.139
+      excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0.041
       mannitol_g: 0
@@ -191,12 +191,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

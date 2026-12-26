@@ -90,8 +90,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 534
+    energyKcal: 135
+    energyKj: 564
     protein_g: 11.4
     fat_g: 6.4
     satFat_g: 1.1
@@ -107,7 +107,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 61
   nutriScore:
     grade: B
     points: 1
@@ -120,19 +120,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.9
-    nr: 61
-    lim: 28.1
+    score: 4
+    band: low
+    nrf: 31.2
+    nr: 57.8
+    lim: 26.6
     penalties:
-      satFat: 4.3
-      freeSugar: 6.8
-      sodium: 17
+      satFat: 4
+      freeSugar: 6.5
+      sodium: 16.1
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 65
+        pct: 67
       - name: "honey"
         pct: 13
       - name: "toasted sesame oil"
@@ -150,7 +150,7 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 28.9
+    minimallyProcessedPct: 27.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -158,16 +158,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.888
+    load: 2.883
     ratios:
       oligos: 1.954
-      fructose: 1.868
+      fructose: 1.858
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.332
       gos_g: 0.12
-      excessFructose_g: 0.28
+      excessFructose_g: 0.279
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

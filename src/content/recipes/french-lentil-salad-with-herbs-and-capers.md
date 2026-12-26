@@ -128,7 +128,7 @@ ingredients:
   - raw: zest of 1 medium lemon
     item: zest of 1 medium lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -219,18 +219,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 353
-    energyKj: 1477
-    protein_g: 23.1
+    energyKj: 1479
+    protein_g: 22.7
     fat_g: 9.5
-    satFat_g: 1.2
-    carbs_g: 56.1
+    satFat_g: 1.1
+    carbs_g: 55
     fiber_g: 21.2
-    sugar_g: 5.4
+    sugar_g: 5.2
     sodium_mg: 591
-    availableCarb_g: 34.5
+    availableCarb_g: 33.4
   glycemic:
     gi: 37
-    gl: 13
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
@@ -241,7 +241,7 @@ nutrition:
     points: -7
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
     score: -1.7
     band: anti-inflammatory
@@ -250,29 +250,29 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 94.1
-    nr: 103.2
+    nrf: 93.3
+    nr: 102.3
     lim: 9.1
     penalties:
       satFat: 1.6
       freeSugar: 0.2
       sodium: 7.3
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "French green lentils"
-        pct: 62
+        pct: 60
       - name: "hemp seeds"
-        pct: 12
+        pct: 13
       - name: "tahini"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 114
-    vitC: 102
+    vitC: 103
     copper: 99
     manganese: 80
-    iron: 46
+    iron: 44
     phosphorus: 40
     zinc: 39
     magnesium: 35
@@ -283,12 +283,12 @@ nutrition:
     riboflavin: 20
     niacin: 19
     pantothenicAcid: 18
+    selenium: 17
     vitA: 14
-    selenium: 14
     vitE: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -296,16 +296,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.762
+    load: 15.763
     ratios:
-      oligos: 15.302
-      fructose: 0.809
-      polyols: 0.106
+      oligos: 15.299
+      fructose: 0.816
+      polyols: 0.107
       lactose: 0.005
     perServing:
       fructan_g: 2.666
       gos_g: 0.792
-      excessFructose_g: 0.121
+      excessFructose_g: 0.122
       lactose_g: 0.005
       sorbitol_g: 0.021
       mannitol_g: 0
@@ -321,7 +321,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

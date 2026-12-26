@@ -53,11 +53,11 @@ ingredients:
     cooking: microwaved
   - raw: 1 tbsp cocoa powder, unsweetened
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: cocoa powder
     note: unsweetened
-    grams: 5.4
-    milliliters: 14.7868
+    grams: 7.3
+    milliliters: 20
     fdcId: 169593
     matchConfidence: medium
     cooking: microwaved
@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1216
-    protein_g: 9.2
-    fat_g: 13.1
-    satFat_g: 5.7
-    carbs_g: 35.5
-    fiber_g: 4.1
+    energyKcal: 289
+    energyKj: 1208
+    protein_g: 9.3
+    fat_g: 13.2
+    satFat_g: 5.8
+    carbs_g: 35.3
+    fiber_g: 4.2
     sugar_g: 18.2
     sodium_mg: 72
-    availableCarb_g: 31.4
+    availableCarb_g: 31.1
   glycemic:
     gi: 50
     gl: 16
@@ -128,69 +128,69 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 36.5
-    lim: 19.9
+    nrf: 17.2
+    nr: 37.3
+    lim: 20.1
     penalties:
-      satFat: 9.8
+      satFat: 10
       freeSugar: 9
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 41
+        pct: 40
       - name: "soy milk"
         pct: 26
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 73
-    manganese: 44
-    magnesium: 25
+    copper: 75
+    manganese: 45
+    magnesium: 26
     iron: 21
     phosphorus: 17
     riboflavin: 16
     vitB6: 14
+    zinc: 14
     potassium: 13
-    zinc: 13
-    folate: 12
-    thiamin: 11
     selenium: 11
     vitK: 10
+    thiamin: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 33.2
-    ultraProcessedPct: 66.8
+    minimallyProcessedPct: 34.3
+    ultraProcessedPct: 65.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.827
+    load: 6.837
     ratios:
       oligos: 4.908
       fructose: 3.787
-      polyols: 0.05
+      polyols: 0.071
       lactose: 0
     perServing:
       fructan_g: 0.398
       gos_g: 1.023
       excessFructose_g: 0.568
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0.01
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

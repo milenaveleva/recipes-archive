@@ -30,7 +30,7 @@ ingredients:
     item: olive oil
     grams: 64.1
     milliliters: 70.2373
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 455 g mild cheddar, shredded, divided
@@ -94,24 +94,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 764
-    energyKj: 3196
-    protein_g: 31
-    fat_g: 38
-    satFat_g: 15.6
-    carbs_g: 77.7
+    energyKcal: 750
+    energyKj: 3139
+    protein_g: 30.1
+    fat_g: 37.9
+    satFat_g: 15.8
+    carbs_g: 75.1
     fiber_g: 6
-    sugar_g: 10.8
+    sugar_g: 10.7
     sodium_mg: 747
-    availableCarb_g: 71.7
+    availableCarb_g: 69.1
   glycemic:
     gi: 50
-    gl: 36
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 5
@@ -119,28 +119,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 18.5
-    nr: 33
-    lim: 14.5
+    nrf: 18.6
+    nr: 33.5
+    lim: 14.8
     penalties:
-      satFat: 10.2
+      satFat: 10.5
       freeSugar: 0
       sodium: 4.3
     coverage: 1
     energySources:
       - name: "whole-wheat elbow macaroni"
-        pct: 37
+        pct: 36
       - name: "mild cheddar"
         pct: 30
       - name: "olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,15 +150,15 @@ nutrition:
     selenium: 31
     phosphorus: 28
     zinc: 25
+    vitE: 20
     riboflavin: 20
     iron: 19
     manganese: 19
-    vitE: 18
     copper: 16
     vitB12: 14
   processing:
-    minimallyProcessedPct: 55.3
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 55
+    ultraProcessedPct: 2.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -184,6 +184,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

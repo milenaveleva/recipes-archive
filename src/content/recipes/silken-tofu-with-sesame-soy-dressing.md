@@ -89,15 +89,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 826
+    energyKcal: 193
+    energyKj: 809
     protein_g: 11.3
     fat_g: 10.5
     satFat_g: 1.6
     carbs_g: 14.4
     fiber_g: 2.2
     sugar_g: 9.2
-    sodium_mg: 580
+    sodium_mg: 590
     availableCarb_g: 12.2
   glycemic:
     gi: 31
@@ -120,21 +120,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
-    nr: 58.8
-    lim: 23
+    nrf: 36.5
+    nr: 60.2
+    lim: 23.7
     penalties:
-      satFat: 4.1
-      freeSugar: 6.1
-      sodium: 12.8
+      satFat: 4.2
+      freeSugar: 6.2
+      sodium: 13.3
     coverage: 1
     energySources:
       - name: "silken tofu"
-        pct: 55
+        pct: 53
       - name: "toasted sesame oil"
-        pct: 15
+        pct: 16
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,7 +150,7 @@ nutrition:
     iron: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 40
+    minimallyProcessedPct: 41.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -96,7 +96,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -162,24 +162,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 655
-    energyKj: 2743
-    protein_g: 24.9
-    fat_g: 13.6
+    energyKcal: 637
+    energyKj: 2665
+    protein_g: 24.2
+    fat_g: 13.3
     satFat_g: 5.2
-    carbs_g: 116.7
-    fiber_g: 13.6
-    sugar_g: 10.4
+    carbs_g: 111.9
+    fiber_g: 13.5
+    sugar_g: 10.2
     sodium_mg: 220
-    availableCarb_g: 103.1
+    availableCarb_g: 98.4
   glycemic:
     gi: 54
-    gl: 56
+    gl: 53
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -1
@@ -194,20 +194,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
-    nr: 43.4
-    lim: 5.5
+    nrf: 38.5
+    nr: 44.2
+    lim: 5.7
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 43
+        pct: 42
       - name: "yellow split peas"
         pct: 32
-      - name: "extra virgin olive oil"
+      - name: "reduced-fat coconut milk"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -216,7 +216,7 @@ nutrition:
     copper: 101
     thiamin: 56
     niacin: 53
-    vitK: 47
+    vitK: 46
     magnesium: 44
     selenium: 43
     iron: 42
@@ -227,11 +227,11 @@ nutrition:
     vitB6: 26
     potassium: 25
     folate: 22
-    vitE: 20
     vitC: 19
+    vitE: 19
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 89.1
+    minimallyProcessedPct: 88
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,19 +239,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.794
+    load: 14.06
     ratios:
-      oligos: 12.356
-      fructose: 2.574
-      polyols: 0.3
+      oligos: 12.36
+      fructose: 2.541
+      polyols: 0.859
       lactose: 0
     perServing:
       fructan_g: 2.198
       gos_g: 0.554
-      excessFructose_g: 0.386
+      excessFructose_g: 0.381
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.06
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

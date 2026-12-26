@@ -77,19 +77,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1295
-    protein_g: 7.7
-    fat_g: 4.6
+    energyKcal: 291
+    energyKj: 1217
+    protein_g: 7.4
+    fat_g: 4.4
     satFat_g: 0.7
-    carbs_g: 58
-    fiber_g: 2.7
-    sugar_g: 2.1
+    carbs_g: 55.2
+    fiber_g: 2.6
+    sugar_g: 1.9
     sodium_mg: 168
-    availableCarb_g: 55.4
+    availableCarb_g: 52.7
   glycemic:
     gi: 69
-    gl: 38
+    gl: 36
     giBand: medium
     glBand: high
     glBasis: portion
@@ -109,19 +109,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21
-    nr: 25.3
-    lim: 4.3
+    nrf: 22
+    nr: 26.6
+    lim: 4.5
     penalties:
       satFat: 1.1
-      freeSugar: 0.8
-      sodium: 2.4
+      freeSugar: 0.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "Japanese short-grain brown rice"
-        pct: 83
+        pct: 82
       - name: "aburaage"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,7 +135,7 @@ nutrition:
     phosphorus: 17
     zinc: 15
   processing:
-    minimallyProcessedPct: 86.5
+    minimallyProcessedPct: 84.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -143,16 +143,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.34
+    load: 0.315
     ratios:
       oligos: 0.315
-      fructose: 0.05
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.021
       gos_g: 0.071
-      excessFructose_g: 0.007
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -160,10 +160,11 @@ nutrition:
   computedAt: "2026-06-28"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

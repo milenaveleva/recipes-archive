@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 227 g tempeh, crumbled
@@ -203,23 +203,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 488
-    energyKj: 2040
-    protein_g: 26.6
-    fat_g: 15.4
+    energyKj: 2044
+    protein_g: 26
+    fat_g: 15.3
     satFat_g: 7.4
-    carbs_g: 69.1
-    fiber_g: 15.1
-    sugar_g: 11.3
+    carbs_g: 68.9
+    fiber_g: 14.7
+    sugar_g: 10.3
     sodium_mg: 1123
-    availableCarb_g: 54
+    availableCarb_g: 54.2
   glycemic:
-    gi: 50
-    gl: 27
+    gi: 47
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: 0
@@ -227,15 +227,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 7
     band: high
-    nrf: 48.4
-    nr: 66.3
+    nrf: 47.8
+    nr: 65.7
     lim: 17.9
     penalties:
       satFat: 7.6
@@ -244,17 +244,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 21
+        pct: 23
       - name: "baby potatoes"
-        pct: 18
-      - name: "cannellini beans"
-        pct: 13
+        pct: 16
+      - name: "reduced-fat coconut milk"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 155
     manganese: 111
-    vitK: 78
+    vitK: 77
     riboflavin: 73
     selenium: 68
     niacin: 55
@@ -273,7 +273,7 @@ nutrition:
     choline: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 62.6
+    minimallyProcessedPct: 58.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -281,19 +281,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.235
+    load: 18.835
     ratios:
-      oligos: 15.376
+      oligos: 15.39
       fructose: 0.51
-      polyols: 5.206
+      polyols: 6.379
       lactose: 0
     perServing:
-      fructan_g: 2.917
-      gos_g: 0.434
+      fructan_g: 2.918
+      gos_g: 0.436
       excessFructose_g: 0.077
       lactose_g: 0
-      sorbitol_g: 0.104
-      mannitol_g: 1.978
+      sorbitol_g: 0.143
+      mannitol_g: 2.409
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

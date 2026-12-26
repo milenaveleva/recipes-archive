@@ -74,7 +74,7 @@ ingredients:
     milliliters: 50
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.3
+    eatenFraction: 0.213
     cooking: fried
   - raw: 80 ml lime juice (2–3 limes)
     quantity: 80
@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g whole-wheat flour
@@ -124,11 +124,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2237
+    energyKcal: 538
+    energyKj: 2252
     protein_g: 13.2
-    fat_g: 35.8
-    satFat_g: 5.4
+    fat_g: 34.8
+    satFat_g: 5.6
     carbs_g: 47.2
     fiber_g: 8.3
     sugar_g: 15.6
@@ -149,42 +149,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 8
     band: high
-    nrf: 69.6
-    nr: 76.7
-    lim: 7.1
+    nrf: 68.6
+    nr: 75.7
+    lim: 7.2
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 1.7
       sodium: 0.3
     coverage: 1
     energySources:
-      - name: "shelled plain pistachios"
-        pct: 28
       - name: "extra virgin olive oil"
         pct: 28
+      - name: "shelled plain pistachios"
+        pct: 27
       - name: "butternut squash flesh"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 142
     vitC: 68
     copper: 62
-    vitE: 53
+    vitE: 52
     vitB6: 51
     manganese: 42
     thiamin: 38
     magnesium: 31
     potassium: 28
     pantothenicAcid: 26
-    vitK: 24
+    vitK: 23
     niacin: 22
     phosphorus: 22
     folate: 20
@@ -203,17 +203,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.374
+    load: 24.722
     ratios:
       oligos: 11.207
       fructose: 1.985
       polyols: 16.134
-      lactose: 1.304
+      lactose: 2
     perServing:
       fructan_g: 1.461
       gos_g: 1.206
       excessFructose_g: 0.298
-      lactose_g: 1.304
+      lactose_g: 2
       sorbitol_g: 0.008
       mannitol_g: 3.219
     method: FODMAP v1 (Varney 2017 cut-offs)

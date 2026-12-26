@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g onion
@@ -91,7 +91,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: boiled
   - raw: 10 g Parmesan
@@ -115,31 +115,31 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1161
-    energyKj: 4858
+    energyKcal: 1192
+    energyKj: 4989
     protein_g: 34.7
-    fat_g: 81.1
-    satFat_g: 24.5
-    carbs_g: 82.7
-    fiber_g: 12.7
-    sugar_g: 12.6
-    sodium_mg: 569
-    availableCarb_g: 70
+    fat_g: 83.6
+    satFat_g: 25.8
+    carbs_g: 81.4
+    fiber_g: 12.3
+    sugar_g: 13.1
+    sodium_mg: 566
+    availableCarb_g: 69.2
   glycemic:
-    gi: 42
-    gl: 29
+    gi: 41
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 71
   nutriScore:
     grade: C
     points: 4
@@ -154,45 +154,45 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.1
-    nr: 33.8
-    lim: 12.7
+    nrf: 21.8
+    nr: 34.7
+    lim: 12.9
     penalties:
-      satFat: 10.6
+      satFat: 10.8
       freeSugar: 0
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 41
       - name: "burrata"
         pct: 25
       - name: "whole-wheat penne"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 137
     selenium: 121
     vitK: 110
-    copper: 80
-    vitE: 64
-    vitC: 49
+    copper: 81
+    vitE: 76
+    vitC: 56
+    vitA: 43
     niacin: 40
-    magnesium: 38
-    vitA: 37
+    magnesium: 39
     calcium: 37
     vitB6: 34
-    iron: 34
     phosphorus: 33
     thiamin: 32
     zinc: 32
+    iron: 31
     pantothenicAcid: 25
     folate: 25
     riboflavin: 22
     potassium: 19
   processing:
-    minimallyProcessedPct: 68.6
+    minimallyProcessedPct: 69.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -200,14 +200,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.687
+    load: 18.694
     ratios:
-      oligos: 16.424
+      oligos: 16.43
       fructose: 4.516
-      polyols: 0
+      polyols: 0.001
       lactose: 0.011
     perServing:
-      fructan_g: 3.178
+      fructan_g: 3.179
       gos_g: 0.163
       excessFructose_g: 0.677
       lactose_g: 0.011
@@ -225,6 +225,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -97,16 +97,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 517
-    protein_g: 3.7
+    energyKcal: 122
+    energyKj: 509
+    protein_g: 3.6
     fat_g: 6.4
     satFat_g: 0.9
-    carbs_g: 13.3
-    fiber_g: 1.3
-    sugar_g: 4.1
+    carbs_g: 12.9
+    fiber_g: 1.2
+    sugar_g: 3.9
     sodium_mg: 1341
-    availableCarb_g: 11.8
+    availableCarb_g: 11.7
   glycemic:
     gi: 40
     gl: 5
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.8
-    nr: 44.5
-    lim: 52.2
+    nrf: -8.2
+    nr: 44.9
+    lim: 53.1
     penalties:
       satFat: 3.6
-      freeSugar: 1.5
-      sodium: 47.2
+      freeSugar: 1.6
+      sodium: 47.9
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 34
+        pct: 35
       - name: "whole-wheat matzo meal"
         pct: 20
       - name: "vegetable stock"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -153,7 +153,7 @@ nutrition:
     vitK: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 62.1
+    minimallyProcessedPct: 61.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -161,28 +161,27 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.083
+    load: 4.335
     ratios:
-      oligos: 4.033
+      oligos: 4.049
       fructose: 0
-      polyols: 0.1
+      polyols: 0.572
       lactose: 0
     perServing:
       fructan_g: 0.766
-      gos_g: 0.055
+      gos_g: 0.058
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.02
+      sorbitol_g: 0.011
+      mannitol_g: 0.104
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

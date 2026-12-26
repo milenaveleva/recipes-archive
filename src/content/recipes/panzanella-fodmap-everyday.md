@@ -22,7 +22,7 @@ ingredients:
     item: whole-wheat sourdough bread
     note: cut into bite-sized cubes
     grams: 115
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: medium
     cooking: baked
   - raw: 5 tbsp garlic-infused olive oil, divided
@@ -32,7 +32,7 @@ ingredients:
     note: divided
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -126,24 +126,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1189
-    protein_g: 10.7
-    fat_g: 19.3
-    satFat_g: 6.8
-    carbs_g: 19.4
-    fiber_g: 5
-    sugar_g: 1.2
-    sodium_mg: 269
-    availableCarb_g: 14.5
+    energyKcal: 279
+    energyKj: 1167
+    protein_g: 10.9
+    fat_g: 19.6
+    satFat_g: 7.1
+    carbs_g: 17.1
+    fiber_g: 4.9
+    sugar_g: 1.3
+    sodium_mg: 289
+    availableCarb_g: 12.1
   glycemic:
-    gi: 39
-    gl: 6
+    gi: 43
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 59
   nutriScore:
     grade: B
     points: 1
@@ -151,72 +151,74 @@ nutrition:
     version: "2023"
     coverage: 0.39
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 4
     band: low
-    nrf: 28
-    nr: 45.1
-    lim: 17.2
+    nrf: 29.4
+    nr: 47.9
+    lim: 18.5
     penalties:
-      satFat: 12
-      freeSugar: 1.1
-      sodium: 4.1
+      satFat: 12.7
+      freeSugar: 1.3
+      sodium: 4.5
     coverage: 0.39
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 35
+        pct: 36
       - name: "fresh mozzarella"
-        pct: 34
+        pct: 35
       - name: "whole-wheat sourdough bread"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 39
+    vitK: 40
     vitB12: 27
     vitC: 25
-    selenium: 20
-    manganese: 17
+    manganese: 21
+    vitE: 17
+    riboflavin: 15
+    calcium: 15
     vitA: 14
-    riboflavin: 14
-    vitE: 13
-    calcium: 13
     zinc: 13
-    phosphorus: 11
+    selenium: 13
+    phosphorus: 12
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 48.1
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 48.8
+    ultraProcessedPct: 16.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.02
+    load: 5.616
     ratios:
-      oligos: 1.021
-      fructose: 3.437
-      polyols: 0.071
+      oligos: 0.979
+      fructose: 5.12
+      polyols: 0.005
       lactose: 0.002
     perServing:
-      fructan_g: 0.188
-      gos_g: 0.049
-      excessFructose_g: 0.516
+      fructan_g: 0.181
+      gos_g: 0.044
+      excessFructose_g: 0.768
       lactose_g: 0.002
       sorbitol_g: 0
-      mannitol_g: 0.014
+      mannitol_g: 0.001
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

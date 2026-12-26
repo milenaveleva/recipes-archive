@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g tomato purée
@@ -71,7 +71,7 @@ ingredients:
     unit: g
     item: button mushrooms
     grams: 100
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: boiled
   - raw: 125 g baby spinach
@@ -111,19 +111,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1670
-    protein_g: 15
-    fat_g: 9.8
-    satFat_g: 1.4
-    carbs_g: 70.1
-    fiber_g: 11
-    sugar_g: 7.6
-    sodium_mg: 80
-    availableCarb_g: 59.1
+    energyKcal: 392
+    energyKj: 1640
+    protein_g: 14.5
+    fat_g: 9.7
+    satFat_g: 1.5
+    carbs_g: 67.1
+    fiber_g: 10.5
+    sugar_g: 7.5
+    sodium_mg: 79
+    availableCarb_g: 56.2
   glycemic:
     gi: 46
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -144,16 +144,16 @@ nutrition:
     score: 7
     band: high
     nrf: 53.1
-    nr: 55.8
-    lim: 2.7
+    nr: 56
+    lim: 2.9
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 0.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 71
+        pct: 70
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,24 +161,24 @@ nutrition:
   micronutrients:
     vitK: 138
     manganese: 129
-    selenium: 123
-    copper: 69
-    niacin: 42
+    selenium: 118
+    copper: 68
+    niacin: 41
     magnesium: 34
     vitC: 32
-    riboflavin: 30
     vitB6: 30
     thiamin: 29
+    riboflavin: 29
     zinc: 28
     folate: 27
     phosphorus: 26
     pantothenicAcid: 23
     iron: 21
     vitA: 20
-    vitE: 20
     potassium: 20
+    vitE: 19
   processing:
-    minimallyProcessedPct: 97
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -186,29 +186,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.741
+    load: 7.319
     ratios:
-      oligos: 5.589
+      oligos: 5.586
       fructose: 2.59
-      polyols: 1.714
+      polyols: 0.877
       lactose: 0
     perServing:
       fructan_g: 1.111
       gos_g: 0.062
       excessFructose_g: 0.388
       lactose_g: 0
-      sorbitol_g: 0.018
-      mannitol_g: 0.325
+      sorbitol_g: 0.021
+      mannitol_g: 0.33
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

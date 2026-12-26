@@ -93,7 +93,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 lemon
@@ -135,18 +135,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 913
-    energyKj: 3821
-    protein_g: 46.9
-    fat_g: 63.3
-    satFat_g: 17.1
-    carbs_g: 50.8
-    fiber_g: 19
-    sugar_g: 23
+    energyKcal: 898
+    energyKj: 3756
+    protein_g: 44.2
+    fat_g: 62.2
+    satFat_g: 17.4
+    carbs_g: 49.3
+    fiber_g: 18.2
+    sugar_g: 22.5
     sodium_mg: 1417
-    availableCarb_g: 31.7
+    availableCarb_g: 31.1
   glycemic:
-    gi: 24
+    gi: 25
     gl: 8
     giBand: low
     glBand: low
@@ -155,7 +155,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -167,21 +167,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 53.1
-    lim: 16.3
+    nrf: 36.7
+    nr: 53.4
+    lim: 16.7
     penalties:
-      satFat: 9.4
+      satFat: 9.7
       freeSugar: 0.1
-      sodium: 6.7
-    coverage: 1
+      sodium: 6.9
+    coverage: 0.98
     energySources:
       - name: "frozen shelled edamame"
-        pct: 28
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "feta"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -192,22 +192,22 @@ nutrition:
     riboflavin: 101
     vitC: 68
     vitB6: 67
+    thiamin: 58
     phosphorus: 58
-    thiamin: 56
-    iron: 56
     zinc: 56
+    iron: 55
     vitB12: 53
     magnesium: 52
     pantothenicAcid: 49
+    vitE: 45
     calcium: 43
-    vitE: 42
     potassium: 40
     choline: 26
     selenium: 26
     vitA: 22
     niacin: 22
   processing:
-    minimallyProcessedPct: 77.8
+    minimallyProcessedPct: 77.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,11 +215,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.908
+    load: 20.56
     ratios:
       oligos: 15.935
       fructose: 9.149
-      polyols: 0.773
+      polyols: 0.077
       lactose: 0.023
     perServing:
       fructan_g: 2.094
@@ -227,12 +227,11 @@ nutrition:
       excessFructose_g: 1.372
       lactose_g: 0.023
       sorbitol_g: 0.005
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

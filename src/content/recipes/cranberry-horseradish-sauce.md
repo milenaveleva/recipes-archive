@@ -52,16 +52,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 27
-    energyKj: 112
+    energyKcal: 26
+    energyKj: 111
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 7
-    fiber_g: 0.9
-    sugar_g: 5.4
+    carbs_g: 6.6
+    fiber_g: 0.8
+    sugar_g: 5.3
     sodium_mg: 36
-    availableCarb_g: 6.1
+    availableCarb_g: 5.8
   glycemic:
     gi: 62
     gl: 4
@@ -69,10 +69,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -81,23 +81,23 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.6
-    nr: 44.7
-    lim: 36.1
+    nrf: 7
+    nr: 43.6
+    lim: 36.6
     penalties:
       satFat: 0.2
-      freeSugar: 30
-      sodium: 5.9
+      freeSugar: 30.5
+      sodium: 6
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 56
+        pct: 61
       - name: "fresh cranberries"
-        pct: 29
+        pct: 23
       - name: "prepared horseradish"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -113,7 +113,7 @@ nutrition:
     ratios:
       oligos: 0
       fructose: 0.636
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0
@@ -127,7 +127,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 415
+    energyKcal: 107
+    energyKj: 448
     protein_g: 2.2
     fat_g: 0.5
     satFat_g: 0.1
@@ -80,7 +80,7 @@ nutrition:
     fiber_g: 2.7
     sugar_g: 18
     sodium_mg: 23
-    availableCarb_g: 22
+    availableCarb_g: 22.1
   glycemic:
     gi: 49
     gl: 11
@@ -96,27 +96,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 104.6
-    nr: 115.2
-    lim: 10.6
+    nrf: 97
+    nr: 106.8
+    lim: 9.8
     penalties:
       satFat: 0.5
-      freeSugar: 9.1
-      sodium: 1
+      freeSugar: 8.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "seedless green grapes"
         pct: 59
       - name: "kiwi"
-        pct: 21
+        pct: 20
       - name: "cucumber"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -140,11 +140,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.213
+    load: 6.748
     ratios:
       oligos: 0.208
       fructose: 6.609
-      polyols: 0.5
+      polyols: 0.036
       lactose: 0
     perServing:
       fructan_g: 0.042
@@ -152,13 +152,11 @@ nutrition:
       excessFructose_g: 0.991
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.1
+      mannitol_g: 0.007
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

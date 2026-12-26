@@ -74,7 +74,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 15 ml lemon juice
@@ -94,7 +94,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: fried
     proxyOk: true
@@ -108,24 +108,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1687
-    protein_g: 32.8
+    energyKcal: 388
+    energyKj: 1624
+    protein_g: 31.3
     fat_g: 26.7
-    satFat_g: 5.5
+    satFat_g: 5.6
     carbs_g: 6.1
     fiber_g: 1
     sugar_g: 0.8
     sodium_mg: 239
-    availableCarb_g: 5
+    availableCarb_g: 5.1
   glycemic:
-    gi: 47
+    gi: 46
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 1
@@ -133,7 +133,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -141,18 +141,18 @@ nutrition:
     score: 4
     band: low
     nrf: 29
-    nr: 38.7
-    lim: 9.7
+    nr: 39.2
+    lim: 10.2
     penalties:
-      satFat: 6.9
+      satFat: 7.2
       freeSugar: 0.3
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
         pct: 78
       - name: "garlic-infused olive oil"
-        pct: 12
+        pct: 13
       - name: "fresh whole-wheat breadcrumbs"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,7 +164,7 @@ nutrition:
     vitD: 67
     vitB6: 53
     pantothenicAcid: 40
-    vitE: 37
+    vitE: 36
     phosphorus: 32
     thiamin: 27
     choline: 22
@@ -175,19 +175,19 @@ nutrition:
     copper: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 91.9
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 92
+    ultraProcessedPct: 7.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.483
+    load: 0.481
     ratios:
-      oligos: 0.439
-      fructose: 0.088
-      polyols: 0
+      oligos: 0.438
+      fructose: 0.086
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.08
@@ -201,9 +201,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

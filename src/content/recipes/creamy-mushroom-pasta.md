@@ -94,24 +94,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2258
-    protein_g: 22
+    energyKcal: 542
+    energyKj: 2266
+    protein_g: 21.8
     fat_g: 20.6
     satFat_g: 2.3
-    carbs_g: 76
+    carbs_g: 73.5
     fiber_g: 12.3
-    sugar_g: 7.4
+    sugar_g: 7.3
     sodium_mg: 388
-    availableCarb_g: 63.7
+    availableCarb_g: 61.1
   glycemic:
     gi: 47
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -119,15 +119,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
-    nr: 43.6
+    nrf: 36.3
+    nr: 41.7
     lim: 5.3
     penalties:
       satFat: 2.1
@@ -136,9 +136,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat linguine"
-        pct: 52
+        pct: 51
       - name: "sunflower oil"
-        pct: 22
+        pct: 23
       - name: "nutritional yeast flakes"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,44 +152,44 @@ nutrition:
     vitK: 72
     riboflavin: 69
     pantothenicAcid: 65
-    vitE: 49
     zinc: 48
     phosphorus: 47
     folate: 45
+    vitE: 40
     magnesium: 32
     vitB6: 31
     potassium: 23
     iron: 22
   processing:
-    minimallyProcessedPct: 91.9
-    ultraProcessedPct: 7
+    minimallyProcessedPct: 91.8
+    ultraProcessedPct: 7.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.184
+    load: 15.411
     ratios:
-      oligos: 11.588
-      fructose: 1.656
-      polyols: 5.535
+      oligos: 11.619
+      fructose: 1.693
+      polyols: 5.891
       lactose: 0
     perServing:
       fructan_g: 2.207
-      gos_g: 0.166
-      excessFructose_g: 0.248
+      gos_g: 0.173
+      excessFructose_g: 0.254
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
+      mannitol_g: 2.242
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

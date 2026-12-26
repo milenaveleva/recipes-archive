@@ -66,8 +66,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2158
+    energyKcal: 522
+    energyKj: 2183
     protein_g: 20.3
     fat_g: 28.3
     satFat_g: 5.8
@@ -97,21 +97,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11
-    nr: 30.8
-    lim: 19.7
+    nrf: 10.9
+    nr: 30.4
+    lim: 19.5
     penalties:
       satFat: 5.6
-      freeSugar: 11.9
-      sodium: 2.2
+      freeSugar: 11.8
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 35
+        pct: 33
       - name: "plant-based cooking cream"
         pct: 29
       - name: "honey"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,8 +133,8 @@ nutrition:
     thiamin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 57.3
-    ultraProcessedPct: 42.7
+    minimallyProcessedPct: 57.5
+    ultraProcessedPct: 42.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

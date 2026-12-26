@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 518
+    energyKcal: 125
+    energyKj: 522
     protein_g: 4.4
     fat_g: 9.4
     satFat_g: 1.6
@@ -99,21 +99,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.8
-    nr: 36.4
-    lim: 14.5
+    nrf: 21.6
+    nr: 36
+    lim: 14.4
     penalties:
       satFat: 6.4
       freeSugar: 6.6
-      sodium: 1.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 59
       - name: "eggs"
-        pct: 23
+        pct: 22
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -148,7 +148,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

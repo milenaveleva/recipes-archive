@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 zucchini, diced
@@ -67,24 +67,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 922
-    protein_g: 9.4
-    fat_g: 7.5
+    energyKcal: 214
+    energyKj: 895
+    protein_g: 9
+    fat_g: 7.4
     satFat_g: 3.2
-    carbs_g: 32
-    fiber_g: 4.5
+    carbs_g: 30.8
+    fiber_g: 4.4
     sugar_g: 8.9
     sodium_mg: 350
-    availableCarb_g: 25.9
+    availableCarb_g: 24.8
   glycemic:
-    gi: 41
-    gl: 11
+    gi: 40
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -1
@@ -92,24 +92,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 10
     band: excellent
-    nrf: 150.2
-    nr: 164.5
-    lim: 14.3
+    nrf: 151.1
+    nr: 165.8
+    lim: 14.7
     penalties:
-      satFat: 7.4
+      satFat: 7.6
       freeSugar: 0
-      sodium: 6.9
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 49
+        pct: 47
       - name: "feta"
         pct: 23
       - name: "red bell peppers"
@@ -135,7 +135,7 @@ nutrition:
     iron: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 77
+    minimallyProcessedPct: 76.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -143,14 +143,14 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.109
+    load: 2.108
     ratios:
-      oligos: 0.756
+      oligos: 0.754
       fructose: 1.488
       polyols: 0.24
       lactose: 0.006
     perServing:
-      fructan_g: 0.109
+      fructan_g: 0.108
       gos_g: 0.085
       excessFructose_g: 0.223
       lactose_g: 0.006
@@ -162,6 +162,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

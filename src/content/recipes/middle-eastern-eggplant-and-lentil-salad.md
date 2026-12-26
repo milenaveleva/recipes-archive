@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cumin
@@ -140,24 +140,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2427
-    protein_g: 22.2
+    energyKcal: 567
+    energyKj: 2372
+    protein_g: 21.9
     fat_g: 28.9
-    satFat_g: 3.6
-    carbs_g: 64.4
+    satFat_g: 3.8
+    carbs_g: 62.7
     fiber_g: 15.7
     sugar_g: 13.4
     sodium_mg: 21
-    availableCarb_g: 48.5
+    availableCarb_g: 46.8
   glycemic:
     gi: 35
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -7
@@ -172,36 +172,36 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
-    nr: 39.2
-    lim: 3.4
+    nrf: 36.6
+    nr: 40.3
+    lim: 3.7
     penalties:
-      satFat: 3.1
+      satFat: 3.4
       freeSugar: 0.1
       sodium: 0.2
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "brown lentils"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 21
       - name: "walnuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 101
+    copper: 102
     manganese: 88
     vitK: 71
     folate: 53
     thiamin: 51
-    iron: 31
     pantothenicAcid: 30
+    iron: 30
     vitB6: 29
     zinc: 29
     phosphorus: 27
+    vitE: 23
     vitC: 22
-    vitE: 21
     magnesium: 21
     riboflavin: 20
     potassium: 20
@@ -216,18 +216,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.967
+    load: 12.557
     ratios:
       oligos: 10.809
-      fructose: 3.492
-      polyols: 0.825
+      fructose: 3.496
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.787
       gos_g: 0.747
       excessFructose_g: 0.524
       lactose_g: 0
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -48,7 +48,7 @@ ingredients:
     group: Main ingredients
     item: zest of 1 unwaxed lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 lemon
@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -100,24 +100,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2037
-    protein_g: 18
+    energyKcal: 483
+    energyKj: 2021
+    protein_g: 17.9
     fat_g: 20.1
-    satFat_g: 4.9
-    carbs_g: 64.8
-    fiber_g: 9.4
-    sugar_g: 4.4
-    sodium_mg: 278
-    availableCarb_g: 55.4
+    satFat_g: 5.1
+    carbs_g: 62.3
+    fiber_g: 9.5
+    sugar_g: 4.3
+    sodium_mg: 277
+    availableCarb_g: 52.8
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 1
@@ -125,24 +125,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 35
-    lim: 7.6
+    nrf: 27
+    nr: 34.9
+    lim: 7.9
     penalties:
-      satFat: 5
+      satFat: 5.3
       freeSugar: 0.1
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 25
       - name: "Parmesan"
@@ -160,13 +160,13 @@ nutrition:
     magnesium: 25
     thiamin: 19
     calcium: 19
-    vitE: 18
     pantothenicAcid: 18
+    vitE: 16
     riboflavin: 16
     vitB6: 15
     iron: 15
     folate: 14
-    vitC: 11
+    vitC: 12
   processing:
     minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
@@ -176,17 +176,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.434
+    load: 2.493
     ratios:
-      oligos: 2.11
-      fructose: 0.433
+      oligos: 2.111
+      fructose: 0.438
       polyols: 0.191
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 0.408
       gos_g: 0.07
-      excessFructose_g: 0.065
-      lactose_g: 0.023
+      excessFructose_g: 0.066
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 0.038
     method: FODMAP v1 (Varney 2017 cut-offs)

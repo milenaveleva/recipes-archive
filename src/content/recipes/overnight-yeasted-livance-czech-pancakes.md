@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tbsp grated lemon zest
@@ -80,7 +80,7 @@ ingredients:
     item: grated lemon zest
     grams: 3
     milliliters: 7.3934
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch ground mace
@@ -125,14 +125,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2288
-    protein_g: 20.5
+    energyKcal: 533
+    energyKj: 2231
+    protein_g: 20.4
     fat_g: 12.3
-    satFat_g: 3.9
-    carbs_g: 89.9
+    satFat_g: 4
+    carbs_g: 89.8
     fiber_g: 9.4
-    sugar_g: 22.4
+    sugar_g: 22.3
     sodium_mg: 95
     availableCarb_g: 80.4
   glycemic:
@@ -144,8 +144,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -156,21 +156,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.2
-    nr: 31.2
-    lim: 7
+    nrf: 24.6
+    nr: 31.9
+    lim: 7.2
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 2.7
       sodium: 0.8
-    coverage: 0.91
+    coverage: 0.9
     energySources:
       - name: "whole-wheat flour"
-        pct: 51
+        pct: 49
       - name: "thick plum purée (lekvár)"
-        pct: 14
+        pct: 15
       - name: "oat milk"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,24 +191,24 @@ nutrition:
     vitE: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 77.2
-    ultraProcessedPct: 12.4
+    minimallyProcessedPct: 76.7
+    ultraProcessedPct: 12.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.454
+    load: 25.45
     ratios:
-      oligos: 5.787
-      fructose: 1.844
+      oligos: 5.785
+      fructose: 1.841
       polyols: 20.132
       lactose: 1.17
     perServing:
       fructan_g: 1.193
       gos_g: 0.373
-      excessFructose_g: 0.277
+      excessFructose_g: 0.276
       lactose_g: 1.17
       sorbitol_g: 4.026
       mannitol_g: 0
@@ -218,6 +218,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

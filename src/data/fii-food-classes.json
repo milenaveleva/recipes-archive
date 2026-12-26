@@ -90,6 +90,12 @@
    "fsRule": "juice",
    "age": "produce"
   },
+  "167749": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true,
+   "age": "produce"
+  },
   "167750": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -118,8 +124,6 @@
    "age": "produce"
   },
   "167759": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -130,12 +134,6 @@
    "age": "produce"
   },
   "167761": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
-  "167762": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true,
@@ -171,8 +169,6 @@
    "age": "produce"
   },
   "167774": {
-   "fs": 1,
-   "fsRule": "juice",
    "age": "produce"
   },
   "167775": {
@@ -478,8 +474,6 @@
    "age": "produce"
   },
   "168387": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -594,8 +588,6 @@
    "age": "produce"
   },
   "168427": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -928,8 +920,6 @@
    "age": "produce"
   },
   "168573": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -2041,10 +2031,6 @@
    "age": "nut",
    "ageCooked": "grilled"
   },
-  "169593": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "169640": {
    "fs": 1,
    "fsRule": "sweetener"
@@ -2184,7 +2170,6 @@
   "169745": {
    "fs": 0,
    "fsRule": "intact-plant",
-   "trans": "natural",
    "age": "starch"
   },
   "169747": {
@@ -2294,8 +2279,6 @@
    "age": "produce"
   },
   "169909": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -2752,8 +2735,6 @@
    "age": "produce"
   },
   "170059": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -3207,8 +3188,6 @@
    "age": "produce"
   },
   "170410": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -3265,8 +3244,6 @@
    "age": "produce"
   },
   "170432": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -3772,10 +3749,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "170934": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "170935": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -3785,9 +3758,6 @@
    "fsRule": "intact-plant"
   },
   "171027": {
-   "trans": "industrial"
-  },
-  "171031": {
    "trans": "industrial"
   },
   "171167": {
@@ -3818,11 +3788,9 @@
   "171245": {
    "fs": 0,
    "fsRule": "plain-dairy",
-   "trans": "natural",
    "matrix": "cheese"
   },
   "171250": {
-   "trans": "natural",
    "matrix": "cheese"
   },
   "171251": {
@@ -3879,10 +3847,6 @@
    "fs": 0,
    "fsRule": "plain-dairy"
   },
-  "171315": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "171317": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -3899,10 +3863,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "trans": "natural"
-  },
-  "171322": {
-   "fs": 0,
-   "fsRule": "intact-plant"
   },
   "171323": {
    "fs": 0,
@@ -4277,6 +4237,8 @@
    "age": "egg"
   },
   "172192": {
+   "fs": 0,
+   "fsRule": "plain-dairy",
    "trans": "natural",
    "age": "egg"
   },
@@ -4330,9 +4292,6 @@
   "172238": {
    "fs": 0,
    "fsRule": "intact-plant"
-  },
-  "172337": {
-   "trans": "industrial"
   },
   "172420": {
    "fs": 0,
@@ -4586,8 +4545,6 @@
    "age": "produce"
   },
   "173043": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -4620,9 +4577,6 @@
   "173262": {
    "trans": "natural",
    "age": "starch"
-  },
-  "173412": {
-   "trans": "natural"
   },
   "173414": {
    "fs": 0,
@@ -4698,10 +4652,6 @@
    "fsRule": "intact-plant"
   },
   "173473": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
-  "173474": {
    "fs": 0,
    "fsRule": "intact-plant"
   },
@@ -4974,8 +4924,6 @@
    "age": "produce"
   },
   "173963": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -5003,7 +4951,7 @@
    "ageCooked": "baked"
   },
   "174100": {
-   "fs": 0.83,
+   "fs": 0.84,
    "fsRule": "step5:grain",
    "trans": "industrial",
    "age": "starch",
@@ -5156,7 +5104,7 @@
    "age": "starch"
   },
   "174279": {
-   "fs": 0.02,
+   "fs": 0.01,
    "fsRule": "step5:legume",
    "age": "starch"
   },
@@ -5202,8 +5150,6 @@
    "age": "starch"
   },
   "174300": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "matrix": "soy",
    "age": "starch",
    "ageCooked": "grilled"
@@ -5731,9 +5677,6 @@
    "fv": true,
    "age": "produce"
   },
-  "2512380": {
-   "age": "starch"
-  },
   "2515373": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -5782,12 +5725,6 @@
   },
   "2647443": {
    "matrix": "cheese"
-  },
-  "2685568": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
   },
   "2685569": {
    "fv": true,
@@ -5838,7 +5775,6 @@
   "2710828": {
    "fs": 0,
    "fsRule": "intact-plant",
-   "trans": "natural",
    "age": "starch"
   },
   "2710829": {
@@ -6095,8 +6031,8 @@
    "age": "produce"
   },
   "9000121": {
-   "fs": 0.1,
-   "fsRule": "step5:vegetable"
+   "fs": 0.5,
+   "fsRule": "last-resort"
   },
   "9000122": {
    "fs": 0.5,
@@ -6249,8 +6185,6 @@
    "age": "produce"
   },
   "9000158": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -6352,6 +6286,12 @@
   },
   "9000185": {
    "age": "starch"
+  },
+  "9000186": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true,
+   "age": "produce"
   },
   "81001002": {
    "fs": 0,
@@ -7079,8 +7019,6 @@
    "age": "starch"
   },
   "81004056": {
-   "fs": 1,
-   "fsRule": "juice",
    "age": "starch"
   },
   "81004057": {
@@ -7329,11 +7267,6 @@
    "age": "nut",
    "ageCooked": "grilled"
   },
-  "81005042": {
-   "fs": 0.25,
-   "fsRule": "puree",
-   "age": "nut"
-  },
   "81005044": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -7481,12 +7414,6 @@
    "fv": true,
    "age": "produce"
   },
-  "81006054": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
   "81006056": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -7498,12 +7425,6 @@
    "age": "produce"
   },
   "81006060": {
-   "fv": true,
-   "age": "produce"
-  },
-  "81006061": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -7658,12 +7579,6 @@
    "age": "produce"
   },
   "81006117": {
-   "fv": true,
-   "age": "produce"
-  },
-  "81006119": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -7834,8 +7749,6 @@
    "age": "produce"
   },
   "81006179": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -7963,12 +7876,6 @@
    "age": "produce"
   },
   "81006232": {
-   "fv": true,
-   "age": "produce"
-  },
-  "81006233": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -8195,6 +8102,10 @@
    "age": "produce"
   },
   "81006341": {
+   "age": "produce"
+  },
+  "81006347": {
+   "fv": true,
    "age": "produce"
   },
   "81006353": {
@@ -8475,8 +8386,6 @@
    "age": "produce"
   },
   "81007056": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -8928,10 +8837,6 @@
    "fv": true,
    "age": "produce"
   },
-  "81008031": {
-   "fv": true,
-   "age": "produce"
-  },
   "81008033": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -9214,7 +9119,6 @@
    "age": "meat"
   },
   "81010154": {
-   "trans": "natural",
    "age": "meat"
   },
   "81010192": {
@@ -9280,7 +9184,6 @@
   "81012013": {
    "fs": 0,
    "fsRule": "plain-dairy",
-   "trans": "natural",
    "age": "egg"
   },
   "81012016": {
@@ -9311,9 +9214,6 @@
    "trans": "natural",
    "matrix": "fermented-milk"
   },
-  "81014026": {
-   "trans": "industrial"
-  },
   "81016001": {
    "fs": 1,
    "fsRule": "non-dairy-drink"
@@ -9339,10 +9239,6 @@
    "fsRule": "non-dairy-drink"
   },
   "81016012": {
-   "fs": 1,
-   "fsRule": "non-dairy-drink"
-  },
-  "81016016": {
    "fs": 1,
    "fsRule": "non-dairy-drink"
   },
@@ -9461,10 +9357,6 @@
    "fs": 0.25,
    "fsRule": "puree"
   },
-  "81017071": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "81017076": {
    "fs": 0.25,
    "fsRule": "puree"
@@ -9526,7 +9418,7 @@
    "fsRule": "step5:vegetable"
   },
   "81017109": {
-   "fs": 0.4,
+   "fs": 0,
    "fsRule": "step5:vegetable"
   },
   "81017111": {
@@ -9806,8 +9698,6 @@
    "age": "starch"
   },
   "82009570": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "age": "starch"
   },
   "82009612": {
@@ -9885,85 +9775,25 @@
    "fv": true,
    "age": "produce"
   },
-  "82011101": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011102": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011105": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011107": {
-   "fs": 0.56,
-   "fsRule": "step5:vegetable"
-  },
-  "82011111": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "82011112": {
    "fs": 0.47,
    "fsRule": "step5:vegetable"
   },
-  "82011115": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
-  "82011120": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011121": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
-  "82011122": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "82011132": {
    "fs": 0.46,
-   "fsRule": "step5:vegetable"
-  },
-  "82011140": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011158": {
-   "fs": 0,
    "fsRule": "step5:vegetable"
   },
   "82011159": {
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
-  "82011164": {
-   "fs": 0.03,
-   "fsRule": "step5:vegetable"
-  },
   "82011166": {
    "fs": 0.15,
    "fsRule": "step5:vegetable"
   },
-  "82011167": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011168": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "82011169": {
    "fs": 0.21,
    "fsRule": "step5:vegetable"
-  },
-  "82011170": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
   },
   "82011171": {
    "fs": 0.5,
@@ -9977,27 +9807,7 @@
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
-  "82011177": {
-   "fs": 0.51,
-   "fsRule": "step5:vegetable"
-  },
-  "82011178": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "82011179": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011182": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011191": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011192": {
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
@@ -10009,29 +9819,13 @@
    "fs": 0.5,
    "fsRule": "last-resort"
   },
-  "82011202": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "82011205": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
-  "82011207": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
-  "82011208": {
    "fs": 0.5,
    "fsRule": "last-resort"
   },
   "82011210": {
    "fs": 0.5,
    "fsRule": "last-resort"
-  },
-  "82011212": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "82011214": {
    "fs": 0,
@@ -10041,31 +9835,11 @@
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
-  "82011240": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
-  "82011243": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "82011244": {
    "fs": 0.5,
    "fsRule": "last-resort"
   },
-  "82011245": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
-  "82011246": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "82011247": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
-  "82011302": {
    "fs": 0.5,
    "fsRule": "last-resort"
   },
@@ -10372,11 +10146,6 @@
    "age": "nut",
    "ageCooked": "grilled"
   },
-  "82015052": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "age": "nut"
-  },
   "82015054": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -10550,12 +10319,6 @@
    "fv": true,
    "age": "produce"
   },
-  "82020056": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
   "82020062": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -10577,10 +10340,6 @@
   "82020078": {
    "fs": 0,
    "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
-  "82020079": {
    "fv": true,
    "age": "produce"
   },
@@ -10643,12 +10402,6 @@
   "82020170": {
    "fs": 0.25,
    "fsRule": "puree",
-   "fv": true,
-   "age": "produce"
-  },
-  "82020228": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -11009,11 +10762,6 @@
    "fsRule": "intact-plant",
    "age": "starch"
   },
-  "82032140": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "age": "starch"
-  },
   "82039220": {
    "fs": 0,
    "fsRule": "plain-dairy"
@@ -11023,10 +10771,6 @@
    "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
-  },
-  "82051502": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "82051510": {
    "age": "starch"
@@ -11510,8 +11254,6 @@
    "age": "produce"
   },
   "83130332": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -11658,10 +11400,6 @@
    "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
-  },
-  "83130857": {
-   "fs": 0,
-   "fsRule": "intact-plant"
   },
   "83139669": {
    "fs": 0,
@@ -11956,12 +11694,6 @@
    "fsRule": "step5:driedFruit",
    "age": "produce"
   },
-  "83140252": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
   "83140259": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -12249,9 +11981,6 @@
    "age": "nut"
   },
   "83140826": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "trans": "natural",
    "age": "nut"
   },
   "83140838": {
@@ -12264,11 +11993,6 @@
    "fsRule": "intact-plant",
    "age": "nut",
    "ageCooked": "grilled"
-  },
-  "83140847": {
-   "fs": 0.25,
-   "fsRule": "puree",
-   "age": "nut"
   },
   "83140848": {
    "fs": 0,
@@ -12627,19 +12351,7 @@
    "fv": true,
    "age": "produce"
   },
-  "84000144": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
   "84000149": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
-  "84000155": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true,
@@ -12745,14 +12457,8 @@
    "age": "starch",
    "ageCooked": "baked"
   },
-  "84001301": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
   "84001537": {
-   "fs": 0.45,
+   "fs": 0.46,
    "fsRule": "step5:grain",
    "trans": "industrial",
    "age": "starch",
@@ -12792,12 +12498,6 @@
   "84001998": {
    "fs": 0,
    "fsRule": "step5:vegetable",
-   "fv": true,
-   "age": "produce"
-  },
-  "84002015": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -13199,13 +12899,6 @@
    "matrix": "soy",
    "age": "starch"
   },
-  "84005946": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "trans": "natural",
-   "fv": true,
-   "age": "produce"
-  },
   "84005972": {
    "fs": 0,
    "fsRule": "step5:vegetable"
@@ -13240,12 +12933,6 @@
    "age": "nut"
   },
   "84006092": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "age": "nut",
-   "ageCooked": "grilled"
-  },
-  "84006096": {
    "fs": 0,
    "fsRule": "intact-plant",
    "age": "nut",
@@ -13739,6 +13426,12 @@
    "fsRule": "step5:vegetable",
    "trans": "industrial"
   },
+  "84008952": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true,
+   "age": "produce"
+  },
   "84008976": {
    "fs": 1,
    "fsRule": "sweetener"
@@ -13778,12 +13471,6 @@
    "fsRule": "intact-plant",
    "age": "starch"
   },
-  "84009076": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "trans": "natural",
-   "age": "nut"
-  },
   "84009080": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -13806,12 +13493,6 @@
    "trans": "natural",
    "matrix": "soy",
    "age": "starch"
-  },
-  "84009190": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
   },
   "84009193": {
    "fs": 0,
@@ -13872,11 +13553,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "trans": "natural",
-   "age": "starch"
-  },
-  "84009536": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "age": "starch"
   },
   "84009566": {
@@ -14087,8 +13763,7 @@
   },
   "85000066": {
    "fs": 0,
-   "fsRule": "plain-dairy",
-   "trans": "natural"
+   "fsRule": "plain-dairy"
   },
   "85000067": {
    "fs": 0,
@@ -14150,7 +13825,6 @@
    "fsRule": "non-dairy-drink"
   },
   "85000532": {
-   "trans": "natural",
    "matrix": "cheese"
   },
   "85000556": {
@@ -14619,7 +14293,7 @@
    "age": "produce"
   },
   "86000375": {
-   "fs": 0.37,
+   "fs": 0.38,
    "fsRule": "step5:grain",
    "age": "starch",
    "ageCooked": "baked"
@@ -14670,11 +14344,6 @@
    "fs": 0.65,
    "fsRule": "step5:vegetable",
    "trans": "industrial"
-  },
-  "86000480": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "age": "starch"
   },
   "86000483": {
    "fs": 0,
@@ -14784,7 +14453,7 @@
    "age": "produce"
   },
   "86000688": {
-   "fs": 0.21,
+   "fs": 0.22,
    "fsRule": "step5:grain",
    "age": "starch",
    "ageCooked": "baked"
@@ -15294,12 +14963,6 @@
    "fv": true,
    "age": "produce"
   },
-  "86001858": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
   "86001871": {
    "fs": 1,
    "fsRule": "juice",
@@ -15452,7 +15115,7 @@
    "ageCooked": "baked"
   },
   "87003711": {
-   "fs": 0.55,
+   "fs": 0,
    "fsRule": "step5:grain",
    "age": "starch",
    "ageCooked": "baked"
@@ -15464,7 +15127,7 @@
    "ageCooked": "baked"
   },
   "87004065": {
-   "fs": 0.81,
+   "fs": 0.83,
    "fsRule": "step5:grain",
    "age": "starch",
    "ageCooked": "baked"
@@ -17423,11 +17086,6 @@
    "fv": true,
    "age": "produce"
   },
-  "88714925": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "age": "starch"
-  },
   "88715421": {
    "fv": true,
    "age": "produce"
@@ -17526,9 +17184,6 @@
   "88759657": {
    "fs": 0,
    "fsRule": "step5:vegetable",
-   "trans": "industrial"
-  },
-  "88761244": {
    "trans": "industrial"
   },
   "88761651": {
@@ -17657,10 +17312,6 @@
   },
   "88812988": {
    "age": "egg"
-  },
-  "88813271": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "88816439": {
    "fv": true,
@@ -18218,11 +17869,6 @@
    "fsRule": "intact-plant",
    "age": "starch"
   },
-  "89000153": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "age": "starch"
-  },
   "89000154": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -18365,12 +18011,6 @@
    "age": "produce"
   },
   "89000344": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
-  "89000345": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true,
@@ -18819,10 +18459,6 @@
    "fv": true,
    "age": "produce"
   },
-  "89011087": {
-   "fs": 0.25,
-   "fsRule": "puree"
-  },
   "89011090": {
    "fs": 0.25,
    "fsRule": "puree",
@@ -18991,12 +18627,6 @@
    "age": "produce"
   },
   "89028935": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
-  "89028936": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true,
@@ -19252,7 +18882,7 @@
    "age": "starch"
   },
   "89031254": {
-   "fs": 0.06,
+   "fs": 0.07,
    "fsRule": "step5:driedFruit",
    "trans": "natural",
    "fv": true,
@@ -19525,7 +19155,7 @@
    "fsRule": "plant-milk-unsweetened"
   },
   "89033553": {
-   "fs": 0.92,
+   "fs": 0.95,
    "fsRule": "step5:vegetable"
   },
   "89033565": {
@@ -19986,12 +19616,6 @@
    "age": "produce"
   },
   "91000330": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
-  "91000333": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true,
@@ -20660,11 +20284,6 @@
   "91003140": {
    "fs": 0,
    "fsRule": "intact-plant",
-   "age": "nut"
-  },
-  "91003602": {
-   "fs": 0.25,
-   "fsRule": "puree",
    "age": "nut"
   },
   "91003759": {
@@ -21386,12 +21005,6 @@
    "fv": true,
    "age": "produce"
   },
-  "92006068": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
   "92006072": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -21680,12 +21293,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "age": "starch"
-  },
-  "92006752": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
   },
   "92006791": {
    "fs": 0.25,
@@ -22132,8 +21739,6 @@
    "age": "produce"
   },
   "93000104": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -22500,10 +22105,6 @@
    "fv": true,
    "age": "produce"
   },
-  "94018342": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94019175": {
    "fs": 0,
    "fsRule": "plain-dairy"
@@ -22523,10 +22124,6 @@
    "fsRule": "intact-plant",
    "age": "starch"
   },
-  "94028485": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94034164": {
    "fs": 1,
    "fsRule": "non-dairy-drink"
@@ -22536,9 +22133,6 @@
    "fsRule": "step5:grain",
    "age": "starch",
    "ageCooked": "baked"
-  },
-  "94035139": {
-   "trans": "industrial"
   },
   "94037664": {
    "fs": 0,
@@ -22556,10 +22150,6 @@
    "fv": true,
    "age": "produce"
   },
-  "94041453": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94041507": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -22575,10 +22165,6 @@
    "fs": 1,
    "fsRule": "juice",
    "age": "produce"
-  },
-  "94045065": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94046154": {
    "fs": 0,
@@ -22635,10 +22221,6 @@
    "fv": true,
    "age": "produce"
   },
-  "94068091": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "94070055": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -22666,10 +22248,6 @@
    "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
-  },
-  "94075818": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94078037": {
    "fs": 1,
@@ -22729,10 +22307,6 @@
    "fsRule": "juice",
    "age": "produce"
   },
-  "94118208": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "94125538": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -22743,10 +22317,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "age": "starch"
-  },
-  "94125777": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
   },
   "94128345": {
    "fs": 0,
@@ -22884,8 +22454,6 @@
    "ageCooked": "grilled"
   },
   "94181361": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "matrix": "soy",
    "age": "starch"
   },
@@ -22927,10 +22495,6 @@
   "94193259": {
    "fs": 1,
    "fsRule": "sweetener"
-  },
-  "94194847": {
-   "fs": 1,
-   "fsRule": "juice"
   },
   "94196707": {
    "fs": 1,
@@ -23054,10 +22618,6 @@
    "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
-  },
-  "94229457": {
-   "fs": 0.62,
-   "fsRule": "step5:vegetable"
   },
   "94233731": {
    "fs": 0,
@@ -23185,10 +22745,6 @@
    "age": "nut",
    "ageCooked": "grilled"
   },
-  "94270931": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94272677": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -23216,23 +22772,11 @@
    "fs": 0,
    "fsRule": "plant-milk-unsweetened"
   },
-  "94286982": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "94288078": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
-  },
-  "94292196": {
-   "fs": 0.67,
-   "fsRule": "step5:vegetable"
-  },
-  "94294990": {
-   "fs": 1,
-   "fsRule": "sweetener"
   },
   "94295455": {
    "fs": 0,
@@ -23266,10 +22810,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "age": "starch"
-  },
-  "94310583": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94311590": {
    "fs": 0,
@@ -23427,7 +22967,7 @@
    "fsRule": "intact-plant"
   },
   "94385687": {
-   "fs": 0.63,
+   "fs": 0.7,
    "fsRule": "step5:grain",
    "age": "starch",
    "ageCooked": "baked"
@@ -23447,10 +22987,6 @@
    "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
-  },
-  "94391711": {
-   "fs": 1,
-   "fsRule": "sweetener"
   },
   "94398114": {
    "fs": 0,
@@ -23481,14 +23017,6 @@
    "fsRule": "intact-plant",
    "age": "nut"
   },
-  "94414937": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
-  "94415706": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94416866": {
    "fs": 0.78,
    "fsRule": "step5:vegetable",
@@ -23502,10 +23030,6 @@
   "94418941": {
    "fs": 1,
    "fsRule": "juice"
-  },
-  "94419034": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
   },
   "94419884": {
    "fs": 1,
@@ -23536,10 +23060,6 @@
    "fsRule": "intact-plant",
    "trans": "natural",
    "age": "starch"
-  },
-  "94429084": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94430625": {
    "fs": 0.25,
@@ -23706,10 +23226,6 @@
    "fsRule": "intact-plant",
    "age": "starch"
   },
-  "94495419": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94499800": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -23773,10 +23289,6 @@
    "fs": 0,
    "fsRule": "plain-dairy",
    "matrix": "fermented-milk"
-  },
-  "94533788": {
-   "fs": 0.69,
-   "fsRule": "step5:vegetable"
   },
   "94538426": {
    "fs": 0,
@@ -23889,10 +23401,6 @@
    "fsRule": "intact-plant",
    "age": "starch"
   },
-  "94579639": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "94582357": {
    "fs": 1,
    "fsRule": "non-dairy-drink"
@@ -23902,22 +23410,10 @@
    "fsRule": "intact-plant",
    "age": "starch"
   },
-  "94584157": {
-   "fs": 1,
-   "fsRule": "sweetener"
-  },
   "94584277": {
    "fs": 0,
    "fsRule": "intact-plant",
    "age": "nut"
-  },
-  "94592910": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "94594651": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94597498": {
    "fs": 0,
@@ -24131,10 +23627,6 @@
    "fv": true,
    "age": "produce"
   },
-  "94686189": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94686916": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -24184,12 +23676,6 @@
   "94708118": {
    "age": "starch"
   },
-  "94708881": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
   "94710221": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -24219,10 +23705,6 @@
    "fsRule": "intact-plant",
    "age": "starch"
   },
-  "94720981": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94730030": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -24246,10 +23728,6 @@
   "94741502": {
    "fs": 0,
    "fsRule": "intact-plant"
-  },
-  "94743468": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94743579": {
    "fs": 0.88,
@@ -24334,10 +23812,6 @@
    "fv": true,
    "age": "produce"
   },
-  "94775166": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94775277": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -24367,10 +23841,6 @@
    "fsRule": "step5:grain",
    "age": "starch",
    "ageCooked": "baked"
-  },
-  "94783263": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94793608": {
    "fs": 1,
@@ -24472,7 +23942,6 @@
   "94843627": {
    "fs": 0,
    "fsRule": "intact-plant",
-   "trans": "natural",
    "age": "starch"
   },
   "94844692": {
@@ -24518,10 +23987,6 @@
    "fs": 0,
    "fsRule": "plain-dairy",
    "matrix": "fermented-milk"
-  },
-  "94857075": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94860438": {
    "fs": 1,
@@ -24714,10 +24179,6 @@
    "fsRule": "intact-plant",
    "age": "nut"
   },
-  "94970454": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94974885": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -24780,8 +24241,6 @@
    "age": "produce"
   },
   "94993741": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true,
    "age": "produce"
   },
@@ -24796,10 +24255,6 @@
    "age": "starch"
   },
   "94997861": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "94999175": {
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
@@ -25156,11 +24611,6 @@
    "fv": true,
    "age": "produce"
   },
-  "95579158": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "age": "nut"
-  },
   "95582829": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -25290,10 +24740,6 @@
    "fsRule": "plain-dairy",
    "trans": "natural",
    "matrix": "fermented-milk"
-  },
-  "95723239": {
-   "fs": 0,
-   "fsRule": "intact-plant"
   },
   "95729662": {
    "fs": 0,
@@ -25520,7 +24966,7 @@
    "age": "starch"
   },
   "96000530": {
-   "fs": 0.63,
+   "fs": 0.64,
    "fsRule": "step5:grain",
    "age": "starch",
    "ageCooked": "baked"
@@ -25652,24 +25098,6 @@
    "age": "produce"
   },
   "96005465": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
-  "96005620": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
-  "96005630": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true,
-   "age": "produce"
-  },
-  "96005640": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true,
@@ -25918,7 +25346,6 @@
   "96127120": {
    "fs": 0,
    "fsRule": "intact-animal",
-   "trans": "natural",
    "age": "meat"
   },
   "96127150": {

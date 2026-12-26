@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g smoked parenyica cheese, finely grated
@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -132,19 +132,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 726
-    energyKj: 3036
-    protein_g: 34.4
+    energyKcal: 689
+    energyKj: 2883
+    protein_g: 33.5
     fat_g: 31.7
-    satFat_g: 10.4
-    carbs_g: 76.6
-    fiber_g: 10.4
-    sugar_g: 4.9
+    satFat_g: 10.6
+    carbs_g: 72.4
+    fiber_g: 10
+    sugar_g: 4.7
     sodium_mg: 916
-    availableCarb_g: 66.3
+    availableCarb_g: 62.4
   glycemic:
     gi: 70
-    gl: 47
+    gl: 44
     giBand: high
     glBand: high
     glBasis: meal
@@ -164,21 +164,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 47.5
-    lim: 13.1
+    nrf: 35.9
+    nr: 49.8
+    lim: 13.9
     penalties:
-      satFat: 7.2
+      satFat: 7.7
       freeSugar: 0.4
-      sodium: 5.5
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 27
+        pct: 25
       - name: "smoked parenyica cheese"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -197,14 +197,14 @@ nutrition:
     niacin: 33
     pantothenicAcid: 31
     iron: 29
+    vitE: 28
     potassium: 28
-    vitE: 26
     choline: 25
     vitB12: 23
     folate: 22
     vitA: 19
   processing:
-    minimallyProcessedPct: 60
+    minimallyProcessedPct: 59.5
     ultraProcessedPct: 18.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -212,30 +212,30 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.453
+    load: 3.594
     ratios:
       oligos: 3.346
       fructose: 0.024
       polyols: 0
-      lactose: 0.191
+      lactose: 0.473
     perServing:
       fructan_g: 0.538
       gos_g: 0.331
       excessFructose_g: 0.004
-      lactose_g: 0.191
+      lactose_g: 0.473
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

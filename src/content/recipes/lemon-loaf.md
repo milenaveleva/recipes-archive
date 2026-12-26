@@ -52,7 +52,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 149 g honey
@@ -72,7 +72,7 @@ ingredients:
     note: from 1 lemon
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -125,8 +125,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 954
+    energyKcal: 233
+    energyKj: 975
     protein_g: 3.7
     fat_g: 10.6
     satFat_g: 1.8
@@ -134,7 +134,7 @@ nutrition:
     fiber_g: 0.8
     sugar_g: 15.9
     sodium_mg: 97
-    availableCarb_g: 30.4
+    availableCarb_g: 30.3
   glycemic:
     gi: 62
     gl: 19
@@ -156,27 +156,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.8
-    nr: 20.6
-    lim: 18.9
+    nrf: 1.7
+    nr: 20.3
+    lim: 18.6
     penalties:
       satFat: 3.9
-      freeSugar: 13.1
-      sodium: 1.9
+      freeSugar: 12.8
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 29
       - name: "honey"
-        pct: 24
+        pct: 26
       - name: "canola oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 32
     phosphorus: 15
-    vitE: 11
+    vitE: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -186,10 +186,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.625
+    load: 6.623
     ratios:
       oligos: 0.067
-      fructose: 6.29
+      fructose: 6.288
       polyols: 0
       lactose: 0.603
     perServing:
@@ -208,7 +208,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

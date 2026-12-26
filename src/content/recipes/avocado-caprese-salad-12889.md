@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -78,16 +78,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1593
-    protein_g: 14.8
+    energyKcal: 390
+    energyKj: 1633
+    protein_g: 14.9
     fat_g: 31.1
-    satFat_g: 11.7
-    carbs_g: 13.6
-    fiber_g: 6.1
-    sugar_g: 6.1
-    sodium_mg: 258
-    availableCarb_g: 7.4
+    satFat_g: 11.8
+    carbs_g: 16.2
+    fiber_g: 7.2
+    sugar_g: 6.8
+    sodium_mg: 257
+    availableCarb_g: 8.9
   glycemic:
     gi: 15
     gl: 1
@@ -110,44 +110,44 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 52
-    lim: 18.3
+    nrf: 36.8
+    nr: 54.8
+    lim: 18
     penalties:
-      satFat: 15.4
+      satFat: 15.2
       freeSugar: 0
-      sodium: 3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 42
+        pct: 41
       - name: "ripe avocados"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 46
     vitB12: 44
-    vitC: 42
+    vitA: 30
     riboflavin: 29
     pantothenicAcid: 29
     copper: 28
     vitK: 27
+    vitE: 26
     folate: 26
-    vitA: 25
     vitB6: 23
     zinc: 23
-    vitE: 22
     phosphorus: 21
     calcium: 20
-    potassium: 18
+    potassium: 19
     manganese: 15
     niacin: 14
     thiamin: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 57.8
+    minimallyProcessedPct: 58.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -155,9 +155,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.698
+    load: 6.702
     ratios:
-      oligos: 5.704
+      oligos: 5.708
       fructose: 1.988
       polyols: 0
       lactose: 0

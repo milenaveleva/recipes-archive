@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1339
-    protein_g: 5.4
-    fat_g: 1.7
+    energyKcal: 323
+    energyKj: 1353
+    protein_g: 5.2
+    fat_g: 1.6
     satFat_g: 0.3
-    carbs_g: 76.4
-    fiber_g: 7.9
+    carbs_g: 75.7
+    fiber_g: 7.8
     sugar_g: 51.1
     sodium_mg: 53
-    availableCarb_g: 68.5
+    availableCarb_g: 67.9
   glycemic:
     gi: 54
-    gl: 37
+    gl: 36
     giBand: low
     glBand: high
     glBasis: portion
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.9
-    nr: 29.5
-    lim: 14.6
+    nrf: 14.5
+    nr: 28.9
+    lim: 14.4
     penalties:
       satFat: 0.5
-      freeSugar: 13.4
+      freeSugar: 13.2
       sodium: 0.7
     coverage: 0.99
     energySources:
       - name: "Medjool dates"
-        pct: 39
+        pct: 41
       - name: "rolled oats"
-        pct: 24
+        pct: 21
       - name: "frozen bananas"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -173,7 +173,7 @@ nutrition:
     iron: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 95.8
     ultraProcessedPct: 1.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,19 +181,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.302
+    load: 11.286
     ratios:
       oligos: 1.885
       fructose: 9.743
-      polyols: 0.617
+      polyols: 0.601
       lactose: 0
     perServing:
-      fructan_g: 0.335
+      fructan_g: 0.336
       gos_g: 0.089
       excessFructose_g: 1.461
       lactose_g: 0
-      sorbitol_g: 0.179
-      mannitol_g: 0.067
+      sorbitol_g: 0.188
+      mannitol_g: 0.053
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -201,6 +201,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

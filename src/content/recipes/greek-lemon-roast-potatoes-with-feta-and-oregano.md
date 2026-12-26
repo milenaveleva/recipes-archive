@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp dried oregano
@@ -103,11 +103,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1858
+    energyKcal: 443
+    energyKj: 1855
     protein_g: 12.1
     fat_g: 24
-    satFat_g: 7.7
+    satFat_g: 7.9
     carbs_g: 47.7
     fiber_g: 6
     sugar_g: 3.1
@@ -135,19 +135,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.5
-    nr: 46.7
-    lim: 17.3
+    nrf: 29.6
+    nr: 47.2
+    lim: 17.6
     penalties:
-      satFat: 8.6
+      satFat: 9
       freeSugar: 0.3
       sodium: 8.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "feta cheese"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,16 +164,16 @@ nutrition:
     pantothenicAcid: 23
     phosphorus: 23
     thiamin: 21
+    vitE: 19
     niacin: 19
     zinc: 18
-    iron: 17
-    vitE: 16
     calcium: 16
+    iron: 16
     magnesium: 16
     folate: 15
     selenium: 13
   processing:
-    minimallyProcessedPct: 76.7
+    minimallyProcessedPct: 76.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,9 +181,9 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.209
+    load: 3.21
     ratios:
-      oligos: 3.096
+      oligos: 3.098
       fructose: 0.214
       polyols: 0
       lactose: 0.011
@@ -198,13 +198,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

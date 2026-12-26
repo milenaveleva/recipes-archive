@@ -109,7 +109,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 4 g cilantro, fresh, chopped
@@ -144,16 +144,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 645
-    energyKj: 2699
-    protein_g: 20
+    energyKcal: 640
+    energyKj: 2677
+    protein_g: 19.7
     fat_g: 28.2
-    satFat_g: 2.9
-    carbs_g: 87.3
+    satFat_g: 3
+    carbs_g: 85.9
     fiber_g: 18.5
-    sugar_g: 23
+    sugar_g: 22.9
     sodium_mg: 74
-    availableCarb_g: 68.8
+    availableCarb_g: 67.4
   glycemic:
     gi: 38
     gl: 26
@@ -161,7 +161,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 37
   nutriScore:
     grade: A
     points: -2
@@ -169,26 +169,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 8
     band: high
-    nrf: 82.4
-    nr: 87
-    lim: 4.6
+    nrf: 83.1
+    nr: 87.8
+    lim: 4.7
     penalties:
-      satFat: 2.2
-      freeSugar: 1.8
+      satFat: 2.4
+      freeSugar: 1.9
       sodium: 0.5
     coverage: 1
     energySources:
-      - name: "black beans"
-        pct: 31
       - name: "pecans"
-        pct: 29
+        pct: 31
+      - name: "black beans"
+        pct: 28
       - name: "sweet potato"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -210,7 +210,7 @@ nutrition:
     zinc: 30
     riboflavin: 28
     niacin: 21
-    vitE: 19
+    vitE: 20
     calcium: 16
   processing:
     minimallyProcessedPct: 100
@@ -225,7 +225,7 @@ nutrition:
     ratios:
       oligos: 13.659
       fructose: 2.73
-      polyols: 0.515
+      polyols: 0.517
       lactose: 0
     perServing:
       fructan_g: 2.457
@@ -240,6 +240,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

@@ -189,16 +189,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2195
-    protein_g: 31.8
+    energyKcal: 536
+    energyKj: 2244
+    protein_g: 31.7
     fat_g: 28.9
     satFat_g: 4.7
-    carbs_g: 42.5
+    carbs_g: 42
     fiber_g: 9.4
     sugar_g: 12.2
     sodium_mg: 368
-    availableCarb_g: 33.1
+    availableCarb_g: 32.6
   glycemic:
     gi: 33
     gl: 11
@@ -206,7 +206,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -1
@@ -221,21 +221,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54
-    nr: 63.4
-    lim: 9.5
+    nrf: 52.7
+    nr: 62
+    lim: 9.3
     penalties:
-      satFat: 4.5
-      freeSugar: 2
-      sodium: 3.1
+      satFat: 4.4
+      freeSugar: 1.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 44
+        pct: 46
       - name: "extra-firm tofu"
-        pct: 22
+        pct: 23
       - name: "brown lentils"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -259,7 +259,7 @@ nutrition:
     vitC: 17
     vitA: 13
   processing:
-    minimallyProcessedPct: 63.9
+    minimallyProcessedPct: 64
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -267,16 +267,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.743
+    load: 10.752
     ratios:
-      oligos: 10.163
-      fructose: 1.159
+      oligos: 10.167
+      fructose: 1.167
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 1.305
-      gos_g: 1.559
-      excessFructose_g: 0.174
+      gos_g: 1.56
+      excessFructose_g: 0.175
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -284,13 +284,13 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

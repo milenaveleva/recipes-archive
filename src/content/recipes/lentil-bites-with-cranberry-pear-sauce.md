@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 500 g mushrooms, finely chopped
@@ -183,24 +183,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1149
+    energyKcal: 267
+    energyKj: 1116
     protein_g: 7.9
     fat_g: 14.2
     satFat_g: 1.4
-    carbs_g: 32
-    fiber_g: 6.4
-    sugar_g: 11.7
+    carbs_g: 30.3
+    fiber_g: 6.1
+    sugar_g: 11.6
     sodium_mg: 12
-    availableCarb_g: 25.3
+    availableCarb_g: 23.4
   glycemic:
-    gi: 51
-    gl: 13
+    gi: 52
+    gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -1
@@ -208,24 +208,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 4
     band: low
-    nrf: 30.6
-    nr: 38.9
-    lim: 8.2
+    nrf: 31
+    nr: 39.5
+    lim: 8.5
     penalties:
       satFat: 2.6
-      freeSugar: 5.5
+      freeSugar: 5.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 46
+        pct: 47
       - name: "gluten-free oat flour"
         pct: 13
       - name: "lentils"
@@ -257,19 +257,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.015
+    load: 9.484
     ratios:
-      oligos: 1.68
-      fructose: 6.929
-      polyols: 2.246
+      oligos: 1.684
+      fructose: 6.634
+      polyols: 2.009
       lactose: 0
     perServing:
       fructan_g: 0.278
-      gos_g: 0.167
-      excessFructose_g: 1.039
+      gos_g: 0.168
+      excessFructose_g: 0.995
       lactose_g: 0
-      sorbitol_g: 0.341
-      mannitol_g: 0.558
+      sorbitol_g: 0.332
+      mannitol_g: 0.471
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

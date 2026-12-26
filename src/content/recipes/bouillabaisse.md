@@ -62,7 +62,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 216
     milliliters: 236.5888
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 85 g roasted red peppers, very finely chopped
@@ -108,7 +108,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 340 g large shrimp, shell on, deveined
@@ -129,7 +129,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 140 g leek greens, finely chopped
@@ -255,18 +255,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 775
-    energyKj: 3244
-    protein_g: 48.3
-    fat_g: 52.7
-    satFat_g: 7.6
+    energyKcal: 734
+    energyKj: 3072
+    protein_g: 37.6
+    fat_g: 52.6
+    satFat_g: 8.4
     carbs_g: 29.5
-    fiber_g: 3.8
+    fiber_g: 3.7
     sugar_g: 4.6
-    sodium_mg: 642
-    availableCarb_g: 25.8
+    sodium_mg: 641
+    availableCarb_g: 25.7
   glycemic:
-    gi: 38
+    gi: 39
     gl: 10
     giBand: low
     glBand: low
@@ -274,56 +274,56 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 38.9
-    lim: 8.9
+    nrf: 28.7
+    nr: 38.7
+    lim: 9.9
     penalties:
-      satFat: 4.9
+      satFat: 5.7
       freeSugar: 0.4
-      sodium: 3.6
-    coverage: 1
+      sodium: 3.8
+    coverage: 0.88
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 56
+        pct: 61
       - name: "whole-wheat baguette"
         pct: 13
       - name: "cod fillets"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 115
-    vitE: 68
-    vitK: 53
+    vitE: 75
+    vitK: 52
     selenium: 47
     vitC: 38
     magnesium: 24
     thiamin: 22
-    iron: 22
+    iron: 21
     copper: 21
     folate: 19
     potassium: 19
     niacin: 14
     riboflavin: 12
-    calcium: 12
     phosphorus: 12
     choline: 11
     vitB6: 10
+    calcium: 10
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 85
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -356,7 +356,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

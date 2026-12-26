@@ -27,7 +27,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 1 red onion
@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried oregano
@@ -75,9 +75,9 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g Parmesan, finely grated
@@ -108,24 +108,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2008
-    protein_g: 12.1
-    fat_g: 34
-    satFat_g: 5.8
-    carbs_g: 35.2
-    fiber_g: 9.6
-    sugar_g: 9.3
-    sodium_mg: 157
-    availableCarb_g: 25.4
+    energyKcal: 486
+    energyKj: 2033
+    protein_g: 11.9
+    fat_g: 34.6
+    satFat_g: 6.3
+    carbs_g: 36.4
+    fiber_g: 9.4
+    sugar_g: 9.9
+    sodium_mg: 155
+    availableCarb_g: 26.9
   glycemic:
-    gi: 53
-    gl: 13
+    gi: 51
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 57
   nutriScore:
     grade: B
     points: 1
@@ -133,26 +133,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
-    nr: 39.2
-    lim: 7.5
+    score: 5
+    band: moderate
+    nrf: 32.6
+    nr: 40.5
+    lim: 7.9
     penalties:
-      satFat: 6.1
+      satFat: 6.5
       freeSugar: 0
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 47
       - name: "whole-wheat flour"
-        pct: 19
+        pct: 18
       - name: "pine nuts"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,24 +160,24 @@ nutrition:
   micronutrients:
     manganese: 93
     copper: 45
-    vitE: 34
+    vitE: 38
+    vitC: 26
     vitK: 23
     phosphorus: 23
-    vitC: 22
     magnesium: 22
     zinc: 19
     thiamin: 18
     niacin: 18
     selenium: 18
+    potassium: 17
     vitB6: 16
-    potassium: 16
     pantothenicAcid: 15
     calcium: 15
-    iron: 15
+    iron: 14
     riboflavin: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 90.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,18 +185,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.183
+    load: 11.774
     ratios:
-      oligos: 11.12
+      oligos: 11.124
       fructose: 1.286
-      polyols: 0.825
+      polyols: 0
       lactose: 0.014
     perServing:
       fructan_g: 2.167
       gos_g: 0.194
       excessFructose_g: 0.193
       lactose_g: 0.014
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -205,7 +205,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

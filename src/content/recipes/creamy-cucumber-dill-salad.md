@@ -143,7 +143,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 41
   nutriScore:
     grade: A
     points: 0
@@ -157,37 +157,37 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.5
-    nr: 75.3
-    lim: 24.8
+    nrf: 50.6
+    nr: 75.6
+    lim: 24.9
     penalties:
       satFat: 8.1
       freeSugar: 1.5
-      sodium: 15.2
+      sodium: 15.3
     coverage: 1
     energySources:
       - name: "plain yogurt"
-        pct: 44
+        pct: 45
       - name: "plant-based sour cream"
-        pct: 27
+        pct: 26
       - name: "Persian cucumbers (3 small)"
-        pct: 19
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 72.7
-    ultraProcessedPct: 27.3
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 25.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.269
+    load: 1.134
     ratios:
       oligos: 0.448
       fructose: 0.508
-      polyols: 0.213
+      polyols: 0.015
       lactose: 0.648
     perServing:
       fructan_g: 0.054
@@ -195,7 +195,7 @@ nutrition:
       excessFructose_g: 0.076
       lactose_g: 0.648
       sorbitol_g: 0
-      mannitol_g: 0.043
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -203,7 +203,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

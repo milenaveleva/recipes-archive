@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -110,15 +110,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 642
-    energyKj: 2685
-    protein_g: 29.5
+    energyKcal: 634
+    energyKj: 2652
+    protein_g: 28.6
     fat_g: 48.6
-    satFat_g: 19.5
+    satFat_g: 19.8
     carbs_g: 26.3
     fiber_g: 11.4
     sugar_g: 14.8
-    sodium_mg: 2057
+    sodium_mg: 2056
     availableCarb_g: 14.5
   glycemic:
     gi: 12
@@ -142,13 +142,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.5
-    nr: 52.6
-    lim: 29.2
+    nrf: 23.6
+    nr: 53.3
+    lim: 29.7
     penalties:
-      satFat: 15.2
+      satFat: 15.6
       freeSugar: 0
-      sodium: 13.9
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -160,7 +160,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 55
+    vitE: 57
     vitK: 50
     riboflavin: 49
     calcium: 49
@@ -180,26 +180,26 @@ nutrition:
     niacin: 18
     thiamin: 17
   processing:
-    minimallyProcessedPct: 34.5
+    minimallyProcessedPct: 34.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.855
+    load: 4.113
     ratios:
-      oligos: 3.281
+      oligos: 3.307
       fructose: 1.175
-      polyols: 1.65
-      lactose: 0.323
+      polyols: 0
+      lactose: 0.435
     perServing:
       fructan_g: 0.639
-      gos_g: 0.017
+      gos_g: 0.022
       excessFructose_g: 0.176
-      lactose_g: 0.323
-      sorbitol_g: 0.33
+      lactose_g: 0.435
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -208,7 +208,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

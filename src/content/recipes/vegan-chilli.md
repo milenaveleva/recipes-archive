@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 sweet potatoes, peeled and cut into chunks
@@ -156,19 +156,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2316
-    protein_g: 21.9
+    energyKcal: 537
+    energyKj: 2247
+    protein_g: 21.6
     fat_g: 13.1
-    satFat_g: 1.9
-    carbs_g: 95.7
+    satFat_g: 2
+    carbs_g: 93.9
     fiber_g: 21
-    sugar_g: 21.8
+    sugar_g: 21.6
     sodium_mg: 520
-    availableCarb_g: 74.1
+    availableCarb_g: 72.4
   glycemic:
     gi: 36
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -188,37 +188,37 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 88.4
-    nr: 94.2
-    lim: 5.8
+    nrf: 90.5
+    nr: 96.7
+    lim: 6.2
     penalties:
-      satFat: 1.7
+      satFat: 1.9
       freeSugar: 0
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
-      - name: "kidney beans"
-        pct: 22
       - name: "sweet potatoes"
-        pct: 19
-      - name: "black beans"
+        pct: 20
+      - name: "kidney beans"
+        pct: 20
+      - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 115
+    copper: 116
     vitC: 96
     vitA: 92
     manganese: 78
     vitB6: 62
-    iron: 61
+    iron: 60
     thiamin: 52
-    vitE: 50
+    vitE: 48
     folate: 47
     potassium: 45
     pantothenicAcid: 42
     magnesium: 40
-    vitK: 37
+    vitK: 36
     niacin: 35
     riboflavin: 34
     phosphorus: 34
@@ -227,7 +227,7 @@ nutrition:
     choline: 14
     selenium: 10
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 86.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,19 +235,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.927
+    load: 17.285
     ratios:
-      oligos: 14.216
+      oligos: 14.219
       fructose: 4.685
-      polyols: 0.737
+      polyols: 1.446
       lactose: 0
     perServing:
       fructan_g: 2.536
       gos_g: 0.802
       excessFructose_g: 0.703
       lactose_g: 0
-      sorbitol_g: 0.035
-      mannitol_g: 0.26
+      sorbitol_g: 0.067
+      mannitol_g: 0.511
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

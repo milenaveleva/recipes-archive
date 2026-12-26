@@ -54,8 +54,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 644
+    energyKcal: 148
+    energyKj: 620
     protein_g: 8.1
     fat_g: 4.2
     satFat_g: 1.1
@@ -85,13 +85,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.7
-    nr: 40.5
-    lim: 10.8
+    nrf: 30.8
+    nr: 42
+    lim: 11.2
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 1.6
-      sodium: 5.6
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"

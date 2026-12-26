@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 g basil, fresh
@@ -106,7 +106,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g mascarpone
@@ -133,7 +133,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 70
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -148,24 +148,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 914
-    energyKj: 3823
-    protein_g: 19
+    energyKcal: 927
+    energyKj: 3878
+    protein_g: 19.1
     fat_g: 75.9
-    satFat_g: 23.2
-    carbs_g: 44.4
-    fiber_g: 8.1
-    sugar_g: 22.9
-    sodium_mg: 506
-    availableCarb_g: 36.3
+    satFat_g: 24.1
+    carbs_g: 45.8
+    fiber_g: 7.9
+    sugar_g: 23.7
+    sodium_mg: 504
+    availableCarb_g: 37.9
   glycemic:
-    gi: 47
+    gi: 45
     gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 51
   nutriScore:
     grade: C
     points: 5
@@ -180,11 +180,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 37.8
-    lim: 17.2
+    nrf: 21.5
+    nr: 38.9
+    lim: 17.4
     penalties:
-      satFat: 12.7
+      satFat: 13
       freeSugar: 2
       sodium: 2.4
     coverage: 1
@@ -194,16 +194,16 @@ nutrition:
       - name: "mascarpone"
         pct: 20
       - name: "parmesan"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 113
-    vitE: 71
+    vitK: 112
+    vitE: 80
+    vitC: 65
     manganese: 63
-    vitC: 60
-    copper: 50
-    vitA: 42
+    copper: 51
+    vitA: 46
     calcium: 35
     phosphorus: 31
     vitB6: 29
@@ -213,23 +213,23 @@ nutrition:
     niacin: 24
     magnesium: 24
     riboflavin: 23
-    iron: 22
     zinc: 21
     pantothenicAcid: 20
     vitB12: 20
+    iron: 19
     folate: 18
   processing:
-    minimallyProcessedPct: 61.2
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 62.2
+    ultraProcessedPct: 7.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.933
+    load: 21.938
     ratios:
-      oligos: 16.212
+      oligos: 16.216
       fructose: 9.903
       polyols: 0.021
       lactose: 1.52
@@ -247,7 +247,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

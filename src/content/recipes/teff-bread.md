@@ -98,19 +98,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 156
-    energyKj: 652
-    protein_g: 6.5
+    energyKcal: 151
+    energyKj: 631
+    protein_g: 6.4
     fat_g: 4.4
     satFat_g: 0.8
-    carbs_g: 24.3
-    fiber_g: 4.3
+    carbs_g: 23.6
+    fiber_g: 4.2
     sugar_g: 0.6
     sodium_mg: 144
-    availableCarb_g: 20.1
+    availableCarb_g: 19.4
   glycemic:
     gi: 58
-    gl: 12
+    gl: 11
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -118,7 +118,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -127,23 +127,23 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.3
-    nr: 52.8
-    lim: 6.5
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 54.2
+    lim: 6.7
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0
-      sodium: 4
-    coverage: 1
+      sodium: 4.2
+    coverage: 0.3
     energySources:
       - name: "whole teff"
-        pct: 45
+        pct: 42
       - name: "oat flour"
-        pct: 26
+        pct: 27
       - name: "pumpkin seeds"
-        pct: 23
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -164,16 +164,16 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.178
+    load: 1.183
     ratios:
-      oligos: 1.104
-      fructose: 0.148
+      oligos: 1.107
+      fructose: 0.152
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.209
-      gos_g: 0.121
-      excessFructose_g: 0.022
+      gos_g: 0.122
+      excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -183,8 +183,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

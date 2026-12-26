@@ -103,24 +103,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 696
-    protein_g: 13.3
-    fat_g: 4.2
+    energyKcal: 161
+    energyKj: 674
+    protein_g: 12.5
+    fat_g: 4
     satFat_g: 0.6
-    carbs_g: 24.2
-    fiber_g: 8.9
-    sugar_g: 6.2
+    carbs_g: 23
+    fiber_g: 8.6
+    sugar_g: 5.8
     sodium_mg: 1136
-    availableCarb_g: 15.2
+    availableCarb_g: 14.4
   glycemic:
-    gi: 40
+    gi: 41
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 14
+    measuredGiPct: 13
   nutriScore:
     grade: A
     points: -3
@@ -134,20 +134,20 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.8
-    nr: 104.2
-    lim: 31.4
+    nrf: 73.7
+    nr: 106.1
+    lim: 32.4
     penalties:
-      satFat: 1.8
+      satFat: 1.7
       freeSugar: 0
-      sodium: 29.7
+      sodium: 30.7
     coverage: 1
     energySources:
       - name: "white (shiro) miso paste"
-        pct: 22
-      - name: "frozen shelled edamame"
-        pct: 19
+        pct: 23
       - name: "soft tofu"
+        pct: 21
+      - name: "frozen shelled edamame"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -171,7 +171,7 @@ nutrition:
     calcium: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 56.6
+    minimallyProcessedPct: 53.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,29 +179,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.449
+    load: 10.789
     ratios:
-      oligos: 9.546
+      oligos: 9.55
       fructose: 1.105
-      polyols: 0.7
+      polyols: 1.373
       lactose: 0
     perServing:
       fructan_g: 1.69
       gos_g: 0.324
       excessFructose_g: 0.166
       lactose_g: 0
-      sorbitol_g: 0.031
-      mannitol_g: 0.249
+      sorbitol_g: 0.064
+      mannitol_g: 0.486
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

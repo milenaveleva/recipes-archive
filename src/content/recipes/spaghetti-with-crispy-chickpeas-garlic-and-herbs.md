@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 86 g chickpeas, dry
@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 large cloves garlic, sliced
@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2177
-    protein_g: 19.4
+    energyKcal: 509
+    energyKj: 2128
+    protein_g: 19.3
     fat_g: 16.4
-    satFat_g: 2.2
-    carbs_g: 80.5
+    satFat_g: 2.4
+    carbs_g: 77.2
     fiber_g: 12.6
-    sugar_g: 5.5
+    sugar_g: 5.3
     sodium_mg: 19
-    availableCarb_g: 67.9
+    availableCarb_g: 64.6
   glycemic:
     gi: 48
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -125,7 +125,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -137,27 +137,27 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
-    nr: 33.5
-    lim: 2.3
+    nrf: 31.3
+    nr: 33.9
+    lim: 2.6
     penalties:
-      satFat: 2.1
+      satFat: 2.4
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 54
-      - name: "chickpeas"
-        pct: 21
       - name: "olive oil"
+        pct: 21
+      - name: "chickpeas"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 162
     selenium: 114
-    vitK: 78
+    vitK: 77
     thiamin: 74
     copper: 58
     folate: 38
@@ -169,7 +169,7 @@ nutrition:
     vitB6: 22
     iron: 22
     riboflavin: 18
-    vitE: 17
+    vitE: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -179,16 +179,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.907
+    load: 5.922
     ratios:
-      oligos: 5.559
-      fructose: 0.69
+      oligos: 5.568
+      fructose: 0.703
       polyols: 0.006
       lactose: 0
     perServing:
       fructan_g: 1.037
-      gos_g: 0.358
-      excessFructose_g: 0.104
+      gos_g: 0.36
+      excessFructose_g: 0.105
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -196,13 +196,13 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

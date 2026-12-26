@@ -35,9 +35,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.5
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -112,10 +112,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 490
+    energyKcal: 120
+    energyKj: 501
     protein_g: 2.5
-    fat_g: 4.3
+    fat_g: 4.4
     satFat_g: 1.4
     carbs_g: 18.3
     fiber_g: 1.6
@@ -143,25 +143,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.4
-    nr: 24
-    lim: 17.6
+    nrf: 6.3
+    nr: 23.8
+    lim: 17.5
     penalties:
-      satFat: 5.9
-      freeSugar: 8.6
-      sodium: 3.1
+      satFat: 6
+      freeSugar: 8.5
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 44
+        pct: 42
       - name: "honey"
-        pct: 16
-      - name: "plain cream cheese"
+        pct: 17
+      - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 85.2
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,7 +187,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -48,7 +48,7 @@ ingredients:
     item: red chilli
     note: 20 g
     grams: 20
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 30 g fresh ginger or galangal (about 10 slices)
@@ -158,19 +158,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 518
-    energyKj: 2169
-    protein_g: 35.7
-    fat_g: 10.9
-    satFat_g: 1.3
-    carbs_g: 73
+    energyKcal: 462
+    energyKj: 1931
+    protein_g: 34.4
+    fat_g: 5.9
+    satFat_g: 0.4
+    carbs_g: 70.3
     fiber_g: 5.4
-    sugar_g: 8.4
+    sugar_g: 8.6
     sodium_mg: 2991
-    availableCarb_g: 67.6
+    availableCarb_g: 64.9
   glycemic:
     gi: 47
-    gl: 32
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -188,41 +188,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.46
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
-    nr: 46.9
-    lim: 27.1
+    score: 3
+    band: low
+    nrf: 23.7
+    nr: 53.3
+    lim: 29.6
     penalties:
-      satFat: 1.2
-      freeSugar: 0.8
-      sodium: 25.1
+      satFat: 0.5
+      freeSugar: 0.9
+      sodium: 28.2
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 52
+        pct: 56
       - name: "whole shell-on shrimp"
-        pct: 20
-      - name: "red chilli"
-        pct: 9
+        pct: 22
+      - name: "vegetable oil"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 72
     magnesium: 49
+    vitC: 36
     vitK: 32
-    vitC: 28
     phosphorus: 26
-    vitE: 24
-    vitB6: 20
+    vitB6: 22
+    vitE: 20
     potassium: 20
     zinc: 20
     manganese: 18
     iron: 15
     niacin: 12
     folate: 11
+    calcium: 10
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -230,18 +231,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.081
+    load: 10.038
     ratios:
-      oligos: 8.833
-      fructose: 2.386
-      polyols: 0.11
+      oligos: 8.853
+      fructose: 2.357
+      polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 1.696
-      gos_g: 0.087
-      excessFructose_g: 0.358
+      gos_g: 0.09
+      excessFructose_g: 0.354
       lactose_g: 0
-      sorbitol_g: 0.022
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

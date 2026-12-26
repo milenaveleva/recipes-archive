@@ -197,8 +197,18 @@ export const HOUSE_CODES = new Set([
 
 /* ---- engine rows ---- */
 
-/** Engine rows for the en ingredient entries; without `units` only the food match is resolved. */
-export function buildRows(en, addLib, units) {
+/** A source line measured in tablespoons ("2 Tbsp", "1 tbs", "2 tblsps", "3 tablespoons"). */
+const SOURCE_TABLESPOON = /\b(?:tbsps?|tbs|tblsps?|tablespoons?)\b/i;
+export const isSourceTablespoon = (orig) => typeof orig === 'string' && SOURCE_TABLESPOON.test(orig);
+
+/**
+ * Engine rows for the en ingredient entries; without `units` only the food match is resolved.
+ * `spoon: 'AU'` reads a tablespoon line whose source line (`orig`) is itself in tablespoons as
+ * the source's 20 ml Australian tablespoon (stored as the `AU tbsp` unit and weighed at 20 ml);
+ * a tablespoon the rewrite chose for another source measure (a cup, teaspoons, a weight) stays
+ * the US tablespoon. `foodById` weighs the line.
+ */
+export function buildRows(en, addLib, units, { spoon = null, foodById = null } = {}) {
   const { buildRow, selectMatch } = addLib;
   return en.ingredients.map((ing, i) => {
     if (!ing.en) throw new Error(`ingredient ${i + 1} has no "en" line`);
@@ -213,6 +223,13 @@ export function buildRows(en, addLib, units) {
     }
     if (ing.fdcId != null) Object.assign(row, selectMatch(row, ing.fdcId));
     if (!units) return row;
+    if (spoon === 'AU' && isSourceTablespoon(ing.orig) && units.canonicalUnit(row.parsed.unitId ?? row.parsed.unit) === 'tablespoon') {
+      row.parsed = { ...row.parsed, unit: 'AU tbsp', unitId: units.AU_TABLESPOON };
+      const q = row.parsed.quantity2 != null ? (row.parsed.quantity + row.parsed.quantity2) / 2 : row.parsed.quantity;
+      const est = units.toMetric(q, 'AU tbsp');
+      row.milliliters = est.milliliters;
+      row.grams = addLib.initialGrams(est, row.parsed, foodById?.get(row.selectedFdcId) ?? null);
+    }
     const dim = units.classifyUnit(row.parsed.unitId ?? row.parsed.unit);
     // A mass line weighs itself; a volume line (a juice, a brine) takes the entry's own weight
     // over the engine's density estimate, and a count line takes it over the portion guess.
@@ -236,16 +253,17 @@ export function buildRows(en, addLib, units) {
 /**
  * Compile one translated recipe: house-rule fixes, engine rows, nutrition, validation and the
  * draft. `form` holds the importer's own fields (source, list, image, times); groups ride along
- * on the stored lines and `tips` follow the steps as the method's last steps.
+ * on the stored lines and `tips` follow the steps as the method's last steps. `spoon: 'AU'`
+ * weighs the source's tablespoons as 20 ml Australian tablespoons (buildRows).
  */
-export function compileRecipe(enIn, form, engine, foodById, { createdAt, replaces, today }) {
+export function compileRecipe(enIn, form, engine, foodById, { createdAt, replaces, today, spoon = null }) {
   const { addLib, house, units } = engine;
   const fixed = normalizeEn(enIn, house, foodById, addLib);
   const en = fixed.en;
   if (!en.title) throw new Error('en JSON has no title');
   const servings = addLib.clampServings(Number(en.servings));
   // The draft's inferred prep (a juiced line counts its juice share) feeds the macros too.
-  const rows = addLib.withInferredPrep(buildRows(en, addLib, units), en.course ?? '', (en.steps ?? []).join('\n'));
+  const rows = addLib.withInferredPrep(buildRows(en, addLib, units, { spoon, foodById }), en.course ?? '', (en.steps ?? []).join('\n'));
   const fullForm = {
     ...addLib.EMPTY_FORM,
     title: en.title,

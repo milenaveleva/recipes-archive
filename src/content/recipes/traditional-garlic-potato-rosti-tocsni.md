@@ -79,7 +79,7 @@ ingredients:
     note: for frying
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -94,15 +94,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2014
+    energyKcal: 472
+    energyKj: 1975
     protein_g: 12.4
-    fat_g: 20.4
-    satFat_g: 3.3
+    fat_g: 20.3
+    satFat_g: 3.6
     carbs_g: 63.9
     fiber_g: 8.3
     sugar_g: 2.8
-    sodium_mg: 57
+    sodium_mg: 56
     availableCarb_g: 55.7
   glycemic:
     gi: 75
@@ -119,18 +119,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 41.3
-    lim: 4
+    nrf: 37.2
+    nr: 41.6
+    lim: 4.3
     penalties:
-      satFat: 3.4
+      satFat: 3.8
       freeSugar: 0
       sodium: 0.5
     coverage: 1
@@ -138,15 +138,15 @@ nutrition:
       - name: "floury potatoes"
         pct: 40
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "whole-wheat flour"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 61
     vitB6: 50
-    copper: 47
+    copper: 48
     vitC: 44
     selenium: 27
     potassium: 26
@@ -155,12 +155,12 @@ nutrition:
     pantothenicAcid: 23
     magnesium: 23
     phosphorus: 23
-    iron: 22
-    vitE: 19
+    iron: 21
     choline: 18
     zinc: 18
+    vitE: 17
     riboflavin: 17
-    vitK: 16
+    vitK: 15
     folate: 11
   processing:
     minimallyProcessedPct: 98.8
@@ -188,7 +188,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

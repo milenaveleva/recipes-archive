@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: white button mushrooms
     grams: 227
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: baked
   - raw: 60 g baby spinach
@@ -168,24 +168,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1040
-    protein_g: 19.1
-    fat_g: 8.1
+    energyKcal: 258
+    energyKj: 1079
+    protein_g: 18.8
+    fat_g: 8
     satFat_g: 1
-    carbs_g: 29.6
-    fiber_g: 10.8
-    sugar_g: 2.7
-    sodium_mg: 212
-    availableCarb_g: 18.8
+    carbs_g: 33.1
+    fiber_g: 10.2
+    sugar_g: 3.4
+    sodium_mg: 211
+    availableCarb_g: 22.1
   glycemic:
-    gi: 38
-    gl: 7
+    gi: 35
+    gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 4
+    measuredGiPct: 3
   nutriScore:
     grade: A
     points: -10
@@ -193,36 +193,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 67.7
-    nr: 74.3
-    lim: 6.6
+    nrf: 64.5
+    nr: 70.9
+    lim: 6.4
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0.8
-      sodium: 3.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 40
+        pct: 44
       - name: "black beans"
-        pct: 23
+        pct: 19
       - name: "oat flour"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 90
+    copper: 86
     vitK: 73
     manganese: 68
-    selenium: 43
-    riboflavin: 42
+    riboflavin: 40
+    selenium: 32
     magnesium: 29
     niacin: 28
     phosphorus: 28
@@ -237,7 +237,7 @@ nutrition:
     vitA: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 56.4
+    minimallyProcessedPct: 52.7
     ultraProcessedPct: 0.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -245,30 +245,32 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.119
+    load: 6.157
     ratios:
-      oligos: 4.819
+      oligos: 4.835
       fructose: 0.644
-      polyols: 1.954
+      polyols: 2
       lactose: 0
     perServing:
       fructan_g: 0.878
-      gos_g: 0.276
+      gos_g: 0.281
       excessFructose_g: 0.097
       lactose_g: 0
-      sorbitol_g: 0.044
-      mannitol_g: 0.738
+      sorbitol_g: 0.051
+      mannitol_g: 0.749
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

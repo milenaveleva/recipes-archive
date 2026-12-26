@@ -31,7 +31,7 @@ ingredients:
     note: for the purée
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 14 tbsp extra virgin olive oil, for the sponge
@@ -41,7 +41,7 @@ ingredients:
     note: for the sponge
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 11 tbsp extra virgin olive oil, for the frosting
@@ -51,7 +51,7 @@ ingredients:
     note: for the frosting
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 360 g whole-wheat flour
@@ -213,16 +213,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2249
+    energyKcal: 546
+    energyKj: 2283
     protein_g: 8.5
-    fat_g: 36.2
-    satFat_g: 9
-    carbs_g: 48.2
+    fat_g: 36.1
+    satFat_g: 9.3
+    carbs_g: 48
     fiber_g: 3
     sugar_g: 28.1
-    sodium_mg: 234
-    availableCarb_g: 45.1
+    sodium_mg: 233
+    availableCarb_g: 45
   glycemic:
     gi: 62
     gl: 28
@@ -244,33 +244,33 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.7
-    nr: 21.6
+    nrf: 1.8
+    nr: 21.8
     lim: 20
     penalties:
-      satFat: 8.3
-      freeSugar: 9.7
+      satFat: 8.6
+      freeSugar: 9.6
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 36
+      - name: "honey"
+        pct: 16
       - name: "cream cheese"
         pct: 16
-      - name: "whole-wheat flour"
-        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 48
-    vitE: 31
+    vitE: 34
     copper: 24
     selenium: 23
     vitA: 21
     phosphorus: 17
     riboflavin: 15
-    vitK: 13
     zinc: 13
+    vitK: 12
     thiamin: 11
     pantothenicAcid: 11
     magnesium: 11
@@ -285,16 +285,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.685
+    load: 11.977
     ratios:
       oligos: 2.138
-      fructose: 9.3
+      fructose: 9.591
       polyols: 0.871
       lactose: 0.891
     perServing:
       fructan_g: 0.395
       gos_g: 0.149
-      excessFructose_g: 1.395
+      excessFructose_g: 1.439
       lactose_g: 0.891
       sorbitol_g: 0
       mannitol_g: 0.174

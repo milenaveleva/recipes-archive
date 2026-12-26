@@ -117,19 +117,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1921
+    energyKcal: 458
+    energyKj: 1917
     protein_g: 11.4
     fat_g: 15.5
     satFat_g: 7.4
-    carbs_g: 73.5
+    carbs_g: 70.4
     fiber_g: 4.2
     sugar_g: 6
     sodium_mg: 341
-    availableCarb_g: 69.3
+    availableCarb_g: 66.2
   glycemic:
     gi: 51
-    gl: 35
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -150,8 +150,8 @@ nutrition:
     score: 2
     band: poor
     nrf: 10.4
-    nr: 23.2
-    lim: 12.8
+    nr: 23.3
+    lim: 12.9
     penalties:
       satFat: 8
       freeSugar: 1.6
@@ -159,9 +159,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "pad thai brown rice noodles"
-        pct: 62
+        pct: 60
       - name: "reduced-fat coconut milk"
-        pct: 14
+        pct: 15
       - name: "smooth peanut butter"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,7 +175,7 @@ nutrition:
     niacin: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 83.4
+    minimallyProcessedPct: 82.4
     ultraProcessedPct: 2.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,16 +183,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.282
+    load: 6.287
     ratios:
-      oligos: 5.495
-      fructose: 1.575
+      oligos: 5.503
+      fructose: 1.567
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.069
-      gos_g: 0.094
-      excessFructose_g: 0.236
+      gos_g: 0.096
+      excessFructose_g: 0.235
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -108,19 +108,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1907
-    protein_g: 12
-    fat_g: 14.9
+    energyKcal: 448
+    energyKj: 1875
+    protein_g: 11.4
+    fat_g: 14.8
     satFat_g: 1.6
-    carbs_g: 72.9
-    fiber_g: 6.1
+    carbs_g: 71.1
+    fiber_g: 6.3
     sugar_g: 8.2
     sodium_mg: 10
-    availableCarb_g: 65.5
+    availableCarb_g: 63.5
   glycemic:
     gi: 59
-    gl: 39
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -133,15 +133,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 8
     band: high
-    nrf: 70.9
-    nr: 72.8
+    nrf: 70
+    nr: 71.8
     lim: 1.9
     penalties:
       satFat: 1.8
@@ -150,16 +150,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat couscous"
-        pct: 62
+        pct: 61
       - name: "sunflower oil"
-        pct: 26
+        pct: 27
       - name: "red bell pepper"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 169
-    vitE: 53
+    vitE: 44
     manganese: 39
     vitB6: 30
     copper: 30

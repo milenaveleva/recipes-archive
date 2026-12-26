@@ -72,24 +72,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1665
-    protein_g: 30.5
+    energyKcal: 382
+    energyKj: 1600
+    protein_g: 30.4
     fat_g: 19.8
     satFat_g: 7.1
-    carbs_g: 23.8
-    fiber_g: 2.8
-    sugar_g: 5.7
+    carbs_g: 22.1
+    fiber_g: 2.6
+    sugar_g: 5.6
     sodium_mg: 384
-    availableCarb_g: 21
+    availableCarb_g: 19.5
   glycemic:
     gi: 42
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: 0
@@ -104,21 +104,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.6
-    nr: 48.8
-    lim: 13.2
+    nrf: 36.9
+    nr: 50.6
+    lim: 13.7
     penalties:
-      satFat: 9
+      satFat: 9.3
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 54
       - name: "Greek yogurt"
-        pct: 24
+        pct: 25
       - name: "waxy potatoes"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,20 +149,20 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 3.563
+    load: 4.956
     ratios:
       oligos: 1.851
       fructose: 0.059
-      polyols: 0
-      lactose: 2.608
+      polyols: 0.001
+      lactose: 4
     perServing:
       fructan_g: 0.363
       gos_g: 0.008
       excessFructose_g: 0.009
-      lactose_g: 2.608
+      lactose_g: 4
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -171,7 +171,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

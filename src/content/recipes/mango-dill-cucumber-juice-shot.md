@@ -65,14 +65,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 269
+    energyKcal: 69
+    energyKj: 288
     protein_g: 1.2
     fat_g: 0.4
     satFat_g: 0.1
     carbs_g: 15.2
     fiber_g: 0.3
-    sugar_g: 14.8
+    sugar_g: 14.6
     sodium_mg: 5
     availableCarb_g: 14.9
   glycemic:
@@ -85,28 +85,28 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 7
+    points: 8
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 66.4
-    nr: 112.8
-    lim: 46.4
+    nrf: 54.5
+    nr: 97.8
+    lim: 43.3
     penalties:
       satFat: 0.7
-      freeSugar: 45.4
+      freeSugar: 42.4
       sodium: 0.3
-    coverage: 1
+    coverage: 0.06
     energySources:
       - name: "mango"
-        pct: 73
+        pct: 72
       - name: "raw honey"
         pct: 17
       - name: "cucumber"
@@ -115,7 +115,6 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 38
-    vitK: 22
     folate: 14
     copper: 12
     vitA: 10
@@ -125,14 +124,14 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 16.169
+    load: 6.045
     ratios:
       oligos: 0.045
-      fructose: 16.037
-      polyols: 0.109
+      fructose: 6.014
+      polyols: 0.008
       lactose: 0
     perServing:
       fructan_g: 0
@@ -140,14 +139,12 @@ nutrition:
       excessFructose_g: 2.406
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.022
+      mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables

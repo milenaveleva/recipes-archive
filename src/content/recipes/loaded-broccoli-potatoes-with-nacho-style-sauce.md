@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 658
-    energyKj: 2754
-    protein_g: 19.3
+    energyKcal: 638
+    energyKj: 2671
+    protein_g: 19.2
     fat_g: 1.2
     satFat_g: 0.3
-    carbs_g: 148.5
-    fiber_g: 19.8
-    sugar_g: 8.5
+    carbs_g: 147.7
+    fiber_g: 19.6
+    sugar_g: 8.4
     sodium_mg: 82
-    availableCarb_g: 128.4
+    availableCarb_g: 127.8
   glycemic:
     gi: 76
     gl: 97
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.3
-    nr: 79.2
+    nrf: 80.6
+    nr: 81.4
     lim: 0.8
     penalties:
       satFat: 0.3
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -190,19 +190,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.76
+    load: 7.311
     ratios:
       oligos: 6.075
       fructose: 1.332
-      polyols: 1.849
+      polyols: 0.949
       lactose: 0.189
     perServing:
       fructan_g: 1.033
       gos_g: 0.182
       excessFructose_g: 0.2
       lactose_g: 0.189
-      sorbitol_g: 0.362
-      mannitol_g: 0.008
+      sorbitol_g: 0.338
+      mannitol_g: 0.041
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -210,7 +210,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

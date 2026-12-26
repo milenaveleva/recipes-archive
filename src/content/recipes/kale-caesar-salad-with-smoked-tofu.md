@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 200 g smoked tofu, cut into 1 cm cubes
@@ -135,16 +135,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1112
+    energyKcal: 274
+    energyKj: 1147
     protein_g: 15
-    fat_g: 18.7
-    satFat_g: 4.5
-    carbs_g: 13.7
+    fat_g: 18.6
+    satFat_g: 4.6
+    carbs_g: 13.6
     fiber_g: 4
     sugar_g: 3.4
     sodium_mg: 427
-    availableCarb_g: 9.7
+    availableCarb_g: 9.5
   glycemic:
     gi: 24
     gl: 2
@@ -160,26 +160,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 7
     band: high
-    nrf: 57.8
-    nr: 74.9
-    lim: 17
+    nrf: 55.9
+    nr: 72.5
+    lim: 16.6
     penalties:
-      satFat: 8.5
+      satFat: 8.3
       freeSugar: 1.5
-      sodium: 7
+      sodium: 6.8
     coverage: 0.92
     energySources:
-      - name: "smoked tofu"
-        pct: 28
       - name: "hulled hemp seeds"
-        pct: 26
+        pct: 27
+      - name: "smoked tofu"
+        pct: 27
       - name: "vegan parmesan"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -203,7 +203,7 @@ nutrition:
     potassium: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 55.2
+    minimallyProcessedPct: 56
     ultraProcessedPct: 16.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,16 +211,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.181
+    load: 4.193
     ratios:
-      oligos: 3.512
-      fructose: 1.123
+      oligos: 3.519
+      fructose: 1.132
       polyols: 0.207
       lactose: 0.009
     perServing:
       fructan_g: 0.515
-      gos_g: 0.286
-      excessFructose_g: 0.168
+      gos_g: 0.287
+      excessFructose_g: 0.17
       lactose_g: 0.009
       sorbitol_g: 0.041
       mannitol_g: 0
@@ -232,12 +232,12 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

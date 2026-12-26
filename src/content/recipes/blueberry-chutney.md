@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp black mustard seeds
@@ -93,24 +93,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 69
-    energyKj: 287
+    energyKcal: 64
+    energyKj: 268
     protein_g: 0.6
     fat_g: 3.7
-    satFat_g: 0.5
-    carbs_g: 9.6
-    fiber_g: 1.6
-    sugar_g: 6.2
+    satFat_g: 0.6
+    carbs_g: 7.7
+    fiber_g: 1.3
+    sugar_g: 5
     sodium_mg: 9
-    availableCarb_g: 7.9
+    availableCarb_g: 6.4
   glycemic:
     gi: 51
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -2
@@ -125,19 +125,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 38.8
-    lim: 4.8
+    nrf: 33.5
+    nr: 38.9
+    lim: 5.5
     penalties:
-      satFat: 3.6
-      freeSugar: 0.6
+      satFat: 4.3
+      freeSugar: 0.5
       sodium: 0.6
     coverage: 1
     energySources:
-      - name: "blueberries"
-        pct: 50
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 47
+      - name: "blueberries"
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,10 +151,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.212
+    load: 0.211
     ratios:
       oligos: 0.06
-      fructose: 0.176
+      fructose: 0.174
       polyols: 0.007
       lactose: 0
     perServing:
@@ -168,10 +168,11 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

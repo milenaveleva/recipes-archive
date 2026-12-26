@@ -145,8 +145,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 957
+    energyKcal: 243
+    energyKj: 1016
     protein_g: 7.1
     fat_g: 1.2
     satFat_g: 0.2
@@ -154,7 +154,7 @@ nutrition:
     fiber_g: 8.3
     sugar_g: 41.5
     sodium_mg: 120
-    availableCarb_g: 46.4
+    availableCarb_g: 46.5
   glycemic:
     gi: 45
     gl: 21
@@ -162,7 +162,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 61
   nutriScore:
     grade: A
     points: -3
@@ -170,28 +170,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 9
     band: excellent
-    nrf: 133.2
-    nr: 152.4
-    lim: 19.2
+    nrf: 125.4
+    nr: 143.5
+    lim: 18.1
     penalties:
       satFat: 0.5
-      freeSugar: 16.4
-      sodium: 2.3
+      freeSugar: 15.4
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 28
+        pct: 29
       - name: "mango"
         pct: 22
       - name: "tomatoes"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -214,7 +214,7 @@ nutrition:
     zinc: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 91.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -222,11 +222,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.622
+    load: 29.274
     ratios:
-      oligos: 9.194
+      oligos: 9.195
       fructose: 24.583
-      polyols: 0.442
+      polyols: 0.093
       lactose: 0
     perServing:
       fructan_g: 1.74
@@ -234,7 +234,7 @@ nutrition:
       excessFructose_g: 3.687
       lactose_g: 0
       sorbitol_g: 0.013
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -242,7 +242,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 75 g honey
@@ -114,11 +114,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 972
+    energyKcal: 231
+    energyKj: 968
     protein_g: 5
     fat_g: 13.7
-    satFat_g: 1.9
+    satFat_g: 2
     carbs_g: 23.3
     fiber_g: 2.8
     sugar_g: 6.3
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 0.99
@@ -145,27 +145,27 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.2
-    nr: 26.7
-    lim: 9.6
+    nrf: 17.4
+    nr: 27.4
+    lim: 10
     penalties:
-      satFat: 4
+      satFat: 4.4
       freeSugar: 5.1
       sodium: 0.5
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 42
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 39
+    vitE: 20
     copper: 19
-    vitE: 18
     selenium: 12
     magnesium: 10
     phosphorus: 10
@@ -196,8 +196,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Fineli Finnish food composition database Release 20 (THL)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

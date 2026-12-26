@@ -28,10 +28,10 @@ ingredients:
     prep: blended
   - raw: 2 tbsp peanut butter
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: peanut butter
-    grams: 32
-    milliliters: 29.5736
+    grams: 43.6
+    milliliters: 40
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
@@ -55,10 +55,10 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp cacao powder
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: cacao powder
-    grams: 5.4
-    milliliters: 14.7868
+    grams: 7.3
+    milliliters: 20
     fdcId: 169593
     matchConfidence: medium
     cooking: raw
@@ -73,24 +73,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1551
-    protein_g: 12.1
-    fat_g: 21.6
-    satFat_g: 5.6
-    carbs_g: 37.4
-    fiber_g: 5.8
-    sugar_g: 19.6
-    sodium_mg: 138
-    availableCarb_g: 31.7
+    energyKcal: 466
+    energyKj: 1951
+    protein_g: 15
+    fat_g: 27.9
+    satFat_g: 7
+    carbs_g: 40.8
+    fiber_g: 6.8
+    sugar_g: 20.8
+    sodium_mg: 141
+    availableCarb_g: 34
   glycemic:
     gi: 47
-    gl: 15
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 69
   nutriScore:
     grade: D
     points: 8
@@ -104,59 +104,61 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 39.4
-    lim: 10.8
+    nrf: 27.3
+    nr: 37.4
+    lim: 10.1
     penalties:
       satFat: 7.5
-      freeSugar: 1.6
-      sodium: 1.6
+      freeSugar: 1.3
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 52
+        pct: 59
       - name: "banana"
-        pct: 24
+        pct: 20
       - name: "plain yoghurt"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 50
-    manganese: 46
-    niacin: 32
-    vitB6: 32
-    magnesium: 29
-    vitE: 25
-    riboflavin: 19
-    pantothenicAcid: 19
-    phosphorus: 19
-    potassium: 16
-    zinc: 16
-    folate: 14
+    copper: 64
+    manganese: 58
+    niacin: 42
+    magnesium: 36
+    vitB6: 35
+    vitE: 32
+    phosphorus: 23
+    pantothenicAcid: 22
+    riboflavin: 21
+    zinc: 20
+    potassium: 18
+    folate: 16
+    iron: 12
     vitC: 10
-    iron: 10
+    thiamin: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 4.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.514
+    load: 3.827
     ratios:
-      oligos: 2.628
+      oligos: 2.904
       fructose: 0
-      polyols: 0
+      polyols: 0.072
       lactose: 1.773
     perServing:
-      fructan_g: 0.567
-      gos_g: 0.051
+      fructan_g: 0.639
+      gos_g: 0.062
       excessFructose_g: 0
       lactose_g: 1.773
-      sorbitol_g: 0
+      sorbitol_g: 0.014
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

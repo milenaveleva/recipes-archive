@@ -44,7 +44,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp chopped fresh rosemary
@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp chopped fresh parsley
@@ -129,24 +129,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1828
-    protein_g: 7.6
+    energyKcal: 436
+    energyKj: 1823
+    protein_g: 7.5
     fat_g: 22.4
-    satFat_g: 3.2
-    carbs_g: 55.2
+    satFat_g: 3.6
+    carbs_g: 53.6
     fiber_g: 5.1
-    sugar_g: 9.3
+    sugar_g: 9.2
     sodium_mg: 64
-    availableCarb_g: 50.1
+    availableCarb_g: 48.4
   glycemic:
     gi: 60
-    gl: 30
+    gl: 29
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 25
+    measuredGiPct: 26
   nutriScore:
     grade: B
     points: 1
@@ -154,24 +154,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 2
     band: poor
-    nrf: 19.7
-    nr: 24
-    lim: 4.4
+    nrf: 19.4
+    nr: 24.1
+    lim: 4.7
     penalties:
-      satFat: 3.7
+      satFat: 4.1
       freeSugar: 0
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 38
       - name: "oat milk"
@@ -184,15 +184,15 @@ nutrition:
     riboflavin: 31
     manganese: 27
     niacin: 25
-    vitK: 24
-    thiamin: 24
-    vitE: 23
+    vitE: 24
+    vitK: 23
+    thiamin: 23
     pantothenicAcid: 23
     phosphorus: 20
     vitB6: 17
     magnesium: 17
     zinc: 17
-    iron: 13
+    iron: 12
     potassium: 12
   processing:
     minimallyProcessedPct: 83.6
@@ -203,19 +203,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.444
+    load: 11.533
     ratios:
       oligos: 9.86
       fructose: 0.4
-      polyols: 2.768
+      polyols: 2.945
       lactose: 0
     perServing:
       fructan_g: 1.916
       gos_g: 0.094
       excessFructose_g: 0.06
       lactose_g: 0
-      sorbitol_g: 0.058
-      mannitol_g: 1.05
+      sorbitol_g: 0.057
+      mannitol_g: 1.121
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

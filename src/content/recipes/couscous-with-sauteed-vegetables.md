@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -118,24 +118,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2233
-    protein_g: 18.1
-    fat_g: 13.1
-    satFat_g: 1.8
-    carbs_g: 91.7
-    fiber_g: 12.6
-    sugar_g: 14.5
+    energyKcal: 517
+    energyKj: 2164
+    protein_g: 17.3
+    fat_g: 13
+    satFat_g: 2
+    carbs_g: 89.3
+    fiber_g: 12.8
+    sugar_g: 14.3
     sodium_mg: 32
-    availableCarb_g: 78.5
+    availableCarb_g: 75.9
   glycemic:
     gi: 55
-    gl: 43
+    gl: 42
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -1
@@ -143,17 +143,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 51.3
-    nr: 53.2
-    lim: 2
+    nrf: 52.3
+    nr: 54.4
+    lim: 2.2
     penalties:
-      satFat: 1.7
+      satFat: 1.9
       freeSugar: 0
       sodium: 0.3
     coverage: 1
@@ -163,7 +163,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 17
       - name: "chickpeas"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,8 +176,8 @@ nutrition:
     folate: 30
     vitA: 25
     thiamin: 25
-    vitE: 24
     magnesium: 24
+    vitE: 23
     potassium: 23
     vitK: 22
     riboflavin: 21
@@ -193,19 +193,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.405
+    load: 7.43
     ratios:
       oligos: 6.135
       fructose: 2.111
-      polyols: 0.429
+      polyols: 0.48
       lactose: 0
     perServing:
       fructan_g: 1.249
       gos_g: 0.535
       excessFructose_g: 0.317
       lactose_g: 0
-      sorbitol_g: 0.141
-      mannitol_g: 0.031
+      sorbitol_g: 0.034
+      mannitol_g: 0.158
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -50,18 +50,18 @@ ingredients:
     note: finely grated
     grams: 3
     milliliters: 7.39338
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 267
+    energyKcal: 71
+    energyKj: 298
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 17.6
+    carbs_g: 17.5
     fiber_g: 0.2
     sugar_g: 16.1
     sodium_mg: 3
@@ -87,19 +87,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -21.7
-    nr: 29
-    lim: 50.7
+    nrf: -19.5
+    nr: 25.9
+    lim: 45.4
     penalties:
       satFat: 0.1
-      freeSugar: 50.4
+      freeSugar: 45.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 89
+        pct: 86
       - name: "fresh lemon juice"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -113,10 +113,10 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.532
+    load: 2.531
     ratios:
-      oligos: 0.057
-      fructose: 2.504
+      oligos: 0.056
+      fructose: 2.503
       polyols: 0
       lactose: 0
     perServing:
@@ -132,7 +132,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

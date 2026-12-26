@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g honey
@@ -138,18 +138,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 875
+    energyKcal: 203
+    energyKj: 848
     protein_g: 5.6
     fat_g: 6
-    satFat_g: 0.9
-    carbs_g: 35
-    fiber_g: 4.3
-    sugar_g: 14.2
+    satFat_g: 1
+    carbs_g: 33.7
+    fiber_g: 4
+    sugar_g: 13.3
     sodium_mg: 19
-    availableCarb_g: 30.3
+    availableCarb_g: 29.3
   glycemic:
-    gi: 60
+    gi: 61
     gl: 18
     giBand: medium
     glBand: medium
@@ -163,27 +163,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 30.8
-    lim: 8.5
+    nrf: 22.6
+    nr: 31.5
+    lim: 8.9
     penalties:
-      satFat: 2.2
-      freeSugar: 5.9
+      satFat: 2.4
+      freeSugar: 6.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -205,18 +205,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.462
+    load: 15.767
     ratios:
       oligos: 1.252
       fructose: 14.161
-      polyols: 0.675
+      polyols: 0.98
       lactose: 0
     perServing:
       fructan_g: 0.279
       gos_g: 0.093
       excessFructose_g: 2.124
       lactose_g: 0
-      sorbitol_g: 0.135
+      sorbitol_g: 0.196
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -229,7 +229,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

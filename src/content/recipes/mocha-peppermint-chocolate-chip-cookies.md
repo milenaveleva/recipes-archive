@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 162
     milliliters: 177.4416
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -103,15 +103,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 553
+    energyKcal: 134
+    energyKj: 561
     protein_g: 1.5
     fat_g: 7.8
     satFat_g: 2.7
     carbs_g: 16.2
     fiber_g: 1.2
     sugar_g: 9
-    sodium_mg: 37
+    sodium_mg: 36
     availableCarb_g: 12
   glycemic:
     gi: 64
@@ -134,28 +134,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.3
-    nr: 20.5
-    lim: 24.8
+    nrf: -4.1
+    nr: 20.6
+    lim: 24.7
     penalties:
-      satFat: 10
-      freeSugar: 13.6
+      satFat: 10.1
+      freeSugar: 13.4
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
-        pct: 33
+        pct: 32
       - name: "olive oil"
         pct: 27
       - name: "brown rice flour"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 15
   processing:
-    minimallyProcessedPct: 67.2
-    ultraProcessedPct: 32.8
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 32.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -180,7 +180,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

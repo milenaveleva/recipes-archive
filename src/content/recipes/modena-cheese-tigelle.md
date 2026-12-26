@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3.8 g honey
@@ -103,11 +103,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 765
-    energyKj: 3200
+    energyKcal: 745
+    energyKj: 3118
     protein_g: 30.4
     fat_g: 37.4
-    satFat_g: 19.5
+    satFat_g: 19.6
     carbs_g: 77.4
     fiber_g: 11.2
     sugar_g: 3.8
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
-    nr: 32.7
-    lim: 15.8
+    nrf: 17
+    nr: 33.4
+    lim: 16.3
     penalties:
-      satFat: 12.7
+      satFat: 13.1
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 3
     coverage: 0.84
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 47
       - name: "mascarpone"
-        pct: 18
+        pct: 19
       - name: "Gorgonzola"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,28 +168,28 @@ nutrition:
     iron: 24
     pantothenicAcid: 22
     vitB6: 20
-    vitE: 15
+    vitE: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 57.3
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 56.1
+    ultraProcessedPct: 2.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.569
+    load: 5.619
     ratios:
-      oligos: 4.835
+      oligos: 4.838
       fructose: 0.329
       polyols: 0
-      lactose: 1.14
+      lactose: 1.234
     perServing:
       fructan_g: 1.084
-      gos_g: 0.365
+      gos_g: 0.366
       excessFructose_g: 0.049
-      lactose_g: 1.14
+      lactose_g: 1.234
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -38,22 +38,22 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.5
+    grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1053
-    energyKj: 4407
+    energyKcal: 1078
+    energyKj: 4512
     protein_g: 2.7
-    fat_g: 40.3
-    satFat_g: 5.6
+    fat_g: 36.6
+    satFat_g: 5.7
     carbs_g: 184.9
     fiber_g: 0.4
     sugar_g: 173.5
-    sodium_mg: 98
+    sodium_mg: 97
     availableCarb_g: 184.5
   glycemic:
     gi: 62
@@ -76,31 +76,31 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -28
-    nr: 6.2
-    lim: 34.2
+    nrf: -27.4
+    nr: 6.1
+    lim: 33.5
     penalties:
-      satFat: 2.7
-      freeSugar: 31.2
+      satFat: 2.6
+      freeSugar: 30.5
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 58
+        pct: 61
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 28
       - name: "oat milk"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 42
+    vitE: 43
     manganese: 22
-    vitK: 20
-    copper: 17
+    copper: 18
+    vitK: 17
   processing:
-    minimallyProcessedPct: 89.2
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 10.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -126,12 +126,14 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

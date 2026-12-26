@@ -169,19 +169,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1952
-    protein_g: 10.6
+    energyKcal: 440
+    energyKj: 1843
+    protein_g: 10.3
     fat_g: 2.8
     satFat_g: 0.1
-    carbs_g: 101.5
-    fiber_g: 8.1
-    sugar_g: 22.1
+    carbs_g: 97.4
+    fiber_g: 7.9
+    sugar_g: 22
     sodium_mg: 1644
-    availableCarb_g: 92.3
+    availableCarb_g: 89.5
   glycemic:
     gi: 55
-    gl: 51
+    gl: 49
     giBand: low
     glBand: high
     glBasis: meal
@@ -189,7 +189,7 @@ nutrition:
     measuredGiPct: 3
   nutriScore:
     grade: C
-    points: 8
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -200,21 +200,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.2
-    nr: 31.4
-    lim: 20.1
+    nrf: 11.7
+    nr: 33
+    lim: 21.3
     penalties:
       satFat: 0.1
-      freeSugar: 4.7
-      sodium: 15.3
-    coverage: 0.47
+      freeSugar: 5
+      sodium: 16.2
+    coverage: 0.52
     energySources:
       - name: "brown rice ramen noodles"
-        pct: 59
+        pct: 58
       - name: "coconut aminos"
         pct: 20
       - name: "dried shiitake mushrooms"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -236,7 +236,7 @@ nutrition:
     folate: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 79.7
+    minimallyProcessedPct: 80.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -244,19 +244,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.453
+    load: 8.301
     ratios:
-      oligos: 6.957
+      oligos: 6.958
       fructose: 1.518
-      polyols: 1.473
+      polyols: 1.168
       lactose: 0
     perServing:
       fructan_g: 1.314
       gos_g: 0.13
       excessFructose_g: 0.228
       lactose_g: 0
-      sorbitol_g: 0.172
-      mannitol_g: 0.418
+      sorbitol_g: 0.157
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -264,7 +264,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

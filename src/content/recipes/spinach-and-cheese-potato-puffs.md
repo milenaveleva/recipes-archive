@@ -47,9 +47,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp rapeseed oil
@@ -121,27 +121,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1144
-    protein_g: 9.8
-    fat_g: 15.3
+    energyKcal: 261
+    energyKj: 1093
+    protein_g: 9.5
+    fat_g: 15
     satFat_g: 4.7
-    carbs_g: 25.1
-    fiber_g: 3.4
-    sugar_g: 2.4
+    carbs_g: 23.8
+    fiber_g: 3.3
+    sugar_g: 2.3
     sodium_mg: 167
-    availableCarb_g: 21.6
+    availableCarb_g: 20.5
   glycemic:
-    gi: 63
-    gl: 14
+    gi: 62
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 56
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -153,19 +153,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
-    nr: 47.8
-    lim: 11.3
+    nrf: 37.1
+    nr: 48.9
+    lim: 11.9
     penalties:
-      satFat: 8.7
+      satFat: 9.1
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
-      - name: "floury potatoes"
-        pct: 21
       - name: "Edam cheese"
         pct: 20
+      - name: "floury potatoes"
+        pct: 19
       - name: "egg yolks"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,17 +181,17 @@ nutrition:
     phosphorus: 15
     copper: 15
     manganese: 15
-    vitE: 14
     riboflavin: 14
     vitB12: 14
     calcium: 14
     magnesium: 13
+    vitE: 12
     pantothenicAcid: 11
     iron: 11
     potassium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 77.8
     ultraProcessedPct: 2.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,15 +216,16 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

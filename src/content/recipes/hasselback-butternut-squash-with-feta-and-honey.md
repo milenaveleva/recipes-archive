@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp honey
@@ -95,15 +95,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1584
+    energyKcal: 391
+    energyKj: 1637
     protein_g: 8.4
     fat_g: 21.1
-    satFat_g: 5.6
+    satFat_g: 5.7
     carbs_g: 45.3
     fiber_g: 6.7
     sugar_g: 15.6
-    sodium_mg: 474
+    sodium_mg: 473
     availableCarb_g: 38.6
   glycemic:
     gi: 53
@@ -120,34 +120,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 9
-    band: excellent
-    nrf: 88.6
-    nr: 106
-    lim: 17.4
+    score: 8
+    band: high
+    nrf: 85.8
+    nr: 102.8
+    lim: 17.1
     penalties:
-      satFat: 7.4
-      freeSugar: 4.6
-      sodium: 5.4
+      satFat: 7.3
+      freeSugar: 4.5
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 36
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "feta"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 172
     vitC: 62
-    vitE: 40
+    vitE: 41
     copper: 39
     manganese: 39
     vitB6: 34
@@ -165,7 +165,7 @@ nutrition:
     zinc: 13
     selenium: 10
   processing:
-    minimallyProcessedPct: 82.2
+    minimallyProcessedPct: 82.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

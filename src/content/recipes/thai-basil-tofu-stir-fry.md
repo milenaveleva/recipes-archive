@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp low-sodium soy sauce
@@ -102,27 +102,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 840
-    energyKj: 3515
-    protein_g: 44.4
-    fat_g: 43.2
-    satFat_g: 5.9
-    carbs_g: 77.6
+    energyKcal: 777
+    energyKj: 3253
+    protein_g: 44.1
+    fat_g: 35.6
+    satFat_g: 4.7
+    carbs_g: 75.2
     fiber_g: 9.9
-    sugar_g: 8.7
-    sodium_mg: 765
-    availableCarb_g: 67.7
+    sugar_g: 8.9
+    sodium_mg: 766
+    availableCarb_g: 65.3
   glycemic:
-    gi: 60
-    gl: 41
+    gi: 59
+    gl: 39
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -132,46 +132,46 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.2
-    nr: 51.4
-    lim: 8.2
+    score: 7
+    band: high
+    nrf: 47.1
+    nr: 55.2
+    lim: 8
     penalties:
-      satFat: 3.5
+      satFat: 3
       freeSugar: 0.7
-      sodium: 4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 34
+        pct: 40
       - name: "brown jasmine rice"
         pct: 34
       - name: "sunflower oil"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 257
-    copper: 120
+    manganese: 258
+    copper: 122
     calcium: 111
     selenium: 66
-    magnesium: 64
-    vitK: 55
-    thiamin: 54
+    magnesium: 65
+    vitK: 56
+    thiamin: 55
     phosphorus: 53
-    vitE: 51
+    vitB6: 48
     zinc: 48
-    vitB6: 46
     iron: 45
+    vitE: 38
     niacin: 32
     pantothenicAcid: 29
     riboflavin: 28
     folate: 25
-    potassium: 20
-    vitC: 11
+    vitC: 21
+    potassium: 21
   processing:
-    minimallyProcessedPct: 64.3
+    minimallyProcessedPct: 58.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,18 +179,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.259
+    load: 8.239
     ratios:
       oligos: 7.317
-      fructose: 1.325
-      polyols: 0.56
+      fructose: 1.357
+      polyols: 0.488
       lactose: 0
     perServing:
       fructan_g: 1.215
       gos_g: 0.435
-      excessFructose_g: 0.199
+      excessFructose_g: 0.204
       lactose_g: 0
-      sorbitol_g: 0.148
+      sorbitol_g: 0.119
       mannitol_g: 0.076
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

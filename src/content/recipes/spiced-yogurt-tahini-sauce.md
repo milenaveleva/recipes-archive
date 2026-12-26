@@ -72,18 +72,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 76
-    energyKj: 316
+    energyKcal: 80
+    energyKj: 334
     protein_g: 2.6
     fat_g: 4.8
     satFat_g: 0.7
-    carbs_g: 6.8
+    carbs_g: 7.1
     fiber_g: 1.3
-    sugar_g: 1.7
+    sugar_g: 2.5
     sodium_mg: 11
-    availableCarb_g: 5.5
+    availableCarb_g: 5.8
   glycemic:
-    gi: 36
+    gi: 37
     gl: 2
     giBand: low
     glBand: low
@@ -91,8 +91,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -103,17 +103,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.2
-    nr: 56.9
-    lim: 5.7
+    nrf: 48.5
+    nr: 53.9
+    lim: 5.4
     penalties:
-      satFat: 4.5
+      satFat: 4.2
       freeSugar: 0.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 68
+        pct: 66
       - name: "soy yogurt"
         pct: 22
       - name: "red chili pepper"
@@ -133,16 +133,16 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.627
+    load: 0.629
     ratios:
       oligos: 0.558
-      fructose: 0.114
+      fructose: 0.117
       polyols: 0.024
       lactose: 0
     perServing:
       fructan_g: 0.072
       gos_g: 0.092
-      excessFructose_g: 0.017
+      excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0
@@ -153,7 +153,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

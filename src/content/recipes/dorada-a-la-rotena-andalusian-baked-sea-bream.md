@@ -93,7 +93,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -137,16 +137,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 496
-    energyKj: 2076
-    protein_g: 44.7
-    fat_g: 27.5
-    satFat_g: 4.6
-    carbs_g: 21.6
+    energyKcal: 469
+    energyKj: 1961
+    protein_g: 42.5
+    fat_g: 24.9
+    satFat_g: 4.3
+    carbs_g: 21.5
     fiber_g: 5.2
-    sugar_g: 11.2
+    sugar_g: 11.1
     sodium_mg: 406
-    availableCarb_g: 15.9
+    availableCarb_g: 15.8
   glycemic:
     gi: 12
     gl: 2
@@ -157,33 +157,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 8
     band: high
-    nrf: 72
-    nr: 80.2
-    lim: 8.2
+    nrf: 75.1
+    nr: 83.6
+    lim: 8.4
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 3.6
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
-        pct: 57
+        pct: 54
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
       - name: "canned chopped tomatoes"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,7 +193,7 @@ nutrition:
     vitB6: 78
     vitK: 70
     phosphorus: 47
-    vitE: 41
+    vitE: 40
     potassium: 35
     copper: 33
     thiamin: 27
@@ -202,13 +202,13 @@ nutrition:
     riboflavin: 24
     manganese: 24
     pantothenicAcid: 22
-    iron: 18
+    iron: 17
     selenium: 16
     vitA: 15
     folate: 15
     zinc: 14
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 92.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,9 +216,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.786
+    load: 13.787
     ratios:
-      oligos: 12.445
+      oligos: 12.446
       fructose: 2.484
       polyols: 0.198
       lactose: 0
@@ -233,12 +233,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

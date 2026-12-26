@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp balsamic vinegar
@@ -61,18 +61,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 24
-    energyKj: 102
+    energyKcal: 23
+    energyKj: 96
     protein_g: 0.6
-    fat_g: 0.8
+    fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 4.4
-    fiber_g: 1.2
-    sugar_g: 3
-    sodium_mg: 1
-    availableCarb_g: 3.2
+    carbs_g: 4
+    fiber_g: 1.1
+    sugar_g: 2.9
+    sodium_mg: 0
+    availableCarb_g: 2.9
   glycemic:
-    gi: 52
+    gi: 53
     gl: 2
     giBand: low
     glBand: low
@@ -81,55 +81,55 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 83.7
-    nr: 97.1
-    lim: 13.4
+    score: 9
+    band: excellent
+    nrf: 102.1
+    nr: 116.1
+    lim: 14
     penalties:
-      satFat: 1.4
-      freeSugar: 11.9
+      satFat: 1.3
+      freeSugar: 12.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 38
+        pct: 40
       - name: "strawberries"
-        pct: 33
+        pct: 28
       - name: "honey"
-        pct: 22
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 11
+    vitC: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.501
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.918
     ratios:
       oligos: 0.109
-      fructose: 1.447
+      fructose: 0.863
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.015
       gos_g: 0.018
-      excessFructose_g: 0.217
+      excessFructose_g: 0.129
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -138,7 +138,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

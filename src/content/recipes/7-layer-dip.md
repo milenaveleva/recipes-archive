@@ -79,7 +79,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 45
-    energyKj: 188
+    energyKj: 186
     protein_g: 2.1
     fat_g: 2.9
     satFat_g: 0.9
@@ -98,7 +98,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -109,41 +109,41 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21
-    nr: 52.8
-    lim: 31.8
+    nrf: 21.2
+    nr: 53.2
+    lim: 32.1
     penalties:
-      satFat: 10
+      satFat: 10.1
       freeSugar: 2
-      sodium: 19.7
+      sodium: 19.9
     coverage: 0.8
     energySources:
       - name: "guacamole"
-        pct: 34
+        pct: 33
       - name: "cheddar"
         pct: 32
       - name: "plant-based sour cream"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 2.6
-    ultraProcessedPct: 14.9
+    minimallyProcessedPct: 2.7
+    ultraProcessedPct: 14.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.952
+    load: 0.954
     ratios:
-      oligos: 0.588
+      oligos: 0.591
       fructose: 0.642
       polyols: 0
       lactose: 0.031
     perServing:
       fructan_g: 0.086
-      gos_g: 0.045
+      gos_g: 0.046
       excessFructose_g: 0.096
       lactose_g: 0.031
       sorbitol_g: 0

@@ -64,22 +64,22 @@ nutrition:
   perServing:
     energyKcal: 197
     energyKj: 825
-    protein_g: 2
+    protein_g: 1.9
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 48.9
-    fiber_g: 2
+    carbs_g: 48.1
+    fiber_g: 1.9
     sugar_g: 1.9
     sodium_mg: 6
-    availableCarb_g: 46.9
+    availableCarb_g: 46.2
   glycemic:
-    gi: 65
+    gi: 64
     gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 32
+    measuredGiPct: 31
   nutriScore:
     grade: B
     points: 1
@@ -94,8 +94,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 22.3
+    nrf: 20.6
+    nr: 22
     lim: 1.4
     penalties:
       satFat: 0.1
@@ -104,9 +104,9 @@ nutrition:
     coverage: 0.72
     energySources:
       - name: "tapioca starch"
-        pct: 61
+        pct: 63
       - name: "potatoes"
-        pct: 35
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -142,7 +142,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

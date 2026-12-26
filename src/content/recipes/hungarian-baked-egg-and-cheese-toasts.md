@@ -56,9 +56,9 @@ ingredients:
     quantity: 1.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 23.6
     milliliters: 25.8769
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 spring onions
@@ -109,11 +109,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 680
-    energyKj: 2846
-    protein_g: 36.4
-    fat_g: 41.3
-    satFat_g: 16.3
+    energyKcal: 670
+    energyKj: 2802
+    protein_g: 35.8
+    fat_g: 41.9
+    satFat_g: 16.5
     carbs_g: 41.2
     fiber_g: 7.5
     sugar_g: 6.1
@@ -134,24 +134,24 @@ nutrition:
     version: "2023"
     coverage: 0.85
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 4
     band: low
-    nrf: 30.6
-    nr: 51.9
-    lim: 21.3
+    nrf: 31
+    nr: 52.8
+    lim: 21.8
     penalties:
-      satFat: 14.1
+      satFat: 14.5
       freeSugar: 0.9
-      sodium: 6.3
+      sodium: 6.4
     coverage: 0.85
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 30
+        pct: 29
       - name: "trappista cheese"
         pct: 29
       - name: "eggs"
@@ -168,13 +168,13 @@ nutrition:
     choline: 48
     calcium: 45
     zinc: 45
+    vitE: 41
     vitK: 41
     pantothenicAcid: 40
-    vitE: 39
     copper: 37
     vitA: 35
     thiamin: 32
-    iron: 30
+    iron: 29
     vitB6: 26
     niacin: 25
     magnesium: 25
@@ -182,8 +182,8 @@ nutrition:
     potassium: 13
     vitD: 12
   processing:
-    minimallyProcessedPct: 39.2
-    ultraProcessedPct: 31.3
+    minimallyProcessedPct: 40
+    ultraProcessedPct: 30.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -194,20 +194,21 @@ nutrition:
     ratios:
       oligos: 5.125
       fructose: 6.878
-      polyols: 0.117
+      polyols: 0.118
       lactose: 0.053
     perServing:
       fructan_g: 0.936
       gos_g: 0.231
       excessFructose_g: 1.032
       lactose_g: 0.053
-      sorbitol_g: 0.023
+      sorbitol_g: 0.024
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 120 g onion
@@ -116,27 +116,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 828
-    energyKj: 3465
-    protein_g: 27.1
-    fat_g: 49.7
-    satFat_g: 20.1
-    carbs_g: 76.7
-    fiber_g: 7.5
-    sugar_g: 8.3
+    energyKcal: 831
+    energyKj: 3479
+    protein_g: 26.7
+    fat_g: 49.4
+    satFat_g: 20.4
+    carbs_g: 73.6
+    fiber_g: 7.3
+    sugar_g: 8.2
     sodium_mg: 37
-    availableCarb_g: 69.2
+    availableCarb_g: 66.3
   glycemic:
-    gi: 64
-    gl: 44
+    gi: 63
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -148,21 +148,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 34.9
-    lim: 12.4
+    nrf: 21.6
+    nr: 34.2
+    lim: 12.6
     penalties:
-      satFat: 12.1
+      satFat: 12.3
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 35
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 22
       - name: "reduced-fat coconut milk"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,14 +178,14 @@ nutrition:
     thiamin: 41
     zinc: 40
     vitB6: 38
-    vitE: 31
+    vitE: 29
     potassium: 19
     vitK: 18
     choline: 17
     riboflavin: 16
     folate: 13
   processing:
-    minimallyProcessedPct: 61.9
+    minimallyProcessedPct: 59
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -193,11 +193,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.603
+    load: 13.604
     ratios:
       oligos: 13.542
       fructose: 0.122
-      polyols: 0.001
+      polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 2.469
@@ -212,9 +212,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -116,8 +116,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 963
+    energyKcal: 240
+    energyKj: 1002
     protein_g: 5.8
     fat_g: 0.7
     satFat_g: 0.1
@@ -148,21 +148,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 90.1
-    nr: 103.4
-    lim: 13.3
+    nrf: 86.6
+    nr: 99.3
+    lim: 12.7
     penalties:
       satFat: 0.3
-      freeSugar: 11.1
+      freeSugar: 10.7
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 49
+        pct: 47
       - name: "tomato paste"
-        pct: 30
+        pct: 32
       - name: "raw honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -183,7 +183,7 @@ nutrition:
     phosphorus: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 61.3
+    minimallyProcessedPct: 60.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -191,18 +191,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.492
+    load: 13.561
     ratios:
       oligos: 2.274
       fructose: 11.803
-      polyols: 0.551
+      polyols: 0.621
       lactose: 0
     perServing:
       fructan_g: 0.446
       gos_g: 0.009
       excessFructose_g: 1.77
       lactose_g: 0
-      sorbitol_g: 0.11
+      sorbitol_g: 0.124
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

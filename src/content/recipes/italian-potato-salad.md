@@ -29,7 +29,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 3 celery sticks, sliced
@@ -92,24 +92,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 946
-    protein_g: 5.8
+    energyKcal: 218
+    energyKj: 910
+    protein_g: 5.7
     fat_g: 3.4
-    satFat_g: 0.4
-    carbs_g: 46
-    fiber_g: 7.4
-    sugar_g: 4.5
+    satFat_g: 0.5
+    carbs_g: 44.7
+    fiber_g: 7
+    sugar_g: 4.8
     sodium_mg: 165
-    availableCarb_g: 38.2
+    availableCarb_g: 37.4
   glycemic:
-    gi: 73
-    gl: 28
+    gi: 72
+    gl: 27
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -124,28 +124,30 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.9
-    nr: 79.5
-    lim: 4.5
+    nrf: 80
+    nr: 84.7
+    lim: 4.7
     penalties:
       satFat: 1
-      freeSugar: 0.3
-      sodium: 3.2
+      freeSugar: 0.4
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "baby potatoes"
-        pct: 77
+        pct: 73
       - name: "pitted kalamata olives"
-        pct: 13
+        pct: 14
+      - name: "cherry tomatoes"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 68
-    vitC: 62
+    vitC: 65
     vitB6: 42
     copper: 36
     potassium: 24
-    iron: 22
+    iron: 21
     manganese: 20
     niacin: 16
     pantothenicAcid: 16
@@ -153,8 +155,9 @@ nutrition:
     thiamin: 15
     folate: 15
     phosphorus: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 86.6
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -162,14 +165,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.097
+    load: 4.1
     ratios:
-      oligos: 2.916
+      oligos: 2.918
       fructose: 0.863
       polyols: 1.5
       lactose: 0
     perServing:
-      fructan_g: 0.548
+      fructan_g: 0.549
       gos_g: 0.035
       excessFructose_g: 0.13
       lactose_g: 0
@@ -179,11 +182,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -56,8 +56,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 661
+    energyKcal: 164
+    energyKj: 684
     protein_g: 3.5
     fat_g: 2.9
     satFat_g: 1.3
@@ -81,25 +81,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30.9
-    nr: 41.7
-    lim: 10.8
+    nrf: 29.8
+    nr: 40.3
+    lim: 10.5
     penalties:
-      satFat: 4.2
-      freeSugar: 4.6
+      satFat: 4
+      freeSugar: 4.5
       sodium: 2
     coverage: 1
     energySources:
       - name: "ripe bananas"
-        pct: 68
+        pct: 69
       - name: "plain yogurt"
-        pct: 22
+        pct: 21
       - name: "almond milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -114,26 +114,26 @@ nutrition:
     potassium: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 93.9
+    ultraProcessedPct: 6.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.855
+    load: 2.898
     ratios:
       oligos: 2.116
       fructose: 0
-      polyols: 0
+      polyols: 0.086
       lactose: 1.478
     perServing:
       fructan_g: 0.421
       gos_g: 0.01
       excessFructose_g: 0
       lactose_g: 1.478
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

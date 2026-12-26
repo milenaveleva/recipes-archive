@@ -30,7 +30,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 24 g chives, minced
@@ -78,19 +78,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2528
-    protein_g: 31.2
+    energyKcal: 598
+    energyKj: 2502
+    protein_g: 30.4
     fat_g: 27.8
-    satFat_g: 7.3
-    carbs_g: 63
+    satFat_g: 7.7
+    carbs_g: 60.4
     fiber_g: 7.6
-    sugar_g: 6.1
+    sugar_g: 6
     sodium_mg: 497
-    availableCarb_g: 55.3
+    availableCarb_g: 52.8
   glycemic:
     gi: 46
-    gl: 26
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
@@ -103,26 +103,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 3
     band: low
     nrf: 26.1
-    nr: 37
-    lim: 10.9
+    nr: 37.3
+    lim: 11.3
     penalties:
-      satFat: 6.1
+      satFat: 6.4
       freeSugar: 1.2
       sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 47
+        pct: 46
       - name: "garlic-infused olive oil"
-        pct: 27
+        pct: 28
       - name: "large shrimp"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -130,13 +130,13 @@ nutrition:
   micronutrients:
     selenium: 116
     manganese: 106
-    copper: 41
-    vitE: 34
+    copper: 42
+    vitE: 35
     magnesium: 33
     niacin: 30
     zinc: 28
-    iron: 25
     phosphorus: 25
+    iron: 24
     vitK: 22
     calcium: 20
     thiamin: 19
@@ -147,7 +147,7 @@ nutrition:
     vitB12: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 87.5
+    minimallyProcessedPct: 87.4
     ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -155,9 +155,9 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.799
+    load: 2.801
     ratios:
-      oligos: 2.406
+      oligos: 2.408
       fructose: 0.786
       polyols: 0
       lactose: 0

@@ -37,7 +37,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 2
-    energyKj: 10
+    energyKj: 8
     protein_g: 0
     fat_g: 0
     satFat_g: 0
@@ -59,13 +59,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 108.6
-    nr: 113.9
-    lim: 5.3
+    nrf: 135.7
+    nr: 142.4
+    lim: 6.7
     penalties:
-      satFat: 1
+      satFat: 1.3
       freeSugar: 0
-      sodium: 4.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "chamomile tea"

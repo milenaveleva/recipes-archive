@@ -55,7 +55,7 @@ ingredients:
     item: red chilli
     note: chopped
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 6 tbsp tamarind paste
@@ -115,24 +115,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3091
-    protein_g: 48.6
-    fat_g: 14.5
-    satFat_g: 1.8
-    carbs_g: 105.9
+    energyKcal: 683
+    energyKj: 2860
+    protein_g: 46.3
+    fat_g: 10.5
+    satFat_g: 1.2
+    carbs_g: 103.2
     fiber_g: 4.4
-    sugar_g: 38.1
+    sugar_g: 38.3
     sodium_mg: 2366
-    availableCarb_g: 101.4
+    availableCarb_g: 98.8
   glycemic:
     gi: 63
-    gl: 64
+    gl: 62
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 5
@@ -147,41 +147,41 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.2
-    nr: 33.4
-    lim: 22.2
+    nrf: 12.1
+    nr: 35.7
+    lim: 23.6
     penalties:
-      satFat: 1.2
-      freeSugar: 7.1
-      sodium: 13.9
+      satFat: 0.9
+      freeSugar: 7.6
+      sodium: 15.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
         pct: 40
       - name: "peeled raw shrimp"
-        pct: 23
+        pct: 24
       - name: "honey"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 118
+    copper: 119
     manganese: 107
-    magnesium: 56
+    magnesium: 57
     phosphorus: 56
-    zinc: 41
+    zinc: 42
     niacin: 40
     thiamin: 37
+    vitB6: 31
     selenium: 31
-    vitB6: 30
-    vitE: 27
+    vitE: 23
     potassium: 21
     pantothenicAcid: 15
     iron: 15
     calcium: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,18 +189,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.278
+    load: 17.388
     ratios:
-      oligos: 6.041
-      fructose: 14.175
-      polyols: 0.082
+      oligos: 6.055
+      fructose: 14.35
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 1.159
-      gos_g: 0.066
-      excessFructose_g: 2.126
+      gos_g: 0.069
+      excessFructose_g: 2.153
       lactose_g: 0
-      sorbitol_g: 0.016
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

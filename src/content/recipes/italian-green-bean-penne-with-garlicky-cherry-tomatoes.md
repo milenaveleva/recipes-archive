@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 3 cloves garlic
@@ -59,8 +59,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -104,27 +104,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 484
-    energyKj: 2024
-    protein_g: 18.8
-    fat_g: 17.7
-    satFat_g: 4.2
-    carbs_g: 68.6
-    fiber_g: 10.7
-    sugar_g: 6.9
-    sodium_mg: 187
-    availableCarb_g: 57.9
+    energyKcal: 485
+    energyKj: 2030
+    protein_g: 18.7
+    fat_g: 18.2
+    satFat_g: 4.5
+    carbs_g: 66.9
+    fiber_g: 10.4
+    sugar_g: 7.2
+    sodium_mg: 186
+    availableCarb_g: 56.5
   glycemic:
-    gi: 47
-    gl: 27
+    gi: 46
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 86
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 42.9
-    lim: 6
+    nrf: 38.1
+    nr: 44.3
+    lim: 6.3
     penalties:
-      satFat: 4.3
+      satFat: 4.6
       freeSugar: 0
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "Parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,21 +159,22 @@ nutrition:
     vitK: 53
     copper: 53
     niacin: 34
+    vitC: 31
     phosphorus: 31
     magnesium: 30
     zinc: 29
-    vitC: 27
     thiamin: 26
     vitB6: 22
     riboflavin: 21
-    iron: 21
+    iron: 20
+    vitE: 19
     pantothenicAcid: 19
     calcium: 19
     folate: 18
-    vitE: 17
+    vitA: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 88.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,9 +182,9 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.408
+    load: 4.412
     ratios:
-      oligos: 3.351
+      oligos: 3.355
       fructose: 1.619
       polyols: 0.478
       lactose: 0.017
@@ -198,13 +199,13 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

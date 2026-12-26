@@ -64,8 +64,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 g Parmesan
@@ -96,19 +96,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2792
-    protein_g: 28.6
-    fat_g: 20.9
-    satFat_g: 4.5
-    carbs_g: 98.1
+    energyKcal: 652
+    energyKj: 2727
+    protein_g: 28.4
+    fat_g: 21.3
+    satFat_g: 4.8
+    carbs_g: 94.1
     fiber_g: 15.1
-    sugar_g: 10.2
-    sodium_mg: 202
-    availableCarb_g: 83
+    sugar_g: 9.8
+    sodium_mg: 201
+    availableCarb_g: 79
   glycemic:
     gi: 47
-    gl: 39
+    gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
@@ -116,7 +116,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -128,11 +128,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 35.2
-    lim: 4.9
+    nrf: 30.6
+    nr: 35.7
+    lim: 5.2
     penalties:
-      satFat: 3.4
+      satFat: 3.7
       freeSugar: 0.2
       sodium: 1.3
     coverage: 1
@@ -140,9 +140,9 @@ nutrition:
       - name: "whole-wheat pasta"
         pct: 42
       - name: "chickpeas"
-        pct: 31
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -159,13 +159,13 @@ nutrition:
     iron: 27
     pantothenicAcid: 25
     riboflavin: 23
-    vitE: 21
+    vitE: 20
     calcium: 18
     vitK: 13
     potassium: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,6 +198,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -32,7 +32,7 @@ ingredients:
     note: chilled
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g honey
@@ -129,16 +129,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1949
+    energyKcal: 465
+    energyKj: 1945
     protein_g: 9.3
-    fat_g: 21.3
-    satFat_g: 3.2
-    carbs_g: 62.3
+    fat_g: 21.2
+    satFat_g: 3.5
+    carbs_g: 62.1
     fiber_g: 6.4
     sugar_g: 26.2
     sodium_mg: 71
-    availableCarb_g: 55.6
+    availableCarb_g: 55.4
   glycemic:
     gi: 66
     gl: 36
@@ -154,40 +154,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.6
-    nr: 26.2
-    lim: 11.6
+    nrf: 14.8
+    nr: 26.7
+    lim: 11.9
     penalties:
-      satFat: 3.4
+      satFat: 3.8
       freeSugar: 7.5
       sodium: 0.7
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 35
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
+      - name: "whole-wheat flour"
+        pct: 33
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 74
-    copper: 31
+    copper: 32
+    vitE: 28
     selenium: 27
-    vitE: 26
     phosphorus: 21
     niacin: 18
     magnesium: 17
     thiamin: 16
     zinc: 16
-    iron: 14
+    iron: 13
     vitK: 12
     riboflavin: 11
     pantothenicAcid: 10
@@ -221,6 +221,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

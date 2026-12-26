@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: chilli flakes, to taste
@@ -105,8 +105,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 501
+    energyKcal: 112
+    energyKj: 469
     protein_g: 6.5
     fat_g: 3.5
     satFat_g: 1
@@ -125,7 +125,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -137,21 +137,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 94.9
-    nr: 100.1
-    lim: 5.2
+    nrf: 101.3
+    nr: 106.9
+    lim: 5.7
     penalties:
-      satFat: 4.2
+      satFat: 4.6
       freeSugar: 0.2
       sodium: 0.8
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "frozen green peas"
-        pct: 61
+        pct: 58
       - name: "plain yogurt"
-        pct: 18
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,14 +180,14 @@ nutrition:
     ratios:
       oligos: 6.02
       fructose: 1.637
-      polyols: 0.002
+      polyols: 0.003
       lactose: 0.887
     perServing:
       fructan_g: 1.126
       gos_g: 0.078
       excessFructose_g: 0.246
       lactose_g: 0.887
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

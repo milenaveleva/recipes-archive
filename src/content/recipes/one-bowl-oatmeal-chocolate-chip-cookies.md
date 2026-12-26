@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 213 g honey
@@ -64,7 +64,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 208
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 181 g brown rice flour
@@ -111,16 +111,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 623
+    energyKcal: 152
+    energyKj: 636
     protein_g: 2.1
     fat_g: 8.3
-    satFat_g: 1.6
-    carbs_g: 18.2
+    satFat_g: 1.7
+    carbs_g: 17.9
     fiber_g: 1.3
     sugar_g: 6.5
     sodium_mg: 41
-    availableCarb_g: 16.8
+    availableCarb_g: 16.6
   glycemic:
     gi: 59
     gl: 10
@@ -128,7 +128,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: D
     points: 14
@@ -142,43 +142,43 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.4
-    nr: 18.5
+    nrf: 3.9
+    nr: 18
     lim: 14.1
     penalties:
-      satFat: 5.3
-      freeSugar: 7.6
+      satFat: 5.5
+      freeSugar: 7.4
       sodium: 1.2
     coverage: 0.86
     energySources:
       - name: "olive oil"
         pct: 28
-      - name: "rolled oats"
-        pct: 15
       - name: "mini semisweet chocolate chips"
-        pct: 15
+        pct: 16
+      - name: "honey"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 13
+    manganese: 20
   processing:
-    minimallyProcessedPct: 84.9
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 16.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.786
+    load: 2.79
     ratios:
-      oligos: 0.197
+      oligos: 0.206
       fructose: 2.687
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.031
-      gos_g: 0.026
+      fructan_g: 0.034
+      gos_g: 0.025
       excessFructose_g: 0.403
       lactose_g: 0
       sorbitol_g: 0
@@ -198,6 +198,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

@@ -100,7 +100,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 20
-    energyKj: 83
+    energyKj: 85
     protein_g: 0.9
     fat_g: 0.6
     satFat_g: 0.1
@@ -124,26 +124,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 122
-    nr: 124.6
-    lim: 2.6
+    nrf: 118.9
+    nr: 121.5
+    lim: 2.5
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "garlic powder"
         pct: 27
       - name: "ground mustard"
-        pct: 17
+        pct: 16
       - name: "ground black cumin seeds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,12 +176,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables

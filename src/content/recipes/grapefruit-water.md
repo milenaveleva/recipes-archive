@@ -45,8 +45,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 679
+    energyKcal: 169
+    energyKj: 708
     protein_g: 1.3
     fat_g: 0.3
     satFat_g: 0
@@ -76,19 +76,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 84.1
-    lim: 49.9
+    nrf: 32.8
+    nr: 80.7
+    lim: 47.8
     penalties:
       satFat: 0.1
-      freeSugar: 49.6
-      sodium: 0.2
+      freeSugar: 47.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "grapefruit juice"
-        pct: 60
+        pct: 59
       - name: "raw honey"
-        pct: 40
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

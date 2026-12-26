@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp black pepper, freshly ground
@@ -46,11 +46,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 928
-    protein_g: 31
+    energyKcal: 218
+    energyKj: 911
+    protein_g: 29.4
     fat_g: 8.1
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 6.8
     fiber_g: 0.1
     sugar_g: 6.6
@@ -71,30 +71,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 61.5
-    nr: 77.7
-    lim: 16.2
+    nrf: 65.1
+    nr: 81.9
+    lim: 16.8
     penalties:
-      satFat: 3.7
-      freeSugar: 5.9
-      sodium: 6.5
+      satFat: 4.1
+      freeSugar: 6.1
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "large shrimp"
-        pct: 73
+        pct: 72
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 29
+    vitE: 38
     iron: 23
     magnesium: 21
     calcium: 19
@@ -125,8 +125,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -154,8 +154,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1022
+    energyKcal: 259
+    energyKj: 1086
     protein_g: 12.9
     fat_g: 1.7
     satFat_g: 0.4
@@ -186,21 +186,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 278.8
-    nr: 298.3
-    lim: 19.5
+    nrf: 268.3
+    nr: 286.6
+    lim: 18.3
     penalties:
-      satFat: 0.8
-      freeSugar: 14.9
-      sodium: 3.8
+      satFat: 0.7
+      freeSugar: 14
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 26
+        pct: 27
       - name: "asparagus"
         pct: 16
       - name: "spinach"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -233,19 +233,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.145
+    load: 31.623
     ratios:
-      oligos: 22.883
+      oligos: 22.762
       fructose: 14.432
-      polyols: 2.093
+      polyols: 3.292
       lactose: 0
     perServing:
-      fructan_g: 4.541
+      fructan_g: 4.517
       gos_g: 0.035
       excessFructose_g: 2.165
       lactose_g: 0
-      sorbitol_g: 0.037
-      mannitol_g: 0.8
+      sorbitol_g: 0.102
+      mannitol_g: 1.215
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

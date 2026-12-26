@@ -111,19 +111,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 813
-    energyKj: 3403
-    protein_g: 43.9
+    energyKcal: 794
+    energyKj: 3321
+    protein_g: 42.3
     fat_g: 31.6
     satFat_g: 6
-    carbs_g: 91.3
+    carbs_g: 88.3
     fiber_g: 6.3
     sugar_g: 21.1
     sodium_mg: 1073
-    availableCarb_g: 85
+    availableCarb_g: 82
   glycemic:
     gi: 49
-    gl: 42
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 36.9
-    lim: 13.7
+    nrf: 23.3
+    nr: 37.3
+    lim: 14.1
     penalties:
-      satFat: 3.7
-      freeSugar: 4.3
-      sodium: 5.7
+      satFat: 3.8
+      freeSugar: 4.4
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 38
+        pct: 37
       - name: "brown rice noodles"
         pct: 35
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -183,7 +183,7 @@ nutrition:
     vitA: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,16 +191,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.179
+    load: 12.129
     ratios:
       oligos: 8.02
-      fructose: 8.169
+      fructose: 8.119
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.512
       gos_g: 0.171
-      excessFructose_g: 1.225
+      excessFructose_g: 1.218
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

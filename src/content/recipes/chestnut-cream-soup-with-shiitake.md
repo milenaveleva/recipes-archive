@@ -87,9 +87,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 31.5
+    grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -124,11 +124,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1460
-    protein_g: 5.8
-    fat_g: 18.9
-    satFat_g: 2.6
+    energyKcal: 340
+    energyKj: 1423
+    protein_g: 5.7
+    fat_g: 17.7
+    satFat_g: 2.5
     carbs_g: 42.5
     fiber_g: 6.2
     sugar_g: 8
@@ -156,29 +156,29 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.5
-    nr: 34.1
-    lim: 8.7
+    nrf: 25.4
+    nr: 34.3
+    lim: 8.8
     penalties:
       satFat: 3.7
       freeSugar: 0.1
-      sodium: 4.8
+      sodium: 4.9
     coverage: 0.7
     energySources:
       - name: "cooked chestnuts"
         pct: 42
       - name: "plant-based cooking cream"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 32
+    vitE: 30
     vitB6: 28
     pantothenicAcid: 24
-    vitK: 23
     folate: 23
+    vitK: 22
     copper: 21
     niacin: 20
     manganese: 19
@@ -187,27 +187,27 @@ nutrition:
     phosphorus: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 29.7
-    ultraProcessedPct: 27.2
+    minimallyProcessedPct: 28
+    ultraProcessedPct: 28.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.344
+    load: 16.424
     ratios:
-      oligos: 15.638
+      oligos: 15.753
       fructose: 1.024
-      polyols: 0.387
+      polyols: 0.317
       lactose: 0
     perServing:
       fructan_g: 2.785
-      gos_g: 0.486
+      gos_g: 0.52
       excessFructose_g: 0.154
       lactose_g: 0
       sorbitol_g: 0.013
-      mannitol_g: 0.064
+      mannitol_g: 0.05
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

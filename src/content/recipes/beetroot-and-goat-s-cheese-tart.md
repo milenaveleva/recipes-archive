@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -80,11 +80,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2108
-    protein_g: 12.1
+    energyKcal: 498
+    energyKj: 2085
+    protein_g: 11.7
     fat_g: 32.8
-    satFat_g: 10.6
+    satFat_g: 10.7
     carbs_g: 41.4
     fiber_g: 4.5
     sugar_g: 9.9
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.8
-    nr: 23
-    lim: 14.3
+    nrf: 8.6
+    nr: 23.1
+    lim: 14.5
     penalties:
-      satFat: 10.6
+      satFat: 10.7
       freeSugar: 0
       sodium: 3.7
     coverage: 1
     energySources:
       - name: "puff pastry"
-        pct: 68
+        pct: 69
       - name: "bloomy-rind goat's cheese"
         pct: 16
       - name: "fresh beetroot"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,8 +143,8 @@ nutrition:
     potassium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 15.4
-    ultraProcessedPct: 68.3
+    minimallyProcessedPct: 15
+    ultraProcessedPct: 68.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -170,7 +170,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

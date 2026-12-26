@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g rocket
@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 tsp balsamic vinegar
@@ -116,26 +116,26 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 794
-    energyKj: 3323
-    protein_g: 27.9
-    fat_g: 41.1
-    satFat_g: 14.5
-    carbs_g: 83.8
-    fiber_g: 11
-    sugar_g: 9.1
-    sodium_mg: 449
-    availableCarb_g: 72.7
+    energyKj: 3321
+    protein_g: 28.1
+    fat_g: 41.2
+    satFat_g: 14.8
+    carbs_g: 83
+    fiber_g: 10.6
+    sugar_g: 10.4
+    sodium_mg: 446
+    availableCarb_g: 72.4
   glycemic:
-    gi: 56
-    gl: 40
-    giBand: medium
-    glBand: high
+    gi: 54
+    gl: 39
+    giBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.7
-    nr: 41.3
-    lim: 11.6
+    nrf: 31.7
+    nr: 43.5
+    lim: 11.8
     penalties:
-      satFat: 9.1
+      satFat: 9.3
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 23
       - name: "mozzarella"
@@ -166,9 +166,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 73
+    vitC: 54
     vitB12: 52
     phosphorus: 47
-    vitC: 45
+    vitA: 43
     riboflavin: 43
     zinc: 41
     selenium: 41
@@ -178,15 +179,14 @@ nutrition:
     vitB6: 38
     copper: 36
     thiamin: 35
-    vitA: 34
+    vitE: 30
     folate: 28
-    vitE: 27
-    iron: 27
     niacin: 25
+    iron: 25
     pantothenicAcid: 22
-    potassium: 18
+    potassium: 19
   processing:
-    minimallyProcessedPct: 72.4
+    minimallyProcessedPct: 72.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -194,14 +194,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.336
+    load: 3.341
     ratios:
-      oligos: 0.292
+      oligos: 0.299
       fructose: 3.182
       polyols: 0.001
       lactose: 0.017
     perServing:
-      fructan_g: 0.01
+      fructan_g: 0.011
       gos_g: 0.05
       excessFructose_g: 0.477
       lactose_g: 0.017
@@ -214,9 +214,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

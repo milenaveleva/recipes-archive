@@ -105,8 +105,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
+    energyKcal: 219
+    energyKj: 917
     protein_g: 3.8
     fat_g: 12.1
     satFat_g: 1.5
@@ -137,7 +137,7 @@ nutrition:
     score: 2
     band: poor
     nrf: 13.5
-    nr: 23.6
+    nr: 23.5
     lim: 10
     penalties:
       satFat: 3.4
@@ -148,7 +148,7 @@ nutrition:
       - name: "canola oil"
         pct: 39
       - name: "brown rice flour"
-        pct: 36
+        pct: 35
       - name: "oat milk"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

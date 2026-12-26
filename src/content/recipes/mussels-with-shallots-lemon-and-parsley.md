@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 ml vegetable broth
@@ -95,27 +95,27 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1780
-    protein_g: 22.1
+    energyKcal: 405
+    energyKj: 1694
+    protein_g: 18.4
     fat_g: 23.2
-    satFat_g: 3.5
+    satFat_g: 3.8
     carbs_g: 32.7
     fiber_g: 4.1
     sugar_g: 5.1
-    sodium_mg: 813
+    sodium_mg: 812
     availableCarb_g: 28.6
   glycemic:
-    gi: 52
-    gl: 15
+    gi: 55
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 65
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -127,21 +127,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
-    nr: 48.3
-    lim: 13.6
+    nrf: 33.5
+    nr: 48.2
+    lim: 14.7
     penalties:
-      satFat: 4.1
-      freeSugar: 1.2
-      sodium: 8.3
+      satFat: 4.7
+      freeSugar: 1.3
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 41
       - name: "whole-wheat bread"
         pct: 30
       - name: "mussels"
-        pct: 25
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,9 +149,9 @@ nutrition:
     manganese: 219
     selenium: 116
     vitK: 68
-    iron: 36
     thiamin: 35
-    vitE: 32
+    iron: 35
+    vitE: 29
     riboflavin: 28
     zinc: 28
     copper: 28
@@ -166,7 +166,7 @@ nutrition:
     potassium: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 69.5
+    minimallyProcessedPct: 69.4
     ultraProcessedPct: 29.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -174,15 +174,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.461
+    load: 15.464
     ratios:
-      oligos: 13.233
+      oligos: 13.236
       fructose: 4.451
       polyols: 0
       lactose: 0.005
     perServing:
       fructan_g: 2.571
-      gos_g: 0.15
+      gos_g: 0.151
       excessFructose_g: 0.668
       lactose_g: 0.005
       sorbitol_g: 0
@@ -191,10 +191,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

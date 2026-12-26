@@ -26,7 +26,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 200 g honey
@@ -48,8 +48,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 539
+    energyKcal: 132
+    energyKj: 554
     protein_g: 1.1
     fat_g: 10.4
     satFat_g: 7.2
@@ -73,25 +73,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -21.1
-    nr: 17.3
-    lim: 38.4
+    nrf: -20.4
+    nr: 17
+    lim: 37.4
     penalties:
-      satFat: 28
-      freeSugar: 10.2
+      satFat: 27.3
+      freeSugar: 9.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "desiccated coconut"
         pct: 61
       - name: "honey"
-        pct: 19
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -100,8 +100,8 @@ nutrition:
     manganese: 15
     copper: 12
   processing:
-    minimallyProcessedPct: 90.6
-    ultraProcessedPct: 9.4
+    minimallyProcessedPct: 90.7
+    ultraProcessedPct: 9.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -127,6 +127,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g grated smoked parenica cheese
@@ -95,11 +95,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 634
-    protein_g: 5
+    energyKcal: 148
+    energyKj: 620
+    protein_g: 4.9
     fat_g: 9.3
-    satFat_g: 2.6
+    satFat_g: 2.7
     carbs_g: 12.1
     fiber_g: 1.9
     sugar_g: 0.2
@@ -126,29 +126,29 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.9
-    nr: 29.6
-    lim: 10.7
+    nrf: 19.3
+    nr: 30.5
+    lim: 11.2
     penalties:
-      satFat: 8.7
+      satFat: 9.3
       freeSugar: 0
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "grated trappista cheese"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 26
     selenium: 10
   processing:
-    minimallyProcessedPct: 76.5
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 76.4
+    ultraProcessedPct: 2.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -174,7 +174,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -38,8 +38,8 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: olive oil
-    grams: 28
-    fdcId: 171413
+    grams: 27
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 2 roasted bell peppers
@@ -100,16 +100,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 828
-    protein_g: 9.1
-    fat_g: 12.4
-    satFat_g: 2.6
-    carbs_g: 14.9
+    energyKcal: 194
+    energyKj: 813
+    protein_g: 9
+    fat_g: 12.1
+    satFat_g: 2.7
+    carbs_g: 14.3
     fiber_g: 3.4
-    sugar_g: 8
+    sugar_g: 7.7
     sodium_mg: 268
-    availableCarb_g: 10.9
+    availableCarb_g: 10.4
   glycemic:
     gi: 16
     gl: 2
@@ -119,26 +119,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 9
     band: excellent
-    nrf: 87.4
-    nr: 99.9
-    lim: 12.6
+    nrf: 88.8
+    nr: 101.7
+    lim: 13
     penalties:
-      satFat: 6.7
+      satFat: 7
       freeSugar: 0
-      sodium: 5.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "eggs"
@@ -146,7 +146,7 @@ nutrition:
       - name: "olive oil"
         pct: 31
       - name: "canned tomatoes"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,7 +155,7 @@ nutrition:
     copper: 29
     vitK: 28
     riboflavin: 28
-    vitE: 26
+    vitE: 27
     vitB6: 26
     choline: 25
     vitA: 21
@@ -170,7 +170,7 @@ nutrition:
     potassium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 82.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,7 +182,7 @@ nutrition:
     ratios:
       oligos: 6.604
       fructose: 2.444
-      polyols: 0.106
+      polyols: 0.107
       lactose: 0
     perServing:
       fructan_g: 1.257
@@ -195,7 +195,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

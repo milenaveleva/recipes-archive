@@ -93,9 +93,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1202
-    protein_g: 4.5
+    energyKcal: 290
+    energyKj: 1213
+    protein_g: 4.4
     fat_g: 15.5
     satFat_g: 1.5
     carbs_g: 34.3
@@ -118,37 +118,37 @@ nutrition:
     version: "2023"
     coverage: 0.86
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 22.1
+    nrf: 15.9
+    nr: 21.1
     lim: 5.2
     penalties:
       satFat: 2.6
       freeSugar: 0.3
-      sodium: 2.3
-    coverage: 0.64
+      sodium: 2.2
+    coverage: 0.65
     energySources:
       - name: "canola oil"
-        pct: 42
+        pct: 41
       - name: "fine cornmeal"
         pct: 21
       - name: "brown rice flour"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 26
     phosphorus: 19
-    vitE: 18
+    vitE: 16
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

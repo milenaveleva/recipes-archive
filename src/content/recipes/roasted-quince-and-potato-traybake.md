@@ -60,7 +60,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp whole caraway seeds
@@ -105,10 +105,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 425
-    energyKj: 1779
+    energyKj: 1780
     protein_g: 8.5
     fat_g: 15
-    satFat_g: 2.1
+    satFat_g: 2.3
     carbs_g: 70.9
     fiber_g: 13.6
     sugar_g: 16.6
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.4
-    nr: 57.3
-    lim: 2.9
+    nrf: 54.5
+    nr: 57.6
+    lim: 3.1
     penalties:
-      satFat: 2.5
+      satFat: 2.7
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 45
+        pct: 44
       - name: "olive oil"
-        pct: 28
+        pct: 29
       - name: "quince"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,18 +160,18 @@ nutrition:
     vitB6: 51
     potassium: 30
     manganese: 29
-    vitE: 23
+    vitE: 25
     niacin: 20
     magnesium: 20
     thiamin: 18
     pantothenicAcid: 18
-    iron: 17
     phosphorus: 17
+    iron: 16
     zinc: 16
     folate: 15
   processing:
-    minimallyProcessedPct: 94.7
-    ultraProcessedPct: 5.3
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 4.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -195,13 +195,13 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

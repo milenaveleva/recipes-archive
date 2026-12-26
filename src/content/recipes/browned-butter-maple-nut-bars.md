@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 75 g pecans, chopped
@@ -79,11 +79,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 721
+    energyKcal: 178
+    energyKj: 747
     protein_g: 1.7
     fat_g: 9.5
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 21.9
     fiber_g: 0.9
     sugar_g: 12.4
@@ -104,27 +104,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -4.1
-    nr: 13.9
-    lim: 18
+    nrf: -3.9
+    nr: 13.8
+    lim: 17.7
     penalties:
-      satFat: 3.5
-      freeSugar: 14.1
+      satFat: 3.7
+      freeSugar: 13.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "honey"
-        pct: 26
+        pct: 27
       - name: "brown rice flour"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,7 +157,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -265,13 +265,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2971
+    energyKcal: 740
+    energyKj: 3098
     protein_g: 21.9
     fat_g: 38.2
     satFat_g: 6.9
-    carbs_g: 83.6
-    fiber_g: 13.2
+    carbs_g: 84.3
+    fiber_g: 13.9
     sugar_g: 28.4
     sodium_mg: 135
     availableCarb_g: 70.2
@@ -290,26 +290,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 7
     band: high
-    nrf: 54.2
-    nr: 62.3
-    lim: 8.1
+    nrf: 52.3
+    nr: 60.1
+    lim: 7.8
     penalties:
-      satFat: 4.8
-      freeSugar: 2.5
+      satFat: 4.6
+      freeSugar: 2.4
       sodium: 0.8
     coverage: 0.99
     energySources:
       - name: "raw cashews"
         pct: 55
       - name: "gold potatoes"
-        pct: 16
+        pct: 15
       - name: "tomato paste"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -336,7 +336,7 @@ nutrition:
     choline: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 91.3
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -344,19 +344,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.908
+    load: 16.895
     ratios:
-      oligos: 14.305
+      oligos: 14.291
       fructose: 4.975
-      polyols: 0.23
+      polyols: 0.233
       lactose: 0
     perServing:
-      fructan_g: 1.66
+      fructan_g: 1.657
       gos_g: 1.997
       excessFructose_g: 0.746
       lactose_g: 0
       sorbitol_g: 0.028
-      mannitol_g: 0.018
+      mannitol_g: 0.019
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

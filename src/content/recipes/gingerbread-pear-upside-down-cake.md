@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -92,7 +92,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 53 g honey
@@ -186,11 +186,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 676
+    energyKcal: 167
+    energyKj: 697
     protein_g: 1.1
     fat_g: 7.3
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 24.5
     fiber_g: 0.9
     sugar_g: 15.2
@@ -211,35 +211,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 1
     band: poor
-    nrf: -9.2
-    nr: 13.2
-    lim: 22.3
+    nrf: -8.8
+    nr: 13.3
+    lim: 22
     penalties:
-      satFat: 3.3
-      freeSugar: 17.5
+      satFat: 3.6
+      freeSugar: 17
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 37
+        pct: 36
       - name: "honey"
-        pct: 31
+        pct: 32
       - name: "brown rice flour"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 22
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 94.7
+    ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -264,7 +264,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

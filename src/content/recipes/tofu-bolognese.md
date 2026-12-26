@@ -86,7 +86,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 medium spaghetti squash
@@ -122,11 +122,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1491
+    energyKcal: 364
+    energyKj: 1523
     protein_g: 17.1
     fat_g: 15.5
-    satFat_g: 2.4
+    satFat_g: 2.5
     carbs_g: 44.8
     fiber_g: 11.5
     sugar_g: 21.1
@@ -147,28 +147,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 7
     band: high
-    nrf: 63.1
-    nr: 74.2
-    lim: 11.1
+    nrf: 61.8
+    nr: 72.8
+    lim: 11
     penalties:
-      satFat: 3.4
-      freeSugar: 3.6
-      sodium: 4.1
+      satFat: 3.5
+      freeSugar: 3.5
+      sodium: 4
     coverage: 1
     energySources:
       - name: "spaghetti squash"
         pct: 33
-      - name: "marinara sauce"
-        pct: 24
       - name: "extra-firm tofu"
-        pct: 23
+        pct: 25
+      - name: "marinara sauce"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,7 +179,7 @@ nutrition:
     vitB6: 49
     thiamin: 48
     pantothenicAcid: 46
-    vitE: 40
+    vitE: 41
     calcium: 34
     iron: 30
     magnesium: 30
@@ -193,7 +193,7 @@ nutrition:
     vitA: 16
     vitC: 13
   processing:
-    minimallyProcessedPct: 51.6
+    minimallyProcessedPct: 52.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -201,16 +201,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.052
+    load: 18.062
     ratios:
-      oligos: 5.452
-      fructose: 0.367
-      polyols: 14.958
+      oligos: 5.457
+      fructose: 0.375
+      polyols: 14.959
       lactose: 0
     perServing:
       fructan_g: 1.071
-      gos_g: 0.184
-      excessFructose_g: 0.055
+      gos_g: 0.185
+      excessFructose_g: 0.056
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 2.984
@@ -218,8 +218,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

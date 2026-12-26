@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: black pepper, to taste
@@ -78,9 +78,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 371
-    protein_g: 4
+    energyKcal: 88
+    energyKj: 369
+    protein_g: 3.8
     fat_g: 5.3
     satFat_g: 2.4
     carbs_g: 6.5
@@ -90,7 +90,7 @@ nutrition:
     availableCarb_g: 5.9
   glycemic:
     gi: 60
-    gl: 3
+    gl: 4
     giBand: medium
     glBand: low
     glBasis: portion
@@ -103,18 +103,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 23.8
+    nrf: 23.7
     nr: 41.5
-    lim: 17.6
+    lim: 17.8
     penalties:
-      satFat: 13.5
+      satFat: 13.7
       freeSugar: 0
       sodium: 4.1
     coverage: 1
@@ -128,8 +128,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 39.5
-    ultraProcessedPct: 7.6
+    minimallyProcessedPct: 39.9
+    ultraProcessedPct: 7.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

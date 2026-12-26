@@ -161,24 +161,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1024
-    energyKj: 4286
-    protein_g: 47
-    fat_g: 49.3
+    energyKcal: 1029
+    energyKj: 4303
+    protein_g: 45.3
+    fat_g: 49.1
     satFat_g: 12.6
-    carbs_g: 107.8
-    fiber_g: 6.9
+    carbs_g: 104.8
+    fiber_g: 6.7
     sugar_g: 32.8
     sodium_mg: 801
-    availableCarb_g: 100.9
+    availableCarb_g: 98.1
   glycemic:
-    gi: 58
-    gl: 58
+    gi: 57
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 2
@@ -186,33 +186,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 38.2
-    lim: 14.2
+    nrf: 23.3
+    nr: 37.4
+    lim: 14.1
     penalties:
-      satFat: 6.2
+      satFat: 6.1
       freeSugar: 4.6
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 29
+        pct: 31
       - name: "brown jasmine rice"
-        pct: 29
+        pct: 26
       - name: "prawns"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 156
-    vitE: 92
+    vitE: 90
     niacin: 74
     magnesium: 71
     copper: 67
@@ -231,7 +231,7 @@ nutrition:
     vitC: 15
     choline: 12
   processing:
-    minimallyProcessedPct: 93.4
+    minimallyProcessedPct: 93.1
     ultraProcessedPct: 1.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,19 +239,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.699
+    load: 11.957
     ratios:
-      oligos: 6.761
-      fructose: 8.568
-      polyols: 0.75
+      oligos: 6.771
+      fructose: 8.518
+      polyols: 0.053
       lactose: 0
     perServing:
       fructan_g: 1.358
-      gos_g: 0.123
-      excessFructose_g: 1.285
+      gos_g: 0.125
+      excessFructose_g: 1.278
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -259,11 +259,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

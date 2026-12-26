@@ -90,7 +90,7 @@ ingredients:
     milliliters: 300
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.15
+    eatenFraction: 0.306
     cooking: fried
   - raw: 23 g honey
     group: To serve
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1982
+    energyKcal: 556
+    energyKj: 2327
     protein_g: 11.7
-    fat_g: 14.8
-    satFat_g: 2.2
+    fat_g: 25.6
+    satFat_g: 3.2
     carbs_g: 77.1
     fiber_g: 11.6
     sugar_g: 28.8
     sodium_mg: 152
-    availableCarb_g: 61.9
+    availableCarb_g: 60
   glycemic:
     gi: 59
     gl: 36
@@ -132,8 +132,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -142,30 +142,30 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 28.1
-    nr: 35.7
-    lim: 7.7
+    nrf: 25.6
+    nr: 33.1
+    lim: 7.5
     penalties:
-      satFat: 2.3
-      freeSugar: 4
-      sodium: 1.4
+      satFat: 2.9
+      freeSugar: 3.4
+      sodium: 1.2
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 39
-      - name: "pears"
-        pct: 22
       - name: "sunflower oil"
-        pct: 19
+        pct: 34
+      - name: "whole-wheat flour"
+        pct: 31
+      - name: "pears"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 94
+    vitE: 50
     copper: 44
     selenium: 36
-    vitE: 35
     phosphorus: 31
     magnesium: 21
     zinc: 20
@@ -178,26 +178,26 @@ nutrition:
     vitB6: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 96.9
+    ultraProcessedPct: 3.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 71.768
+    load: 71.206
     ratios:
       oligos: 2.485
       fructose: 49.825
-      polyols: 20.7
+      polyols: 20.138
       lactose: 0
     perServing:
       fructan_g: 0.553
       gos_g: 0.192
       excessFructose_g: 7.474
       lactose_g: 0
-      sorbitol_g: 4.14
+      sorbitol_g: 4.028
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -206,7 +206,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

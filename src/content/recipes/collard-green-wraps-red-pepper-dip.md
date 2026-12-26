@@ -104,7 +104,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 ml water
@@ -120,16 +120,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 897
-    energyKj: 3751
-    protein_g: 16.3
-    fat_g: 77.5
-    satFat_g: 12
-    carbs_g: 45.5
-    fiber_g: 23.1
-    sugar_g: 14.9
+    energyKcal: 892
+    energyKj: 3733
+    protein_g: 15.5
+    fat_g: 77.4
+    satFat_g: 12.2
+    carbs_g: 45.7
+    fiber_g: 23.7
+    sugar_g: 14.8
     sodium_mg: 99
-    availableCarb_g: 21.2
+    availableCarb_g: 20.9
   glycemic:
     gi: 17
     gl: 3
@@ -137,7 +137,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 17
   nutriScore:
     grade: A
     points: -4
@@ -151,31 +151,31 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.2
-    nr: 86.3
-    lim: 7.2
+    nrf: 79.4
+    nr: 86.8
+    lim: 7.3
     penalties:
-      satFat: 6.7
+      satFat: 6.9
       freeSugar: 0
       sodium: 0.5
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "macadamia nuts"
         pct: 56
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
       - name: "avocado"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 998
     vitC: 267
     manganese: 213
-    vitA: 142
+    vitA: 140
     folate: 90
+    vitE: 79
     vitB6: 78
-    vitE: 77
     copper: 77
     riboflavin: 56
     calcium: 51
@@ -195,30 +195,27 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.329
+    load: 4.027
     ratios:
-      oligos: 2.466
+      oligos: 2.472
       fructose: 0.707
-      polyols: 1.019
+      polyols: 2.084
       lactose: 0
     perServing:
-      fructan_g: 0.528
+      fructan_g: 0.529
       gos_g: 0.131
       excessFructose_g: 0.106
       lactose_g: 0
-      sorbitol_g: 0.258
-      mannitol_g: 0.15
+      sorbitol_g: 0.311
+      mannitol_g: 0.522
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

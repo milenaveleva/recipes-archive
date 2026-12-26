@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 32 g spring onion greens, finely chopped
@@ -94,13 +94,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 200
-    energyKj: 836
-    protein_g: 11.6
+    energyKj: 838
+    protein_g: 11.4
     fat_g: 11.6
-    satFat_g: 3.4
+    satFat_g: 3.5
     carbs_g: 13.7
     fiber_g: 2.2
-    sugar_g: 1.7
+    sugar_g: 1.6
     sodium_mg: 442
     availableCarb_g: 11.5
   glycemic:
@@ -118,18 +118,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 66.7
-    nr: 85
-    lim: 18.3
+    nrf: 66.5
+    nr: 84.9
+    lim: 18.4
     penalties:
-      satFat: 8.6
+      satFat: 8.8
       freeSugar: 0.1
       sodium: 9.6
     coverage: 1
@@ -137,9 +137,9 @@ nutrition:
       - name: "sheets filo dough"
         pct: 24
       - name: "olive oil"
-        pct: 22
+        pct: 23
       - name: "eggs"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,9 +149,9 @@ nutrition:
     folate: 31
     riboflavin: 29
     selenium: 24
+    vitE: 18
     copper: 18
     vitC: 17
-    vitE: 17
     iron: 17
     magnesium: 17
     phosphorus: 15
@@ -163,7 +163,7 @@ nutrition:
     potassium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 74.5
+    minimallyProcessedPct: 75.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,11 +188,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -92,24 +92,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 655
-    energyKj: 2741
+    energyKcal: 688
+    energyKj: 2879
     protein_g: 4.6
     fat_g: 35
     satFat_g: 30.8
-    carbs_g: 93.1
-    fiber_g: 5.9
-    sugar_g: 75.3
+    carbs_g: 91.5
+    fiber_g: 5.6
+    sugar_g: 74.9
     sodium_mg: 9
-    availableCarb_g: 87.1
+    availableCarb_g: 85.9
   glycemic:
     gi: 58
-    gl: 50
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: E
     points: 19
@@ -123,21 +123,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -27.4
-    nr: 14.8
-    lim: 42.2
+    nrf: -26.7
+    nr: 13.4
+    lim: 40.1
     penalties:
-      satFat: 23.5
-      freeSugar: 18.6
+      satFat: 22.4
+      freeSugar: 17.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "coconut cream"
-        pct: 50
+        pct: 51
       - name: "raw honey"
-        pct: 34
+        pct: 36
       - name: "fresh blueberries"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -146,13 +146,12 @@ nutrition:
     vitC: 17
     iron: 16
     vitK: 14
-    vitE: 12
     zinc: 12
     phosphorus: 11
     pantothenicAcid: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 49.6
+    minimallyProcessedPct: 49.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,11 +178,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

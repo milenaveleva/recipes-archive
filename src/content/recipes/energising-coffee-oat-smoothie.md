@@ -75,8 +75,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1853
+    energyKcal: 453
+    energyKj: 1895
     protein_g: 12.2
     fat_g: 14.4
     satFat_g: 2.8
@@ -106,21 +106,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.8
-    nr: 33.1
-    lim: 5.3
+    nrf: 27.1
+    nr: 32.4
+    lim: 5.2
     penalties:
       satFat: 3.1
-      freeSugar: 1.7
+      freeSugar: 1.6
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 43
+        pct: 42
       - name: "banana"
-        pct: 24
+        pct: 25
       - name: "peanut butter"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,26 +141,26 @@ nutrition:
     vitE: 14
     vitC: 12
   processing:
-    minimallyProcessedPct: 87.7
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 87.9
+    ultraProcessedPct: 12.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.066
+    load: 4.109
     ratios:
       oligos: 4.066
       fructose: 0
-      polyols: 0
+      polyols: 0.086
       lactose: 0
     perServing:
       fructan_g: 0.801
       gos_g: 0.211
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -120,24 +120,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 125
-    energyKj: 523
+    energyKcal: 121
+    energyKj: 507
     protein_g: 9.3
     fat_g: 1.5
     satFat_g: 0.4
-    carbs_g: 19.3
+    carbs_g: 18.5
     fiber_g: 1.7
-    sugar_g: 1.2
+    sugar_g: 1.1
     sodium_mg: 67
-    availableCarb_g: 17.5
+    availableCarb_g: 16.7
   glycemic:
     gi: 43
-    gl: 8
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -2
@@ -151,21 +151,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57
-    nr: 61.1
-    lim: 4.2
+    nrf: 58.8
+    nr: 63.1
+    lim: 4.3
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.1
-      sodium: 2.3
+      sodium: 2.4
     coverage: 0.93
     energySources:
       - name: "whole-wheat elbow macaroni"
-        pct: 69
+        pct: 68
       - name: "canned tuna in water"
         pct: 17
       - name: "Greek yogurt"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -175,35 +175,33 @@ nutrition:
     vitK: 19
     niacin: 17
   processing:
-    minimallyProcessedPct: 83.3
+    minimallyProcessedPct: 82.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.723
+    load: 0.829
     ratios:
       oligos: 0.443
       fructose: 0.145
       polyols: 0.098
-      lactose: 0.317
+      lactose: 0.486
     perServing:
       fructan_g: 0.094
       gos_g: 0.011
       excessFructose_g: 0.022
-      lactose_g: 0.317
+      lactose_g: 0.486
       sorbitol_g: 0.005
       mannitol_g: 0.014
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

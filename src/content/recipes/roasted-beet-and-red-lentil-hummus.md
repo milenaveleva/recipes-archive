@@ -55,9 +55,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -130,7 +130,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch smoked paprika
@@ -145,16 +145,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1156
-    protein_g: 11.9
+    energyKcal: 273
+    energyKj: 1140
+    protein_g: 11.7
     fat_g: 9.6
-    satFat_g: 1.4
-    carbs_g: 38.9
+    satFat_g: 1.5
+    carbs_g: 38
     fiber_g: 6.4
     sugar_g: 2.9
     sodium_mg: 110
-    availableCarb_g: 32.4
+    availableCarb_g: 31.6
   glycemic:
     gi: 44
     gl: 14
@@ -162,10 +162,10 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -177,37 +177,37 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
-    nr: 37.8
-    lim: 5
+    nrf: 33
+    nr: 38.3
+    lim: 5.3
     penalties:
-      satFat: 2.5
+      satFat: 2.7
       freeSugar: 0.7
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 37
+        pct: 35
       - name: "whole-wheat pitas"
         pct: 25
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 56
     copper: 52
+    selenium: 25
     thiamin: 23
-    selenium: 23
     iron: 19
     vitB6: 16
     zinc: 16
-    folate: 15
     phosphorus: 15
+    folate: 14
     niacin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 75.4
+    minimallyProcessedPct: 74.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,14 +215,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.455
+    load: 10.452
     ratios:
-      oligos: 9.779
-      fructose: 1.339
+      oligos: 9.777
+      fructose: 1.337
       polyols: 0.01
       lactose: 0.003
     perServing:
-      fructan_g: 1.758
+      fructan_g: 1.757
       gos_g: 0.409
       excessFructose_g: 0.201
       lactose_g: 0.003
@@ -237,7 +237,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

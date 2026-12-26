@@ -96,7 +96,7 @@ ingredients:
     item: grated lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 30 g whole-wheat semolina
@@ -116,7 +116,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 49.2844044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 g honey
@@ -130,19 +130,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 630
-    energyKj: 2636
-    protein_g: 23.7
+    energyKcal: 637
+    energyKj: 2664
+    protein_g: 23.1
     fat_g: 25.7
-    satFat_g: 9
-    carbs_g: 80.1
+    satFat_g: 9.2
+    carbs_g: 80
     fiber_g: 4.3
-    sugar_g: 37.5
+    sugar_g: 37.3
     sodium_mg: 429
-    availableCarb_g: 75.5
+    availableCarb_g: 75.3
   glycemic:
     gi: 57
-    gl: 43
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: portion
@@ -161,13 +161,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.5
-    nr: 22.9
+    nrf: 5.3
+    nr: 22.6
     lim: 17.3
     penalties:
-      satFat: 7.1
-      freeSugar: 7.3
-      sodium: 3
+      satFat: 7.2
+      freeSugar: 7.2
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "filo pastry"
@@ -181,7 +181,7 @@ nutrition:
   micronutrients:
     manganese: 34
     copper: 26
-    vitE: 19
+    vitE: 21
     selenium: 15
     magnesium: 13
     vitC: 12
@@ -190,26 +190,25 @@ nutrition:
     potassium: 11
     thiamin: 10
     niacin: 10
-    iron: 10
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.398
+    load: 14.39
     ratios:
-      oligos: 4.032
-      fructose: 9.536
+      oligos: 4.029
+      fructose: 9.529
       polyols: 1.324
       lactose: 3.045
     perServing:
       fructan_g: 0.74
       gos_g: 0.238
-      excessFructose_g: 1.43
+      excessFructose_g: 1.429
       lactose_g: 3.045
       sorbitol_g: 0.375
       mannitol_g: 0.155
@@ -220,8 +219,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

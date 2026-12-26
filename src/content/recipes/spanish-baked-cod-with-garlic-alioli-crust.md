@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 15 ml lemon juice, plus 1 lemon cut into wedges
@@ -102,11 +102,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1497
-    protein_g: 32.1
+    energyKcal: 351
+    energyKj: 1470
+    protein_g: 30.6
     fat_g: 15.9
-    satFat_g: 2.8
+    satFat_g: 3
     carbs_g: 22.9
     fiber_g: 3
     sugar_g: 3.4
@@ -127,41 +127,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 50.2
-    lim: 5.4
+    nrf: 43.9
+    nr: 49.7
+    lim: 5.8
     penalties:
-      satFat: 3.9
+      satFat: 4.3
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 35
       - name: "cod fillets"
-        pct: 32
+        pct: 31
       - name: "potatoes"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 61
+    vitK: 60
     vitC: 27
     potassium: 23
     vitB6: 22
-    vitE: 19
+    vitE: 18
     magnesium: 17
     copper: 17
     manganese: 14
     riboflavin: 10
-    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -171,29 +170,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.834
+    load: 8.043
     ratios:
       oligos: 7.404
       fructose: 0.077
       polyols: 0
-      lactose: 0.782
+      lactose: 1.2
     perServing:
       fructan_g: 1.416
       gos_g: 0.065
       excessFructose_g: 0.012
-      lactose_g: 0.782
+      lactose_g: 1.2
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

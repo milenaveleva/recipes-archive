@@ -181,13 +181,13 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 152
-    energyKj: 636
+    energyKcal: 151
+    energyKj: 631
     protein_g: 2.2
     fat_g: 10.4
     satFat_g: 3.6
@@ -217,29 +217,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.9
-    nr: 27.6
-    lim: 21.7
+    nrf: 6
+    nr: 27.9
+    lim: 21.9
     penalties:
-      satFat: 11.8
+      satFat: 11.9
       freeSugar: 9.2
-      sodium: 0.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "dark chocolate (55 to 65 % cacao)"
-        pct: 46
+        pct: 45
       - name: "canola oil"
         pct: 14
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 29
     manganese: 18
   processing:
-    minimallyProcessedPct: 43.1
-    ultraProcessedPct: 56.9
+    minimallyProcessedPct: 44.3
+    ultraProcessedPct: 55.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

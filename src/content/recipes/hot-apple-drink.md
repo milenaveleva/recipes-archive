@@ -70,27 +70,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 507
+    energyKcal: 105
+    energyKj: 438
     protein_g: 0.6
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 32.4
-    fiber_g: 4.4
-    sugar_g: 25.1
+    carbs_g: 27.2
+    fiber_g: 3.6
+    sugar_g: 21.3
     sodium_mg: 7
-    availableCarb_g: 26.6
+    availableCarb_g: 22.6
   glycemic:
-    gi: 42
-    gl: 11
+    gi: 43
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: beverage
     version: "2023"
     coverage: 1
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 34.4
-    lim: 18.7
+    nrf: 17.1
+    nr: 36.8
+    lim: 19.7
     penalties:
-      satFat: 0.2
-      freeSugar: 18.2
-      sodium: 0.2
+      satFat: 0.3
+      freeSugar: 19.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 77
+        pct: 72
       - name: "honey"
-        pct: 19
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,26 +128,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.971
+    load: 48.176
     ratios:
       oligos: 0.024
-      fructose: 44.259
-      polyols: 2.7
+      fructose: 44.242
+      polyols: 3.921
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0
-      excessFructose_g: 6.639
+      excessFructose_g: 6.636
       lactose_g: 0
-      sorbitol_g: 0.54
+      sorbitol_g: 0.784
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

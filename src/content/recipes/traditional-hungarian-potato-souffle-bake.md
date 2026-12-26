@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil, for greasing the dish
@@ -70,7 +70,7 @@ ingredients:
     note: for greasing the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -115,19 +115,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2290
-    protein_g: 23.5
-    fat_g: 28.3
-    satFat_g: 11.3
-    carbs_g: 50.7
-    fiber_g: 6.4
-    sugar_g: 3.1
+    energyKcal: 520
+    energyKj: 2174
+    protein_g: 22.9
+    fat_g: 28.2
+    satFat_g: 11.4
+    carbs_g: 46.5
+    fiber_g: 6.1
+    sugar_g: 2.9
     sodium_mg: 446
-    availableCarb_g: 44.3
+    availableCarb_g: 40.4
   glycemic:
     gi: 72
-    gl: 32
+    gl: 29
     giBand: high
     glBand: medium
     glBasis: meal
@@ -144,23 +144,23 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.2
-    nr: 45.2
-    lim: 14
+    score: 5
+    band: moderate
+    nrf: 32.4
+    nr: 47.3
+    lim: 14.9
     penalties:
-      satFat: 10.3
+      satFat: 11
       freeSugar: 0.2
-      sodium: 3.5
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 35
+        pct: 33
       - name: "trappista cheese"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,16 +178,16 @@ nutrition:
     calcium: 28
     pantothenicAcid: 27
     potassium: 24
-    iron: 22
+    iron: 21
     magnesium: 21
     thiamin: 19
     niacin: 19
     folate: 18
     vitA: 17
-    vitE: 16
+    vitE: 17
   processing:
-    minimallyProcessedPct: 63.7
-    ultraProcessedPct: 9.4
+    minimallyProcessedPct: 62.6
+    ultraProcessedPct: 9.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -211,12 +211,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

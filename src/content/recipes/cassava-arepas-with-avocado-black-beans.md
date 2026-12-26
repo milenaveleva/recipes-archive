@@ -54,7 +54,7 @@ ingredients:
     note: optional
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 large avocados, mashed
@@ -119,19 +119,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1596
+    energyKcal: 390
+    energyKj: 1632
     protein_g: 5.7
     fat_g: 23.6
     satFat_g: 3.8
-    carbs_g: 40.7
-    fiber_g: 8.3
+    carbs_g: 43.7
+    fiber_g: 10.1
     sugar_g: 2.2
     sodium_mg: 50
-    availableCarb_g: 32.3
+    availableCarb_g: 33.6
   glycemic:
     gi: 62
-    gl: 20
+    gl: 21
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -139,7 +139,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -148,10 +148,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 37.4
+    score: 5
+    band: moderate
+    nrf: 32.6
+    nr: 38
     lim: 5.5
     penalties:
       satFat: 4.9
@@ -162,15 +162,15 @@ nutrition:
       - name: "avocados"
         pct: 42
       - name: "cassava flour"
-        pct: 28
+        pct: 29
       - name: "almond flour"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 40
-    vitE: 34
+    copper: 41
     vitK: 34
+    vitE: 33
     pantothenicAcid: 29
     folate: 26
     manganese: 23
@@ -178,15 +178,15 @@ nutrition:
     vitB6: 18
     magnesium: 18
     vitC: 16
-    niacin: 16
     potassium: 16
+    niacin: 15
     thiamin: 11
     phosphorus: 11
     zinc: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 2.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -210,12 +210,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

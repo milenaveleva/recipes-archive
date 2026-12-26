@@ -42,7 +42,7 @@ ingredients:
     note: cold
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 g shallot
@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 80 ml vegetable broth
@@ -117,19 +117,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 778
-    energyKj: 3255
-    protein_g: 13.5
-    fat_g: 52.6
-    satFat_g: 9.8
-    carbs_g: 64.3
-    fiber_g: 3.6
-    sugar_g: 2.2
-    sodium_mg: 358
-    availableCarb_g: 60.7
+    energyKcal: 761
+    energyKj: 3184
+    protein_g: 13.2
+    fat_g: 52.3
+    satFat_g: 10.5
+    carbs_g: 61.1
+    fiber_g: 3.4
+    sugar_g: 1.9
+    sodium_mg: 357
+    availableCarb_g: 57.7
   glycemic:
     gi: 69
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
@@ -137,41 +137,41 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 2
     band: poor
-    nrf: 13.8
+    nrf: 13.2
     nr: 22.1
-    lim: 8.3
+    lim: 9
     penalties:
-      satFat: 6.3
+      satFat: 6.9
       freeSugar: 0
       sodium: 2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 52
+        pct: 54
       - name: "brown risotto rice"
-        pct: 37
+        pct: 35
       - name: "Parmesan"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 133
-    vitE: 52
-    vitK: 34
+    vitE: 51
+    vitK: 33
+    copper: 32
     magnesium: 31
-    copper: 31
     phosphorus: 28
     vitB6: 27
     thiamin: 26
@@ -179,11 +179,11 @@ nutrition:
     pantothenicAcid: 22
     zinc: 22
     calcium: 20
-    iron: 14
+    iron: 12
     riboflavin: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 90.5
+    minimallyProcessedPct: 90.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,24 +191,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.197
+    load: 7.247
     ratios:
-      oligos: 6.682
+      oligos: 6.664
       fructose: 0.869
-      polyols: 0.135
-      lactose: 0.026
+      polyols: 0.139
+      lactose: 0.158
     perServing:
-      fructan_g: 1.286
+      fructan_g: 1.283
       gos_g: 0.067
       excessFructose_g: 0.13
-      lactose_g: 0.026
+      lactose_g: 0.158
       sorbitol_g: 0
-      mannitol_g: 0.027
+      mannitol_g: 0.028
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

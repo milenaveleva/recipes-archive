@@ -229,19 +229,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1402
-    protein_g: 17.6
+    energyKcal: 333
+    energyKj: 1392
+    protein_g: 17.4
     fat_g: 13.4
     satFat_g: 1.6
-    carbs_g: 41.6
+    carbs_g: 40.7
     fiber_g: 10
     sugar_g: 10.5
     sodium_mg: 217
-    availableCarb_g: 31.3
+    availableCarb_g: 30.4
   glycemic:
     gi: 37
-    gl: 12
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
@@ -254,16 +254,16 @@ nutrition:
     version: "2023"
     coverage: 0.88
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 8
     band: high
-    nrf: 83.4
-    nr: 91
-    lim: 7.6
+    nrf: 83.9
+    nr: 91.6
+    lim: 7.7
     penalties:
       satFat: 2.4
       freeSugar: 2.5
@@ -271,11 +271,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 20
+        pct: 21
       - name: "French lentils"
-        pct: 14
-      - name: "kidney beans"
         pct: 13
+      - name: "kidney beans"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -297,7 +297,7 @@ nutrition:
     vitE: 15
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -305,16 +305,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.87
+    load: 39.998
     ratios:
-      oligos: 37.892
-      fructose: 3.889
+      oligos: 37.768
+      fructose: 4.392
       polyols: 0.059
       lactose: 0.008
     perServing:
-      fructan_g: 6.053
+      fructan_g: 6.028
       gos_g: 1.859
-      excessFructose_g: 0.583
+      excessFructose_g: 0.659
       lactose_g: 0.008
       sorbitol_g: 0.012
       mannitol_g: 0

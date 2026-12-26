@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp chili powder
@@ -153,19 +153,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 1019
-    energyKj: 4262
-    protein_g: 36.5
+    energyKcal: 1021
+    energyKj: 4271
+    protein_g: 36
     fat_g: 49.4
-    satFat_g: 33.4
-    carbs_g: 120.3
+    satFat_g: 33.6
+    carbs_g: 118
     fiber_g: 19.7
     sugar_g: 12
-    sodium_mg: 419
-    availableCarb_g: 100.6
+    sodium_mg: 418
+    availableCarb_g: 98.3
   glycemic:
     gi: 44
-    gl: 44
+    gl: 43
     giBand: low
     glBand: high
     glBasis: meal
@@ -185,9 +185,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.5
-    nr: 31.2
-    lim: 18.7
+    nrf: 11.8
+    nr: 30.6
+    lim: 18.8
     penalties:
       satFat: 16.4
       freeSugar: 0.5
@@ -195,11 +195,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "coconut cream"
-        pct: 33
+        pct: 35
       - name: "red lentils"
-        pct: 31
+        pct: 29
       - name: "whole-wheat naan breads"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -215,13 +215,13 @@ nutrition:
     magnesium: 34
     niacin: 29
     pantothenicAcid: 27
-    vitE: 24
     vitK: 24
     potassium: 24
+    vitE: 20
     riboflavin: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 76.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -229,15 +229,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.543
+    load: 26.544
     ratios:
-      oligos: 24.605
+      oligos: 24.606
       fructose: 3.851
-      polyols: 0.014
+      polyols: 0.015
       lactose: 0.012
     perServing:
       fructan_g: 4.49
-      gos_g: 1.103
+      gos_g: 1.104
       excessFructose_g: 0.578
       lactose_g: 0.012
       sorbitol_g: 0.003

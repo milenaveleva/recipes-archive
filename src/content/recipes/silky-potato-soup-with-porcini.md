@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1.5 tbsp extra virgin olive oil, for the porcini
@@ -56,7 +56,7 @@ ingredients:
     note: for the porcini
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1000 ml vegetable broth
@@ -97,24 +97,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1393
-    protein_g: 5.4
-    fat_g: 24.7
-    satFat_g: 3.3
-    carbs_g: 24.3
-    fiber_g: 3.1
-    sugar_g: 4.4
+    energyKcal: 327
+    energyKj: 1370
+    protein_g: 5.3
+    fat_g: 24.6
+    satFat_g: 3.6
+    carbs_g: 22.6
+    fiber_g: 3
+    sugar_g: 4.3
     sodium_mg: 765
-    availableCarb_g: 21.1
+    availableCarb_g: 19.5
   glycemic:
-    gi: 61
-    gl: 13
+    gi: 60
+    gl: 12
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 71
   nutriScore:
     grade: B
     points: 2
@@ -122,37 +122,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 3
-    band: low
-    nrf: 20.5
-    nr: 35.8
-    lim: 15.3
+    score: 2
+    band: poor
+    nrf: 19.3
+    nr: 35.3
+    lim: 16
     penalties:
-      satFat: 5
+      satFat: 5.5
       freeSugar: 0.3
-      sodium: 10
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
-      - name: "potatoes"
-        pct: 23
+        pct: 46
       - name: "plant-based cooking cream"
         pct: 23
+      - name: "potatoes"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 34
-    copper: 28
+    vitE: 32
+    copper: 29
     vitB6: 24
     vitC: 21
     pantothenicAcid: 21
-    vitK: 19
+    vitK: 18
     thiamin: 15
     niacin: 15
     manganese: 15
@@ -160,27 +160,27 @@ nutrition:
     potassium: 13
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 73.4
-    ultraProcessedPct: 22.8
+    minimallyProcessedPct: 72.5
+    ultraProcessedPct: 23.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.225
+    load: 8.2
     ratios:
-      oligos: 8.02
+      oligos: 8.029
       fructose: 0.06
-      polyols: 0.351
+      polyols: 0.284
       lactose: 0
     perServing:
       fructan_g: 1.366
-      gos_g: 0.238
+      gos_g: 0.24
       excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0.009
-      mannitol_g: 0.061
+      mannitol_g: 0.048
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -195,7 +195,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

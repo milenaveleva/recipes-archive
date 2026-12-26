@@ -36,16 +36,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 16
-    energyKj: 66
+    energyKcal: 14
+    energyKj: 57
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
-    carbs_g: 3.9
-    fiber_g: 0.3
-    sugar_g: 2.5
+    carbs_g: 3.8
+    fiber_g: 1.2
+    sugar_g: 1.4
     sodium_mg: 5
-    availableCarb_g: 3.6
+    availableCarb_g: 2.7
   glycemic:
     gi: 58
     gl: 2
@@ -61,19 +61,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 37.7
-    nr: 39.1
-    lim: 1.4
+    score: 7
+    band: high
+    nrf: 66
+    nr: 67.6
+    lim: 1.6
     penalties:
       satFat: 0.1
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "cranberry powder"

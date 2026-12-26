@@ -52,11 +52,11 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp almond milk, unsweetened
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: almond milk
     note: unsweetened
-    grams: 16.4
-    milliliters: 14.7868
+    grams: 22.1
+    milliliters: 20
     fdcId: 9000101
     matchConfidence: high
     cooking: baked
@@ -105,18 +105,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 964
-    protein_g: 17
+    energyKcal: 228
+    energyKj: 953
+    protein_g: 16.8
     fat_g: 9
     satFat_g: 3
-    carbs_g: 21.2
+    carbs_g: 21.3
     fiber_g: 2.9
-    sugar_g: 2.2
-    sodium_mg: 329
+    sugar_g: 2.3
+    sodium_mg: 331
     availableCarb_g: 18.4
   glycemic:
-    gi: 63
+    gi: 64
     gl: 11
     giBand: medium
     glBand: low
@@ -137,13 +137,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 54.6
-    lim: 12.8
+    nrf: 42.2
+    nr: 55.2
+    lim: 13
     penalties:
-      satFat: 6.6
+      satFat: 6.7
       freeSugar: 0
-      sodium: 6.2
+      sodium: 6.3
     coverage: 0.98
     energySources:
       - name: "potatoes"
@@ -172,25 +172,25 @@ nutrition:
     choline: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 50
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 49.6
+    ultraProcessedPct: 0.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.762
+    load: 1.848
     ratios:
-      oligos: 0.01
+      oligos: 0.014
       fructose: 1.6
-      polyols: 0
-      lactose: 0.313
+      polyols: 0.001
+      lactose: 0.48
     perServing:
       fructan_g: 0.002
-      gos_g: 0.001
+      gos_g: 0.002
       excessFructose_g: 0.24
-      lactose_g: 0.313
+      lactose_g: 0.48
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -201,7 +201,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

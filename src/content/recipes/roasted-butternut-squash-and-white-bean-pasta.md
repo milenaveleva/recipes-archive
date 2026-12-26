@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 1/2 large onion, quartered
@@ -177,23 +177,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 579
-    energyKj: 2421
+    energyKj: 2422
     protein_g: 25.5
     fat_g: 3.4
-    satFat_g: 0.5
-    carbs_g: 123.6
-    fiber_g: 20.6
-    sugar_g: 13.2
-    sodium_mg: 182
-    availableCarb_g: 103
+    satFat_g: 0.6
+    carbs_g: 121.6
+    fiber_g: 20.4
+    sugar_g: 13.7
+    sodium_mg: 180
+    availableCarb_g: 101.2
   glycemic:
-    gi: 46
-    gl: 47
+    gi: 45
+    gl: 46
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -2
@@ -208,8 +208,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 87
-    nr: 89
+    nrf: 88.9
+    nr: 90.9
     lim: 1.9
     penalties:
       satFat: 0.5
@@ -218,20 +218,20 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 49
+        pct: 48
       - name: "butternut squash"
-        pct: 19
+        pct: 21
       - name: "cannellini beans"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 169
-    vitA: 144
+    vitA: 149
     selenium: 124
     copper: 95
     thiamin: 85
-    vitC: 74
+    vitC: 79
     niacin: 55
     magnesium: 54
     vitB6: 53
@@ -239,13 +239,13 @@ nutrition:
     pantothenicAcid: 44
     zinc: 41
     phosphorus: 40
-    iron: 38
-    potassium: 35
-    vitE: 30
+    iron: 37
+    potassium: 36
+    vitE: 33
     riboflavin: 23
     calcium: 16
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -253,16 +253,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.891
+    load: 28.96
     ratios:
-      oligos: 19.556
-      fructose: 2.564
+      oligos: 19.622
+      fructose: 2.572
       polyols: 16.104
       lactose: 0
     perServing:
-      fructan_g: 3.663
-      gos_g: 0.541
-      excessFructose_g: 0.385
+      fructan_g: 3.664
+      gos_g: 0.554
+      excessFructose_g: 0.386
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 3.219

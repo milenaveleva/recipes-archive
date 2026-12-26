@@ -195,16 +195,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2235
-    protein_g: 16.6
-    fat_g: 22.9
+    energyKcal: 535
+    energyKj: 2238
+    protein_g: 16.3
+    fat_g: 22.8
     satFat_g: 3.8
-    carbs_g: 73.8
-    fiber_g: 13.2
+    carbs_g: 73.3
+    fiber_g: 14.3
     sugar_g: 14.8
     sodium_mg: 251
-    availableCarb_g: 60.6
+    availableCarb_g: 59
   glycemic:
     gi: 50
     gl: 30
@@ -227,9 +227,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
-    nr: 43.4
-    lim: 7.6
+    nrf: 36.4
+    nr: 44
+    lim: 7.5
     penalties:
       satFat: 3.6
       freeSugar: 1.9
@@ -237,11 +237,11 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "tahini"
-        pct: 21
+        pct: 22
       - name: "avocado"
-        pct: 20
+        pct: 21
       - name: "frozen sweet corn"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -260,11 +260,11 @@ nutrition:
     potassium: 26
     iron: 25
     vitK: 24
+    selenium: 18
     vitE: 16
     calcium: 13
-    selenium: 11
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -272,16 +272,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.22
+    load: 8.224
     ratios:
       oligos: 6.062
-      fructose: 2.041
+      fructose: 2.048
       polyols: 2.276
       lactose: 0
     perServing:
       fructan_g: 0.993
       gos_g: 0.536
-      excessFructose_g: 0.306
+      excessFructose_g: 0.307
       lactose_g: 0
       sorbitol_g: 0.442
       mannitol_g: 0.013

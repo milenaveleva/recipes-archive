@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 40 g cocoa powder, unsweetened
@@ -112,7 +112,7 @@ ingredients:
     note: for greasing the tin
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -179,7 +179,7 @@ ingredients:
     unit: g
     item: sour cherry jam
     grams: 100
-    fdcId: 171719
+    fdcId: 169641
     matchConfidence: medium
     cooking: raw
   - raw: 10 fresh sour cherries
@@ -192,50 +192,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2236
-    protein_g: 9.7
+    energyKcal: 546
+    energyKj: 2285
+    protein_g: 9.6
     fat_g: 29.4
-    satFat_g: 10.8
-    carbs_g: 60.8
-    fiber_g: 6.5
-    sugar_g: 38.7
-    sodium_mg: 78
-    availableCarb_g: 54.1
+    satFat_g: 10.9
+    carbs_g: 63.7
+    fiber_g: 6.3
+    sugar_g: 40.8
+    sodium_mg: 80
+    availableCarb_g: 57.5
   glycemic:
     gi: 57
-    gl: 31
+    gl: 33
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 71
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 7.9
-    nr: 30.6
-    lim: 22.7
+    nrf: 6.1
+    nr: 29.8
+    lim: 23.8
     penalties:
-      satFat: 10.1
-      freeSugar: 12
+      satFat: 9.9
+      freeSugar: 13.2
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 37
+        pct: 35
       - name: "honey"
-        pct: 17
+        pct: 18
       - name: "plant-based whipping cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -245,7 +245,7 @@ nutrition:
     manganese: 56
     iron: 32
     magnesium: 29
-    vitE: 26
+    vitE: 27
     phosphorus: 22
     selenium: 21
     zinc: 20
@@ -256,26 +256,26 @@ nutrition:
     vitB12: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 47.3
-    ultraProcessedPct: 52.7
+    minimallyProcessedPct: 45.4
+    ultraProcessedPct: 50.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.85
+    load: 14.493
     ratios:
-      oligos: 2.351
+      oligos: 2.232
       fructose: 10.092
-      polyols: 3.583
+      polyols: 3.286
       lactose: 0
     perServing:
-      fructan_g: 0.3
+      fructan_g: 0.276
       gos_g: 0.219
       excessFructose_g: 1.514
       lactose_g: 0
-      sorbitol_g: 0.717
+      sorbitol_g: 0.657
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -283,6 +283,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

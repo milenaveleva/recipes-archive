@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 188 g honey
@@ -109,7 +109,7 @@ ingredients:
     note: slightly cooled
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 ml plant-based cooking cream, chilled
@@ -155,16 +155,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1466
+    energyKcal: 356
+    energyKj: 1488
     protein_g: 4.7
-    fat_g: 24.9
-    satFat_g: 10.1
-    carbs_g: 30.3
+    fat_g: 24.7
+    satFat_g: 10.2
+    carbs_g: 29.5
     fiber_g: 2.3
-    sugar_g: 22.8
+    sugar_g: 22.5
     sodium_mg: 67
-    availableCarb_g: 27.9
+    availableCarb_g: 27.3
   glycemic:
     gi: 58
     gl: 16
@@ -172,7 +172,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 66
   nutriScore:
     grade: D
     points: 16
@@ -186,12 +186,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.8
+    nrf: -6.5
     nr: 18.8
-    lim: 25.6
+    lim: 25.3
     penalties:
-      satFat: 14.4
-      freeSugar: 10.3
+      satFat: 14.3
+      freeSugar: 10.1
       sodium: 0.8
     coverage: 0.74
     energySources:
@@ -200,11 +200,11 @@ nutrition:
       - name: "shredded coconut"
         pct: 21
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 18
+    vitE: 19
     selenium: 18
     copper: 15
     manganese: 15
@@ -237,6 +237,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

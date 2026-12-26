@@ -126,19 +126,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 686
-    energyKj: 2872
-    protein_g: 20.9
+    energyKcal: 650
+    energyKj: 2720
+    protein_g: 20.5
     fat_g: 7.4
     satFat_g: 0.4
-    carbs_g: 139
-    fiber_g: 13.2
-    sugar_g: 12.8
+    carbs_g: 132
+    fiber_g: 12.9
+    sugar_g: 11.8
     sodium_mg: 106
-    availableCarb_g: 125.3
+    availableCarb_g: 118.7
   glycemic:
     gi: 46
-    gl: 58
+    gl: 55
     giBand: low
     glBand: high
     glBasis: meal
@@ -151,15 +151,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
-    nr: 35.6
+    nrf: 36.3
+    nr: 37.3
     lim: 1
     penalties:
       satFat: 0.3
@@ -168,11 +168,9 @@ nutrition:
     coverage: 0.58
     energySources:
       - name: "brown rice fusilli"
-        pct: 60
+        pct: 62
       - name: "chickpeas"
-        pct: 28
-      - name: "onion"
-        pct: 5
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -202,28 +200,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.75
+    load: 26.738
     ratios:
-      oligos: 25.106
+      oligos: 25.113
       fructose: 0.139
-      polyols: 3.15
+      polyols: 3.11
       lactose: 0
     perServing:
-      fructan_g: 4.604
+      fructan_g: 4.605
       gos_g: 0.839
       excessFructose_g: 0.021
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.63
+      sorbitol_g: 0.07
+      mannitol_g: 1.174
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

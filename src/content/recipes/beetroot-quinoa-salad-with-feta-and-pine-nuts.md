@@ -93,29 +93,29 @@ ingredients:
     note: to serve
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 712
-    energyKj: 2977
-    protein_g: 23.6
-    fat_g: 33.8
-    satFat_g: 9.4
-    carbs_g: 84.2
-    fiber_g: 11
-    sugar_g: 24
+    energyKcal: 697
+    energyKj: 2915
+    protein_g: 23.1
+    fat_g: 33.3
+    satFat_g: 9.5
+    carbs_g: 81.5
+    fiber_g: 10.7
+    sugar_g: 23.9
     sodium_mg: 1265
-    availableCarb_g: 73.1
+    availableCarb_g: 70.8
   glycemic:
     gi: 55
-    gl: 40
+    gl: 39
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 64
   nutriScore:
     grade: C
     points: 4
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 49.4
-    lim: 15.9
+    nrf: 34
+    nr: 50.2
+    lim: 16.3
     penalties:
-      satFat: 6.6
-      freeSugar: 1.5
-      sodium: 7.7
+      satFat: 6.8
+      freeSugar: 1.6
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "white quinoa"
-        pct: 41
+        pct: 39
       - name: "feta cheese"
         pct: 19
       - name: "pine nuts"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,7 +158,7 @@ nutrition:
     iron: 46
     vitB6: 43
     vitA: 40
-    vitE: 37
+    vitE: 38
     thiamin: 35
     vitB12: 35
     pantothenicAcid: 30
@@ -169,22 +169,22 @@ nutrition:
     niacin: 16
   processing:
     minimallyProcessedPct: 66.3
-    ultraProcessedPct: 8.2
+    ultraProcessedPct: 7.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.916
+    load: 4.941
     ratios:
-      oligos: 4.544
+      oligos: 4.569
       fructose: 0.729
-      polyols: 0
+      polyols: 0.001
       lactose: 0.015
     perServing:
       fructan_g: 0.869
-      gos_g: 0.144
+      gos_g: 0.149
       excessFructose_g: 0.109
       lactose_g: 0.015
       sorbitol_g: 0
@@ -194,13 +194,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

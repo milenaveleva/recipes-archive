@@ -144,16 +144,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1124
-    protein_g: 13.1
+    energyKcal: 268
+    energyKj: 1120
+    protein_g: 12.9
     fat_g: 12
     satFat_g: 2.3
-    carbs_g: 31.2
+    carbs_g: 30.4
     fiber_g: 6.8
     sugar_g: 6.2
     sodium_mg: 153
-    availableCarb_g: 24.4
+    availableCarb_g: 23.6
   glycemic:
     gi: 37
     gl: 9
@@ -177,8 +177,8 @@ nutrition:
     score: 5
     band: moderate
     nrf: 39.4
-    nr: 50.2
-    lim: 10.8
+    nr: 50.3
+    lim: 10.9
     penalties:
       satFat: 8.3
       freeSugar: 0
@@ -186,11 +186,11 @@ nutrition:
     coverage: 0.52
     energySources:
       - name: "smooth peanut butter"
-        pct: 48
+        pct: 51
       - name: "black beans"
-        pct: 41
+        pct: 37
       - name: "canned diced tomatoes"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -207,7 +207,7 @@ nutrition:
     vitB6: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 93.1
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

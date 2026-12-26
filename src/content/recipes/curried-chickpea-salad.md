@@ -146,16 +146,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 617
-    protein_g: 8.6
+    energyKcal: 140
+    energyKj: 586
+    protein_g: 8.5
     fat_g: 3
     satFat_g: 0.7
-    carbs_g: 23
+    carbs_g: 22.3
     fiber_g: 5
-    sugar_g: 5.2
+    sugar_g: 5
     sodium_mg: 31
-    availableCarb_g: 17.8
+    availableCarb_g: 17.1
   glycemic:
     gi: 36
     gl: 6
@@ -163,7 +163,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -6
@@ -178,19 +178,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.4
-    nr: 53.8
-    lim: 3.5
+    nrf: 52.9
+    nr: 56.6
+    lim: 3.6
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0.2
-      sodium: 0.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 73
+        pct: 72
       - name: "Greek yogurt"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -210,17 +210,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.83
+    load: 10.969
     ratios:
       oligos: 10.056
       fructose: 0.191
-      polyols: 0.836
-      lactose: 0.522
+      polyols: 0.837
+      lactose: 0.8
     perServing:
       fructan_g: 1.866
       gos_g: 0.374
       excessFructose_g: 0.029
-      lactose_g: 0.522
+      lactose_g: 0.8
       sorbitol_g: 0.001
       mannitol_g: 0.167
     method: FODMAP v1 (Varney 2017 cut-offs)

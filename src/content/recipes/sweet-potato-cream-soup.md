@@ -75,24 +75,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2125
-    protein_g: 17.2
+    energyKcal: 487
+    energyKj: 2039
+    protein_g: 16.9
     fat_g: 24.3
-    satFat_g: 10.4
-    carbs_g: 58.1
-    fiber_g: 5.4
-    sugar_g: 13.6
+    satFat_g: 10.3
+    carbs_g: 52.7
+    fiber_g: 5
+    sugar_g: 12.4
     sodium_mg: 422
-    availableCarb_g: 52.6
+    availableCarb_g: 47.7
   glycemic:
     gi: 43
-    gl: 23
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 3
@@ -105,23 +105,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 6
-    band: moderate
-    nrf: 46
-    nr: 59.8
-    lim: 13.8
+    score: 7
+    band: high
+    nrf: 47.6
+    nr: 62
+    lim: 14.4
     penalties:
-      satFat: 10.2
+      satFat: 10.6
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.8
     coverage: 1
     energySources:
-      - name: "sweet potatoes"
-        pct: 42
       - name: "aged cheese"
+        pct: 42
+      - name: "sweet potatoes"
         pct: 40
       - name: "plant-based cooking cream"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,24 +143,24 @@ nutrition:
     magnesium: 15
     folate: 12
   processing:
-    minimallyProcessedPct: 45.4
-    ultraProcessedPct: 15
+    minimallyProcessedPct: 42.7
+    ultraProcessedPct: 15.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.482
+    load: 9.479
     ratios:
       oligos: 9.429
-      fructose: 0.046
+      fructose: 0.041
       polyols: 0
       lactose: 0.06
     perServing:
       fructan_g: 1.653
       gos_g: 0.233
-      excessFructose_g: 0.007
+      excessFructose_g: 0.006
       lactose_g: 0.06
       sorbitol_g: 0
       mannitol_g: 0
@@ -171,6 +171,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

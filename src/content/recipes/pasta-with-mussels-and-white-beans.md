@@ -47,7 +47,7 @@ ingredients:
     quantity: 8
     item: cherry tomatoes
     grams: 120
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 1 bunch fresh parsley
@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -94,24 +94,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 492
-    energyKj: 2058
-    protein_g: 21.5
+    energyKcal: 485
+    energyKj: 2028
+    protein_g: 21.2
     fat_g: 13.6
-    satFat_g: 2
-    carbs_g: 77.8
+    satFat_g: 2.1
+    carbs_g: 75.3
     fiber_g: 12
-    sugar_g: 4.2
-    sodium_mg: 116
-    availableCarb_g: 65.8
+    sugar_g: 4.1
+    sodium_mg: 115
+    availableCarb_g: 63.3
   glycemic:
     gi: 45
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: -2
@@ -126,11 +126,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 42.8
-    lim: 3
+    nrf: 40.6
+    nr: 43.8
+    lim: 3.2
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 0
       sodium: 1
     coverage: 1
@@ -138,7 +138,7 @@ nutrition:
       - name: "whole-wheat pasta (preferably cavatelli or fusilli)"
         pct: 57
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "white beans"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,16 +147,16 @@ nutrition:
     manganese: 183
     vitB12: 159
     selenium: 150
-    vitK: 110
+    vitK: 109
     copper: 65
     zinc: 36
     niacin: 34
     magnesium: 33
-    iron: 31
     phosphorus: 31
+    iron: 30
     thiamin: 29
     folate: 27
-    vitC: 21
+    vitC: 22
     riboflavin: 19
     pantothenicAcid: 19
     vitB6: 17
@@ -171,14 +171,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.77
+    load: 4.772
     ratios:
-      oligos: 4.294
+      oligos: 4.296
       fructose: 0.952
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.798
+      fructan_g: 0.799
       gos_g: 0.309
       excessFructose_g: 0.143
       lactose_g: 0
@@ -188,7 +188,6 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

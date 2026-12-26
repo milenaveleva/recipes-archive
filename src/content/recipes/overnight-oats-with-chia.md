@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp chia seeds
@@ -53,19 +53,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 448
+    energyKcal: 106
+    energyKj: 443
     protein_g: 3.5
-    fat_g: 3.6
+    fat_g: 3.5
     satFat_g: 0.4
-    carbs_g: 17.2
+    carbs_g: 16.9
     fiber_g: 3.7
     sugar_g: 3.6
     sodium_mg: 42
-    availableCarb_g: 13.5
+    availableCarb_g: 13.3
   glycemic:
     gi: 57
-    gl: 8
+    gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
@@ -84,45 +84,45 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 43.9
-    lim: 9.1
+    nrf: 33.4
+    nr: 42.6
+    lim: 9.2
     penalties:
       satFat: 2
-      freeSugar: 5.4
+      freeSugar: 5.5
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 59
+        pct: 58
       - name: "chia seeds"
         pct: 23
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 12
-    manganese: 11
+    manganese: 30
+    copper: 18
     magnesium: 10
   processing:
-    minimallyProcessedPct: 91.8
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 91.7
+    ultraProcessedPct: 8.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.585
+    load: 1.597
     ratios:
-      oligos: 0.725
+      oligos: 0.749
       fructose: 1.223
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.11
-      gos_g: 0.108
+      fructan_g: 0.118
+      gos_g: 0.106
       excessFructose_g: 0.183
       lactose_g: 0
       sorbitol_g: 0
@@ -132,6 +132,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -140,8 +141,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

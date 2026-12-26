@@ -161,16 +161,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1172
-    protein_g: 13.3
+    energyKcal: 279
+    energyKj: 1166
+    protein_g: 13.2
     fat_g: 8.7
     satFat_g: 1.1
-    carbs_g: 42.1
+    carbs_g: 41.5
     fiber_g: 8.7
     sugar_g: 15.7
     sodium_mg: 371
-    availableCarb_g: 32.9
+    availableCarb_g: 32.3
   glycemic:
     gi: 38
     gl: 12
@@ -186,15 +186,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 63.9
-    nr: 72.7
+    nrf: 64.2
+    nr: 73
     lim: 8.8
     penalties:
       satFat: 2
@@ -203,11 +203,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "French lentils"
-        pct: 27
+        pct: 26
       - name: "tahini"
-        pct: 23
+        pct: 24
       - name: "Medjool dates"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -227,7 +227,7 @@ nutrition:
     pantothenicAcid: 15
     potassium: 15
   processing:
-    minimallyProcessedPct: 94.2
+    minimallyProcessedPct: 94.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,18 +235,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.277
+    load: 10.37
     ratios:
-      oligos: 3.343
-      fructose: 7.581
-      polyols: 1.022
+      oligos: 3.345
+      fructose: 7.579
+      polyols: 1.117
       lactose: 0.004
     perServing:
       fructan_g: 0.504
-      gos_g: 0.364
+      gos_g: 0.365
       excessFructose_g: 1.137
       lactose_g: 0.004
-      sorbitol_g: 0.219
+      sorbitol_g: 0.257
       mannitol_g: 0.19
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

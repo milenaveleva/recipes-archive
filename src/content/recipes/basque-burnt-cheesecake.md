@@ -100,9 +100,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1965
-    protein_g: 11.5
+    energyKcal: 473
+    energyKj: 1977
+    protein_g: 11.3
     fat_g: 35.7
     satFat_g: 19.1
     carbs_g: 26.5
@@ -131,21 +131,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.7
-    nr: 24.2
-    lim: 29.9
+    nrf: -5.8
+    nr: 23.9
+    lim: 29.7
     penalties:
-      satFat: 20.4
-      freeSugar: 7.9
+      satFat: 20.3
+      freeSugar: 7.8
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "mascarpone"
-        pct: 33
+        pct: 32
       - name: "cream cheese"
-        pct: 25
+        pct: 24
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,7 +161,7 @@ nutrition:
     copper: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 29.1
+    minimallyProcessedPct: 29.6
     ultraProcessedPct: 13.5
     band: moderately-processed
     method: NOVA (energy-weighted)

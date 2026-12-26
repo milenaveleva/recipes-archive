@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -126,24 +126,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2643
-    protein_g: 34.3
+    energyKcal: 625
+    energyKj: 2613
+    protein_g: 34.1
     fat_g: 31.2
-    satFat_g: 11.8
-    carbs_g: 58.2
+    satFat_g: 11.9
+    carbs_g: 57.1
     fiber_g: 10.7
-    sugar_g: 20.4
+    sugar_g: 20.2
     sodium_mg: 1833
-    availableCarb_g: 47.5
+    availableCarb_g: 46.4
   glycemic:
     gi: 25
-    gl: 12
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 45
   nutriScore:
     grade: B
     points: 1
@@ -158,21 +158,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
-    nr: 56.6
-    lim: 21.9
+    nrf: 34.8
+    nr: 57.1
+    lim: 22.3
     penalties:
-      satFat: 9.3
+      satFat: 9.5
       freeSugar: 0
-      sodium: 12.6
+      sodium: 12.8
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 26
+        pct: 24
       - name: "eggs"
-        pct: 23
+        pct: 22
       - name: "feta cheese"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -190,8 +190,8 @@ nutrition:
     vitC: 44
     vitB6: 44
     zinc: 42
-    vitE: 38
     thiamin: 38
+    vitE: 37
     vitA: 33
     calcium: 33
     potassium: 27
@@ -199,7 +199,7 @@ nutrition:
     niacin: 23
     vitD: 11
   processing:
-    minimallyProcessedPct: 64.6
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -224,7 +224,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

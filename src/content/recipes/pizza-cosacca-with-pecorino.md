@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 23.6
     milliliters: 25.8769
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 250 ml lukewarm water
@@ -114,15 +114,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1254
-    energyKj: 5245
-    protein_g: 56.5
+    energyKcal: 1196
+    energyKj: 5004
+    protein_g: 55.4
     fat_g: 41.4
-    satFat_g: 16.5
+    satFat_g: 16.7
     carbs_g: 162.9
     fiber_g: 25
     sugar_g: 7.9
-    sodium_mg: 1716
+    sodium_mg: 1715
     availableCarb_g: 137.9
   glycemic:
     gi: 64
@@ -139,27 +139,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 43.1
-    lim: 13.1
+    nrf: 31.4
+    nr: 45.2
+    lim: 13.8
     penalties:
-      satFat: 6.6
-      freeSugar: 0.5
-      sodium: 5.9
+      satFat: 7
+      freeSugar: 0.6
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 59
+        pct: 58
       - name: "aged pecorino"
         pct: 16
-      - name: "Parmesan"
+      - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -174,18 +174,18 @@ nutrition:
     calcium: 73
     zinc: 71
     folate: 55
-    iron: 54
+    iron: 53
     vitB6: 51
-    vitE: 46
+    vitE: 47
     potassium: 45
     riboflavin: 42
-    vitK: 40
+    vitK: 39
     pantothenicAcid: 32
     vitA: 19
     vitC: 17
     choline: 17
   processing:
-    minimallyProcessedPct: 69.2
+    minimallyProcessedPct: 69.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -193,15 +193,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.763
+    load: 12.769
     ratios:
-      oligos: 12.289
+      oligos: 12.295
       fructose: 0.914
       polyols: 0
       lactose: 0.033
     perServing:
       fructan_g: 2.689
-      gos_g: 0.716
+      gos_g: 0.717
       excessFructose_g: 0.137
       lactose_g: 0.033
       sorbitol_g: 0
@@ -213,7 +213,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

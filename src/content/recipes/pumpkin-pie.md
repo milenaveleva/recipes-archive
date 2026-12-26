@@ -28,20 +28,20 @@ ingredients:
   - raw: 5.5 tbsp extra virgin olive oil
     group: Pastry
     quantity: 5.5
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 74.3
-    milliliters: 81.3274
-    fdcId: 171413
+    grams: 100.4
+    milliliters: 110
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 tbsp ice-cold water
     group: Pastry
     quantity: 4
-    unit: tbsp
+    unit: AU tbsp
     item: ice-cold water
-    grams: 59.3
-    milliliters: 59.1472
+    grams: 80.1
+    milliliters: 80
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -141,15 +141,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1256
+    energyKcal: 330
+    energyKj: 1379
     protein_g: 4.1
-    fat_g: 14.2
-    satFat_g: 2.2
+    fat_g: 16.8
+    satFat_g: 2.7
     carbs_g: 41.2
     fiber_g: 1.4
     sugar_g: 25.4
-    sodium_mg: 28
+    sodium_mg: 27
     availableCarb_g: 39.7
   glycemic:
     gi: 63
@@ -161,31 +161,31 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 7
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 2
     band: poor
-    nrf: 15.3
-    nr: 29.5
-    lim: 14.1
+    nrf: 14.3
+    nr: 28
+    lim: 13.7
     penalties:
-      satFat: 3.6
-      freeSugar: 10.1
+      satFat: 4.1
+      freeSugar: 9.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 27
       - name: "brown rice flour"
-        pct: 21
+        pct: 19
       - name: "honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -193,13 +193,13 @@ nutrition:
   micronutrients:
     manganese: 42
     vitA: 32
-    vitE: 21
+    vitE: 25
     pantothenicAcid: 12
     copper: 12
   processing:
-    minimallyProcessedPct: 68.7
-    ultraProcessedPct: 16.7
-    band: moderately-processed
+    minimallyProcessedPct: 71.3
+    ultraProcessedPct: 15.4
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -226,6 +226,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

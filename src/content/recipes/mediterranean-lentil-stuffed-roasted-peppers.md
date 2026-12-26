@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried oregano
@@ -119,27 +119,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1496
-    protein_g: 19.2
+    energyKcal: 357
+    energyKj: 1492
+    protein_g: 18.5
     fat_g: 17.8
-    satFat_g: 8
-    carbs_g: 34.3
+    satFat_g: 8.1
+    carbs_g: 33.8
     fiber_g: 6.5
     sugar_g: 13
     sodium_mg: 506
-    availableCarb_g: 27.8
+    availableCarb_g: 27.3
   glycemic:
-    gi: 22
+    gi: 21
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 37
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -151,11 +151,11 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 98
-    nr: 115.3
-    lim: 17.3
+    nrf: 97.4
+    nr: 114.9
+    lim: 17.5
     penalties:
-      satFat: 11.1
+      satFat: 11.3
       freeSugar: 0
       sodium: 6.2
     coverage: 1
@@ -163,7 +163,7 @@ nutrition:
       - name: "mozzarella cheese"
         pct: 27
       - name: "lentils"
-        pct: 20
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,8 +171,8 @@ nutrition:
   micronutrients:
     vitC: 223
     vitB6: 45
-    copper: 43
-    vitE: 36
+    copper: 44
+    vitE: 35
     manganese: 35
     riboflavin: 33
     folate: 26
@@ -190,7 +190,7 @@ nutrition:
     magnesium: 14
     selenium: 10
   processing:
-    minimallyProcessedPct: 52.5
+    minimallyProcessedPct: 52.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -198,17 +198,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.288
+    load: 9.326
     ratios:
       oligos: 7.687
       fructose: 2.909
       polyols: 0.279
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 1.392
       gos_g: 0.236
       excessFructose_g: 0.436
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0.056
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -218,7 +218,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

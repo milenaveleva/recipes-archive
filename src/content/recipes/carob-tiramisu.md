@@ -191,8 +191,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 977
-    energyKj: 4086
+    energyKcal: 1022
+    energyKj: 4276
     protein_g: 21.5
     fat_g: 51.7
     satFat_g: 18.1
@@ -211,31 +211,31 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 1.8
-    nr: 26
-    lim: 24.2
+    nrf: 1.6
+    nr: 24.7
+    lim: 23.1
     penalties:
-      satFat: 9.3
-      freeSugar: 14.4
+      satFat: 8.9
+      freeSugar: 13.7
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "raw cashews"
         pct: 33
       - name: "raw honey"
-        pct: 26
-      - name: "oat flour"
+        pct: 27
+      - name: "coconut cream"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -248,7 +248,7 @@ nutrition:
     selenium: 44
     iron: 42
     thiamin: 39
-    vitE: 36
+    vitE: 35
     vitB6: 21
     riboflavin: 19
     vitK: 18
@@ -258,7 +258,7 @@ nutrition:
     calcium: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -266,11 +266,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.968
+    load: 36.956
     ratios:
       oligos: 8.577
       fructose: 32.614
-      polyols: 0.065
+      polyols: 0.053
       lactose: 0
     perServing:
       fructan_g: 0.735
@@ -278,13 +278,12 @@ nutrition:
       excessFructose_g: 4.892
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.011
+      mannitol_g: 0.009
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

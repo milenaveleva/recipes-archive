@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 g whole-wheat semolina
@@ -65,7 +65,7 @@ ingredients:
     group: For the soufflé
     item: zest of 1 organic lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 50 g raisins
@@ -116,12 +116,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2286
-    protein_g: 27.7
+    energyKcal: 548
+    energyKj: 2294
+    protein_g: 26.9
     fat_g: 29
-    satFat_g: 11.4
-    carbs_g: 44.5
+    satFat_g: 11.6
+    carbs_g: 44.6
     fiber_g: 2.4
     sugar_g: 28.7
     sodium_mg: 180
@@ -141,25 +141,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 9.2
+    nrf: 9.1
     nr: 26.9
-    lim: 17.6
+    lim: 17.7
     penalties:
-      satFat: 10.5
+      satFat: 10.6
       freeSugar: 5.7
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
       - name: "eggs"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,9 +168,9 @@ nutrition:
     selenium: 33
     choline: 22
     riboflavin: 20
+    vitE: 17
     copper: 17
     manganese: 16
-    vitE: 15
     vitB12: 15
     calcium: 15
     pantothenicAcid: 14
@@ -181,24 +181,24 @@ nutrition:
     potassium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 8.6
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 8.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.597
+    load: 12.601
     ratios:
-      oligos: 1.423
-      fructose: 9.954
-      polyols: 0
+      oligos: 1.42
+      fructose: 9.959
+      polyols: 0.001
       lactose: 3.863
     perServing:
-      fructan_g: 0.184
+      fructan_g: 0.183
       gos_g: 0.231
-      excessFructose_g: 1.493
+      excessFructose_g: 1.494
       lactose_g: 3.863
       sorbitol_g: 0
       mannitol_g: 0
@@ -208,6 +208,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

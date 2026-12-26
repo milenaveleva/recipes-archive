@@ -96,7 +96,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground turmeric
@@ -160,19 +160,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 773
-    energyKj: 3236
-    protein_g: 29.7
-    fat_g: 17.3
-    satFat_g: 6.6
-    carbs_g: 133.1
-    fiber_g: 17.3
-    sugar_g: 13.1
+    energyKcal: 743
+    energyKj: 3109
+    protein_g: 28.8
+    fat_g: 17
+    satFat_g: 6.7
+    carbs_g: 127.2
+    fiber_g: 16.9
+    sugar_g: 12.6
     sodium_mg: 628
-    availableCarb_g: 115.2
+    availableCarb_g: 110.2
   glycemic:
     gi: 51
-    gl: 59
+    gl: 56
     giBand: low
     glBand: high
     glBasis: meal
@@ -192,19 +192,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33
-    nr: 40.9
-    lim: 7.9
+    nrf: 33.7
+    nr: 42
+    lim: 8.3
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 36
       - name: "red lentils"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -225,11 +225,11 @@ nutrition:
     potassium: 29
     selenium: 27
     vitC: 25
-    vitE: 22
+    vitE: 21
     riboflavin: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -237,16 +237,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.981
+    load: 13.97
     ratios:
-      oligos: 12.712
-      fructose: 2.537
-      polyols: 0
+      oligos: 12.717
+      fructose: 2.504
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 2.118
-      gos_g: 0.801
-      excessFructose_g: 0.381
+      gos_g: 0.802
+      excessFructose_g: 0.376
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 114.8
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -52,19 +52,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 820
-    protein_g: 4.1
-    fat_g: 5.1
-    satFat_g: 0.7
-    carbs_g: 34.8
-    fiber_g: 2.3
-    sugar_g: 2.2
+    energyKcal: 183
+    energyKj: 767
+    protein_g: 3.9
+    fat_g: 5
+    satFat_g: 0.8
+    carbs_g: 31.7
+    fiber_g: 2.2
+    sugar_g: 2.1
     sodium_mg: 19
-    availableCarb_g: 32.5
+    availableCarb_g: 29.5
   glycemic:
     gi: 73
-    gl: 24
+    gl: 21
     giBand: high
     glBand: high
     glBasis: portion
@@ -81,21 +81,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.8
-    nr: 33.1
-    lim: 2.3
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 35.1
+    lim: 2.6
     penalties:
-      satFat: 1.9
+      satFat: 2.2
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 73
+        pct: 70
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
       - name: "oat milk"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -105,12 +105,12 @@ nutrition:
     copper: 20
     potassium: 15
     manganese: 13
-    thiamin: 11
     niacin: 11
+    thiamin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 93.3
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 92.9
+    ultraProcessedPct: 7.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -135,6 +135,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

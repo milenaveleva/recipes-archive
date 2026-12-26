@@ -47,8 +47,8 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 57
-    fdcId: 171413
+    grams: 54
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves fresh garlic
@@ -79,27 +79,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2266
-    protein_g: 18.6
-    fat_g: 20.9
-    satFat_g: 5
-    carbs_g: 77.6
+    energyKcal: 534
+    energyKj: 2236
+    protein_g: 18.5
+    fat_g: 20.2
+    satFat_g: 5.1
+    carbs_g: 75.1
     fiber_g: 10.7
-    sugar_g: 5.7
-    sodium_mg: 264
-    availableCarb_g: 66.9
+    sugar_g: 5.6
+    sodium_mg: 263
+    availableCarb_g: 64.3
   glycemic:
     gi: 50
-    gl: 34
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -112,10 +112,10 @@ nutrition:
     score: 7
     band: high
     nrf: 50.2
-    nr: 57
-    lim: 6.7
+    nr: 57.1
+    lim: 6.9
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0
       sodium: 2.1
     coverage: 1
@@ -125,7 +125,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "butternut squash"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -136,9 +136,9 @@ nutrition:
     niacin: 39
     magnesium: 35
     phosphorus: 32
-    vitE: 31
     vitC: 30
     thiamin: 30
+    vitE: 29
     zinc: 28
     pantothenicAcid: 26
     vitB6: 25
@@ -147,7 +147,7 @@ nutrition:
     folate: 18
     riboflavin: 17
     potassium: 14
-    vitK: 11
+    vitK: 10
   processing:
     minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
@@ -157,17 +157,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.713
+    load: 11.769
     ratios:
       oligos: 3.377
       fructose: 0.356
-      polyols: 9.656
-      lactose: 0.023
+      polyols: 9.657
+      lactose: 0.135
     perServing:
       fructan_g: 0.671
       gos_g: 0.06
       excessFructose_g: 0.053
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 1.931
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -180,6 +180,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

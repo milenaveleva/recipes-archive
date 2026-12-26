@@ -191,24 +191,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1531
-    protein_g: 19.5
+    energyKcal: 357
+    energyKj: 1496
+    protein_g: 19.2
     fat_g: 7.2
     satFat_g: 0.9
-    carbs_g: 61.6
+    carbs_g: 60
     fiber_g: 12.1
-    sugar_g: 14.5
+    sugar_g: 14.3
     sodium_mg: 152
-    availableCarb_g: 49.5
+    availableCarb_g: 47.9
   glycemic:
     gi: 38
-    gl: 19
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -6
@@ -223,19 +223,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.5
-    nr: 81.9
-    lim: 3.4
+    nrf: 80.1
+    nr: 83.6
+    lim: 3.5
     penalties:
-      satFat: 1.2
+      satFat: 1.3
       freeSugar: 0.4
-      sodium: 1.8
+      sodium: 1.9
     coverage: 0.81
     energySources:
       - name: "red lentils"
-        pct: 47
+        pct: 45
       - name: "wheat germ"
-        pct: 14
+        pct: 15
       - name: "sunflower seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -259,7 +259,7 @@ nutrition:
     niacin: 18
     pantothenicAcid: 16
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

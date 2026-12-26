@@ -124,24 +124,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1734
-    protein_g: 22.1
+    energyKcal: 392
+    energyKj: 1642
+    protein_g: 21.6
     fat_g: 2.8
     satFat_g: 0.6
-    carbs_g: 79.9
-    fiber_g: 13
-    sugar_g: 8.8
+    carbs_g: 76.7
+    fiber_g: 12.8
+    sugar_g: 8.5
     sodium_mg: 1382
-    availableCarb_g: 66.9
+    availableCarb_g: 63.9
   glycemic:
     gi: 32
-    gl: 22
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 1
@@ -156,20 +156,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.7
-    nr: 64.7
-    lim: 15.9
+    nrf: 51
+    nr: 67.8
+    lim: 16.8
     penalties:
       satFat: 0.7
-      freeSugar: 0.7
-      sodium: 14.5
+      freeSugar: 0.8
+      sodium: 15.3
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 62
+        pct: 61
       - name: "hulled barley"
         pct: 18
-      - name: "carrots"
+      - name: "vegetable broth"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -192,7 +192,7 @@ nutrition:
     selenium: 17
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 94.6
+    minimallyProcessedPct: 93.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,24 +200,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.672
+    load: 20.262
     ratios:
-      oligos: 19.053
+      oligos: 19.075
       fructose: 0.627
-      polyols: 0.61
+      polyols: 1.746
       lactose: 0
     perServing:
-      fructan_g: 3.49
-      gos_g: 0.776
+      fructan_g: 3.492
+      gos_g: 0.779
       excessFructose_g: 0.094
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.122
+      sorbitol_g: 0.066
+      mannitol_g: 0.633
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

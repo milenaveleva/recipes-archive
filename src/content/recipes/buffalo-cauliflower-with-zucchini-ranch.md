@@ -202,24 +202,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 562
-    energyKj: 2350
+    energyKcal: 585
+    energyKj: 2449
     protein_g: 12.5
     fat_g: 5.7
     satFat_g: 1.1
-    carbs_g: 128
+    carbs_g: 131.1
     fiber_g: 15.8
-    sugar_g: 32.6
+    sugar_g: 32.4
     sodium_mg: 150
-    availableCarb_g: 106.9
+    availableCarb_g: 110
   glycemic:
     gi: 64
-    gl: 68
+    gl: 71
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 18
   nutriScore:
     grade: A
     points: -3
@@ -234,21 +234,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.7
-    nr: 74.6
-    lim: 9
+    nrf: 63
+    nr: 71.6
+    lim: 8.6
     penalties:
       satFat: 1
-      freeSugar: 6.8
-      sodium: 1.2
+      freeSugar: 6.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 51
+        pct: 52
       - name: "head cauliflower"
         pct: 12
       - name: "raw honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -273,7 +273,7 @@ nutrition:
     selenium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 95.2
+    minimallyProcessedPct: 95
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -281,14 +281,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 65.81
+    load: 65.819
     ratios:
-      oligos: 15.317
+      oligos: 15.334
       fructose: 11.256
       polyols: 46.895
       lactose: 0
     perServing:
-      fructan_g: 2.769
+      fructan_g: 2.772
       gos_g: 0.402
       excessFructose_g: 1.688
       lactose_g: 0

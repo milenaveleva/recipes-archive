@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 105
     milliliters: 114.5977
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 25 g fresh yeast
@@ -130,10 +130,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 224
-    energyKj: 937
+    energyKj: 936
     protein_g: 5.2
     fat_g: 7.7
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 35.1
     fiber_g: 3.3
     sugar_g: 13.5
@@ -160,21 +160,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 29.6
-    lim: 13.7
+    nrf: 15.9
+    nr: 29.9
+    lim: 14
     penalties:
-      satFat: 2.5
-      freeSugar: 11
+      satFat: 2.7
+      freeSugar: 11.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 46
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 23
       - name: "honey"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -182,10 +182,10 @@ nutrition:
     copper: 19
     selenium: 14
     thiamin: 13
+    vitE: 11
     niacin: 11
     magnesium: 11
     zinc: 11
-    vitE: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 96.8
@@ -196,16 +196,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.493
+    load: 6.678
     ratios:
       oligos: 1.476
-      fructose: 5.202
+      fructose: 5.388
       polyols: 0.553
       lactose: 0
     perServing:
       fructan_g: 0.326
       gos_g: 0.108
-      excessFructose_g: 0.78
+      excessFructose_g: 0.808
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.111
@@ -215,11 +215,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

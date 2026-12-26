@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp pink peppercorns
@@ -91,14 +91,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1439
-    protein_g: 13.6
+    energyKcal: 338
+    energyKj: 1416
+    protein_g: 13.3
     fat_g: 22.8
     satFat_g: 9.4
-    carbs_g: 22.1
-    fiber_g: 5.2
-    sugar_g: 3
+    carbs_g: 23.1
+    fiber_g: 6.1
+    sugar_g: 3.1
     sodium_mg: 412
     availableCarb_g: 17
   glycemic:
@@ -111,33 +111,33 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 5
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 4
     band: low
-    nrf: 26.2
-    nr: 46
-    lim: 19.8
+    nrf: 28.2
+    nr: 48.4
+    lim: 20.2
     penalties:
-      satFat: 13.6
-      freeSugar: 0.9
-      sodium: 5.2
+      satFat: 13.9
+      freeSugar: 1
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "Camembert cheeses"
         pct: 38
       - name: "slices whole-wheat sourdough bread"
-        pct: 29
+        pct: 28
       - name: "avocados"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -147,11 +147,11 @@ nutrition:
     riboflavin: 26
     copper: 25
     vitA: 24
+    vitC: 22
     folate: 21
     calcium: 21
     phosphorus: 21
     vitK: 20
-    vitC: 19
     niacin: 19
     zinc: 19
     vitE: 18
@@ -160,24 +160,24 @@ nutrition:
     magnesium: 14
     vitB12: 12
   processing:
-    minimallyProcessedPct: 32.2
-    ultraProcessedPct: 29.3
+    minimallyProcessedPct: 33.6
+    ultraProcessedPct: 28.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.897
+    load: 3.508
     ratios:
       oligos: 0.635
-      fructose: 3.578
+      fructose: 3.189
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.109
       gos_g: 0.08
-      excessFructose_g: 0.537
+      excessFructose_g: 0.478
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0

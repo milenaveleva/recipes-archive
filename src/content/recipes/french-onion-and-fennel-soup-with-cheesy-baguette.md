@@ -96,9 +96,9 @@ ingredients:
     quantity: 4.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 64
+    grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -132,16 +132,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2273
-    protein_g: 20.2
-    fat_g: 28.4
-    satFat_g: 9.4
-    carbs_g: 55.2
+    energyKcal: 530
+    energyKj: 2217
+    protein_g: 19.5
+    fat_g: 27.6
+    satFat_g: 9.5
+    carbs_g: 55.1
     fiber_g: 8.4
     sugar_g: 10.9
     sodium_mg: 1216
-    availableCarb_g: 46.8
+    availableCarb_g: 46.7
   glycemic:
     gi: 49
     gl: 23
@@ -164,13 +164,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21
-    nr: 39.6
-    lim: 18.6
+    nrf: 20.5
+    nr: 39.8
+    lim: 19.2
     penalties:
-      satFat: 8.7
+      satFat: 9
       freeSugar: 0.3
-      sodium: 9.7
+      sodium: 10
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -193,7 +193,7 @@ nutrition:
     riboflavin: 23
     niacin: 23
     vitB6: 23
-    vitE: 22
+    vitE: 19
     magnesium: 19
     phosphorus: 18
     potassium: 18
@@ -201,7 +201,7 @@ nutrition:
     pantothenicAcid: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 43.5
+    minimallyProcessedPct: 43.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -209,15 +209,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.933
+    load: 31.942
     ratios:
-      oligos: 31.729
+      oligos: 31.739
       fructose: 0.091
       polyols: 0.317
       lactose: 0
     perServing:
       fructan_g: 5.933
-      gos_g: 0.505
+      gos_g: 0.507
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0

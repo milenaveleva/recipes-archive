@@ -38,9 +38,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 15 g fresh yeast
@@ -76,10 +76,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 677
+    energyKcal: 153
+    energyKj: 639
     protein_g: 5.8
-    fat_g: 2.9
+    fat_g: 2.7
     satFat_g: 0.4
     carbs_g: 28.3
     fiber_g: 4.1
@@ -105,14 +105,14 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.7
-    nr: 33.8
-    lim: 3
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 35.8
+    lim: 3.2
     penalties:
-      satFat: 1.3
-      freeSugar: 1.7
+      satFat: 1.4
+      freeSugar: 1.8
       sodium: 0
     coverage: 1
     energySources:
@@ -158,7 +158,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

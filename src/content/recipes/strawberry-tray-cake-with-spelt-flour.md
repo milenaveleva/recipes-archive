@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: fresh or frozen strawberries
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 5½ tbsp extra virgin olive oil
@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -98,19 +98,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
+    energyKcal: 282
+    energyKj: 1181
     protein_g: 6.9
-    fat_g: 10.4
-    satFat_g: 1.6
+    fat_g: 10.3
+    satFat_g: 1.7
     carbs_g: 42.6
-    fiber_g: 4.3
-    sugar_g: 11.2
+    fiber_g: 4.4
+    sugar_g: 11.4
     sodium_mg: 102
     availableCarb_g: 38.2
   glycemic:
     gi: 59
-    gl: 23
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
@@ -129,12 +129,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 33.9
-    lim: 10.3
+    nrf: 25.3
+    nr: 35.7
+    lim: 10.4
     penalties:
-      satFat: 2.8
-      freeSugar: 5.9
+      satFat: 3
+      freeSugar: 5.8
       sodium: 1.6
     coverage: 1
     energySources:
@@ -142,35 +142,35 @@ nutrition:
         pct: 50
       - name: "extra virgin olive oil"
         pct: 24
-      - name: "eggs"
-        pct: 5
+      - name: "runny honey"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 17
+    vitC: 21
     magnesium: 13
-    vitE: 11
+    vitE: 12
     iron: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 6.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.384
+    load: 4.684
     ratios:
       oligos: 1.994
-      fructose: 4.378
+      fructose: 3.678
       polyols: 0
       lactose: 0.018
     perServing:
       fructan_g: 0.394
       gos_g: 0.204
-      excessFructose_g: 0.657
+      excessFructose_g: 0.552
       lactose_g: 0.018
       sorbitol_g: 0
       mannitol_g: 0

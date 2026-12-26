@@ -94,7 +94,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 1 lime
@@ -117,19 +117,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 575
-    energyKj: 2407
-    protein_g: 33.9
-    fat_g: 18.7
-    satFat_g: 9.7
-    carbs_g: 69.4
-    fiber_g: 4
-    sugar_g: 4.8
-    sodium_mg: 1255
-    availableCarb_g: 65.4
+    energyKcal: 503
+    energyKj: 2104
+    protein_g: 28.1
+    fat_g: 14.6
+    satFat_g: 9
+    carbs_g: 66.7
+    fiber_g: 3.9
+    sugar_g: 4.9
+    sodium_mg: 1256
+    availableCarb_g: 62.8
   glycemic:
-    gi: 64
-    gl: 42
+    gi: 65
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
@@ -142,70 +142,70 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 39.3
-    lim: 18.7
+    nrf: 22.7
+    nr: 43.5
+    lim: 20.8
     penalties:
-      satFat: 8.4
-      freeSugar: 0.9
-      sodium: 9.5
+      satFat: 9
+      freeSugar: 1
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 51
-      - name: "cod fillet"
-        pct: 17
+        pct: 54
       - name: "reduced-fat coconut milk"
+        pct: 17
+      - name: "cod fillet"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 126
-    vitK: 118
+    vitK: 119
+    copper: 45
     magnesium: 44
-    copper: 44
     selenium: 41
     niacin: 37
     thiamin: 32
-    vitB6: 30
+    vitB6: 31
     phosphorus: 27
     iron: 25
     zinc: 22
     pantothenicAcid: 21
     vitA: 20
-    folate: 19
+    folate: 20
     potassium: 19
-    vitE: 17
-    riboflavin: 17
+    vitC: 18
+    riboflavin: 18
     choline: 16
-    vitC: 12
+    vitE: 15
   processing:
-    minimallyProcessedPct: 82.7
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 3.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.829
+    load: 2.817
     ratios:
-      oligos: 2.266
-      fructose: 1.044
-      polyols: 0.083
+      oligos: 2.282
+      fructose: 1.06
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.423
-      gos_g: 0.075
-      excessFructose_g: 0.157
+      gos_g: 0.078
+      excessFructose_g: 0.159
       lactose_g: 0
-      sorbitol_g: 0.017
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -213,9 +213,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

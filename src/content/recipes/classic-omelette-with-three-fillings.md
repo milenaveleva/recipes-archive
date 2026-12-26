@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp chopped chives, to garnish
@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g red bell pepper
@@ -113,16 +113,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2282
-    protein_g: 28.6
+    energyKcal: 540
+    energyKj: 2258
+    protein_g: 28.1
     fat_g: 42.7
-    satFat_g: 12.9
-    carbs_g: 12.7
+    satFat_g: 13.2
+    carbs_g: 12.6
     fiber_g: 2.8
-    sugar_g: 6.9
-    sodium_mg: 419
-    availableCarb_g: 9.4
+    sugar_g: 7.5
+    sodium_mg: 418
+    availableCarb_g: 8.7
   glycemic:
     gi: 10
     gl: 1
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 59.3
-    lim: 15.2
+    nrf: 43.6
+    nr: 59.2
+    lim: 15.6
     penalties:
-      satFat: 11.9
+      satFat: 12.3
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 39
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "sliced Cheddar or Gouda"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,7 +172,7 @@ nutrition:
     vitA: 52
     phosphorus: 42
     copper: 40
-    vitE: 39
+    vitE: 37
     zinc: 33
     vitB6: 32
     vitK: 27
@@ -191,30 +191,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.904
+    load: 3.33
     ratios:
       oligos: 0.902
-      fructose: 1.744
-      polyols: 1.691
+      fructose: 1.413
+      polyols: 1.447
       lactose: 0.036
     perServing:
       fructan_g: 0.18
       gos_g: 0
-      excessFructose_g: 0.262
+      excessFructose_g: 0.212
       lactose_g: 0.036
-      sorbitol_g: 0.052
-      mannitol_g: 0.624
+      sorbitol_g: 0.051
+      mannitol_g: 0.528
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -41,8 +41,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1213
+    energyKcal: 291
+    energyKj: 1217
     protein_g: 3.8
     fat_g: 1.5
     satFat_g: 0.3
@@ -72,7 +72,7 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.2
+    nrf: 14.1
     nr: 14.8
     lim: 0.6
     penalties:
@@ -82,7 +82,7 @@ nutrition:
     coverage: 0.92
     energySources:
       - name: "brown rice flour"
-        pct: 68
+        pct: 67
       - name: "potato starch"
         pct: 25
       - name: "tapioca starch"
@@ -126,10 +126,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

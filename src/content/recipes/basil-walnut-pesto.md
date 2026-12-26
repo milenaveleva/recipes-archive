@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 280
+    energyKcal: 68
+    energyKj: 283
     protein_g: 1.8
     fat_g: 6
     satFat_g: 0.5
@@ -87,26 +87,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 46.9
+    nrf: 42
+    nr: 46.4
     lim: 4.4
     penalties:
-      satFat: 4.1
+      satFat: 4
       freeSugar: 0.3
-      sodium: 0.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 92
+        pct: 91
       - name: "basil leaves"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -122,11 +122,11 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.845
+    load: 0.846
     ratios:
       oligos: 0.825
       fructose: 0.041
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.165

@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 140
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: raw
   - raw: 40 g unsalted pistachios
@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 g honey
@@ -140,16 +140,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1650
+    energyKcal: 400
+    energyKj: 1674
     protein_g: 8.7
-    fat_g: 25.9
-    satFat_g: 7.2
-    carbs_g: 35.5
+    fat_g: 25.8
+    satFat_g: 7.3
+    carbs_g: 35.3
     fiber_g: 4
     sugar_g: 20.2
     sodium_mg: 27
-    availableCarb_g: 31.5
+    availableCarb_g: 31.2
   glycemic:
     gi: 56
     gl: 18
@@ -159,8 +159,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -171,52 +171,54 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.9
-    nr: 32.9
-    lim: 19
+    nrf: 13.3
+    nr: 32.1
+    lim: 18.8
     penalties:
       satFat: 9.1
-      freeSugar: 9.5
+      freeSugar: 9.4
       sodium: 0.3
     coverage: 0.98
     energySources:
       - name: "white chocolate"
         pct: 27
       - name: "quick-cooking rolled oats"
-        pct: 14
+        pct: 13
       - name: "cashews"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 51
+    copper: 57
+    manganese: 42
     vitK: 37
     vitE: 29
-    manganese: 26
     magnesium: 24
+    phosphorus: 18
     riboflavin: 15
-    iron: 15
-    phosphorus: 15
-    zinc: 12
+    zinc: 15
+    iron: 14
+    thiamin: 13
     vitC: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 64.2
-    ultraProcessedPct: 34.9
+    minimallyProcessedPct: 64.4
+    ultraProcessedPct: 34.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.273
+    load: 3.294
     ratios:
-      oligos: 2.212
+      oligos: 2.233
       fructose: 2.117
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.202
-      gos_g: 0.459
+      fructan_g: 0.209
+      gos_g: 0.458
       excessFructose_g: 0.318
       lactose_g: 0
       sorbitol_g: 0.001
@@ -226,6 +228,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -233,8 +236,11 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

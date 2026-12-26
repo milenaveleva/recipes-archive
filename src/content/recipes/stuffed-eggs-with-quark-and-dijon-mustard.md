@@ -74,16 +74,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1983
+    energyKcal: 461
+    energyKj: 1929
     protein_g: 34.9
     fat_g: 23.5
     satFat_g: 9.3
-    carbs_g: 29.2
+    carbs_g: 29.5
     fiber_g: 4.1
     sugar_g: 5.2
     sodium_mg: 685
-    availableCarb_g: 25.1
+    availableCarb_g: 25.4
   glycemic:
     gi: 48
     gl: 12
@@ -91,7 +91,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 3
@@ -106,21 +106,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.4
-    nr: 46.5
-    lim: 17.1
+    nrf: 30.2
+    nr: 47.8
+    lim: 17.6
     penalties:
-      satFat: 9.9
-      freeSugar: 0.9
-      sodium: 6.3
+      satFat: 10.1
+      freeSugar: 1
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 45
       - name: "slices whole-wheat bread"
-        pct: 32
+        pct: 31
       - name: "semi-fat quark"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -146,15 +146,15 @@ nutrition:
     vitD: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 68.1
-    ultraProcessedPct: 31.9
+    minimallyProcessedPct: 68.8
+    ultraProcessedPct: 31.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.949
+    load: 5.95
     ratios:
       oligos: 0.896
       fructose: 4.56
@@ -171,10 +171,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

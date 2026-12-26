@@ -80,8 +80,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 76
-    energyKj: 319
+    energyKcal: 77
+    energyKj: 324
     protein_g: 2.1
     fat_g: 3.7
     satFat_g: 0.5
@@ -112,19 +112,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.7
-    nr: 23.5
-    lim: 28.2
+    nrf: -4.6
+    nr: 23.1
+    lim: 27.7
     penalties:
-      satFat: 3.5
-      freeSugar: 11.4
-      sodium: 13.3
+      satFat: 3.4
+      freeSugar: 11.2
+      sodium: 13.1
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 56
+        pct: 57
       - name: "honey"
-        pct: 21
+        pct: 23
       - name: "white miso"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -140,16 +140,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.321
+    load: 2.318
     ratios:
       oligos: 0.937
-      fructose: 1.852
+      fructose: 1.849
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.155
       gos_g: 0.081
-      excessFructose_g: 0.278
+      excessFructose_g: 0.277
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

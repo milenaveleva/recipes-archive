@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g honey
@@ -111,19 +111,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2088
-    protein_g: 12.9
+    energyKcal: 487
+    energyKj: 2039
+    protein_g: 12.7
     fat_g: 31.5
-    satFat_g: 5.1
-    carbs_g: 42.9
-    fiber_g: 5.1
-    sugar_g: 12.7
+    satFat_g: 5.4
+    carbs_g: 40.8
+    fiber_g: 4.9
+    sugar_g: 12.5
     sodium_mg: 94
-    availableCarb_g: 37.8
+    availableCarb_g: 35.9
   glycemic:
     gi: 68
-    gl: 26
+    gl: 24
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -136,33 +136,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 25.4
-    nr: 35.4
-    lim: 10
+    nrf: 24.9
+    nr: 35.5
+    lim: 10.6
     penalties:
-      satFat: 5.1
-      freeSugar: 4.1
+      satFat: 5.5
+      freeSugar: 4.2
       sodium: 0.8
     coverage: 0.9
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 35
       - name: "potatoes"
-        pct: 19
+        pct: 17
       - name: "plant-based cooking cream"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 45
-    vitE: 40
+    copper: 46
+    vitE: 38
     selenium: 35
     manganese: 35
     vitB6: 30
@@ -172,8 +172,8 @@ nutrition:
     vitC: 23
     phosphorus: 21
     niacin: 20
-    iron: 18
     potassium: 18
+    iron: 17
     zinc: 17
     vitB12: 16
     vitD: 15
@@ -183,19 +183,19 @@ nutrition:
     thiamin: 13
     folate: 12
   processing:
-    minimallyProcessedPct: 84.8
-    ultraProcessedPct: 15.2
+    minimallyProcessedPct: 84.3
+    ultraProcessedPct: 15.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.573
+    load: 5.481
     ratios:
       oligos: 1.526
       fructose: 4.325
-      polyols: 0.485
+      polyols: 0.393
       lactose: 0
     perServing:
       fructan_g: 0.148
@@ -203,17 +203,16 @@ nutrition:
       excessFructose_g: 0.649
       lactose_g: 0
       sorbitol_g: 0.013
-      mannitol_g: 0.084
+      mannitol_g: 0.066
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

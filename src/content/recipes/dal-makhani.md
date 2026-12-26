@@ -100,7 +100,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -195,7 +195,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 150 ml plant-based cooking cream
@@ -218,19 +218,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 709
-    energyKj: 2966
-    protein_g: 35.8
+    energyKcal: 672
+    energyKj: 2810
+    protein_g: 35.1
     fat_g: 22
-    satFat_g: 2.8
-    carbs_g: 97.5
-    fiber_g: 21
-    sugar_g: 7.7
+    satFat_g: 3.1
+    carbs_g: 93.8
+    fiber_g: 20.9
+    sugar_g: 7.3
     sodium_mg: 39
-    availableCarb_g: 76.5
+    availableCarb_g: 72.9
   glycemic:
     gi: 34
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -248,13 +248,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
-    nr: 48.8
-    lim: 2.3
+    score: 7
+    band: high
+    nrf: 48.5
+    nr: 51.1
+    lim: 2.6
     penalties:
-      satFat: 2
+      satFat: 2.3
       freeSugar: 0
       sodium: 0.2
     coverage: 1
@@ -262,16 +262,16 @@ nutrition:
       - name: "black lentils"
         pct: 37
       - name: "red kidney beans"
-        pct: 29
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 102
     copper: 95
     folate: 72
-    iron: 61
+    iron: 60
     thiamin: 59
     phosphorus: 38
     zinc: 38
@@ -287,24 +287,24 @@ nutrition:
     niacin: 19
     calcium: 11
   processing:
-    minimallyProcessedPct: 91.5
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 90.9
+    ultraProcessedPct: 8.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.175
+    load: 18.159
     ratios:
       oligos: 17.073
-      fructose: 2.202
-      polyols: 0.003
+      fructose: 2.168
+      polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 2.686
       gos_g: 1.534
-      excessFructose_g: 0.33
+      excessFructose_g: 0.325
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0

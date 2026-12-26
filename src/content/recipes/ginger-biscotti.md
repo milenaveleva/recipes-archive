@@ -104,8 +104,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 587
+    energyKcal: 142
+    energyKj: 593
     protein_g: 1.9
     fat_g: 5.8
     satFat_g: 0.6
@@ -136,35 +136,35 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.2
-    nr: 18.3
-    lim: 15.1
+    nrf: 3.1
+    nr: 18.1
+    lim: 15
     penalties:
-      satFat: 2.3
-      freeSugar: 11.8
+      satFat: 2.2
+      freeSugar: 11.7
       sodium: 1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 40
+        pct: 39
       - name: "canola oil"
         pct: 30
       - name: "honey"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 28
   processing:
-    minimallyProcessedPct: 91.6
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 91.8
+    ultraProcessedPct: 8.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.887
+    load: 0.886
     ratios:
       oligos: 0.039
       fructose: 0.867
@@ -186,7 +186,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -40,7 +40,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: juice and grated zest of ½ lemon
@@ -58,11 +58,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 958
+    energyKcal: 231
+    energyKj: 968
     protein_g: 3.5
-    fat_g: 14.4
-    satFat_g: 2.1
+    fat_g: 14.3
+    satFat_g: 2.3
     carbs_g: 25
     fiber_g: 6
     sugar_g: 5.1
@@ -83,18 +83,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 7
-    band: high
-    nrf: 46.6
-    nr: 52.6
-    lim: 6
+    score: 6
+    band: moderate
+    nrf: 44.7
+    nr: 51.1
+    lim: 6.4
     penalties:
-      satFat: 4.6
+      satFat: 5
       freeSugar: 0.3
       sodium: 1.2
     coverage: 0.74
@@ -102,41 +102,41 @@ nutrition:
       - name: "olive oil"
         pct: 52
       - name: "cooked chestnuts"
-        pct: 32
+        pct: 31
       - name: "savoy cabbage"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 79
+    vitK: 78
     vitC: 42
     folate: 29
     vitB6: 20
-    vitE: 14
+    vitE: 13
     magnesium: 11
     manganese: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 68.3
+    minimallyProcessedPct: 69
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.273
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.117
     ratios:
-      oligos: 0.738
+      oligos: 0.793
       fructose: 0.092
-      polyols: 0.813
+      polyols: 0.556
       lactose: 0
     perServing:
       fructan_g: 0.121
-      gos_g: 0.098
+      gos_g: 0.115
       excessFructose_g: 0.014
       lactose_g: 0
-      sorbitol_g: 0.163
+      sorbitol_g: 0.111
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"

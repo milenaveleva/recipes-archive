@@ -31,16 +31,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 43
-    energyKj: 181
+    energyKcal: 42
+    energyKj: 175
     protein_g: 1.7
     fat_g: 1.5
-    satFat_g: 0.2
+    satFat_g: 0.3
     carbs_g: 5.7
     fiber_g: 0.8
     sugar_g: 0.6
@@ -61,32 +61,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 26.3
-    nr: 37.6
-    lim: 11.3
+    nrf: 27.3
+    nr: 39.1
+    lim: 11.9
     penalties:
-      satFat: 2.8
-      freeSugar: 2.3
-      sodium: 6.1
+      satFat: 3.2
+      freeSugar: 2.4
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
-        pct: 78
+        pct: 77
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 13
   processing:
-    minimallyProcessedPct: 22
-    ultraProcessedPct: 78
+    minimallyProcessedPct: 23.2
+    ultraProcessedPct: 76.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -110,6 +110,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

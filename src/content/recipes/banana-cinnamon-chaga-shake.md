@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 363
-    energyKj: 1521
+    energyKcal: 379
+    energyKj: 1587
     protein_g: 4.4
     fat_g: 0.9
     satFat_g: 0.3
@@ -92,7 +92,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: E
-    points: 14
+    points: 15
     category: beverage
     version: "2023"
     coverage: 1
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.5
-    nr: 33.2
-    lim: 23.7
+    nrf: 9.1
+    nr: 31.8
+    lim: 22.7
     penalties:
       satFat: 0.4
-      freeSugar: 23.1
+      freeSugar: 22.2
       sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "frozen bananas"
         pct: 58
       - name: "raw honey"
-        pct: 35
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -140,19 +140,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.299
+    load: 17.037
     ratios:
       oligos: 4
       fructose: 14.716
-      polyols: 0.583
+      polyols: 0.321
       lactose: 0
     perServing:
       fructan_g: 0.8
       gos_g: 0
       excessFructose_g: 2.207
       lactose_g: 0
-      sorbitol_g: 0.015
-      mannitol_g: 0.101
+      sorbitol_g: 0.049
+      mannitol_g: 0.079
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -161,6 +161,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

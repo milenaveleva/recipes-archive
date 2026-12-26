@@ -96,30 +96,30 @@ ingredients:
   - raw: 1 tbsp apple cider vinegar
     group: Dressing
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: apple cider vinegar
-    grams: 20
-    milliliters: 14.7868
+    grams: 20.3
+    milliliters: 20
     fdcId: 173469
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp honey
     group: Dressing
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: honey
-    grams: 42.4
-    milliliters: 29.5736
+    grams: 57.3
+    milliliters: 40
     fdcId: 169640
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp wholegrain mustard
     group: Dressing
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: wholegrain mustard
     grams: 20
-    milliliters: 14.7868
+    milliliters: 20
     fdcId: 83170365
     matchConfidence: high
     cooking: raw
@@ -133,52 +133,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 643
-    protein_g: 8
-    fat_g: 7.7
+    energyKcal: 165
+    energyKj: 689
+    protein_g: 7.8
+    fat_g: 7.6
     satFat_g: 1.9
-    carbs_g: 17.1
-    fiber_g: 4.6
-    sugar_g: 10.2
+    carbs_g: 18.4
+    fiber_g: 4.5
+    sugar_g: 11.7
     sodium_mg: 221
-    availableCarb_g: 12.5
+    availableCarb_g: 14
   glycemic:
-    gi: 50
-    gl: 6
+    gi: 52
+    gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 42
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.77
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 122.6
-    nr: 142.4
-    lim: 19.8
+    nrf: 111.4
+    nr: 132.3
+    lim: 20.8
     penalties:
-      satFat: 6.1
-      freeSugar: 7.4
-      sodium: 6.2
+      satFat: 5.7
+      freeSugar: 9.3
+      sodium: 5.8
     coverage: 0.75
     energySources:
       - name: "walnuts"
-        pct: 32
+        pct: 30
       - name: "sun-dried tomatoes"
         pct: 14
-      - name: "feta"
+      - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -200,7 +200,7 @@ nutrition:
     calcium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 86.4
+    minimallyProcessedPct: 87.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,17 +208,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.931
+    load: 10.858
     ratios:
       oligos: 1.065
-      fructose: 7.74
+      fructose: 8.385
       polyols: 1.191
-      lactose: 0.933
+      lactose: 1.498
     perServing:
       fructan_g: 0.119
       gos_g: 0.106
-      excessFructose_g: 1.161
-      lactose_g: 0.933
+      excessFructose_g: 1.258
+      lactose_g: 1.498
       sorbitol_g: 0.238
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

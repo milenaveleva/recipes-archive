@@ -179,27 +179,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 556
-    protein_g: 5.7
-    fat_g: 2.2
+    energyKcal: 128
+    energyKj: 535
+    protein_g: 5.5
+    fat_g: 2.1
     satFat_g: 0.4
-    carbs_g: 24.1
+    carbs_g: 23.5
     fiber_g: 3.7
     sugar_g: 4.6
     sodium_mg: 302
-    availableCarb_g: 20.4
+    availableCarb_g: 19.8
   glycemic:
     gi: 58
-    gl: 12
+    gl: 11
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 64
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -211,13 +211,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.8
-    nr: 91.2
-    lim: 11.3
+    nrf: 82.8
+    nr: 94.6
+    lim: 11.7
     penalties:
-      satFat: 1.4
+      satFat: 1.5
       freeSugar: 0
-      sodium: 9.9
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "millet"
@@ -225,7 +225,7 @@ nutrition:
       - name: "carrots"
         pct: 20
       - name: "smoked tofu"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -239,7 +239,7 @@ nutrition:
     vitB6: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 83.4
+    minimallyProcessedPct: 82.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -247,19 +247,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.801
+    load: 7.415
     ratios:
-      oligos: 6.425
-      fructose: 0.095
-      polyols: 0.656
+      oligos: 6.435
+      fructose: 0.098
+      polyols: 1.863
       lactose: 0
     perServing:
-      fructan_g: 1.237
+      fructan_g: 1.239
       gos_g: 0.092
-      excessFructose_g: 0.014
+      excessFructose_g: 0.015
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.13
+      sorbitol_g: 0.071
+      mannitol_g: 0.674
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -271,10 +271,8 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

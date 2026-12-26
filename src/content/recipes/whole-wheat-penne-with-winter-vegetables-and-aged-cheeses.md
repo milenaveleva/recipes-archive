@@ -55,7 +55,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 112
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 200 ml plant-based cooking cream
@@ -137,24 +137,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 727
-    energyKj: 3043
-    protein_g: 20.6
-    fat_g: 41.6
-    satFat_g: 7.3
-    carbs_g: 75.5
-    fiber_g: 10.4
-    sugar_g: 7.4
-    sodium_mg: 400
-    availableCarb_g: 64.8
+    energyKcal: 720
+    energyKj: 3014
+    protein_g: 20.3
+    fat_g: 41.5
+    satFat_g: 7.8
+    carbs_g: 71.6
+    fiber_g: 10.2
+    sugar_g: 6.9
+    sodium_mg: 399
+    availableCarb_g: 61.1
   glycemic:
-    gi: 51
-    gl: 33
+    gi: 50
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 2
@@ -169,30 +169,30 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 41
-    lim: 7.5
+    nrf: 33.8
+    nr: 41.7
+    lim: 7.8
     penalties:
-      satFat: 5
+      satFat: 5.4
       freeSugar: 0
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne (or rigatoni or garganelli)"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "plant-based cooking cream"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 129
     selenium: 122
     vitK: 101
-    copper: 60
+    copper: 61
+    vitE: 60
     vitC: 59
-    vitE: 56
     phosphorus: 34
     niacin: 33
     magnesium: 33
@@ -200,15 +200,15 @@ nutrition:
     vitB6: 29
     folate: 28
     thiamin: 27
-    iron: 26
+    iron: 25
     riboflavin: 22
     pantothenicAcid: 22
     calcium: 20
     vitA: 16
     potassium: 11
   processing:
-    minimallyProcessedPct: 82.1
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 81.9
+    ultraProcessedPct: 10.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -217,16 +217,16 @@ nutrition:
     lowFodmap: false
     load: 26.181
     ratios:
-      oligos: 23.916
+      oligos: 23.918
       fructose: 3.129
-      polyols: 1.25
-      lactose: 0.15
+      polyols: 1.153
+      lactose: 0.244
     perServing:
       fructan_g: 4.417
       gos_g: 0.422
       excessFructose_g: 0.469
-      lactose_g: 0.15
-      sorbitol_g: 0.25
+      lactose_g: 0.244
+      sorbitol_g: 0.231
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
@@ -237,6 +237,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

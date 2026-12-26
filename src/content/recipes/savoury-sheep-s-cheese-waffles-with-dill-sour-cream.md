@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 6 g baking powder
@@ -112,18 +112,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1809
-    protein_g: 18.2
-    fat_g: 23.4
-    satFat_g: 8
+    energyKcal: 422
+    energyKj: 1766
+    protein_g: 17.9
+    fat_g: 23.3
+    satFat_g: 8.2
     carbs_g: 37.8
     fiber_g: 5.4
-    sugar_g: 2.3
+    sugar_g: 2.2
     sodium_mg: 876
     availableCarb_g: 32.4
   glycemic:
-    gi: 65
+    gi: 66
     gl: 21
     giBand: medium
     glBand: medium
@@ -131,8 +131,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 7
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.9
-    nr: 36.9
-    lim: 18.1
+    nrf: 19.3
+    nr: 38
+    lim: 18.7
     penalties:
-      satFat: 9.2
+      satFat: 9.7
       freeSugar: 0
-      sodium: 8.8
+      sodium: 9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 39
+        pct: 37
       - name: "sheep's curd cheese"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,23 +166,23 @@ nutrition:
     selenium: 44
     phosphorus: 41
     riboflavin: 38
-    copper: 32
+    copper: 33
     zinc: 28
     calcium: 24
     vitB12: 22
     vitK: 21
     thiamin: 21
     magnesium: 19
-    iron: 18
+    vitE: 18
     niacin: 17
     pantothenicAcid: 17
     vitB6: 17
-    vitE: 16
+    iron: 17
     choline: 14
     vitA: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 68.8
+    minimallyProcessedPct: 68.5
     ultraProcessedPct: 7.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -208,6 +208,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

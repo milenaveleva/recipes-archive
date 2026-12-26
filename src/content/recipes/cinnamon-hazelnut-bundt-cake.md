@@ -91,7 +91,7 @@ ingredients:
     note: for the tin
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp whole-wheat flour, for the tin
@@ -118,8 +118,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1119
+    energyKcal: 270
+    energyKj: 1129
     protein_g: 4.5
     fat_g: 19.8
     satFat_g: 2.2
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 34.4
-    lim: 12.1
+    nrf: 22.1
+    nr: 34.1
+    lim: 12
     penalties:
       satFat: 4.2
-      freeSugar: 6.2
+      freeSugar: 6.1
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 44
+        pct: 45
       - name: "ground hazelnuts"
-        pct: 17
+        pct: 16
       - name: "whole-wheat flour"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,11 +180,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.883
+    load: 3.884
     ratios:
       oligos: 0.765
       fructose: 3.5
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.174

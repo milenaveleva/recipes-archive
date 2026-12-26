@@ -80,8 +80,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 943
+    energyKcal: 228
+    energyKj: 955
     protein_g: 9.1
     fat_g: 8.1
     satFat_g: 0.9
@@ -105,18 +105,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 10
     band: excellent
-    nrf: 144.4
-    nr: 147.5
-    lim: 3.2
+    nrf: 142.6
+    nr: 145.8
+    lim: 3.1
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0.5
       sodium: 0.6
     coverage: 1
@@ -124,9 +124,9 @@ nutrition:
       - name: "nectarines"
         pct: 41
       - name: "shelled pistachios"
-        pct: 33
+        pct: 32
       - name: "romaine heads"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,18 +157,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.959
+    load: 14.647
     ratios:
       oligos: 5.151
       fructose: 7.07
-      polyols: 6.314
+      polyols: 5.001
       lactose: 0
     perServing:
       fructan_g: 0.503
       gos_g: 0.734
       excessFructose_g: 1.061
       lactose_g: 0
-      sorbitol_g: 1.263
+      sorbitol_g: 1
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
@@ -180,7 +180,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Taiwan FDA Food Nutrition Database

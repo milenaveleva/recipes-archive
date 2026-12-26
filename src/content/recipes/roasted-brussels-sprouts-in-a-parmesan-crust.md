@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic granules
@@ -81,19 +81,19 @@ ingredients:
     quantity: 2
     unit: tsp
     item: grated lemon zest
-    grams: 8.8
+    grams: 4
     milliliters: 9.85784
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 883
-    protein_g: 13.4
+    energyKcal: 210
+    energyKj: 880
+    protein_g: 13.1
     fat_g: 12
-    satFat_g: 3.9
-    carbs_g: 16.7
+    satFat_g: 4
+    carbs_g: 16.6
     fiber_g: 8.1
     sugar_g: 5.8
     sodium_mg: 293
@@ -108,7 +108,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -118,23 +118,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 141.2
-    nr: 156.5
-    lim: 15.3
+    nrf: 141.7
+    nr: 157.4
+    lim: 15.7
     penalties:
-      satFat: 9.3
+      satFat: 9.6
       freeSugar: 0
-      sodium: 6
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
         pct: 37
       - name: "Parmesan"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -145,8 +145,8 @@ nutrition:
     folate: 22
     calcium: 20
     phosphorus: 19
+    vitE: 18
     thiamin: 18
-    vitE: 17
     potassium: 17
     riboflavin: 16
     copper: 15
@@ -156,7 +156,7 @@ nutrition:
     vitA: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 67.2
+    minimallyProcessedPct: 68
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -164,17 +164,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.156
+    load: 4.221
     ratios:
-      oligos: 3.465
-      fructose: 0.033
+      oligos: 3.464
+      fructose: 0.039
       polyols: 1.325
-      lactose: 0.025
+      lactose: 0.15
     perServing:
       fructan_g: 0.681
       gos_g: 0.012
-      excessFructose_g: 0.005
-      lactose_g: 0.025
+      excessFructose_g: 0.006
+      lactose_g: 0.15
       sorbitol_g: 0.265
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -183,7 +183,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

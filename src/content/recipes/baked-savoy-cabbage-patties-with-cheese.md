@@ -56,9 +56,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 l water
@@ -94,24 +94,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1048
-    protein_g: 15.4
-    fat_g: 15
+    energyKcal: 237
+    energyKj: 994
+    protein_g: 14.9
+    fat_g: 14.5
     satFat_g: 5.3
-    carbs_g: 15.1
-    fiber_g: 5.1
-    sugar_g: 3.9
+    carbs_g: 14.4
+    fiber_g: 4.8
+    sugar_g: 3.6
     sodium_mg: 326
-    availableCarb_g: 9.8
+    availableCarb_g: 9.5
   glycemic:
-    gi: 35
+    gi: 36
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -1
@@ -119,19 +119,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 47.1
-    nr: 63.7
-    lim: 16.6
+    nrf: 48.8
+    nr: 66.3
+    lim: 17.5
     penalties:
-      satFat: 10.5
+      satFat: 11.1
       freeSugar: 0.5
-      sodium: 5.7
+      sodium: 6
     coverage: 1
     energySources:
       - name: "eggs"
@@ -139,7 +139,7 @@ nutrition:
       - name: "edam"
         pct: 24
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -163,33 +163,34 @@ nutrition:
     thiamin: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 60.7
-    ultraProcessedPct: 15.4
+    minimallyProcessedPct: 60
+    ultraProcessedPct: 15.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.981
+    load: 0.708
     ratios:
       oligos: 0.229
       fructose: 0
-      polyols: 0.867
+      polyols: 0.593
       lactose: 0
     perServing:
       fructan_g: 0.04
       gos_g: 0.029
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.173
+      sorbitol_g: 0.119
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

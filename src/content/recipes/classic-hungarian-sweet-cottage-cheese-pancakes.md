@@ -127,9 +127,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 655
-    energyKj: 2741
-    protein_g: 30.6
+    energyKcal: 647
+    energyKj: 2708
+    protein_g: 30.5
     fat_g: 27.5
     satFat_g: 10.5
     carbs_g: 72.3
@@ -158,17 +158,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 30.5
-    lim: 13.9
+    nrf: 15.9
+    nr: 29.9
+    lim: 14
     penalties:
-      satFat: 8
-      freeSugar: 5
+      satFat: 8.1
+      freeSugar: 5.1
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 34
       - name: "quark"
         pct: 29
       - name: "sunflower oil"
@@ -179,8 +179,8 @@ nutrition:
     manganese: 106
     selenium: 42
     copper: 41
-    vitE: 33
     magnesium: 27
+    vitE: 26
     phosphorus: 25
     thiamin: 23
     zinc: 23
@@ -188,13 +188,13 @@ nutrition:
     iron: 18
     riboflavin: 15
     choline: 15
-    pantothenicAcid: 14
     calcium: 14
+    pantothenicAcid: 13
     vitB6: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 92.2
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 92.3
+    ultraProcessedPct: 7.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

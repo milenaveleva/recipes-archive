@@ -106,7 +106,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp dark chocolate drops
@@ -120,24 +120,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2368
-    protein_g: 27.6
-    fat_g: 26
-    satFat_g: 5.3
-    carbs_g: 66.7
-    fiber_g: 18.6
-    sugar_g: 12.8
+    energyKcal: 549
+    energyKj: 2299
+    protein_g: 26.2
+    fat_g: 25.8
+    satFat_g: 5.5
+    carbs_g: 63.3
+    fiber_g: 17.9
+    sugar_g: 11.9
     sodium_mg: 106
-    availableCarb_g: 45
+    availableCarb_g: 42.5
   glycemic:
     gi: 29
-    gl: 13
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: -5
@@ -152,21 +152,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 100.8
-    nr: 107.3
-    lim: 6.5
+    nrf: 103
+    nr: 109.9
+    lim: 6.9
     penalties:
-      satFat: 4.7
-      freeSugar: 1
+      satFat: 5
+      freeSugar: 1.1
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "broccoli"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,7 +176,7 @@ nutrition:
     copper: 98
     folate: 72
     vitB6: 64
-    iron: 62
+    iron: 61
     pantothenicAcid: 57
     thiamin: 53
     magnesium: 51
@@ -185,32 +185,32 @@ nutrition:
     zinc: 44
     niacin: 38
     potassium: 38
-    vitE: 31
+    vitE: 33
     choline: 29
     selenium: 19
     calcium: 18
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 10.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.879
+    load: 22.628
     ratios:
-      oligos: 8.177
-      fructose: 5.229
-      polyols: 13.296
+      oligos: 8.187
+      fructose: 5.209
+      polyols: 13.059
       lactose: 0.532
     perServing:
-      fructan_g: 0.981
+      fructan_g: 0.983
       gos_g: 0.914
-      excessFructose_g: 0.784
+      excessFructose_g: 0.781
       lactose_g: 0.532
-      sorbitol_g: 1.012
-      mannitol_g: 4.306
+      sorbitol_g: 0.935
+      mannitol_g: 4.288
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -71,8 +71,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 912
+    energyKcal: 220
+    energyKj: 921
     protein_g: 2.2
     fat_g: 14.1
     satFat_g: 9.7
@@ -96,27 +96,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1.3
+    score: 1.2
     band: pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -13.1
-    nr: 24.5
-    lim: 37.6
+    nrf: -13
+    nr: 24.3
+    lim: 37.3
     penalties:
-      satFat: 22.2
-      freeSugar: 15.2
+      satFat: 22
+      freeSugar: 15.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "vegan dark chocolate (about 60 % cacao)"
-        pct: 58
+        pct: 56
       - name: "honey"
-        pct: 20
+        pct: 21
       - name: "reduced-fat coconut milk"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -125,8 +125,8 @@ nutrition:
     iron: 18
     magnesium: 14
   processing:
-    minimallyProcessedPct: 23.6
-    ultraProcessedPct: 58.3
+    minimallyProcessedPct: 25.2
+    ultraProcessedPct: 55.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

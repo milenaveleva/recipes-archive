@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 large heads garlic
@@ -107,19 +107,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2257
+    energyKcal: 535
+    energyKj: 2237
     protein_g: 17.2
     fat_g: 23.6
-    satFat_g: 4
-    carbs_g: 70.5
+    satFat_g: 4.2
+    carbs_g: 67.9
     fiber_g: 9.1
-    sugar_g: 4.9
+    sugar_g: 4.8
     sodium_mg: 112
-    availableCarb_g: 61.4
+    availableCarb_g: 58.8
   glycemic:
     gi: 51
-    gl: 31
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -139,19 +139,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.2
-    nr: 31.8
-    lim: 4.6
+    nrf: 27.5
+    nr: 32.4
+    lim: 4.9
     penalties:
-      satFat: 3.7
+      satFat: 4
       freeSugar: 0
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "plant-based cooking cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,10 +159,10 @@ nutrition:
   micronutrients:
     manganese: 128
     selenium: 123
-    vitK: 62
+    vitK: 61
     copper: 56
+    vitE: 32
     vitB6: 31
-    vitE: 30
     niacin: 30
     phosphorus: 29
     zinc: 28
@@ -174,8 +174,8 @@ nutrition:
     folate: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 82.3
-    ultraProcessedPct: 12.2
+    minimallyProcessedPct: 82.2
+    ultraProcessedPct: 12.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -199,7 +199,6 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

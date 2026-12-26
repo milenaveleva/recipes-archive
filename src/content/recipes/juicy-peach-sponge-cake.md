@@ -87,7 +87,7 @@ ingredients:
     item: organic lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 30 g flaked almonds
@@ -112,12 +112,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 390
-    energyKj: 1632
+    energyKcal: 393
+    energyKj: 1645
     protein_g: 11.1
     fat_g: 14.5
     satFat_g: 2.2
-    carbs_g: 57
+    carbs_g: 57.1
     fiber_g: 5.5
     sugar_g: 31
     sodium_mg: 181
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -144,20 +144,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 20.1
-    nr: 37
-    lim: 16.8
+    nr: 36.8
+    lim: 16.7
     penalties:
       satFat: 2.8
-      freeSugar: 12
+      freeSugar: 11.9
       sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 30
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "sunflower oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -186,10 +186,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.391
+    load: 12.394
     ratios:
-      oligos: 3.271
-      fructose: 9.873
+      oligos: 3.272
+      fructose: 9.876
       polyols: 0.883
       lactose: 0
     perServing:
@@ -204,10 +204,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

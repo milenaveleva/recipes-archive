@@ -22,7 +22,7 @@ ingredients:
     note: divided
     grams: 162
     milliliters: 177.4416
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml lemon juice
@@ -61,11 +61,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 880
+    energyKcal: 216
+    energyKj: 902
     protein_g: 0.8
     fat_g: 23.2
-    satFat_g: 3
+    satFat_g: 3.4
     carbs_g: 1.2
     fiber_g: 0.3
     sugar_g: 0.3
@@ -81,7 +81,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 16
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -94,23 +94,23 @@ nutrition:
     score: 2
     band: poor
     nrf: 14.2
-    nr: 21.5
-    lim: 7.3
+    nr: 22.1
+    lim: 7.9
     penalties:
-      satFat: 7.2
+      satFat: 7.8
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 85
+        pct: 84
       - name: "pine nuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 80
-    vitE: 22
+    vitE: 25
     manganese: 17
   processing:
     minimallyProcessedPct: 100
@@ -140,7 +140,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

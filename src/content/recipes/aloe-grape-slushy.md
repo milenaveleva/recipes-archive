@@ -53,7 +53,7 @@ nutrition:
     fiber_g: 2
     sugar_g: 25.5
     sodium_mg: 3
-    availableCarb_g: 25.2
+    availableCarb_g: 25.5
   glycemic:
     gi: 59
     gl: 15
@@ -118,8 +118,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

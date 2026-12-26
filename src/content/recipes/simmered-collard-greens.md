@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, finely chopped
@@ -61,16 +61,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 39
-    energyKj: 161
-    protein_g: 2
+    energyKcal: 37
+    energyKj: 155
+    protein_g: 1.8
     fat_g: 2.1
     satFat_g: 0.3
-    carbs_g: 4.1
-    fiber_g: 2.4
+    carbs_g: 3.9
+    fiber_g: 2.2
     sugar_g: 0.9
     sodium_mg: 259
-    availableCarb_g: 1.8
+    availableCarb_g: 1.7
   glycemic:
     gi: 12
     gl: 0
@@ -86,28 +86,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 10
     band: excellent
-    nrf: 153.7
-    nr: 187.6
-    lim: 33.9
+    nrf: 156.4
+    nr: 192
+    lim: 35.7
     penalties:
-      satFat: 3.8
-      freeSugar: 0.9
-      sodium: 29.2
+      satFat: 4.3
+      freeSugar: 1
+      sodium: 30.4
     coverage: 1
     energySources:
       - name: "collard greens"
-        pct: 47
+        pct: 44
       - name: "garlic-infused olive oil"
-        pct: 39
+        pct: 41
       - name: "vegetable stock"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -119,7 +119,7 @@ nutrition:
     vitE: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 89.1
+    minimallyProcessedPct: 88
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -127,15 +127,15 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.35
+    load: 1.353
     ratios:
-      oligos: 1.183
+      oligos: 1.186
       fructose: 0.128
       polyols: 0.206
       lactose: 0
     perServing:
       fructan_g: 0.217
-      gos_g: 0.019
+      gos_g: 0.02
       excessFructose_g: 0.019
       lactose_g: 0
       sorbitol_g: 0.041
@@ -144,7 +144,7 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

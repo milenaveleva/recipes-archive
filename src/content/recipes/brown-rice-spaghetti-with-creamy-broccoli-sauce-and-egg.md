@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp white wine vinegar
@@ -92,27 +92,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1897
-    protein_g: 15.2
+    energyKcal: 431
+    energyKj: 1802
+    protein_g: 15
     fat_g: 13.5
-    satFat_g: 2.8
-    carbs_g: 70.8
+    satFat_g: 3
+    carbs_g: 68.1
     fiber_g: 11.5
-    sugar_g: 3.2
-    sodium_mg: 106
-    availableCarb_g: 59
+    sugar_g: 3.1
+    sodium_mg: 105
+    availableCarb_g: 56.2
   glycemic:
     gi: 55
-    gl: 33
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -124,25 +124,25 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.3
-    nr: 52.4
-    lim: 4.1
+    nrf: 50.4
+    nr: 54.9
+    lim: 4.5
     penalties:
-      satFat: 3.1
+      satFat: 3.4
       freeSugar: 0
-      sodium: 1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "brown rice spaghetti"
-        pct: 63
+        pct: 61
       - name: "eggs"
         pct: 16
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 89
+    vitK: 88
     vitC: 84
     selenium: 44
     riboflavin: 30
@@ -157,7 +157,7 @@ nutrition:
     folate: 19
     thiamin: 17
     vitB12: 16
-    vitE: 15
+    vitE: 14
     vitA: 13
     niacin: 12
     iron: 12
@@ -171,18 +171,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.464
+    load: 4.309
     ratios:
       oligos: 2.136
       fructose: 1.291
-      polyols: 2
+      polyols: 1.845
       lactose: 0.21
     perServing:
       fructan_g: 0.272
       gos_g: 0.156
       excessFructose_g: 0.194
       lactose_g: 0.21
-      sorbitol_g: 0.4
+      sorbitol_g: 0.369
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -190,7 +190,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

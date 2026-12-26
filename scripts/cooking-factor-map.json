@@ -7,10 +7,11 @@
       "usdaNote": { "steamed": "USDA has no steamed-greens code; VEG,OTHER,STEAMED used" },
       "bognar": {
         "table": "Part 2 Table 30 (leafy vegetables)",
-        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9 },
-        "steamed": { "col": "steam A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.85, "otherMinerals": 0.95 },
-        "fried": { "col": "stew B (no fry column; wilted in own juice)", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 },
-        "baked": { "col": "bake in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 }
+        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9, "protein_g": 0.9, "fat_g": 0.9, "carbs_g": 0.9, "fiber_g": 0.93 },
+        "steamed": { "col": "steam A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.85, "otherMinerals": 0.95, "protein_g": 0.95, "fat_g": 0.95, "carbs_g": 0.95, "fiber_g": 0.94 },
+        "fried": { "col": "stew B (no fry column; wilted in own juice)", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "baked": { "col": "bake in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "boiledKept": { "col": "boil B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "bognar": [["Part 1 Table 18", "Leafy vegetables, boiled", 0.98, 7]] },
@@ -22,18 +23,21 @@
         { "match": "\\bspinach\\b", "method": "steamed", "bognar": [["Part 1 Table 18", "Spinach, steamed", 0.76, 4]] },
         { "match": "\\bspinach\\b", "method": "fried", "bognar": [["Part 1 Table 18", "Spinach, stewed", 0.84, 25]] },
         { "match": "\\bcabbage\\b", "method": "boiled", "bognar": [["Part 1 Table 18", "White cabbage, boiled", 0.98, 124]] },
-        { "match": "\\bcabbage\\b", "method": "steamed", "bognar": [["Part 1 Table 18", "White cabbage, steamed", 1.0, 3]] }
-      ]
+        { "match": "\\bcabbage\\b", "method": "steamed", "bognar": [["Part 1 Table 18", "White cabbage, steamed", 1, 3]] }
+      ],
+      "usdaKept": { "boiled": "3006" },
+      "usdaFrozen": { "boiled": "3019", "steamed": "3019", "microwaved": "3019" }
     },
     "root-veg": {
       "label": "Root, tuber, bulb and stem vegetables (carrot, beet, onion, leek, celery, kohlrabi)",
       "usda": { "boiled": "3454", "steamed": "3464", "fried": "3460", "baked": "3451" },
       "bognar": {
         "table": "Part 2 Table 26 (root, tuber and bulb vegetables)",
-        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.6, "otherMinerals": 0.9 },
-        "steamed": { "col": "steam A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.85, "otherMinerals": 0.95 },
-        "fried": { "col": "fry in pan A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 },
-        "baked": { "col": "bake in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 }
+        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.6, "otherMinerals": 0.9, "protein_g": 0.9, "fat_g": 0.9, "carbs_g": 0.9, "fiber_g": 0.93 },
+        "steamed": { "col": "steam A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.85, "otherMinerals": 0.95, "protein_g": 0.95, "fat_g": 0.95, "carbs_g": 0.95, "fiber_g": 0.94 },
+        "fried": { "col": "fry in pan A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "baked": { "col": "bake in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "boiledKept": { "col": "boil B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "bognar": [["Part 1 Table 17", "Root and tuber vegetables, boiled", 0.95, 4]] },
@@ -45,28 +49,32 @@
         { "match": "\\bcarrots?\\b", "method": "steamed", "bognar": [["Part 1 Table 17", "Carrot, steamed", 0.9, 97]] },
         { "match": "\\bkohlrabi\\b", "method": "boiled", "bognar": [["Part 1 Table 17", "Kohlrabi, peeled, boiled", 0.94, 4]] },
         { "match": "\\bkohlrabi\\b", "method": "steamed", "bognar": [["Part 1 Table 17", "Kohlrabi, peeled, steamed", 0.9, 5]] }
-      ]
+      ],
+      "usdaKept": { "boiled": "3456" },
+      "usdaFrozen": { "boiled": "3469", "steamed": "3469", "microwaved": "3469" },
+      "fatUptake": { "fried": { "g": 1, "source": "Bognár 2002 Part 2 Table 26, fat uptake per 100 g raw food" } }
     },
     "other-veg": {
       "label": "Flower, fruit, stem and seed vegetables (broccoli, cauliflower, peppers, courgette, aubergine, green beans, peas, asparagus)",
       "usda": { "boiled": "3774", "steamed": "3784", "fried": "3780", "baked": "3771" },
       "bognar": {
         "table": "Part 2 Table 28 (stem, flower, fruit, corn and seed vegetables)",
-        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 0.9, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9 },
-        "steamed": { "col": "steam A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 0.9, "pantothenicAcid_mg": 0.85, "otherMinerals": 0.95 },
-        "fried": { "col": "fry in pan A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 },
-        "baked": { "col": "bake in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 }
+        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 0.9, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9, "protein_g": 0.9, "fat_g": 0.9, "carbs_g": 0.9, "fiber_g": 0.93 },
+        "steamed": { "col": "steam A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 0.9, "pantothenicAcid_mg": 0.85, "otherMinerals": 0.95, "protein_g": 0.95, "fat_g": 0.95, "carbs_g": 0.95, "fiber_g": 0.94 },
+        "fried": { "col": "fry in pan A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "baked": { "col": "bake in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "boiledKept": { "col": "boil B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "bognar": [["Part 1 Table 19", "Flower vegetables, boiled", 1.06, 2], ["Part 1 Table 20", "Seed vegetables, boiled (fresh/frozen)", 0.91, 3]] },
-        "steamed": { "bognar": [["Part 1 Table 19", "Flower vegetables, steamed", 1.0, 2], ["Part 1 Table 20", "Seed vegetables, steamed (fresh/frozen)", 0.88, 3]] },
+        "steamed": { "bognar": [["Part 1 Table 19", "Flower vegetables, steamed", 1, 2], ["Part 1 Table 20", "Seed vegetables, steamed (fresh/frozen)", 0.88, 3]] },
         "fried": { "bognar": [["Part 1 Table 19", "Fruit vegetables, stew (pan, own juice)", 0.76, 3]] },
         "baked": { "usdaPair": [170489, 170490] }
       },
       "yieldOverrides": [
         { "match": "\\bbroccoli\\b", "method": "boiled", "bognar": [["Part 1 Table 19", "Broccoli, boiled", 1.11, 3]] },
         { "match": "\\bbroccoli\\b", "method": "steamed", "bognar": [["Part 1 Table 19", "Broccoli, steamed", 1.04, 3]] },
-        { "match": "\\bcauliflower\\b", "method": "boiled", "bognar": [["Part 1 Table 19", "Cauliflower, boiled", 1.0, 118]] },
+        { "match": "\\bcauliflower\\b", "method": "boiled", "bognar": [["Part 1 Table 19", "Cauliflower, boiled", 1, 118]] },
         { "match": "\\bcauliflower\\b", "method": "steamed", "bognar": [["Part 1 Table 19", "Cauliflower, steamed", 0.95, 135]] },
         { "match": "\\bbrussels sprouts\\b", "method": "boiled", "bognar": [["Part 1 Table 18", "Brussels sprouts, boiled", 1.03, 26]] },
         { "match": "\\bbrussels sprouts\\b", "method": "steamed", "bognar": [["Part 1 Table 18", "Brussels sprouts, steamed", 1.04, 38]] },
@@ -74,15 +82,20 @@
         { "match": "\\bbeans, snap\\b|\\bgreen beans?\\b", "method": "steamed", "bognar": [["Part 1 Table 20", "Green beans, steamed (fresh/frozen)", 0.91, 96]] },
         { "match": "\\bpeas, green\\b|\\bgreen peas\\b", "method": "boiled", "bognar": [["Part 1 Table 20", "Green peas, boiled (fresh/frozen)", 0.89, 48]] },
         { "match": "\\bpeas, green\\b|\\bgreen peas\\b", "method": "steamed", "bognar": [["Part 1 Table 20", "Green peas, steamed (fresh/frozen)", 0.87, 59]] },
-        { "match": "\\basparagus\\b", "method": "boiled", "bognar": [["Part 1 Table 17", "Asparagus, boiled, steamed", 1.0, 2]] },
-        { "match": "\\basparagus\\b", "method": "steamed", "bognar": [["Part 1 Table 17", "Asparagus, boiled, steamed", 1.0, 2]] }
-      ]
+        { "match": "\\basparagus\\b", "method": "boiled", "bognar": [["Part 1 Table 17", "Asparagus, boiled, steamed", 1, 2]] },
+        { "match": "\\basparagus\\b", "method": "steamed", "bognar": [["Part 1 Table 17", "Asparagus, boiled, steamed", 1, 2]] }
+      ],
+      "usdaKept": { "boiled": "3776" },
+      "usdaFrozen": { "boiled": "3789", "steamed": "3789", "microwaved": "3789" },
+      "fatUptake": { "fried": { "g": 1, "source": "Bognár 2002 Part 2 Table 28, fat uptake per 100 g raw food" } }
     },
     "tomato": {
       "label": "Tomatoes",
       "usda": { "boiled": "3751", "fried": "3752", "baked": "3751", "grilled": "3752" },
       "bognar": { "from": "other-veg" },
-      "yield": { "from": "other-veg" }
+      "yield": { "from": "other-veg" },
+      "usdaKept": { "boiled": "3751" },
+      "fatUptake": { "fried": { "g": 1, "source": "Bognár 2002 Part 2 Table 28, fat uptake per 100 g raw food" } }
     },
     "potato": {
       "label": "Potatoes",
@@ -90,17 +103,21 @@
       "usdaNote": { "steamed": "USDA has no steamed-potato code; POTATOES,BOILED IN SKIN used" },
       "bognar": {
         "table": "Part 2 Table 31 (raw potato based dishes)",
-        "boiled": { "col": "boil A (peeled)", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9 },
-        "steamed": { "col": "steam A (peeled)", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.85, "otherMinerals": 0.95 },
-        "fried": { "col": "fry in pan B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 },
-        "baked": { "col": "bake in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 }
+        "boiled": { "col": "boil A (peeled)", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9, "protein_g": 0.95, "fat_g": 0.9, "carbs_g": 0.9, "fiber_g": 0.93 },
+        "steamed": { "col": "steam A (peeled)", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.85, "otherMinerals": 0.95, "protein_g": 0.95, "fat_g": 0.95, "carbs_g": 0.95, "fiber_g": 0.94 },
+        "fried": { "col": "fry in pan B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "baked": { "col": "bake in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "boiledKept": { "col": "boil B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
-        "boiled": { "bognar": [["Part 1 Table 21", "Potato, without peel, boiled", 1.0, 272]] },
+        "boiled": { "bognar": [["Part 1 Table 21", "Potato, without peel, boiled", 1, 272]] },
         "steamed": { "bognar": [["Part 1 Table 21", "Potato, without peel, steamed", 0.98, 242]] },
         "baked": { "bognar": [["Part 1 Table 21", "Potato, with peel, baked (with waste — eaten with skin)", 0.81, 4]] },
         "fried": { "bognar": [["Part 1 Table 21", "Fried potato patty, fresh raw, fry in pan", 0.61, 6]] }
-      }
+      },
+      "usdaKept": { "boiled": "3309" },
+      "usdaFrozen": { "fried": "3381", "baked": "3382" },
+      "fatUptake": { "fried": { "g": 4, "source": "Bognár 2002 Part 2 Table 31 (German potato cake, fry in pan), fat uptake per 100 g raw food" } }
     },
     "sweet-potato": {
       "label": "Sweet potatoes and yams",
@@ -110,7 +127,10 @@
       "yield": {
         "boiled": { "usdaPair": [168482, 168484] },
         "baked": { "usdaPair": [168482, 168483] }
-      }
+      },
+      "usdaKept": { "boiled": "3709" },
+      "usdaFrozen": { "boiled": "3713", "baked": "3712" },
+      "fatUptake": { "fried": { "g": 4, "source": "Bognár 2002 Part 2 Table 31 (raw potato dishes, fry in pan), fat uptake per 100 g raw food" } }
     },
     "mushroom": {
       "label": "Mushrooms",
@@ -118,15 +138,34 @@
       "usdaNote": { "*": "USDA Release 6 has no mushroom codes; the VEG,OTHER codes are used" },
       "bognar": {
         "table": "Part 2 Table 33 (mushroom based dishes)",
-        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9 },
-        "steamed": { "col": "steam A", "vitD_ug": 1, "vitE_mg": 0.9, "vitK_ug": 0.9, "pantothenicAcid_mg": 0.85, "otherMinerals": 0.95 },
-        "fried": { "col": "fry in pan A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 },
-        "baked": { "col": "bake in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 }
+        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9, "protein_g": 0.9, "fat_g": 0.9, "carbs_g": 0.9, "fiber_g": 1 },
+        "steamed": { "col": "steam A", "vitD_ug": 1, "vitE_mg": 0.9, "vitK_ug": 0.9, "pantothenicAcid_mg": 0.85, "otherMinerals": 0.95, "protein_g": 0.95, "fat_g": 0.95, "carbs_g": 0.95, "fiber_g": 1 },
+        "fried": { "col": "fry in pan A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "baked": { "col": "bake in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "boiledKept": { "col": "boil B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "usdaPair": [169251, 169252] },
         "fried": { "bognar": [["Part 1 Table 24", "Mushroom, stew", 0.82, 3]] }
-      }
+      },
+      "usdaKept": { "boiled": "3776" },
+      "fatUptake": { "fried": { "g": 1, "source": "Bognár 2002 Part 2 Table 33, fat uptake per 100 g raw food" } }
+    },
+    "dried-veg": {
+      "label": "Dried vegetables, mushrooms and seaweeds (below 30 g water: sun-dried tomatoes, dried chillies, dried shiitake, onion flakes, kombu, agar)",
+      "usda": { "boiled": "3774", "steamed": "3784", "fried": "3780", "baked": "3771" },
+      "usdaNote": { "*": "USDA Release 6 has no dried-vegetable codes; the VEG,OTHER codes are used for the rehydrated tissue" },
+      "usdaKept": { "boiled": "3776" },
+      "bognar": { "from": "other-veg" },
+      "yield": {
+        "boiled": { "assumed": 1, "note": "no tabulated rehydration yield for this food; the soaking or cooking water is its own ingredient line" },
+        "steamed": { "assumed": 1, "note": "a dried food has little water left to lose; no tabulated yield" },
+        "baked": { "assumed": 1, "note": "a dried food has little water left to lose in dry heat; no tabulated yield" },
+        "fried": { "assumed": 1, "note": "a dried food has little water left to lose in dry heat; no tabulated yield" }
+      },
+      "yieldOverrides": [
+        { "match": "\\bshiitake\\b", "method": "boiled", "usdaPair": [168436, 168437] }
+      ]
     },
     "legume-dry": {
       "label": "Dry pulses (beans, lentils, chickpeas, split peas — dry mature seeds)",
@@ -134,7 +173,8 @@
       "usdaNote": { "*": "dry pulses are always boiled first; fried/baked use the boiled+fried / boiled+baked codes" },
       "bognar": {
         "table": "Part 2 Table 35 (legume based dishes)",
-        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 0.9, "vitK_ug": 0.9, "pantothenicAcid_mg": 0.55, "otherMinerals": 1 }
+        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 0.9, "vitK_ug": 0.9, "pantothenicAcid_mg": 0.55, "otherMinerals": 1, "protein_g": 0.98, "fat_g": 1, "carbs_g": 0.95, "fiber_g": 1 },
+        "boiledKept": { "col": "boil B (in soaking water)", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.75, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "bognar": [["Part 1 Table 20", "Beans (white and red), boiled / stewed (dried)", 2.5, 10]] }
@@ -142,7 +182,8 @@
       "yieldOverrides": [
         { "match": "\\blentils?\\b", "method": "boiled", "bognar": [["Part 1 Table 20", "Lentils, boiled / stewed (dried)", 2.73, 6]] },
         { "match": "\\bpeas\\b", "method": "boiled", "bognar": [["Part 1 Table 20", "Peas, boiled / stewed (dried)", 2.45, 6]] }
-      ]
+      ],
+      "usdaKept": { "boiled": "0522" }
     },
     "grain": {
       "label": "Whole and polished grains (rice, quinoa, barley, millet, buckwheat, bulgur, couscous)",
@@ -150,32 +191,41 @@
       "usdaNote": { "*": "rice codes stand for all grains; boiled = absorption method (water used)" },
       "bognar": {
         "table": "Part 2 Table 37 (cereal grains and seeds)",
-        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.75, "otherMinerals": 1 }
+        "boiled": { "col": "boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.75, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 0.9, "carbs_g": 0.95, "fiber_g": 0.95 },
+        "boiledKept": { "col": "whole, boil B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.95, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "bognar": [["Part 1 Table 29", "Rice, long corn, polished, boiled", 2.98, 140]] },
         "fried": { "bognar": [["Part 1 Table 29", "Risotto (rice, long corn, polished) — sautéed then simmered", 2.83, 16]] }
       },
       "yieldOverrides": [
+        { "match": "\\bteff\\b", "method": "boiled", "usdaPair": [169747, 168918] },
+        { "match": "\\bamaranth\\b", "method": "boiled", "usdaPair": [170682, 170683] },
+        { "match": "\\bwild rice\\b|\\brice, wild\\b", "method": "boiled", "usdaPair": [169726, 168897] },
+        { "match": "\\bmillet\\b", "method": "boiled", "usdaPair": [169702, 168871] },
         { "match": "\\bbrown\\b", "method": "boiled", "bognar": [["Part 1 Table 29", "Rice, long corn, unpolished, boiled", 2.6, 7]] },
         { "match": "\\bparboiled\\b", "method": "boiled", "bognar": [["Part 1 Table 29", "Rice, long corn, parboiled, boiled", 2.9, 43]] },
         { "match": "\\bquinoa\\b", "method": "boiled", "bognar": [["Part 1 Table 29", "Quinoa, stewed", 3.42, 3]] },
-        { "match": "\\bmillet\\b", "method": "boiled", "bognar": [["Part 1 Table 29", "Millet, boiled", 2.4, 3]] },
         { "match": "\\bbarley\\b", "method": "boiled", "bognar": [["Part 1 Table 29", "Barley, pearl, boiled", 2.5, 2]] },
         { "match": "\\bbuckwheat\\b", "method": "boiled", "bognar": [["Part 1 Table 29", "Buckwheat, boiled", 3.6, 3]] },
         { "match": "\\bspelt\\b", "method": "boiled", "bognar": [["Part 1 Table 29", "Spelt, grain, without husk, boiled", 1.8, 2]] },
-        { "match": "\\bwheat\\b(?!.*\\bflour\\b)", "method": "boiled", "bognar": [["Part 1 Table 29", "Wheat, whole, boiled / stewed", 1.78, 6]] },
         { "match": "\\bbulgur\\b", "method": "boiled", "usdaPair": [170688, 170287] },
-        { "match": "\\bcouscous\\b", "method": "boiled", "usdaPair": [169699, 169700] }
-      ]
+        { "match": "\\bcouscous\\b", "method": "boiled", "usdaPair": [169699, 169700] },
+        { "match": "\\b(farro|emmer|freekeh|einkorn)\\b", "method": "boiled", "bognar": [["Part 1 Table 29", "Wheat, whole, boiled / stewed", 1.78, 6]], "note": "wheat species grain (Triticum dicoccum, T. monococcum; freekeh is roasted green durum): Bognár's whole-wheat row; no cooked pair is tabulated for these grains" },
+        { "match": "\\bwheat\\b(?!.*\\bflour\\b)", "method": "boiled", "bognar": [["Part 1 Table 29", "Wheat, whole, boiled / stewed", 1.78, 6]] }
+      ],
+      "usdaKept": { "boiled": "0432" },
+      "yieldNote": "Sorghum has no tabulated cooked yield (Bognár, USDA FDC and MEXT 2023 publish only the raw grain) and takes the group default."
     },
     "oats": {
       "label": "Oats",
       "usda": { "boiled": "0352" },
       "bognar": { "from": "grain" },
       "yield": {
-        "boiled": { "assumed": 1, "note": "no tabulated oat yield; porridge liquid is its own ingredient" }
-      }
+        "boiled": { "usdaPair": [173904, 173905] },
+        "baked": { "assumed": 1, "note": "oats baked, grilled or fried in a dough, granola or bake take up no cooking water of their own: the liquid they soak up is its own ingredient line" }
+      },
+      "usdaKept": { "boiled": "0352" }
     },
     "pasta": {
       "label": "Dry and fresh pasta / noodles",
@@ -183,30 +233,48 @@
       "usdaNote": { "baked": "PASTA,BOILED,DRAINED,BAKED — pasta is boiled before baking" },
       "bognar": {
         "table": "Part 2 Table 38 (cereal flour based dishes)",
-        "boiled": { "col": "pasta, white flour, boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 }
+        "boiled": { "col": "pasta, white flour, boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 0.95, "fiber_g": 1 },
+        "boiledKept": { "col": "pasta, white flour, boil B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "bognar": [["Part 1 Table 30", "Noodles, hard wheat (egg-free pasta), boiled", 2.1, 4]] }
       },
       "yieldOverrides": [
         { "match": "\\bfresh\\b", "method": "boiled", "usdaPair": [169727, 169728] },
-        { "match": "whole[- ]wheat|wholemeal|whole grain", "method": "boiled", "bognar": [["Part 1 Table 30", "Noodles, wholemeal flour with egg, boiled", 2.63, 7]] },
+        { "match": "\\brice noodles?\\b|\\bnoodles?, rice\\b|\\brice (vermicelli|sticks?)\\b", "method": "boiled", "usdaPair": [169742, 168914] },
+        { "match": "\\bsoba\\b|\\bbuckwheat noodles?\\b", "method": "boiled", "usdaPair": [168906, 168907] },
+        { "match": "\\bsomen\\b", "method": "boiled", "usdaPair": [168908, 168909] },
+        { "match": "\\budon\\b", "method": "boiled", "mextPair": [81001041, 81001042] },
+        { "match": "\\b(chuka-men|ramen)\\b", "method": "boiled", "mextPair": [81001050, 81001051] },
+        { "match": "\\b(harusame|glass noodles?|cellophane|bean threads?)\\b.*\\b(potato|sweet potato)\\b|\\bsweet potato starch\\b.*\\bnoodles?\\b|\\bnoodles?, sweet potato\\b", "method": "boiled", "mextPair": [81002040, 81002062] },
+        { "match": "\\b(harusame|glass noodles?|cellophane|bean threads?|mung bean noodles?|starch noodles?)\\b", "method": "boiled", "mextPair": [81002039, 81002061] },
+        { "match": "\\b(kuzukiri|kudzu noodles?)\\b", "method": "boiled", "mextPair": [81002036, 81002037] },
+        { "match": "\\b51% whole wheat\\b", "method": "boiled", "usdaPair": [168915, 168916] },
+        { "match": "whole[- ]wheat|wholemeal|whole grain", "method": "boiled", "usdaPair": [169738, 168910] },
         { "match": "\\begg\\b", "method": "boiled", "bognar": [["Part 1 Table 30", "Noodles, wheat flour with egg, boiled", 2.6, 239]] }
-      ]
+      ],
+      "usdaKept": { "boiled": "0384" }
     },
     "flour": {
       "label": "Flours, meals and starches",
       "usda": { "baked": "0301", "boiled": "0302", "steamed": "0302", "fried": "0305", "grilled": "0306" },
       "bognar": {
         "table": "Part 2 Table 38 (cereal flour based dishes)",
-        "boiled": { "col": "pasta, white flour, boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 },
-        "fried": { "col": "pan cake, fry A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1 },
-        "baked": { "col": "bread, pizza, cake, bake A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.75, "otherMinerals": 1 }
+        "boiled": { "col": "pasta, white flour, boil A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 0.95, "fiber_g": 1 },
+        "fried": { "col": "pan cake, fry A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "baked": { "col": "bread, pizza, cake, bake A", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.75, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "boiledKept": { "col": "pasta, white flour, boil B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "assumed": 1, "note": "a dry ingredient; a dough's or sauce's water is its own (usually excluded) ingredient" },
         "baked": { "assumed": 1, "note": "a dry ingredient; a dough's water is its own (usually excluded) ingredient" }
-      }
+      },
+      "usdaKept": { "boiled": "0302" },
+      "yieldOverrides": [
+        { "match": "\\b(cornmeal|corn ?meal|polenta|grits|maize meal|hominy grits)\\b", "method": "boiled", "usdaPairs": [[171654, 171655], [171670, 171672]] },
+        { "match": "\\b(semolina|farina)\\b", "method": "boiled", "usdaPair": [171658, 171659] }
+      ],
+      "fatUptake": { "fried": { "g": 7, "source": "Bognár 2002 Part 2 Table 38 (pan cake), fat uptake per 100 g raw food" } }
     },
     "egg": {
       "label": "Eggs",
@@ -214,13 +282,14 @@
       "usdaNote": { "steamed": "EGGS,POACHED used for steamed" },
       "bognar": {
         "table": "Part 2 Table 2 (egg based dishes)",
-        "boiled": { "col": "boil A", "vitD_ug": 0.95, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1 },
-        "fried": { "col": "fry in pan B (fried egg)", "vitD_ug": 0.9, "vitE_mg": 0.9, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1 }
+        "boiled": { "col": "boil A", "vitD_ug": 0.95, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1 },
+        "fried": { "col": "fry in pan B (fried egg)", "vitD_ug": 0.9, "vitE_mg": 0.9, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1 }
       },
       "yield": {
         "boiled": { "usdaPair": [171287, 173424] },
         "fried": { "bognar": [["Part 1 Table 2", "Fried egg", 0.87, 5]] }
-      }
+      },
+      "fatUptake": { "fried": { "g": 5, "source": "Bognár 2002 Part 2 Table 2 (fried egg), fat uptake per 100 g raw food" } }
     },
     "milk": {
       "label": "Milk, cream and yoghurt",
@@ -228,12 +297,14 @@
       "usdaNote": { "*": "MILK,HEATED APPROX 10MIN stands for every heated method" },
       "bognar": {
         "table": "Part 2 Table 1 (milk and milk product based dishes)",
-        "boiled": { "col": "boil B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1 },
-        "baked": { "col": "fry in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.75, "otherMinerals": 1 }
+        "boiled": { "col": "boil B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "baked": { "col": "fry in oven B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.75, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "boiledKept": { "col": "boil B", "vitD_ug": 1, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "assumed": 1, "note": "evaporation depends on pot and time; no tabulated yield" }
-      }
+      },
+      "usdaKept": { "boiled": "2151" }
     },
     "cheese": {
       "label": "Cheese",
@@ -241,6 +312,17 @@
       "bognar": { "from": "milk" },
       "yield": {
         "boiled": { "assumed": 1, "note": "no tabulated cheese yield" }
+      },
+      "usdaKept": { "boiled": "0005" }
+    },
+    "plant-milk": {
+      "label": "Plant drinks (oat, soy, almond, rice, coconut drinks) heated",
+      "usda": { "boiled": "2151" },
+      "usdaNote": { "*": "Release 6 has no plant-drink code; MILK,HEATED APPROX 10MIN stands for heating a water-based drink" },
+      "usdaKept": { "boiled": "2151" },
+      "bognar": { "from": "milk" },
+      "yield": {
+        "boiled": { "assumed": 1, "note": "evaporation depends on pot and time; no tabulated yield" }
       }
     },
     "fish-lean": {
@@ -249,17 +331,20 @@
       "usdaNote": { "boiled": "FINFISH,<5%FAT,SIMMERED,WO/DRIPPING" },
       "bognar": {
         "table": "Part 2 Table 20 (low-fat fish)",
-        "boiled": { "col": "boil A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9 },
-        "steamed": { "col": "steam A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9 },
-        "fried": { "col": "fry in pan A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1 },
-        "baked": { "col": "fry in oven A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1 }
+        "boiled": { "col": "boil A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9, "protein_g": 0.75, "fat_g": 0.9, "carbs_g": 1 },
+        "steamed": { "col": "steam A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9, "protein_g": 0.75, "fat_g": 0.9, "carbs_g": 1 },
+        "fried": { "col": "fry in pan A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 1, "carbs_g": 1, "fatNote": "footnote 2: when fat is used for frying, fat retention is 1.00 (the frying fat is its own ingredient line); the column's own fat value assumes no frying fat" },
+        "baked": { "col": "fry in oven A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 0.95, "carbs_g": 1 },
+        "boiledKept": { "col": "boil B", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.85, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "bognar": [["Part 1 Table 13", "Fish fillet (cod, red fish, pollack), boiled", 0.77, null]] },
         "steamed": { "bognar": [["Part 1 Table 13", "Fish fillet (cod, pollack), steamed", 0.8, null]] },
         "fried": { "bognar": [["Part 1 Table 13", "Fish fillet (cod, red fish, pollack), fried (pan, deep, grill)", 0.8, 10]] },
         "grilled": { "bognar": [["Part 1 Table 13", "Fish fillet (cod, red fish, pollack), fried (pan, deep, grill)", 0.8, 10]] }
-      }
+      },
+      "usdaKept": { "boiled": "2402" },
+      "fatUptake": { "fried": { "g": 1, "source": "Bognár 2002 Part 2 Table 20, fat uptake per 100 g raw food" } }
     },
     "fish-fatty": {
       "label": "Fatty fish (> 5 g fat / 100 g)",
@@ -267,26 +352,32 @@
       "usdaNote": { "boiled": "FINFISH,>5%FAT,SIMMERED,WO/DRIP" },
       "bognar": {
         "table": "Part 2 Table 22 (fat fish)",
-        "boiled": { "col": "boil A", "vitD_ug": 0.7, "vitE_mg": 0.7, "vitK_ug": 0.7, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9 },
-        "steamed": { "col": "steam A", "vitD_ug": 0.7, "vitE_mg": 0.7, "vitK_ug": 0.7, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9 },
-        "fried": { "col": "fry in pan A", "vitD_ug": 0.8, "vitE_mg": 0.8, "vitK_ug": 0.8, "pantothenicAcid_mg": 0.8, "otherMinerals": 1 },
-        "baked": { "col": "fry in oven A", "vitD_ug": 0.8, "vitE_mg": 0.8, "vitK_ug": 0.8, "pantothenicAcid_mg": 0.8, "otherMinerals": 1 }
+        "boiled": { "col": "boil A", "vitD_ug": 0.7, "vitE_mg": 0.7, "vitK_ug": 0.7, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9, "protein_g": 0.75, "fat_g": 0.7, "carbs_g": 1 },
+        "steamed": { "col": "steam A", "vitD_ug": 0.7, "vitE_mg": 0.7, "vitK_ug": 0.7, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9, "protein_g": 0.75, "fat_g": 0.7, "carbs_g": 1 },
+        "fried": { "col": "fry in pan A", "vitD_ug": 0.8, "vitE_mg": 0.8, "vitK_ug": 0.8, "pantothenicAcid_mg": 0.8, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 1, "carbs_g": 1, "fatNote": "footnote 2: when fat is used for frying, fat retention is 1.00 (the frying fat is its own ingredient line); the column's own fat value assumes no frying fat" },
+        "baked": { "col": "fry in oven A", "vitD_ug": 0.8, "vitE_mg": 0.8, "vitK_ug": 0.8, "pantothenicAcid_mg": 0.8, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 0.8, "carbs_g": 1 },
+        "boiledKept": { "col": "boil B", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.85, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
-      "yield": { "from": "fish-lean" }
+      "yield": { "from": "fish-lean" },
+      "usdaKept": { "boiled": "2552" },
+      "fatUptake": { "fried": { "g": 0, "source": "Bognár 2002 Part 2 Table 22, fat uptake per 100 g raw food" } }
     },
     "shellfish": {
       "label": "Crustaceans and molluscs",
       "usda": { "boiled": "2761", "steamed": "2770", "fried": "2755", "baked": "2750", "grilled": "2753" },
       "bognar": {
         "table": "Part 2 Table 24 (crustaceans and molluscs)",
-        "boiled": { "col": "boil A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9 },
-        "steamed": { "col": "steam A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9 },
-        "fried": { "col": "fry in pan A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1 },
-        "baked": { "col": "fry in oven A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1 }
+        "boiled": { "col": "boil A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9, "protein_g": 0.75, "fat_g": 1, "carbs_g": 1 },
+        "steamed": { "col": "steam A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.7, "otherMinerals": 0.9, "protein_g": 0.75, "fat_g": 1, "carbs_g": 1 },
+        "fried": { "col": "fry in pan A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 1, "carbs_g": 1, "fatNote": "footnote 2: when fat is used for frying, fat retention is 1.00 (the frying fat is its own ingredient line); the column's own fat value assumes no frying fat" },
+        "baked": { "col": "fry in oven A", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 1, "carbs_g": 1 },
+        "boiledKept": { "col": "boil B", "vitD_ug": 0.9, "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.85, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "usdaPair": [175179, 175180] }
-      }
+      },
+      "usdaKept": { "boiled": "2762" },
+      "fatUptake": { "fried": { "g": 1, "source": "Bognár 2002 Part 2 Table 24, fat uptake per 100 g raw food" } }
     },
     "fruit": {
       "label": "Fruit (non-citrus)",
@@ -294,19 +385,41 @@
       "usdaNote": { "boiled": "FRUITS,FRESH(NOT CITRUS),STEWED" },
       "bognar": {
         "table": "Part 2 Table 36 (fruit based dishes)",
-        "boiled": { "col": "boil A", "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1 },
-        "baked": { "col": "bake B", "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 1, "otherMinerals": 1 }
+        "boiled": { "col": "boil A", "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.8, "otherMinerals": 1, "protein_g": 0.95, "fat_g": 1, "carbs_g": 0.8, "fiber_g": 0.8 },
+        "baked": { "col": "bake B", "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 1, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 },
+        "boiledKept": { "col": "boil B", "vitE_mg": 1, "vitK_ug": 1, "pantothenicAcid_mg": 0.9, "otherMinerals": 1, "protein_g": 1, "fat_g": 1, "carbs_g": 1, "fiber_g": 1 }
       },
       "yield": {
         "boiled": { "bognar": [["Part 1 Table 27", "Berries, stewed", 0.95, 3], ["Part 1 Table 26", "Stone fruits, without score, stewed", 0.88, 4]] }
-      }
+      },
+      "usdaKept": { "boiled": "0155" }
     },
     "citrus": {
       "label": "Citrus fruit",
       "usda": { "boiled": "0270", "steamed": "0270", "fried": "0270", "baked": "0270", "grilled": "0270" },
       "usdaNote": { "*": "FRUITS,CITRUS,CKD stands for every heated method" },
       "bognar": { "from": "fruit" },
-      "yield": { "from": "fruit" }
+      "yield": { "from": "fruit" },
+      "usdaKept": { "boiled": "0270" }
+    },
+    "dried-fruit": {
+      "label": "Dried fruit (below 30 g water: raisins, dried apricots, prunes, figs, dates, dried berries)",
+      "usda": { "boiled": "0255", "fried": "0253", "baked": "0251" },
+      "usdaKept": { "boiled": "0255" },
+      "bognar": { "from": "fruit" },
+      "yield": {
+        "boiled": { "usdaPairs": [[173941, 173942], [168162, 167751], [174665, 174666], [169934, 169935], [169121, 169122], [171691, 171692]] },
+        "baked": { "assumed": 1, "note": "a dried food has little water left to lose in dry heat; no tabulated yield" },
+        "fried": { "assumed": 1, "note": "a dried food has little water left to lose in dry heat; no tabulated yield" }
+      },
+      "yieldOverrides": [
+        { "match": "\\bapricots?\\b", "method": "boiled", "usdaPair": [173941, 173942] },
+        { "match": "\\bprunes?\\b|\\bplums?, dried\\b", "method": "boiled", "usdaPair": [168162, 167751] },
+        { "match": "\\bfigs?\\b", "method": "boiled", "usdaPair": [174665, 174666] },
+        { "match": "\\bpeach(es)?\\b", "method": "boiled", "usdaPair": [169934, 169935] },
+        { "match": "\\bpears?\\b", "method": "boiled", "usdaPair": [169121, 169122] },
+        { "match": "\\bapples?\\b", "method": "boiled", "usdaPair": [171691, 171692] }
+      ]
     },
     "nuts-seeds": {
       "label": "Nuts and seeds",
@@ -315,7 +428,8 @@
       "yield": {
         "baked": { "usdaPair": [170567, 170158] },
         "boiled": { "assumed": 1, "note": "no tabulated yield for boiled nuts" }
-      }
+      },
+      "usdaKept": { "boiled": "2204" }
     }
   }
 }

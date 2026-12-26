@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -91,16 +91,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 716
+    energyKcal: 169
+    energyKj: 706
     protein_g: 3.8
     fat_g: 9.4
     satFat_g: 3.3
-    carbs_g: 19
+    carbs_g: 18.5
     fiber_g: 2.5
-    sugar_g: 7.4
+    sugar_g: 7.2
     sodium_mg: 55
-    availableCarb_g: 16.5
+    availableCarb_g: 16
   glycemic:
     gi: 53
     gl: 9
@@ -108,10 +108,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -122,19 +122,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.4
-    nr: 38.5
-    lim: 18.1
+    nrf: 20.7
+    nr: 39.2
+    lim: 18.6
     penalties:
-      satFat: 9.6
-      freeSugar: 7.1
+      satFat: 9.9
+      freeSugar: 7.2
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "fine whole spelt flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -146,8 +146,8 @@ nutrition:
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 70.9
-    ultraProcessedPct: 29.1
+    minimallyProcessedPct: 71.5
+    ultraProcessedPct: 28.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -173,6 +173,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

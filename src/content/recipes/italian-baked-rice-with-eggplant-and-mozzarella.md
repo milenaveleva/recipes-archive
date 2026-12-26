@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 700 ml vegetable broth
@@ -129,24 +129,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 747
-    energyKj: 3125
-    protein_g: 28.1
-    fat_g: 32.8
-    satFat_g: 13.3
-    carbs_g: 89.8
-    fiber_g: 11.8
-    sugar_g: 17
-    sodium_mg: 1905
-    availableCarb_g: 77.8
+    energyKcal: 724
+    energyKj: 3030
+    protein_g: 27
+    fat_g: 32.5
+    satFat_g: 13.4
+    carbs_g: 86.7
+    fiber_g: 11.6
+    sugar_g: 16.8
+    sodium_mg: 1904
+    availableCarb_g: 74.9
   glycemic:
-    gi: 57
-    gl: 44
+    gi: 56
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 2
@@ -161,21 +161,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
-    nr: 45
-    lim: 20.1
+    nrf: 25.5
+    nr: 46.3
+    lim: 20.8
     penalties:
-      satFat: 8.9
+      satFat: 9.3
       freeSugar: 0.1
-      sodium: 11.1
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 39
+        pct: 37
       - name: "mozzarella cheese"
         pct: 22
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -186,9 +186,9 @@ nutrition:
     phosphorus: 46
     niacin: 45
     thiamin: 44
+    vitE: 43
     pantothenicAcid: 43
     zinc: 42
-    vitE: 41
     vitK: 41
     riboflavin: 40
     calcium: 40
@@ -200,7 +200,7 @@ nutrition:
     folate: 21
     selenium: 16
   processing:
-    minimallyProcessedPct: 61.9
+    minimallyProcessedPct: 60.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -208,18 +208,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.792
+    load: 10.432
     ratios:
-      oligos: 8.285
+      oligos: 8.291
       fructose: 4.17
-      polyols: 0.825
-      lactose: 0.019
+      polyols: 0
+      lactose: 0.113
     perServing:
       fructan_g: 1.549
-      gos_g: 0.124
+      gos_g: 0.126
       excessFructose_g: 0.625
-      lactose_g: 0.019
-      sorbitol_g: 0.165
+      lactose_g: 0.113
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"

@@ -129,8 +129,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1010
+    energyKcal: 253
+    energyKj: 1057
     protein_g: 6
     fat_g: 8.3
     satFat_g: 1.2
@@ -154,28 +154,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.5
-    nr: 40.7
-    lim: 8.2
+    score: 4
+    band: low
+    nrf: 31
+    nr: 38.9
+    lim: 7.8
     penalties:
-      satFat: 2.6
-      freeSugar: 5
+      satFat: 2.5
+      freeSugar: 4.7
       sodium: 0.6
     coverage: 0.99
     energySources:
       - name: "Medjool dates"
-        pct: 41
+        pct: 42
       - name: "hulled hemp seeds"
         pct: 23
       - name: "oat milk"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -190,8 +190,8 @@ nutrition:
     potassium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 83.1
-    ultraProcessedPct: 16.9
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 16.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 114.8
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 cloves garlic
@@ -100,19 +100,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2307
-    protein_g: 34
-    fat_g: 43
-    satFat_g: 6.6
-    carbs_g: 7.1
-    fiber_g: 2.5
-    sugar_g: 1.8
-    sodium_mg: 86
-    availableCarb_g: 4.6
+    energyKcal: 519
+    energyKj: 2172
+    protein_g: 32.4
+    fat_g: 41.1
+    satFat_g: 6.7
+    carbs_g: 6.9
+    fiber_g: 2.6
+    sugar_g: 3.7
+    sodium_mg: 85
+    availableCarb_g: 2.5
   glycemic:
-    gi: 15
-    gl: 1
+    gi: 18
+    gl: 0
     giBand: low
     glBand: low
     glBasis: meal
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 38.9
-    lim: 6.6
+    nrf: 34.4
+    nr: 41.5
+    lim: 7.1
     penalties:
-      satFat: 6
+      satFat: 6.4
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 50
       - name: "trout fillets"
-        pct: 38
+        pct: 35
       - name: "sunflower oil"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,14 +155,14 @@ nutrition:
     selenium: 89
     niacin: 85
     pantothenicAcid: 82
-    vitE: 60
-    copper: 59
+    vitE: 64
+    copper: 60
     riboflavin: 52
-    vitK: 41
     vitB6: 41
+    vitK: 40
     phosphorus: 39
-    potassium: 25
     thiamin: 24
+    potassium: 24
     choline: 22
     vitC: 16
     zinc: 15
@@ -178,19 +178,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.836
+    load: 7.134
     ratios:
       oligos: 4.833
-      fructose: 1.158
-      polyols: 5.261
+      fructose: 0.125
+      polyols: 4.478
       lactose: 0
     perServing:
       fructan_g: 0.947
       gos_g: 0.019
-      excessFructose_g: 0.174
+      excessFructose_g: 0.019
       lactose_g: 0
-      sorbitol_g: 0.113
-      mannitol_g: 1.992
+      sorbitol_g: 0.111
+      mannitol_g: 1.68
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -198,7 +198,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

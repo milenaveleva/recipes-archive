@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -96,7 +96,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -121,24 +121,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2481
-    protein_g: 42.7
+    energyKcal: 583
+    energyKj: 2438
+    protein_g: 40.6
     fat_g: 40.7
-    satFat_g: 6.3
-    carbs_g: 16.2
-    fiber_g: 1.6
-    sugar_g: 10.1
-    sodium_mg: 267
-    availableCarb_g: 14.6
+    satFat_g: 6.8
+    carbs_g: 14.3
+    fiber_g: 1.5
+    sugar_g: 8.6
+    sodium_mg: 266
+    availableCarb_g: 12.8
   glycemic:
-    gi: 36
+    gi: 37
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: -1
@@ -146,38 +146,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.4
   balance:
     score: 5
     band: moderate
-    nrf: 34.1
-    nr: 43.9
-    lim: 9.8
+    nrf: 33.9
+    nr: 43.8
+    lim: 9.9
     penalties:
-      satFat: 5.3
-      freeSugar: 2.5
+      satFat: 5.8
+      freeSugar: 2.1
       sodium: 2
     coverage: 1
     energySources:
       - name: "sea bream fillets"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 42
       - name: "oranges, zest and juice"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 198
-    vitK: 117
+    vitK: 116
     niacin: 96
     vitC: 62
     vitB6: 56
     phosphorus: 43
-    vitE: 37
+    vitE: 38
     potassium: 28
     vitD: 25
     magnesium: 21
@@ -190,7 +190,7 @@ nutrition:
     zinc: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,9 +198,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.041
+    load: 19.042
     ratios:
-      oligos: 17.555
+      oligos: 17.557
       fructose: 2.971
       polyols: 0
       lactose: 0
@@ -220,7 +220,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

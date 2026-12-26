@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 72 g leek greens, finely chopped
@@ -182,32 +182,32 @@ ingredients:
     item: whole-wheat sourdough bread
     note: sliced, to serve
     grams: 240
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1403
-    protein_g: 35.1
-    fat_g: 9.7
-    satFat_g: 1.7
-    carbs_g: 27.5
-    fiber_g: 3.5
-    sugar_g: 8.2
-    sodium_mg: 704
-    availableCarb_g: 24
+    energyKcal: 293
+    energyKj: 1224
+    protein_g: 28.1
+    fat_g: 10.2
+    satFat_g: 1.9
+    carbs_g: 23.8
+    fiber_g: 3.4
+    sugar_g: 8.3
+    sodium_mg: 736
+    availableCarb_g: 20.4
   glycemic:
-    gi: 30
+    gi: 35
     gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 54
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 0.97
@@ -219,66 +219,66 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58
-    nr: 71.4
-    lim: 13.4
+    nrf: 62.9
+    nr: 79.2
+    lim: 16.3
     penalties:
-      satFat: 2.5
-      freeSugar: 1.8
-      sodium: 9.1
+      satFat: 3.2
+      freeSugar: 2.2
+      sodium: 10.9
     coverage: 0.97
     energySources:
       - name: "whole-wheat sourdough bread"
-        pct: 24
+        pct: 25
       - name: "garlic-infused olive oil"
-        pct: 18
+        pct: 21
       - name: "red snapper fillets"
-        pct: 17
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 153
-    selenium: 122
-    copper: 77
-    manganese: 67
+    selenium: 112
+    copper: 75
+    manganese: 72
     vitC: 37
-    vitE: 32
-    vitB6: 30
-    vitK: 27
-    thiamin: 27
+    vitE: 37
+    vitK: 29
+    vitB6: 29
+    thiamin: 28
     vitD: 26
-    pantothenicAcid: 25
-    zinc: 25
-    iron: 23
-    niacin: 22
-    magnesium: 22
-    phosphorus: 22
-    potassium: 18
+    zinc: 26
+    niacin: 25
+    pantothenicAcid: 24
+    magnesium: 23
+    phosphorus: 23
+    iron: 22
+    potassium: 19
     choline: 17
-    calcium: 14
-    riboflavin: 12
+    calcium: 16
+    riboflavin: 14
     folate: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 63.8
+    ultraProcessedPct: 24.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.471
+    load: 5.113
     ratios:
-      oligos: 3.735
-      fructose: 1.439
+      oligos: 3.673
+      fructose: 2.849
       polyols: 0.029
-      lactose: 0.004
+      lactose: 0.003
     perServing:
-      fructan_g: 0.706
-      gos_g: 0.092
-      excessFructose_g: 0.216
-      lactose_g: 0.004
+      fructan_g: 0.695
+      gos_g: 0.085
+      excessFructose_g: 0.427
+      lactose_g: 0.003
       sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -287,9 +287,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

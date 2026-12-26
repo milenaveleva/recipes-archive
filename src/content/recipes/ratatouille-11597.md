@@ -83,7 +83,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 135
     milliliters: 147.868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -98,16 +98,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1686
-    protein_g: 4.6
-    fat_g: 34.7
-    satFat_g: 4.9
-    carbs_g: 23.5
-    fiber_g: 7.6
-    sugar_g: 14.4
-    sodium_mg: 19
-    availableCarb_g: 15.7
+    energyKcal: 406
+    energyKj: 1699
+    protein_g: 4.3
+    fat_g: 34.6
+    satFat_g: 5.4
+    carbs_g: 23
+    fiber_g: 7.5
+    sugar_g: 14.1
+    sodium_mg: 18
+    availableCarb_g: 15.4
   glycemic:
     gi: 17
     gl: 3
@@ -123,37 +123,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 7
     band: high
-    nrf: 66.9
-    nr: 73.1
-    lim: 6.2
+    nrf: 64.1
+    nr: 71
+    lim: 6.9
     penalties:
-      satFat: 6
+      satFat: 6.7
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 74
+        pct: 75
+      - name: "bell peppers"
+        pct: 6
       - name: "aubergine"
-        pct: 7
-      - name: "tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 148
-    vitE: 50
+    vitE: 45
     vitB6: 35
     manganese: 34
-    vitK: 32
     copper: 32
+    vitK: 31
     potassium: 22
     riboflavin: 19
     folate: 17
@@ -161,7 +161,7 @@ nutrition:
     thiamin: 15
     magnesium: 15
     pantothenicAcid: 14
-    iron: 11
+    iron: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 100
@@ -172,18 +172,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.794
+    load: 8.48
     ratios:
-      oligos: 6.757
+      oligos: 6.753
       fructose: 3.314
-      polyols: 0.759
+      polyols: 0.14
       lactose: 0
     perServing:
-      fructan_g: 1.292
+      fructan_g: 1.291
       gos_g: 0.059
       excessFructose_g: 0.497
       lactose_g: 0
-      sorbitol_g: 0.152
+      sorbitol_g: 0.028
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

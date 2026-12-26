@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 43.9
     milliliters: 48.0571
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp garlic-infused olive oil
@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 125 g leeks, white and light green part, finely chopped
@@ -131,20 +131,20 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1503
-    protein_g: 16.4
+    energyKcal: 356
+    energyKj: 1489
+    protein_g: 15.7
     fat_g: 23.2
-    satFat_g: 9.3
+    satFat_g: 9.5
     carbs_g: 22.1
     fiber_g: 2.1
     sugar_g: 3
     sodium_mg: 1115
-    availableCarb_g: 19.9
+    availableCarb_g: 20
   glycemic:
-    gi: 55
+    gi: 56
     gl: 11
-    giBand: low
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -163,19 +163,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.2
-    nr: 38
-    lim: 26.8
+    nrf: 10.4
+    nr: 37.6
+    lim: 27.3
     penalties:
-      satFat: 13
+      satFat: 13.4
       freeSugar: 0.3
-      sodium: 13.5
+      sodium: 13.6
     coverage: 1
     energySources:
       - name: "Gruyère"
-        pct: 49
+        pct: 48
       - name: "slices whole-wheat baguette"
-        pct: 20
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,12 +192,12 @@ nutrition:
     vitB12: 16
     folate: 15
     copper: 15
-    vitE: 12
+    vitE: 11
     niacin: 10
     vitB6: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 27.9
+    minimallyProcessedPct: 28.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -205,15 +205,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.881
+    load: 13.889
     ratios:
-      oligos: 13.386
+      oligos: 13.395
       fructose: 0.989
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.583
-      gos_g: 0.138
+      gos_g: 0.14
       excessFructose_g: 0.148
       lactose_g: 0
       sorbitol_g: 0
@@ -223,10 +223,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

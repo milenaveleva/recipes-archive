@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -134,7 +134,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -169,24 +169,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2398
-    protein_g: 29.4
-    fat_g: 26
-    satFat_g: 5.2
-    carbs_g: 60.1
-    fiber_g: 11.3
-    sugar_g: 13.7
-    sodium_mg: 623
-    availableCarb_g: 48.7
+    energyKcal: 568
+    energyKj: 2376
+    protein_g: 29.2
+    fat_g: 26.1
+    satFat_g: 5.4
+    carbs_g: 59.7
+    fiber_g: 11.1
+    sugar_g: 14.4
+    sodium_mg: 621
+    availableCarb_g: 48.5
   glycemic:
-    gi: 32
-    gl: 16
+    gi: 31
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: -1
@@ -201,17 +201,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 43.6
-    lim: 9.3
+    nrf: 36.3
+    nr: 46
+    lim: 9.6
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0.1
-      sodium: 4.7
-    coverage: 1
+      sodium: 4.8
+    coverage: 0.99
     energySources:
       - name: "beluga lentils"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 21
       - name: "plain Greek yogurt"
@@ -223,22 +223,23 @@ nutrition:
     copper: 70
     manganese: 60
     folate: 47
+    vitC: 44
     thiamin: 44
-    vitC: 40
     vitB6: 36
     riboflavin: 35
     pantothenicAcid: 32
-    iron: 32
     phosphorus: 32
     vitB12: 31
+    iron: 31
     zinc: 28
+    vitE: 24
     potassium: 22
     selenium: 21
-    vitE: 19
     magnesium: 19
     choline: 15
     calcium: 14
     niacin: 13
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -248,24 +249,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.651
+    load: 16.177
     ratios:
-      oligos: 12.002
+      oligos: 12.006
       fructose: 4.301
-      polyols: 0.389
-      lactose: 2.608
+      polyols: 0.041
+      lactose: 4
     perServing:
-      fructan_g: 1.728
+      fructan_g: 1.729
       gos_g: 1.163
       excessFructose_g: 0.645
-      lactose_g: 2.608
+      lactose_g: 4
       sorbitol_g: 0.003
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

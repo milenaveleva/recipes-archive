@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 80
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -94,24 +94,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2587
-    protein_g: 16.1
-    fat_g: 23
-    satFat_g: 3.2
-    carbs_g: 89.5
-    fiber_g: 12.8
-    sugar_g: 6.2
+    energyKcal: 586
+    energyKj: 2450
+    protein_g: 15.8
+    fat_g: 22.9
+    satFat_g: 3.6
+    carbs_g: 85.3
+    fiber_g: 12.4
+    sugar_g: 6
     sodium_mg: 41
-    availableCarb_g: 76.7
+    availableCarb_g: 72.8
   glycemic:
-    gi: 69
-    gl: 52
+    gi: 68
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -126,20 +126,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 40.3
-    lim: 2.9
+    nrf: 38.4
+    nr: 41.7
+    lim: 3.3
     penalties:
-      satFat: 2.6
+      satFat: 3
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
-      - name: "potatoes"
+      - name: "extra virgin olive oil"
         pct: 31
       - name: "whole-wheat flour"
         pct: 30
-      - name: "extra virgin olive oil"
+      - name: "potatoes"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -155,8 +155,8 @@ nutrition:
     potassium: 29
     iron: 25
     selenium: 25
-    vitE: 24
     zinc: 24
+    vitE: 21
     vitK: 19
     pantothenicAcid: 18
     folate: 17
@@ -188,8 +188,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

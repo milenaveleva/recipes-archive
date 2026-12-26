@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -132,11 +132,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 661
-    energyKj: 2767
-    protein_g: 28.7
+    energyKcal: 653
+    energyKj: 2730
+    protein_g: 28.3
     fat_g: 39.8
-    satFat_g: 12.9
+    satFat_g: 13
     carbs_g: 48.2
     fiber_g: 5.9
     sugar_g: 8.3
@@ -162,15 +162,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.6
-    nr: 41.5
-    lim: 14.9
+    nrf: 25.6
+    nr: 40.8
+    lim: 15.1
     penalties:
-      satFat: 9.8
+      satFat: 9.9
       freeSugar: 0.6
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat bread rolls"
@@ -182,9 +182,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 62
     vitK: 58
     selenium: 57
+    vitE: 55
     riboflavin: 38
     vitB12: 37
     phosphorus: 36
@@ -203,8 +203,8 @@ nutrition:
     vitD: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 70.1
-    ultraProcessedPct: 7.6
+    minimallyProcessedPct: 70.3
+    ultraProcessedPct: 7.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -228,8 +228,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

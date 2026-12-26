@@ -70,13 +70,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1110
+    energyKcal: 268
+    energyKj: 1122
     protein_g: 7
     fat_g: 16.9
     satFat_g: 10
     carbs_g: 24.5
-    fiber_g: 4.8
+    fiber_g: 4.7
     sugar_g: 13.4
     sodium_mg: 226
     availableCarb_g: 19.7
@@ -102,11 +102,11 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 118.6
-    nr: 141.2
-    lim: 22.6
+    nrf: 117.4
+    nr: 139.7
+    lim: 22.4
     penalties:
-      satFat: 18.9
+      satFat: 18.7
       freeSugar: 0
       sodium: 3.7
     coverage: 1
@@ -114,9 +114,9 @@ nutrition:
       - name: "plain cream cheese"
         pct: 65
       - name: "carrots"
-        pct: 15
+        pct: 14
       - name: "bell pepper"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -136,33 +136,32 @@ nutrition:
     phosphorus: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 34.5
+    minimallyProcessedPct: 35.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.765
+    load: 6.691
     ratios:
-      oligos: 2.644
+      oligos: 2.656
       fructose: 1.498
-      polyols: 0.962
+      polyols: 2.975
       lactose: 1.782
     perServing:
-      fructan_g: 0.52
+      fructan_g: 0.523
       gos_g: 0.008
       excessFructose_g: 0.225
       lactose_g: 1.782
-      sorbitol_g: 0.035
-      mannitol_g: 0.35
+      sorbitol_g: 0.142
+      mannitol_g: 1.048
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

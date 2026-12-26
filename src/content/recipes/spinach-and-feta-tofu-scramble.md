@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1786
-    protein_g: 33.1
+    energyKcal: 448
+    energyKj: 1873
+    protein_g: 32.9
     fat_g: 30.4
     satFat_g: 10.2
-    carbs_g: 14
-    fiber_g: 6.5
+    carbs_g: 13.8
+    fiber_g: 6.4
     sugar_g: 3.1
     sodium_mg: 337
-    availableCarb_g: 7.5
+    availableCarb_g: 7.4
   glycemic:
     gi: 21
     gl: 2
@@ -139,24 +139,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 68.3
-    nr: 83.8
-    lim: 15.4
+    nrf: 63.9
+    nr: 78.6
+    lim: 14.7
     penalties:
-      satFat: 12
+      satFat: 11.4
       freeSugar: 0
-      sodium: 3.4
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 59
+        pct: 60
       - name: "plant-based feta"
         pct: 20
       - name: "avocado oil"
@@ -175,26 +175,26 @@ nutrition:
     folate: 35
     vitA: 32
     phosphorus: 31
-    vitE: 30
     zinc: 30
+    vitE: 25
     riboflavin: 24
     vitB6: 17
     potassium: 17
     vitC: 13
   processing:
-    minimallyProcessedPct: 20.6
-    ultraProcessedPct: 20.4
+    minimallyProcessedPct: 19.8
+    ultraProcessedPct: 19.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.939
+    load: 4.945
     ratios:
-      oligos: 4.611
-      fructose: 0.657
-      polyols: 0
+      oligos: 4.614
+      fructose: 0.661
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.47
@@ -208,10 +208,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

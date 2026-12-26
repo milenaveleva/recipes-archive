@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 250 g mozzarella
@@ -93,11 +93,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 772
-    energyKj: 3230
+    energyKcal: 745
+    energyKj: 3116
     protein_g: 36.2
     fat_g: 29.5
-    satFat_g: 13.9
+    satFat_g: 14
     carbs_g: 90.7
     fiber_g: 14.2
     sugar_g: 0.8
@@ -125,19 +125,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 37.6
-    lim: 12.9
+    nrf: 25.4
+    nr: 38.9
+    lim: 13.5
     penalties:
-      satFat: 9
+      satFat: 9.4
       freeSugar: 0
-      sodium: 3.9
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 60
+        pct: 59
       - name: "mozzarella"
-        pct: 21
+        pct: 22
       - name: "aged pecorino"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,7 +163,7 @@ nutrition:
     vitE: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 69
+    minimallyProcessedPct: 68.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -171,9 +171,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.001
+    load: 6.004
     ratios:
-      oligos: 6.001
+      oligos: 6.004
       fructose: 0
       polyols: 0
       lactose: 0
@@ -189,8 +189,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

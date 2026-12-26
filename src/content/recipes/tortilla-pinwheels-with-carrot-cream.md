@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ¼ tsp lemon juice (5 drops)
@@ -78,18 +78,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2393
+    energyKcal: 561
+    energyKj: 2348
     protein_g: 19
     fat_g: 39.4
-    satFat_g: 21.8
+    satFat_g: 21.9
     carbs_g: 36.4
     fiber_g: 7.2
     sugar_g: 8.5
     sodium_mg: 904
     availableCarb_g: 29.2
   glycemic:
-    gi: 46
+    gi: 45
     gl: 13
     giBand: low
     glBand: medium
@@ -103,25 +103,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 43.4
-    lim: 26.2
+    nrf: 17.3
+    nr: 44.1
+    lim: 26.8
     penalties:
-      satFat: 19.1
+      satFat: 19.5
       freeSugar: 0.3
-      sodium: 6.9
+      sodium: 7
     coverage: 1
     energySources:
       - name: "plain cream cheese"
-        pct: 49
+        pct: 50
       - name: "whole-wheat tortillas"
-        pct: 27
+        pct: 26
       - name: "Parmesan cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,37 +141,36 @@ nutrition:
     vitK: 19
     vitB12: 18
     magnesium: 17
-    vitE: 16
     pantothenicAcid: 16
+    vitE: 15
     potassium: 12
-    iron: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 11.6
+    minimallyProcessedPct: 11.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.382
+    load: 5.119
     ratios:
-      oligos: 1.762
+      oligos: 1.77
       fructose: 0.297
-      polyols: 0.95
-      lactose: 2.877
+      polyols: 2.153
+      lactose: 3.009
     perServing:
-      fructan_g: 0.324
+      fructan_g: 0.325
       gos_g: 0.114
       excessFructose_g: 0.045
-      lactose_g: 2.877
-      sorbitol_g: 0
-      mannitol_g: 0.19
+      lactose_g: 3.009
+      sorbitol_g: 0.081
+      mannitol_g: 0.781
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

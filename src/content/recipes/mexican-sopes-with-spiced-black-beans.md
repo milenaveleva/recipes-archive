@@ -46,7 +46,7 @@ ingredients:
     milliliters: 44.3604
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.63
     cooking: fried
   - raw: 1 tbsp sunflower oil, for the beans
     group: For the spiced black bean ragout
@@ -151,16 +151,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
-    protein_g: 14.5
-    fat_g: 17.8
-    satFat_g: 4.6
-    carbs_g: 65.7
+    energyKcal: 473
+    energyKj: 1980
+    protein_g: 14.4
+    fat_g: 19.1
+    satFat_g: 4.8
+    carbs_g: 65.3
     fiber_g: 8.7
     sugar_g: 3.6
     sodium_mg: 479
-    availableCarb_g: 57
+    availableCarb_g: 56.6
   glycemic:
     gi: 52
     gl: 30
@@ -174,37 +174,37 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 0.77
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 28.9
-    nr: 40
+    nrf: 27.9
+    nr: 38.8
     lim: 11
     penalties:
       satFat: 6.5
       freeSugar: 0.1
       sodium: 4.4
-    coverage: 0.76
+    coverage: 0.77
     energySources:
       - name: "masa harina"
-        pct: 49
+        pct: 48
       - name: "sunflower oil"
-        pct: 16
+        pct: 19
       - name: "feta cheese"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 32
-    vitE: 28
     manganese: 28
     phosphorus: 27
+    vitE: 25
     thiamin: 23
     vitB6: 23
     magnesium: 23
@@ -219,8 +219,8 @@ nutrition:
     potassium: 13
     niacin: 12
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 83.5
+    ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

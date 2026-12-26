@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 50 g baby spinach
@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -111,24 +111,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 992
-    energyKj: 4150
-    protein_g: 42
+    energyKcal: 1003
+    energyKj: 4196
+    protein_g: 41.2
     fat_g: 56.1
-    satFat_g: 21.4
-    carbs_g: 92
-    fiber_g: 15.6
-    sugar_g: 22.7
-    sodium_mg: 1170
-    availableCarb_g: 76.3
+    satFat_g: 21.7
+    carbs_g: 90.9
+    fiber_g: 15.4
+    sugar_g: 23.4
+    sodium_mg: 1168
+    availableCarb_g: 75.5
   glycemic:
     gi: 50
-    gl: 38
+    gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 65
   nutriScore:
     grade: C
     points: 5
@@ -141,10 +141,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
-    nr: 47.5
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 48.2
     lim: 16
     penalties:
       satFat: 10.8
@@ -153,9 +153,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 31
+        pct: 30
       - name: "whole-wheat orzo"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,26 +163,26 @@ nutrition:
   micronutrients:
     manganese: 161
     selenium: 158
-    copper: 138
+    copper: 139
     vitK: 129
     phosphorus: 82
+    vitC: 63
     calcium: 63
-    vitC: 58
-    magnesium: 58
     zinc: 58
+    magnesium: 57
     niacin: 55
     thiamin: 52
     riboflavin: 49
     potassium: 44
+    vitA: 43
     vitB6: 43
-    iron: 43
-    vitA: 38
+    iron: 41
     pantothenicAcid: 37
     folate: 36
-    vitE: 28
+    vitE: 35
     vitB12: 18
   processing:
-    minimallyProcessedPct: 69
+    minimallyProcessedPct: 69.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,14 +190,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.734
+    load: 25.737
     ratios:
-      oligos: 6.065
+      oligos: 6.07
       fructose: 22.185
       polyols: 0.016
       lactose: 1
     perServing:
-      fructan_g: 0.825
+      fructan_g: 0.826
       gos_g: 0.692
       excessFructose_g: 3.328
       lactose_g: 1
@@ -207,7 +207,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

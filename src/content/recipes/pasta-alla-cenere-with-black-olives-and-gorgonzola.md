@@ -58,9 +58,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 18
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2360
+    energyKcal: 563
+    energyKj: 2355
     protein_g: 23.4
-    fat_g: 26.8
-    satFat_g: 9.6
-    carbs_g: 62.7
+    fat_g: 27.4
+    satFat_g: 9.8
+    carbs_g: 59.9
     fiber_g: 8.2
-    sugar_g: 2.6
+    sugar_g: 2.5
     sodium_mg: 674
-    availableCarb_g: 54.5
+    availableCarb_g: 51.7
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -136,36 +136,36 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 35.7
-    lim: 13.7
+    nrf: 22.1
+    nr: 36
+    lim: 13.9
     penalties:
-      satFat: 8.5
+      satFat: 8.7
       freeSugar: 0
       sodium: 5.2
-    coverage: 0.89
+    coverage: 0.88
     energySources:
       - name: "whole-wheat penne"
-        pct: 50
+        pct: 49
       - name: "gorgonzola or another blue cheese"
         pct: 21
-      - name: "pitted black olives"
-        pct: 7
+      - name: "extra virgin olive oil"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 118
     manganese: 111
     copper: 56
-    vitK: 40
+    vitK: 41
     niacin: 36
     phosphorus: 35
     zinc: 33
     calcium: 26
     iron: 26
     magnesium: 25
+    vitE: 22
     riboflavin: 22
-    vitE: 21
     thiamin: 21
     pantothenicAcid: 20
     vitA: 18
@@ -173,8 +173,8 @@ nutrition:
     folate: 15
     vitB12: 11
   processing:
-    minimallyProcessedPct: 57.7
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 6.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -198,13 +198,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

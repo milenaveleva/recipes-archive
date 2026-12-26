@@ -140,15 +140,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 699
-    protein_g: 4.4
+    energyKcal: 170
+    energyKj: 713
+    protein_g: 4.3
     fat_g: 4.6
     satFat_g: 1.8
     carbs_g: 30
     fiber_g: 3.8
     sugar_g: 16.1
-    sodium_mg: 105
+    sodium_mg: 106
     availableCarb_g: 24.5
   glycemic:
     gi: 53
@@ -171,17 +171,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 26.1
-    nr: 40.8
-    lim: 14.7
+    nrf: 25.6
+    nr: 40
+    lim: 14.4
     penalties:
-      satFat: 5.4
-      freeSugar: 6.5
+      satFat: 5.3
+      freeSugar: 6.4
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 32
+        pct: 33
       - name: "whole-grain sorghum flour"
         pct: 16
       - name: "oat flour"
@@ -195,17 +195,17 @@ nutrition:
     phosphorus: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 77.6
-    ultraProcessedPct: 16.2
+    minimallyProcessedPct: 78.4
+    ultraProcessedPct: 15.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.442
+    load: 1.441
     ratios:
-      oligos: 1.099
+      oligos: 1.098
       fructose: 0.327
       polyols: 0.36
       lactose: 0

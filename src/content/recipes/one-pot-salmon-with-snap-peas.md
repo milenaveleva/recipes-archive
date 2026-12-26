@@ -134,19 +134,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 599
-    energyKj: 2504
-    protein_g: 31.4
-    fat_g: 20.9
-    satFat_g: 4.4
-    carbs_g: 69.4
-    fiber_g: 3.5
-    sugar_g: 6.2
+    energyKcal: 504
+    energyKj: 2110
+    protein_g: 25.3
+    fat_g: 16.1
+    satFat_g: 3.3
+    carbs_g: 66.2
+    fiber_g: 3.3
+    sugar_g: 6
     sodium_mg: 698
-    availableCarb_g: 65.7
+    availableCarb_g: 62.7
   glycemic:
-    gi: 64
-    gl: 42
+    gi: 66
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
@@ -154,7 +154,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -166,21 +166,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 37.2
-    lim: 10.1
+    nrf: 30.7
+    nr: 41.6
+    lim: 10.9
     penalties:
-      satFat: 3.7
-      freeSugar: 1.3
-      sodium: 5.1
+      satFat: 3.3
+      freeSugar: 1.5
+      sodium: 6
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 48
+        pct: 53
       - name: "skinless salmon fillet"
-        pct: 40
+        pct: 33
       - name: "toasted sesame oil"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -205,7 +205,7 @@ nutrition:
     iron: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,16 +213,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.399
+    load: 2.389
     ratios:
       oligos: 0.912
-      fructose: 1.909
+      fructose: 1.899
       polyols: 0.033
       lactose: 0
     perServing:
       fructan_g: 0.146
       gos_g: 0.076
-      excessFructose_g: 0.286
+      excessFructose_g: 0.285
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
@@ -233,6 +233,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

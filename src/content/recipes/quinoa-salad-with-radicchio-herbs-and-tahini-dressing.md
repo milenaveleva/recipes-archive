@@ -121,7 +121,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: pinch dried chilli flakes
@@ -136,24 +136,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1459
-    protein_g: 9.3
-    fat_g: 22.9
+    energyKcal: 352
+    energyKj: 1474
+    protein_g: 9.2
+    fat_g: 22.8
     satFat_g: 2.8
-    carbs_g: 31
-    fiber_g: 5
-    sugar_g: 8.5
-    sodium_mg: 28
-    availableCarb_g: 26
+    carbs_g: 30.1
+    fiber_g: 4.9
+    sugar_g: 8.3
+    sodium_mg: 27
+    availableCarb_g: 25.2
   glycemic:
-    gi: 46
-    gl: 12
+    gi: 45
+    gl: 11
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: C
     points: 3
@@ -161,27 +161,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 35.1
+    nrf: 26.7
+    nr: 34.7
     lim: 8
     penalties:
       satFat: 4
       freeSugar: 3.7
       sodium: 0.3
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "tahini"
         pct: 33
       - name: "walnuts"
         pct: 25
       - name: "quinoa"
-        pct: 22
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -194,10 +194,11 @@ nutrition:
     magnesium: 22
     zinc: 21
     riboflavin: 17
+    vitE: 15
     vitB6: 15
-    vitE: 14
     iron: 14
     vitC: 13
+    selenium: 13
     niacin: 12
     pantothenicAcid: 11
     calcium: 10
@@ -211,19 +212,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.58
+    load: 4.448
     ratios:
       oligos: 2.074
-      fructose: 3.254
-      polyols: 0.289
+      fructose: 3.261
+      polyols: 0.149
       lactose: 0
     perServing:
       fructan_g: 0.274
       gos_g: 0.309
-      excessFructose_g: 0.488
+      excessFructose_g: 0.489
       lactose_g: 0
       sorbitol_g: 0.008
-      mannitol_g: 0.05
+      mannitol_g: 0.022
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

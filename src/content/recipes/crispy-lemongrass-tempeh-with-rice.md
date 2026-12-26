@@ -84,11 +84,11 @@ ingredients:
   - raw: 1 tbsp lemongrass, minced
     group: Batter
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: lemongrass
     note: minced
-    grams: 6
-    milliliters: 14.7868
+    grams: 5.7
+    milliliters: 20
     fdcId: 168573
     matchConfidence: medium
     cooking: fried
@@ -124,11 +124,11 @@ ingredients:
   - raw: ½ tbsp lemongrass, minced
     group: Lemongrass oil
     quantity: 0.5
-    unit: tbsp
+    unit: AU tbsp
     item: lemongrass
     note: minced
-    grams: 3
-    milliliters: 7.3934
+    grams: 2.8
+    milliliters: 10
     fdcId: 168573
     matchConfidence: medium
     cooking: fried
@@ -145,68 +145,68 @@ ingredients:
   - raw: 4 tbsp rice bran oil
     group: Lemongrass oil
     quantity: 4
-    unit: tbsp
+    unit: AU tbsp
     item: rice bran oil
-    grams: 54.4
-    milliliters: 59.1472
+    grams: 73.6
+    milliliters: 80
     fdcId: 84006185
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 958
-    energyKj: 4008
-    protein_g: 33.7
-    fat_g: 40.7
-    satFat_g: 8.4
-    carbs_g: 118.8
-    fiber_g: 13.8
-    sugar_g: 4.4
+    energyKcal: 1040
+    energyKj: 4349
+    protein_g: 33.3
+    fat_g: 50
+    satFat_g: 10.5
+    carbs_g: 120.8
+    fiber_g: 13.5
+    sugar_g: 3.6
     sodium_mg: 398
-    availableCarb_g: 105
+    availableCarb_g: 107.2
   glycemic:
-    gi: 66
-    gl: 69
+    gi: 64
+    gl: 68
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 75
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.1
-    nr: 33.7
-    lim: 6.6
+    nrf: 23.8
+    nr: 31
+    lim: 7.1
     penalties:
-      satFat: 4.4
+      satFat: 5.1
       freeSugar: 0.4
-      sodium: 1.8
-    coverage: 1
+      sodium: 1.7
+    coverage: 0.99
     energySources:
-      - name: "brown basmati rice"
-        pct: 29
       - name: "rice bran oil"
+        pct: 32
+      - name: "brown basmati rice"
         pct: 26
       - name: "tempeh"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 190
     copper: 115
-    vitE: 81
+    vitE: 82
     niacin: 70
     magnesium: 55
     phosphorus: 53
@@ -215,31 +215,31 @@ nutrition:
     iron: 37
     riboflavin: 36
     zinc: 36
-    vitK: 33
+    vitK: 35
     pantothenicAcid: 29
     vitB6: 29
     folate: 17
     calcium: 16
     potassium: 16
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 67.3
+    ultraProcessedPct: 13.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.366
+    load: 2.359
     ratios:
-      oligos: 2.278
-      fructose: 0.177
+      oligos: 2.279
+      fructose: 0.16
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.398
       gos_g: 0.219
-      excessFructose_g: 0.027
+      excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -257,6 +257,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

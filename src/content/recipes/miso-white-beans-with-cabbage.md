@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 scallions, minced
@@ -150,16 +150,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 837
-    protein_g: 11.2
+    energyKcal: 199
+    energyKj: 834
+    protein_g: 11
     fat_g: 7
     satFat_g: 0.9
-    carbs_g: 27.6
+    carbs_g: 26.9
     fiber_g: 7.6
-    sugar_g: 3.9
+    sugar_g: 3.6
     sodium_mg: 153
-    availableCarb_g: 20.1
+    availableCarb_g: 19.3
   glycemic:
     gi: 34
     gl: 7
@@ -167,7 +167,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -7
@@ -175,28 +175,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 8
     band: high
-    nrf: 75.7
-    nr: 81.2
-    lim: 5.5
+    nrf: 75.5
+    nr: 81.1
+    lim: 5.6
     penalties:
-      satFat: 2.1
+      satFat: 2.3
       freeSugar: 0
       sodium: 3.3
     coverage: 1
     energySources:
       - name: "cannellini beans"
-        pct: 46
+        pct: 44
       - name: "hemp hearts"
-        pct: 18
+        pct: 20
       - name: "olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -214,7 +214,7 @@ nutrition:
     potassium: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 94.2
+    minimallyProcessedPct: 94.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -222,16 +222,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.01
+    load: 11.008
     ratios:
-      oligos: 10.679
-      fructose: 0.502
+      oligos: 10.681
+      fructose: 0.495
       polyols: 0.155
       lactose: 0.005
     perServing:
       fructan_g: 1.977
-      gos_g: 0.427
-      excessFructose_g: 0.075
+      gos_g: 0.428
+      excessFructose_g: 0.074
       lactose_g: 0.005
       sorbitol_g: 0.031
       mannitol_g: 0
@@ -239,12 +239,9 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

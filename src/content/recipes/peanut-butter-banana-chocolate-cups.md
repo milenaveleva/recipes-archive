@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 ripe banana (about 120 g)
@@ -55,7 +55,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 163
-    energyKj: 684
+    energyKj: 682
     protein_g: 3.3
     fat_g: 12
     satFat_g: 5
@@ -85,21 +85,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.2
-    nr: 32.7
-    lim: 20.4
+    nrf: 12.3
+    nr: 32.8
+    lim: 20.5
     penalties:
-      satFat: 15.4
+      satFat: 15.5
       freeSugar: 4.9
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 61
+        pct: 59
       - name: "peanut butter"
-        pct: 30
+        pct: 32
       - name: "ripe banana"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -108,32 +108,34 @@ nutrition:
     magnesium: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 39
-    ultraProcessedPct: 61
+    minimallyProcessedPct: 41.1
+    ultraProcessedPct: 58.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.368
+    load: 0.372
     ratios:
       oligos: 0.368
       fructose: 0
-      polyols: 0
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 0.085
       gos_g: 0.008
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

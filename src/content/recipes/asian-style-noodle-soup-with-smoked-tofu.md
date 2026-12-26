@@ -96,24 +96,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2136
+    energyKcal: 507
+    energyKj: 2120
     protein_g: 20.1
     fat_g: 23.5
-    satFat_g: 3.4
-    carbs_g: 58
+    satFat_g: 3.6
+    carbs_g: 55.8
     fiber_g: 4
     sugar_g: 3.9
     sodium_mg: 982
-    availableCarb_g: 53.7
+    availableCarb_g: 51.8
   glycemic:
     gi: 50
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -130,23 +130,23 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.5
-    nr: 38.4
-    lim: 11.9
+    nrf: 26.1
+    nr: 38.2
+    lim: 12.2
     penalties:
-      satFat: 3.3
+      satFat: 3.5
       freeSugar: 0.2
       sodium: 8.4
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 35
+        pct: 34
       - name: "smoked tofu"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -154,42 +154,41 @@ nutrition:
     manganese: 49
     magnesium: 48
     vitA: 32
-    vitK: 28
+    vitK: 27
     pantothenicAcid: 24
-    vitE: 20
+    vitE: 19
     iron: 17
     phosphorus: 16
     zinc: 16
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 71.4
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.378
+    load: 3.474
     ratios:
-      oligos: 2.901
+      oligos: 2.912
       fructose: 0
-      polyols: 0.954
+      polyols: 1.123
       lactose: 0
     perServing:
-      fructan_g: 0.461
-      gos_g: 0.185
+      fructan_g: 0.462
+      gos_g: 0.187
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.174
+      sorbitol_g: 0.049
+      mannitol_g: 0.4
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Taiwan FDA Food Nutrition Database

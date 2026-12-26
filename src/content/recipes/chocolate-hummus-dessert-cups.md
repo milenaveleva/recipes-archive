@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 30 g pistachios
@@ -102,27 +102,27 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 791
-    energyKj: 3311
-    protein_g: 29
-    fat_g: 40.8
+    energyKcal: 797
+    energyKj: 3335
+    protein_g: 28.9
+    fat_g: 40.7
     satFat_g: 8.3
-    carbs_g: 88.6
-    fiber_g: 17.4
-    sugar_g: 34.3
-    sodium_mg: 144
-    availableCarb_g: 71.2
+    carbs_g: 87.5
+    fiber_g: 17.5
+    sugar_g: 34.4
+    sodium_mg: 143
+    availableCarb_g: 70
   glycemic:
     gi: 50
-    gl: 36
+    gl: 35
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 59
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -131,21 +131,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
-    nr: 41.6
-    lim: 10.4
+    score: 5
+    band: moderate
+    nrf: 32.9
+    nr: 43.2
+    lim: 10.3
     penalties:
       satFat: 5.2
-      freeSugar: 4.4
+      freeSugar: 4.3
       sodium: 0.8
     coverage: 0.93
     energySources:
       - name: "peanut butter"
-        pct: 39
+        pct: 40
       - name: "chickpeas"
-        pct: 21
+        pct: 19
       - name: "pistachios"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,7 +153,7 @@ nutrition:
   micronutrients:
     manganese: 157
     copper: 124
-    vitC: 57
+    vitC: 72
     magnesium: 52
     niacin: 49
     folate: 46
@@ -164,12 +164,12 @@ nutrition:
     thiamin: 30
     iron: 30
     pantothenicAcid: 24
-    potassium: 23
+    potassium: 24
     riboflavin: 18
     choline: 15
     selenium: 10
   processing:
-    minimallyProcessedPct: 73
+    minimallyProcessedPct: 71.8
     ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -177,16 +177,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.461
+    load: 12.53
     ratios:
       oligos: 7.629
-      fructose: 10.63
+      fructose: 8.699
       polyols: 0.016
       lactose: 0
     perServing:
       fructan_g: 1.043
       gos_g: 1.246
-      excessFructose_g: 1.595
+      excessFructose_g: 1.305
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0

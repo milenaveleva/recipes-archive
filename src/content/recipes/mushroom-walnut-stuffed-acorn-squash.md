@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 450 g cremini mushrooms, chopped
@@ -89,27 +89,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2173
-    protein_g: 11.1
+    energyKcal: 538
+    energyKj: 2252
+    protein_g: 10.8
     fat_g: 21.1
-    satFat_g: 2.6
-    carbs_g: 84
-    fiber_g: 11
-    sugar_g: 27.4
+    satFat_g: 2.8
+    carbs_g: 83.6
+    fiber_g: 14.4
+    sugar_g: 30.2
     sodium_mg: 28
-    availableCarb_g: 73
+    availableCarb_g: 69.2
   glycemic:
-    gi: 30
-    gl: 22
+    gi: 28
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 13
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -120,21 +120,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.6
-    nr: 54.7
+    nrf: 49
+    nr: 55.1
     lim: 6.1
     penalties:
-      satFat: 2.5
-      freeSugar: 3.4
+      satFat: 2.6
+      freeSugar: 3.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "acorn squash"
-        pct: 35
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 23
       - name: "walnuts"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,8 +152,8 @@ nutrition:
     phosphorus: 38
     zinc: 32
     folate: 28
-    iron: 26
-    vitE: 24
+    vitE: 26
+    iron: 25
     calcium: 17
     vitK: 13
     choline: 10
@@ -166,19 +166,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.717
+    load: 29.357
     ratios:
       oligos: 4.105
-      fructose: 12.677
-      polyols: 22.988
+      fructose: 3.677
+      polyols: 23.628
       lactose: 0
     perServing:
       fructan_g: 0.733
       gos_g: 0.105
-      excessFructose_g: 1.902
+      excessFructose_g: 0.552
       lactose_g: 0
       sorbitol_g: 0.207
-      mannitol_g: 8.988
+      mannitol_g: 9.244
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -186,7 +186,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

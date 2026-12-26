@@ -34,8 +34,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 90
-    energyKj: 376
+    energyKcal: 84
+    energyKj: 350
     protein_g: 6.2
     fat_g: 0.3
     satFat_g: 0.1
@@ -59,14 +59,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.9
-    nr: 67.6
+    nrf: 71.7
+    nr: 72.4
     lim: 0.7
     penalties:
       satFat: 0.5
@@ -95,16 +95,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.768
+    load: 4.681
     ratios:
       oligos: 4.681
-      fructose: 0.172
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.906
       gos_g: 0.499
-      excessFructose_g: 0.026
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -112,8 +112,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

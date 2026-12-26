@@ -53,24 +53,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 54
-    energyKj: 226
+    energyKcal: 52
+    energyKj: 217
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 13.4
-    fiber_g: 1.3
-    sugar_g: 10.2
+    carbs_g: 12.3
+    fiber_g: 1.1
+    sugar_g: 9.7
     sodium_mg: 4
-    availableCarb_g: 12.1
+    availableCarb_g: 11.2
   glycemic:
-    gi: 52
+    gi: 53
     gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -2
@@ -85,8 +85,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
-    nr: 70.3
+    nrf: 35.7
+    nr: 71.3
     lim: 35.6
     penalties:
       satFat: 0.4
@@ -95,11 +95,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 52
+        pct: 58
       - name: "rhubarb"
-        pct: 26
+        pct: 22
       - name: "orange juice"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -114,16 +114,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.47
+    load: 1.631
     ratios:
       oligos: 0.095
-      fructose: 1.423
+      fructose: 1.583
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.019
       gos_g: 0
-      excessFructose_g: 0.569
+      excessFructose_g: 0.633
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -134,6 +134,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

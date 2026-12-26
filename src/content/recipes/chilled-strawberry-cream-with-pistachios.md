@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 500
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 250 g full-fat quark (túró)
@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1171
-    protein_g: 7.5
-    fat_g: 19
+    energyKcal: 282
+    energyKj: 1178
+    protein_g: 7.6
+    fat_g: 18.9
     satFat_g: 6.9
     carbs_g: 21.8
-    fiber_g: 2.8
-    sugar_g: 16.2
-    sodium_mg: 41
-    availableCarb_g: 19
+    fiber_g: 2.9
+    sugar_g: 17
+    sodium_mg: 40
+    availableCarb_g: 18.9
   glycemic:
     gi: 44
     gl: 8
@@ -114,17 +114,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.7
-    nr: 62.1
-    lim: 17.4
+    score: 7
+    band: high
+    nrf: 53.3
+    nr: 70.5
+    lim: 17.2
     penalties:
-      satFat: 12.3
+      satFat: 12.2
       freeSugar: 4.4
       sodium: 0.6
     coverage: 1
@@ -138,9 +138,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 83
+    vitC: 107
     manganese: 28
-    vitE: 23
+    vitE: 22
     copper: 18
     riboflavin: 17
     vitA: 15
@@ -153,19 +153,19 @@ nutrition:
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.127
+    load: 5.21
     ratios:
       oligos: 1.528
-      fructose: 6.36
+      fructose: 3.443
       polyols: 0.003
       lactose: 2
     perServing:
       fructan_g: 0.066
       gos_g: 0.287
-      excessFructose_g: 0.954
+      excessFructose_g: 0.516
       lactose_g: 2
       sorbitol_g: 0.001
       mannitol_g: 0

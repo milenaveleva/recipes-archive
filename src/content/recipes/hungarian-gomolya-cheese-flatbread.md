@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g plant-based sour cream
@@ -104,14 +104,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2633
-    protein_g: 29.4
+    energyKcal: 606
+    energyKj: 2536
+    protein_g: 28.8
     fat_g: 23.1
-    satFat_g: 10.1
+    satFat_g: 10.2
     carbs_g: 76.9
     fiber_g: 12.1
-    sugar_g: 3.4
+    sugar_g: 3.2
     sodium_mg: 269
     availableCarb_g: 64.8
   glycemic:
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.6
-    nr: 38.9
-    lim: 10.3
+    nrf: 29.5
+    nr: 40.3
+    lim: 10.8
     penalties:
-      satFat: 8
+      satFat: 8.4
       freeSugar: 0.5
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 59
+        pct: 58
       - name: "gomolya cheese"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,27 +169,27 @@ nutrition:
     calcium: 22
     vitA: 21
     vitB6: 20
+    vitE: 15
     pantothenicAcid: 15
-    vitE: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 71.8
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 71.3
+    ultraProcessedPct: 2.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.087
+    load: 11.09
     ratios:
-      oligos: 10.746
+      oligos: 10.749
       fructose: 0.614
       polyols: 0
       lactose: 0.068
     perServing:
       fructan_g: 2.141
-      gos_g: 0.516
+      gos_g: 0.517
       excessFructose_g: 0.092
       lactose_g: 0.068
       sorbitol_g: 0
@@ -200,7 +200,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

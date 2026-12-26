@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 500
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: boiled
   - raw: 320 g couscous, dry
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 40 g honey
@@ -121,19 +121,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 562
-    energyKj: 2350
-    protein_g: 22.9
-    fat_g: 19.4
-    satFat_g: 3.4
-    carbs_g: 78.2
-    fiber_g: 8.9
-    sugar_g: 13.8
+    energyKcal: 548
+    energyKj: 2294
+    protein_g: 21.7
+    fat_g: 19.3
+    satFat_g: 3.6
+    carbs_g: 76.3
+    fiber_g: 8.7
+    sugar_g: 14.1
     sodium_mg: 298
-    availableCarb_g: 69.2
+    availableCarb_g: 67.4
   glycemic:
     gi: 62
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
@@ -152,45 +152,45 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
-    nr: 43.4
-    lim: 8.2
+    nrf: 36.2
+    nr: 44.8
+    lim: 8.6
     penalties:
-      satFat: 3
-      freeSugar: 2.9
-      sodium: 2.3
+      satFat: 3.3
+      freeSugar: 3
+      sodium: 2.4
     coverage: 0.98
     energySources:
       - name: "couscous"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
       - name: "eggs"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 54
-    manganese: 54
+    copper: 70
+    manganese: 52
     vitK: 45
-    riboflavin: 38
-    selenium: 37
-    pantothenicAcid: 34
-    vitE: 33
-    vitC: 30
-    thiamin: 30
+    selenium: 42
+    riboflavin: 40
+    vitE: 39
+    pantothenicAcid: 36
+    iron: 34
     folate: 30
-    magnesium: 30
-    phosphorus: 29
+    phosphorus: 30
+    thiamin: 29
+    magnesium: 29
     niacin: 27
-    iron: 27
     choline: 26
-    vitB6: 22
-    potassium: 21
-    zinc: 21
-    vitA: 16
+    zinc: 24
+    vitB6: 21
+    vitA: 19
+    vitC: 19
+    potassium: 18
     vitB12: 16
-    calcium: 10
+    calcium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -200,27 +200,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.72
+    load: 18.952
     ratios:
-      oligos: 16.361
-      fructose: 5.96
-      polyols: 0.759
+      oligos: 15.557
+      fructose: 6.377
+      polyols: 0.415
       lactose: 0
     perServing:
-      fructan_g: 3.375
+      fructan_g: 3.214
       gos_g: 0.29
-      excessFructose_g: 0.894
+      excessFructose_g: 0.956
       lactose_g: 0
-      sorbitol_g: 0.105
-      mannitol_g: 0.198
+      sorbitol_g: 0.05
+      mannitol_g: 0.116
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -37,16 +37,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1635
-    protein_g: 21.2
-    fat_g: 22.5
-    satFat_g: 10
+    energyKcal: 379
+    energyKj: 1587
+    protein_g: 20.5
+    fat_g: 22.4
+    satFat_g: 10.1
     carbs_g: 25.6
     fiber_g: 3.6
     sugar_g: 2.6
@@ -73,21 +73,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17
-    nr: 38.9
-    lim: 22
+    nrf: 16.7
+    nr: 39.5
+    lim: 22.8
     penalties:
-      satFat: 12.8
-      freeSugar: 1.1
-      sodium: 8
+      satFat: 13.3
+      freeSugar: 1.2
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "sliced Edam"
         pct: 46
       - name: "slices whole-wheat bread"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -107,8 +107,8 @@ nutrition:
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 15.3
-    ultraProcessedPct: 38.7
+    minimallyProcessedPct: 16
+    ultraProcessedPct: 38
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -132,7 +132,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

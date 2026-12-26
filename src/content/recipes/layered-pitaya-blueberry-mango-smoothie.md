@@ -132,8 +132,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1447
+    energyKcal: 345
+    energyKj: 1443
     protein_g: 4.4
     fat_g: 1.5
     satFat_g: 0.4
@@ -163,21 +163,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.7
-    nr: 63.1
+    nrf: 54.9
+    nr: 63.3
     lim: 8.4
     penalties:
       satFat: 0.5
-      freeSugar: 7.5
+      freeSugar: 7.6
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 30
+        pct: 32
       - name: "wild blueberries"
-        pct: 23
+        pct: 19
       - name: "mango"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -205,18 +205,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.153
+    load: 25.856
     ratios:
       oligos: 3.116
-      fructose: 23.595
-      polyols: 1
+      fructose: 23.735
+      polyols: 0.563
       lactose: 0
     perServing:
       fructan_g: 0.621
       gos_g: 0.002
-      excessFructose_g: 3.539
+      excessFructose_g: 3.56
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.025
       mannitol_g: 0.2
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
@@ -225,6 +225,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

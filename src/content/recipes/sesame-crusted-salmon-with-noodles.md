@@ -122,7 +122,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 red chilli
@@ -130,7 +130,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 5 g coriander, fresh
@@ -145,19 +145,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 922
-    energyKj: 3859
-    protein_g: 34.8
-    fat_g: 51.8
-    satFat_g: 9
-    carbs_g: 85.9
-    fiber_g: 11.8
-    sugar_g: 7.4
-    sodium_mg: 154
-    availableCarb_g: 74.1
+    energyKcal: 848
+    energyKj: 3548
+    protein_g: 33.9
+    fat_g: 44.3
+    satFat_g: 7.9
+    carbs_g: 84.9
+    fiber_g: 13.2
+    sugar_g: 7.8
+    sodium_mg: 155
+    availableCarb_g: 71.7
   glycemic:
     gi: 47
-    gl: 35
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
@@ -165,7 +165,7 @@ nutrition:
     measuredGiPct: 6
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -177,40 +177,40 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 38.9
-    lim: 5.7
+    nrf: 38.3
+    nr: 43.9
+    lim: 5.6
     penalties:
-      satFat: 4.9
+      satFat: 4.6
       freeSugar: 0.1
-      sodium: 0.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 31
+        pct: 32
       - name: "salmon fillet"
         pct: 23
       - name: "avocado"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 101
-    niacin: 75
-    copper: 67
+    niacin: 76
+    copper: 68
     vitA: 65
-    vitB6: 60
+    vitB6: 62
     pantothenicAcid: 56
-    selenium: 52
-    vitE: 47
-    magnesium: 47
+    selenium: 56
+    magnesium: 48
     vitD: 44
+    vitK: 44
     folate: 44
-    vitK: 43
+    vitC: 43
+    vitE: 43
     thiamin: 42
-    phosphorus: 37
+    phosphorus: 38
     manganese: 33
-    vitC: 31
     riboflavin: 31
     potassium: 28
     zinc: 22
@@ -225,19 +225,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.123
+    load: 7.785
     ratios:
-      oligos: 6.473
-      fructose: 0.842
-      polyols: 0.457
+      oligos: 6.48
+      fructose: 0.878
+      polyols: 1.732
       lactose: 0
     perServing:
-      fructan_g: 1.124
+      fructan_g: 1.125
       gos_g: 0.305
-      excessFructose_g: 0.126
+      excessFructose_g: 0.132
       lactose_g: 0
-      sorbitol_g: 0.033
-      mannitol_g: 0.15
+      sorbitol_g: 0.068
+      mannitol_g: 0.624
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

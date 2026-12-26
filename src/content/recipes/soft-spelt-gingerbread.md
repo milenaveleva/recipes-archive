@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 125 g honey
@@ -106,11 +106,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 954
-    energyKj: 3993
+    energyKcal: 968
+    energyKj: 4052
     protein_g: 19.4
-    fat_g: 47.1
-    satFat_g: 6.1
+    fat_g: 47
+    satFat_g: 6.5
     carbs_g: 122.4
     fiber_g: 10.9
     sugar_g: 47.7
@@ -142,13 +142,13 @@ nutrition:
     nr: 21.6
     lim: 14.6
     penalties:
-      satFat: 3.2
-      freeSugar: 9.7
+      satFat: 3.4
+      freeSugar: 9.5
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 22
       - name: "ground walnuts"
@@ -158,11 +158,11 @@ nutrition:
   micronutrients:
     iron: 36
     magnesium: 36
-    vitE: 32
+    vitE: 35
     manganese: 32
     selenium: 15
-    vitK: 13
     potassium: 13
+    vitK: 12
     choline: 11
     riboflavin: 10
   processing:
@@ -192,9 +192,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

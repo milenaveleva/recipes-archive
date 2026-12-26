@@ -56,16 +56,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 35
-    energyKj: 144
+    energyKcal: 31
+    energyKj: 131
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 8.7
-    fiber_g: 0.9
-    sugar_g: 6.4
+    carbs_g: 7.6
+    fiber_g: 0.7
+    sugar_g: 5.8
     sodium_mg: 1
-    availableCarb_g: 7.8
+    availableCarb_g: 6.9
   glycemic:
     gi: 57
     gl: 4
@@ -85,23 +85,23 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 42
-    nr: 73.5
-    lim: 31.5
+    score: 7
+    band: high
+    nrf: 47
+    nr: 79
+    lim: 32
     penalties:
       satFat: 0.1
-      freeSugar: 31.3
+      freeSugar: 31.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 35
+        pct: 42
       - name: "orange juice"
-        pct: 33
-      - name: "cranberries"
         pct: 30
+      - name: "cranberries"
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,7 +133,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

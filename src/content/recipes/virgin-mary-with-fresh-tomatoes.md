@@ -84,8 +84,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 55
-    energyKj: 231
+    energyKcal: 57
+    energyKj: 237
     protein_g: 2.6
     fat_g: 0.6
     satFat_g: 0.1
@@ -116,21 +116,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 199.6
-    nr: 216.5
-    lim: 16.9
+    nrf: 194.3
+    nr: 210.7
+    lim: 16.4
     penalties:
-      satFat: 0.9
-      freeSugar: 8.4
-      sodium: 7.6
+      satFat: 0.8
+      freeSugar: 8.2
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "ripe tomatoes"
         pct: 81
-      - name: "celery stalk"
-        pct: 10
       - name: "lemon juice"
-        pct: 6
+        pct: 8
+      - name: "celery stalk"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -153,15 +153,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.212
+    load: 4.213
     ratios:
-      oligos: 0.13
+      oligos: 0.131
       fructose: 2.147
       polyols: 2
       lactose: 0
     perServing:
       fructan_g: 0.023
-      gos_g: 0.003
+      gos_g: 0.004
       excessFructose_g: 0.322
       lactose_g: 0
       sorbitol_g: 0

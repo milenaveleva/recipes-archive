@@ -156,19 +156,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1489
-    protein_g: 19.8
-    fat_g: 2.9
-    satFat_g: 0.6
-    carbs_g: 70.7
-    fiber_g: 15.1
-    sugar_g: 8.4
+    energyKcal: 344
+    energyKj: 1438
+    protein_g: 19.3
+    fat_g: 2.8
+    satFat_g: 0.5
+    carbs_g: 67.8
+    fiber_g: 14.9
+    sugar_g: 7.2
     sodium_mg: 757
-    availableCarb_g: 55.3
+    availableCarb_g: 52.6
   glycemic:
     gi: 31
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
@@ -181,24 +181,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65.4
-    nr: 76.1
-    lim: 10.7
+    nrf: 67.3
+    nr: 78.3
+    lim: 11.1
     penalties:
       satFat: 0.8
       freeSugar: 0.7
-      sodium: 9.3
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 62
+        pct: 61
       - name: "hulled barley"
         pct: 17
       - name: "tahini"
@@ -211,7 +211,7 @@ nutrition:
     vitC: 53
     thiamin: 43
     folate: 40
-    selenium: 31
+    selenium: 32
     zinc: 30
     vitA: 29
     magnesium: 28
@@ -226,7 +226,7 @@ nutrition:
     vitK: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94
     ultraProcessedPct: 1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -234,19 +234,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.283
+    load: 16.51
     ratios:
-      oligos: 15.742
-      fructose: 0.781
-      polyols: 0.302
+      oligos: 15.755
+      fructose: 0.784
+      polyols: 0.727
       lactose: 0
     perServing:
-      fructan_g: 2.916
-      gos_g: 0.908
-      excessFructose_g: 0.117
+      fructan_g: 2.917
+      gos_g: 0.91
+      excessFructose_g: 0.118
       lactose_g: 0
-      sorbitol_g: 0.012
-      mannitol_g: 0.049
+      sorbitol_g: 0.038
+      mannitol_g: 0.253
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

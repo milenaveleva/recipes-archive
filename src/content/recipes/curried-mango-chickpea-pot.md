@@ -106,16 +106,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2107
-    protein_g: 24.8
+    energyKcal: 482
+    energyKj: 2016
+    protein_g: 24.4
     fat_g: 9.2
     satFat_g: 2.4
-    carbs_g: 87.8
+    carbs_g: 85.3
     fiber_g: 19.8
-    sugar_g: 23.2
+    sugar_g: 22.7
     sodium_mg: 112
-    availableCarb_g: 68.1
+    availableCarb_g: 65.5
   glycemic:
     gi: 36
     gl: 24
@@ -137,19 +137,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.8
-    nr: 85.5
-    lim: 3.7
+    nrf: 85.3
+    nr: 89.1
+    lim: 3.9
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0.3
       sodium: 1
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 75
+        pct: 73
       - name: "mango"
-        pct: 6
+        pct: 7
+      - name: "red cabbage"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -173,36 +175,35 @@ nutrition:
     calcium: 17
     niacin: 16
   processing:
-    minimallyProcessedPct: 95.7
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 4.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.951
+    load: 14.662
     ratios:
-      oligos: 8.61
+      oligos: 8.613
       fructose: 9.281
-      polyols: 0.275
+      polyols: 0.984
       lactose: 0.181
     perServing:
-      fructan_g: 1.394
+      fructan_g: 1.395
       gos_g: 1.123
       excessFructose_g: 1.392
       lactose_g: 0.181
-      sorbitol_g: 0.05
-      mannitol_g: 0.06
+      sorbitol_g: 0.082
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

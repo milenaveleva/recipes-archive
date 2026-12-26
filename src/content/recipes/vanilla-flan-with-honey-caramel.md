@@ -28,10 +28,10 @@ ingredients:
   - raw: 3 tbsp water
     group: Caramel
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: water
-    grams: 44.4
-    milliliters: 44.3604
+    grams: 60.1
+    milliliters: 60
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -85,25 +85,25 @@ ingredients:
   - raw: 1 tbsp vanilla extract
     group: Flan
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: vanilla extract
-    grams: 12.6
-    milliliters: 14.7868
+    grams: 17
+    milliliters: 20
     fdcId: 173471
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 803
+    energyKcal: 203
+    energyKj: 851
     protein_g: 4.6
     fat_g: 6.9
     satFat_g: 3.7
-    carbs_g: 29
+    carbs_g: 29.1
     fiber_g: 0.2
-    sugar_g: 28.4
+    sugar_g: 28.5
     sodium_mg: 73
-    availableCarb_g: 28.9
+    availableCarb_g: 29
   glycemic:
     gi: 59
     gl: 17
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -21.4
-    nr: 18.3
-    lim: 39.7
+    nrf: -20.2
+    nr: 17.3
+    lim: 37.5
     penalties:
-      satFat: 9.5
-      freeSugar: 28.5
-      sodium: 1.7
+      satFat: 9
+      freeSugar: 26.9
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 53
+        pct: 54
       - name: "eggs"
-        pct: 19
+        pct: 17
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,8 +149,8 @@ nutrition:
     vitB12: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 84
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 84.1
+    ultraProcessedPct: 3.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -161,7 +161,7 @@ nutrition:
     ratios:
       oligos: 0.138
       fructose: 11.533
-      polyols: 0
+      polyols: 0.001
       lactose: 0.004
     perServing:
       fructan_g: 0.03

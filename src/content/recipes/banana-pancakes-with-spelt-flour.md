@@ -68,9 +68,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 g plain yogurt
@@ -104,10 +104,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 95
-    energyKj: 396
+    energyKcal: 96
+    energyKj: 402
     protein_g: 2.6
-    fat_g: 3.8
+    fat_g: 3.7
     satFat_g: 0.9
     carbs_g: 13.9
     fiber_g: 1.4
@@ -133,48 +133,48 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.3
-    nr: 36
-    lim: 9.8
+    nrf: 25.5
+    nr: 35.2
+    lim: 9.6
     penalties:
       satFat: 4.5
-      freeSugar: 3.1
-      sodium: 2.2
+      freeSugar: 3
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 37
+        pct: 38
       - name: "eggs"
-        pct: 13
-      - name: "extra virgin olive oil"
         pct: 12
+      - name: "extra virgin olive oil"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 10
   processing:
-    minimallyProcessedPct: 96.8
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 96.9
+    ultraProcessedPct: 3.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.342
+    load: 1.356
     ratios:
       oligos: 0.851
       fructose: 0.612
-      polyols: 0
+      polyols: 0.028
       lactose: 0.369
     perServing:
       fructan_g: 0.173
       gos_g: 0.016
       excessFructose_g: 0.092
       lactose_g: 0.369
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -182,6 +182,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

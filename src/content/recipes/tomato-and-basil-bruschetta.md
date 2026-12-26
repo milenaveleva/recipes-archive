@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 8 slices whole-grain spelt sourdough bread
@@ -77,11 +77,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
+    energyKcal: 300
+    energyKj: 1255
     protein_g: 7
     fat_g: 15.4
-    satFat_g: 2.3
+    satFat_g: 2.5
     carbs_g: 36.4
     fiber_g: 6.2
     sugar_g: 4
@@ -109,17 +109,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 39
-    lim: 9
+    nrf: 29.9
+    nr: 39.3
+    lim: 9.4
     penalties:
-      satFat: 3.8
+      satFat: 4.2
       freeSugar: 0.3
       sodium: 4.9
     coverage: 1
     energySources:
       - name: "slices whole-grain spelt sourdough bread"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 40
       - name: "tomatoes"
@@ -127,13 +127,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 19
+    vitE: 21
     vitC: 18
     vitK: 18
     magnesium: 14
-    iron: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 48.1
+    minimallyProcessedPct: 48.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -141,7 +141,7 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.62
+    load: 1.621
     ratios:
       oligos: 1.025
       fructose: 1.108
@@ -160,6 +160,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

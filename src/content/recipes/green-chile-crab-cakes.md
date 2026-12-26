@@ -95,10 +95,10 @@ ingredients:
     cooking: fried
   - raw: 2 tbsp canola oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: canola oil
-    grams: 28
-    milliliters: 29.5736
+    grams: 37.9
+    milliliters: 40
     fdcId: 84006159
     matchConfidence: high
     cooking: fried
@@ -122,11 +122,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1083
-    protein_g: 24.4
-    fat_g: 9.9
-    satFat_g: 1.1
+    energyKcal: 279
+    energyKj: 1169
+    protein_g: 24.3
+    fat_g: 12.4
+    satFat_g: 1.3
     carbs_g: 18.8
     fiber_g: 2.5
     sugar_g: 1.5
@@ -147,28 +147,28 @@ nutrition:
     version: "2023"
     coverage: 0.85
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 66.4
-    nr: 87.1
-    lim: 20.7
+    nrf: 61.2
+    nr: 80.7
+    lim: 19.5
     penalties:
-      satFat: 2.1
-      freeSugar: 0.8
-      sodium: 17.8
+      satFat: 2.3
+      freeSugar: 0.7
+      sodium: 16.5
     coverage: 0.85
     energySources:
       - name: "crab meat"
-        pct: 37
+        pct: 34
       - name: "canola oil"
-        pct: 24
+        pct: 31
       - name: "whole-wheat panko breadcrumbs"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,8 +180,8 @@ nutrition:
     riboflavin: 35
     manganese: 35
     vitE: 26
+    vitK: 24
     vitB6: 24
-    vitK: 23
     iron: 23
     phosphorus: 22
     niacin: 19
@@ -192,25 +192,25 @@ nutrition:
     thiamin: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 43.8
-    ultraProcessedPct: 17.2
+    minimallyProcessedPct: 48.8
+    ultraProcessedPct: 15.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.997
+    load: 1.047
     ratios:
       oligos: 0.503
       fructose: 0.603
       polyols: 0.045
-      lactose: 0.195
+      lactose: 0.296
     perServing:
       fructan_g: 0.079
       gos_g: 0.05
       excessFructose_g: 0.09
-      lactose_g: 0.195
+      lactose_g: 0.296
       sorbitol_g: 0.009
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

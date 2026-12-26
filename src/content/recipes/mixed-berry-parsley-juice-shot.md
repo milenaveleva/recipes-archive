@@ -38,7 +38,7 @@ ingredients:
     item: strawberries
     note: hulled
     grams: 40
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: juiced
@@ -65,14 +65,14 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 29
-    energyKj: 123
+    energyKcal: 25
+    energyKj: 104
     protein_g: 1
     fat_g: 0.4
     satFat_g: 0
     carbs_g: 4.9
     fiber_g: 0.5
-    sugar_g: 3.8
+    sugar_g: 4
     sodium_mg: 6
     availableCarb_g: 3.4
   glycemic:
@@ -90,32 +90,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 170.5
-    nr: 197.8
-    lim: 27.3
+    nrf: 166.7
+    nr: 200.2
+    lim: 33.4
     penalties:
       satFat: 0.4
-      freeSugar: 25.9
-      sodium: 1
-    coverage: 1
+      freeSugar: 31.9
+      sodium: 1.1
+    coverage: 0
     energySources:
-      - name: "blackberries"
-        pct: 27
+      - name: "strawberries"
+        pct: 29
       - name: "raspberries"
         pct: 27
-      - name: "strawberries"
-        pct: 26
+      - name: "blackberries"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 141
-    vitC: 43
+    vitC: 48
     manganese: 25
   processing:
     minimallyProcessedPct: 100
@@ -123,31 +122,31 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.326
+    load: 5.396
     ratios:
       oligos: 0.002
-      fructose: 1.728
-      polyols: 5.597
+      fructose: 1.112
+      polyols: 4.283
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.259
+      excessFructose_g: 0.167
       lactose_g: 0
-      sorbitol_g: 1.1
+      sorbitol_g: 0.837
       mannitol_g: 0.02
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

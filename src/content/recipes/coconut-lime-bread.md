@@ -63,7 +63,7 @@ ingredients:
     note: melted and cooled
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -159,15 +159,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1060
+    energyKcal: 261
+    energyKj: 1092
     protein_g: 2.8
     fat_g: 14.7
-    satFat_g: 5.5
+    satFat_g: 5.7
     carbs_g: 30.1
     fiber_g: 1.7
     sugar_g: 15.7
-    sodium_mg: 47
+    sodium_mg: 46
     availableCarb_g: 28.4
   glycemic:
     gi: 62
@@ -184,18 +184,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 17.7
-    lim: 23.5
+    nrf: -5.5
+    nr: 17.6
+    lim: 23.1
     penalties:
       satFat: 10.9
-      freeSugar: 11.8
+      freeSugar: 11.4
       sodium: 0.8
     coverage: 1
     energySources:
@@ -204,16 +204,16 @@ nutrition:
       - name: "brown rice flour"
         pct: 23
       - name: "honey"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 37
+    vitE: 12
     copper: 12
-    vitE: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 95.3
+    minimallyProcessedPct: 95.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,7 +239,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 72
     milliliters: 78.8580044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 80 ml rice vinegar
@@ -148,27 +148,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2187
-    protein_g: 17
+    energyKcal: 517
+    energyKj: 2163
+    protein_g: 16.9
     fat_g: 30
-    satFat_g: 4.4
-    carbs_g: 53.1
-    fiber_g: 9.8
-    sugar_g: 22.9
-    sodium_mg: 60
-    availableCarb_g: 42.6
+    satFat_g: 4.6
+    carbs_g: 51.9
+    fiber_g: 13.2
+    sugar_g: 18.1
+    sodium_mg: 59
+    availableCarb_g: 37.9
   glycemic:
-    gi: 43
-    gl: 18
+    gi: 42
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 55
   nutriScore:
     grade: A
-    points: -3
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -180,33 +180,33 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.6
-    nr: 80.4
-    lim: 5.8
+    nrf: 77.9
+    nr: 83.9
+    lim: 6.1
     penalties:
-      satFat: 4.2
+      satFat: 4.4
       freeSugar: 1.2
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 23
-      - name: "chickpeas"
-        pct: 21
+        pct: 25
       - name: "extra virgin olive oil"
+        pct: 21
+      - name: "chickpeas"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 151
     vitC: 140
-    vitK: 90
+    vitK: 89
     copper: 76
     vitA: 74
     magnesium: 52
     phosphorus: 42
     folate: 38
-    vitE: 35
+    vitE: 37
     vitB6: 33
     zinc: 33
     thiamin: 30
@@ -225,19 +225,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.617
+    load: 6.322
     ratios:
-      oligos: 4.628
-      fructose: 1.567
-      polyols: 0.406
+      oligos: 4.635
+      fructose: 1.556
+      polyols: 1.814
       lactose: 0.005
     perServing:
-      fructan_g: 0.724
+      fructan_g: 0.725
       gos_g: 0.59
-      excessFructose_g: 0.235
+      excessFructose_g: 0.233
       lactose_g: 0.005
-      sorbitol_g: 0.043
-      mannitol_g: 0.119
+      sorbitol_g: 0.107
+      mannitol_g: 0.619
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -245,9 +245,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

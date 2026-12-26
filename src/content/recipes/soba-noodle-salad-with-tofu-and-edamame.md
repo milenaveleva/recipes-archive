@@ -70,20 +70,20 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 5 tbsp low-sodium soy sauce
     group: Dressing
     quantity: 5
-    unit: tbsp
+    unit: AU tbsp
     item: low-sodium soy sauce
-    grams: 67.5
-    milliliters: 73.934
+    grams: 91.3
+    milliliters: 100
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
@@ -110,10 +110,10 @@ ingredients:
   - raw: 3 tbsp rice vinegar
     group: Dressing
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: rice vinegar
     grams: 63
-    milliliters: 44.3604
+    milliliters: 60
     fdcId: 81017016
     matchConfidence: high
     cooking: raw
@@ -140,105 +140,106 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 638
-    energyKj: 2669
-    protein_g: 39.3
-    fat_g: 20.4
-    satFat_g: 2.9
-    carbs_g: 85.7
-    fiber_g: 7.7
+    energyKcal: 679
+    energyKj: 2841
+    protein_g: 39.8
+    fat_g: 22.6
+    satFat_g: 3.4
+    carbs_g: 83
+    fiber_g: 7.6
     sugar_g: 12.9
-    sodium_mg: 1606
-    availableCarb_g: 78
+    sodium_mg: 2034
+    availableCarb_g: 75.4
   glycemic:
     gi: 46
-    gl: 36
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 14
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.67
+    coverage: 0.56
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 41.3
-    nr: 57.3
-    lim: 15.9
+    nrf: 36.1
+    nr: 54.7
+    lim: 18.5
     penalties:
-      satFat: 2.3
-      freeSugar: 2.7
-      sodium: 10.9
-    coverage: 0.67
+      satFat: 2.5
+      freeSugar: 3
+      sodium: 13
+    coverage: 0.56
     energySources:
       - name: "soba noodles"
-        pct: 42
+        pct: 41
       - name: "firm tofu"
         pct: 23
-      - name: "edamame"
-        pct: 9
+      - name: "garlic-infused olive oil"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 137
-    copper: 88
+    manganese: 142
+    copper: 89
     vitA: 71
-    calcium: 60
-    folate: 48
-    magnesium: 48
-    thiamin: 47
-    phosphorus: 43
-    zinc: 39
-    iron: 35
-    riboflavin: 34
+    calcium: 61
+    folate: 50
+    magnesium: 50
+    thiamin: 48
+    phosphorus: 45
+    zinc: 40
+    riboflavin: 36
+    iron: 36
     selenium: 34
-    pantothenicAcid: 29
-    vitB6: 29
-    vitK: 27
-    niacin: 24
-    potassium: 20
-    vitE: 14
+    pantothenicAcid: 30
+    vitB6: 30
+    vitK: 28
+    niacin: 25
+    potassium: 21
+    vitE: 15
     vitC: 11
   processing:
-    minimallyProcessedPct: 74.4
+    minimallyProcessedPct: 73.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.838
+    load: 7.595
     ratios:
-      oligos: 3.268
-      fructose: 3.456
-      polyols: 0.748
+      oligos: 3.432
+      fructose: 3.448
+      polyols: 2.432
       lactose: 0
     perServing:
-      fructan_g: 0.492
-      gos_g: 0.398
-      excessFructose_g: 0.518
+      fructan_g: 0.529
+      gos_g: 0.409
+      excessFructose_g: 0.517
       lactose_g: 0
-      sorbitol_g: 0.031
-      mannitol_g: 0.268
+      sorbitol_g: 0.112
+      mannitol_g: 0.861
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

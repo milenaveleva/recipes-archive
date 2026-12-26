@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -69,9 +69,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chili flakes
@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2191
-    protein_g: 20
-    fat_g: 21.7
-    satFat_g: 4.4
-    carbs_g: 70
+    energyKcal: 514
+    energyKj: 2150
+    protein_g: 19.8
+    fat_g: 21.1
+    satFat_g: 4.6
+    carbs_g: 67.4
     fiber_g: 12.3
-    sugar_g: 5.9
-    sodium_mg: 156
-    availableCarb_g: 57.6
+    sugar_g: 5.8
+    sodium_mg: 155
+    availableCarb_g: 55
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -125,7 +125,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -137,11 +137,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.1
-    nr: 58.8
-    lim: 5.7
+    nrf: 53.3
+    nr: 59.2
+    lim: 5.9
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 0.1
       sodium: 1.3
     coverage: 1
@@ -155,7 +155,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 157
+    vitK: 156
     selenium: 122
     manganese: 121
     vitC: 120
@@ -166,15 +166,15 @@ nutrition:
     zinc: 29
     magnesium: 28
     vitB6: 25
-    vitE: 24
+    vitE: 21
     folate: 21
     riboflavin: 20
     pantothenicAcid: 20
-    iron: 18
+    iron: 17
     calcium: 16
     potassium: 13
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

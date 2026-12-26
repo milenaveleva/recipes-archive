@@ -60,8 +60,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 489
+    energyKcal: 120
+    energyKj: 501
     protein_g: 1.8
     fat_g: 9.2
     satFat_g: 8.1
@@ -85,18 +85,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1.2
+    score: 1.1
     band: pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -26.2
-    nr: 17.9
-    lim: 44.1
+    nrf: -25.6
+    nr: 17.5
+    lim: 43
     penalties:
-      satFat: 34.7
-      freeSugar: 8.7
+      satFat: 33.9
+      freeSugar: 8.5
       sodium: 0.6
     coverage: 1
     energySources:
@@ -105,7 +105,7 @@ nutrition:
       - name: "sweetened shredded coconut"
         pct: 36
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

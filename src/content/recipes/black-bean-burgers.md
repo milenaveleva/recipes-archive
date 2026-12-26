@@ -183,19 +183,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 677
-    energyKj: 2833
-    protein_g: 28
+    energyKcal: 656
+    energyKj: 2747
+    protein_g: 27.7
     fat_g: 33.3
     satFat_g: 3.9
-    carbs_g: 76.3
-    fiber_g: 26.8
-    sugar_g: 9.8
+    carbs_g: 75.2
+    fiber_g: 27.4
+    sugar_g: 9.7
     sodium_mg: 103
-    availableCarb_g: 49.5
+    availableCarb_g: 47.9
   glycemic:
     gi: 35
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
@@ -203,7 +203,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -8
+    points: -9
     category: general
     version: "2023"
     coverage: 1
@@ -215,19 +215,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56
-    nr: 59.5
-    lim: 3.5
+    nrf: 58
+    nr: 61.7
+    lim: 3.6
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 35
+        pct: 32
       - name: "walnuts"
-        pct: 26
+        pct: 27
       - name: "chia seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -253,7 +253,7 @@ nutrition:
     vitA: 17
     vitE: 15
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -261,19 +261,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.451
+    load: 32.379
     ratios:
-      oligos: 31.084
+      oligos: 31.082
       fructose: 2.561
-      polyols: 0.173
+      polyols: 0.034
       lactose: 0
     perServing:
-      fructan_g: 5.679
+      fructan_g: 5.678
       gos_g: 1.331
       excessFructose_g: 0.384
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 0.03
+      mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
@@ -281,7 +281,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

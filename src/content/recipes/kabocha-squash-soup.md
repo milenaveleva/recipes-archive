@@ -96,27 +96,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
-    protein_g: 7.6
-    fat_g: 1.4
+    energyKcal: 275
+    energyKj: 1152
+    protein_g: 6.9
+    fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 71.1
-    fiber_g: 12.1
-    sugar_g: 25.9
+    carbs_g: 64.7
+    fiber_g: 11.2
+    sugar_g: 23.5
     sodium_mg: 988
-    availableCarb_g: 59.1
+    availableCarb_g: 53.4
   glycemic:
     gi: 45
-    gl: 27
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -128,19 +128,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 118.1
-    nr: 134.5
-    lim: 16.4
+    nrf: 118.8
+    nr: 135.5
+    lim: 16.7
     penalties:
       satFat: 0.5
       freeSugar: 0.6
-      sodium: 15.3
+      sodium: 15.6
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 78
+        pct: 79
       - name: "diced onion"
-        pct: 11
+        pct: 10
       - name: "vegetable broth"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,7 +156,7 @@ nutrition:
     copper: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 94.1
+    minimallyProcessedPct: 93.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -164,15 +164,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 44.914
+    load: 44.921
     ratios:
-      oligos: 26.471
+      oligos: 26.483
       fructose: 0.109
       polyols: 31.57
       lactose: 0
     perServing:
       fructan_g: 4.98
-      gos_g: 0.315
+      gos_g: 0.317
       excessFructose_g: 0.016
       lactose_g: 0
       sorbitol_g: 0.001

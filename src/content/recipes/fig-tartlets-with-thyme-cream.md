@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g honey
@@ -111,11 +111,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 848
+    energyKcal: 202
+    energyKj: 847
     protein_g: 3.4
-    fat_g: 15.1
-    satFat_g: 5.6
+    fat_g: 15
+    satFat_g: 5.7
     carbs_g: 14
     fiber_g: 1.4
     sugar_g: 5.4
@@ -136,35 +136,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 5
-    nr: 22.8
-    lim: 17.8
+    nrf: 5.2
+    nr: 23.2
+    lim: 18.1
     penalties:
-      satFat: 13.7
-      freeSugar: 3.8
+      satFat: 14
+      freeSugar: 3.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "mascarpone"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "whole-wheat flour"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 20
-    vitE: 13
+    vitE: 14
   processing:
-    minimallyProcessedPct: 59.6
-    ultraProcessedPct: 10
+    minimallyProcessedPct: 59.5
+    ultraProcessedPct: 10.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -191,8 +191,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

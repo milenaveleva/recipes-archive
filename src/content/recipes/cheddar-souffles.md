@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 170 g Cheddar, grated
@@ -76,11 +76,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1199
-    protein_g: 14.1
+    energyKcal: 283
+    energyKj: 1185
+    protein_g: 13.7
     fat_g: 21.2
-    satFat_g: 7.9
+    satFat_g: 8
     carbs_g: 9.7
     fiber_g: 0.7
     sugar_g: 2.3
@@ -101,27 +101,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
     nrf: 15.6
-    nr: 33.6
-    lim: 18
+    nr: 34
+    lim: 18.4
     penalties:
-      satFat: 13.8
+      satFat: 14.1
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "Cheddar"
         pct: 40
       - name: "eggs"
-        pct: 25
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -134,11 +134,11 @@ nutrition:
     calcium: 18
     zinc: 17
     pantothenicAcid: 15
+    vitE: 13
     manganese: 13
-    vitE: 12
     copper: 10
   processing:
-    minimallyProcessedPct: 52
+    minimallyProcessedPct: 51.7
     ultraProcessedPct: 8.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -165,6 +165,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

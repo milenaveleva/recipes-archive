@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -102,7 +102,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp honey
@@ -117,13 +117,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1385
+    energyKcal: 330
+    energyKj: 1380
     protein_g: 8.1
     fat_g: 14.1
-    satFat_g: 2.3
-    carbs_g: 45.1
-    fiber_g: 4.8
+    satFat_g: 2.5
+    carbs_g: 45.2
+    fiber_g: 4.9
     sugar_g: 20.6
     sodium_mg: 151
     availableCarb_g: 39.3
@@ -148,21 +148,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.6
-    nr: 30.8
-    lim: 13.2
+    nrf: 17.9
+    nr: 31.4
+    lim: 13.5
     penalties:
-      satFat: 3.4
-      freeSugar: 7.7
+      satFat: 3.7
+      freeSugar: 7.8
       sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "honey"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,30 +170,30 @@ nutrition:
     phosphorus: 25
     selenium: 24
     copper: 24
-    vitE: 15
+    vitE: 16
     magnesium: 13
     zinc: 13
     thiamin: 12
     niacin: 12
-    vitK: 11
     riboflavin: 11
     calcium: 11
     iron: 11
+    vitK: 10
     pantothenicAcid: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 98.3
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.103
+    load: 11.105
     ratios:
       oligos: 1.631
-      fructose: 5.401
+      fructose: 5.403
       polyols: 4.875
       lactose: 0.023
     perServing:
@@ -210,7 +210,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

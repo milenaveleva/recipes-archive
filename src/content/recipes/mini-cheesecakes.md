@@ -30,9 +30,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g Greek yogurt
@@ -114,10 +114,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 778
-    protein_g: 4.9
-    fat_g: 14.6
+    energyKcal: 183
+    energyKj: 768
+    protein_g: 4.8
+    fat_g: 14.4
     satFat_g: 6
     carbs_g: 9.2
     fiber_g: 1.4
@@ -125,7 +125,7 @@ nutrition:
     sodium_mg: 91
     availableCarb_g: 7.9
   glycemic:
-    gi: 47
+    gi: 48
     gl: 4
     giBand: low
     glBand: low
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.4
-    nr: 25.1
-    lim: 21.7
+    nrf: 3.3
+    nr: 25.3
+    lim: 22
     penalties:
-      satFat: 16.1
+      satFat: 16.4
       freeSugar: 3.4
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -163,25 +163,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 26.9
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 26.6
+    ultraProcessedPct: 4.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.684
+    load: 1.851
     ratios:
       oligos: 0.201
       fructose: 0.937
       polyols: 0
-      lactose: 1.115
+      lactose: 1.282
     perServing:
       fructan_g: 0.02
       gos_g: 0.029
       excessFructose_g: 0.141
-      lactose_g: 1.115
+      lactose_g: 1.282
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

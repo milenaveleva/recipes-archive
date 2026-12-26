@@ -119,18 +119,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 742
-    protein_g: 14.4
+    energyKcal: 185
+    energyKj: 774
+    protein_g: 14.2
     fat_g: 10.8
     satFat_g: 1.8
-    carbs_g: 10.3
-    fiber_g: 4.3
-    sugar_g: 3.7
+    carbs_g: 9.9
+    fiber_g: 4.2
+    sugar_g: 3.6
     sodium_mg: 1030
-    availableCarb_g: 6
+    availableCarb_g: 5.7
   glycemic:
-    gi: 22
+    gi: 21
     gl: 1
     giBand: low
     glBand: low
@@ -151,17 +151,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 73.4
-    nr: 104.2
-    lim: 30.8
+    nrf: 69.8
+    nr: 99.3
+    lim: 29.5
     penalties:
-      satFat: 5
-      freeSugar: 0.6
-      sodium: 25.3
+      satFat: 4.7
+      freeSugar: 0.5
+      sodium: 24.2
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 47
+        pct: 49
       - name: "sesame oil"
         pct: 17
       - name: "sesame seeds"
@@ -188,7 +188,7 @@ nutrition:
     thiamin: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 44
+    minimallyProcessedPct: 42.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -196,24 +196,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.729
+    load: 7.68
     ratios:
-      oligos: 7.393
-      fructose: 0.319
-      polyols: 0.353
+      oligos: 7.401
+      fructose: 0.269
+      polyols: 0.287
       lactose: 0
     perServing:
       fructan_g: 1.39
-      gos_g: 0.145
-      excessFructose_g: 0.048
+      gos_g: 0.147
+      excessFructose_g: 0.04
       lactose_g: 0
       sorbitol_g: 0.01
-      mannitol_g: 0.06
+      mannitol_g: 0.047
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

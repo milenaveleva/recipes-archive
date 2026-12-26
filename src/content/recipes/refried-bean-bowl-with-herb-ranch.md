@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 15 ml lime juice
@@ -285,27 +285,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1886
-    protein_g: 15.5
+    energyKcal: 440
+    energyKj: 1840
+    protein_g: 15.3
     fat_g: 22.9
     satFat_g: 4.6
-    carbs_g: 49.8
-    fiber_g: 11.6
+    carbs_g: 49.7
+    fiber_g: 12.7
     sugar_g: 8.8
     sodium_mg: 662
-    availableCarb_g: 37.8
+    availableCarb_g: 36.6
   glycemic:
     gi: 47
-    gl: 18
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 37
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.94
@@ -317,21 +317,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.8
-    nr: 58.6
-    lim: 11.8
+    nrf: 48.6
+    nr: 60.8
+    lim: 12.1
     penalties:
-      satFat: 5.4
+      satFat: 5.6
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.5
     coverage: 0.94
     energySources:
       - name: "avocado"
-        pct: 24
+        pct: 25
       - name: "pinto beans"
-        pct: 21
+        pct: 19
       - name: "brown rice"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -356,33 +356,33 @@ nutrition:
     vitA: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 86.4
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 86
+    ultraProcessedPct: 2.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.276
+    load: 5.763
     ratios:
       oligos: 3.828
-      fructose: 0.906
-      polyols: 0.513
-      lactose: 1.478
+      fructose: 1.091
+      polyols: 0.514
+      lactose: 2.267
     perServing:
       fructan_g: 0.649
       gos_g: 0.335
-      excessFructose_g: 0.136
-      lactose_g: 1.478
+      excessFructose_g: 0.164
+      lactose_g: 2.267
       sorbitol_g: 0.103
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

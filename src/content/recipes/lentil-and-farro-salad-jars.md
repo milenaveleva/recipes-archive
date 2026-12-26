@@ -50,7 +50,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 58.5
     milliliters: 64.0712044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 480 g farro, dry
@@ -75,9 +75,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: lemon zest
-    grams: 13.3
+    grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 2 large cloves garlic, minced
@@ -170,27 +170,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 686
-    energyKj: 2872
-    protein_g: 29.7
-    fat_g: 25.6
-    satFat_g: 3.5
-    carbs_g: 97.5
-    fiber_g: 16.5
-    sugar_g: 14.8
+    energyKcal: 685
+    energyKj: 2865
+    protein_g: 29
+    fat_g: 25.3
+    satFat_g: 3.6
+    carbs_g: 93.5
+    fiber_g: 16.1
+    sugar_g: 14.2
     sodium_mg: 93
-    availableCarb_g: 80.3
+    availableCarb_g: 76.7
   glycemic:
     gi: 54
-    gl: 43
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -202,19 +202,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.1
-    nr: 54.2
-    lim: 4.1
+    nrf: 49.6
+    nr: 53.7
+    lim: 4.2
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0.9
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 40
+        pct: 39
       - name: "roasted peanuts"
-        pct: 20
+        pct: 21
       - name: "French lentils"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -222,15 +222,15 @@ nutrition:
   micronutrients:
     vitK: 160
     manganese: 120
-    vitC: 91
+    vitC: 89
     copper: 81
     niacin: 55
     thiamin: 49
     zinc: 47
     magnesium: 45
     phosphorus: 41
-    iron: 37
-    vitE: 36
+    vitE: 38
+    iron: 36
     vitB6: 34
     folate: 34
     selenium: 32
@@ -247,19 +247,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.773
+    load: 17.621
     ratios:
-      oligos: 15.869
-      fructose: 2.119
-      polyols: 1.688
+      oligos: 15.86
+      fructose: 2.098
+      polyols: 1.425
       lactose: 0
     perServing:
-      fructan_g: 3.21
+      fructan_g: 3.208
       gos_g: 0.774
-      excessFructose_g: 0.318
+      excessFructose_g: 0.315
       lactose_g: 0
       sorbitol_g: 0.014
-      mannitol_g: 0.323
+      mannitol_g: 0.271
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -267,11 +267,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

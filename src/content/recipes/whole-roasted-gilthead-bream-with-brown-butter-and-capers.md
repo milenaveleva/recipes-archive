@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g capers
@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 92
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: salt, to taste
@@ -109,15 +109,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 679
-    energyKj: 2842
-    protein_g: 42.2
-    fat_g: 55.5
-    satFat_g: 8.4
+    energyKcal: 684
+    energyKj: 2863
+    protein_g: 40.1
+    fat_g: 55.4
+    satFat_g: 9.1
     carbs_g: 7.5
     fiber_g: 2.5
     sugar_g: 1.7
-    sodium_mg: 790
+    sodium_mg: 789
     availableCarb_g: 5
   glycemic:
     gi: 16
@@ -128,40 +128,40 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 3
     band: low
-    nrf: 25.6
-    nr: 36.8
-    lim: 11.2
+    nrf: 23.3
+    nr: 34.9
+    lim: 11.6
     penalties:
-      satFat: 6.2
+      satFat: 6.6
       freeSugar: 0
-      sodium: 5.1
+      sodium: 5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 54
+        pct: 55
       - name: "whole gilthead sea bream"
-        pct: 42
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 198
     vitK: 96
     niacin: 94
-    vitE: 52
     vitB6: 51
+    vitE: 47
     vitC: 43
     phosphorus: 41
     vitD: 25
@@ -171,10 +171,10 @@ nutrition:
     thiamin: 14
     riboflavin: 13
     pantothenicAcid: 12
-    iron: 11
-    copper: 10
+    copper: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,16 +182,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.612
+    load: 3.779
     ratios:
       oligos: 3.557
-      fructose: 0.108
+      fructose: 0.442
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.701
       gos_g: 0.011
-      excessFructose_g: 0.016
+      excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -202,7 +202,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

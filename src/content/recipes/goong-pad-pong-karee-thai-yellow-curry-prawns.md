@@ -55,7 +55,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -156,24 +156,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 763
-    energyKj: 3190
-    protein_g: 41.4
-    fat_g: 33.9
-    satFat_g: 8.7
-    carbs_g: 74.9
-    fiber_g: 6.8
-    sugar_g: 6
+    energyKcal: 671
+    energyKj: 2808
+    protein_g: 39.8
+    fat_g: 26.2
+    satFat_g: 7.4
+    carbs_g: 72.5
+    fiber_g: 6.7
+    sugar_g: 6.4
     sodium_mg: 1039
-    availableCarb_g: 67.8
+    availableCarb_g: 65.4
   glycemic:
     gi: 63
-    gl: 42
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -188,65 +188,66 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 38.3
-    lim: 11.9
+    nrf: 30.2
+    nr: 42.8
+    lim: 12.6
     penalties:
-      satFat: 5.7
-      freeSugar: 0.3
-      sodium: 5.9
+      satFat: 5.5
+      freeSugar: 0.4
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 39
+        pct: 40
       - name: "sunflower oil"
-        pct: 16
+        pct: 18
       - name: "raw prawns, shell on"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 133
-    copper: 103
-    vitE: 64
+    manganese: 134
+    copper: 104
     selenium: 59
     phosphorus: 56
-    magnesium: 44
+    vitE: 50
+    magnesium: 45
     zinc: 43
+    vitB6: 41
     vitK: 40
-    vitB6: 39
     niacin: 38
-    thiamin: 34
+    thiamin: 35
     pantothenicAcid: 31
     riboflavin: 29
     choline: 29
     iron: 26
     potassium: 21
     vitB12: 18
-    folate: 16
+    folate: 17
+    vitC: 16
     calcium: 14
     vitA: 11
   processing:
-    minimallyProcessedPct: 93.4
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 92.1
+    ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.615
+    load: 24.105
     ratios:
-      oligos: 22.41
-      fructose: 1.327
-      polyols: 1.083
+      oligos: 22.415
+      fructose: 1.359
+      polyols: 2.021
       lactose: 0
     perServing:
       fructan_g: 4.362
-      gos_g: 0.161
-      excessFructose_g: 0.199
+      gos_g: 0.162
+      excessFructose_g: 0.204
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0.4
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

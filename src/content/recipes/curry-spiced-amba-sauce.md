@@ -36,7 +36,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: ½ tsp ground turmeric
@@ -96,53 +96,53 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 215
+    energyKcal: 43
+    energyKj: 181
     protein_g: 0.8
     fat_g: 2
     satFat_g: 0.3
-    carbs_g: 7.2
-    fiber_g: 1.2
-    sugar_g: 5.4
+    carbs_g: 6.1
+    fiber_g: 1.1
+    sugar_g: 4.4
     sodium_mg: 3
-    availableCarb_g: 6.1
+    availableCarb_g: 5
   glycemic:
-    gi: 48
-    gl: 3
+    gi: 47
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 60.2
-    nr: 63.4
-    lim: 3.2
+    nrf: 70.7
+    nr: 74.8
+    lim: 4.1
     penalties:
-      satFat: 2.9
+      satFat: 3.8
       freeSugar: 0
       sodium: 0.3
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "mango"
-        pct: 44
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 29
-      - name: "apple cider vinegar"
-        pct: 12
+        pct: 35
+      - name: "ground fenugreek"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,18 +156,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.486
+    load: 7.487
     ratios:
       oligos: 0.772
       fructose: 7.097
-      polyols: 0.002
+      polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.143
       gos_g: 0.021
       excessFructose_g: 1.065
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

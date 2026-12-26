@@ -104,16 +104,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2594
-    protein_g: 28.7
+    energyKcal: 613
+    energyKj: 2563
+    protein_g: 28.6
     fat_g: 45.8
     satFat_g: 10.7
-    carbs_g: 24.3
-    fiber_g: 5
-    sugar_g: 10.3
+    carbs_g: 24
+    fiber_g: 4.9
+    sugar_g: 10.1
     sodium_mg: 838
-    availableCarb_g: 19.3
+    availableCarb_g: 19
   glycemic:
     gi: 23
     gl: 4
@@ -129,24 +129,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 36
-    nr: 50.5
-    lim: 14.5
+    nrf: 34
+    nr: 48.7
+    lim: 14.7
     penalties:
-      satFat: 8.7
+      satFat: 8.8
       freeSugar: 0
       sodium: 5.9
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 46
+        pct: 45
       - name: "sunflower oil"
         pct: 29
       - name: "tikka masala paste"
@@ -156,8 +156,8 @@ nutrition:
   micronutrients:
     selenium: 117
     choline: 89
-    vitE: 83
     riboflavin: 75
+    vitE: 70
     vitB12: 63
     pantothenicAcid: 56
     vitA: 42
@@ -177,7 +177,7 @@ nutrition:
     vitK: 13
     niacin: 10
   processing:
-    minimallyProcessedPct: 86.6
+    minimallyProcessedPct: 86.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,16 +185,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.484
+    load: 23.471
     ratios:
-      oligos: 23.005
-      fructose: 0.956
+      oligos: 23.034
+      fructose: 0.873
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 4.377
-      gos_g: 0.231
-      excessFructose_g: 0.143
+      gos_g: 0.237
+      excessFructose_g: 0.131
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -202,7 +202,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -102,7 +102,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper to taste
@@ -211,16 +211,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1447
+    energyKcal: 345
+    energyKj: 1443
     protein_g: 9.2
     fat_g: 22.9
     satFat_g: 2.3
-    carbs_g: 29.5
+    carbs_g: 29.4
     fiber_g: 8
     sugar_g: 14.8
     sodium_mg: 319
-    availableCarb_g: 21.5
+    availableCarb_g: 21.4
   glycemic:
     gi: 35
     gl: 7
@@ -236,18 +236,18 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 7
     band: high
-    nrf: 48.6
-    nr: 57.8
-    lim: 9.2
+    nrf: 48.8
+    nr: 58.1
+    lim: 9.3
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 1.9
       sodium: 4
     coverage: 0.97
@@ -255,7 +255,7 @@ nutrition:
       - name: "walnuts"
         pct: 51
       - name: "head cabbage"
-        pct: 13
+        pct: 12
       - name: "olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -276,6 +276,7 @@ nutrition:
     potassium: 14
     pantothenicAcid: 13
     calcium: 13
+    vitE: 10
   processing:
     minimallyProcessedPct: 96.1
     ultraProcessedPct: 0
@@ -285,11 +286,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.462
+    load: 4.463
     ratios:
       oligos: 3.437
       fructose: 1.409
-      polyols: 0.639
+      polyols: 0.64
       lactose: 0.002
     perServing:
       fructan_g: 0.65

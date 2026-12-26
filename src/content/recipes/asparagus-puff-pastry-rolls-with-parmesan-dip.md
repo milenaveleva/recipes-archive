@@ -108,8 +108,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1691
+    energyKcal: 403
+    energyKj: 1686
     protein_g: 9.6
     fat_g: 29.6
     satFat_g: 7.4
@@ -140,8 +140,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.4
-    nr: 21.2
+    nrf: 8.8
+    nr: 20.5
     lim: 11.7
     penalties:
       satFat: 9.2
@@ -159,7 +159,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 33
-    vitE: 23
+    vitE: 21
     thiamin: 21
     riboflavin: 21
     vitK: 20
@@ -172,33 +172,32 @@ nutrition:
     phosphorus: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 22.7
-    ultraProcessedPct: 69.2
+    minimallyProcessedPct: 23
+    ultraProcessedPct: 69.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.191
+    load: 5.288
     ratios:
-      oligos: 4.459
+      oligos: 4.436
       fructose: 0.85
-      polyols: 0.158
-      lactose: 0.458
+      polyols: 0.163
+      lactose: 0.69
     perServing:
-      fructan_g: 0.851
+      fructan_g: 0.846
       gos_g: 0.159
       excessFructose_g: 0.128
-      lactose_g: 0.458
+      lactose_g: 0.69
       sorbitol_g: 0
-      mannitol_g: 0.032
+      mannitol_g: 0.033
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

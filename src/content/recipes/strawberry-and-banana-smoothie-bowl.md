@@ -27,7 +27,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 140 g Greek yogurt
@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1277
+    energyKcal: 309
+    energyKj: 1295
     protein_g: 10.8
-    fat_g: 9.4
+    fat_g: 9.2
     satFat_g: 2.3
     carbs_g: 50.5
-    fiber_g: 9.4
-    sugar_g: 29.9
-    sodium_mg: 28
-    availableCarb_g: 41.1
+    fiber_g: 9.5
+    sugar_g: 30.8
+    sodium_mg: 26
+    availableCarb_g: 41
   glycemic:
     gi: 46
     gl: 19
@@ -121,45 +121,45 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 78.6
-    nr: 82.7
-    lim: 4.2
+    score: 9
+    band: excellent
+    nrf: 87.1
+    nr: 91.2
+    lim: 4.1
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 35
+        pct: 36
       - name: "Greek yogurt"
         pct: 22
       - name: "strawberries"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 126
+    vitC: 154
     manganese: 63
     vitB6: 40
     copper: 38
     riboflavin: 26
     vitB12: 22
+    potassium: 21
     pantothenicAcid: 20
-    potassium: 20
     folate: 19
     magnesium: 19
     phosphorus: 16
     selenium: 16
     thiamin: 13
     niacin: 12
-    vitE: 11
+    vitE: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 100
@@ -167,34 +167,32 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.306
+    load: 5.543
     ratios:
       oligos: 2.848
-      fructose: 5.865
-      polyols: 0.104
-      lactose: 1.826
+      fructose: 2.401
+      polyols: 0.19
+      lactose: 2.8
     perServing:
       fructan_g: 0.468
       gos_g: 0.18
-      excessFructose_g: 0.88
-      lactose_g: 1.826
-      sorbitol_g: 0.001
+      excessFructose_g: 0.36
+      lactose_g: 2.8
+      sorbitol_g: 0.018
       mannitol_g: 0.02
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables

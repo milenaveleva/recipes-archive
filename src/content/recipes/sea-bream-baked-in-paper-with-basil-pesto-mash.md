@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 500 g floury potatoes
@@ -101,24 +101,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3238
-    protein_g: 41.1
-    fat_g: 46.9
-    satFat_g: 9.3
-    carbs_g: 49.8
-    fiber_g: 6.7
-    sugar_g: 4.1
+    energyKcal: 734
+    energyKj: 3073
+    protein_g: 39.6
+    fat_g: 45.1
+    satFat_g: 9.5
+    carbs_g: 45.6
+    fiber_g: 6.3
+    sugar_g: 3.9
     sodium_mg: 210
-    availableCarb_g: 43.1
+    availableCarb_g: 39.3
   glycemic:
-    gi: 64
-    gl: 27
+    gi: 63
+    gl: 25
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -131,34 +131,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
-    nr: 43.1
-    lim: 7.2
+    nrf: 37.6
+    nr: 45.3
+    lim: 7.7
     penalties:
-      satFat: 6
+      satFat: 6.4
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 33
       - name: "floury potatoes"
-        pct: 25
-      - name: "whole gilthead sea bream"
         pct: 23
+      - name: "whole gilthead sea bream"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 143
     niacin: 77
     vitB6: 76
-    vitE: 63
+    vitE: 67
     copper: 55
     vitK: 52
     vitC: 43
@@ -168,7 +168,7 @@ nutrition:
     thiamin: 34
     manganese: 32
     calcium: 22
-    iron: 20
+    iron: 19
     pantothenicAcid: 18
     zinc: 17
     vitD: 16
@@ -176,8 +176,8 @@ nutrition:
     riboflavin: 14
     selenium: 12
   processing:
-    minimallyProcessedPct: 86.8
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 86.1
+    ultraProcessedPct: 3.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -209,7 +209,6 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

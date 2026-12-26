@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g parmesan cheese
@@ -95,24 +95,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2015
+    energyKcal: 479
+    energyKj: 2004
     protein_g: 19.2
     fat_g: 16.4
-    satFat_g: 4
-    carbs_g: 71.9
+    satFat_g: 4.2
+    carbs_g: 69.3
     fiber_g: 11.1
-    sugar_g: 8.7
+    sugar_g: 8.6
     sodium_mg: 417
-    availableCarb_g: 60.7
+    availableCarb_g: 58.1
   glycemic:
     gi: 45
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: 0
@@ -127,17 +127,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
+    nrf: 43.3
     nr: 51.5
-    lim: 7.9
+    lim: 8.1
     penalties:
-      satFat: 4.1
+      satFat: 4.3
       freeSugar: 0
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 19
       - name: "parmesan cheese"
@@ -157,14 +157,14 @@ nutrition:
     zinc: 29
     thiamin: 28
     iron: 24
-    vitE: 22
     pantothenicAcid: 22
+    vitE: 21
     riboflavin: 19
     calcium: 18
     folate: 17
     potassium: 15
   processing:
-    minimallyProcessedPct: 82.6
+    minimallyProcessedPct: 82.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,24 +172,23 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.841
+    load: 4.888
     ratios:
       oligos: 3.334
       fructose: 2.516
       polyols: 0.478
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.678
       gos_g: 0.045
       excessFructose_g: 0.377
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0.096
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

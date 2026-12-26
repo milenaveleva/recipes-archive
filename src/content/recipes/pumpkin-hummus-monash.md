@@ -35,11 +35,11 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -70,59 +70,59 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 729
-    protein_g: 3.8
-    fat_g: 8.3
-    satFat_g: 1.2
-    carbs_g: 26.3
-    fiber_g: 4.7
-    sugar_g: 8.8
+    energyKcal: 190
+    energyKj: 795
+    protein_g: 3.6
+    fat_g: 9.9
+    satFat_g: 1.5
+    carbs_g: 24
+    fiber_g: 4.5
+    sugar_g: 7.9
     sodium_mg: 8
-    availableCarb_g: 21.5
+    availableCarb_g: 19.5
   glycemic:
     gi: 49
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 87
-    nr: 90.7
-    lim: 3.7
+    score: 8
+    band: high
+    nrf: 79.4
+    nr: 83.7
+    lim: 4.3
     penalties:
-      satFat: 3.5
+      satFat: 4
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 52
+        pct: 48
       - name: "garlic-infused olive oil"
-        pct: 23
+        pct: 29
       - name: "tahini"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 46
-    vitE: 35
+    vitE: 37
     vitA: 25
-    copper: 12
+    copper: 13
     potassium: 10
   processing:
     minimallyProcessedPct: 100
@@ -133,17 +133,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.418
+    load: 14.445
     ratios:
       oligos: 2.393
-      fructose: 0.023
-      polyols: 13.152
-      lactose: 0.091
+      fructose: 0.026
+      polyols: 13.153
+      lactose: 0.14
     perServing:
       fructan_g: 0.403
       gos_g: 0.115
-      excessFructose_g: 0.003
-      lactose_g: 0.091
+      excessFructose_g: 0.004
+      lactose_g: 0.14
       sorbitol_g: 0
       mannitol_g: 2.63
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -151,9 +151,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

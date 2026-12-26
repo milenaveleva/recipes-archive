@@ -27,11 +27,11 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 190 g leek greens, roughly chopped
@@ -91,9 +91,9 @@ ingredients:
     quantity: 2
     unit: tsp
     item: lemon zest
-    grams: 2
+    grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -120,19 +120,19 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1379
-    protein_g: 15.3
-    fat_g: 19.9
-    satFat_g: 7.3
+    energyKcal: 343
+    energyKj: 1434
+    protein_g: 15
+    fat_g: 21
+    satFat_g: 7.6
     carbs_g: 25.6
     fiber_g: 4.6
-    sugar_g: 2.4
+    sugar_g: 2.3
     sodium_mg: 994
     availableCarb_g: 21
   glycemic:
@@ -150,27 +150,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 61.6
-    nr: 85.8
-    lim: 24.3
+    nrf: 58.9
+    nr: 82.8
+    lim: 23.8
     penalties:
       satFat: 11.1
       freeSugar: 0.1
-      sodium: 13.1
-    coverage: 1
+      sodium: 12.6
+    coverage: 0.98
     energySources:
       - name: "feta"
-        pct: 31
-      - name: "filo pastry"
         pct: 29
+      - name: "filo pastry"
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,10 +180,10 @@ nutrition:
     folate: 52
     riboflavin: 48
     vitC: 35
+    vitE: 29
     magnesium: 29
-    vitE: 28
+    copper: 29
     iron: 28
-    copper: 28
     vitB6: 24
     calcium: 24
     selenium: 23
@@ -196,19 +196,19 @@ nutrition:
     choline: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 69.3
+    minimallyProcessedPct: 70.7
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.095
+    load: 6.096
     ratios:
       oligos: 5.504
-      fructose: 1.17
-      polyols: 0
+      fructose: 1.171
+      polyols: 0.001
       lactose: 0.011
     perServing:
       fructan_g: 1.055
@@ -221,11 +221,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

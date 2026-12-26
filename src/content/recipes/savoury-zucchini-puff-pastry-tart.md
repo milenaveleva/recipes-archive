@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, for brushing
@@ -101,19 +101,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1734
-    protein_g: 11.4
-    fat_g: 29.9
-    satFat_g: 12.3
-    carbs_g: 25.5
+    energyKcal: 391
+    energyKj: 1634
+    protein_g: 10.9
+    fat_g: 28
+    satFat_g: 11.6
+    carbs_g: 24.3
     fiber_g: 1.5
     sugar_g: 1.3
     sodium_mg: 171
-    availableCarb_g: 23.9
+    availableCarb_g: 22.8
   glycemic:
     gi: 55
-    gl: 13
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
@@ -126,28 +126,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 2
     band: poor
-    nrf: 13
-    nr: 29.6
-    lim: 16.7
+    nrf: 14.4
+    nr: 31.2
+    lim: 16.8
     penalties:
-      satFat: 14.8
+      satFat: 14.9
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
-        pct: 66
+        pct: 64
       - name: "mozzarella"
-        pct: 19
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,17 +161,17 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 12.8
-    ultraProcessedPct: 66
+    minimallyProcessedPct: 13.7
+    ultraProcessedPct: 64.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.236
+    load: 2.235
     ratios:
-      oligos: 1.972
+      oligos: 1.971
       fructose: 0.529
       polyols: 0
       lactose: 0
@@ -189,7 +189,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

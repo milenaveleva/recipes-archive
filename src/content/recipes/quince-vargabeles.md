@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 90 g honey
@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1995
-    protein_g: 18.4
+    energyKcal: 482
+    energyKj: 2016
+    protein_g: 18
     fat_g: 20.1
-    satFat_g: 6.7
-    carbs_g: 60.7
+    satFat_g: 6.9
+    carbs_g: 59.9
     fiber_g: 7.5
-    sugar_g: 25.8
+    sugar_g: 25.7
     sodium_mg: 188
-    availableCarb_g: 53.2
+    availableCarb_g: 52.4
   glycemic:
     gi: 53
     gl: 28
@@ -141,17 +141,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 30.1
+    nrf: 14.9
+    nr: 29.8
     lim: 14.9
     penalties:
-      satFat: 7
+      satFat: 7.1
       freeSugar: 6.1
       sodium: 1.7
     coverage: 1
@@ -168,8 +168,8 @@ nutrition:
     selenium: 53
     manganese: 48
     copper: 33
+    vitE: 19
     vitC: 18
-    vitE: 17
     zinc: 15
     riboflavin: 14
     phosphorus: 14
@@ -179,8 +179,8 @@ nutrition:
     choline: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -191,7 +191,7 @@ nutrition:
     ratios:
       oligos: 0.793
       fructose: 17.305
-      polyols: 0
+      polyols: 0.001
       lactose: 2.045
     perServing:
       fructan_g: 0.115
@@ -211,6 +211,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

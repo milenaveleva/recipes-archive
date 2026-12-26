@@ -76,24 +76,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 792
+    energyKcal: 187
+    energyKj: 784
     protein_g: 4.7
     fat_g: 4.4
     satFat_g: 2.3
-    carbs_g: 35
-    fiber_g: 2.6
-    sugar_g: 28.2
+    carbs_g: 33.2
+    fiber_g: 2.1
+    sugar_g: 27.2
     sodium_mg: 64
-    availableCarb_g: 32.4
+    availableCarb_g: 31.1
   glycemic:
-    gi: 57
+    gi: 56
     gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 5
@@ -101,27 +101,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 11.6
-    nr: 37.5
-    lim: 26
+    nrf: 10.7
+    nr: 36.9
+    lim: 26.2
     penalties:
-      satFat: 6.1
-      freeSugar: 18.4
+      satFat: 6.2
+      freeSugar: 18.6
       sodium: 1.5
     coverage: 1
     energySources:
+      - name: "honey"
+        pct: 37
       - name: "plain yogurt"
         pct: 37
-      - name: "honey"
-        pct: 34
       - name: "frozen mixed berries"
-        pct: 18
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,8 +133,8 @@ nutrition:
     vitC: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 92
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 8.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

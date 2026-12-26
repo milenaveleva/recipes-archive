@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -80,24 +80,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2094
-    protein_g: 12.4
-    fat_g: 18.7
-    satFat_g: 2.8
-    carbs_g: 73.4
-    fiber_g: 7.5
-    sugar_g: 5.1
-    sodium_mg: 276
-    availableCarb_g: 65.8
+    energyKcal: 478
+    energyKj: 2001
+    protein_g: 12.1
+    fat_g: 18.6
+    satFat_g: 3.1
+    carbs_g: 69.1
+    fiber_g: 7.2
+    sugar_g: 4.9
+    sodium_mg: 275
+    availableCarb_g: 62
   glycemic:
-    gi: 66
-    gl: 43
+    gi: 65
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: 0
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.8
-    nr: 36.1
-    lim: 5.3
+    nrf: 31.1
+    nr: 36.9
+    lim: 5.8
     penalties:
-      satFat: 2.8
+      satFat: 3.2
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 38
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 29
       - name: "sheets whole-wheat filo pastry"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -139,11 +139,11 @@ nutrition:
     niacin: 19
     phosphorus: 19
     magnesium: 18
-    vitE: 17
     iron: 16
+    vitE: 15
     pantothenicAcid: 15
-    vitK: 14
     selenium: 14
+    vitK: 13
     riboflavin: 12
     folate: 11
     choline: 11
@@ -177,7 +177,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

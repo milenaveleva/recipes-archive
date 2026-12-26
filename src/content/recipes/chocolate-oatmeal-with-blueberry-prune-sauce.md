@@ -161,52 +161,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 592
-    energyKj: 2478
-    protein_g: 24.5
-    fat_g: 27.1
+    energyKcal: 575
+    energyKj: 2405
+    protein_g: 24.3
+    fat_g: 27
     satFat_g: 5.6
-    carbs_g: 69.2
-    fiber_g: 12.6
-    sugar_g: 28.2
+    carbs_g: 66.1
+    fiber_g: 12.9
+    sugar_g: 25.5
     sodium_mg: 60
-    availableCarb_g: 54.5
+    availableCarb_g: 50.9
   glycemic:
-    gi: 51
-    gl: 27
+    gi: 50
+    gl: 25
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 49
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 0.67
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.3
-    nr: 38
-    lim: 5.7
+    score: 4
+    band: low
+    nrf: 31.5
+    nr: 39.3
+    lim: 7.8
     penalties:
-      satFat: 5.2
-      freeSugar: 0
-      sodium: 0.4
-    coverage: 0.92
+      satFat: 7.3
+      freeSugar: 0.1
+      sodium: 0.5
+    coverage: 0.67
     energySources:
       - name: "Greek yogurt"
         pct: 20
       - name: "walnuts"
         pct: 18
       - name: "steel-cut oats"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -229,25 +229,25 @@ nutrition:
     vitE: 15
     calcium: 15
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 2.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.183
+    load: 15.028
     ratios:
-      oligos: 3.552
+      oligos: 3.571
       fructose: 0.494
       polyols: 10.349
-      lactose: 3.13
+      lactose: 4.8
     perServing:
       fructan_g: 0.662
-      gos_g: 0.244
+      gos_g: 0.25
       excessFructose_g: 0.074
-      lactose_g: 3.13
+      lactose_g: 4.8
       sorbitol_g: 2.07
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

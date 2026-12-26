@@ -184,24 +184,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1494
-    protein_g: 15.8
+    energyKcal: 339
+    energyKj: 1416
+    protein_g: 15.4
     fat_g: 5.9
     satFat_g: 0.7
-    carbs_g: 64.6
-    fiber_g: 10.9
-    sugar_g: 11.6
+    carbs_g: 61.4
+    fiber_g: 10.8
+    sugar_g: 11.3
     sodium_mg: 158
-    availableCarb_g: 53.7
+    availableCarb_g: 50.6
   glycemic:
-    gi: 47
-    gl: 25
+    gi: 46
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -2
@@ -209,28 +209,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 7
     band: high
-    nrf: 59.5
-    nr: 64.1
-    lim: 4.6
+    nrf: 61.4
+    nr: 66.3
+    lim: 4.9
     penalties:
-      satFat: 0.9
-      freeSugar: 1.7
-      sodium: 1.9
+      satFat: 1
+      freeSugar: 1.8
+      sodium: 2
     coverage: 1
     energySources:
       - name: "red kidney beans"
-        pct: 23
-      - name: "lentils"
         pct: 22
+      - name: "lentils"
+        pct: 21
       - name: "potatoes"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -244,29 +244,29 @@ nutrition:
     pantothenicAcid: 27
     iron: 27
     potassium: 26
-    vitE: 24
     riboflavin: 23
     niacin: 23
     phosphorus: 22
+    vitE: 20
     zinc: 20
     magnesium: 19
     vitA: 18
     selenium: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 90.7
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 89.6
+    ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.998
+    load: 10.034
     ratios:
       oligos: 7.8
       fructose: 3.283
-      polyols: 1.115
+      polyols: 1.186
       lactose: 0
     perServing:
       fructan_g: 1.347
@@ -274,7 +274,7 @@ nutrition:
       excessFructose_g: 0.492
       lactose_g: 0
       sorbitol_g: 0.026
-      mannitol_g: 0.42
+      mannitol_g: 0.448
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

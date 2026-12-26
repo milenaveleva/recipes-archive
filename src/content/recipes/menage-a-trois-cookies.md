@@ -57,7 +57,7 @@ ingredients:
     item: olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 112 g honey
@@ -110,8 +110,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 723
+    energyKcal: 182
+    energyKj: 763
     protein_g: 2.1
     fat_g: 10.8
     satFat_g: 4.7
@@ -130,39 +130,39 @@ nutrition:
     measuredGiPct: 22
   nutriScore:
     grade: E
-    points: 20
+    points: 21
     category: general
     version: "2023"
     coverage: 0.54
   inflammation:
-    score: 1.2
+    score: 1.1
     band: pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -11.7
-    nr: 18
-    lim: 29.7
+    nrf: -11
+    nr: 17.2
+    lim: 28.2
     penalties:
-      satFat: 13.5
-      freeSugar: 15.8
+      satFat: 12.9
+      freeSugar: 14.9
       sodium: 0.4
     coverage: 0.54
     energySources:
       - name: "semisweet chocolate chunks"
-        pct: 31
+        pct: 33
       - name: "semisweet chocolate"
         pct: 16
-      - name: "milk chocolate chunks"
+      - name: "white chocolate chunks"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 10
   processing:
-    minimallyProcessedPct: 29.4
-    ultraProcessedPct: 70.6
+    minimallyProcessedPct: 28.2
+    ultraProcessedPct: 71.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -187,8 +187,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

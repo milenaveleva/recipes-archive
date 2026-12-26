@@ -59,7 +59,7 @@ ingredients:
     note: chilled
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 180 ml cold unsweetened oat milk
@@ -91,11 +91,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 994
+    energyKcal: 242
+    energyKj: 1011
     protein_g: 2.8
     fat_g: 9.6
-    satFat_g: 1.4
+    satFat_g: 1.6
     carbs_g: 36.9
     fiber_g: 1.8
     sugar_g: 8.6
@@ -122,13 +122,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.1
-    nr: 22.7
-    lim: 11.6
+    nrf: 11
+    nr: 22.8
+    lim: 11.7
     penalties:
-      satFat: 3
-      freeSugar: 6.5
-      sodium: 2.2
+      satFat: 3.2
+      freeSugar: 6.4
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -136,17 +136,17 @@ nutrition:
       - name: "olive oil"
         pct: 31
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 61
     phosphorus: 20
+    vitE: 13
     vitB6: 13
-    vitE: 12
     niacin: 12
     vitK: 11
-    thiamin: 11
+    thiamin: 10
     calcium: 10
     magnesium: 10
     copper: 10
@@ -156,19 +156,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.293
+    load: 3.48
     ratios:
       oligos: 0.157
-      fructose: 3.214
+      fructose: 3.401
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.015
       gos_g: 0.031
-      excessFructose_g: 0.482
+      excessFructose_g: 0.51
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -178,6 +178,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

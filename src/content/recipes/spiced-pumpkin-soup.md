@@ -128,16 +128,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 670
-    protein_g: 5.1
-    fat_g: 7.7
+    energyKcal: 165
+    energyKj: 691
+    protein_g: 4.8
+    fat_g: 7.6
     satFat_g: 5.1
-    carbs_g: 22.5
-    fiber_g: 2.8
-    sugar_g: 9.3
+    carbs_g: 20.7
+    fiber_g: 2.6
+    sugar_g: 8.5
     sodium_mg: 341
-    availableCarb_g: 19.8
+    availableCarb_g: 18
   glycemic:
     gi: 48
     gl: 9
@@ -145,7 +145,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: 0
@@ -153,26 +153,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
     score: 9
     band: excellent
-    nrf: 112.9
-    nr: 138.5
-    lim: 25.6
+    nrf: 108.8
+    nr: 133.6
+    lim: 24.7
     penalties:
-      satFat: 16
+      satFat: 15.5
       freeSugar: 0.3
-      sodium: 9.3
+      sodium: 9
     coverage: 1
     energySources:
       - name: "pumpkin"
         pct: 37
       - name: "reduced-fat coconut milk"
-        pct: 30
+        pct: 31
       - name: "pumpkin seeds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,7 +194,7 @@ nutrition:
     niacin: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 66.5
+    minimallyProcessedPct: 65.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -202,16 +202,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.759
+    load: 18.264
     ratios:
-      oligos: 12.164
-      fructose: 0.223
-      polyols: 8.966
+      oligos: 12.168
+      fructose: 3.213
+      polyols: 8.967
       lactose: 0
     perServing:
       fructan_g: 2.294
       gos_g: 0.176
-      excessFructose_g: 0.033
+      excessFructose_g: 0.482
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 1.791
@@ -219,7 +219,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

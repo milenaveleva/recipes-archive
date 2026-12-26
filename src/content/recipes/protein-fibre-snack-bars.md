@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 198
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 120 g vanilla protein powder
@@ -86,19 +86,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1204
-    protein_g: 16.3
-    fat_g: 13.6
+    energyKcal: 297
+    energyKj: 1243
+    protein_g: 16.2
+    fat_g: 13.5
     satFat_g: 2.6
-    carbs_g: 29.9
+    carbs_g: 29.6
     fiber_g: 4.1
-    sugar_g: 11.9
-    sodium_mg: 33
-    availableCarb_g: 25.8
+    sugar_g: 11.8
+    sodium_mg: 34
+    availableCarb_g: 25.6
   glycemic:
     gi: 53
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
@@ -117,47 +117,48 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 33.3
-    lim: 10.4
+    nrf: 21.5
+    nr: 31.6
+    lim: 10.1
     penalties:
-      satFat: 4.5
-      freeSugar: 5.4
+      satFat: 4.3
+      freeSugar: 5.3
       sodium: 0.5
     coverage: 0.94
     energySources:
       - name: "crunchy peanut butter"
         pct: 44
       - name: "rolled oats"
-        pct: 22
+        pct: 20
       - name: "vanilla protein powder"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    niacin: 19
-    manganese: 19
-    magnesium: 17
-    copper: 16
+    manganese: 39
+    copper: 22
+    niacin: 20
+    magnesium: 16
     vitE: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 8.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.595
+    load: 4.607
     ratios:
-      oligos: 0.918
+      oligos: 0.942
       fructose: 4.071
       polyols: 0
       lactose: 0.13
     perServing:
-      fructan_g: 0.197
-      gos_g: 0.075
+      fructan_g: 0.205
+      gos_g: 0.074
       excessFructose_g: 0.611
       lactose_g: 0.13
       sorbitol_g: 0
@@ -167,10 +168,14 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables

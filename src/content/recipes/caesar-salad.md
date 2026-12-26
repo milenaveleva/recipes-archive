@@ -84,10 +84,10 @@ ingredients:
   - raw: 1½ tbsp wholegrain Dijon mustard
     group: Dressing
     quantity: 1.5
-    unit: tbsp
+    unit: AU tbsp
     item: wholegrain Dijon mustard
     grams: 24
-    milliliters: 22.1802
+    milliliters: 30
     fdcId: 82011013
     matchConfidence: medium
     cooking: raw
@@ -115,24 +115,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 968
+    energyKcal: 226
+    energyKj: 944
     protein_g: 16.1
     fat_g: 12.5
     satFat_g: 5.2
-    carbs_g: 13.1
+    carbs_g: 13.4
     fiber_g: 2.2
     sugar_g: 3.8
     sodium_mg: 753
-    availableCarb_g: 10.9
+    availableCarb_g: 11.2
   glycemic:
-    gi: 45
+    gi: 44
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: C
     points: 4
@@ -140,19 +140,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 36.3
-    nr: 61.7
-    lim: 25.4
+    nrf: 37.2
+    nr: 63.3
+    lim: 26.1
     penalties:
-      satFat: 11.3
+      satFat: 11.6
       freeSugar: 0
-      sodium: 14.1
+      sodium: 14.5
     coverage: 1
     energySources:
       - name: "eggs"
@@ -181,35 +181,33 @@ nutrition:
     niacin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 73.2
+    minimallyProcessedPct: 73.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.787
+    load: 3.563
     ratios:
       oligos: 0.447
       fructose: 1.79
-      polyols: 0
-      lactose: 1.545
+      polyols: 0.001
+      lactose: 2.444
     perServing:
       fructan_g: 0.043
       gos_g: 0.071
       excessFructose_g: 0.269
-      lactose_g: 1.545
+      lactose_g: 2.444
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -101,27 +101,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1053
-    protein_g: 9.2
+    energyKcal: 237
+    energyKj: 993
+    protein_g: 9
     fat_g: 9.4
-    satFat_g: 1.7
-    carbs_g: 33.8
-    fiber_g: 4.1
-    sugar_g: 4.4
+    satFat_g: 1.8
+    carbs_g: 31.2
+    fiber_g: 3.9
+    sugar_g: 4.1
     sodium_mg: 994
-    availableCarb_g: 29.7
+    availableCarb_g: 27.3
   glycemic:
-    gi: 67
-    gl: 20
+    gi: 66
+    gl: 18
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -131,21 +131,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 31.5
-    nr: 52.1
-    lim: 20.5
+    score: 5
+    band: moderate
+    nrf: 33.1
+    nr: 55.1
+    lim: 22
     penalties:
-      satFat: 3.4
+      satFat: 3.8
       freeSugar: 0
-      sodium: 17.2
+      sodium: 18.2
     coverage: 1
     energySources:
       - name: "new potatoes"
-        pct: 51
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
       - name: "Greek yogurt"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,25 +164,25 @@ nutrition:
     riboflavin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 90.1
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 90.3
+    ultraProcessedPct: 6.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.148
+    load: 6.322
     ratios:
       oligos: 5.485
       fructose: 0.573
-      polyols: 0.033
-      lactose: 0.72
+      polyols: 0.034
+      lactose: 1.068
     perServing:
       fructan_g: 0.974
       gos_g: 0.158
       excessFructose_g: 0.086
-      lactose_g: 0.72
+      lactose_g: 1.068
       sorbitol_g: 0
       mannitol_g: 0.007
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -191,9 +191,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

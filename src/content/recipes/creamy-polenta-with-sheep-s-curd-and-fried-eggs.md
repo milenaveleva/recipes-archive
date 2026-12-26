@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 2 eggs
@@ -93,8 +93,9 @@ ingredients:
     note: for frying the eggs
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
+    eatenFraction: 0.37
     cooking: fried
   - raw: 1 pinch ground black pepper
     group: Seasoning
@@ -126,19 +127,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 761
-    energyKj: 3184
+    energyKcal: 713
+    energyKj: 2984
     protein_g: 27.9
-    fat_g: 43.7
-    satFat_g: 15.7
-    carbs_g: 67.5
+    fat_g: 39.4
+    satFat_g: 15.4
+    carbs_g: 65
     fiber_g: 6.7
     sugar_g: 6.7
-    sodium_mg: 1516
-    availableCarb_g: 60.7
+    sodium_mg: 1515
+    availableCarb_g: 58.3
   glycemic:
-    gi: 58
-    gl: 35
+    gi: 57
+    gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -146,7 +147,7 @@ nutrition:
     measuredGiPct: 17
   nutriScore:
     grade: C
-    points: 7
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -158,21 +159,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.9
-    nr: 28.9
-    lim: 19
+    nrf: 10.3
+    nr: 30.4
+    lim: 20
     penalties:
-      satFat: 10.3
+      satFat: 10.8
       freeSugar: 0
-      sodium: 8.7
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
-        pct: 34
+        pct: 35
       - name: "sheep's curd cheese"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -181,24 +182,24 @@ nutrition:
     vitB12: 69
     phosphorus: 47
     zinc: 41
-    vitK: 38
-    vitB6: 37
+    vitK: 36
+    vitB6: 36
     thiamin: 35
     pantothenicAcid: 34
     copper: 32
     manganese: 30
     choline: 28
-    vitE: 27
     calcium: 27
     magnesium: 26
-    iron: 23
+    vitE: 24
     niacin: 22
+    iron: 22
     vitA: 21
     folate: 18
     potassium: 10
   processing:
-    minimallyProcessedPct: 63.6
-    ultraProcessedPct: 9.8
+    minimallyProcessedPct: 61.2
+    ultraProcessedPct: 10.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -223,6 +224,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

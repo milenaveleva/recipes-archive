@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 250 g halloumi
@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1807
-    protein_g: 16.1
+    energyKcal: 436
+    energyKj: 1823
+    protein_g: 15.6
     fat_g: 35.4
-    satFat_g: 13.3
-    carbs_g: 15.5
-    fiber_g: 6.3
-    sugar_g: 8.4
-    sodium_mg: 1416
-    availableCarb_g: 9
+    satFat_g: 13.5
+    carbs_g: 16.7
+    fiber_g: 6.1
+    sugar_g: 9.1
+    sodium_mg: 1415
+    availableCarb_g: 10.4
   glycemic:
     gi: 13
     gl: 1
@@ -146,24 +146,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 45.4
+    nrf: 17.6
+    nr: 47.3
     lim: 29.6
     penalties:
-      satFat: 15.4
+      satFat: 15.5
       freeSugar: 0
-      sodium: 14.3
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 28
       - name: "pine nuts"
@@ -175,41 +175,41 @@ nutrition:
     calcium: 38
     copper: 36
     phosphorus: 34
+    vitE: 28
     selenium: 26
+    vitC: 25
     vitK: 24
-    vitE: 23
     zinc: 23
-    vitC: 21
+    vitA: 20
     riboflavin: 17
-    vitA: 16
     magnesium: 16
-    iron: 14
+    iron: 13
     potassium: 13
     pantothenicAcid: 12
     vitB6: 12
     folate: 11
     vitB12: 11
   processing:
-    minimallyProcessedPct: 50.3
+    minimallyProcessedPct: 51.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.591
+    load: 3.182
     ratios:
-      oligos: 2.223
+      oligos: 2.226
       fructose: 1.286
-      polyols: 0.825
+      polyols: 0
       lactose: 0.625
     perServing:
-      fructan_g: 0.444
+      fructan_g: 0.445
       gos_g: 0.016
       excessFructose_g: 0.193
       lactose_g: 0.625
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

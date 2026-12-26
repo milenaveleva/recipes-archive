@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1145
+    energyKcal: 287
+    energyKj: 1201
     protein_g: 5.9
     fat_g: 12.4
     satFat_g: 2
@@ -117,7 +117,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: E
-    points: 14
+    points: 15
     category: beverage
     version: "2023"
     coverage: 1
@@ -129,19 +129,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 34.3
-    lim: 10.9
+    nrf: 22.2
+    nr: 32.6
+    lim: 10.4
     penalties:
-      satFat: 3.7
-      freeSugar: 4.4
-      sodium: 2.8
+      satFat: 3.6
+      freeSugar: 4.2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 45
+        pct: 46
       - name: "Medjool dates"
-        pct: 36
+        pct: 37
       - name: "almond milk"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,8 +159,8 @@ nutrition:
     pantothenicAcid: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 86.8
-    ultraProcessedPct: 13.2
+    minimallyProcessedPct: 87.4
+    ultraProcessedPct: 12.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -171,14 +171,14 @@ nutrition:
     ratios:
       oligos: 3.169
       fructose: 0.008
-      polyols: 0.677
+      polyols: 0.678
       lactose: 0
     perServing:
       fructan_g: 0.231
       gos_g: 0.688
       excessFructose_g: 0.001
       lactose_g: 0
-      sorbitol_g: 0.135
+      sorbitol_g: 0.136
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: Pinch of paprika
@@ -71,7 +71,7 @@ ingredients:
     quantity: 1
     item: Zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 90 ml lemon juice
@@ -140,7 +140,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp honey
@@ -170,7 +170,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: freshly ground black pepper to taste
@@ -202,16 +202,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1702
-    protein_g: 15.5
+    energyKcal: 402
+    energyKj: 1684
+    protein_g: 15.4
     fat_g: 21.7
-    satFat_g: 2.8
-    carbs_g: 42.8
-    fiber_g: 10.8
-    sugar_g: 10.6
+    satFat_g: 3
+    carbs_g: 41.8
+    fiber_g: 10.9
+    sugar_g: 10.4
     sodium_mg: 323
-    availableCarb_g: 32
+    availableCarb_g: 30.9
   glycemic:
     gi: 35
     gl: 11
@@ -219,10 +219,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -232,45 +232,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.1
-    nr: 54
-    lim: 7.9
+    score: 7
+    band: high
+    nrf: 46.8
+    nr: 55.1
+    lim: 8.3
     penalties:
-      satFat: 3.5
+      satFat: 3.8
       freeSugar: 1
       sodium: 3.5
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 40
+        pct: 38
       - name: "extra-virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "hummus"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 136
     manganese: 114
     thiamin: 73
-    vitC: 63
+    vitC: 64
     folate: 54
     copper: 45
     vitB6: 25
     magnesium: 24
     phosphorus: 23
     zinc: 22
+    vitE: 21
     pantothenicAcid: 20
-    iron: 20
-    vitE: 19
+    iron: 19
     riboflavin: 16
     niacin: 15
     potassium: 14
     choline: 12
   processing:
-    minimallyProcessedPct: 91.1
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -278,16 +278,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.955
+    load: 6.974
     ratios:
-      oligos: 6.142
-      fructose: 1.315
+      oligos: 6.152
+      fructose: 1.332
       polyols: 0.309
       lactose: 0.004
     perServing:
       fructan_g: 1.041
-      gos_g: 0.642
-      excessFructose_g: 0.197
+      gos_g: 0.644
+      excessFructose_g: 0.2
       lactose_g: 0.004
       sorbitol_g: 0.062
       mannitol_g: 0
@@ -298,10 +298,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 100 g olives, drained
@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -140,24 +140,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1329
+    energyKcal: 323
+    energyKj: 1353
     protein_g: 9.2
     fat_g: 19.4
-    satFat_g: 4
-    carbs_g: 30.4
-    fiber_g: 6.2
-    sugar_g: 13.4
-    sodium_mg: 484
-    availableCarb_g: 22.9
+    satFat_g: 4.2
+    carbs_g: 31.5
+    fiber_g: 6
+    sugar_g: 14.1
+    sodium_mg: 483
+    availableCarb_g: 24.2
   glycemic:
-    gi: 35
+    gi: 34
     gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 23
   nutriScore:
     grade: A
     points: -2
@@ -165,42 +165,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
     score: 9
     band: excellent
-    nrf: 134.7
-    nr: 148
-    lim: 13.2
+    nrf: 135.4
+    nr: 148.8
+    lim: 13.4
     penalties:
-      satFat: 6.3
-      freeSugar: 0.4
-      sodium: 6.6
+      satFat: 6.5
+      freeSugar: 0.3
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 38
-      - name: "whole-wheat breadcrumbs"
-        pct: 12
       - name: "parmesan"
         pct: 12
+      - name: "red pointed peppers"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 293
-    vitE: 43
+    vitC: 297
+    vitE: 48
     vitB6: 42
     manganese: 40
     copper: 33
-    vitA: 27
-    vitK: 26
+    vitA: 30
+    vitK: 25
     riboflavin: 25
     folate: 23
-    iron: 20
     niacin: 19
+    iron: 19
     thiamin: 18
     calcium: 17
     potassium: 17
@@ -210,17 +210,17 @@ nutrition:
     selenium: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 66.6
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 68.4
+    ultraProcessedPct: 11.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.947
+    load: 14.951
     ratios:
-      oligos: 13.251
+      oligos: 13.255
       fructose: 3.017
       polyols: 0.362
       lactose: 0.013
@@ -235,10 +235,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1136
-    protein_g: 11
-    fat_g: 8.4
-    satFat_g: 1
-    carbs_g: 42.9
-    fiber_g: 8
-    sugar_g: 9.5
+    energyKcal: 261
+    energyKj: 1091
+    protein_g: 10.3
+    fat_g: 8.3
+    satFat_g: 0.9
+    carbs_g: 40.9
+    fiber_g: 9.2
+    sugar_g: 8.6
     sodium_mg: 337
-    availableCarb_g: 34.6
+    availableCarb_g: 31.5
   glycemic:
     gi: 41
-    gl: 14
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
@@ -144,23 +144,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 8
-    band: high
-    nrf: 84.5
-    nr: 91.8
-    lim: 7.3
+    score: 9
+    band: excellent
+    nrf: 88.9
+    nr: 96.5
+    lim: 7.6
     penalties:
       satFat: 1.8
-      freeSugar: 0.1
-      sodium: 5.4
+      freeSugar: 0.2
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 37
-      - name: "kohlrabi"
-        pct: 22
+        pct: 36
       - name: "sunflower oil"
-        pct: 22
+        pct: 23
+      - name: "kohlrabi"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -183,26 +183,26 @@ nutrition:
     zinc: 12
   processing:
     minimallyProcessedPct: 92.1
-    ultraProcessedPct: 6.2
+    ultraProcessedPct: 6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.208
+    load: 12.3
     ratios:
-      oligos: 10.29
+      oligos: 10.293
       fructose: 0.25
-      polyols: 3.518
+      polyols: 3.695
       lactose: 0.068
     perServing:
       fructan_g: 2.118
-      gos_g: 0.211
+      gos_g: 0.212
       excessFructose_g: 0.037
       lactose_g: 0.068
-      sorbitol_g: 0.358
-      mannitol_g: 1.05
+      sorbitol_g: 0.357
+      mannitol_g: 1.121
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

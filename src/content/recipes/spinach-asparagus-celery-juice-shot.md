@@ -92,8 +92,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 15
-    energyKj: 65
+    energyKcal: 17
+    energyKj: 70
     protein_g: 1.5
     fat_g: 0.2
     satFat_g: 0
@@ -117,31 +117,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 376.8
-    nr: 400
-    lim: 23.2
+    nrf: 335.2
+    nr: 356.8
+    lim: 21.6
     penalties:
-      satFat: 1.4
-      freeSugar: 13.6
-      sodium: 8.2
-    coverage: 1
+      satFat: 1.3
+      freeSugar: 12.7
+      sodium: 7.7
+    coverage: 0.13
     energySources:
+      - name: "lime"
+        pct: 23
       - name: "stalks asparagus"
         pct: 22
       - name: "parsley"
         pct: 19
-      - name: "lime"
-        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 216
     vitC: 30
     vitA: 16
     folate: 14
@@ -156,28 +155,26 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.727
+    load: 2.715
     ratios:
-      oligos: 2.059
+      oligos: 2.045
       fructose: 0.555
-      polyols: 0.782
+      polyols: 0.785
       lactose: 0
     perServing:
-      fructan_g: 0.405
+      fructan_g: 0.402
       gos_g: 0.007
       excessFructose_g: 0.083
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 0.151
+      mannitol_g: 0.152
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 583
+    energyKcal: 155
+    energyKj: 647
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -117,19 +117,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -31.7
-    nr: 20.3
-    lim: 52
+    nrf: -28.6
+    nr: 18.3
+    lim: 46.9
     penalties:
       satFat: 0.1
-      freeSugar: 51.7
+      freeSugar: 46.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 93
+        pct: 91
       - name: "fresh lemon juice"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

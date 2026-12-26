@@ -127,19 +127,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 195
-    energyKj: 815
-    protein_g: 12.9
+    energyKcal: 197
+    energyKj: 826
+    protein_g: 12.8
     fat_g: 11.5
     satFat_g: 2.3
-    carbs_g: 12.6
-    fiber_g: 2.6
-    sugar_g: 4.7
+    carbs_g: 11.9
+    fiber_g: 2.5
+    sugar_g: 4.4
     sodium_mg: 794
-    availableCarb_g: 10
+    availableCarb_g: 9.5
   glycemic:
-    gi: 27
-    gl: 3
+    gi: 26
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
@@ -152,24 +152,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 65.9
-    lim: 24
+    nrf: 41
+    nr: 64.7
+    lim: 23.7
     penalties:
-      satFat: 5.9
+      satFat: 5.8
       freeSugar: 0.4
-      sodium: 17.7
+      sodium: 17.5
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 32
+        pct: 34
       - name: "eggs"
         pct: 18
       - name: "vegetable oil"
@@ -195,7 +195,7 @@ nutrition:
     thiamin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 61.7
+    minimallyProcessedPct: 59.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -203,16 +203,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.448
+    load: 6.442
     ratios:
-      oligos: 5.979
-      fructose: 0.938
+      oligos: 5.985
+      fructose: 0.913
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.137
-      gos_g: 0.095
-      excessFructose_g: 0.141
+      gos_g: 0.096
+      excessFructose_g: 0.137
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -220,7 +220,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

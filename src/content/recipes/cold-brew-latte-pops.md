@@ -54,8 +54,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 26
-    energyKj: 107
+    energyKcal: 27
+    energyKj: 112
     protein_g: 0.6
     fat_g: 0.2
     satFat_g: 0
@@ -85,26 +85,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -54.5
-    nr: 26.4
-    lim: 80.9
+    nrf: -52
+    nr: 25.2
+    lim: 77.2
     penalties:
       satFat: 0.6
-      freeSugar: 79
+      freeSugar: 75.5
       sodium: 1.2
     coverage: 0.31
     energySources:
       - name: "honey"
-        pct: 45
+        pct: 47
       - name: "full-fat oat milk"
-        pct: 32
+        pct: 31
       - name: "strong brewed coffee"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 68
-    ultraProcessedPct: 32
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 30.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

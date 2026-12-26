@@ -93,7 +93,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 2.5 ml lemon juice
@@ -113,7 +113,7 @@ ingredients:
     item: lemon zest
     grams: 0.5
     milliliters: 1.23223
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -241,14 +241,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1952
+    energyKcal: 471
+    energyKj: 1969
     protein_g: 19.4
     fat_g: 27.3
     satFat_g: 16.4
     carbs_g: 37.4
     fiber_g: 1.2
-    sugar_g: 15.7
+    sugar_g: 15.6
     sodium_mg: 349
     availableCarb_g: 36.2
   glycemic:
@@ -273,13 +273,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9
-    nr: 35.7
-    lim: 26.6
+    nrf: 8.9
+    nr: 35.3
+    lim: 26.4
     penalties:
-      satFat: 17.6
+      satFat: 17.4
       freeSugar: 5.8
-      sodium: 3.3
+      sodium: 3.2
     coverage: 0.98
     energySources:
       - name: "ricotta cheese"
@@ -306,7 +306,7 @@ nutrition:
     vitC: 12
     copper: 10
   processing:
-    minimallyProcessedPct: 9.1
+    minimallyProcessedPct: 9.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -316,7 +316,7 @@ nutrition:
     lowFodmap: false
     load: 3.661
     ratios:
-      oligos: 0.04
+      oligos: 0.039
       fructose: 3.267
       polyols: 0.034
       lactose: 0.679

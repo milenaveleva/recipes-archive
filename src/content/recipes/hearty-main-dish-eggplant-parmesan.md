@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 36 g leek greens, finely chopped
@@ -230,9 +230,9 @@ ingredients:
     note: for frying
     grams: 270
     milliliters: 295.736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.46
     cooking: fried
   - raw: 280 g low-moisture mozzarella, shredded
     group: Eggplant & Assembly
@@ -276,11 +276,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1172
-    protein_g: 13
-    fat_g: 16.1
-    satFat_g: 5.5
+    energyKcal: 276
+    energyKj: 1155
+    protein_g: 12.6
+    fat_g: 15.6
+    satFat_g: 5.6
     carbs_g: 23.5
     fiber_g: 4.6
     sugar_g: 6.2
@@ -308,19 +308,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.5
-    nr: 45.6
-    lim: 18.1
+    nrf: 27
+    nr: 45.5
+    lim: 18.5
     penalties:
-      satFat: 9.8
+      satFat: 10.1
       freeSugar: 0
-      sodium: 8.3
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "whole-wheat panko breadcrumbs"
-        pct: 19
+        pct: 20
       - name: "olive oil"
-        pct: 18
+        pct: 17
       - name: "low-moisture mozzarella"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -330,21 +330,20 @@ nutrition:
     manganese: 20
     calcium: 18
     selenium: 18
-    vitE: 17
     vitK: 17
     riboflavin: 17
     phosphorus: 17
+    vitE: 16
     vitB12: 14
     pantothenicAcid: 13
     vitB6: 13
     zinc: 13
     vitA: 11
     niacin: 10
-    iron: 10
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 61.7
+    minimallyProcessedPct: 61.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -352,18 +351,18 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.392
+    load: 2.049
     ratios:
       oligos: 0.788
       fructose: 1.561
-      polyols: 0.367
-      lactose: 0.14
+      polyols: 0.001
+      lactose: 0.187
     perServing:
       fructan_g: 0.144
       gos_g: 0.048
       excessFructose_g: 0.234
-      lactose_g: 0.14
-      sorbitol_g: 0.073
+      lactose_g: 0.187
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -371,9 +370,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

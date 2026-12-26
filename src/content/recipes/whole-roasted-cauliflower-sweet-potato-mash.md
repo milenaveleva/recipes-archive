@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp garlic powder
@@ -156,19 +156,19 @@ ingredients:
     cooking: blanched
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2907
-    protein_g: 22.4
+    energyKcal: 677
+    energyKj: 2834
+    protein_g: 21.8
     fat_g: 16.3
-    satFat_g: 2.5
-    carbs_g: 131.7
-    fiber_g: 26.5
-    sugar_g: 34.8
+    satFat_g: 2.7
+    carbs_g: 126.2
+    fiber_g: 25.7
+    sugar_g: 33.3
     sodium_mg: 338
-    availableCarb_g: 99.2
+    availableCarb_g: 94.5
   glycemic:
     gi: 42
-    gl: 41
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
@@ -181,34 +181,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 9
     band: excellent
-    nrf: 110.4
-    nr: 114.3
-    lim: 3.9
+    nrf: 112.7
+    nr: 116.9
+    lim: 4.2
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 50
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "head cauliflower"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 282
     vitA: 158
-    vitK: 142
+    vitK: 141
     pantothenicAcid: 120
     vitB6: 120
     manganese: 111
@@ -221,8 +221,8 @@ nutrition:
     magnesium: 46
     niacin: 43
     phosphorus: 43
-    iron: 42
-    vitE: 36
+    iron: 41
+    vitE: 38
     zinc: 34
     calcium: 25
     selenium: 15
@@ -235,16 +235,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.773
+    load: 46.806
     ratios:
-      oligos: 25.303
-      fructose: 3.236
+      oligos: 25.343
+      fructose: 3.248
       polyols: 30.886
       lactose: 0
     perServing:
-      fructan_g: 4.874
-      gos_g: 0.188
-      excessFructose_g: 0.485
+      fructan_g: 4.88
+      gos_g: 0.19
+      excessFructose_g: 0.487
       lactose_g: 0
       sorbitol_g: 0.319
       mannitol_g: 12.035

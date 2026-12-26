@@ -65,9 +65,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: extra virgin olive oil
-    grams: 4
+    grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g grated cheese
@@ -120,24 +120,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 467
-    protein_g: 6.9
-    fat_g: 7
+    energyKcal: 108
+    energyKj: 452
+    protein_g: 6.6
+    fat_g: 7.1
     satFat_g: 2.1
-    carbs_g: 5.9
-    fiber_g: 1.5
-    sugar_g: 1.6
-    sodium_mg: 163
-    availableCarb_g: 4.3
+    carbs_g: 5.7
+    fiber_g: 1.6
+    sugar_g: 2.9
+    sodium_mg: 162
+    availableCarb_g: 3
   glycemic:
-    gi: 22
+    gi: 27
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 25
   nutriScore:
     grade: A
     points: -4
@@ -152,13 +152,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 61.4
-    lim: 15.6
+    nrf: 46.3
+    nr: 62.5
+    lim: 16.3
     penalties:
-      satFat: 9.3
+      satFat: 9.7
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "grated cheese"
@@ -166,7 +166,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 23
       - name: "mushrooms"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,7 +179,7 @@ nutrition:
     vitA: 13
     phosphorus: 13
   processing:
-    minimallyProcessedPct: 70.3
+    minimallyProcessedPct: 70.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,19 +187,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.195
+    load: 6.77
     ratios:
-      oligos: 5.182
-      fructose: 0.671
-      polyols: 3.343
-      lactose: 0.012
+      oligos: 5.183
+      fructose: 0.01
+      polyols: 3.092
+      lactose: 0.072
     perServing:
-      fructan_g: 0.981
+      fructan_g: 0.982
       gos_g: 0.055
-      excessFructose_g: 0.101
-      lactose_g: 0.012
-      sorbitol_g: 0.068
-      mannitol_g: 1.269
+      excessFructose_g: 0.001
+      lactose_g: 0.072
+      sorbitol_g: 0.078
+      mannitol_g: 1.159
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -30,8 +30,8 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
-    fdcId: 171413
+    grams: 40.5
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 30 g Parmesan cheese
@@ -70,19 +70,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2823
+    energyKcal: 671
+    energyKj: 2807
     protein_g: 17.7
-    fat_g: 26.8
-    satFat_g: 6
-    carbs_g: 94.5
+    fat_g: 28
+    satFat_g: 6.6
+    carbs_g: 90.1
     fiber_g: 6
-    sugar_g: 8.1
+    sugar_g: 7.7
     sodium_mg: 840
-    availableCarb_g: 88.5
+    availableCarb_g: 84.1
   glycemic:
     gi: 59
-    gl: 52
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
@@ -100,32 +100,32 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.9
-    nr: 18.8
-    lim: 9.9
+    nrf: 8.3
+    nr: 18.6
+    lim: 10.3
     penalties:
-      satFat: 4.5
+      satFat: 4.9
       freeSugar: 0
       sodium: 5.4
     coverage: 1
     energySources:
       - name: "gnocchi"
-        pct: 65
+        pct: 63
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 27
       - name: "Parmesan cheese"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 20
+    vitE: 18
     calcium: 16
     vitK: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 25.5
+    minimallyProcessedPct: 27.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -133,17 +133,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.319
+    load: 9.376
     ratios:
       oligos: 9.292
       fructose: 0.032
       polyols: 0
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 1.851
       gos_g: 0.007
       excessFructose_g: 0.005
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -152,7 +152,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

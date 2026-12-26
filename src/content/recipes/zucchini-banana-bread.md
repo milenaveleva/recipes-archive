@@ -105,8 +105,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 749
+    energyKcal: 182
+    energyKj: 760
     protein_g: 2.3
     fat_g: 8.2
     satFat_g: 0.8
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.2
-    nr: 21
-    lim: 12.8
+    nrf: 8.1
+    nr: 20.7
+    lim: 12.7
     penalties:
-      satFat: 2.3
-      freeSugar: 7.3
+      satFat: 2.2
+      freeSugar: 7.2
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 40
+        pct: 39
       - name: "canola oil"
-        pct: 36
+        pct: 35
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,18 +166,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.087
+    load: 3.094
     ratios:
       oligos: 0.284
       fructose: 2.945
-      polyols: 0
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 0.048
       gos_g: 0.014
       excessFructose_g: 0.442
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
@@ -189,6 +189,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

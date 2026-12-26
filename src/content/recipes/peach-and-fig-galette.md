@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey
@@ -90,11 +90,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1155
-    protein_g: 6.7
-    fat_g: 12.2
-    satFat_g: 1.9
+    energyKcal: 272
+    energyKj: 1139
+    protein_g: 6.6
+    fat_g: 12.1
+    satFat_g: 2.1
     carbs_g: 36.7
     fiber_g: 5
     sugar_g: 11.4
@@ -115,25 +115,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 25.6
-    nr: 31.3
-    lim: 5.7
+    nrf: 26.1
+    nr: 32.1
+    lim: 6.1
     penalties:
-      satFat: 3.5
+      satFat: 3.9
       freeSugar: 2.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 43
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "peaches"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,7 +142,7 @@ nutrition:
     manganese: 55
     copper: 24
     selenium: 18
-    vitE: 16
+    vitE: 17
     niacin: 14
     thiamin: 13
     magnesium: 13
@@ -177,10 +177,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

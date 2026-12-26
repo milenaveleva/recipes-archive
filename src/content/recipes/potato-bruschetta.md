@@ -29,7 +29,7 @@ ingredients:
     item: cherry tomatoes
     note: diced
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic, minced
@@ -78,24 +78,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 686
-    protein_g: 4.6
+    energyKcal: 172
+    energyKj: 718
+    protein_g: 4.7
     fat_g: 0.2
     satFat_g: 0.1
-    carbs_g: 37.8
-    fiber_g: 3.7
-    sugar_g: 5.3
-    sodium_mg: 14
-    availableCarb_g: 34.1
+    carbs_g: 39.3
+    fiber_g: 3.4
+    sugar_g: 6.1
+    sodium_mg: 12
+    availableCarb_g: 35.9
   glycemic:
-    gi: 67
+    gi: 65
     gl: 23
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -103,40 +103,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 61.7
-    nr: 64.2
-    lim: 2.4
+    nrf: 66.1
+    nr: 68.4
+    lim: 2.3
     penalties:
       satFat: 0.2
-      freeSugar: 1.9
-      sodium: 0.4
+      freeSugar: 1.8
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 84
+        pct: 81
       - name: "cherry tomatoes"
-        pct: 10
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 38
     vitB6: 38
-    vitC: 33
     copper: 25
-    potassium: 20
+    potassium: 21
     manganese: 18
     thiamin: 13
     niacin: 13
     pantothenicAcid: 13
     magnesium: 12
-    iron: 11
     folate: 10
+    iron: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 100
@@ -147,14 +147,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.863
+    load: 2.865
     ratios:
-      oligos: 1.383
+      oligos: 1.387
       fructose: 2.171
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.271
+      fructan_g: 0.272
       gos_g: 0.005
       excessFructose_g: 0.326
       lactose_g: 0

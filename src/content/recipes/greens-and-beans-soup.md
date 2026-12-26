@@ -163,24 +163,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1623
-    protein_g: 26.1
-    fat_g: 13.5
+    energyKcal: 387
+    energyKj: 1619
+    protein_g: 25.3
+    fat_g: 13.3
     satFat_g: 1.5
-    carbs_g: 50
-    fiber_g: 14.3
-    sugar_g: 7.2
+    carbs_g: 48.4
+    fiber_g: 14
+    sugar_g: 6.5
     sodium_mg: 858
-    availableCarb_g: 35.8
+    availableCarb_g: 34.4
   glycemic:
     gi: 30
-    gl: 11
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -1
@@ -195,8 +195,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 67.2
-    nr: 79.2
+    nrf: 66.8
+    nr: 78.8
     lim: 11.9
     penalties:
       satFat: 1.9
@@ -205,11 +205,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 42
+        pct: 41
       - name: "hemp hearts"
-        pct: 31
+        pct: 33
       - name: "frozen shelled edamame"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -234,7 +234,7 @@ nutrition:
     pantothenicAcid: 12
     choline: 12
   processing:
-    minimallyProcessedPct: 93.4
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -242,15 +242,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.862
+    load: 20.871
     ratios:
-      oligos: 20.177
+      oligos: 20.185
       fructose: 1.219
       polyols: 0.136
       lactose: 0.015
     perServing:
       fructan_g: 3.618
-      gos_g: 0.993
+      gos_g: 0.995
       excessFructose_g: 0.183
       lactose_g: 0.015
       sorbitol_g: 0.027
@@ -259,7 +259,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

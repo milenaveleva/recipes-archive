@@ -38,7 +38,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 36 g leek greens, finely chopped
@@ -112,19 +112,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 954
-    protein_g: 13.6
-    fat_g: 14.5
+    energyKcal: 223
+    energyKj: 933
+    protein_g: 13.2
+    fat_g: 14.4
     satFat_g: 4.9
-    carbs_g: 12.1
-    fiber_g: 2.5
+    carbs_g: 11.5
+    fiber_g: 2.4
     sugar_g: 2.6
-    sodium_mg: 281
-    availableCarb_g: 9.3
+    sodium_mg: 280
+    availableCarb_g: 8.8
   glycemic:
-    gi: 29
-    gl: 3
+    gi: 28
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
@@ -137,28 +137,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 78.5
-    nr: 94.6
-    lim: 16
+    nrf: 79.2
+    nr: 95.7
+    lim: 16.5
     penalties:
-      satFat: 10.7
+      satFat: 11.1
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 31
       - name: "Gruyère"
-        pct: 24
+        pct: 25
       - name: "garlic-infused olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,11 +178,11 @@ nutrition:
     pantothenicAcid: 17
     vitB6: 17
     calcium: 17
-    iron: 17
     zinc: 17
+    iron: 16
     potassium: 11
   processing:
-    minimallyProcessedPct: 75.5
+    minimallyProcessedPct: 75.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -209,7 +209,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

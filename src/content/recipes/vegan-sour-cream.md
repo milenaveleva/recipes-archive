@@ -91,8 +91,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 740
+    energyKcal: 185
+    energyKj: 774
     protein_g: 6.2
     fat_g: 12.5
     satFat_g: 2.2
@@ -121,15 +121,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.7
-    nr: 35.2
-    lim: 8.5
+    nrf: 25.5
+    nr: 33.7
+    lim: 8.1
     penalties:
-      satFat: 6.2
+      satFat: 6
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "cashews"
@@ -147,7 +147,7 @@ nutrition:
     selenium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -155,10 +155,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.95
+    load: 9.952
     ratios:
-      oligos: 9.835
-      fructose: 0.23
+      oligos: 9.836
+      fructose: 0.232
       polyols: 0
       lactose: 0
     perServing:
@@ -173,7 +173,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

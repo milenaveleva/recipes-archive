@@ -60,8 +60,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 344
+    energyKcal: 86
+    energyKj: 360
     protein_g: 0.5
     fat_g: 6.8
     satFat_g: 1
@@ -85,26 +85,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 1
     band: poor
-    nrf: -14.5
-    nr: 11.5
-    lim: 26
+    nrf: -13.9
+    nr: 11
+    lim: 24.9
     penalties:
-      satFat: 5.9
-      freeSugar: 10.5
-      sodium: 9.7
+      satFat: 5.6
+      freeSugar: 10
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "toasted sesame oil"
-        pct: 73
+        pct: 71
       - name: "honey"
-        pct: 18
+        pct: 19
+      - name: "lime juice"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -116,16 +118,16 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.701
+    load: 0.697
     ratios:
       oligos: 0.091
-      fructose: 0.655
+      fructose: 0.652
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.02
       gos_g: 0.005
-      excessFructose_g: 0.262
+      excessFructose_g: 0.261
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -135,6 +137,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

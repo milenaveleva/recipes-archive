@@ -84,7 +84,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 lime, in wedges (about 30 ml juice)
@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp black sesame seeds
@@ -118,24 +118,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 864
-    energyKj: 3613
-    protein_g: 32.2
-    fat_g: 47.9
-    satFat_g: 6.9
-    carbs_g: 87.2
-    fiber_g: 19
-    sugar_g: 12.1
-    sodium_mg: 633
-    availableCarb_g: 68.2
+    energyKcal: 865
+    energyKj: 3621
+    protein_g: 31.9
+    fat_g: 47.4
+    satFat_g: 7.1
+    carbs_g: 87.6
+    fiber_g: 19.7
+    sugar_g: 13
+    sodium_mg: 631
+    availableCarb_g: 67.9
   glycemic:
-    gi: 41
-    gl: 28
+    gi: 40
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: -2
@@ -143,23 +143,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 51.9
-    nr: 59.2
+    nrf: 53.7
+    nr: 61.1
     lim: 7.3
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0.1
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "white quinoa"
-        pct: 33
+        pct: 31
       - name: "hummus"
         pct: 20
       - name: "avocado"
@@ -169,26 +169,26 @@ nutrition:
   micronutrients:
     manganese: 219
     copper: 123
-    vitC: 104
-    magnesium: 98
+    vitC: 110
+    magnesium: 97
     vitK: 79
     folate: 78
     phosphorus: 59
     pantothenicAcid: 54
+    vitE: 52
     zinc: 52
-    iron: 50
     vitB6: 48
-    vitE: 47
+    iron: 48
     thiamin: 47
     riboflavin: 47
     potassium: 44
     selenium: 28
+    vitA: 24
     niacin: 24
-    vitA: 18
     calcium: 18
     choline: 12
   processing:
-    minimallyProcessedPct: 67.2
+    minimallyProcessedPct: 67
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -196,27 +196,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.278
+    load: 7.287
     ratios:
-      oligos: 5.596
+      oligos: 5.601
       fructose: 3.01
-      polyols: 0.356
+      polyols: 0.363
       lactose: 0
     perServing:
-      fructan_g: 0.988
+      fructan_g: 0.989
       gos_g: 0.678
       excessFructose_g: 0.451
       lactose_g: 0
       sorbitol_g: 0.067
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

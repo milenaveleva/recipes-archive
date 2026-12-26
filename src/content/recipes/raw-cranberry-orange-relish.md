@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 109
-    energyKj: 456
+    energyKcal: 113
+    energyKj: 472
     protein_g: 1.3
     fat_g: 4.4
     satFat_g: 0.4
@@ -129,19 +129,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.5
-    nr: 30
-    lim: 23.5
+    nrf: 6.3
+    nr: 29
+    lim: 22.7
     penalties:
-      satFat: 1.9
-      freeSugar: 21.6
-      sodium: 0.1
+      satFat: 1.8
+      freeSugar: 20.9
+      sodium: 0
     coverage: 1
     energySources:
-      - name: "walnuts"
-        pct: 42
       - name: "honey"
-        pct: 40
+        pct: 42
+      - name: "walnuts"
+        pct: 41
       - name: "fresh cranberries"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,7 +151,7 @@ nutrition:
     copper: 16
     vitC: 13
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

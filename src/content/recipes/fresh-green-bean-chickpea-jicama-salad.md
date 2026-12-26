@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -65,16 +65,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 69
-    energyKj: 288
-    protein_g: 1.8
+    energyKcal: 67
+    energyKj: 281
+    protein_g: 1.7
     fat_g: 3.8
-    satFat_g: 0.5
-    carbs_g: 7.8
-    fiber_g: 1.9
-    sugar_g: 3
+    satFat_g: 0.6
+    carbs_g: 7.5
+    fiber_g: 1.8
+    sugar_g: 2.9
     sodium_mg: 4
-    availableCarb_g: 5.9
+    availableCarb_g: 5.7
   glycemic:
     gi: 25
     gl: 1
@@ -96,19 +96,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 45.8
-    lim: 4.1
+    nrf: 42.4
+    nr: 47
+    lim: 4.6
     penalties:
-      satFat: 3.7
+      satFat: 4.2
       freeSugar: 0.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 45
       - name: "chickpeas"
-        pct: 27
+        pct: 26
       - name: "jicama"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -144,6 +144,7 @@ nutrition:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

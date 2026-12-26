@@ -52,24 +52,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 341
-    protein_g: 1.2
+    energyKcal: 81
+    energyKj: 339
+    protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 19.9
-    fiber_g: 2.2
-    sugar_g: 15.2
+    carbs_g: 18.8
+    fiber_g: 1.7
+    sugar_g: 15
     sodium_mg: 6
-    availableCarb_g: 17.8
+    availableCarb_g: 17.1
   glycemic:
-    gi: 53
-    gl: 10
+    gi: 55
+    gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -2
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.2
-    nr: 48.6
-    lim: 34.5
+    nrf: 12.3
+    nr: 47
+    lim: 34.7
     penalties:
       satFat: 0.4
-      freeSugar: 33.7
+      freeSugar: 33.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 62
+        pct: 68
       - name: "rhubarb"
-        pct: 29
+        pct: 23
       - name: "fresh ginger"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -113,16 +113,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.215
+    load: 2.484
     ratios:
       oligos: 0.059
-      fructose: 2.186
+      fructose: 2.455
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0
-      excessFructose_g: 0.874
+      excessFructose_g: 0.982
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -133,6 +133,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

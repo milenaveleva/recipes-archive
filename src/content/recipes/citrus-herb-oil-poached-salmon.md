@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 216
     milliliters: 236.5888
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.3
     cooking: baked
@@ -48,7 +48,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 216
     milliliters: 236.5888
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     eatenFraction: 0.3
     cooking: baked
@@ -99,16 +99,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2153
-    protein_g: 31.2
-    fat_g: 42.1
-    satFat_g: 7.6
+    energyKcal: 466
+    energyKj: 1951
+    protein_g: 29.7
+    fat_g: 38
+    satFat_g: 7.1
     carbs_g: 1.6
     fiber_g: 0.4
-    sugar_g: 1.2
+    sugar_g: 1
     sodium_mg: 92
-    availableCarb_g: 1.2
+    availableCarb_g: 1.3
   glycemic:
     gi: 29
     gl: 0
@@ -118,34 +118,34 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.2
-    nr: 33.4
-    lim: 8.2
+    nrf: 28
+    nr: 36.5
+    lim: 8.5
     penalties:
-      satFat: 7.4
+      satFat: 7.6
       freeSugar: 0
-      sodium: 0.8
-    coverage: 1
+      sodium: 0.9
+    coverage: 0.99
     energySources:
       - name: "salmon fillet"
-        pct: 61
+        pct: 57
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 21
       - name: "garlic-infused olive oil"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -153,8 +153,8 @@ nutrition:
     niacin: 83
     vitD: 67
     selenium: 66
+    vitE: 53
     vitB6: 52
-    vitE: 50
     pantothenicAcid: 39
     vitK: 34
     phosphorus: 29
@@ -195,10 +195,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

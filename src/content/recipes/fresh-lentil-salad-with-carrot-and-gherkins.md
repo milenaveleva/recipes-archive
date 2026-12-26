@@ -97,19 +97,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 908
-    protein_g: 13.8
+    energyKcal: 205
+    energyKj: 859
+    protein_g: 13.6
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 40.6
+    carbs_g: 39.3
     fiber_g: 7.9
     sugar_g: 4.7
     sodium_mg: 391
-    availableCarb_g: 32.7
+    availableCarb_g: 31.4
   glycemic:
     gi: 30
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     glBasis: portion
@@ -127,22 +127,22 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 67.2
-    nr: 75.7
-    lim: 8.5
+    nrf: 70.8
+    nr: 79.8
+    lim: 9
     penalties:
-      satFat: 0.3
+      satFat: 0.4
       freeSugar: 0.4
-      sodium: 7.8
+      sodium: 8.3
     coverage: 0.81
     energySources:
       - name: "brown lentils"
-        pct: 81
-      - name: "carrot"
-        pct: 6
+        pct: 80
       - name: "onion"
+        pct: 7
+      - name: "carrot"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -163,7 +163,7 @@ nutrition:
     choline: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 95.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -171,27 +171,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.335
+    load: 9.617
     ratios:
-      oligos: 8.664
+      oligos: 8.668
       fructose: 1.013
-      polyols: 0.33
+      polyols: 0.885
       lactose: 0
     perServing:
       fructan_g: 1.453
       gos_g: 0.508
       excessFructose_g: 0.152
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.066
+      sorbitol_g: 0.033
+      mannitol_g: 0.321
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

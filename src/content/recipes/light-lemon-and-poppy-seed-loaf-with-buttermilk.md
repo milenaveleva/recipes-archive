@@ -46,7 +46,7 @@ ingredients:
     item: grated lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 60 g sunflower oil
@@ -118,16 +118,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1275
-    protein_g: 6.9
+    energyKcal: 310
+    energyKj: 1296
+    protein_g: 6.8
     fat_g: 14
     satFat_g: 1.9
-    carbs_g: 40.6
+    carbs_g: 40.5
     fiber_g: 3.6
-    sugar_g: 15.4
+    sugar_g: 15.3
     sodium_mg: 344
-    availableCarb_g: 37
+    availableCarb_g: 36.9
   glycemic:
     gi: 59
     gl: 22
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.5
-    nr: 33.7
-    lim: 17.2
+    nrf: 16.2
+    nr: 33.1
+    lim: 16.9
     penalties:
-      satFat: 3.2
-      freeSugar: 9.1
-      sodium: 4.9
+      satFat: 3.1
+      freeSugar: 9
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
         pct: 29
       - name: "whole spelt flour"
-        pct: 29
+        pct: 28
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -184,14 +184,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.947
+    load: 6.941
     ratios:
-      oligos: 1.291
-      fructose: 5.848
+      oligos: 1.289
+      fructose: 5.844
       polyols: 0.006
       lactose: 0.893
     perServing:
-      fructan_g: 0.266
+      fructan_g: 0.265
       gos_g: 0.12
       excessFructose_g: 0.877
       lactose_g: 0.893
@@ -203,10 +203,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

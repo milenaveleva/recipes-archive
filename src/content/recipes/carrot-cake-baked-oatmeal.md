@@ -117,9 +117,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1269
-    protein_g: 6.7
+    energyKcal: 309
+    energyKj: 1293
+    protein_g: 6.6
     fat_g: 7.8
     satFat_g: 1
     carbs_g: 55.1
@@ -142,28 +142,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 40.9
-    lim: 15.2
+    nrf: 25.2
+    nr: 40.1
+    lim: 14.9
     penalties:
       satFat: 1.6
-      freeSugar: 10.3
-      sodium: 3.3
+      freeSugar: 10.2
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 48
+        pct: 47
       - name: "honey"
-        pct: 19
+        pct: 20
       - name: "walnuts"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,27 +178,27 @@ nutrition:
     thiamin: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 94.7
-    ultraProcessedPct: 5.3
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 5.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.213
+    load: 9.617
     ratios:
-      oligos: 1.397
+      oligos: 1.4
       fructose: 8.296
-      polyols: 0.218
+      polyols: 0.621
       lactose: 0
     perServing:
-      fructan_g: 0.239
+      fructan_g: 0.24
       gos_g: 0.149
       excessFructose_g: 1.244
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.043
+      sorbitol_g: 0.024
+      mannitol_g: 0.225
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -206,7 +206,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

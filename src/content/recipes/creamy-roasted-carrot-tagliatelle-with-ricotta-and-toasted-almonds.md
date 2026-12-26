@@ -100,7 +100,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 sprigs thyme, fresh
@@ -125,19 +125,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2605
+    energyKcal: 613
+    energyKj: 2566
     protein_g: 23.1
     fat_g: 26.6
-    satFat_g: 7.3
-    carbs_g: 78.8
+    satFat_g: 7.5
+    carbs_g: 76.2
     fiber_g: 11.8
-    sugar_g: 9.9
-    sodium_mg: 310
-    availableCarb_g: 67
+    sugar_g: 9.8
+    sodium_mg: 309
+    availableCarb_g: 64.4
   glycemic:
     gi: 46
-    gl: 31
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -157,11 +157,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.7
-    nr: 59.7
-    lim: 8
+    nrf: 52.5
+    nr: 60.8
+    lim: 8.3
     penalties:
-      satFat: 5.9
+      satFat: 6.1
       freeSugar: 0
       sodium: 2.2
     coverage: 0.98
@@ -169,7 +169,7 @@ nutrition:
       - name: "whole-wheat tagliatelle"
         pct: 45
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
       - name: "ricotta"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,8 +181,8 @@ nutrition:
     copper: 62
     niacin: 40
     phosphorus: 40
+    vitE: 37
     riboflavin: 37
-    vitE: 35
     magnesium: 35
     zinc: 34
     vitB6: 29
@@ -195,27 +195,27 @@ nutrition:
     folate: 17
     potassium: 17
   processing:
-    minimallyProcessedPct: 80.1
+    minimallyProcessedPct: 79.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.314
+    load: 7.727
     ratios:
-      oligos: 5.3
+      oligos: 5.318
       fructose: 0.378
-      polyols: 1.5
+      polyols: 4.292
       lactose: 0.149
     perServing:
-      fructan_g: 1.078
+      fructan_g: 1.081
       gos_g: 0.062
       excessFructose_g: 0.057
       lactose_g: 0.149
-      sorbitol_g: 0
-      mannitol_g: 0.3
+      sorbitol_g: 0.161
+      mannitol_g: 1.555
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -228,6 +228,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

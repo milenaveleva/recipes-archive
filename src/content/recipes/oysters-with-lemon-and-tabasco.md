@@ -42,7 +42,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 80
-    energyKj: 333
+    energyKj: 334
     protein_g: 8.6
     fat_g: 2.1
     satFat_g: 0.5
@@ -72,19 +72,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.6
-    nr: 104
-    lim: 25.4
+    nrf: 78.4
+    nr: 103.7
+    lim: 25.3
     penalties:
-      satFat: 3
-      freeSugar: 6.9
-      sodium: 15.6
+      satFat: 2.9
+      freeSugar: 6.8
+      sodium: 15.5
     coverage: 0.29
     energySources:
       - name: "oysters, shucked"
-        pct: 91
+        pct: 88
       - name: "lemon juice"
-        pct: 9
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -108,15 +108,15 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.121
+    load: 0.123
     ratios:
-      oligos: 0.071
+      oligos: 0.076
       fructose: 0.085
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.013
-      gos_g: 0.001
+      gos_g: 0.002
       excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0

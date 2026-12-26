@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1800
+    energyKcal: 429
+    energyKj: 1796
     protein_g: 15.2
     fat_g: 22.8
     satFat_g: 10.8
@@ -104,10 +104,10 @@ nutrition:
     score: 2
     band: poor
     nrf: 14.6
-    nr: 31.2
+    nr: 31.3
     lim: 16.6
     penalties:
-      satFat: 12.5
+      satFat: 12.6
       freeSugar: 0.7
       sodium: 3.3
     coverage: 1
@@ -115,7 +115,7 @@ nutrition:
       - name: "burrata cheese"
         pct: 43
       - name: "slices whole-wheat sourdough bread"
-        pct: 25
+        pct: 24
       - name: "peaches"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -129,28 +129,28 @@ nutrition:
     folate: 19
     niacin: 18
     calcium: 15
-    vitE: 13
     riboflavin: 13
+    magnesium: 13
     vitC: 12
-    magnesium: 12
+    vitE: 12
   processing:
-    minimallyProcessedPct: 28.4
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 29.4
+    ultraProcessedPct: 3.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.29
+    load: 4.297
     ratios:
-      oligos: 3.496
+      oligos: 3.503
       fructose: 0
       polyols: 1.589
       lactose: 0
     perServing:
       fructan_g: 0.671
-      gos_g: 0.094
+      gos_g: 0.096
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.45
@@ -163,7 +163,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -148,16 +148,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1615
-    protein_g: 12.2
+    energyKcal: 379
+    energyKj: 1586
+    protein_g: 12
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 87.1
+    carbs_g: 86.8
     fiber_g: 11.3
-    sugar_g: 6.3
+    sugar_g: 6.2
     sodium_mg: 192
-    availableCarb_g: 75.8
+    availableCarb_g: 75.5
   glycemic:
     gi: 74
     gl: 56
@@ -180,8 +180,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.2
-    nr: 72.6
+    nrf: 71.4
+    nr: 73.9
     lim: 2.4
     penalties:
       satFat: 0.2
@@ -190,7 +190,7 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "potatoes"
-        pct: 90
+        pct: 89
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -220,26 +220,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.983
+    load: 12.069
     ratios:
-      oligos: 10.082
+      oligos: 10.085
       fructose: 0.66
-      polyols: 3.143
+      polyols: 3.307
       lactose: 0
     perServing:
       fructan_g: 1.962
-      gos_g: 0.054
+      gos_g: 0.055
       excessFructose_g: 0.099
       lactose_g: 0
-      sorbitol_g: 0.067
-      mannitol_g: 1.191
+      sorbitol_g: 0.066
+      mannitol_g: 1.256
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -130,16 +130,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 880
+    energyKcal: 209
+    energyKj: 875
     protein_g: 6.7
     fat_g: 10.7
     satFat_g: 1.4
-    carbs_g: 22.6
-    fiber_g: 1.8
-    sugar_g: 13.8
+    carbs_g: 22.1
+    fiber_g: 1.7
+    sugar_g: 13.5
     sodium_mg: 66
-    availableCarb_g: 20.8
+    availableCarb_g: 20.3
   glycemic:
     gi: 58
     gl: 12
@@ -147,7 +147,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 2
@@ -162,20 +162,20 @@ nutrition:
     score: 3
     band: low
     nrf: 23.3
-    nr: 38.3
-    lim: 15
+    nr: 38.4
+    lim: 15.1
     penalties:
-      satFat: 3.3
-      freeSugar: 10.3
+      satFat: 3.4
+      freeSugar: 10.4
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
         pct: 29
       - name: "honey"
-        pct: 19
+        pct: 21
       - name: "plant-based sour cream"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,26 +185,26 @@ nutrition:
     selenium: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 56.2
-    ultraProcessedPct: 43.8
+    minimallyProcessedPct: 56.6
+    ultraProcessedPct: 43.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.677
+    load: 6.89
     ratios:
       oligos: 2.093
       fructose: 4.567
-      polyols: 1
+      polyols: 1.213
       lactose: 0.126
     perServing:
       fructan_g: 0.173
       gos_g: 0.349
       excessFructose_g: 0.685
       lactose_g: 0.126
-      sorbitol_g: 0.2
+      sorbitol_g: 0.243
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -212,7 +212,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

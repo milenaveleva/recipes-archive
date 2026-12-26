@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 82
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 110 g whole-wheat flour
@@ -123,11 +123,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1867
+    energyKcal: 448
+    energyKj: 1873
     protein_g: 7.5
     fat_g: 27.9
-    satFat_g: 7.2
+    satFat_g: 7.5
     carbs_g: 42.8
     fiber_g: 4
     sugar_g: 25.4
@@ -143,7 +143,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -154,11 +154,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.2
-    nr: 25.1
-    lim: 20
+    nrf: 5.3
+    nr: 25.4
+    lim: 20.2
     penalties:
-      satFat: 8.1
+      satFat: 8.3
       freeSugar: 11
       sodium: 0.9
     coverage: 1
@@ -166,15 +166,15 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "dark chocolate"
-        pct: 22
+        pct: 21
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 52
     manganese: 48
-    vitE: 27
+    vitE: 30
     selenium: 20
     iron: 19
     phosphorus: 19
@@ -182,8 +182,8 @@ nutrition:
     zinc: 15
     vitK: 10
   processing:
-    minimallyProcessedPct: 66.3
-    ultraProcessedPct: 33.7
+    minimallyProcessedPct: 67.1
+    ultraProcessedPct: 32.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -209,6 +209,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

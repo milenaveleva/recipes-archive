@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 40 g honey
@@ -105,11 +105,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1352
+    energyKcal: 324
+    energyKj: 1357
     protein_g: 6.5
     fat_g: 20.9
-    satFat_g: 8.2
+    satFat_g: 8.4
     carbs_g: 28.8
     fiber_g: 2.6
     sugar_g: 16.4
@@ -125,7 +125,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -137,25 +137,25 @@ nutrition:
     score: 1
     band: poor
     nrf: 4.9
-    nr: 25.2
-    lim: 20.2
+    nr: 25.3
+    lim: 20.4
     penalties:
-      satFat: 12.8
+      satFat: 12.9
       freeSugar: 7.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "mascarpone"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "whole-wheat flour"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 29
-    vitE: 19
+    vitE: 20
     copper: 16
     selenium: 14
     vitA: 13
@@ -163,7 +163,7 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 66.8
+    minimallyProcessedPct: 66.9
     ultraProcessedPct: 4.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,9 +190,12 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

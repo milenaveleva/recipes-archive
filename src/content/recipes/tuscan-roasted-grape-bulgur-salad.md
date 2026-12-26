@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -121,24 +121,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 990
-    energyKj: 4141
-    protein_g: 25.4
-    fat_g: 52.9
-    satFat_g: 10
-    carbs_g: 112.4
-    fiber_g: 11.4
-    sugar_g: 43.2
+    energyKcal: 989
+    energyKj: 4139
+    protein_g: 24.9
+    fat_g: 52.7
+    satFat_g: 10.5
+    carbs_g: 109.4
+    fiber_g: 11
+    sugar_g: 43.1
     sodium_mg: 450
-    availableCarb_g: 101
+    availableCarb_g: 98.3
   glycemic:
     gi: 57
-    gl: 57
+    gl: 55
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 40
   nutriScore:
     grade: B
     points: 2
@@ -153,19 +153,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.9
-    nr: 26.7
-    lim: 8.8
+    nrf: 17.8
+    nr: 26.8
+    lim: 9
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 1.8
       sodium: 2
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 28
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "walnuts"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,12 +177,12 @@ nutrition:
     phosphorus: 43
     zinc: 40
     vitB6: 38
+    vitE: 36
     magnesium: 36
     calcium: 35
-    vitE: 32
     niacin: 32
     thiamin: 27
-    iron: 25
+    iron: 24
     riboflavin: 21
     selenium: 21
     potassium: 20
@@ -192,7 +192,7 @@ nutrition:
     vitC: 14
     vitA: 11
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,17 +200,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.006
+    load: 23.101
     ratios:
       oligos: 14.889
       fructose: 15.542
-      polyols: 0.001
-      lactose: 0.038
+      polyols: 0.002
+      lactose: 0.225
     perServing:
       fructan_g: 2.937
       gos_g: 0.461
       excessFructose_g: 2.331
-      lactose_g: 0.038
+      lactose_g: 0.225
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

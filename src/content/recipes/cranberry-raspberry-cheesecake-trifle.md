@@ -181,24 +181,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1049
+    energyKcal: 253
+    energyKj: 1059
     protein_g: 5.2
     fat_g: 12.1
     satFat_g: 5.9
-    carbs_g: 32.3
-    fiber_g: 1.9
-    sugar_g: 24.7
+    carbs_g: 31.4
+    fiber_g: 1.6
+    sugar_g: 24.4
     sodium_mg: 119
-    availableCarb_g: 30.4
+    availableCarb_g: 29.8
   glycemic:
     gi: 58
-    gl: 18
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: D
     points: 12
@@ -212,19 +212,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.1
-    nr: 23.1
-    lim: 31.1
+    nrf: -8.5
+    nr: 22.4
+    lim: 30.8
     penalties:
-      satFat: 11.8
-      freeSugar: 17.2
-      sodium: 2.1
+      satFat: 11.7
+      freeSugar: 17.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "cream cheese"
         pct: 39
       - name: "honey"
-        pct: 32
+        pct: 34
       - name: "plant-based cooking cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -236,7 +236,7 @@ nutrition:
     vitA: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 50.1
+    minimallyProcessedPct: 50.5
     ultraProcessedPct: 10.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -266,7 +266,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

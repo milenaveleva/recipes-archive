@@ -99,8 +99,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1168
+    energyKcal: 293
+    energyKj: 1226
     protein_g: 3.5
     fat_g: 20.7
     satFat_g: 18.2
@@ -131,17 +131,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9
-    nr: 26.7
-    lim: 35.8
+    nrf: -8.6
+    nr: 25.4
+    lim: 34.1
     penalties:
-      satFat: 32.7
-      freeSugar: 2.9
+      satFat: 31.1
+      freeSugar: 2.7
       sodium: 0.2
     coverage: 0.99
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 68
+        pct: 69
       - name: "Medjool date"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,7 +152,7 @@ nutrition:
     iron: 23
     magnesium: 15
   processing:
-    minimallyProcessedPct: 32.2
+    minimallyProcessedPct: 30.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -160,19 +160,19 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.089
+    load: 1.071
     ratios:
       oligos: 0.869
       fructose: 0.021
-      polyols: 0.42
+      polyols: 0.383
       lactose: 0
     perServing:
       fructan_g: 0.193
       gos_g: 0.047
       excessFructose_g: 0.003
       lactose_g: 0
-      sorbitol_g: 0.1
-      mannitol_g: 0.067
+      sorbitol_g: 0.101
+      mannitol_g: 0.053
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

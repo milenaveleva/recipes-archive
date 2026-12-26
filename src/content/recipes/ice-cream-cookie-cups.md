@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 187
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp Dutch-process cocoa powder
@@ -108,15 +108,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 492
-    energyKj: 2060
+    energyKcal: 487
+    energyKj: 2040
     protein_g: 10.5
     fat_g: 28.3
-    satFat_g: 7.6
+    satFat_g: 7.9
     carbs_g: 50.5
     fiber_g: 5.9
     sugar_g: 13.2
-    sodium_mg: 125
+    sodium_mg: 124
     availableCarb_g: 44.5
   glycemic:
     gi: 64
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.5
-    nr: 26.3
-    lim: 12.8
+    nrf: 13.7
+    nr: 27
+    lim: 13.3
     penalties:
-      satFat: 7.7
+      satFat: 8.1
       freeSugar: 4
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 34
       - name: "vanilla ice cream"
@@ -161,20 +161,20 @@ nutrition:
     copper: 33
     phosphorus: 29
     selenium: 26
-    vitE: 23
+    vitE: 25
     magnesium: 20
     thiamin: 19
     zinc: 19
     niacin: 16
     riboflavin: 14
     iron: 14
-    vitK: 13
     calcium: 13
+    vitK: 12
     vitB6: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 1.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -200,6 +200,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

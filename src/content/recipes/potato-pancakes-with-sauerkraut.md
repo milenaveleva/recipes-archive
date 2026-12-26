@@ -62,7 +62,7 @@ ingredients:
     note: for frying
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -86,11 +86,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 448
+    energyKcal: 105
+    energyKj: 438
     protein_g: 3
     fat_g: 5.6
-    satFat_g: 0.9
+    satFat_g: 1
     carbs_g: 11.9
     fiber_g: 2.3
     sugar_g: 0.9
@@ -118,17 +118,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.2
-    nr: 47.9
-    lim: 12.7
+    nrf: 35
+    nr: 48.4
+    lim: 13.4
     penalties:
-      satFat: 4.3
+      satFat: 4.8
       freeSugar: 0
-      sodium: 8.4
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 39
       - name: "potatoes"
         pct: 27
       - name: "whole-wheat flour"
@@ -141,7 +141,7 @@ nutrition:
     vitC: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 slices whole-wheat sandwich bread
@@ -75,24 +75,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 895
-    protein_g: 4.4
+    energyKcal: 209
+    energyKj: 874
+    protein_g: 4.2
     fat_g: 12.4
-    satFat_g: 1.7
-    carbs_g: 22.9
-    fiber_g: 2.8
-    sugar_g: 6.4
+    satFat_g: 1.9
+    carbs_g: 21.5
+    fiber_g: 2.7
+    sugar_g: 6
     sodium_mg: 777
-    availableCarb_g: 20
+    availableCarb_g: 18.9
   glycemic:
     gi: 63
-    gl: 13
+    gl: 12
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 27
   nutriScore:
     grade: B
     points: 2
@@ -100,26 +100,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 3
     band: low
-    nrf: 25.5
+    nrf: 24.6
     nr: 46.3
-    lim: 20.8
+    lim: 21.7
     penalties:
-      satFat: 4.1
+      satFat: 4.5
       freeSugar: 1
-      sodium: 15.8
+      sodium: 16.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 40
       - name: "leeks"
-        pct: 26
+        pct: 24
       - name: "slices whole-wheat sandwich bread"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -127,7 +127,7 @@ nutrition:
   micronutrients:
     vitK: 43
     manganese: 34
-    vitE: 22
+    vitE: 21
     copper: 20
     vitB6: 17
     iron: 14
@@ -137,23 +137,23 @@ nutrition:
     vitC: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 67.4
-    ultraProcessedPct: 27.2
+    minimallyProcessedPct: 67
+    ultraProcessedPct: 27.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.649
+    load: 34.657
     ratios:
-      oligos: 32.816
+      oligos: 32.824
       fructose: 3.664
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 6.317
-      gos_g: 0.268
+      gos_g: 0.269
       excessFructose_g: 0.55
       lactose_g: 0.001
       sorbitol_g: 0
@@ -166,6 +166,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

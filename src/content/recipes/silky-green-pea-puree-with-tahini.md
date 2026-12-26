@@ -38,7 +38,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -70,16 +70,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1030
-    protein_g: 7.9
-    fat_g: 15.4
-    satFat_g: 2.2
-    carbs_g: 21.2
-    fiber_g: 7.4
-    sugar_g: 8.6
+    energyKcal: 232
+    energyKj: 972
+    protein_g: 7.3
+    fat_g: 15.3
+    satFat_g: 2.3
+    carbs_g: 19.8
+    fiber_g: 6.9
+    sugar_g: 7.9
     sodium_mg: 13
-    availableCarb_g: 13.8
+    availableCarb_g: 12.9
   glycemic:
     gi: 38
     gl: 5
@@ -87,7 +87,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -6
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.2
-    nr: 53.5
-    lim: 6.4
+    nrf: 48.9
+    nr: 56
+    lim: 7.1
     penalties:
-      satFat: 4.4
-      freeSugar: 1.7
+      satFat: 5
+      freeSugar: 1.9
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "frozen green peas"
-        pct: 37
       - name: "olive oil"
-        pct: 36
+        pct: 39
+      - name: "frozen green peas"
+        pct: 31
       - name: "tahini"
-        pct: 23
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -129,10 +129,10 @@ nutrition:
     riboflavin: 15
     folate: 15
     phosphorus: 15
-    vitE: 11
+    vitE: 12
     vitB6: 11
-    iron: 11
     magnesium: 11
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -142,10 +142,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.308
+    load: 6.31
     ratios:
       oligos: 4.845
-      fructose: 2.925
+      fructose: 2.928
       polyols: 0
       lactose: 0
     perServing:

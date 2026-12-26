@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 sprigs thyme, fresh
@@ -125,24 +125,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 687
-    energyKj: 2874
-    protein_g: 38.6
-    fat_g: 50.8
-    satFat_g: 9.1
-    carbs_g: 18.6
-    fiber_g: 2.6
-    sugar_g: 3.3
-    sodium_mg: 232
-    availableCarb_g: 15.5
+    energyKcal: 625
+    energyKj: 2617
+    protein_g: 36.7
+    fat_g: 46
+    satFat_g: 8.5
+    carbs_g: 17.5
+    fiber_g: 2.5
+    sugar_g: 3.2
+    sodium_mg: 231
+    availableCarb_g: 14.5
   glycemic:
-    gi: 39
-    gl: 6
+    gi: 38
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -155,21 +155,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 29.6
-    nr: 37.7
-    lim: 8.1
+    score: 5
+    band: moderate
+    nrf: 32.9
+    nr: 41.3
+    lim: 8.5
     penalties:
-      satFat: 6.6
+      satFat: 6.8
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 53
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 39
       - name: "small new potatoes"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,7 +180,7 @@ nutrition:
     vitB6: 85
     vitD: 77
     selenium: 77
-    vitE: 61
+    vitE: 65
     pantothenicAcid: 47
     phosphorus: 41
     thiamin: 38
@@ -203,19 +203,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.832
+    load: 6.183
     ratios:
-      oligos: 4.901
-      fructose: 0.224
-      polyols: 1.638
+      oligos: 4.905
+      fructose: 0.391
+      polyols: 2.166
       lactose: 0
     perServing:
-      fructan_g: 0.928
+      fructan_g: 0.929
       gos_g: 0.052
-      excessFructose_g: 0.034
+      excessFructose_g: 0.059
       lactose_g: 0
-      sorbitol_g: 0.055
-      mannitol_g: 0.6
+      sorbitol_g: 0.057
+      mannitol_g: 0.809
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -225,7 +225,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

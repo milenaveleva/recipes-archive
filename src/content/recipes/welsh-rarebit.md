@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp brown rice flour
@@ -107,12 +107,12 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 745
+    energyKcal: 175
+    energyKj: 734
     protein_g: 8.6
     fat_g: 10
     satFat_g: 4.6
-    carbs_g: 13.5
+    carbs_g: 13.4
     fiber_g: 1.6
     sugar_g: 1.7
     sodium_mg: 306
@@ -127,31 +127,31 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 16.6
-    nr: 38.2
-    lim: 21.6
+    nrf: 16.8
+    nr: 38.8
+    lim: 22
     penalties:
-      satFat: 12.9
+      satFat: 13.2
       freeSugar: 1.2
-      sodium: 7.5
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "cheddar cheese"
-        pct: 48
+        pct: 49
       - name: "slices whole-wheat sourdough bread"
-        pct: 35
+        pct: 34
       - name: "olive oil"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,8 +165,8 @@ nutrition:
     zinc: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 13.7
-    ultraProcessedPct: 37.3
+    minimallyProcessedPct: 13.9
+    ultraProcessedPct: 36.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -175,13 +175,13 @@ nutrition:
     lowFodmap: false
     load: 2.199
     ratios:
-      oligos: 0.515
+      oligos: 0.516
       fructose: 1.927
       polyols: 0
       lactose: 0.029
     perServing:
       fructan_g: 0.091
-      gos_g: 0.051
+      gos_g: 0.052
       excessFructose_g: 0.289
       lactose_g: 0.029
       sorbitol_g: 0

@@ -115,8 +115,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 623
-    energyKj: 2607
-    protein_g: 22.6
+    energyKj: 2608
+    protein_g: 22.2
     fat_g: 21.3
     satFat_g: 5.9
     carbs_g: 89.7
@@ -145,8 +145,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.7
-    nr: 36
+    nrf: 22.4
+    nr: 34.8
     lim: 12.3
     penalties:
       satFat: 4.7
@@ -155,9 +155,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 28
       - name: "ripe bananas"
-        pct: 17
+        pct: 18
       - name: "sunflower oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,11 +170,11 @@ nutrition:
     vitB12: 41
     copper: 41
     vitB6: 37
-    vitE: 33
     calcium: 31
     magnesium: 30
     pantothenicAcid: 29
     zinc: 28
+    vitE: 26
     thiamin: 22
     niacin: 22
     choline: 20
@@ -190,25 +190,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.786
+    load: 12.464
     ratios:
       oligos: 4.456
       fructose: 7.341
-      polyols: 0
-      lactose: 4.433
+      polyols: 0.087
+      lactose: 5.616
     perServing:
       fructan_g: 0.95
       gos_g: 0.183
       excessFructose_g: 1.101
-      lactose_g: 4.433
-      sorbitol_g: 0
+      lactose_g: 5.616
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

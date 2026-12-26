@@ -124,7 +124,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -139,15 +139,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1586
-    protein_g: 34.7
+    energyKcal: 372
+    energyKj: 1555
+    protein_g: 33.3
     fat_g: 20
-    satFat_g: 2.7
+    satFat_g: 2.9
     carbs_g: 15.7
     fiber_g: 2.2
     sugar_g: 3.5
-    sodium_mg: 574
+    sodium_mg: 573
     availableCarb_g: 13.5
   glycemic:
     gi: 36
@@ -156,7 +156,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: -1
@@ -164,33 +164,33 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 52
-    lim: 10.8
+    nrf: 40.6
+    nr: 51.8
+    lim: 11.2
     penalties:
-      satFat: 3.6
+      satFat: 3.9
       freeSugar: 0.6
-      sodium: 6.6
+      sodium: 6.7
     coverage: 0.96
     energySources:
       - name: "cod fillet"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 24
       - name: "flaked almonds"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 76
-    vitE: 41
+    vitE: 39
     manganese: 37
     copper: 25
     magnesium: 24
@@ -206,23 +206,23 @@ nutrition:
     vitB6: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 83.5
+    ultraProcessedPct: 14.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.333
+    load: 8.337
     ratios:
-      oligos: 8.301
+      oligos: 8.305
       fructose: 0.065
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.595
-      gos_g: 0.129
+      gos_g: 0.13
       excessFructose_g: 0.01
       lactose_g: 0
       sorbitol_g: 0
@@ -236,7 +236,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

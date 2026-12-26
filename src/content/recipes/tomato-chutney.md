@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp mustard seeds
@@ -127,53 +127,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 275
-    protein_g: 1.9
-    fat_g: 3
+    energyKcal: 65
+    energyKj: 272
+    protein_g: 1.8
+    fat_g: 2.9
     satFat_g: 0.4
-    carbs_g: 9.6
-    fiber_g: 2.4
-    sugar_g: 5.7
+    carbs_g: 9
+    fiber_g: 2.2
+    sugar_g: 5.3
     sodium_mg: 17
-    availableCarb_g: 7.2
+    availableCarb_g: 6.8
   glycemic:
-    gi: 34
+    gi: 35
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 22
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
     score: 9
     band: excellent
-    nrf: 115.3
-    nr: 124.1
-    lim: 8.8
+    nrf: 114.8
+    nr: 123.9
+    lim: 9.2
     penalties:
-      satFat: 3
-      freeSugar: 4.6
-      sodium: 1.1
+      satFat: 3.3
+      freeSugar: 4.7
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "tomatoes"
-        pct: 40
+        pct: 38
       - name: "olive oil"
-        pct: 30
+        pct: 31
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,16 +191,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.092
+    load: 3.087
     ratios:
       oligos: 2.124
-      fructose: 1.922
+      fructose: 1.912
       polyols: 0.015
       lactose: 0
     perServing:
       fructan_g: 0.412
       gos_g: 0.013
-      excessFructose_g: 0.288
+      excessFructose_g: 0.287
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0

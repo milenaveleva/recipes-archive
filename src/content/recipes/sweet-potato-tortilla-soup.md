@@ -135,19 +135,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 761
-    protein_g: 6.4
-    fat_g: 1.5
+    energyKcal: 173
+    energyKj: 725
+    protein_g: 6
+    fat_g: 1.4
     satFat_g: 0.2
-    carbs_g: 40.8
-    fiber_g: 7.6
-    sugar_g: 18.5
+    carbs_g: 37.8
+    fiber_g: 7.1
+    sugar_g: 17.3
     sodium_mg: 760
-    availableCarb_g: 33.2
+    availableCarb_g: 30.6
   glycemic:
     gi: 42
-    gl: 14
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
@@ -167,21 +167,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 97.9
-    nr: 121.2
-    lim: 23.3
+    nrf: 101.6
+    nr: 125.9
+    lim: 24.4
     penalties:
       satFat: 0.6
-      freeSugar: 4.5
-      sodium: 18.2
+      freeSugar: 4.6
+      sodium: 19.1
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 31
+        pct: 29
       - name: "fresh tomatoes"
         pct: 22
       - name: "red onion"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -203,7 +203,7 @@ nutrition:
     folate: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,15 +211,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.015
+    load: 26.024
     ratios:
-      oligos: 24.236
+      oligos: 24.244
       fructose: 3.535
-      polyols: 0.023
+      polyols: 0.024
       lactose: 0
     perServing:
       fructan_g: 4.61
-      gos_g: 0.237
+      gos_g: 0.238
       excessFructose_g: 0.53
       lactose_g: 0
       sorbitol_g: 0.005

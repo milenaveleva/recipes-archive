@@ -29,7 +29,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 200 g broccoli florets
@@ -91,27 +91,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1963
-    protein_g: 22.2
+    energyKcal: 459
+    energyKj: 1921
+    protein_g: 22
     fat_g: 15.6
-    satFat_g: 5.1
-    carbs_g: 65.5
-    fiber_g: 9.4
-    sugar_g: 4.1
+    satFat_g: 5.2
+    carbs_g: 62.5
+    fiber_g: 9.3
+    sugar_g: 3.8
     sodium_mg: 313
-    availableCarb_g: 55.9
+    availableCarb_g: 53
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -120,15 +120,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.2
-    nr: 47.7
-    lim: 8.4
+    nrf: 40.1
+    nr: 48.8
+    lim: 8.7
     penalties:
-      satFat: 5.4
+      satFat: 5.6
       freeSugar: 0.1
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -142,24 +142,24 @@ nutrition:
   micronutrients:
     selenium: 126
     manganese: 110
-    vitC: 49
+    vitC: 50
     copper: 46
     vitK: 45
     phosphorus: 36
     niacin: 32
     zinc: 31
+    calcium: 27
     magnesium: 27
-    calcium: 26
     thiamin: 24
     riboflavin: 22
     pantothenicAcid: 19
     vitB6: 18
     folate: 18
     iron: 16
+    vitE: 13
     vitB12: 13
-    vitE: 12
   processing:
-    minimallyProcessedPct: 79.1
+    minimallyProcessedPct: 79.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -167,18 +167,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.052
+    load: 2.98
     ratios:
-      oligos: 1.445
-      fructose: 1.263
-      polyols: 1
+      oligos: 1.446
+      fructose: 1.268
+      polyols: 0.923
       lactose: 0.133
     perServing:
       fructan_g: 0.236
       gos_g: 0.109
       excessFructose_g: 0.19
       lactose_g: 0.133
-      sorbitol_g: 0.2
+      sorbitol_g: 0.185
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -189,6 +189,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

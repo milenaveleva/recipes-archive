@@ -100,18 +100,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 396
-    energyKj: 1655
-    protein_g: 24.6
+    energyKcal: 391
+    energyKj: 1636
+    protein_g: 23.9
     fat_g: 25.8
     satFat_g: 9.8
     carbs_g: 19.2
-    fiber_g: 6.9
+    fiber_g: 5.4
     sugar_g: 7.2
     sodium_mg: 491
-    availableCarb_g: 10.6
+    availableCarb_g: 12
   glycemic:
-    gi: 13
+    gi: 12
     gl: 1
     giBand: low
     glBand: low
@@ -132,32 +132,32 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.3
-    nr: 64
-    lim: 17.7
+    nrf: 44
+    nr: 61.9
+    lim: 17.9
     penalties:
-      satFat: 12.3
+      satFat: 12.5
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "Trappist cheese"
-        pct: 34
+        pct: 33
       - name: "eggs"
         pct: 27
       - name: "sunflower oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 54
     selenium: 54
     riboflavin: 45
-    vitE: 38
     vitK: 38
     vitB12: 37
     choline: 35
     phosphorus: 35
+    vitE: 34
     calcium: 30
     zinc: 28
     pantothenicAcid: 25
@@ -171,22 +171,22 @@ nutrition:
     thiamin: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 61.7
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 62.5
+    ultraProcessedPct: 4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.46
+    load: 11.478
     ratios:
-      oligos: 8.696
+      oligos: 8.714
       fructose: 1.052
       polyols: 4.407
       lactose: 0.068
     perServing:
-      fructan_g: 1.601
+      fructan_g: 1.605
       gos_g: 0.173
       excessFructose_g: 0.158
       lactose_g: 0.068
@@ -202,6 +202,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

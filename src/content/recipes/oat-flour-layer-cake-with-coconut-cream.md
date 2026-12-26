@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp alcohol-free vanilla extract
@@ -141,20 +141,20 @@ ingredients:
     item: strawberries
     note: sliced, to decorate
     grams: 50
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 831
-    energyKj: 3477
+    energyKcal: 858
+    energyKj: 3591
     protein_g: 11
-    fat_g: 40.8
-    satFat_g: 26.3
+    fat_g: 40.7
+    satFat_g: 26.5
     carbs_g: 115.5
     fiber_g: 9.6
     sugar_g: 77.4
-    sodium_mg: 222
+    sodium_mg: 221
     availableCarb_g: 105.9
   glycemic:
     gi: 59
@@ -177,21 +177,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.1
-    nr: 20.2
-    lim: 33.3
+    nrf: -12.8
+    nr: 19.5
+    lim: 32.3
     penalties:
-      satFat: 15.8
-      freeSugar: 16.3
-      sodium: 1.2
+      satFat: 15.4
+      freeSugar: 15.8
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 30
+        pct: 31
       - name: "coconut cream"
         pct: 30
       - name: "oat flour"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -203,14 +203,15 @@ nutrition:
     selenium: 26
     zinc: 25
     thiamin: 23
-    vitE: 16
     calcium: 16
+    vitE: 15
     niacin: 13
     potassium: 13
     vitB6: 12
+    vitC: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,16 +219,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.105
+    load: 38.915
     ratios:
-      oligos: 2.016
-      fructose: 38.097
-      polyols: 0
+      oligos: 2.023
+      fructose: 37.903
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.42
-      gos_g: 0.181
-      excessFructose_g: 5.715
+      gos_g: 0.183
+      excessFructose_g: 5.685
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -238,6 +239,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

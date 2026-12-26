@@ -119,18 +119,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 629
-    protein_g: 5.4
-    fat_g: 4.7
+    energyKcal: 148
+    energyKj: 617
+    protein_g: 5.2
+    fat_g: 4.6
     satFat_g: 0.8
-    carbs_g: 24.5
-    fiber_g: 4.8
-    sugar_g: 10.3
+    carbs_g: 23.8
+    fiber_g: 4.6
+    sugar_g: 10.2
     sodium_mg: 750
-    availableCarb_g: 19.1
+    availableCarb_g: 18.7
   glycemic:
-    gi: 46
+    gi: 47
     gl: 9
     giBand: low
     glBand: low
@@ -151,21 +151,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 111.2
-    nr: 140.7
-    lim: 29.4
+    nrf: 112.6
+    nr: 142.5
+    lim: 30
     penalties:
       satFat: 2.6
-      freeSugar: 5.2
-      sodium: 21.7
+      freeSugar: 5.3
+      sodium: 22.1
     coverage: 1
     energySources:
       - name: "broccoli florets"
         pct: 32
       - name: "coconut aminos"
-        pct: 29
+        pct: 27
       - name: "sesame seeds"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -183,7 +183,7 @@ nutrition:
     phosphorus: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 70.9
+    minimallyProcessedPct: 72.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,24 +191,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.325
+    load: 8.211
     ratios:
       oligos: 5.782
-      fructose: 1.927
-      polyols: 2.859
+      fructose: 1.921
+      polyols: 2.638
       lactose: 0.299
     perServing:
       fructan_g: 0.917
       gos_g: 0.286
-      excessFructose_g: 0.289
+      excessFructose_g: 0.288
       lactose_g: 0.299
-      sorbitol_g: 0.572
+      sorbitol_g: 0.528
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

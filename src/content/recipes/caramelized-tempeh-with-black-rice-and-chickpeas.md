@@ -66,7 +66,7 @@ ingredients:
     note: for the marinade
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
@@ -78,7 +78,7 @@ ingredients:
     note: for the chickpeas
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -159,7 +159,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9.8
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 cucumber
@@ -192,24 +192,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 894
-    energyKj: 3742
-    protein_g: 53
-    fat_g: 31.5
-    satFat_g: 4.4
-    carbs_g: 110.9
-    fiber_g: 22.2
-    sugar_g: 12.3
+    energyKcal: 923
+    energyKj: 3861
+    protein_g: 52.5
+    fat_g: 31.3
+    satFat_g: 4.5
+    carbs_g: 118.9
+    fiber_g: 22
+    sugar_g: 10.9
     sodium_mg: 1141
-    availableCarb_g: 88.7
+    availableCarb_g: 96.9
   glycemic:
-    gi: 46
-    gl: 40
+    gi: 42
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -2
@@ -224,27 +224,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 46.2
-    lim: 8.7
+    nrf: 36.5
+    nr: 45
+    lim: 8.6
     penalties:
       satFat: 2.4
-      freeSugar: 0.7
-      sodium: 5.5
+      freeSugar: 0.8
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 40
+        pct: 43
       - name: "black rice"
-        pct: 32
+        pct: 30
       - name: "chickpeas"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 319
     copper: 170
-    vitK: 106
+    vitK: 105
     niacin: 83
     magnesium: 74
     phosphorus: 74
@@ -255,12 +255,12 @@ nutrition:
     iron: 42
     folate: 38
     vitE: 35
-    potassium: 33
+    potassium: 34
     pantothenicAcid: 24
-    vitC: 20
+    vitC: 22
     calcium: 20
   processing:
-    minimallyProcessedPct: 57.5
+    minimallyProcessedPct: 53.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -268,19 +268,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.313
+    load: 6.171
     ratios:
-      oligos: 4.956
+      oligos: 4.989
       fructose: 2.338
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0
     perServing:
-      fructan_g: 0.856
-      gos_g: 0.479
+      fructan_g: 0.859
+      gos_g: 0.483
       excessFructose_g: 0.351
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -288,11 +288,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

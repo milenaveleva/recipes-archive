@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2291
+    energyKcal: 553
+    energyKj: 2315
     protein_g: 11.6
     fat_g: 7.8
     satFat_g: 1.3
@@ -129,19 +129,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.2
-    nr: 31
-    lim: 22.9
+    nrf: 8.1
+    nr: 30.7
+    lim: 22.6
     penalties:
       satFat: 1.2
-      freeSugar: 16.7
-      sodium: 5
+      freeSugar: 16.5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "oat flour"
-        pct: 55
+        pct: 53
       - name: "raw honey"
-        pct: 29
+        pct: 32
       - name: "applesauce"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,7 +158,7 @@ nutrition:
     zinc: 26
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 90.8
+    minimallyProcessedPct: 90.5
     ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -166,15 +166,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.205
+    load: 42.206
     ratios:
-      oligos: 1.981
+      oligos: 1.982
       fructose: 41.215
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.322
-      gos_g: 0.263
+      fructan_g: 0.323
+      gos_g: 0.264
       excessFructose_g: 6.182
       lactose_g: 0
       sorbitol_g: 0

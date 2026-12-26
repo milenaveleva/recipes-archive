@@ -59,9 +59,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sweet paprika
@@ -94,11 +94,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2705
-    protein_g: 36.5
-    fat_g: 39.7
-    satFat_g: 16
+    energyKcal: 638
+    energyKj: 2668
+    protein_g: 35.9
+    fat_g: 40.4
+    satFat_g: 16.3
     carbs_g: 35.5
     fiber_g: 5.7
     sugar_g: 4.5
@@ -119,26 +119,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 22.8
-    nr: 42
-    lim: 19.2
+    nrf: 23
+    nr: 42.7
+    lim: 19.7
     penalties:
-      satFat: 12.4
+      satFat: 12.8
       freeSugar: 0.8
       sodium: 6
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 30
+        pct: 31
       - name: "whole-wheat rolls"
-        pct: 28
+        pct: 27
       - name: "eggs"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,7 +155,7 @@ nutrition:
     vitK: 41
     pantothenicAcid: 38
     copper: 38
-    vitE: 33
+    vitE: 35
     vitA: 31
     thiamin: 28
     iron: 27
@@ -167,8 +167,8 @@ nutrition:
     potassium: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 36.4
-    ultraProcessedPct: 33.2
+    minimallyProcessedPct: 37.4
+    ultraProcessedPct: 32
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -193,6 +193,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

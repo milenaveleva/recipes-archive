@@ -65,7 +65,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp red wine vinegar
@@ -111,11 +111,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 695
+    energyKcal: 169
+    energyKj: 706
     protein_g: 4.5
     fat_g: 7.6
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 22.6
     fiber_g: 4.1
     sugar_g: 8.3
@@ -136,18 +136,18 @@ nutrition:
     version: "2023"
     coverage: 0.95
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 9
     band: excellent
-    nrf: 100.2
-    nr: 105.4
-    lim: 5.2
+    nrf: 98.8
+    nr: 104.3
+    lim: 5.5
     penalties:
-      satFat: 3.3
+      satFat: 3.6
       freeSugar: 0
       sodium: 1.9
     coverage: 0.96
@@ -165,8 +165,8 @@ nutrition:
     vitK: 49
     copper: 20
     vitA: 18
+    vitE: 18
     vitB6: 18
-    vitE: 17
     manganese: 17
     potassium: 15
     folate: 13
@@ -174,7 +174,7 @@ nutrition:
     thiamin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 72.3
+    minimallyProcessedPct: 72.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,11 +182,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.191
+    load: 4.017
     ratios:
       oligos: 2.457
       fructose: 2.729
-      polyols: 0.234
+      polyols: 0.06
       lactose: 0
     perServing:
       fructan_g: 0.46
@@ -194,14 +194,13 @@ nutrition:
       excessFructose_g: 0.409
       lactose_g: 0
       sorbitol_g: 0.009
-      mannitol_g: 0.038
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

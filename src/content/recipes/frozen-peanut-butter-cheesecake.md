@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 908 g cream cheese, at room temperature
@@ -145,11 +145,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1640
-    protein_g: 9.2
+    energyKcal: 406
+    energyKj: 1697
+    protein_g: 9
     fat_g: 30
-    satFat_g: 11.4
+    satFat_g: 11.5
     carbs_g: 25.6
     fiber_g: 1.8
     sugar_g: 15.2
@@ -176,25 +176,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.7
-    nr: 22
-    lim: 22.7
+    nrf: -0.8
+    nr: 21.2
+    lim: 22
     penalties:
-      satFat: 14.6
-      freeSugar: 6.4
+      satFat: 14.1
+      freeSugar: 6.2
       sodium: 1.7
     coverage: 0.87
     energySources:
       - name: "cream cheese"
-        pct: 34
+        pct: 32
       - name: "smooth peanut butter"
-        pct: 27
+        pct: 28
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 20
+    vitE: 21
     niacin: 17
     manganese: 17
     copper: 15
@@ -202,8 +202,8 @@ nutrition:
     magnesium: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 54.3
-    ultraProcessedPct: 12.2
+    minimallyProcessedPct: 55
+    ultraProcessedPct: 12.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -231,8 +231,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g onion
@@ -176,24 +176,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2724
-    protein_g: 32.9
+    energyKcal: 653
+    energyKj: 2733
+    protein_g: 32.8
     fat_g: 21.8
-    satFat_g: 9.9
-    carbs_g: 91.6
+    satFat_g: 10
+    carbs_g: 88.9
     fiber_g: 14.7
-    sugar_g: 20.9
+    sugar_g: 20.8
     sodium_mg: 1101
-    availableCarb_g: 76.9
+    availableCarb_g: 74.2
   glycemic:
     gi: 41
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: 0
@@ -208,17 +208,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.1
-    nr: 91.3
+    nrf: 75.7
+    nr: 90.9
     lim: 15.2
     penalties:
       satFat: 7.6
       freeSugar: 0.3
-      sodium: 7.4
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 43
+        pct: 42
       - name: "sliced cheese"
         pct: 16
       - name: "mozzarella"
@@ -247,7 +247,7 @@ nutrition:
     potassium: 30
     vitB12: 27
   processing:
-    minimallyProcessedPct: 54.8
+    minimallyProcessedPct: 54.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -255,17 +255,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.577
+    load: 7.671
     ratios:
       oligos: 4.502
       fructose: 5.081
       polyols: 0.227
-      lactose: 0.038
+      lactose: 0.225
     perServing:
       fructan_g: 0.898
       gos_g: 0.058
       excessFructose_g: 0.762
-      lactose_g: 0.038
+      lactose_g: 0.225
       sorbitol_g: 0.045
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -279,6 +279,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

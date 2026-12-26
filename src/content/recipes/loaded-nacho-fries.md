@@ -220,19 +220,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2208
-    protein_g: 15.6
+    energyKcal: 516
+    energyKj: 2161
+    protein_g: 15.4
     fat_g: 1.5
     satFat_g: 0.3
-    carbs_g: 120
-    fiber_g: 17.5
+    carbs_g: 119.3
+    fiber_g: 17.4
     sugar_g: 18.1
     sodium_mg: 626
-    availableCarb_g: 101.8
+    availableCarb_g: 101.2
   glycemic:
     gi: 67
-    gl: 68
+    gl: 67
     giBand: medium
     glBand: high
     glBasis: meal
@@ -252,21 +252,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 96.1
-    nr: 101.7
-    lim: 5.6
+    nrf: 98.1
+    nr: 103.8
+    lim: 5.8
     penalties:
       satFat: 0.3
       freeSugar: 0.2
-      sodium: 5.2
+      sodium: 5.3
     coverage: 0.98
     energySources:
       - name: "potatoes"
-        pct: 66
+        pct: 65
       - name: "potato"
-        pct: 11
+        pct: 10
       - name: "tomatoes"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -298,19 +298,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.58
+    load: 24.597
     ratios:
-      oligos: 23.286
+      oligos: 23.3
       fructose: 2.412
-      polyols: 0.177
+      polyols: 0.183
       lactose: 0
     perServing:
       fructan_g: 4.418
-      gos_g: 0.24
+      gos_g: 0.242
       excessFructose_g: 0.362
       lactose_g: 0
-      sorbitol_g: 0.027
-      mannitol_g: 0.008
+      sorbitol_g: 0.032
+      mannitol_g: 0.041
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

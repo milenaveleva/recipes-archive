@@ -56,7 +56,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
@@ -80,18 +80,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2093
-    protein_g: 21.1
+    energyKcal: 502
+    energyKj: 2099
+    protein_g: 20.4
     fat_g: 38.7
-    satFat_g: 15.4
+    satFat_g: 15.6
     carbs_g: 20.5
     fiber_g: 4.7
     sugar_g: 16.2
-    sodium_mg: 841
+    sodium_mg: 840
     availableCarb_g: 15.4
   glycemic:
-    gi: 41
+    gi: 42
     gl: 6
     giBand: low
     glBand: low
@@ -112,17 +112,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.9
-    nr: 50.5
-    lim: 22.6
+    nrf: 27.6
+    nr: 50.4
+    lim: 22.8
     penalties:
-      satFat: 15.3
+      satFat: 15.5
       freeSugar: 0
       sodium: 7.3
     coverage: 1
     energySources:
       - name: "halloumi cheese"
-        pct: 46
+        pct: 45
       - name: "olive oil"
         pct: 24
       - name: "mixed seeds"
@@ -130,11 +130,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 56
-    vitK: 56
+    vitE: 58
+    vitK: 55
     calcium: 48
     phosphorus: 44
-    copper: 43
+    copper: 44
     selenium: 31
     zinc: 28
     vitA: 25
@@ -148,10 +148,10 @@ nutrition:
     vitB12: 14
     potassium: 12
     pantothenicAcid: 11
-    iron: 11
     niacin: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 53.9
+    minimallyProcessedPct: 54.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -177,11 +177,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

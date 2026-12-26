@@ -119,16 +119,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2275
-    protein_g: 36.4
+    energyKcal: 568
+    energyKj: 2377
+    protein_g: 36.2
     fat_g: 38.2
     satFat_g: 5.5
-    carbs_g: 25
-    fiber_g: 9.4
-    sugar_g: 6.4
+    carbs_g: 24.6
+    fiber_g: 9.3
+    sugar_g: 6.3
     sodium_mg: 1658
-    availableCarb_g: 15.6
+    availableCarb_g: 15.3
   glycemic:
     gi: 17
     gl: 3
@@ -151,17 +151,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.1
-    nr: 69.7
-    lim: 18.6
+    nrf: 48.8
+    nr: 66.6
+    lim: 17.8
     penalties:
-      satFat: 5.1
+      satFat: 4.9
       freeSugar: 0.3
-      sodium: 13.3
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 40
+        pct: 41
       - name: "tahini"
         pct: 31
       - name: "sesame oil"
@@ -172,23 +172,23 @@ nutrition:
     copper: 139
     manganese: 121
     calcium: 97
-    thiamin: 58
-    selenium: 52
+    thiamin: 68
+    selenium: 63
     phosphorus: 50
+    vitB6: 46
+    riboflavin: 44
     zinc: 43
     vitA: 42
     magnesium: 41
     folate: 36
     iron: 35
-    riboflavin: 33
     vitC: 32
     vitK: 29
     niacin: 21
     potassium: 21
-    vitB6: 20
     pantothenicAcid: 15
   processing:
-    minimallyProcessedPct: 55.4
+    minimallyProcessedPct: 54.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -196,16 +196,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.943
+    load: 12.937
     ratios:
-      oligos: 12.682
-      fructose: 0.266
+      oligos: 12.695
+      fructose: 0.226
       polyols: 0.257
       lactose: 0
     perServing:
       fructan_g: 2.185
-      gos_g: 0.681
-      excessFructose_g: 0.04
+      gos_g: 0.684
+      excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0.051
       mannitol_g: 0
@@ -213,7 +213,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

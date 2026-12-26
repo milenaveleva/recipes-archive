@@ -201,7 +201,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 120 ml water
@@ -246,16 +246,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2137
-    protein_g: 38.4
+    energyKcal: 515
+    energyKj: 2153
+    protein_g: 38.1
     fat_g: 20.5
     satFat_g: 2.8
-    carbs_g: 52
-    fiber_g: 11.9
-    sugar_g: 9.9
+    carbs_g: 50.3
+    fiber_g: 11.8
+    sugar_g: 9.6
     sodium_mg: 1187
-    availableCarb_g: 40.1
+    availableCarb_g: 38.5
   glycemic:
     gi: 33
     gl: 13
@@ -263,10 +263,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -278,21 +278,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.6
-    nr: 71.9
-    lim: 13.3
+    nrf: 57.9
+    nr: 71.1
+    lim: 13.2
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0.5
-      sodium: 10.1
+      sodium: 10
     coverage: 1
     energySources:
-      - name: "red lentils"
-        pct: 34
       - name: "extra-firm tofu"
-        pct: 32
+        pct: 34
+      - name: "red lentils"
+        pct: 31
       - name: "hemp seeds"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -316,7 +316,7 @@ nutrition:
     vitE: 13
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 61.5
+    minimallyProcessedPct: 59.2
     ultraProcessedPct: 0.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -324,19 +324,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.893
+    load: 20.313
     ratios:
-      oligos: 19.084
-      fructose: 1.234
-      polyols: 0.377
+      oligos: 19.102
+      fructose: 1.378
+      polyols: 1.039
       lactose: 0.007
     perServing:
       fructan_g: 3.346
-      gos_g: 0.833
-      excessFructose_g: 0.185
+      gos_g: 0.836
+      excessFructose_g: 0.207
       lactose_g: 0.007
-      sorbitol_g: 0.003
-      mannitol_g: 0.072
+      sorbitol_g: 0.042
+      mannitol_g: 0.373
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

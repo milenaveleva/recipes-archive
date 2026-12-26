@@ -149,21 +149,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2328
-    protein_g: 27.8
-    fat_g: 20.1
+    energyKcal: 550
+    energyKj: 2301
+    protein_g: 27.5
+    fat_g: 19.8
     satFat_g: 2.8
-    carbs_g: 73.8
-    fiber_g: 10.9
+    carbs_g: 70.8
+    fiber_g: 10.8
     sugar_g: 4.5
     sodium_mg: 359
-    availableCarb_g: 62.9
+    availableCarb_g: 60
   glycemic:
-    gi: 66
-    gl: 41
+    gi: 65
+    gl: 39
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
@@ -181,8 +181,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.2
-    nr: 79.8
+    nrf: 74.9
+    nr: 80.5
     lim: 5.6
     penalties:
       satFat: 2.5
@@ -191,9 +191,9 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "brown rice"
-        pct: 53
+        pct: 49
       - name: "extra firm tofu"
-        pct: 22
+        pct: 24
       - name: "avocado oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -218,7 +218,7 @@ nutrition:
     vitA: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 73.6
+    minimallyProcessedPct: 71.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -226,15 +226,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.291
+    load: 8.293
     ratios:
-      oligos: 2.868
-      fructose: 4.181
+      oligos: 2.877
+      fructose: 4.177
       polyols: 2.677
       lactose: 0
     perServing:
       fructan_g: 0.23
-      gos_g: 0.423
+      gos_g: 0.424
       excessFructose_g: 0.627
       lactose_g: 0
       sorbitol_g: 0.535
@@ -245,9 +245,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

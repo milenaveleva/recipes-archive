@@ -87,7 +87,7 @@ ingredients:
     group: Dough
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 140 ml oat milk, unsweetened
@@ -120,7 +120,7 @@ ingredients:
     note: dough
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -159,7 +159,7 @@ ingredients:
     note: filling
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g honey
@@ -196,9 +196,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: glaze
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.9
     cooking: raw
@@ -214,13 +214,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1467
+    energyKcal: 345
+    energyKj: 1443
     protein_g: 8.9
-    fat_g: 19.8
-    satFat_g: 2.8
-    carbs_g: 35.3
-    fiber_g: 4.5
+    fat_g: 19.6
+    satFat_g: 3
+    carbs_g: 35.4
+    fiber_g: 4.6
     sugar_g: 7.3
     sodium_mg: 22
     availableCarb_g: 30.8
@@ -246,19 +246,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.9
-    nr: 26.8
-    lim: 7.9
+    nrf: 19.5
+    nr: 27.8
+    lim: 8.3
     penalties:
-      satFat: 4
+      satFat: 4.3
       freeSugar: 3.7
       sodium: 0.3
     coverage: 0.96
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "ground walnuts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -267,7 +267,7 @@ nutrition:
     manganese: 68
     copper: 25
     selenium: 24
-    vitE: 21
+    vitE: 22
     thiamin: 19
     magnesium: 16
     niacin: 14
@@ -284,16 +284,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.701
+    load: 3.705
     ratios:
-      oligos: 1.969
-      fructose: 2.716
+      oligos: 1.967
+      fructose: 2.721
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.443
       gos_g: 0.147
-      excessFructose_g: 0.407
+      excessFructose_g: 0.408
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0

@@ -71,27 +71,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 93
-    energyKj: 390
+    energyKcal: 90
+    energyKj: 376
     protein_g: 0.6
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 24.4
-    fiber_g: 2
-    sugar_g: 20.2
+    carbs_g: 22.3
+    fiber_g: 1.6
+    sugar_g: 18.9
     sodium_mg: 2
-    availableCarb_g: 22.4
+    availableCarb_g: 20.7
   glycemic:
     gi: 60
-    gl: 14
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -103,21 +103,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.2
-    nr: 47.6
-    lim: 33.3
+    nrf: 13.9
+    nr: 47.7
+    lim: 33.8
     penalties:
       satFat: 0.1
-      freeSugar: 33.1
+      freeSugar: 33.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 54
-      - name: "cranberries"
-        pct: 19
+        pct: 61
       - name: "tangerines"
-        pct: 17
+        pct: 15
+      - name: "cranberries"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,10 +131,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.93
+    load: 6.928
     ratios:
       oligos: 0.155
-      fructose: 6.853
+      fructose: 6.851
       polyols: 0
       lactose: 0
     perServing:
@@ -151,6 +151,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

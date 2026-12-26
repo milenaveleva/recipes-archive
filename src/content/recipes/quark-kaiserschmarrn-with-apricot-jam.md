@@ -76,7 +76,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 23 g honey
@@ -109,16 +109,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2600
-    protein_g: 27.2
+    energyKcal: 627
+    energyKj: 2621
+    protein_g: 26.4
     fat_g: 28.1
-    satFat_g: 11.3
+    satFat_g: 11.5
     carbs_g: 67.5
     fiber_g: 2.9
     sugar_g: 34.6
     sodium_mg: 136
-    availableCarb_g: 64.7
+    availableCarb_g: 64.6
   glycemic:
     gi: 57
     gl: 37
@@ -140,40 +140,40 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.7
-    nr: 23.4
+    nrf: 3.1
+    nr: 22.8
     lim: 19.8
     penalties:
-      satFat: 9.1
+      satFat: 9.2
       freeSugar: 9.7
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 31
+        pct: 30
       - name: "apricot jam"
-        pct: 15
+        pct: 16
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 35
-    choline: 23
+    choline: 24
     manganese: 21
     riboflavin: 19
     magnesium: 17
     vitB12: 16
     copper: 15
-    vitE: 14
     pantothenicAcid: 14
     calcium: 14
-    iron: 12
+    vitE: 13
     phosphorus: 12
     vitA: 11
+    iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 84.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,16 +181,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.728
+    load: 9.733
     ratios:
-      oligos: 3.942
-      fructose: 5.882
+      oligos: 3.943
+      fructose: 5.887
       polyols: 0
       lactose: 3.75
     perServing:
       fructan_g: 0.759
       gos_g: 0.191
-      excessFructose_g: 0.882
+      excessFructose_g: 0.883
       lactose_g: 3.75
       sorbitol_g: 0
       mannitol_g: 0
@@ -199,8 +199,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -105,13 +105,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 746
+    energyKcal: 186
+    energyKj: 779
     protein_g: 6.7
     fat_g: 8.8
     satFat_g: 1.5
-    carbs_g: 23.2
-    fiber_g: 7
+    carbs_g: 23.9
+    fiber_g: 7.7
     sugar_g: 12.9
     sodium_mg: 238
     availableCarb_g: 16.2
@@ -130,20 +130,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 9
     band: excellent
-    nrf: 109.1
-    nr: 119.9
-    lim: 10.8
+    nrf: 105.7
+    nr: 116.1
+    lim: 10.4
     penalties:
-      satFat: 4.3
+      satFat: 4.1
       freeSugar: 0.7
-      sodium: 5.8
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "mashed avocado"
@@ -172,22 +172,22 @@ nutrition:
     phosphorus: 15
     zinc: 15
   processing:
-    minimallyProcessedPct: 73.9
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 14.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.488
+    load: 12.476
     ratios:
-      oligos: 8.768
+      oligos: 8.756
       fructose: 7.44
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.684
+      fructan_g: 1.682
       gos_g: 0.091
       excessFructose_g: 1.116
       lactose_g: 0

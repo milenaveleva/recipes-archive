@@ -156,24 +156,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1689
-    protein_g: 13.2
-    fat_g: 16.2
+    energyKcal: 395
+    energyKj: 1653
+    protein_g: 12.7
+    fat_g: 16.1
     satFat_g: 2.9
-    carbs_g: 58.3
-    fiber_g: 10.6
-    sugar_g: 23.6
+    carbs_g: 54.7
+    fiber_g: 9.9
+    sugar_g: 22.1
     sodium_mg: 1170
-    availableCarb_g: 47.8
+    availableCarb_g: 44.8
   glycemic:
-    gi: 48
-    gl: 23
+    gi: 47
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 61
   nutriScore:
     grade: B
     points: 1
@@ -188,21 +188,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 64.7
-    lim: 18.9
+    nrf: 46
+    nr: 65.3
+    lim: 19.3
     penalties:
       satFat: 3.7
       freeSugar: 2.7
-      sodium: 12.6
+      sodium: 12.9
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 48
+        pct: 52
       - name: "potatoes"
-        pct: 16
+        pct: 15
       - name: "beetroot"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -224,7 +224,7 @@ nutrition:
     selenium: 17
     niacin: 16
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 95.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -232,19 +232,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.433
+    load: 21.803
     ratios:
-      oligos: 19.548
+      oligos: 19.564
       fructose: 3.465
-      polyols: 0.304
+      polyols: 1.012
       lactose: 0
     perServing:
-      fructan_g: 3.117
-      gos_g: 1.191
+      fructan_g: 3.118
+      gos_g: 1.193
       excessFructose_g: 0.52
       lactose_g: 0
-      sorbitol_g: 0.062
-      mannitol_g: 0.06
+      sorbitol_g: 0.094
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

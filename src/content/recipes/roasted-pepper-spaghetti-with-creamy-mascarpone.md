@@ -105,24 +105,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2492
+    energyKcal: 587
+    energyKj: 2454
     protein_g: 24.5
     fat_g: 18.4
     satFat_g: 10.7
-    carbs_g: 91
+    carbs_g: 88.4
     fiber_g: 13.5
-    sugar_g: 13.7
+    sugar_g: 13.6
     sodium_mg: 278
-    availableCarb_g: 75.3
+    availableCarb_g: 72.7
   glycemic:
     gi: 48
-    gl: 36
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: 0
@@ -130,20 +130,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 9
     band: excellent
-    nrf: 90.6
-    nr: 101.9
-    lim: 11.2
+    nrf: 92
+    nr: 103.4
+    lim: 11.4
     penalties:
-      satFat: 9
+      satFat: 9.1
       freeSugar: 0.2
-      sodium: 2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -151,7 +151,7 @@ nutrition:
       - name: "mascarpone"
         pct: 19
       - name: "red bell peppers"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,8 +176,8 @@ nutrition:
     vitK: 14
     vitB12: 11
   processing:
-    minimallyProcessedPct: 63.4
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 63.5
+    ultraProcessedPct: 7.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -188,7 +188,7 @@ nutrition:
     ratios:
       oligos: 18.759
       fructose: 1.283
-      polyols: 0.4
+      polyols: 0.401
       lactose: 0.914
     perServing:
       fructan_g: 3.704
@@ -209,6 +209,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

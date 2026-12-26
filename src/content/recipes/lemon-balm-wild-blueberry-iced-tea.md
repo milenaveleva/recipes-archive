@@ -67,24 +67,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 645
+    energyKcal: 159
+    energyKj: 664
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 41.1
-    fiber_g: 1.7
-    sugar_g: 37.7
+    carbs_g: 40
+    fiber_g: 1.3
+    sugar_g: 37.1
     sodium_mg: 7
-    availableCarb_g: 39.5
+    availableCarb_g: 38.7
   glycemic:
     gi: 60
-    gl: 24
+    gl: 23
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: E
     points: 11
@@ -98,19 +98,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -32.4
-    nr: 13.5
-    lim: 45.9
+    nrf: -32.1
+    nr: 12.4
+    lim: 44.5
     penalties:
       satFat: 0.1
-      freeSugar: 45.7
+      freeSugar: 44.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 84
+        pct: 88
       - name: "frozen wild blueberries"
-        pct: 13
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

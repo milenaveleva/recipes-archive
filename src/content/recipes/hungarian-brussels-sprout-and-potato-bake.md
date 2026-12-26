@@ -121,53 +121,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1909
-    protein_g: 20.8
+    energyKcal: 437
+    energyKj: 1829
+    protein_g: 19.7
     fat_g: 25.2
     satFat_g: 9.5
-    carbs_g: 41.2
-    fiber_g: 10.7
-    sugar_g: 7.6
+    carbs_g: 38.1
+    fiber_g: 10.1
+    sugar_g: 7.1
     sodium_mg: 339
-    availableCarb_g: 30.4
+    availableCarb_g: 27.9
   glycemic:
-    gi: 54
-    gl: 16
+    gi: 53
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 63
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 8
     band: high
-    nrf: 74
-    nr: 87.6
-    lim: 13.7
+    nrf: 74.6
+    nr: 88.9
+    lim: 14.3
     penalties:
-      satFat: 10.4
+      satFat: 10.9
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 32
-      - name: "floury potatoes"
-        pct: 21
+        pct: 33
       - name: "sunflower oil"
-        pct: 20
+        pct: 21
+      - name: "floury potatoes"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -175,9 +175,9 @@ nutrition:
     vitC: 172
     vitB6: 42
     manganese: 40
-    vitE: 39
     copper: 39
     phosphorus: 33
+    vitE: 32
     calcium: 28
     folate: 26
     potassium: 26
@@ -192,8 +192,8 @@ nutrition:
     pantothenicAcid: 15
     vitB12: 13
   processing:
-    minimallyProcessedPct: 59.1
-    ultraProcessedPct: 8.6
+    minimallyProcessedPct: 58.2
+    ultraProcessedPct: 8.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -217,7 +217,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

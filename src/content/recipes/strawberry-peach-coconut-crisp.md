@@ -23,7 +23,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 910
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 240 g yellow peaches, stoned and chopped, skin on
@@ -63,7 +63,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -90,7 +90,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 65
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp ground cinnamon
@@ -115,16 +115,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1231
-    protein_g: 3.2
-    fat_g: 13.6
-    satFat_g: 3.2
-    carbs_g: 43.7
-    fiber_g: 4.1
-    sugar_g: 22.4
-    sodium_mg: 4
-    availableCarb_g: 39.4
+    energyKcal: 298
+    energyKj: 1245
+    protein_g: 3.1
+    fat_g: 13.4
+    satFat_g: 3.3
+    carbs_g: 43.2
+    fiber_g: 4.2
+    sugar_g: 23.1
+    sodium_mg: 3
+    availableCarb_g: 38.9
   glycemic:
     gi: 58
     gl: 23
@@ -140,35 +140,36 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.1
-    nr: 42.4
-    lim: 15.3
+    score: 5
+    band: moderate
+    nrf: 32.7
+    nr: 48
+    lim: 15.4
     penalties:
-      satFat: 5.4
-      freeSugar: 9.8
-      sodium: 0.1
+      satFat: 5.6
+      freeSugar: 9.7
+      sodium: 0
     coverage: 0.99
     energySources:
       - name: "olive oil"
         pct: 32
       - name: "honey"
-        pct: 18
+        pct: 19
       - name: "brown rice flour"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 61
-    manganese: 45
-    vitE: 15
-    copper: 14
-    magnesium: 11
+    vitC: 79
+    manganese: 55
+    copper: 17
+    vitE: 16
+    vitB6: 10
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -178,16 +179,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.161
+    load: 7.513
     ratios:
-      oligos: 0.846
-      fructose: 9.42
+      oligos: 0.857
+      fructose: 6.766
       polyols: 0.318
       lactose: 0
     perServing:
-      fructan_g: 0.161
+      fructan_g: 0.165
       gos_g: 0.037
-      excessFructose_g: 1.413
+      excessFructose_g: 1.015
       lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 0.037
@@ -196,13 +197,17 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

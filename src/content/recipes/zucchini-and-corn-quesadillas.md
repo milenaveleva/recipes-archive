@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp salt
@@ -100,11 +100,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 834
-    energyKj: 3489
-    protein_g: 33.5
+    energyKcal: 820
+    energyKj: 3433
+    protein_g: 32.4
     fat_g: 50.5
-    satFat_g: 20.7
+    satFat_g: 21
     carbs_g: 66.1
     fiber_g: 14
     sugar_g: 14.2
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 42.2
-    lim: 26.1
+    nrf: 15.6
+    nr: 42.4
+    lim: 26.7
     penalties:
-      satFat: 14.1
+      satFat: 14.5
       freeSugar: 0.4
-      sodium: 11.6
+      sodium: 11.8
     coverage: 0.88
     energySources:
       - name: "cheddar"
-        pct: 36
+        pct: 37
       - name: "whole-wheat tortillas"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,7 +155,7 @@ nutrition:
     phosphorus: 66
     riboflavin: 63
     calcium: 62
-    copper: 55
+    copper: 56
     zinc: 52
     folate: 46
     niacin: 39
@@ -164,29 +164,29 @@ nutrition:
     manganese: 35
     vitC: 34
     vitA: 30
-    vitE: 24
-    iron: 23
+    vitE: 23
     potassium: 23
-    vitK: 22
+    iron: 22
+    vitK: 21
     vitB12: 19
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 26.3
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 27.7
+    ultraProcessedPct: 3.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.979
+    load: 15.973
     ratios:
-      oligos: 13.604
+      oligos: 13.598
       fructose: 3.1
       polyols: 1.424
       lactose: 0.225
     perServing:
-      fructan_g: 2.416
+      fructan_g: 2.415
       gos_g: 0.527
       excessFructose_g: 0.465
       lactose_g: 0.225
@@ -198,6 +198,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

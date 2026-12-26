@@ -134,19 +134,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1459
-    protein_g: 23.2
+    energyKcal: 328
+    energyKj: 1372
+    protein_g: 22.7
     fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 64.2
+    carbs_g: 62
     fiber_g: 13.2
-    sugar_g: 6.6
+    sugar_g: 6.9
     sodium_mg: 150
-    availableCarb_g: 50.9
+    availableCarb_g: 48.4
   glycemic:
     gi: 31
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
@@ -166,20 +166,20 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.7
-    nr: 74.3
-    lim: 2.6
+    nrf: 76
+    nr: 78.8
+    lim: 2.8
     penalties:
       satFat: 0.4
-      freeSugar: 0.3
-      sodium: 1.9
+      freeSugar: 0.4
+      sodium: 2
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 81
-      - name: "onion"
-        pct: 6
+        pct: 80
       - name: "romaine lettuce"
+        pct: 7
+      - name: "onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -210,19 +210,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.482
+    load: 20.316
     ratios:
-      oligos: 17.139
-      fructose: 5.716
-      polyols: 0.97
+      oligos: 17.141
+      fructose: 5.523
+      polyols: 0.828
       lactose: 0
     perServing:
       fructan_g: 2.888
-      gos_g: 0.903
-      excessFructose_g: 0.857
+      gos_g: 0.904
+      excessFructose_g: 0.828
       lactose_g: 0
-      sorbitol_g: 0.024
-      mannitol_g: 0.364
+      sorbitol_g: 0.023
+      mannitol_g: 0.308
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

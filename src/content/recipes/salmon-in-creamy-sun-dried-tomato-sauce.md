@@ -69,9 +69,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 400 ml reduced-fat coconut milk
@@ -111,19 +111,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2360
-    protein_g: 38.8
-    fat_g: 40
-    satFat_g: 16
-    carbs_g: 13.8
-    fiber_g: 3.1
-    sugar_g: 6.5
-    sodium_mg: 417
-    availableCarb_g: 10.7
+    energyKcal: 560
+    energyKj: 2345
+    protein_g: 37.2
+    fat_g: 40.6
+    satFat_g: 16.2
+    carbs_g: 13
+    fiber_g: 2.9
+    sugar_g: 6
+    sodium_mg: 416
+    availableCarb_g: 10.1
   glycemic:
-    gi: 35
-    gl: 4
+    gi: 34
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
@@ -136,55 +136,55 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 51.2
-    lim: 17.4
+    nrf: 32.5
+    nr: 50.2
+    lim: 17.7
     penalties:
-      satFat: 14.2
+      satFat: 14.4
       freeSugar: 0
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 46
+        pct: 44
       - name: "Parmesan"
         pct: 17
       - name: "reduced-fat coconut milk"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 186
     vitB12: 133
-    niacin: 79
+    niacin: 78
     selenium: 68
     vitD: 56
     vitB6: 56
     phosphorus: 47
-    copper: 47
+    copper: 46
     manganese: 46
     pantothenicAcid: 40
-    vitE: 39
+    vitE: 37
     vitA: 33
     riboflavin: 32
-    thiamin: 29
     calcium: 29
-    magnesium: 29
-    potassium: 27
+    thiamin: 28
+    magnesium: 28
+    potassium: 26
     iron: 24
     folate: 23
     choline: 23
-    vitC: 21
-    zinc: 18
+    vitC: 20
+    zinc: 17
   processing:
-    minimallyProcessedPct: 68.5
+    minimallyProcessedPct: 67.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -209,13 +209,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

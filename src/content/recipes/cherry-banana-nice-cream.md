@@ -64,8 +64,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1183
+    energyKcal: 294
+    energyKj: 1231
     protein_g: 3.2
     fat_g: 0.8
     satFat_g: 0.2
@@ -95,21 +95,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 39.5
-    lim: 17.1
+    nrf: 21.5
+    nr: 38
+    lim: 16.5
     penalties:
-      satFat: 0.4
-      freeSugar: 16.7
+      satFat: 0.3
+      freeSugar: 16.1
       sodium: 0
     coverage: 1
     energySources:
       - name: "frozen bananas"
-        pct: 37
+        pct: 38
       - name: "frozen pitted sweet cherries"
-        pct: 35
+        pct: 33
       - name: "raw honey"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,26 +131,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.598
+    load: 22.439
     ratios:
       oligos: 4.297
       fructose: 8.174
-      polyols: 16.275
+      polyols: 12.116
       lactose: 0
     perServing:
       fructan_g: 0.859
       gos_g: 0
       excessFructose_g: 1.226
       lactose_g: 0
-      sorbitol_g: 3.255
+      sorbitol_g: 2.423
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

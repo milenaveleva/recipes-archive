@@ -61,24 +61,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 452
+    energyKcal: 111
+    energyKj: 465
     protein_g: 4
     fat_g: 6.7
     satFat_g: 0.8
-    carbs_g: 10.1
-    fiber_g: 2.1
+    carbs_g: 9.7
+    fiber_g: 2
     sugar_g: 6.6
     sodium_mg: 34
-    availableCarb_g: 8
+    availableCarb_g: 7.8
   glycemic:
-    gi: 45
+    gi: 46
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 74
   nutriScore:
     grade: C
     points: 3
@@ -92,21 +92,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.7
-    nr: 68.5
-    lim: 15.9
+    nrf: 50.8
+    nr: 66.2
+    lim: 15.4
     penalties:
-      satFat: 3.7
-      freeSugar: 10.8
-      sodium: 1.4
+      satFat: 3.6
+      freeSugar: 10.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "sliced almonds"
         pct: 58
       - name: "honey"
-        pct: 20
+        pct: 21
       - name: "eggs"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -142,8 +142,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

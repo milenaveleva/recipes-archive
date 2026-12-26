@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
@@ -108,26 +108,26 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 143
-    energyKj: 600
+    energyKj: 599
     protein_g: 3.2
-    fat_g: 8.8
-    satFat_g: 1
-    carbs_g: 14.1
-    fiber_g: 2.3
-    sugar_g: 5.2
+    fat_g: 8.7
+    satFat_g: 1.1
+    carbs_g: 13.9
+    fiber_g: 2.2
+    sugar_g: 5.1
     sodium_mg: 3
-    availableCarb_g: 11.8
+    availableCarb_g: 11.7
   glycemic:
-    gi: 56
+    gi: 57
     gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 38
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.8
-    nr: 34.7
-    lim: 9.9
+    nrf: 24.7
+    nr: 34.8
+    lim: 10.2
     penalties:
-      satFat: 3.6
-      freeSugar: 6.1
+      satFat: 3.9
+      freeSugar: 6.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 27
       - name: "almond flour"

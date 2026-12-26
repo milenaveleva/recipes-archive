@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 61 g plant-based sour cream
@@ -98,7 +98,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -112,8 +112,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 612
+    energyKcal: 150
+    energyKj: 629
     protein_g: 2.5
     fat_g: 5
     satFat_g: 1
@@ -137,25 +137,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 0.2
-    nr: 22.9
-    lim: 22.7
+    nr: 22.5
+    lim: 22.3
     penalties:
-      satFat: 3.3
-      freeSugar: 18.3
-      sodium: 1.2
+      satFat: 3.4
+      freeSugar: 17.8
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 34
+        pct: 36
       - name: "brown rice flour"
-        pct: 27
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,24 +163,24 @@ nutrition:
   micronutrients:
     manganese: 22
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.6
+    ultraProcessedPct: 1.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.164
+    load: 2.235
     ratios:
       oligos: 0.091
-      fructose: 2.114
+      fructose: 2.184
       polyols: 0
       lactose: 0.01
     perServing:
       fructan_g: 0.005
       gos_g: 0.021
-      excessFructose_g: 0.845
+      excessFructose_g: 0.874
       lactose_g: 0.01
       sorbitol_g: 0
       mannitol_g: 0
@@ -190,6 +190,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

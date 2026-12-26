@@ -76,16 +76,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 126
-    energyKj: 529
+    energyKcal: 134
+    energyKj: 559
     protein_g: 4.1
     fat_g: 7.9
     satFat_g: 1.1
-    carbs_g: 11.9
+    carbs_g: 12.5
     fiber_g: 1.9
-    sugar_g: 3.6
+    sugar_g: 5.1
     sodium_mg: 15
-    availableCarb_g: 10
+    availableCarb_g: 10.6
   glycemic:
     gi: 39
     gl: 4
@@ -93,7 +93,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 14
   nutriScore:
     grade: B
     points: 2
@@ -108,19 +108,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.8
-    nr: 33.7
-    lim: 7.9
+    nrf: 24.4
+    nr: 31.9
+    lim: 7.5
     penalties:
-      satFat: 4.4
-      freeSugar: 2.9
+      satFat: 4.2
+      freeSugar: 2.8
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 68
+        pct: 66
       - name: "plant-based yogurt"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,24 +128,24 @@ nutrition:
     thiamin: 16
     manganese: 11
   processing:
-    minimallyProcessedPct: 75.8
-    ultraProcessedPct: 24.2
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 24.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.956
+    load: 1.959
     ratios:
       oligos: 1.581
-      fructose: 0.75
+      fructose: 0.755
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.252
       gos_g: 0.153
-      excessFructose_g: 0.112
+      excessFructose_g: 0.113
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

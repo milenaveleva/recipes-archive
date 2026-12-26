@@ -38,29 +38,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1193
-    protein_g: 5
-    fat_g: 7.1
+    energyKcal: 267
+    energyKj: 1118
+    protein_g: 4.8
+    fat_g: 6.9
     satFat_g: 1.1
-    carbs_g: 50.2
-    fiber_g: 2.7
+    carbs_g: 47.8
+    fiber_g: 2.6
     sugar_g: 1.6
     sodium_mg: 4
-    availableCarb_g: 47.5
+    availableCarb_g: 45.2
   glycemic:
-    gi: 68
-    gl: 32
+    gi: 67
+    gl: 31
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: 0
@@ -75,19 +75,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.8
-    nr: 19.8
-    lim: 2
+    nrf: 18.3
+    nr: 20.5
+    lim: 2.2
     penalties:
-      satFat: 1.9
+      satFat: 2.1
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
-        pct: 80
+        pct: 79
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -127,6 +127,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 30 g parmesan, grated
@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic, crushed
@@ -133,11 +133,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2394
-    protein_g: 18.1
-    fat_g: 36.7
-    satFat_g: 9.5
+    energyKcal: 565
+    energyKj: 2363
+    protein_g: 17.8
+    fat_g: 36.6
+    satFat_g: 9.9
     carbs_g: 44.3
     fiber_g: 6.5
     sugar_g: 3
@@ -163,33 +163,33 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 34.5
-    lim: 14.4
+    score: 3
+    band: low
+    nrf: 20.4
+    nr: 35.4
+    lim: 14.9
     penalties:
-      satFat: 8.3
+      satFat: 8.8
       freeSugar: 0
       sodium: 6.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 40
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 31
       - name: "ricotta"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 90
     selenium: 39
     copper: 36
+    vitE: 33
     riboflavin: 32
     phosphorus: 32
     vitK: 31
-    vitE: 29
     magnesium: 25
     zinc: 25
     thiamin: 22
@@ -198,14 +198,14 @@ nutrition:
     niacin: 19
     vitC: 18
     vitB12: 18
-    iron: 17
     pantothenicAcid: 16
+    iron: 16
     vitA: 15
     potassium: 13
     choline: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 78.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,17 +213,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.518
+    load: 5.542
     ratios:
-      oligos: 4.382
+      oligos: 4.378
       fructose: 2.091
       polyols: 0
-      lactose: 0.18
+      lactose: 0.236
     perServing:
-      fructan_g: 0.932
+      fructan_g: 0.931
       gos_g: 0.181
       excessFructose_g: 0.314
-      lactose_g: 0.18
+      lactose_g: 0.236
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -232,7 +232,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

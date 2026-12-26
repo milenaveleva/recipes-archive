@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 340 g kale, stems and leaves chopped
@@ -90,9 +90,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 90 ml lemon juice
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1617
-    protein_g: 18
+    energyKcal: 393
+    energyKj: 1644
+    protein_g: 17.9
     fat_g: 20.1
     satFat_g: 2.9
-    carbs_g: 42.7
+    carbs_g: 41.4
     fiber_g: 12.4
-    sugar_g: 4.2
+    sugar_g: 3.7
     sodium_mg: 95
-    availableCarb_g: 30.2
+    availableCarb_g: 29
   glycemic:
     gi: 27
     gl: 8
@@ -130,7 +130,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -7
@@ -138,26 +138,26 @@ nutrition:
     version: "2023"
     coverage: 0.75
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 8
     band: high
-    nrf: 69.4
-    nr: 74.6
-    lim: 5.2
+    nrf: 67.9
+    nr: 73
+    lim: 5.1
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 0.3
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 40
+        pct: 41
       - name: "white beans"
-        pct: 26
+        pct: 24
       - name: "marinated artichoke hearts"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,8 +166,8 @@ nutrition:
     vitK: 231
     copper: 98
     manganese: 77
-    vitC: 62
-    thiamin: 52
+    vitC: 61
+    thiamin: 51
     magnesium: 44
     folate: 31
     iron: 29
@@ -191,16 +191,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 70.413
+    load: 70.157
     ratios:
-      oligos: 70.08
-      fructose: 0.384
+      oligos: 69.825
+      fructose: 0.383
       polyols: 0.281
       lactose: 0
     perServing:
-      fructan_g: 10.752
-      gos_g: 3.834
-      excessFructose_g: 0.058
+      fructan_g: 10.7
+      gos_g: 3.835
+      excessFructose_g: 0.057
       lactose_g: 0
       sorbitol_g: 0.056
       mannitol_g: 0
@@ -212,7 +212,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

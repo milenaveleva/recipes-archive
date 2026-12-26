@@ -78,7 +78,7 @@ ingredients:
     quantity: 1
     item: horseradish root
     grams: 100
-    fdcId: 173472
+    fdcId: 81006270
     matchConfidence: high
     cooking: raw
   - raw: 2 onions
@@ -149,16 +149,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 45
-    energyKj: 187
-    protein_g: 1
+    energyKcal: 46
+    energyKj: 191
+    protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 10.1
+    carbs_g: 10.2
     fiber_g: 1.1
-    sugar_g: 7
-    sodium_mg: 101
-    availableCarb_g: 9
+    sugar_g: 6.9
+    sodium_mg: 87
+    availableCarb_g: 9.1
   glycemic:
     gi: 40
     gl: 4
@@ -181,26 +181,27 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.9
-    nr: 83.8
-    lim: 28.9
+    nrf: 64.8
+    nr: 91.8
+    lim: 26.9
     penalties:
       satFat: 0.6
-      freeSugar: 18.4
-      sodium: 9.9
+      freeSugar: 18
+      sodium: 8.3
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 34
       - name: "pickling cucumbers"
-        pct: 34
+        pct: 38
+      - name: "honey"
+        pct: 36
       - name: "carrots"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 15
     vitA: 10
+    vitC: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -210,28 +211,31 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.981
+    load: 3.991
     ratios:
-      oligos: 1.385
+      oligos: 1.387
       fructose: 2.689
-      polyols: 0.6
+      polyols: 0.608
       lactose: 0
     perServing:
       fructan_g: 0.26
       gos_g: 0.017
       excessFructose_g: 0.403
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.12
+      sorbitol_g: 0.011
+      mannitol_g: 0.111
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

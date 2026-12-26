@@ -126,7 +126,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -141,8 +141,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1480
+    energyKcal: 363
+    energyKj: 1520
     protein_g: 25.1
     fat_g: 12.7
     satFat_g: 2.2
@@ -166,24 +166,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 9
     band: excellent
-    nrf: 112.6
-    nr: 121.6
-    lim: 8.9
+    nrf: 109.7
+    nr: 118.5
+    lim: 8.8
     penalties:
       satFat: 3
       freeSugar: 0.8
-      sodium: 5.1
+      sodium: 5
     coverage: 1
     energySources:
       - name: "peanuts"
-        pct: 24
+        pct: 25
       - name: "canned tuna in its own juice"
         pct: 19
       - name: "raisins"
@@ -213,7 +213,7 @@ nutrition:
     choline: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 80.2
+    minimallyProcessedPct: 80.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -221,28 +221,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.633
+    load: 10.983
     ratios:
-      oligos: 5.686
+      oligos: 5.698
       fructose: 4.806
-      polyols: 0.567
-      lactose: 0.522
+      polyols: 2.928
+      lactose: 0.8
     perServing:
-      fructan_g: 1.121
+      fructan_g: 1.124
       gos_g: 0.073
       excessFructose_g: 0.721
-      lactose_g: 0.522
-      sorbitol_g: 0.027
-      mannitol_g: 0.2
+      lactose_g: 0.8
+      sorbitol_g: 0.134
+      mannitol_g: 1.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

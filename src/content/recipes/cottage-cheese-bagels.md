@@ -60,9 +60,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 216
-    energyKj: 905
-    protein_g: 13.1
+    energyKcal: 207
+    energyKj: 868
+    protein_g: 12.8
     fat_g: 5.8
     satFat_g: 1.6
     carbs_g: 28.1
@@ -72,7 +72,7 @@ nutrition:
     availableCarb_g: 24
   glycemic:
     gi: 65
-    gl: 15
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -91,17 +91,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
-    nr: 41.6
-    lim: 9.1
+    nrf: 33.6
+    nr: 43.1
+    lim: 9.5
     penalties:
-      satFat: 3.7
+      satFat: 3.9
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 62
+        pct: 61
       - name: "cottage cheese"
         pct: 23
       - name: "egg"
@@ -122,7 +122,7 @@ nutrition:
     calcium: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 77.4
+    minimallyProcessedPct: 77.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -147,7 +147,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 200 ml vegetable broth
@@ -173,59 +173,59 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 719
-    energyKj: 3010
-    protein_g: 46.1
-    fat_g: 49.4
-    satFat_g: 7.4
-    carbs_g: 25.2
-    fiber_g: 6
-    sugar_g: 6.7
-    sodium_mg: 312
-    availableCarb_g: 18.6
+    energyKcal: 702
+    energyKj: 2938
+    protein_g: 43.7
+    fat_g: 49.3
+    satFat_g: 8.1
+    carbs_g: 24
+    fiber_g: 5.8
+    sugar_g: 6.3
+    sodium_mg: 311
+    availableCarb_g: 17.6
   glycemic:
     gi: 37
-    gl: 7
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 33
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 5
     band: moderate
-    nrf: 38.5
-    nr: 45.6
-    lim: 7.1
+    nrf: 37.2
+    nr: 45
+    lim: 7.8
     penalties:
-      satFat: 5.1
+      satFat: 5.8
       freeSugar: 0.1
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 54
+        pct: 57
       - name: "whole sea bass (about 400 g each)"
-        pct: 30
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 148
-    vitK: 98
+    vitK: 97
     vitB6: 75
-    vitE: 59
     vitD: 55
+    vitE: 54
     vitC: 50
     phosphorus: 41
     magnesium: 34
@@ -237,13 +237,13 @@ nutrition:
     choline: 27
     vitB12: 25
     manganese: 21
-    iron: 20
-    copper: 19
+    copper: 20
     vitA: 18
+    iron: 18
     folate: 17
     zinc: 13
   processing:
-    minimallyProcessedPct: 99.7
+    minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -251,16 +251,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.349
+    load: 21.39
     ratios:
-      oligos: 18.341
-      fructose: 3.042
+      oligos: 18.339
+      fructose: 3.126
       polyols: 2.975
       lactose: 0
     perServing:
-      fructan_g: 3.542
+      fructan_g: 3.541
       gos_g: 0.127
-      excessFructose_g: 0.456
+      excessFructose_g: 0.469
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0.575
@@ -273,7 +273,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

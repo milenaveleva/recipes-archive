@@ -141,7 +141,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper to taste
@@ -152,19 +152,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1981
+    energyKcal: 478
+    energyKj: 2000
     protein_g: 27.4
     fat_g: 13.7
     satFat_g: 2
-    carbs_g: 69.3
+    carbs_g: 66.9
     fiber_g: 11
-    sugar_g: 5.7
+    sugar_g: 5.6
     sodium_mg: 270
-    availableCarb_g: 58.3
+    availableCarb_g: 55.9
   glycemic:
     gi: 49
-    gl: 29
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
@@ -172,7 +172,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -184,9 +184,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 46.3
-    lim: 4.5
+    nrf: 41.4
+    nr: 46
+    lim: 4.6
     penalties:
       satFat: 2.1
       freeSugar: 0
@@ -194,9 +194,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 56
+        pct: 54
       - name: "extra-firm tofu"
-        pct: 20
+        pct: 21
       - name: "olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -218,7 +218,7 @@ nutrition:
     vitB6: 23
     potassium: 16
   processing:
-    minimallyProcessedPct: 74.2
+    minimallyProcessedPct: 73
     ultraProcessedPct: 1.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -226,19 +226,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.725
+    load: 6.847
     ratios:
-      oligos: 4.688
-      fructose: 0.723
-      polyols: 3.351
+      oligos: 4.696
+      fructose: 0.735
+      polyols: 3.566
       lactose: 0
     perServing:
       fructan_g: 0.875
-      gos_g: 0.167
-      excessFructose_g: 0.108
+      gos_g: 0.169
+      excessFructose_g: 0.11
       lactose_g: 0
       sorbitol_g: 0.07
-      mannitol_g: 1.271
+      mannitol_g: 1.357
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

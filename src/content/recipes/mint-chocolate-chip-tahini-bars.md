@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: quick oats
     grams: 40
-    fdcId: 82032140
+    fdcId: 84006143
     matchConfidence: medium
     cooking: raw
   - raw: 22 g cocoa powder
@@ -73,19 +73,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 678
-    energyKj: 2838
-    protein_g: 28
-    fat_g: 43.2
+    energyKcal: 702
+    energyKj: 2937
+    protein_g: 28.3
+    fat_g: 43.1
     satFat_g: 8.5
-    carbs_g: 57.1
-    fiber_g: 10.6
-    sugar_g: 27.7
+    carbs_g: 57
+    fiber_g: 10.4
+    sugar_g: 27.6
     sodium_mg: 205
-    availableCarb_g: 42.5
+    availableCarb_g: 42.6
   glycemic:
     gi: 43
-    gl: 18
+    gl: 19
     giBand: low
     glBand: medium
     glBasis: portion
@@ -93,7 +93,7 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -104,12 +104,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 31
-    lim: 15.6
+    nrf: 15
+    nr: 30.1
+    lim: 15
     penalties:
-      satFat: 6.3
-      freeSugar: 8
+      satFat: 6
+      freeSugar: 7.7
       sodium: 1.3
     coverage: 1
     energySources:
@@ -125,35 +125,36 @@ nutrition:
     copper: 163
     thiamin: 84
     manganese: 69
-    phosphorus: 52
+    phosphorus: 51
     iron: 43
     zinc: 38
-    riboflavin: 32
-    magnesium: 32
+    magnesium: 33
+    riboflavin: 31
+    selenium: 31
     niacin: 29
     calcium: 27
-    folate: 20
+    folate: 19
     pantothenicAcid: 13
     potassium: 11
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 16.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.443
+    load: 11.481
     ratios:
-      oligos: 4.624
-      fructose: 9.131
+      oligos: 4.646
+      fructose: 9.158
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.608
+      fructan_g: 0.614
       gos_g: 0.78
-      excessFructose_g: 1.37
+      excessFructose_g: 1.374
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -167,9 +168,13 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

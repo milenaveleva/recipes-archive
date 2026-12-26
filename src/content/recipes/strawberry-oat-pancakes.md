@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 80
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp baking powder
@@ -81,7 +81,7 @@ ingredients:
     item: strawberries
     note: finely chopped
     grams: 55
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: fried
   - raw: 165 g strawberries, chopped
@@ -91,7 +91,7 @@ ingredients:
     item: strawberries
     note: chopped
     grams: 165
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 2 tsp arrowroot starch
@@ -127,19 +127,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2786
-    protein_g: 13.6
-    fat_g: 7.5
-    satFat_g: 1.2
-    carbs_g: 146.3
-    fiber_g: 14.4
-    sugar_g: 71.9
-    sodium_mg: 797
-    availableCarb_g: 131.8
+    energyKcal: 650
+    energyKj: 2721
+    protein_g: 12.8
+    fat_g: 6.5
+    satFat_g: 1
+    carbs_g: 139.6
+    fiber_g: 13.5
+    sugar_g: 71.2
+    sodium_mg: 795
+    availableCarb_g: 126.1
   glycemic:
     gi: 57
-    gl: 75
+    gl: 72
     giBand: medium
     glBand: high
     glBasis: portion
@@ -156,37 +156,42 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.6
-    nr: 52.2
-    lim: 21.6
+    score: 5
+    band: moderate
+    nrf: 34
+    nr: 56
+    lim: 22
     penalties:
-      satFat: 0.9
-      freeSugar: 15.5
-      sodium: 5.2
+      satFat: 0.8
+      freeSugar: 15.9
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 46
+        pct: 43
       - name: "raw honey"
-        pct: 29
+        pct: 32
       - name: "strawberries"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 105
-    phosphorus: 79
+    manganese: 143
+    vitC: 134
+    phosphorus: 98
     calcium: 59
-    manganese: 49
-    magnesium: 40
-    iron: 34
-    copper: 21
-    vitB6: 18
-    potassium: 18
-    vitE: 12
-    pantothenicAcid: 10
+    copper: 51
+    magnesium: 36
+    iron: 31
+    vitB6: 27
+    thiamin: 25
+    pantothenicAcid: 24
+    zinc: 23
+    potassium: 19
+    niacin: 14
+    selenium: 13
+    folate: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 98
     ultraProcessedPct: 2
@@ -196,27 +201,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.973
+    load: 24.941
     ratios:
-      oligos: 3.148
-      fructose: 28.398
-      polyols: 0
+      oligos: 3.266
+      fructose: 23.265
+      polyols: 0.043
       lactose: 0
     perServing:
-      fructan_g: 0.553
-      gos_g: 0.292
-      excessFructose_g: 4.26
+      fructan_g: 0.594
+      gos_g: 0.286
+      excessFructose_g: 3.49
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.009
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

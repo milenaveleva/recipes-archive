@@ -60,8 +60,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 310
+    energyKcal: 78
+    energyKj: 326
     protein_g: 1.7
     fat_g: 5.1
     satFat_g: 0.4
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.9
-    nr: 31.7
-    lim: 16.8
+    nrf: 14.2
+    nr: 30.2
+    lim: 16
     penalties:
-      satFat: 2.5
-      freeSugar: 13.9
+      satFat: 2.4
+      freeSugar: 13.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole shelled hazelnuts"
-        pct: 71
+        pct: 70
       - name: "honey"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

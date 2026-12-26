@@ -136,16 +136,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2364
-    protein_g: 15.7
+    energyKcal: 578
+    energyKj: 2419
+    protein_g: 15.5
     fat_g: 30.8
-    satFat_g: 3.5
+    satFat_g: 3.6
     carbs_g: 67.7
     fiber_g: 15.6
     sugar_g: 29.1
@@ -166,28 +166,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 7
-    band: high
-    nrf: 47.1
-    nr: 55.8
-    lim: 8.7
+    score: 6
+    band: moderate
+    nrf: 45.7
+    nr: 54.3
+    lim: 8.6
     penalties:
       satFat: 3.1
       freeSugar: 0.6
-      sodium: 4.9
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "walnuts"
         pct: 37
       - name: "spaghetti squash"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -201,9 +201,9 @@ nutrition:
     potassium: 44
     magnesium: 40
     thiamin: 38
-    vitE: 36
     iron: 36
     zinc: 36
+    vitE: 35
     phosphorus: 34
     folate: 32
     vitC: 29
@@ -212,7 +212,7 @@ nutrition:
     choline: 20
     calcium: 19
   processing:
-    minimallyProcessedPct: 90.3
+    minimallyProcessedPct: 89.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,19 +220,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.123
+    load: 31.522
     ratios:
-      oligos: 22.756
+      oligos: 22.759
       fructose: 1.204
-      polyols: 15.53
+      polyols: 16.322
       lactose: 0
     perServing:
-      fructan_g: 4.387
+      fructan_g: 4.388
       gos_g: 0.232
       excessFructose_g: 0.181
       lactose_g: 0
-      sorbitol_g: 0.104
-      mannitol_g: 6.108
+      sorbitol_g: 0.125
+      mannitol_g: 6.404
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -240,7 +240,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

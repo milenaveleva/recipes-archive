@@ -47,8 +47,8 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 9.1
-    fdcId: 171413
+    grams: 6.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 ml plant-based cooking cream
@@ -96,19 +96,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 882
-    energyKj: 3690
-    protein_g: 47.1
-    fat_g: 43.3
-    satFat_g: 11.1
-    carbs_g: 80.2
-    fiber_g: 13.9
-    sugar_g: 11.7
+    energyKcal: 839
+    energyKj: 3509
+    protein_g: 45.2
+    fat_g: 42.1
+    satFat_g: 11
+    carbs_g: 76.3
+    fiber_g: 13.6
+    sugar_g: 11
     sodium_mg: 180
-    availableCarb_g: 66.2
+    availableCarb_g: 62.8
   glycemic:
     gi: 42
-    gl: 28
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35
-    nr: 42.1
-    lim: 7.2
+    nrf: 36
+    nr: 43.5
+    lim: 7.5
     penalties:
-      satFat: 6.3
+      satFat: 6.5
       freeSugar: 0
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 32
+        pct: 33
       - name: "salmon fillet"
-        pct: 29
+        pct: 30
       - name: "plant-based cooking cream"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,9 +152,9 @@ nutrition:
     niacin: 108
     copper: 79
     vitB6: 68
-    vitK: 62
-    vitE: 60
+    vitK: 61
     thiamin: 59
+    vitE: 58
     phosphorus: 57
     vitD: 55
     pantothenicAcid: 51
@@ -168,8 +168,8 @@ nutrition:
     choline: 24
     potassium: 21
   processing:
-    minimallyProcessedPct: 77.2
-    ultraProcessedPct: 12.9
+    minimallyProcessedPct: 75.9
+    ultraProcessedPct: 13.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -193,12 +193,12 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

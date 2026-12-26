@@ -38,7 +38,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp oyster sauce
@@ -79,24 +79,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1440
-    protein_g: 20.6
-    fat_g: 17.8
-    satFat_g: 2.6
-    carbs_g: 29.9
+    energyKcal: 347
+    energyKj: 1453
+    protein_g: 20.5
+    fat_g: 17.7
+    satFat_g: 2.7
+    carbs_g: 28.8
     fiber_g: 4.5
     sugar_g: 2.6
     sodium_mg: 275
-    availableCarb_g: 25.4
+    availableCarb_g: 24.3
   glycemic:
-    gi: 56
-    gl: 14
-    giBand: medium
+    gi: 55
+    gl: 13
+    giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -3
@@ -110,19 +110,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.6
-    nr: 65.8
-    lim: 7.2
+    nrf: 57.5
+    nr: 64.8
+    lim: 7.3
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 42
+        pct: 44
       - name: "brown rice"
-        pct: 32
+        pct: 29
       - name: "garlic-infused olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,20 +132,20 @@ nutrition:
     calcium: 57
     copper: 56
     selenium: 42
+    vitB6: 33
+    thiamin: 32
     vitC: 25
     magnesium: 25
     phosphorus: 25
-    thiamin: 24
     vitA: 23
     zinc: 22
     folate: 21
     iron: 19
+    riboflavin: 18
     niacin: 16
-    vitB6: 14
-    riboflavin: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 56.8
+    minimallyProcessedPct: 54.3
     ultraProcessedPct: 1.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -153,9 +153,9 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.914
+    load: 0.917
     ratios:
-      oligos: 0.826
+      oligos: 0.83
       fructose: 0.007
       polyols: 0.168
       lactose: 0
@@ -170,6 +170,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

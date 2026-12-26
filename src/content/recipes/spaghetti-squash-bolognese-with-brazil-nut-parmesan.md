@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 70 g white mushrooms, sliced (optional)
@@ -143,19 +143,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1932
-    protein_g: 14
-    fat_g: 16.4
+    energyKcal: 482
+    energyKj: 2018
+    protein_g: 13.9
+    fat_g: 16.5
     satFat_g: 3.5
-    carbs_g: 76.2
-    fiber_g: 19.4
-    sugar_g: 33.4
-    sodium_mg: 169
-    availableCarb_g: 56.9
+    carbs_g: 79.2
+    fiber_g: 19
+    sugar_g: 35.5
+    sodium_mg: 166
+    availableCarb_g: 59.7
   glycemic:
-    gi: 29
-    gl: 16
+    gi: 28
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -175,44 +175,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.7
-    nr: 74.1
-    lim: 5.4
+    nrf: 70.3
+    nr: 75.4
+    lim: 5.1
     penalties:
-      satFat: 3.8
+      satFat: 3.6
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "spaghetti squash"
         pct: 40
       - name: "Brazil nuts"
-        pct: 27
+        pct: 25
       - name: "red onion"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 125
     manganese: 79
-    vitC: 67
+    vitC: 76
     pantothenicAcid: 65
     vitB6: 59
-    niacin: 56
-    magnesium: 50
-    thiamin: 46
-    potassium: 46
+    niacin: 55
+    magnesium: 49
+    potassium: 47
+    thiamin: 45
     riboflavin: 34
-    iron: 34
+    iron: 32
     phosphorus: 32
     folate: 28
     zinc: 28
+    vitE: 24
     calcium: 21
-    vitE: 17
+    vitA: 19
     vitK: 17
     selenium: 15
     choline: 13
-    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -222,19 +222,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 59.905
+    load: 59.714
     ratios:
-      oligos: 48.019
-      fructose: 10.38
-      polyols: 13.391
+      oligos: 48.079
+      fructose: 10.091
+      polyols: 13.178
       lactose: 0
     perServing:
-      fructan_g: 9.084
-      gos_g: 0.593
-      excessFructose_g: 1.557
+      fructan_g: 9.086
+      gos_g: 0.609
+      excessFructose_g: 1.514
       lactose_g: 0
       sorbitol_g: 0.035
-      mannitol_g: 5.321
+      mannitol_g: 5.236
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -242,7 +242,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

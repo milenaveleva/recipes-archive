@@ -78,9 +78,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil, for frying
@@ -90,8 +90,9 @@ ingredients:
     note: for frying
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
+    eatenFraction: 0.044
     cooking: fried
   - raw: 50 g Parmesan, grated
     quantity: 50
@@ -129,24 +130,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2441
-    protein_g: 17.5
-    fat_g: 24.3
-    satFat_g: 7.8
-    carbs_g: 75.7
-    fiber_g: 4.8
-    sugar_g: 8.3
+    energyKcal: 513
+    energyKj: 2145
+    protein_g: 17.1
+    fat_g: 18.3
+    satFat_g: 7
+    carbs_g: 72.6
+    fiber_g: 4.6
+    sugar_g: 8.1
     sodium_mg: 882
-    availableCarb_g: 69.7
+    availableCarb_g: 66.8
   glycemic:
     gi: 61
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 2
@@ -161,21 +162,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49
-    nr: 62.5
-    lim: 13.4
+    nrf: 55
+    nr: 69.6
+    lim: 14.5
     penalties:
-      satFat: 6.7
+      satFat: 6.9
       freeSugar: 0.2
-      sodium: 6.6
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 50
-      - name: "extra virgin olive oil"
-        pct: 17
+        pct: 52
       - name: "mozzarella"
-        pct: 11
+        pct: 13
+      - name: "extra virgin olive oil"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -187,20 +188,20 @@ nutrition:
     thiamin: 34
     vitA: 33
     phosphorus: 33
-    vitE: 31
     niacin: 31
     pantothenicAcid: 31
     zinc: 30
     riboflavin: 29
+    vitE: 24
     vitB12: 21
     calcium: 20
     folate: 17
-    vitK: 15
     iron: 14
     potassium: 13
+    vitK: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 80.1
+    minimallyProcessedPct: 77.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,17 +209,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.983
+    load: 8.027
     ratios:
-      oligos: 7.674
+      oligos: 7.681
       fructose: 0.389
       polyols: 0.213
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 1.336
-      gos_g: 0.284
+      gos_g: 0.285
       excessFructose_g: 0.058
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0.043
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

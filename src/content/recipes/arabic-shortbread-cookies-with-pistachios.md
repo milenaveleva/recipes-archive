@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 unsalted pistachios (or almonds)
@@ -54,11 +54,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 282
+    energyKcal: 69
+    energyKj: 287
     protein_g: 0.9
     fat_g: 3.9
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 7.8
     fiber_g: 0.6
     sugar_g: 3.4
@@ -74,7 +74,7 @@ nutrition:
     measuredGiPct: 46
   nutriScore:
     grade: D
-    points: 13
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -85,12 +85,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.9
-    nr: 17.6
-    lim: 13.7
+    nrf: 4
+    nr: 17.8
+    lim: 13.9
     penalties:
-      satFat: 3.9
-      freeSugar: 9.8
+      satFat: 4.3
+      freeSugar: 9.6
       sodium: 0
     coverage: 1
     energySources:
@@ -99,7 +99,7 @@ nutrition:
       - name: "whole spelt flour"
         pct: 31
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:

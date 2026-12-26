@@ -62,16 +62,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 332
+    energyKcal: 80
+    energyKj: 337
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 21.3
-    fiber_g: 1.5
-    sugar_g: 18.1
+    carbs_g: 20.4
+    fiber_g: 1.2
+    sugar_g: 17.8
     sodium_mg: 2
-    availableCarb_g: 19.8
+    availableCarb_g: 19.1
   glycemic:
     gi: 61
     gl: 12
@@ -93,19 +93,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -20.1
-    nr: 21.3
-    lim: 41.5
+    nrf: -21.2
+    nr: 19.8
+    lim: 40.9
     penalties:
       satFat: 0
-      freeSugar: 41.4
+      freeSugar: 40.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 77
+        pct: 82
       - name: "cranberries"
-        pct: 23
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -136,8 +136,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

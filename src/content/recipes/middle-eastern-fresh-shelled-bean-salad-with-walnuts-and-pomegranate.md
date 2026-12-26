@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 40 ml lemon juice (1 lemon)
@@ -153,19 +153,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 579
-    energyKj: 2422
-    protein_g: 22.2
-    fat_g: 33.5
-    satFat_g: 8.4
-    carbs_g: 51.4
-    fiber_g: 10.6
-    sugar_g: 6.8
+    energyKcal: 557
+    energyKj: 2329
+    protein_g: 21.1
+    fat_g: 33.4
+    satFat_g: 8.6
+    carbs_g: 47.9
+    fiber_g: 10.1
+    sugar_g: 6.9
     sodium_mg: 801
-    availableCarb_g: 40.8
+    availableCarb_g: 37.8
   glycemic:
     gi: 66
-    gl: 27
+    gl: 25
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -185,28 +185,28 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 38.2
-    lim: 13.5
+    nrf: 25
+    nr: 39.2
+    lim: 14.1
     penalties:
-      satFat: 7.3
+      satFat: 7.7
       freeSugar: 0.2
-      sodium: 6
-    coverage: 0.58
+      sodium: 6.3
+    coverage: 0.57
     energySources:
       - name: "fresh shelled borlotti beans"
-        pct: 33
+        pct: 30
       - name: "walnuts"
-        pct: 18
+        pct: 19
       - name: "feta"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 64
     vitK: 62
     manganese: 58
-    thiamin: 47
+    thiamin: 49
     riboflavin: 41
     vitB6: 32
     phosphorus: 30
@@ -218,12 +218,12 @@ nutrition:
     potassium: 23
     calcium: 22
     pantothenicAcid: 19
+    selenium: 18
     vitC: 17
-    selenium: 15
-    vitE: 13
+    vitE: 15
     niacin: 12
   processing:
-    minimallyProcessedPct: 82.5
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -231,16 +231,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.549
+    load: 8.551
     ratios:
       oligos: 7.366
-      fructose: 2.355
+      fructose: 2.358
       polyols: 0
       lactose: 0.011
     perServing:
       fructan_g: 1.362
       gos_g: 0.181
-      excessFructose_g: 0.353
+      excessFructose_g: 0.354
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0

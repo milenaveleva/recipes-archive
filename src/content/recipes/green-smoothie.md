@@ -78,8 +78,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
+    energyKcal: 223
+    energyKj: 935
     protein_g: 8.8
     fat_g: 10.4
     satFat_g: 5.4
@@ -103,25 +103,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 82.1
-    nr: 99.4
-    lim: 17.2
+    nrf: 80.3
+    nr: 97.1
+    lim: 16.8
     penalties:
-      satFat: 12.3
-      freeSugar: 3
+      satFat: 12
+      freeSugar: 2.9
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "pineapple"
-        pct: 30
+        pct: 31
       - name: "plain yoghurt"
-        pct: 21
+        pct: 20
       - name: "desiccated coconut"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,8 +147,8 @@ nutrition:
     vitB12: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 85.5
-    ultraProcessedPct: 14.5
+    minimallyProcessedPct: 85.8
+    ultraProcessedPct: 14.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

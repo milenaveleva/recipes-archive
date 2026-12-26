@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 160 g whole-wheat pasta, dry
@@ -115,19 +115,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2762
-    protein_g: 29.2
+    energyKcal: 646
+    energyKj: 2702
+    protein_g: 28.3
     fat_g: 27.3
     satFat_g: 9.6
-    carbs_g: 81.2
-    fiber_g: 12.4
-    sugar_g: 5.3
+    carbs_g: 78.1
+    fiber_g: 12.2
+    sugar_g: 5
     sodium_mg: 530
-    availableCarb_g: 68.5
+    availableCarb_g: 65.5
   glycemic:
     gi: 50
-    gl: 34
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
@@ -148,18 +148,18 @@ nutrition:
     score: 5
     band: moderate
     nrf: 38.3
-    nr: 49.1
-    lim: 10.7
+    nr: 49.3
+    lim: 11
     penalties:
-      satFat: 7.2
+      satFat: 7.5
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 43
       - name: "Parmesan"
-        pct: 13
+        pct: 12
       - name: "Gouda"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,8 +180,8 @@ nutrition:
     thiamin: 30
     pantothenicAcid: 26
     folate: 24
-    vitE: 22
     iron: 22
+    vitE: 19
     vitB12: 13
     vitA: 12
     potassium: 12
@@ -194,18 +194,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.481
+    load: 15.478
     ratios:
       oligos: 13.503
       fructose: 1.716
-      polyols: 2
-      lactose: 0.24
+      polyols: 1.845
+      lactose: 0.39
     perServing:
       fructan_g: 2.521
       gos_g: 0.306
       excessFructose_g: 0.257
-      lactose_g: 0.24
-      sorbitol_g: 0.4
+      lactose_g: 0.39
+      sorbitol_g: 0.369
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -217,6 +217,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

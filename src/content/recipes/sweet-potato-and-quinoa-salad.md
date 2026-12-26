@@ -87,9 +87,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -140,19 +140,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 510
-    energyKj: 2134
-    protein_g: 14.2
-    fat_g: 27.2
-    satFat_g: 4.1
-    carbs_g: 57.6
-    fiber_g: 10
-    sugar_g: 10.3
-    sodium_mg: 103
-    availableCarb_g: 47.6
+    energyKcal: 516
+    energyKj: 2159
+    protein_g: 13.9
+    fat_g: 28.2
+    satFat_g: 4.4
+    carbs_g: 57.1
+    fiber_g: 10.9
+    sugar_g: 10.2
+    sodium_mg: 102
+    availableCarb_g: 46.3
   glycemic:
     gi: 46
-    gl: 22
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
@@ -172,39 +172,39 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 49.4
-    lim: 6.6
+    nrf: 42.9
+    nr: 49.7
+    lim: 6.9
     penalties:
-      satFat: 4
+      satFat: 4.2
       freeSugar: 1.8
       sodium: 0.9
     coverage: 1
     energySources:
-      - name: "quinoa"
-        pct: 17
-      - name: "avocado"
-        pct: 16
       - name: "extra virgin olive oil"
+        pct: 18
+      - name: "quinoa"
+        pct: 16
+      - name: "avocado"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 72
+    copper: 70
     vitK: 69
-    copper: 69
     vitA: 40
     magnesium: 40
     folate: 38
     pantothenicAcid: 33
+    vitE: 31
     vitB6: 31
     phosphorus: 29
     vitC: 28
-    vitE: 28
     zinc: 25
     thiamin: 24
-    iron: 23
     potassium: 23
+    iron: 22
     riboflavin: 20
     niacin: 16
     choline: 11
@@ -221,7 +221,7 @@ nutrition:
     ratios:
       oligos: 3.813
       fructose: 1.949
-      polyols: 0.162
+      polyols: 0.163
       lactose: 0
     perServing:
       fructan_g: 0.618
@@ -237,7 +237,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -110,24 +110,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1867
-    protein_g: 28.4
-    fat_g: 21
+    energyKcal: 448
+    energyKj: 1872
+    protein_g: 28.1
+    fat_g: 20.9
     satFat_g: 3.1
-    carbs_g: 42.1
-    fiber_g: 9.7
-    sugar_g: 12.9
+    carbs_g: 39.6
+    fiber_g: 9.4
+    sugar_g: 12.3
     sodium_mg: 1839
-    availableCarb_g: 32.4
+    availableCarb_g: 30.2
   glycemic:
-    gi: 49
-    gl: 16
+    gi: 47
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 61
   nutriScore:
     grade: B
     points: 1
@@ -142,8 +142,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.2
-    nr: 78.2
+    nrf: 54.6
+    nr: 77.6
     lim: 23
     penalties:
       satFat: 3.4
@@ -152,11 +152,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 40
+        pct: 43
       - name: "sesame oil"
-        pct: 18
+        pct: 19
       - name: "potatoes"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,7 +179,7 @@ nutrition:
     potassium: 26
     folate: 20
   processing:
-    minimallyProcessedPct: 47.2
+    minimallyProcessedPct: 44.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -187,29 +187,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.435
+    load: 9.965
     ratios:
-      oligos: 8.699
-      fructose: 0.168
-      polyols: 1.305
+      oligos: 8.72
+      fructose: 0.118
+      polyols: 2.37
       lactose: 0
     perServing:
-      fructan_g: 1.569
-      gos_g: 0.285
-      excessFructose_g: 0.025
+      fructan_g: 1.571
+      gos_g: 0.288
+      excessFructose_g: 0.018
       lactose_g: 0
-      sorbitol_g: 0.015
-      mannitol_g: 0.246
+      sorbitol_g: 0.095
+      mannitol_g: 0.853
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

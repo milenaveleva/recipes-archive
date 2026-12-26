@@ -29,9 +29,9 @@ ingredients:
     quantity: 0.75
     unit: tsp
     item: extra virgin olive oil
-    grams: 3.8
+    grams: 3.4
     milliliters: 3.69669
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 250 g baby spinach
@@ -102,24 +102,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 599
-    protein_g: 5.1
-    fat_g: 5.1
+    energyKcal: 138
+    energyKj: 576
+    protein_g: 5
+    fat_g: 5
     satFat_g: 0.7
-    carbs_g: 21.1
-    fiber_g: 3.5
+    carbs_g: 19.8
+    fiber_g: 3.4
     sugar_g: 3.7
     sodium_mg: 752
-    availableCarb_g: 17.6
+    availableCarb_g: 16.4
   glycemic:
-    gi: 58
-    gl: 10
+    gi: 56
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 63
   nutriScore:
     grade: B
     points: 2
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 91.7
-    nr: 117.6
-    lim: 25.9
+    nrf: 94.8
+    nr: 121.7
+    lim: 27
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0.7
-      sodium: 22.8
+      sodium: 23.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 40
+        pct: 37
       - name: "plant-based cooking cream"
-        pct: 27
+        pct: 28
       - name: "baby spinach"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -163,26 +163,26 @@ nutrition:
     magnesium: 18
     potassium: 16
     riboflavin: 15
-    iron: 15
     thiamin: 14
+    iron: 14
   processing:
-    minimallyProcessedPct: 65.3
-    ultraProcessedPct: 26.5
+    minimallyProcessedPct: 63.2
+    ultraProcessedPct: 27.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.755
+    load: 8.763
     ratios:
-      oligos: 8.659
+      oligos: 8.667
       fructose: 0.191
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.57
-      gos_g: 0.162
+      gos_g: 0.163
       excessFructose_g: 0.029
       lactose_g: 0
       sorbitol_g: 0
@@ -193,6 +193,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

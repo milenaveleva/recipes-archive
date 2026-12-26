@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 60 g sunflower seeds
@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 170 g honey
@@ -92,16 +92,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 917
+    energyKcal: 224
+    energyKj: 936
     protein_g: 4.5
-    fat_g: 16.2
-    satFat_g: 4.2
-    carbs_g: 17
-    fiber_g: 3
-    sugar_g: 9.9
+    fat_g: 16.1
+    satFat_g: 4.3
+    carbs_g: 16.6
+    fiber_g: 2.9
+    sugar_g: 9.8
     sodium_mg: 5
-    availableCarb_g: 14
+    availableCarb_g: 13.7
   glycemic:
     gi: 59
     gl: 8
@@ -123,28 +123,28 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 30.7
-    lim: 18.1
+    nrf: 12
+    nr: 30
+    lim: 18
     penalties:
-      satFat: 9.5
-      freeSugar: 8.5
+      satFat: 9.6
+      freeSugar: 8.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 25
       - name: "honey"
-        pct: 16
-      - name: "rolled oats"
+        pct: 17
+      - name: "sesame seeds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 24
-    manganese: 21
+    manganese: 28
+    copper: 27
     vitE: 19
-    magnesium: 17
+    magnesium: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -154,15 +154,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.368
+    load: 4.373
     ratios:
-      oligos: 0.882
+      oligos: 0.892
       fructose: 3.927
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.148
-      gos_g: 0.117
+      fructan_g: 0.151
+      gos_g: 0.116
       excessFructose_g: 0.589
       lactose_g: 0
       sorbitol_g: 0
@@ -172,12 +172,16 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

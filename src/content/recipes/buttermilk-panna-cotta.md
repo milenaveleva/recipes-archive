@@ -94,7 +94,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 280
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 49 g honey
@@ -118,16 +118,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 780
+    energyKcal: 190
+    energyKj: 794
     protein_g: 3.2
-    fat_g: 8.3
+    fat_g: 8.2
     satFat_g: 0.9
-    carbs_g: 26.6
-    fiber_g: 1
-    sugar_g: 21.6
+    carbs_g: 25.8
+    fiber_g: 0.8
+    sugar_g: 21.4
     sodium_mg: 39
-    availableCarb_g: 25.6
+    availableCarb_g: 25
   glycemic:
     gi: 58
     gl: 15
@@ -143,53 +143,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 17.7
-    nr: 38.3
-    lim: 20.6
+    score: 3
+    band: low
+    nrf: 20.5
+    nr: 40.7
+    lim: 20.2
     penalties:
       satFat: 2.5
-      freeSugar: 17.1
+      freeSugar: 16.8
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 41
+        pct: 40
       - name: "honey"
-        pct: 31
+        pct: 33
       - name: "oat milk"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 25
+    vitC: 31
     vitE: 20
     manganese: 17
     copper: 12
   processing:
-    minimallyProcessedPct: 42.1
-    ultraProcessedPct: 57.9
+    minimallyProcessedPct: 42.8
+    ultraProcessedPct: 57.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.703
+    load: 7.615
     ratios:
       oligos: 1.23
-      fructose: 8.088
+      fructose: 6.999
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.069
       gos_g: 0.193
-      excessFructose_g: 1.213
+      excessFructose_g: 1.05
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -86,8 +86,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 441
+    energyKcal: 107
+    energyKj: 450
     protein_g: 3
     fat_g: 3.9
     satFat_g: 0.5
@@ -117,21 +117,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.2
-    nr: 35.9
-    lim: 11.7
+    nrf: 23.7
+    nr: 35.2
+    lim: 11.5
     penalties:
       satFat: 2.5
-      freeSugar: 8.3
-      sodium: 0.9
+      freeSugar: 8.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 42
+        pct: 41
       - name: "sliced almonds"
         pct: 32
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -165,10 +165,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

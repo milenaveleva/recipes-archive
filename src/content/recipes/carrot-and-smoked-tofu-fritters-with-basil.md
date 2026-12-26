@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -86,11 +86,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1219
+    energyKcal: 288
+    energyKj: 1203
     protein_g: 16.3
     fat_g: 17
-    satFat_g: 3.3
+    satFat_g: 3.5
     carbs_g: 19.3
     fiber_g: 3.8
     sugar_g: 4.3
@@ -117,21 +117,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.5
-    nr: 66.3
-    lim: 9.8
+    nrf: 56.7
+    nr: 66.8
+    lim: 10.1
     penalties:
-      satFat: 5.7
+      satFat: 6
       freeSugar: 0
-      sodium: 4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "smoked tofu"
         pct: 26
       - name: "eggs"
-        pct: 25
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -145,40 +145,40 @@ nutrition:
     riboflavin: 20
     pantothenicAcid: 18
     phosphorus: 18
-    vitE: 17
+    vitE: 16
     vitB12: 16
     iron: 16
     zinc: 14
     vitB6: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 74.4
+    minimallyProcessedPct: 74.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.26
+    load: 3.098
     ratios:
-      oligos: 1.881
+      oligos: 1.89
       fructose: 0.007
-      polyols: 0.75
+      polyols: 2.146
       lactose: 0
     perServing:
-      fructan_g: 0.335
+      fructan_g: 0.337
       gos_g: 0.139
       excessFructose_g: 0.001
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.15
+      sorbitol_g: 0.081
+      mannitol_g: 0.778
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

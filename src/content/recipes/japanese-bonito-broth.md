@@ -45,10 +45,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 4
-    energyKj: 16
-    protein_g: 0.8
-    fat_g: 0.1
+    energyKcal: 3
+    energyKj: 12
+    protein_g: 0.6
+    fat_g: 0
     satFat_g: 0
     carbs_g: 0
     fiber_g: 0
@@ -68,13 +68,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 166.4
-    nr: 181.7
-    lim: 15.3
+    nrf: 216.2
+    nr: 235.8
+    lim: 19.6
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 0
-      sodium: 11.7
+      sodium: 16.1
     coverage: 1
     energySources:
       - name: "dried bonito flakes"

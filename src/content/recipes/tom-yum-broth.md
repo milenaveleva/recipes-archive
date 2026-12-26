@@ -91,10 +91,10 @@ ingredients:
     cooking: boiled
   - raw: 4 tbsp fish sauce
     quantity: 4
-    unit: tbsp
+    unit: AU tbsp
     item: fish sauce
-    grams: 72
-    milliliters: 59.1472
+    grams: 97.4
+    milliliters: 80
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
@@ -109,16 +109,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 35
-    energyKj: 146
-    protein_g: 1.6
+    energyKcal: 39
+    energyKj: 165
+    protein_g: 1.8
     fat_g: 0.2
     satFat_g: 0.1
-    carbs_g: 7.8
+    carbs_g: 8
     fiber_g: 0.6
-    sugar_g: 5.8
-    sodium_mg: 1411
-    availableCarb_g: 7.3
+    sugar_g: 6
+    sodium_mg: 1743
+    availableCarb_g: 7.4
   glycemic:
     gi: 46
     gl: 3
@@ -126,39 +126,39 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 39
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -101
-    nr: 97.1
-    lim: 198.1
+    nrf: -118.9
+    nr: 93.1
+    lim: 212
     penalties:
-      satFat: 0.8
-      freeSugar: 21.5
-      sodium: 175.8
+      satFat: 0.7
+      freeSugar: 19
+      sodium: 192.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 31
+        pct: 30
       - name: "tomato paste"
-        pct: 29
+        pct: 28
       - name: "vegetable stock"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 36.3
+    minimallyProcessedPct: 36.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -166,15 +166,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.952
+    load: 1.963
     ratios:
-      oligos: 1.282
+      oligos: 1.305
       fructose: 1.311
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.244
-      gos_g: 0.013
+      fructan_g: 0.245
+      gos_g: 0.016
       excessFructose_g: 0.197
       lactose_g: 0
       sorbitol_g: 0

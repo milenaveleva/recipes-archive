@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 130 g cheddar cheese, grated
@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp sriracha sauce
@@ -144,11 +144,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 689
-    energyKj: 2882
-    protein_g: 24.7
+    energyKcal: 688
+    energyKj: 2877
+    protein_g: 24.4
     fat_g: 42
-    satFat_g: 13.5
+    satFat_g: 13.8
     carbs_g: 55.8
     fiber_g: 5.4
     sugar_g: 14.2
@@ -176,11 +176,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 51.7
-    lim: 16.2
+    nrf: 35.1
+    nr: 51.6
+    lim: 16.5
     penalties:
-      satFat: 9.8
+      satFat: 10
       freeSugar: 0.5
       sodium: 5.9
     coverage: 1
@@ -212,27 +212,27 @@ nutrition:
     thiamin: 21
     potassium: 21
     folate: 19
-    iron: 19
+    iron: 18
     magnesium: 16
     niacin: 11
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 74.4
+    ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.966
+    load: 9.973
     ratios:
-      oligos: 9.245
+      oligos: 9.253
       fructose: 1.398
       polyols: 0.001
       lactose: 0.043
     perServing:
       fructan_g: 1.779
-      gos_g: 0.07
+      gos_g: 0.072
       excessFructose_g: 0.21
       lactose_g: 0.043
       sorbitol_g: 0

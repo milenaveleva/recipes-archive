@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 balls burrata (125 g each)
@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -111,16 +111,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1843
-    protein_g: 14.4
+    energyKcal: 445
+    energyKj: 1862
+    protein_g: 14.5
     fat_g: 34
-    satFat_g: 12.2
-    carbs_g: 22.2
-    fiber_g: 7.1
-    sugar_g: 11.9
-    sodium_mg: 165
-    availableCarb_g: 14.9
+    satFat_g: 12.4
+    carbs_g: 23.7
+    fiber_g: 6.9
+    sugar_g: 12.7
+    sodium_mg: 163
+    availableCarb_g: 16.6
   glycemic:
     gi: 27
     gl: 4
@@ -136,24 +136,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 3
     band: low
-    nrf: 22.8
-    nr: 39
-    lim: 16.2
+    nrf: 25.5
+    nr: 41.8
+    lim: 16.3
     penalties:
-      satFat: 13.9
+      satFat: 14
       freeSugar: 0.7
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "balls burrata"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 27
       - name: "roasted pistachios"
@@ -162,46 +162,44 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 36
-    vitK: 33
     manganese: 33
-    vitC: 27
+    vitK: 32
+    vitC: 31
+    vitE: 25
+    vitA: 23
     vitB6: 22
-    vitE: 20
-    vitA: 19
     thiamin: 15
     calcium: 15
-    potassium: 14
-    magnesium: 13
+    potassium: 15
+    magnesium: 14
     pantothenicAcid: 12
     folate: 12
-    iron: 11
   processing:
-    minimallyProcessedPct: 54.5
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 55.2
+    ultraProcessedPct: 3.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.619
+    load: 5.218
     ratios:
-      oligos: 4.4
+      oligos: 4.412
       fructose: 1.602
-      polyols: 0.836
+      polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 0.597
-      gos_g: 0.448
+      fructan_g: 0.598
+      gos_g: 0.45
       excessFructose_g: 0.24
       lactose_g: 0
-      sorbitol_g: 0.167
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

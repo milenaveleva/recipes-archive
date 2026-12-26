@@ -34,8 +34,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 386
+    energyKcal: 98
+    energyKj: 412
     protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
@@ -65,19 +65,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.1
-    nr: 47
-    lim: 49.1
+    nrf: -2
+    nr: 44.1
+    lim: 46.1
     penalties:
       satFat: 0.1
-      freeSugar: 49
+      freeSugar: 46
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 70
+        pct: 71
       - name: "fresh orange juice"
-        pct: 30
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 ml vegetable broth
@@ -124,16 +124,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 991
-    protein_g: 5.8
+    energyKcal: 245
+    energyKj: 1026
+    protein_g: 5.6
     fat_g: 18.2
-    satFat_g: 2.4
-    carbs_g: 15.6
+    satFat_g: 2.6
+    carbs_g: 15.5
     fiber_g: 1.6
     sugar_g: 6.9
     sodium_mg: 595
-    availableCarb_g: 14
+    availableCarb_g: 13.9
   glycemic:
     gi: 40
     gl: 6
@@ -149,28 +149,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
-    nrf: 21.6
-    nr: 38.1
-    lim: 16.5
+    score: 2
+    band: poor
+    nrf: 19.6
+    nr: 35.9
+    lim: 16.3
     penalties:
-      satFat: 5.1
+      satFat: 5.4
       freeSugar: 0.4
-      sodium: 10.9
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 43
       - name: "plant-based cooking cream"
-        pct: 24
+        pct: 23
       - name: "cremini mushrooms"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,37 +179,37 @@ nutrition:
     riboflavin: 49
     pantothenicAcid: 39
     niacin: 29
-    vitE: 26
+    vitE: 25
     vitK: 20
     manganese: 20
-    thiamin: 16
     phosphorus: 16
     zinc: 16
+    thiamin: 15
     potassium: 15
     vitB6: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 62.4
-    ultraProcessedPct: 33.7
+    minimallyProcessedPct: 63.2
+    ultraProcessedPct: 32.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.8
+    load: 13.985
     ratios:
-      oligos: 10.857
+      oligos: 10.863
       fructose: 0.352
-      polyols: 5.535
+      polyols: 5.891
       lactose: 0
     perServing:
       fructan_g: 1.99
-      gos_g: 0.193
+      gos_g: 0.195
       excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
+      mannitol_g: 2.242
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

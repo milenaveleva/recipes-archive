@@ -44,7 +44,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 85 g quinoa, dry
@@ -229,24 +229,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1898
-    protein_g: 22.8
-    fat_g: 16.1
+    energyKcal: 447
+    energyKj: 1869
+    protein_g: 22.4
+    fat_g: 15.9
     satFat_g: 3.5
-    carbs_g: 60.5
-    fiber_g: 10.3
-    sugar_g: 16.8
+    carbs_g: 58.6
+    fiber_g: 10.2
+    sugar_g: 16.6
     sodium_mg: 163
-    availableCarb_g: 50.2
+    availableCarb_g: 48.4
   glycemic:
     gi: 40
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: -2
@@ -261,21 +261,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.1
-    nr: 58.5
-    lim: 7.4
+    nrf: 51.7
+    nr: 59.2
+    lim: 7.5
     penalties:
-      satFat: 3.8
-      freeSugar: 2
+      satFat: 3.9
+      freeSugar: 2.1
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 25
+        pct: 23
       - name: "quinoa"
-        pct: 22
+        pct: 21
       - name: "plain unsweetened Greek yogurt"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -291,11 +291,11 @@ nutrition:
     magnesium: 31
     zinc: 28
     vitB12: 26
+    selenium: 24
+    vitE: 23
     pantothenicAcid: 23
-    vitE: 22
     iron: 22
     potassium: 22
-    selenium: 20
     niacin: 18
     calcium: 16
     choline: 12
@@ -309,19 +309,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.183
+    load: 25.863
     ratios:
-      oligos: 21.725
-      fructose: 4.373
-      polyols: 0.414
-      lactose: 2.13
+      oligos: 21.678
+      fructose: 4.895
+      polyols: 0.208
+      lactose: 3.267
     perServing:
-      fructan_g: 3.57
-      gos_g: 1.109
-      excessFructose_g: 0.656
-      lactose_g: 2.13
+      fructan_g: 3.56
+      gos_g: 1.11
+      excessFructose_g: 0.734
+      lactose_g: 3.267
       sorbitol_g: 0.012
-      mannitol_g: 0.071
+      mannitol_g: 0.03
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -334,6 +334,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

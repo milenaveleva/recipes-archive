@@ -42,7 +42,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 74
-    energyKj: 311
+    energyKj: 310
     protein_g: 1.6
     fat_g: 0.5
     satFat_g: 0.1
@@ -66,15 +66,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 77.8
-    nr: 80.1
-    lim: 2.2
+    nrf: 78.1
+    nr: 80.4
+    lim: 2.3
     penalties:
       satFat: 0.3
       freeSugar: 0
@@ -82,11 +82,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "peaches"
-        pct: 79
+        pct: 82
       - name: "wild blueberries"
-        pct: 14
+        pct: 12
       - name: "celery stalks"
-        pct: 8
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

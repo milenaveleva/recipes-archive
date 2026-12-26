@@ -52,25 +52,25 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp white vinegar
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: white vinegar
-    grams: 29.8
-    milliliters: 29.5736
+    grams: 40.3
+    milliliters: 40
     fdcId: 172237
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 32
-    energyKj: 135
+    energyKj: 133
     protein_g: 1.7
     fat_g: 1.3
     satFat_g: 0.7
     carbs_g: 3.6
     fiber_g: 0.4
-    sugar_g: 2.3
+    sugar_g: 2.2
     sodium_mg: 18
-    availableCarb_g: 3.1
+    availableCarb_g: 3.2
   glycemic:
     gi: 22
     gl: 1
@@ -90,21 +90,21 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.9
-    nr: 80.5
-    lim: 13.7
+    nrf: 67.4
+    nr: 81.2
+    lim: 13.8
     penalties:
-      satFat: 11.3
+      satFat: 11.4
       freeSugar: 0
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "plain yoghurt"
-        pct: 68
+        pct: 69
       - name: "cucumber"
-        pct: 20
+        pct: 24
       - name: "chives"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -117,14 +117,14 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.6
+    load: 2.499
     ratios:
       oligos: 1.794
       fructose: 0.47
-      polyols: 0.219
+      polyols: 0.016
       lactose: 0.923
     perServing:
       fructan_g: 0.359
@@ -132,15 +132,13 @@ nutrition:
       excessFructose_g: 0.07
       lactose_g: 0.923
       sorbitol_g: 0
-      mannitol_g: 0.044
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

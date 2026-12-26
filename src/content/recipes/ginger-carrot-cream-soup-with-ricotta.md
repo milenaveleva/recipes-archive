@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 7 tbsp olive oil
@@ -82,7 +82,7 @@ ingredients:
     item: olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 400 ml water
@@ -133,29 +133,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1873
-    protein_g: 2.8
+    energyKcal: 446
+    energyKj: 1867
+    protein_g: 2.6
     fat_g: 39.7
-    satFat_g: 5.8
-    carbs_g: 22.3
-    fiber_g: 3.2
-    sugar_g: 8.9
-    sodium_mg: 103
-    availableCarb_g: 19
+    satFat_g: 6.5
+    carbs_g: 21.2
+    fiber_g: 3
+    sugar_g: 8.5
+    sodium_mg: 102
+    availableCarb_g: 18.1
   glycemic:
     gi: 55
-    gl: 11
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 4
@@ -163,24 +163,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 4
     band: low
-    nrf: 29.2
-    nr: 36.7
-    lim: 7.5
+    nrf: 27.9
+    nr: 36.1
+    lim: 8.2
     penalties:
-      satFat: 6.5
+      satFat: 7.2
       freeSugar: 0
       sodium: 1
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 47
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 28
       - name: "oat milk"
@@ -190,33 +190,32 @@ nutrition:
   micronutrients:
     vitA: 74
     vitE: 42
-    vitK: 31
+    vitK: 30
     manganese: 13
     vitB6: 12
     copper: 12
-    thiamin: 10
   processing:
-    minimallyProcessedPct: 87.8
-    ultraProcessedPct: 10.1
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 10.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.395
+    load: 6.211
     ratios:
-      oligos: 4.932
-      fructose: 0.035
-      polyols: 0.875
+      oligos: 4.942
+      fructose: 0.018
+      polyols: 2.503
       lactose: 0.017
     perServing:
-      fructan_g: 0.93
+      fructan_g: 0.932
       gos_g: 0.08
-      excessFructose_g: 0.005
+      excessFructose_g: 0.003
       lactose_g: 0.017
-      sorbitol_g: 0
-      mannitol_g: 0.175
+      sorbitol_g: 0.094
+      mannitol_g: 0.907
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -224,7 +223,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -232,7 +230,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp rosemary leaves, fresh
@@ -76,7 +76,7 @@ ingredients:
     note: for the mushrooms
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp poultry seasoning
@@ -98,24 +98,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1652
-    protein_g: 12.6
-    fat_g: 6
+    energyKcal: 372
+    energyKj: 1557
+    protein_g: 12
+    fat_g: 5.9
     satFat_g: 0.8
-    carbs_g: 76.8
-    fiber_g: 11.2
-    sugar_g: 11.6
+    carbs_g: 73.9
+    fiber_g: 10.9
+    sugar_g: 13.6
     sodium_mg: 32
-    availableCarb_g: 65.6
+    availableCarb_g: 60.9
   glycemic:
-    gi: 60
-    gl: 39
+    gi: 61
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -1
@@ -130,20 +130,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 58
-    lim: 1.3
+    nrf: 59.6
+    nr: 61
+    lim: 1.4
     penalties:
-      satFat: 1
+      satFat: 1.1
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 58
+        pct: 57
       - name: "onions"
-        pct: 20
-      - name: "mushrooms"
+        pct: 21
+      - name: "pine nuts"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -155,14 +155,14 @@ nutrition:
     riboflavin: 53
     manganese: 51
     niacin: 50
-    potassium: 43
+    potassium: 42
     thiamin: 33
     phosphorus: 29
     selenium: 28
-    magnesium: 27
+    magnesium: 26
     folate: 22
+    iron: 20
     zinc: 20
-    iron: 19
     choline: 13
     vitK: 11
   processing:
@@ -174,19 +174,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.167
+    load: 38.162
     ratios:
       oligos: 35.695
-      fructose: 1.182
-      polyols: 5.763
+      fructose: 0.024
+      polyols: 4.911
       lactose: 0
     perServing:
       fructan_g: 6.745
       gos_g: 0.405
-      excessFructose_g: 0.177
+      excessFructose_g: 0.004
       lactose_g: 0
-      sorbitol_g: 0.12
-      mannitol_g: 2.186
+      sorbitol_g: 0.118
+      mannitol_g: 1.847
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

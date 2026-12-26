@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 g honey
@@ -92,24 +92,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1564
-    protein_g: 11.1
+    energyKcal: 368
+    energyKj: 1541
+    protein_g: 10.7
     fat_g: 25.7
-    satFat_g: 7.9
+    satFat_g: 8
     carbs_g: 29
     fiber_g: 8.5
     sugar_g: 18.5
     sodium_mg: 271
-    availableCarb_g: 18.6
+    availableCarb_g: 17.6
   glycemic:
     gi: 35
-    gl: 7
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 69
   nutriScore:
     grade: B
     points: 2
@@ -124,11 +124,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.3
-    nr: 35.2
-    lim: 16
+    nrf: 19.4
+    nr: 35.8
+    lim: 16.3
     penalties:
-      satFat: 10.6
+      satFat: 10.9
       freeSugar: 2.2
       sodium: 3.2
     coverage: 0.87
@@ -153,13 +153,13 @@ nutrition:
     calcium: 14
     zinc: 14
     vitA: 13
+    vitE: 13
     magnesium: 13
-    vitE: 12
     vitK: 12
     potassium: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 68.1
+    minimallyProcessedPct: 67.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -167,18 +167,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.93
+    load: 34.824
     ratios:
       oligos: 0.209
       fructose: 24.65
-      polyols: 11.175
+      polyols: 10.069
       lactose: 0
     perServing:
       fructan_g: 0.046
       gos_g: 0.017
       excessFructose_g: 3.698
       lactose_g: 0
-      sorbitol_g: 2.235
+      sorbitol_g: 2.014
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -187,7 +187,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

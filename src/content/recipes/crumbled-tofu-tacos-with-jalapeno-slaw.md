@@ -193,8 +193,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1450
+    energyKcal: 357
+    energyKj: 1493
     protein_g: 21.1
     fat_g: 16.9
     satFat_g: 2.6
@@ -218,26 +218,26 @@ nutrition:
     version: "2023"
     coverage: 0.78
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 60
-    nr: 70.5
-    lim: 10.5
+    nrf: 58.2
+    nr: 68.4
+    lim: 10.2
     penalties:
-      satFat: 3.7
-      freeSugar: 0.2
-      sodium: 6.7
+      satFat: 3.6
+      freeSugar: 0.1
+      sodium: 6.5
     coverage: 0.78
     energySources:
       - name: "extra firm tofu"
-        pct: 35
+        pct: 37
       - name: "corn tortillas"
-        pct: 33
+        pct: 32
       - name: "avocado oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -263,7 +263,7 @@ nutrition:
     niacin: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 28.8
+    minimallyProcessedPct: 28.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -271,29 +271,29 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.467
+    load: 1.634
     ratios:
-      oligos: 0.851
+      oligos: 0.855
       fructose: 0.517
-      polyols: 0.226
-      lactose: 0.489
+      polyols: 0.29
+      lactose: 0.75
     perServing:
-      fructan_g: 0.079
+      fructan_g: 0.08
       gos_g: 0.161
       excessFructose_g: 0.078
-      lactose_g: 0.489
-      sorbitol_g: 0.03
-      mannitol_g: 0.015
+      lactose_g: 0.75
+      sorbitol_g: 0.038
+      mannitol_g: 0.078
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables

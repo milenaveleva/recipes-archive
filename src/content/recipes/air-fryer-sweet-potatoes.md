@@ -31,13 +31,13 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 142
-    energyKj: 593
+    energyKj: 595
     protein_g: 1.9
     fat_g: 3.5
     satFat_g: 0.5
@@ -67,11 +67,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 73
+    nrf: 72.8
     nr: 76.1
-    lim: 3.1
+    lim: 3.3
     penalties:
-      satFat: 1.7
+      satFat: 1.9
       freeSugar: 0
       sodium: 1.4
     coverage: 1
@@ -117,6 +117,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

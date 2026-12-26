@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 809
+    energyKcal: 192
+    energyKj: 805
     protein_g: 0.5
     fat_g: 19.6
     satFat_g: 1.5
@@ -131,7 +131,7 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.466
+    load: 1.467
     ratios:
       oligos: 0.164
       fructose: 1.379
@@ -151,8 +151,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

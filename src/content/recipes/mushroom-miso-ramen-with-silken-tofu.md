@@ -180,19 +180,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2044
-    protein_g: 28.6
-    fat_g: 10.4
+    energyKcal: 473
+    energyKj: 1977
+    protein_g: 27.8
+    fat_g: 10.1
     satFat_g: 1.5
-    carbs_g: 79.2
-    fiber_g: 17.1
-    sugar_g: 9.6
-    sodium_mg: 276
-    availableCarb_g: 62
+    carbs_g: 76.1
+    fiber_g: 16.9
+    sugar_g: 9
+    sodium_mg: 282
+    availableCarb_g: 59.1
   glycemic:
     gi: 46
-    gl: 29
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
@@ -200,7 +200,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -212,37 +212,37 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.6
-    nr: 61.6
-    lim: 4
+    nrf: 59
+    nr: 63.2
+    lim: 4.2
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat ramen noodles"
         pct: 58
       - name: "silken tofu"
-        pct: 16
+        pct: 15
       - name: "edamame"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 159
     selenium: 126
     copper: 110
-    thiamin: 70
+    thiamin: 75
     niacin: 62
     folate: 59
     magnesium: 59
+    vitB6: 56
     pantothenicAcid: 51
     zinc: 50
+    riboflavin: 48
     phosphorus: 47
     vitK: 46
-    riboflavin: 42
-    vitB6: 41
     iron: 32
     vitC: 24
     potassium: 24
@@ -250,7 +250,7 @@ nutrition:
     calcium: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.6
     ultraProcessedPct: 0.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -258,19 +258,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.574
+    load: 12.536
     ratios:
-      oligos: 11.574
-      fructose: 1.405
-      polyols: 0.595
+      oligos: 11.581
+      fructose: 1.415
+      polyols: 0.495
       lactose: 0
     perServing:
       fructan_g: 1.993
-      gos_g: 0.55
-      excessFructose_g: 0.211
+      gos_g: 0.552
+      excessFructose_g: 0.212
       lactose_g: 0
       sorbitol_g: 0.056
-      mannitol_g: 0.182
+      mannitol_g: 0.142
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -281,7 +281,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

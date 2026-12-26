@@ -96,13 +96,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1711
+    energyKcal: 411
+    energyKj: 1721
     protein_g: 4.9
     fat_g: 26.2
     satFat_g: 9.2
-    carbs_g: 42.5
-    fiber_g: 8.5
+    carbs_g: 43.8
+    fiber_g: 9.8
     sugar_g: 27.6
     sodium_mg: 24
     availableCarb_g: 34
@@ -116,7 +116,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -127,21 +127,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.9
-    nr: 33.3
-    lim: 19.4
+    nrf: 14.9
+    nr: 34.2
+    lim: 19.3
     penalties:
-      satFat: 11.3
-      freeSugar: 7.9
+      satFat: 11.2
+      freeSugar: 7.8
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 37
+        pct: 35
       - name: "ripe medium avocados"
-        pct: 29
+        pct: 30
       - name: "pitted dates"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,8 +162,8 @@ nutrition:
     riboflavin: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 51
-    ultraProcessedPct: 45.8
+    minimallyProcessedPct: 52.5
+    ultraProcessedPct: 44.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

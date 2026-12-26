@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 3 1/2 tbsp extra virgin olive oil
@@ -107,7 +107,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -151,24 +151,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 645
-    energyKj: 2697
-    protein_g: 22.9
+    energyKcal: 636
+    energyKj: 2663
+    protein_g: 22.2
     fat_g: 34.5
-    satFat_g: 12.1
-    carbs_g: 66.6
+    satFat_g: 12.4
+    carbs_g: 65
     fiber_g: 11.3
     sugar_g: 16.4
     sodium_mg: 646
-    availableCarb_g: 55.2
+    availableCarb_g: 53.6
   glycemic:
     gi: 51
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 18
+    measuredGiPct: 19
   nutriScore:
     grade: B
     points: 2
@@ -181,21 +181,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26.1
-    nr: 39.9
-    lim: 13.7
+    nrf: 26.3
+    nr: 40.5
+    lim: 14.1
     penalties:
-      satFat: 9.4
+      satFat: 9.7
       freeSugar: 0
       sodium: 4.4
     coverage: 1
     energySources:
       - name: "polenta"
-        pct: 27
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "mozzarella"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -204,44 +204,44 @@ nutrition:
     copper: 53
     manganese: 50
     phosphorus: 37
+    vitE: 36
     riboflavin: 36
-    vitE: 34
     calcium: 32
     thiamin: 31
     vitB6: 31
     zinc: 31
-    vitK: 29
     magnesium: 29
+    vitK: 28
     selenium: 28
     niacin: 26
     vitB12: 23
     pantothenicAcid: 22
     vitA: 21
-    iron: 21
+    iron: 20
     potassium: 20
     vitC: 16
     folate: 16
   processing:
-    minimallyProcessedPct: 58.2
-    ultraProcessedPct: 8.8
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 8.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.547
+    load: 8.182
     ratios:
       oligos: 7.074
       fructose: 2.103
-      polyols: 0.825
-      lactose: 0.019
+      polyols: 0
+      lactose: 0.113
     perServing:
       fructan_g: 1.34
       gos_g: 0.105
       excessFructose_g: 0.315
-      lactose_g: 0.019
-      sorbitol_g: 0.165
+      lactose_g: 0.113
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -250,7 +250,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

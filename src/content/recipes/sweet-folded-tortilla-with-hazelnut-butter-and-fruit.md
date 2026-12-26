@@ -58,8 +58,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2188
+    energyKcal: 516
+    energyKj: 2160
     protein_g: 12.9
     fat_g: 28.7
     satFat_g: 5.4
@@ -89,19 +89,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
-    nr: 42.4
-    lim: 9.6
+    nrf: 33.2
+    nr: 43
+    lim: 9.7
     penalties:
       satFat: 5.2
       freeSugar: 1.7
       sodium: 2.8
     coverage: 1
     energySources:
-      - name: "whole-wheat tortillas"
-        pct: 30
       - name: "plain hazelnut butter"
-        pct: 30
+        pct: 32
+      - name: "whole-wheat tortillas"
+        pct: 28
       - name: "oat biscuits"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -125,7 +125,7 @@ nutrition:
     potassium: 14
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 46.5
+    minimallyProcessedPct: 48
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -133,18 +133,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.973
+    load: 3.994
     ratios:
       oligos: 2.796
       fructose: 2.042
-      polyols: 0.313
+      polyols: 0.355
       lactose: 0
     perServing:
       fructan_g: 0.568
       gos_g: 0.169
       excessFructose_g: 0.306
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.009
       mannitol_g: 0.063
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -153,6 +153,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

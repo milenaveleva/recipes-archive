@@ -71,8 +71,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 337
+    energyKcal: 86
+    energyKj: 360
     protein_g: 0.7
     fat_g: 3.5
     satFat_g: 3
@@ -96,31 +96,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -10.1
-    nr: 23.5
-    lim: 33.6
+    nrf: -9.5
+    nr: 22.1
+    lim: 31.5
     penalties:
-      satFat: 18.8
-      freeSugar: 14.7
+      satFat: 17.6
+      freeSugar: 13.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
         pct: 33
       - name: "ripe bananas"
-        pct: 33
+        pct: 32
       - name: "honey"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 67.4
+    minimallyProcessedPct: 67.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -128,18 +128,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.788
+    load: 2.809
     ratios:
       oligos: 0.615
       fructose: 2.481
-      polyols: 0
+      polyols: 0.021
       lactose: 0
     perServing:
       fructan_g: 0.128
       gos_g: 0.006
       excessFructose_g: 0.372
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -147,6 +147,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
@@ -97,10 +97,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 807
+    energyKcal: 197
+    energyKj: 825
     protein_g: 2.3
-    fat_g: 5.9
+    fat_g: 5.8
     satFat_g: 0.9
     carbs_g: 34.4
     fiber_g: 1.6
@@ -122,23 +122,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -1.6
-    nr: 18.6
-    lim: 20.2
+    nrf: -1.5
+    nr: 18.5
+    lim: 19.9
     penalties:
-      satFat: 2.2
-      freeSugar: 16.4
+      satFat: 2.4
+      freeSugar: 16
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 30
+        pct: 32
       - name: "brown rice flour"
         pct: 25
       - name: "extra virgin olive oil"
@@ -150,7 +150,7 @@ nutrition:
     phosphorus: 12
   processing:
     minimallyProcessedPct: 96.2
-    ultraProcessedPct: 1.6
+    ultraProcessedPct: 1.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -175,7 +175,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

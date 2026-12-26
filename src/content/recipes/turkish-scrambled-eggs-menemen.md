@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 eggs
@@ -96,11 +96,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
-    protein_g: 14
+    energyKcal: 295
+    energyKj: 1236
+    protein_g: 13.9
     fat_g: 23.4
-    satFat_g: 5.1
+    satFat_g: 5.3
     carbs_g: 8.4
     fiber_g: 2.3
     sugar_g: 4.3
@@ -128,31 +128,31 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.1
-    nr: 60.8
-    lim: 10.7
+    nrf: 49.4
+    nr: 60.5
+    lim: 11.2
     penalties:
-      satFat: 8.5
+      satFat: 9
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 62
     selenium: 56
-    vitK: 49
+    vitK: 48
     choline: 47
     riboflavin: 37
     vitB12: 32
     pantothenicAcid: 27
-    vitE: 23
     vitA: 22
+    vitE: 21
     vitB6: 21
     phosphorus: 19
     copper: 18
@@ -186,11 +186,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -165,18 +165,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 780
-    protein_g: 2.3
+    energyKcal: 184
+    energyKj: 771
+    protein_g: 2.2
     fat_g: 4.1
     satFat_g: 3.2
-    carbs_g: 36.2
-    fiber_g: 1.6
-    sugar_g: 26
+    carbs_g: 35.4
+    fiber_g: 1.5
+    sugar_g: 25.8
     sodium_mg: 2323
-    availableCarb_g: 34.6
+    availableCarb_g: 33.8
   glycemic:
-    gi: 50
+    gi: 51
     gl: 17
     giBand: low
     glBand: low
@@ -197,21 +197,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -36.1
-    nr: 43.6
-    lim: 79.7
+    nrf: -36.7
+    nr: 43.9
+    lim: 80.6
     penalties:
-      satFat: 8.6
-      freeSugar: 17
-      sodium: 54.2
+      satFat: 8.7
+      freeSugar: 17.1
+      sodium: 54.8
     coverage: 1
     energySources:
       - name: "coconut aminos"
-        pct: 38
+        pct: 35
       - name: "raw honey"
-        pct: 17
+        pct: 19
       - name: "reduced-fat coconut milk"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -223,7 +223,7 @@ nutrition:
     manganese: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 32
+    minimallyProcessedPct: 32.7
     ultraProcessedPct: 3.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -231,26 +231,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.331
+    load: 11.247
     ratios:
-      oligos: 8.885
-      fructose: 3.986
-      polyols: 0.905
+      oligos: 8.904
+      fructose: 3.911
+      polyols: 0.775
       lactose: 0
     perServing:
-      fructan_g: 1.719
-      gos_g: 0.096
-      excessFructose_g: 0.598
+      fructan_g: 1.72
+      gos_g: 0.099
+      excessFructose_g: 0.587
       lactose_g: 0
-      sorbitol_g: 0.008
-      mannitol_g: 0.172
+      sorbitol_g: 0.026
+      mannitol_g: 0.285
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

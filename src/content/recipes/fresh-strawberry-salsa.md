@@ -21,7 +21,7 @@ ingredients:
     item: fresh strawberries
     note: finely chopped
     grams: 340
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 12 g coriander, fresh, finely chopped
@@ -92,12 +92,12 @@ nutrition:
     energyKcal: 16
     energyKj: 68
     protein_g: 0.4
-    fat_g: 0.2
+    fat_g: 0.1
     satFat_g: 0
     carbs_g: 3.9
     fiber_g: 1
-    sugar_g: 2.4
-    sodium_mg: 2
+    sugar_g: 2.7
+    sodium_mg: 1
     availableCarb_g: 2.9
   glycemic:
     gi: 39
@@ -121,42 +121,42 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 172.2
-    nr: 175.5
-    lim: 3.3
+    nrf: 174.8
+    nr: 177.8
+    lim: 3
     penalties:
-      satFat: 0.4
+      satFat: 0.2
       freeSugar: 2.4
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "fresh strawberries"
-        pct: 84
+        pct: 82
       - name: "spring onion greens"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 30
+    vitC: 38
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.664
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.672
     ratios:
       oligos: 0.367
-      fructose: 1.48
+      fructose: 0.488
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.069
       gos_g: 0.004
-      excessFructose_g: 0.222
+      excessFructose_g: 0.073
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

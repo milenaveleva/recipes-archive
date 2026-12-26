@@ -54,8 +54,8 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 25
-    fdcId: 171413
+    grams: 27
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp fresh thyme
@@ -122,15 +122,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2599
+    energyKcal: 638
+    energyKj: 2668
     protein_g: 20.1
-    fat_g: 49
-    satFat_g: 11.7
+    fat_g: 50.9
+    satFat_g: 12.4
     carbs_g: 29.7
     fiber_g: 9.7
     sugar_g: 20.2
-    sodium_mg: 503
+    sodium_mg: 502
     availableCarb_g: 19.7
   glycemic:
     gi: 28
@@ -147,24 +147,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 2
     band: poor
-    nrf: 19.7
+    nrf: 19.5
     nr: 32.6
-    lim: 12.9
+    lim: 13.1
     penalties:
-      satFat: 9.4
+      satFat: 9.7
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 38
       - name: "fresh goat cheese"
         pct: 14
       - name: "vegetable oil"
@@ -173,8 +173,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 76
-    copper: 47
-    vitE: 46
+    vitE: 52
+    copper: 48
     vitD: 43
     vitK: 39
     selenium: 39
@@ -191,29 +191,28 @@ nutrition:
     choline: 14
     thiamin: 13
     calcium: 10
-    iron: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 73.1
+    minimallyProcessedPct: 74.1
     ultraProcessedPct: 3.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.681
+    load: 4.031
     ratios:
       oligos: 0.409
       fructose: 2.857
-      polyols: 1.65
+      polyols: 0
       lactose: 1.94
     perServing:
       fructan_g: 0.026
       gos_g: 0.056
       excessFructose_g: 0.428
       lactose_g: 1.94
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"

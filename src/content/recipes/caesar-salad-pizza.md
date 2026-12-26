@@ -142,29 +142,29 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 75
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1866
-    protein_g: 8.7
+    energyKcal: 465
+    energyKj: 1947
+    protein_g: 8.8
     fat_g: 10.7
     satFat_g: 1.9
-    carbs_g: 85
-    fiber_g: 9.1
-    sugar_g: 10.4
-    sodium_mg: 63
-    availableCarb_g: 75.9
+    carbs_g: 87.8
+    fiber_g: 8.9
+    sugar_g: 10.8
+    sodium_mg: 62
+    availableCarb_g: 78.9
   glycemic:
     gi: 56
-    gl: 43
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 41
+    measuredGiPct: 39
   nutriScore:
     grade: A
     points: -1
@@ -172,18 +172,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 7
     band: high
-    nrf: 61
-    nr: 63.9
-    lim: 2.9
+    nrf: 59.8
+    nr: 62.6
+    lim: 2.8
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0.2
       sodium: 0.6
     coverage: 1
@@ -193,22 +193,22 @@ nutrition:
       - name: "cashews"
         pct: 28
       - name: "sweet potato"
-        pct: 26
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 97
+    vitA: 99
     vitK: 92
     copper: 92
     manganese: 53
-    vitC: 45
+    vitC: 47
     folate: 41
     vitB6: 32
     magnesium: 31
     pantothenicAcid: 28
     thiamin: 26
-    iron: 23
     potassium: 23
+    iron: 22
     phosphorus: 22
     zinc: 21
     riboflavin: 16
@@ -224,9 +224,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.723
+    load: 15.725
     ratios:
-      oligos: 13.932
+      oligos: 13.934
       fructose: 3.582
       polyols: 0
       lactose: 0

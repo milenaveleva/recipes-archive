@@ -54,7 +54,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 20 g coriander, fresh
@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 150 g tortilla chips
@@ -102,16 +102,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1665
-    protein_g: 26.7
-    fat_g: 19.2
-    satFat_g: 2.4
-    carbs_g: 32.7
-    fiber_g: 3.4
-    sugar_g: 4.3
+    energyKcal: 371
+    energyKj: 1553
+    protein_g: 26.8
+    fat_g: 15.4
+    satFat_g: 1.9
+    carbs_g: 33.1
+    fiber_g: 3.5
+    sugar_g: 4.5
     sodium_mg: 95
-    availableCarb_g: 29.3
+    availableCarb_g: 29.6
   glycemic:
     gi: 32
     gl: 9
@@ -127,77 +127,77 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.4
-    nr: 40.4
-    lim: 5
+    nrf: 40.1
+    nr: 44.7
+    lim: 4.6
     penalties:
-      satFat: 3
-      freeSugar: 0.9
-      sodium: 1
+      satFat: 2.5
+      freeSugar: 1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "tortilla chips"
-        pct: 45
+        pct: 50
       - name: "fresh sea bass fillet"
-        pct: 30
-      - name: "red chilli"
+        pct: 31
+      - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 84
     vitD: 35
-    vitB6: 34
-    vitE: 25
+    vitB6: 35
     vitK: 25
-    pantothenicAcid: 24
+    pantothenicAcid: 25
+    vitE: 23
     magnesium: 22
     phosphorus: 22
+    vitC: 20
     vitB12: 16
     thiamin: 15
     riboflavin: 15
     choline: 15
-    vitC: 14
     niacin: 14
-    potassium: 12
+    potassium: 13
+    copper: 10
   processing:
-    minimallyProcessedPct: 55
-    ultraProcessedPct: 45
+    minimallyProcessedPct: 49.7
+    ultraProcessedPct: 50.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.59
+    load: 5.388
     ratios:
       oligos: 4.753
-      fructose: 1.217
-      polyols: 0.457
+      fructose: 1.233
+      polyols: 0.037
       lactose: 0
     perServing:
       fructan_g: 0.896
       gos_g: 0.055
-      excessFructose_g: 0.183
+      excessFructose_g: 0.185
       lactose_g: 0
-      sorbitol_g: 0.016
-      mannitol_g: 0.075
+      sorbitol_g: 0.002
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

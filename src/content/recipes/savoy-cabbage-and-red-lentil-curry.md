@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -160,19 +160,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2895
-    protein_g: 22.8
-    fat_g: 19.7
+    energyKcal: 664
+    energyKj: 2777
+    protein_g: 22.1
+    fat_g: 19.4
     satFat_g: 9.4
-    carbs_g: 111.6
-    fiber_g: 13.7
-    sugar_g: 9.7
+    carbs_g: 106.8
+    fiber_g: 13.4
+    sugar_g: 9.5
     sodium_mg: 224
-    availableCarb_g: 97.7
+    availableCarb_g: 93.3
   glycemic:
     gi: 53
-    gl: 52
+    gl: 50
     giBand: low
     glBand: high
     glBasis: meal
@@ -190,23 +190,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 40.1
-    lim: 8.2
+    score: 5
+    band: moderate
+    nrf: 32.7
+    nr: 41.3
+    lim: 8.6
     penalties:
-      satFat: 6.8
+      satFat: 7.1
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 42
+        pct: 41
       - name: "red lentils"
-        pct: 26
+        pct: 25
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -225,10 +225,10 @@ nutrition:
     selenium: 28
     pantothenicAcid: 25
     potassium: 23
-    vitE: 22
+    vitE: 21
     riboflavin: 16
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 81.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -236,18 +236,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.988
+    load: 10.895
     ratios:
       oligos: 9.539
-      fructose: 2.41
-      polyols: 0.488
+      fructose: 2.377
+      polyols: 0.335
       lactose: 0
     perServing:
       fructan_g: 1.613
       gos_g: 0.568
-      excessFructose_g: 0.361
+      excessFructose_g: 0.356
       lactose_g: 0
-      sorbitol_g: 0.098
+      sorbitol_g: 0.067
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

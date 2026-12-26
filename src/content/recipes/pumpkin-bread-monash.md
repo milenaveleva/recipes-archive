@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g honey
@@ -129,11 +129,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1152
+    energyKcal: 282
+    energyKj: 1181
     protein_g: 4.4
     fat_g: 10.7
-    satFat_g: 1.8
+    satFat_g: 1.9
     carbs_g: 42.6
     fiber_g: 1.6
     sugar_g: 21.1
@@ -149,12 +149,12 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -162,12 +162,12 @@ nutrition:
     score: 1
     band: poor
     nrf: 6.1
-    nr: 23.9
-    lim: 17.8
+    nr: 23.6
+    lim: 17.6
     penalties:
-      satFat: 3.2
-      freeSugar: 11.9
-      sodium: 2.6
+      satFat: 3.4
+      freeSugar: 11.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -175,7 +175,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "honey"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -183,15 +183,15 @@ nutrition:
     vitA: 15
     copper: 14
     phosphorus: 13
+    vitE: 12
     magnesium: 12
     pantothenicAcid: 11
     vitB6: 11
-    vitE: 10
     niacin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 91.5
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 91.7
+    ultraProcessedPct: 1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -219,6 +219,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 g cocoa powder, unsweetened
@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 116
-    energyKj: 485
+    energyKcal: 120
+    energyKj: 503
     protein_g: 2.1
     fat_g: 10.8
     satFat_g: 1.1
@@ -82,8 +82,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 66
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -94,19 +94,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.1
-    nr: 33.3
+    nrf: 24.3
+    nr: 32.4
     lim: 8.2
     penalties:
       satFat: 4.7
-      freeSugar: 3.5
+      freeSugar: 3.4
       sodium: 0
     coverage: 1
     energySources:
       - name: "hazelnuts"
         pct: 68
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "honey"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -114,7 +114,7 @@ nutrition:
   micronutrients:
     manganese: 35
     copper: 28
-    vitE: 15
+    vitE: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -142,7 +142,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

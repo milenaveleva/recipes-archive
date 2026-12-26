@@ -39,7 +39,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -51,15 +51,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 305
+    energyKcal: 72
+    energyKj: 303
     protein_g: 0.7
     fat_g: 4.7
-    satFat_g: 0.6
+    satFat_g: 0.7
     carbs_g: 7.9
     fiber_g: 2.2
     sugar_g: 3.8
-    sodium_mg: 53
+    sodium_mg: 52
     availableCarb_g: 5.7
   glycemic:
     gi: 37
@@ -83,19 +83,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 138.5
-    nr: 146.7
-    lim: 8.1
+    nrf: 139.6
+    nr: 148.3
+    lim: 8.7
     penalties:
-      satFat: 4.5
+      satFat: 5
       freeSugar: 0.5
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 55
+        pct: 56
       - name: "carrots"
-        pct: 43
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -107,27 +107,27 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.338
+    load: 2.696
     ratios:
-      oligos: 0.93
+      oligos: 0.939
       fructose: 0.057
-      polyols: 0.758
+      polyols: 2.17
       lactose: 0
     perServing:
-      fructan_g: 0.18
+      fructan_g: 0.181
       gos_g: 0.006
       excessFructose_g: 0.009
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.152
+      sorbitol_g: 0.081
+      mannitol_g: 0.786
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

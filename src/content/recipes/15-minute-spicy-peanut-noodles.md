@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 340 g creamy peanut butter
@@ -125,24 +125,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 755
-    energyKj: 3161
+    energyKcal: 766
+    energyKj: 3206
     protein_g: 22
     fat_g: 39.8
     satFat_g: 7.2
-    carbs_g: 86.2
+    carbs_g: 83.2
     fiber_g: 6.5
     sugar_g: 13
     sodium_mg: 810
-    availableCarb_g: 79.7
+    availableCarb_g: 76.7
   glycemic:
     gi: 52
-    gl: 42
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 7
+    measuredGiPct: 8
   nutriScore:
     grade: C
     points: 6
@@ -157,19 +157,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14
-    nr: 25.2
-    lim: 11.1
+    nrf: 13.7
+    nr: 24.7
+    lim: 11
     penalties:
       satFat: 4.7
       freeSugar: 1.7
-      sodium: 4.7
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
-        pct: 45
+        pct: 47
       - name: "brown rice noodles"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,8 +177,8 @@ nutrition:
   micronutrients:
     manganese: 55
     niacin: 49
-    vitE: 45
     magnesium: 45
+    vitE: 44
     copper: 31
     vitB6: 24
     phosphorus: 19
@@ -190,7 +190,7 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 97.8
-    ultraProcessedPct: 0.8
+    ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -199,13 +199,13 @@ nutrition:
     lowFodmap: false
     load: 9.602
     ratios:
-      oligos: 7.984
-      fructose: 3.223
+      oligos: 7.988
+      fructose: 3.218
       polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 1.625
-      gos_g: 0.147
+      gos_g: 0.148
       excessFructose_g: 0.483
       lactose_g: 0
       sorbitol_g: 0.002

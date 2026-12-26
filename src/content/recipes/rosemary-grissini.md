@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 g fresh yeast
@@ -62,11 +62,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1354
+    energyKcal: 312
+    energyKj: 1305
     protein_g: 9.7
     fat_g: 11.9
-    satFat_g: 1.7
+    satFat_g: 1.9
     carbs_g: 45
     fiber_g: 6.9
     sugar_g: 0.3
@@ -93,19 +93,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.8
-    nr: 30.5
-    lim: 2.6
+    nrf: 29
+    nr: 32
+    lim: 3
     penalties:
-      satFat: 2.6
+      satFat: 3
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 71
+        pct: 70
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -117,8 +117,8 @@ nutrition:
     magnesium: 21
     zinc: 21
     phosphorus: 18
+    vitE: 14
     iron: 14
-    vitE: 13
     vitB6: 10
     folate: 10
   processing:
@@ -151,6 +151,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

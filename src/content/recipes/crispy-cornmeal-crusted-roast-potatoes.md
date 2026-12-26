@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 cloves garlic
@@ -103,11 +103,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1478
+    energyKcal: 348
+    energyKj: 1456
     protein_g: 8.8
     fat_g: 12.1
-    satFat_g: 1.7
+    satFat_g: 1.9
     carbs_g: 54.5
     fiber_g: 7.3
     sugar_g: 2.8
@@ -135,11 +135,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.4
-    nr: 52.3
-    lim: 2.9
+    nrf: 50.3
+    nr: 53.5
+    lim: 3.2
     penalties:
-      satFat: 2.4
+      satFat: 2.7
       freeSugar: 0
       sodium: 0.5
     coverage: 1
@@ -147,13 +147,13 @@ nutrition:
       - name: "floury potatoes"
         pct: 54
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "whole-grain cornmeal"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 81
+    vitK: 80
     vitC: 57
     vitB6: 47
     copper: 42
@@ -162,15 +162,15 @@ nutrition:
     magnesium: 20
     niacin: 19
     thiamin: 18
-    iron: 18
+    iron: 17
     phosphorus: 17
     pantothenicAcid: 16
+    vitE: 14
     folate: 14
-    vitE: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 92.1
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 92.5
+    ultraProcessedPct: 7.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -194,13 +194,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

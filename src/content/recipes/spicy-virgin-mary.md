@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 175
+    energyKcal: 46
+    energyKj: 194
     protein_g: 1.8
     fat_g: 0.6
     satFat_g: 0
@@ -119,26 +119,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 9
     band: excellent
-    nrf: 138.5
-    nr: 206.4
-    lim: 67.9
+    nrf: 134.5
+    nr: 195.5
+    lim: 61
     penalties:
       satFat: 0.5
-      freeSugar: 29.8
-      sodium: 37.6
+      freeSugar: 26.8
+      sodium: 33.7
     coverage: 0.99
     energySources:
       - name: "spiced tomato juice"
-        pct: 83
+        pct: 84
       - name: "Worcestershire sauce"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,15 +158,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.389
+    load: 1.391
     ratios:
-      oligos: 0.163
+      oligos: 0.169
       fructose: 1.307
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.031
-      gos_g: 0.002
+      gos_g: 0.003
       excessFructose_g: 0.196
       lactose_g: 0
       sorbitol_g: 0

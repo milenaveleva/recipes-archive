@@ -143,7 +143,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 120 g plain Greek yogurt, unsweetened
@@ -233,27 +233,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1621
-    protein_g: 19.5
+    energyKcal: 384
+    energyKj: 1605
+    protein_g: 19.2
     fat_g: 12.2
     satFat_g: 2.3
-    carbs_g: 55
+    carbs_g: 54.1
     fiber_g: 9.8
     sugar_g: 6.2
     sodium_mg: 136
-    availableCarb_g: 45.2
+    availableCarb_g: 44.2
   glycemic:
-    gi: 43
-    gl: 20
+    gi: 44
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -265,19 +265,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 50.1
-    lim: 5.1
+    nrf: 45
+    nr: 50.3
+    lim: 5.2
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0.7
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "lentils"
-        pct: 33
+        pct: 31
       - name: "mini whole-wheat pitas"
-        pct: 19
+        pct: 20
       - name: "tahini"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -287,8 +287,8 @@ nutrition:
     manganese: 77
     copper: 64
     thiamin: 41
-    iron: 32
-    selenium: 32
+    selenium: 37
+    iron: 31
     folate: 30
     phosphorus: 26
     zinc: 24
@@ -303,7 +303,7 @@ nutrition:
     vitE: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 79.2
+    minimallyProcessedPct: 78.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -311,24 +311,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.212
+    load: 15.423
     ratios:
-      oligos: 13.775
-      fructose: 2.06
-      polyols: 0.028
-      lactose: 0.786
+      oligos: 13.776
+      fructose: 2.064
+      polyols: 0.029
+      lactose: 1.204
     perServing:
       fructan_g: 2.444
       gos_g: 0.599
-      excessFructose_g: 0.309
-      lactose_g: 0.786
+      excessFructose_g: 0.31
+      lactose_g: 1.204
       sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

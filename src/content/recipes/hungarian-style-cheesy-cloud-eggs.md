@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g plant-based sour cream
@@ -91,18 +91,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2430
-    protein_g: 33.2
+    energyKcal: 566
+    energyKj: 2370
+    protein_g: 32.8
     fat_g: 33
-    satFat_g: 13.4
+    satFat_g: 13.5
     carbs_g: 37.5
     fiber_g: 5.8
     sugar_g: 4.5
     sodium_mg: 827
     availableCarb_g: 31.7
   glycemic:
-    gi: 57
+    gi: 58
     gl: 18
     giBand: medium
     glBand: low
@@ -116,28 +116,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 42.7
-    lim: 18.8
+    nrf: 24.1
+    nr: 43.5
+    lim: 19.4
     penalties:
-      satFat: 11.6
-      freeSugar: 1
-      sodium: 6.2
+      satFat: 12
+      freeSugar: 1.1
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
-        pct: 35
+        pct: 34
       - name: "Trappist cheese"
         pct: 27
       - name: "eggs"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,7 +152,7 @@ nutrition:
     calcium: 38
     vitK: 37
     copper: 35
-    vitE: 31
+    vitE: 30
     thiamin: 30
     vitA: 29
     iron: 26
@@ -163,8 +163,8 @@ nutrition:
     vitD: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 36.3
-    ultraProcessedPct: 36.6
+    minimallyProcessedPct: 36.8
+    ultraProcessedPct: 35.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -189,6 +189,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

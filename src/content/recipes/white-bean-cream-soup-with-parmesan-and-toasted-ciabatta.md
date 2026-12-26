@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 sprig rosemary, fresh
@@ -103,16 +103,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1772
-    protein_g: 12.9
-    fat_g: 24.7
-    satFat_g: 4.1
-    carbs_g: 40.7
+    energyKcal: 417
+    energyKj: 1745
+    protein_g: 12.7
+    fat_g: 24.6
+    satFat_g: 4.4
+    carbs_g: 40.1
     fiber_g: 8
-    sugar_g: 6.1
+    sugar_g: 5.8
     sodium_mg: 239
-    availableCarb_g: 32.7
+    availableCarb_g: 32.1
   glycemic:
     gi: 46
     gl: 15
@@ -123,7 +123,7 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -135,17 +135,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 35
-    lim: 7.9
+    nrf: 26.2
+    nr: 34.6
+    lim: 8.5
     penalties:
-      satFat: 4.8
+      satFat: 5.3
       freeSugar: 0.7
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 47
       - name: "slices whole-wheat ciabatta"
         pct: 22
       - name: "white beans"
@@ -155,8 +155,8 @@ nutrition:
   micronutrients:
     manganese: 68
     copper: 35
-    vitE: 29
     selenium: 27
+    vitE: 26
     thiamin: 22
     folate: 18
     vitK: 17
@@ -164,32 +164,32 @@ nutrition:
     magnesium: 17
     phosphorus: 16
     zinc: 16
-    iron: 15
+    iron: 14
     calcium: 13
     niacin: 12
     potassium: 12
     riboflavin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 74
-    ultraProcessedPct: 22.3
+    minimallyProcessedPct: 74.7
+    ultraProcessedPct: 21.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.482
+    load: 20.496
     ratios:
       oligos: 18.96
       fructose: 3.035
       polyols: 0
-      lactose: 0.009
+      lactose: 0.038
     perServing:
       fructan_g: 3.532
       gos_g: 0.513
       excessFructose_g: 0.455
-      lactose_g: 0.009
+      lactose_g: 0.038
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -198,7 +198,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

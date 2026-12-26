@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 149 g honey
@@ -69,15 +69,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 469
+    energyKcal: 115
+    energyKj: 481
     protein_g: 1.7
     fat_g: 6.6
-    satFat_g: 1.3
+    satFat_g: 1.4
     carbs_g: 12.5
     fiber_g: 0.8
     sugar_g: 7.7
-    sodium_mg: 11
+    sodium_mg: 10
     availableCarb_g: 11.7
   glycemic:
     gi: 62
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 16
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -100,19 +100,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.7
+    nrf: 0.9
     nr: 20.6
-    lim: 19.9
+    lim: 19.7
     penalties:
-      satFat: 5.8
-      freeSugar: 13.7
+      satFat: 6
+      freeSugar: 13.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 41
       - name: "honey"
-        pct: 25
+        pct: 27
       - name: "brown rice flour"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,8 +147,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

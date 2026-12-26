@@ -134,24 +134,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 215
-    energyKj: 901
-    protein_g: 7.6
+    energyKcal: 195
+    energyKj: 814
+    protein_g: 7
     fat_g: 7.4
     satFat_g: 0.8
-    carbs_g: 31
-    fiber_g: 8
-    sugar_g: 10.5
+    carbs_g: 28.8
+    fiber_g: 7.6
+    sugar_g: 9.9
     sodium_mg: 545
-    availableCarb_g: 22.9
+    availableCarb_g: 21.2
   glycemic:
     gi: 47
-    gl: 11
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -159,28 +159,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 7
     band: high
-    nrf: 61.8
-    nr: 76.3
-    lim: 14.5
+    nrf: 64.5
+    nr: 80.6
+    lim: 16.1
     penalties:
-      satFat: 2
-      freeSugar: 1.6
-      sodium: 11
+      satFat: 2.2
+      freeSugar: 1.7
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 38
+        pct: 33
       - name: "sunflower oil"
-        pct: 28
+        pct: 31
       - name: "potatoes"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -190,9 +190,9 @@ nutrition:
     manganese: 24
     vitB6: 23
     vitK: 21
-    vitE: 20
     niacin: 17
     folate: 17
+    vitE: 15
     riboflavin: 15
     zinc: 14
     potassium: 13
@@ -200,7 +200,7 @@ nutrition:
     magnesium: 12
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 95.9
+    minimallyProcessedPct: 95.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,19 +208,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.3
+    load: 12.245
     ratios:
-      oligos: 10.976
+      oligos: 10.982
       fructose: 2.377
-      polyols: 0.27
+      polyols: 0.148
       lactose: 0
     perServing:
       fructan_g: 2.063
-      gos_g: 0.133
+      gos_g: 0.134
       excessFructose_g: 0.357
       lactose_g: 0
-      sorbitol_g: 0.063
-      mannitol_g: 0.045
+      sorbitol_g: 0.03
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -228,7 +228,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -38,21 +38,21 @@ ingredients:
   - raw: 1 tbsp garlic-infused olive oil
     group: Pesto
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
     group: Pesto
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 20 g pecorino, finely grated
@@ -71,7 +71,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 90
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 50 g green beans, trimmed
@@ -110,70 +110,70 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2316
-    protein_g: 15.5
-    fat_g: 24.5
-    satFat_g: 5.2
-    carbs_g: 72.6
-    fiber_g: 6.6
-    sugar_g: 9
-    sodium_mg: 642
-    availableCarb_g: 66.1
+    energyKcal: 594
+    energyKj: 2486
+    protein_g: 15.6
+    fat_g: 29.3
+    satFat_g: 6.2
+    carbs_g: 70.3
+    fiber_g: 6.4
+    sugar_g: 9.2
+    sodium_mg: 641
+    availableCarb_g: 63.9
   glycemic:
-    gi: 56
-    gl: 37
-    giBand: medium
+    gi: 55
+    gl: 35
+    giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 24.2
+    nrf: 24.1
     nr: 34.1
-    lim: 9.9
+    lim: 10
     penalties:
-      satFat: 4.7
+      satFat: 5.2
       freeSugar: 0.1
-      sodium: 5
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 56
+        pct: 50
       - name: "garlic-infused olive oil"
-        pct: 11
+        pct: 14
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 90
+    vitK: 92
+    vitC: 37
     manganese: 35
-    vitC: 34
     magnesium: 29
-    copper: 28
-    vitE: 18
+    copper: 29
+    vitE: 27
     folate: 15
     calcium: 15
-    iron: 15
+    vitA: 14
+    iron: 14
     phosphorus: 13
     potassium: 13
-    vitA: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 37.3
+    minimallyProcessedPct: 43.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -181,14 +181,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.582
+    load: 6.585
     ratios:
-      oligos: 5.989
+      oligos: 5.991
       fructose: 1.027
-      polyols: 0.159
+      polyols: 0.16
       lactose: 0
     perServing:
-      fructan_g: 1.138
+      fructan_g: 1.139
       gos_g: 0.115
       excessFructose_g: 0.154
       lactose_g: 0
@@ -202,7 +202,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

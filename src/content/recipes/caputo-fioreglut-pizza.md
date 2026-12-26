@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 360 ml tomato sauce
@@ -110,13 +110,13 @@ nutrition:
   perServing:
     energyKcal: 841
     energyKj: 3520
-    protein_g: 31.5
+    protein_g: 30.5
     fat_g: 31
-    satFat_g: 11.8
+    satFat_g: 12
     carbs_g: 114.1
     fiber_g: 7.5
     sugar_g: 7.3
-    sodium_mg: 585
+    sodium_mg: 584
     availableCarb_g: 106.2
   glycemic:
     gi: 61
@@ -139,11 +139,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 40.8
-    lim: 10.4
+    nrf: 30.1
+    nr: 40.7
+    lim: 10.5
     penalties:
-      satFat: 7
+      satFat: 7.1
       freeSugar: 0.3
       sodium: 3
     coverage: 1
@@ -151,7 +151,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 55
       - name: "low-moisture mozzarella"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,7 +170,7 @@ nutrition:
     riboflavin: 45
     selenium: 44
     magnesium: 43
-    vitE: 36
+    vitE: 37
     vitB12: 33
     vitA: 30
     folate: 25
@@ -178,7 +178,7 @@ nutrition:
     vitK: 18
     potassium: 18
   processing:
-    minimallyProcessedPct: 67.5
+    minimallyProcessedPct: 67.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -205,7 +205,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

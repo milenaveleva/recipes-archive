@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g baking powder
@@ -103,7 +103,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 30 g flaked almonds
@@ -126,11 +126,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1679
+    energyKcal: 403
+    energyKj: 1687
     protein_g: 11.7
     fat_g: 16.9
-    satFat_g: 2.6
+    satFat_g: 2.8
     carbs_g: 52.6
     fiber_g: 4.7
     sugar_g: 22.3
@@ -157,28 +157,28 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 33.3
-    lim: 12.4
+    nrf: 21
+    nr: 33.5
+    lim: 12.5
     penalties:
-      satFat: 3.2
-      freeSugar: 7.2
+      satFat: 3.4
+      freeSugar: 7.1
       sodium: 2
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "whole-wheat semolina"
         pct: 19
       - name: "whole-wheat flour"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 36
+    vitE: 26
     phosphorus: 26
     copper: 26
-    vitE: 25
     selenium: 22
     magnesium: 20
     riboflavin: 15
@@ -189,24 +189,24 @@ nutrition:
     pantothenicAcid: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 96.3
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 96.5
+    ultraProcessedPct: 3.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.872
+    load: 8.875
     ratios:
       oligos: 3.808
-      fructose: 6.055
+      fructose: 6.058
       polyols: 0.883
       lactose: 0.06
     perServing:
       fructan_g: 0.756
       gos_g: 0.233
-      excessFructose_g: 0.908
+      excessFructose_g: 0.909
       lactose_g: 0.06
       sorbitol_g: 0.25
       mannitol_g: 0.103
@@ -217,7 +217,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

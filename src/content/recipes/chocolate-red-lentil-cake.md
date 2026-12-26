@@ -130,19 +130,19 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1457
-    protein_g: 14.3
+    energyKcal: 340
+    energyKj: 1423
+    protein_g: 14
     fat_g: 9.4
     satFat_g: 4.5
-    carbs_g: 58
+    carbs_g: 56.7
     fiber_g: 9.4
     sugar_g: 21.1
     sodium_mg: 261
-    availableCarb_g: 42.8
+    availableCarb_g: 41.6
   glycemic:
     gi: 42
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
@@ -161,21 +161,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 40.3
-    lim: 17.9
+    nrf: 22.9
+    nr: 41.2
+    lim: 18.3
     penalties:
-      satFat: 6.4
-      freeSugar: 8.2
+      satFat: 6.6
+      freeSugar: 8.4
       sodium: 3.3
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 49
+        pct: 47
       - name: "dark chocolate chips"
         pct: 24
       - name: "banana"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -192,26 +192,26 @@ nutrition:
     calcium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 73.8
+    ultraProcessedPct: 26.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.779
+    load: 4.799
     ratios:
-      oligos: 3.67
+      oligos: 3.68
       fructose: 2.105
-      polyols: 0.113
+      polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 0.457
-      gos_g: 0.591
+      gos_g: 0.594
       excessFructose_g: 0.316
       lactose_g: 0
-      sorbitol_g: 0.023
+      sorbitol_g: 0.027
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

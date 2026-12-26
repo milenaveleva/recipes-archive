@@ -131,16 +131,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 471
+    energyKcal: 114
+    energyKj: 479
     protein_g: 3.9
     fat_g: 1.3
     satFat_g: 0.2
     carbs_g: 25
-    fiber_g: 7.2
-    sugar_g: 9.2
+    fiber_g: 6.7
+    sugar_g: 8.7
     sodium_mg: 465
-    availableCarb_g: 17.8
+    availableCarb_g: 18.4
   glycemic:
     gi: 68
     gl: 12
@@ -154,28 +154,28 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.75
   inflammation:
     score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 9
-    band: excellent
-    nrf: 87.4
-    nr: 106.6
-    lim: 19.2
+    score: 8
+    band: high
+    nrf: 83.9
+    nr: 102.9
+    lim: 19
     penalties:
       satFat: 0.9
-      freeSugar: 0.4
-      sodium: 17.9
-    coverage: 1
+      freeSugar: 0.5
+      sodium: 17.7
+    coverage: 0.75
     energySources:
       - name: "dried red chillies"
-        pct: 43
+        pct: 42
       - name: "lemongrass"
-        pct: 18
+        pct: 20
       - name: "shallot"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -193,7 +193,7 @@ nutrition:
     niacin: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -201,24 +201,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.29
+    load: 18.275
     ratios:
-      oligos: 17.596
-      fructose: 1.08
-      polyols: 0.307
+      oligos: 17.601
+      fructose: 1.04
+      polyols: 0.308
       lactose: 0
     perServing:
       fructan_g: 3.441
-      gos_g: 0.078
-      excessFructose_g: 0.162
+      gos_g: 0.079
+      excessFructose_g: 0.156
       lactose_g: 0
-      sorbitol_g: 0.061
+      sorbitol_g: 0.062
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp curry powder
@@ -75,9 +75,9 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11.3
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 600 ml vegetable stock
@@ -122,24 +122,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1254
-    protein_g: 10
-    fat_g: 16.1
-    satFat_g: 2.1
-    carbs_g: 30.8
+    energyKcal: 289
+    energyKj: 1208
+    protein_g: 9.8
+    fat_g: 15.8
+    satFat_g: 2.2
+    carbs_g: 29.8
     fiber_g: 5.9
-    sugar_g: 6.7
+    sugar_g: 6.5
     sodium_mg: 462
-    availableCarb_g: 24.9
+    availableCarb_g: 23.9
   glycemic:
     gi: 35
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: B
     points: 1
@@ -155,18 +155,18 @@ nutrition:
     score: 3
     band: low
     nrf: 24.5
-    nr: 34.8
-    lim: 10.3
+    nr: 35.4
+    lim: 10.9
     penalties:
-      satFat: 3.4
+      satFat: 3.8
       freeSugar: 0.2
-      sodium: 6.7
+      sodium: 7
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "plant-based cooking cream"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,32 +175,32 @@ nutrition:
     manganese: 81
     folate: 27
     copper: 27
-    vitE: 22
+    vitE: 21
     thiamin: 14
     vitB6: 14
-    iron: 13
-    vitK: 11
+    iron: 12
     pantothenicAcid: 11
     zinc: 11
+    vitK: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 84.8
-    ultraProcessedPct: 12.7
+    minimallyProcessedPct: 84
+    ultraProcessedPct: 13.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.301
+    load: 11.306
     ratios:
-      oligos: 11.199
+      oligos: 11.204
       fructose: 0.193
-      polyols: 0.011
+      polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 1.958
-      gos_g: 0.6
+      gos_g: 0.602
       excessFructose_g: 0.029
       lactose_g: 0
       sorbitol_g: 0.002

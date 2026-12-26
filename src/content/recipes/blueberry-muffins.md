@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 167 g honey, divided
@@ -89,11 +89,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 964
+    energyKcal: 236
+    energyKj: 986
     protein_g: 3.1
     fat_g: 8.7
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 36.6
     fiber_g: 1.8
     sugar_g: 15.1
@@ -121,32 +121,32 @@ nutrition:
     score: 1
     band: poor
     nrf: 6
-    nr: 20.4
-    lim: 14.5
+    nr: 20.3
+    lim: 14.4
     penalties:
-      satFat: 3.1
-      freeSugar: 9.9
-      sodium: 1.5
+      satFat: 3.2
+      freeSugar: 9.7
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 39
+        pct: 38
       - name: "olive oil"
         pct: 27
       - name: "honey"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 48
     phosphorus: 14
-    vitE: 11
+    vitE: 12
     vitB6: 11
     niacin: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 98
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 1.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -172,6 +172,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

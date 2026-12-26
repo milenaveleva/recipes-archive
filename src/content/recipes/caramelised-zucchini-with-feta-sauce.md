@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 g parsley, fresh
@@ -104,15 +104,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1317
-    protein_g: 14.4
+    energyKcal: 319
+    energyKj: 1334
+    protein_g: 14.3
     fat_g: 25.1
-    satFat_g: 8.6
+    satFat_g: 8.8
     carbs_g: 10.3
     fiber_g: 2.8
     sugar_g: 7.6
-    sodium_mg: 765
+    sodium_mg: 764
     availableCarb_g: 7.5
   glycemic:
     gi: 13
@@ -129,21 +129,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 4
     band: low
-    nrf: 31.6
-    nr: 55.8
-    lim: 24.2
+    nrf: 31.2
+    nr: 55.5
+    lim: 24.3
     penalties:
-      satFat: 13.7
+      satFat: 13.8
       freeSugar: 0
-      sodium: 10.6
-    coverage: 1
+      sodium: 10.4
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
         pct: 38
@@ -166,15 +166,15 @@ nutrition:
     zinc: 20
     pantothenicAcid: 19
     copper: 19
+    vitE: 18
     folate: 17
-    vitE: 16
     potassium: 15
     thiamin: 14
     magnesium: 14
     vitA: 13
-    iron: 13
+    iron: 12
   processing:
-    minimallyProcessedPct: 70
+    minimallyProcessedPct: 70.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,30 +182,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.521
+    load: 6.935
     ratios:
-      oligos: 3.134
+      oligos: 3.126
       fructose: 4.166
-      polyols: 0
-      lactose: 1.575
+      polyols: 0.001
+      lactose: 2.411
     perServing:
-      fructan_g: 0.62
+      fructan_g: 0.618
       gos_g: 0.007
       excessFructose_g: 0.625
-      lactose_g: 1.575
+      lactose_g: 2.411
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

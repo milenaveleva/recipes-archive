@@ -36,16 +36,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 22
-    energyKj: 93
-    protein_g: 0.8
-    fat_g: 0.3
+    energyKcal: 20
+    energyKj: 85
+    protein_g: 0.7
+    fat_g: 0.2
     satFat_g: 0.1
-    carbs_g: 5.9
-    fiber_g: 3.4
+    carbs_g: 5.4
+    fiber_g: 3.2
     sugar_g: 0.3
     sodium_mg: 233
-    availableCarb_g: 2.5
+    availableCarb_g: 2.2
   glycemic:
     gi: 71
     gl: 2
@@ -67,13 +67,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 285.9
-    nr: 333.1
-    lim: 47.2
+    nrf: 299.3
+    nr: 350.9
+    lim: 51.6
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 45.6
+      sodium: 50
     coverage: 1
     energySources:
       - name: "kombu"

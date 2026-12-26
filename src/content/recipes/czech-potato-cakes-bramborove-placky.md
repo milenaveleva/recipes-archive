@@ -44,7 +44,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp potato starch
@@ -58,19 +58,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1160
-    protein_g: 7
+    energyKcal: 259
+    energyKj: 1085
+    protein_g: 6.8
     fat_g: 9.3
-    satFat_g: 1.5
-    carbs_g: 42.5
-    fiber_g: 5.3
-    sugar_g: 1.5
+    satFat_g: 1.6
+    carbs_g: 39.7
+    fiber_g: 5
+    sugar_g: 1.3
     sodium_mg: 22
-    availableCarb_g: 37.2
+    availableCarb_g: 34.6
   glycemic:
     gi: 75
-    gl: 28
+    gl: 26
     giBand: high
     glBand: high
     glBasis: portion
@@ -87,21 +87,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.2
-    nr: 41.2
-    lim: 3
+    nrf: 39.6
+    nr: 43.1
+    lim: 3.4
     penalties:
-      satFat: 2.6
+      satFat: 3.1
       freeSugar: 0
-      sodium: 0.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 46
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 27
       - name: "whole-wheat flour"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,7 +150,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

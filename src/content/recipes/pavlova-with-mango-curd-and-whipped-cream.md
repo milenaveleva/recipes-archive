@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 4 egg yolks
@@ -124,16 +124,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1403
+    energyKcal: 342
+    energyKj: 1432
     protein_g: 4.7
     fat_g: 17.1
-    satFat_g: 2.8
-    carbs_g: 44.1
-    fiber_g: 0.8
-    sugar_g: 38.9
+    satFat_g: 3
+    carbs_g: 42.7
+    fiber_g: 0.7
+    sugar_g: 37.9
     sodium_mg: 46
-    availableCarb_g: 43.2
+    availableCarb_g: 42
   glycemic:
     gi: 58
     gl: 25
@@ -144,28 +144,28 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -2.6
-    nr: 22.2
-    lim: 24.8
+    nrf: -2.4
+    nr: 22
+    lim: 24.4
     penalties:
-      satFat: 4.1
-      freeSugar: 20.1
+      satFat: 4.3
+      freeSugar: 19.5
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 36
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 29
       - name: "plant-based whipping cream"
@@ -173,15 +173,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 23
+    vitE: 25
     vitC: 17
     selenium: 17
     riboflavin: 12
     choline: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 88.7
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 11.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -207,6 +207,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

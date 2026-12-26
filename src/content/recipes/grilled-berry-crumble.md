@@ -46,16 +46,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 364
+    energyKcal: 89
+    energyKj: 372
     protein_g: 0.8
     fat_g: 2.5
-    satFat_g: 0.3
+    satFat_g: 0.4
     carbs_g: 16.7
     fiber_g: 1.6
     sugar_g: 12.9
@@ -76,27 +76,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 1.3
-    nr: 26.8
-    lim: 25.5
+    nr: 26.5
+    lim: 25.2
     penalties:
-      satFat: 1.9
-      freeSugar: 23.6
+      satFat: 2
+      freeSugar: 23.1
       sodium: 0
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 44
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 23
       - name: "mixed berries"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,6 +128,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -80,16 +80,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 402
+    energyKcal: 97
+    energyKj: 407
     protein_g: 1.8
     fat_g: 5
     satFat_g: 2.7
-    carbs_g: 12.1
+    carbs_g: 12
     fiber_g: 2
     sugar_g: 6.8
     sodium_mg: 50
-    availableCarb_g: 10
+    availableCarb_g: 9.9
   glycemic:
     gi: 57
     gl: 6
@@ -97,7 +97,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 53
   nutriScore:
     grade: C
     points: 6
@@ -111,19 +111,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.2
-    nr: 37.6
-    lim: 29.4
+    nrf: 8.1
+    nr: 37.1
+    lim: 29
     penalties:
-      satFat: 14.2
-      freeSugar: 12.9
+      satFat: 14
+      freeSugar: 12.7
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "dark chocolate (55–60 % cocoa)"
         pct: 42
       - name: "honey"
-        pct: 19
+        pct: 21
       - name: "cocoa powder"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,8 +132,8 @@ nutrition:
     copper: 18
     iron: 10
   processing:
-    minimallyProcessedPct: 43.3
-    ultraProcessedPct: 56.7
+    minimallyProcessedPct: 43.7
+    ultraProcessedPct: 56.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

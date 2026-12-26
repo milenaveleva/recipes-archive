@@ -90,16 +90,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 27
-    energyKj: 114
+    energyKcal: 29
+    energyKj: 121
     protein_g: 1
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 5.5
+    carbs_g: 5.6
     fiber_g: 0.7
     sugar_g: 2.6
     sodium_mg: 177
-    availableCarb_g: 4.8
+    availableCarb_g: 4.9
   glycemic:
     gi: 52
     gl: 2
@@ -115,35 +115,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 7
     band: high
-    nrf: 60.6
-    nr: 106.3
-    lim: 45.7
+    nrf: 57
+    nr: 100
+    lim: 43
     penalties:
-      satFat: 1.1
-      freeSugar: 16.2
-      sodium: 28.4
+      satFat: 1
+      freeSugar: 15.2
+      sodium: 26.7
     coverage: 1
     energySources:
       - name: "white miso"
-        pct: 43
+        pct: 40
       - name: "honey"
-        pct: 26
-      - name: "Dijon mustard"
-        pct: 9
+        pct: 27
+      - name: "lemon juice"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 76
     vitC: 12
   processing:
-    minimallyProcessedPct: 57
+    minimallyProcessedPct: 59.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -151,7 +151,7 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.37
+    load: 1.371
     ratios:
       oligos: 0.915
       fructose: 0.911
@@ -174,6 +174,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

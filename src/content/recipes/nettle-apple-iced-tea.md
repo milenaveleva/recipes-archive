@@ -54,8 +54,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 769
+    energyKcal: 190
+    energyKj: 794
     protein_g: 0.3
     fat_g: 0.3
     satFat_g: 0.1
@@ -85,26 +85,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -33.6
-    nr: 12.2
-    lim: 45.8
+    nrf: -32.5
+    nr: 11.9
+    lim: 44.4
     penalties:
       satFat: 0.2
-      freeSugar: 45.3
+      freeSugar: 43.9
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "apple juice"
-        pct: 63
+        pct: 62
       - name: "raw honey"
-        pct: 35
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 15
     copper: 13
   processing:
-    minimallyProcessedPct: 37
+    minimallyProcessedPct: 38.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -112,18 +112,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 62.63
+    load: 63.047
     ratios:
       oligos: 0.032
       fructose: 59.333
-      polyols: 3.281
+      polyols: 3.699
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0.001
       excessFructose_g: 8.9
       lactose_g: 0
-      sorbitol_g: 0.656
+      sorbitol_g: 0.74
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

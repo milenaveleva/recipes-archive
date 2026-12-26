@@ -76,9 +76,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp balsamic vinegar
@@ -133,27 +133,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 883
-    energyKj: 3695
-    protein_g: 28.6
-    fat_g: 54.5
-    satFat_g: 10.4
-    carbs_g: 79.1
-    fiber_g: 9.9
-    sugar_g: 15.5
+    energyKcal: 877
+    energyKj: 3668
+    protein_g: 27.8
+    fat_g: 53.3
+    satFat_g: 10.7
+    carbs_g: 76.2
+    fiber_g: 9.6
+    sugar_g: 15.2
     sodium_mg: 451
-    availableCarb_g: 69.2
+    availableCarb_g: 66.6
   glycemic:
     gi: 57
-    gl: 40
+    gl: 38
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -165,19 +165,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 32.1
-    lim: 8.1
+    nrf: 23.1
+    nr: 31.4
+    lim: 8.4
     penalties:
-      satFat: 5.9
+      satFat: 6.1
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
-      - name: "farro (spelt grains)"
-        pct: 31
       - name: "extra virgin olive oil"
         pct: 31
+      - name: "farro (spelt grains)"
+        pct: 30
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,16 +192,16 @@ nutrition:
     phosphorus: 62
     zinc: 62
     vitB6: 54
-    vitK: 46
+    vitK: 45
     magnesium: 42
     thiamin: 41
-    vitE: 38
+    vitE: 34
     calcium: 34
     potassium: 30
     folate: 28
-    iron: 28
+    iron: 27
     vitB12: 22
-    vitA: 10
+    vitA: 11
     choline: 10
   processing:
     minimallyProcessedPct: 88.3
@@ -212,19 +212,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.762
+    load: 26.105
     ratios:
       oligos: 21.014
       fructose: 1.708
-      polyols: 7.75
-      lactose: 0.038
+      polyols: 8.248
+      lactose: 0.225
     perServing:
       fructan_g: 4.144
       gos_g: 0.455
       excessFructose_g: 0.256
-      lactose_g: 0.038
+      lactose_g: 0.225
       sorbitol_g: 0.161
-      mannitol_g: 2.939
+      mannitol_g: 3.138
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -232,7 +232,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

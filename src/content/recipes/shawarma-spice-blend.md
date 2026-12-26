@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 659
+    energyKcal: 159
+    energyKj: 664
     protein_g: 6.1
     fat_g: 5.5
     satFat_g: 0.6
@@ -120,7 +120,7 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.94
   inflammation:
     score: -2
     band: anti-inflammatory
@@ -129,14 +129,14 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 133.6
-    nr: 136.5
-    lim: 3
+    nrf: 131.9
+    nr: 134.8
+    lim: 2.9
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 1
-    coverage: 1
+      sodium: 0.9
+    coverage: 0.94
     energySources:
       - name: "ground cumin"
         pct: 34
@@ -157,8 +157,8 @@ nutrition:
     potassium: 15
     thiamin: 13
     phosphorus: 13
-    vitE: 12
     selenium: 12
+    vitE: 11
     riboflavin: 10
   processing:
     minimallyProcessedPct: 100
@@ -169,18 +169,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.325
+    load: 16.329
     ratios:
       oligos: 15.878
       fructose: 0.834
-      polyols: 0.061
+      polyols: 0.068
       lactose: 0
     perServing:
       fructan_g: 3.013
       gos_g: 0.163
       excessFructose_g: 0.125
       lactose_g: 0
-      sorbitol_g: 0.012
+      sorbitol_g: 0.014
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

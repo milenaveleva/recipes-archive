@@ -138,27 +138,27 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2011
-    protein_g: 24.3
-    fat_g: 22.5
+    energyKcal: 464
+    energyKj: 1943
+    protein_g: 23.2
+    fat_g: 22.4
     satFat_g: 8.1
-    carbs_g: 49
-    fiber_g: 8.7
-    sugar_g: 7.4
+    carbs_g: 46.8
+    fiber_g: 8.3
+    sugar_g: 7
     sodium_mg: 435
-    availableCarb_g: 40.1
+    availableCarb_g: 38.3
   glycemic:
-    gi: 52
-    gl: 21
+    gi: 51
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 68
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -170,21 +170,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 57.1
-    lim: 12.4
+    nrf: 44.5
+    nr: 57.3
+    lim: 12.8
     penalties:
-      satFat: 8.5
+      satFat: 8.7
       freeSugar: 0
-      sodium: 3.9
+      sodium: 4.1
     coverage: 1
     energySources:
-      - name: "brown rice"
-        pct: 29
       - name: "Trappist cheese"
         pct: 28
+      - name: "brown rice"
+        pct: 27
       - name: "sunflower oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -200,41 +200,42 @@ nutrition:
     vitB6: 39
     zinc: 39
     folate: 33
-    vitE: 31
     thiamin: 31
     calcium: 31
     magnesium: 31
+    vitE: 26
     vitA: 23
     potassium: 23
     vitB12: 21
     choline: 15
     iron: 15
   processing:
-    minimallyProcessedPct: 63.8
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 63.9
+    ultraProcessedPct: 7.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.415
+    load: 10.48
     ratios:
       oligos: 7.621
       fructose: 0.499
-      polyols: 4.932
+      polyols: 5.063
       lactose: 0.158
     perServing:
       fructan_g: 1.295
       gos_g: 0.318
       excessFructose_g: 0.075
       lactose_g: 0.158
-      sorbitol_g: 0.294
-      mannitol_g: 1.679
+      sorbitol_g: 0.232
+      mannitol_g: 1.793
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -46,39 +46,39 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 693
-    protein_g: 3.6
-    fat_g: 1.4
-    satFat_g: 0.3
-    carbs_g: 37.3
-    fiber_g: 5.5
-    sugar_g: 19.2
+    energyKcal: 147
+    energyKj: 613
+    protein_g: 3.4
+    fat_g: 1.3
+    satFat_g: 0.2
+    carbs_g: 34.1
+    fiber_g: 5.1
+    sugar_g: 17
     sodium_mg: 3
-    availableCarb_g: 28.7
+    availableCarb_g: 26.4
   glycemic:
     gi: 47
-    gl: 14
+    gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: -3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 41
+    nrf: 44.2
+    nr: 45.1
     lim: 0.9
     penalties:
       satFat: 0.8
@@ -88,9 +88,9 @@ nutrition:
     energySources:
       - name: "rolled oats"
         pct: 46
-      - name: "dried apricots"
-        pct: 29
       - name: "seasonal fruit"
+        pct: 28
+      - name: "dried apricots"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -107,25 +107,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.576
+    load: 21.119
     ratios:
       oligos: 1.739
       fructose: 18.507
-      polyols: 1.2
+      polyols: 1.743
       lactose: 0
     perServing:
       fructan_g: 0.29
       gos_g: 0.1
       excessFructose_g: 2.776
       lactose_g: 0
-      sorbitol_g: 0.24
+      sorbitol_g: 0.349
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

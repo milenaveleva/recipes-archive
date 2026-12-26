@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp raw honey
@@ -118,16 +118,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 576
+    energyKcal: 140
+    energyKj: 586
     protein_g: 1.8
     fat_g: 7.6
-    satFat_g: 2.4
-    carbs_g: 17
-    fiber_g: 1.5
+    satFat_g: 2.5
+    carbs_g: 16.9
+    fiber_g: 1.4
     sugar_g: 11.4
     sodium_mg: 3
-    availableCarb_g: 15.5
+    availableCarb_g: 15.4
   glycemic:
     gi: 60
     gl: 9
@@ -149,17 +149,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.8
-    nr: 20.1
-    lim: 24.9
+    nrf: -4.7
+    nr: 20
+    lim: 24.7
     penalties:
       satFat: 8.9
-      freeSugar: 16
+      freeSugar: 15.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 30
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 24
       - name: "desiccated coconut"
@@ -178,9 +178,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.775
+    load: 4.776
     ratios:
-      oligos: 0.299
+      oligos: 0.3
       fructose: 4.626
       polyols: 0
       lactose: 0
@@ -196,7 +196,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

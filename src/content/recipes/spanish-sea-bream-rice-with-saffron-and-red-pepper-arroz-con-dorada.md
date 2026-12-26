@@ -38,8 +38,8 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    fdcId: 171413
+    grams: 33.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 red onion
@@ -137,27 +137,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2303
-    protein_g: 28.2
-    fat_g: 17
-    satFat_g: 3.6
-    carbs_g: 73.2
-    fiber_g: 5.4
-    sugar_g: 6.8
-    sodium_mg: 868
-    availableCarb_g: 67.5
+    energyKcal: 490
+    energyKj: 2052
+    protein_g: 22.9
+    fat_g: 14.5
+    satFat_g: 3.1
+    carbs_g: 69.7
+    fiber_g: 5.2
+    sugar_g: 6.4
+    sodium_mg: 867
+    availableCarb_g: 64.2
   glycemic:
-    gi: 63
-    gl: 43
+    gi: 64
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -167,21 +167,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.9
-    nr: 47.3
-    lim: 10.4
+    nrf: 39.7
+    nr: 50.8
+    lim: 11.1
     penalties:
-      satFat: 3.3
+      satFat: 3.1
       freeSugar: 0.3
-      sodium: 6.9
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 53
+        pct: 54
       - name: "sea bream fillet"
-        pct: 23
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,14 +199,14 @@ nutrition:
     thiamin: 42
     magnesium: 40
     pantothenicAcid: 33
-    vitE: 29
+    vitE: 30
     zinc: 24
     riboflavin: 22
     iron: 19
     potassium: 19
     vitA: 14
   processing:
-    minimallyProcessedPct: 95
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,15 +214,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.382
+    load: 10.39
     ratios:
-      oligos: 9.717
+      oligos: 9.725
       fructose: 1.251
       polyols: 0.079
       lactose: 0
     perServing:
       fructan_g: 1.819
-      gos_g: 0.141
+      gos_g: 0.142
       excessFructose_g: 0.188
       lactose_g: 0
       sorbitol_g: 0.016
@@ -231,13 +231,14 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

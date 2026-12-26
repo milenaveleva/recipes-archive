@@ -133,24 +133,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2818
-    protein_g: 53.9
-    fat_g: 18.1
+    energyKcal: 646
+    energyKj: 2701
+    protein_g: 51.4
+    fat_g: 17.8
     satFat_g: 2.2
-    carbs_g: 75.4
-    fiber_g: 5.2
-    sugar_g: 4.8
+    carbs_g: 72.4
+    fiber_g: 5
+    sugar_g: 4.7
     sodium_mg: 1777
-    availableCarb_g: 70.3
+    availableCarb_g: 67.4
   glycemic:
     gi: 60
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 1
@@ -158,36 +158,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 4
     band: low
-    nrf: 31.3
-    nr: 45.3
-    lim: 14
+    nrf: 30.3
+    nr: 44.9
+    lim: 14.6
     penalties:
       satFat: 1.7
       freeSugar: 0.9
-      sodium: 11.5
+      sodium: 12
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 44
+        pct: 42
       - name: "cod fillet"
         pct: 28
       - name: "sunflower oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 145
-    vitE: 53
     magnesium: 49
     copper: 49
     vitK: 44
+    vitE: 43
     niacin: 39
     vitB6: 35
     thiamin: 32
@@ -200,7 +200,7 @@ nutrition:
     iron: 17
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 97.2
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 1.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,16 +208,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.48
+    load: 6.442
     ratios:
-      oligos: 5.733
-      fructose: 1.468
+      oligos: 5.745
+      fructose: 1.368
       polyols: 0.027
       lactose: 0
     perServing:
       fructan_g: 1.092
-      gos_g: 0.085
-      excessFructose_g: 0.22
+      gos_g: 0.088
+      excessFructose_g: 0.205
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0

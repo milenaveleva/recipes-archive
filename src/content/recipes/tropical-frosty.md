@@ -69,8 +69,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 401
+    energyKcal: 100
+    energyKj: 419
     protein_g: 0.9
     fat_g: 4.7
     satFat_g: 4
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: E
-    points: 13
+    points: 14
     category: beverage
     version: "2023"
     coverage: 1
@@ -100,19 +100,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.3
-    nr: 51.5
-    lim: 36.2
+    nrf: 14.7
+    nr: 49.3
+    lim: 34.6
     penalties:
-      satFat: 21
-      freeSugar: 14.8
-      sodium: 0.4
+      satFat: 20.1
+      freeSugar: 14.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 33
+        pct: 34
       - name: "honey"
-        pct: 22
+        pct: 23
       - name: "fresh pineapple"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -122,7 +122,7 @@ nutrition:
     manganese: 24
     copper: 12
   processing:
-    minimallyProcessedPct: 66.7
+    minimallyProcessedPct: 65.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

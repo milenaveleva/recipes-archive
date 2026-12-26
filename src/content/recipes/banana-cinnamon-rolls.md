@@ -117,8 +117,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 559
+    energyKcal: 140
+    energyKj: 586
     protein_g: 1.9
     fat_g: 3.9
     satFat_g: 0.6
@@ -149,17 +149,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.9
-    nr: 29.3
-    lim: 7.4
+    nrf: 20.8
+    nr: 27.9
+    lim: 7.1
     penalties:
-      satFat: 2.2
-      freeSugar: 5.1
+      satFat: 2.1
+      freeSugar: 4.9
       sodium: 0
     coverage: 0.94
     energySources:
       - name: "Medjool dates"
-        pct: 40
+        pct: 41
       - name: "ripe bananas"
         pct: 26
       - name: "cashew butter"
@@ -179,18 +179,18 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.545
+    load: 1.559
     ratios:
       oligos: 1.297
       fructose: 0.006
-      polyols: 0.365
+      polyols: 0.394
       lactose: 0.123
     perServing:
       fructan_g: 0.189
       gos_g: 0.116
       excessFructose_g: 0.001
       lactose_g: 0.123
-      sorbitol_g: 0.073
+      sorbitol_g: 0.079
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

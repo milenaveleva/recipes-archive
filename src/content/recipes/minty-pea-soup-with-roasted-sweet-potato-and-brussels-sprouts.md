@@ -96,7 +96,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: fresh mint leaves
@@ -133,19 +133,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1306
-    protein_g: 12.1
+    energyKcal: 293
+    energyKj: 1224
+    protein_g: 11.5
     fat_g: 11.2
-    satFat_g: 1.5
-    carbs_g: 44.6
-    fiber_g: 12
-    sugar_g: 12.5
+    satFat_g: 1.6
+    carbs_g: 42.3
+    fiber_g: 11.5
+    sugar_g: 11.8
     sodium_mg: 376
-    availableCarb_g: 32.6
+    availableCarb_g: 30.8
   glycemic:
     gi: 47
-    gl: 15
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
@@ -165,21 +165,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 88.8
-    nr: 96.7
-    lim: 7.9
+    nrf: 93.8
+    nr: 102.3
+    lim: 8.6
     penalties:
-      satFat: 2.5
+      satFat: 2.8
       freeSugar: 0.2
-      sodium: 5.2
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 26
+        pct: 22
       - name: "olive oil"
-        pct: 19
+        pct: 21
       - name: "sweet potato"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -197,12 +197,12 @@ nutrition:
     potassium: 21
     phosphorus: 20
     zinc: 19
-    iron: 18
-    vitE: 17
+    vitE: 18
     pantothenicAcid: 17
+    iron: 17
     choline: 10
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,15 +210,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.519
+    load: 14.523
     ratios:
-      oligos: 13.351
+      oligos: 13.355
       fructose: 1.838
       polyols: 0.5
       lactose: 0
     perServing:
       fructan_g: 2.429
-      gos_g: 0.317
+      gos_g: 0.318
       excessFructose_g: 0.276
       lactose_g: 0
       sorbitol_g: 0.1

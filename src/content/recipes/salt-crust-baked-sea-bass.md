@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -97,15 +97,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 376
-    energyKj: 1575
-    protein_g: 36.9
-    fat_g: 24.3
-    satFat_g: 3.8
+    energyKcal: 361
+    energyKj: 1511
+    protein_g: 35.1
+    fat_g: 24.1
+    satFat_g: 4.1
     carbs_g: 1.1
     fiber_g: 0.1
     sugar_g: 0.4
-    sodium_mg: 709
+    sodium_mg: 708
     availableCarb_g: 1
   glycemic:
     gi: 10
@@ -116,8 +116,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -129,18 +129,18 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 41.7
-    lim: 13.5
+    nrf: 28.7
+    nr: 43.2
+    lim: 14.4
     penalties:
-      satFat: 5.1
+      satFat: 5.7
       freeSugar: 0.2
-      sodium: 8.2
+      sodium: 8.5
     coverage: 1
     energySources:
-      - name: "whole sea bass (about 400 g each)"
-        pct: 52
       - name: "extra virgin olive oil"
+        pct: 50
+      - name: "whole sea bass (about 400 g each)"
         pct: 48
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -148,7 +148,7 @@ nutrition:
     selenium: 133
     vitD: 50
     vitB6: 43
-    vitE: 31
+    vitE: 34
     phosphorus: 31
     pantothenicAcid: 24
     vitB12: 23
@@ -185,6 +185,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

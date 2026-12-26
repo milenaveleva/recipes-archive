@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -90,24 +90,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 610
-    energyKj: 2551
+    energyKcal: 607
+    energyKj: 2538
     protein_g: 20.6
     fat_g: 29.9
-    satFat_g: 5.4
-    carbs_g: 71.9
+    satFat_g: 5.6
+    carbs_g: 69.3
     fiber_g: 11.1
-    sugar_g: 7.7
+    sugar_g: 7.6
     sodium_mg: 213
-    availableCarb_g: 60.8
+    availableCarb_g: 58.2
   glycemic:
     gi: 45
-    gl: 28
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: 0
@@ -122,17 +122,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.8
-    nr: 43.9
-    lim: 6
+    nrf: 37.5
+    nr: 43.7
+    lim: 6.3
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0.1
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 20
       - name: "walnuts"
@@ -155,12 +155,12 @@ nutrition:
     calcium: 21
     iron: 21
     pantothenicAcid: 20
-    vitE: 18
     folate: 18
+    vitE: 16
     potassium: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 90.4
+    minimallyProcessedPct: 90.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

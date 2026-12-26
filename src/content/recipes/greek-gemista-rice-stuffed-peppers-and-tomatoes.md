@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -148,24 +148,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2184
-    protein_g: 13
-    fat_g: 26.4
-    satFat_g: 6.3
-    carbs_g: 64.2
-    fiber_g: 7.3
+    energyKcal: 520
+    energyKj: 2175
+    protein_g: 12.8
+    fat_g: 26.3
+    satFat_g: 6.5
+    carbs_g: 62.3
+    fiber_g: 7.2
     sugar_g: 14.1
     sodium_mg: 569
-    availableCarb_g: 55.5
+    availableCarb_g: 53.6
   glycemic:
-    gi: 54
-    gl: 30
+    gi: 53
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: B
     points: 1
@@ -180,17 +180,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.8
-    nr: 89.6
-    lim: 10.8
+    nrf: 79
+    nr: 90.1
+    lim: 11
     penalties:
-      satFat: 6.1
+      satFat: 6.3
       freeSugar: 0
-      sodium: 4.7
-    coverage: 0.75
+      sodium: 4.8
+    coverage: 0.74
     energySources:
       - name: "short-grain brown rice"
-        pct: 35
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 23
       - name: "feta"
@@ -202,7 +202,7 @@ nutrition:
     vitK: 99
     manganese: 58
     vitB6: 47
-    vitE: 44
+    vitE: 46
     copper: 44
     vitA: 39
     riboflavin: 39
@@ -218,7 +218,7 @@ nutrition:
     vitB12: 18
     calcium: 14
   processing:
-    minimallyProcessedPct: 84
+    minimallyProcessedPct: 83.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -230,7 +230,7 @@ nutrition:
     ratios:
       oligos: 7.086
       fructose: 2.696
-      polyols: 0.266
+      polyols: 0.267
       lactose: 0.008
     perServing:
       fructan_g: 1.342

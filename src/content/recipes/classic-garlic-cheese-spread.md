@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1185
+    energyKcal: 280
+    energyKj: 1173
     protein_g: 23
     fat_g: 18.6
     satFat_g: 11
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.7
-    nr: 39.6
-    lim: 26.9
+    nrf: 12.9
+    nr: 40
+    lim: 27.2
     penalties:
-      satFat: 19.4
+      satFat: 19.6
       freeSugar: 0
-      sodium: 7.4
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "Edam cheese"
-        pct: 64
+        pct: 63
       - name: "Greek yogurt"
-        pct: 34
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -110,31 +110,32 @@ nutrition:
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 36.5
+    minimallyProcessedPct: 36.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.824
+    load: 6.52
     ratios:
       oligos: 4.479
       fructose: 0.081
       polyols: 0
-      lactose: 2.608
+      lactose: 4
     perServing:
       fructan_g: 0.879
       gos_g: 0.017
       excessFructose_g: 0.012
-      lactose_g: 2.608
+      lactose_g: 4
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

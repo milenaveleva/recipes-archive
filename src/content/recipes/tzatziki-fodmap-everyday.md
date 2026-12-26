@@ -38,7 +38,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 15 ml lemon juice
@@ -72,15 +72,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 350
+    energyKcal: 85
+    energyKj: 356
     protein_g: 3.4
     fat_g: 5.4
     satFat_g: 2.2
     carbs_g: 5.8
     fiber_g: 0.2
     sugar_g: 4.2
-    sodium_mg: 42
+    sodium_mg: 41
     availableCarb_g: 5.6
   glycemic:
     gi: 24
@@ -103,21 +103,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.3
-    nr: 40.6
-    lim: 15.3
+    nrf: 25
+    nr: 40.3
+    lim: 15.2
     penalties:
-      satFat: 12.9
+      satFat: 13
       freeSugar: 0.2
-      sodium: 2.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "plain yogurt"
-        pct: 69
+        pct: 68
       - name: "garlic-infused olive oil"
         pct: 24
       - name: "cucumber"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -132,11 +132,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.656
+    load: 2.569
     ratios:
       oligos: 0.005
       fructose: 0.294
-      polyols: 0.188
+      polyols: 0.013
       lactose: 2.413
     perServing:
       fructan_g: 0.001
@@ -144,14 +144,13 @@ nutrition:
       excessFructose_g: 0.044
       lactose_g: 2.413
       sorbitol_g: 0
-      mannitol_g: 0.038
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

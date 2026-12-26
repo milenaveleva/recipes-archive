@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2234
+    energyKcal: 555
+    energyKj: 2323
     protein_g: 7.5
     fat_g: 16.3
     satFat_g: 10
@@ -107,23 +107,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 37.4
-    lim: 14.1
+    nrf: 22.4
+    nr: 36
+    lim: 13.6
     penalties:
-      satFat: 9.3
-      freeSugar: 4.7
+      satFat: 9
+      freeSugar: 4.5
       sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "bananas"
-        pct: 68
+        pct: 69
       - name: "reduced-fat coconut milk"
         pct: 18
       - name: "walnuts, chopped"
@@ -146,7 +146,7 @@ nutrition:
     phosphorus: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 82.3
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -154,19 +154,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.559
+    load: 7.517
     ratios:
       oligos: 7.362
       fructose: 0.006
-      polyols: 0.389
+      polyols: 0.304
       lactose: 0
     perServing:
       fructan_g: 1.491
       gos_g: 0.026
       excessFructose_g: 0.001
       lactose_g: 0
-      sorbitol_g: 0.01
-      mannitol_g: 0.067
+      sorbitol_g: 0.069
+      mannitol_g: 0.053
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

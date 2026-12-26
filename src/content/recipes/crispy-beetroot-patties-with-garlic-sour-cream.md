@@ -89,7 +89,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.3
+    eatenFraction: 0.562
     cooking: fried
   - raw: ¾ tsp ground black pepper
     group: Seasoning and frying
@@ -131,11 +131,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2042
-    protein_g: 23.7
-    fat_g: 25
-    satFat_g: 10.2
+    energyKcal: 528
+    energyKj: 2210
+    protein_g: 23.1
+    fat_g: 31.1
+    satFat_g: 10.8
     carbs_g: 43.4
     fiber_g: 8.8
     sugar_g: 12
@@ -161,23 +161,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.1
-    nr: 48.7
-    lim: 16.6
+    score: 4
+    band: low
+    nrf: 30.3
+    nr: 46.2
+    lim: 15.9
     penalties:
-      satFat: 10.4
-      freeSugar: 0.6
-      sodium: 5.6
+      satFat: 10.2
+      freeSugar: 0.5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 30
-      - name: "whole-wheat breadcrumbs"
-        pct: 20
+        pct: 28
       - name: "sunflower oil"
-        pct: 12
+        pct: 22
+      - name: "whole-wheat breadcrumbs"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,11 +185,11 @@ nutrition:
     vitK: 76
     selenium: 51
     copper: 41
+    vitE: 38
     folate: 38
     phosphorus: 38
     zinc: 33
     calcium: 31
-    vitE: 30
     riboflavin: 29
     magnesium: 25
     iron: 23
@@ -203,8 +203,8 @@ nutrition:
     potassium: 16
     vitA: 14
   processing:
-    minimallyProcessedPct: 44.3
-    ultraProcessedPct: 25.5
+    minimallyProcessedPct: 50
+    ultraProcessedPct: 22.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -228,13 +228,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

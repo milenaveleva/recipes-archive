@@ -29,7 +29,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey
@@ -115,11 +115,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1109
+    energyKcal: 268
+    energyKj: 1120
     protein_g: 5.1
     fat_g: 7.3
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 46.8
     fiber_g: 2.7
     sugar_g: 5.5
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.2
+    nrf: 17.1
     nr: 21.6
-    lim: 4.4
+    lim: 4.6
     penalties:
-      satFat: 2.3
+      satFat: 2.5
       freeSugar: 1.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 69
+        pct: 68
       - name: "extra-virgin olive oil"
         pct: 17
       - name: "red grapes"

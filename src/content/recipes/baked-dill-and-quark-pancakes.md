@@ -102,7 +102,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp sunflower oil, for the pan
@@ -129,19 +129,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2596
-    protein_g: 32.3
+    energyKcal: 605
+    energyKj: 2532
+    protein_g: 31.4
     fat_g: 33.9
-    satFat_g: 14
+    satFat_g: 14.1
     carbs_g: 46.6
     fiber_g: 5.9
-    sugar_g: 6.4
-    sodium_mg: 332
+    sugar_g: 6.2
+    sodium_mg: 331
     availableCarb_g: 40.7
   glycemic:
     gi: 58
-    gl: 23
+    gl: 24
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -160,19 +160,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 34.8
-    lim: 13.6
+    nrf: 20.9
+    nr: 35
+    lim: 14.1
     penalties:
-      satFat: 11.3
+      satFat: 11.7
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 29
       - name: "quark"
-        pct: 21
+        pct: 22
       - name: "trappista cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,10 +183,10 @@ nutrition:
     copper: 39
     phosphorus: 35
     zinc: 31
-    vitE: 26
     calcium: 26
     riboflavin: 25
     magnesium: 25
+    vitE: 24
     thiamin: 20
     vitB12: 20
     choline: 19
@@ -198,8 +198,8 @@ nutrition:
     folate: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 10
+    minimallyProcessedPct: 74
+    ultraProcessedPct: 9.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -224,6 +224,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

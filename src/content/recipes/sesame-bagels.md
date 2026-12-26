@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp raw honey
@@ -119,27 +119,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 697
-    energyKj: 2915
+    energyKcal: 699
+    energyKj: 2926
     protein_g: 9.8
-    fat_g: 35.6
-    satFat_g: 7.6
-    carbs_g: 90.5
+    fat_g: 35.5
+    satFat_g: 7.9
+    carbs_g: 92.5
     fiber_g: 15
     sugar_g: 15
     sodium_mg: 184
-    availableCarb_g: 75.5
+    availableCarb_g: 77.5
   glycemic:
     gi: 65
-    gl: 49
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 30
+    measuredGiPct: 29
   nutriScore:
     grade: C
-    points: 10
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -151,19 +151,19 @@ nutrition:
     score: 2
     band: poor
     nrf: 17.4
-    nr: 26.9
-    lim: 9.5
+    nr: 27.2
+    lim: 9.8
     penalties:
-      satFat: 5.4
+      satFat: 5.7
       freeSugar: 3
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "cassava flour"
-        pct: 23
-      - name: "coconut flour"
+        pct: 24
+      - name: "sesame seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -173,15 +173,15 @@ nutrition:
     magnesium: 38
     phosphorus: 37
     selenium: 30
-    vitE: 25
+    vitE: 28
     iron: 24
     zinc: 24
     calcium: 16
     thiamin: 15
     niacin: 13
     vitB6: 12
-    vitK: 11
     potassium: 11
+    vitK: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -191,15 +191,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.281
+    load: 7.292
     ratios:
-      oligos: 5.101
+      oligos: 5.113
       fructose: 4.36
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.95
-      gos_g: 0.25
+      gos_g: 0.254
       excessFructose_g: 0.654
       lactose_g: 0
       sorbitol_g: 0

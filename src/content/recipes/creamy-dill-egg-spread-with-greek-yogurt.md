@@ -68,14 +68,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 562
+    energyKcal: 131
+    energyKj: 550
     protein_g: 11.8
     fat_g: 8.5
     satFat_g: 2.9
     carbs_g: 2.2
     fiber_g: 0.3
-    sugar_g: 1.5
+    sugar_g: 1.3
     sodium_mg: 172
     availableCarb_g: 1.9
   glycemic:
@@ -99,19 +99,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 54.1
-    lim: 16.4
+    nrf: 38.4
+    nr: 55.2
+    lim: 16.8
     penalties:
-      satFat: 10.8
+      satFat: 11
       freeSugar: 0.1
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 80
+        pct: 79
       - name: "Greek yogurt"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -124,33 +124,31 @@ nutrition:
     phosphorus: 15
     zinc: 10
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.599
+    load: 0.912
     ratios:
       oligos: 0.005
       fructose: 0.019
-      polyols: 0
-      lactose: 0.587
+      polyols: 0.001
+      lactose: 0.9
     perServing:
       fructan_g: 0.001
       gos_g: 0
       excessFructose_g: 0.003
-      lactose_g: 0.587
+      lactose_g: 0.9
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

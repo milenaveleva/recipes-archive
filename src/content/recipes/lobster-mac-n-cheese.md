@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 84 g whole-wheat panko breadcrumbs
@@ -53,7 +53,7 @@ ingredients:
     note: divided
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 6 lobster tails (140 g each), thawed if frozen
@@ -136,24 +136,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 732
-    energyKj: 3062
-    protein_g: 35.3
+    energyKcal: 715
+    energyKj: 2990
+    protein_g: 32.7
     fat_g: 32.7
-    satFat_g: 12.1
-    carbs_g: 79.2
+    satFat_g: 12.3
+    carbs_g: 76.4
     fiber_g: 8.1
-    sugar_g: 7
+    sugar_g: 6.9
     sodium_mg: 606
-    availableCarb_g: 71
+    availableCarb_g: 68.3
   glycemic:
     gi: 53
-    gl: 38
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 2
@@ -168,21 +168,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.5
-    nr: 31.3
-    lim: 11.8
+    nrf: 19.2
+    nr: 31.5
+    lim: 12.3
     penalties:
-      satFat: 8.2
+      satFat: 8.6
       freeSugar: 0
-      sodium: 3.6
-    coverage: 0.99
+      sodium: 3.7
+    coverage: 0.98
     energySources:
       - name: "whole-wheat elbow pasta"
-        pct: 38
+        pct: 39
+      - name: "white cheddar cheese"
+        pct: 13
       - name: "Gruyère"
         pct: 13
-      - name: "white cheddar cheese"
-        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -198,14 +198,14 @@ nutrition:
     vitB12: 28
     thiamin: 25
     riboflavin: 24
-    vitE: 21
+    vitE: 22
     vitB6: 17
     vitA: 15
     iron: 15
     folate: 12
   processing:
-    minimallyProcessedPct: 63.9
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 63.4
+    ultraProcessedPct: 7.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -231,6 +231,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

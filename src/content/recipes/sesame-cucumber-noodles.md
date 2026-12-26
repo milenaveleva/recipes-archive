@@ -104,8 +104,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 810
+    energyKcal: 210
+    energyKj: 880
     protein_g: 4.7
     fat_g: 3.5
     satFat_g: 0.6
@@ -113,15 +113,15 @@ nutrition:
     fiber_g: 4.8
     sugar_g: 28.3
     sodium_mg: 55
-    availableCarb_g: 37.4
+    availableCarb_g: 37.6
   glycemic:
-    gi: 40
+    gi: 39
     gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -4
@@ -134,23 +134,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 71.4
-    nr: 92.6
-    lim: 21.2
+    nrf: 65.7
+    nr: 85.2
+    lim: 19.6
     penalties:
-      satFat: 1.6
-      freeSugar: 18.4
-      sodium: 1.2
+      satFat: 1.5
+      freeSugar: 16.9
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "cucumbers"
-        pct: 35
+        pct: 37
       - name: "raw honey"
         pct: 33
       - name: "sesame seeds"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,19 +178,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.83
+    load: 13.79
     ratios:
-      oligos: 2.385
-      fructose: 10.774
-      polyols: 2.864
+      oligos: 2.392
+      fructose: 10.767
+      polyols: 1.827
       lactose: 0
     perServing:
-      fructan_g: 0.448
+      fructan_g: 0.45
       gos_g: 0.055
-      excessFructose_g: 1.616
+      excessFructose_g: 1.615
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.572
+      sorbitol_g: 0.066
+      mannitol_g: 0.665
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

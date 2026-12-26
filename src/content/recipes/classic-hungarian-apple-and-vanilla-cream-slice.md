@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 112.5
     milliliters: 121.99109999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g honey
@@ -125,7 +125,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cinnamon
@@ -158,19 +158,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2570
+    energyKcal: 599
+    energyKj: 2506
     protein_g: 10.6
     fat_g: 22.5
-    satFat_g: 3.4
-    carbs_g: 96.4
-    fiber_g: 8.8
-    sugar_g: 43.6
+    satFat_g: 3.7
+    carbs_g: 92.4
+    fiber_g: 8.1
+    sugar_g: 41
     sodium_mg: 168
-    availableCarb_g: 86.7
+    availableCarb_g: 83.5
   glycemic:
-    gi: 60
-    gl: 52
+    gi: 61
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: portion
@@ -178,7 +178,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -190,20 +190,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 10.4
-    nr: 23.4
-    lim: 13
+    nr: 24
+    lim: 13.6
     penalties:
-      satFat: 2.7
-      freeSugar: 9.1
+      satFat: 3.1
+      freeSugar: 9.3
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "honey"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -211,38 +211,38 @@ nutrition:
     copper: 36
     phosphorus: 31
     selenium: 30
-    vitE: 24
+    vitE: 27
     thiamin: 21
     magnesium: 20
     zinc: 18
     niacin: 17
-    iron: 16
+    iron: 15
     vitK: 13
     riboflavin: 13
     vitB6: 12
     calcium: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 94.5
-    ultraProcessedPct: 5.5
+    minimallyProcessedPct: 94.4
+    ultraProcessedPct: 5.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.935
+    load: 44.783
     ratios:
       oligos: 2.814
       fructose: 40.642
-      polyols: 1.875
+      polyols: 2.724
       lactose: 0.023
     perServing:
       fructan_g: 0.602
       gos_g: 0.241
       excessFructose_g: 6.096
       lactose_g: 0.023
-      sorbitol_g: 0.375
+      sorbitol_g: 0.545
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

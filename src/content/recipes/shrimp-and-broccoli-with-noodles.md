@@ -32,7 +32,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 225 g large raw prawns, tail on
@@ -107,27 +107,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1800
-    protein_g: 15.8
-    fat_g: 11
+    energyKcal: 408
+    energyKj: 1707
+    protein_g: 15.1
+    fat_g: 10.7
     satFat_g: 1.8
-    carbs_g: 68.2
-    fiber_g: 4.7
+    carbs_g: 65.1
+    fiber_g: 4.5
     sugar_g: 3.4
     sodium_mg: 729
-    availableCarb_g: 63.4
+    availableCarb_g: 60.4
   glycemic:
     gi: 67
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -138,19 +138,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 45.9
-    lim: 10.2
+    nrf: 37.4
+    nr: 48.2
+    lim: 10.8
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.8
-      sodium: 7.4
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "wide brown rice noodles"
-        pct: 68
+        pct: 66
       - name: "garlic-infused olive oil"
-        pct: 10
+        pct: 11
       - name: "large raw prawns"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,30 +164,30 @@ nutrition:
     thiamin: 30
     selenium: 27
     vitB6: 24
-    vitE: 21
+    vitE: 23
     phosphorus: 20
     zinc: 16
     pantothenicAcid: 14
     iron: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 97.1
+    ultraProcessedPct: 2.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.98
+    load: 1.985
     ratios:
-      oligos: 0.537
+      oligos: 0.546
       fructose: 1.001
       polyols: 0.711
       lactose: 0
     perServing:
       fructan_g: 0.013
-      gos_g: 0.115
+      gos_g: 0.117
       excessFructose_g: 0.15
       lactose_g: 0
       sorbitol_g: 0.142
@@ -196,9 +196,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

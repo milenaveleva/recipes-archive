@@ -107,19 +107,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2140
-    protein_g: 17
-    fat_g: 12.9
+    energyKcal: 494
+    energyKj: 2069
+    protein_g: 16.8
+    fat_g: 12.6
     satFat_g: 2.9
-    carbs_g: 84.7
-    fiber_g: 6.4
+    carbs_g: 81.6
+    fiber_g: 6.3
     sugar_g: 11.5
     sodium_mg: 238
-    availableCarb_g: 78.2
+    availableCarb_g: 75.2
   glycemic:
     gi: 64
-    gl: 50
+    gl: 48
     giBand: medium
     glBand: high
     glBasis: meal
@@ -132,23 +132,23 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 50.7
-    lim: 7.2
+    nrf: 44.2
+    nr: 51.6
+    lim: 7.4
     penalties:
-      satFat: 2.9
-      freeSugar: 2.3
-      sodium: 2
+      satFat: 3
+      freeSugar: 2.4
+      sodium: 2.1
     coverage: 0.54
     energySources:
       - name: "short-grain brown rice"
-        pct: 57
+        pct: 56
       - name: "egg"
         pct: 14
       - name: "sunflower oil"
@@ -167,8 +167,8 @@ nutrition:
     choline: 26
     manganese: 26
     copper: 22
-    vitE: 21
     pantothenicAcid: 21
+    vitE: 18
     folate: 18
     potassium: 17
     vitC: 16
@@ -182,29 +182,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.361
+    load: 5.061
     ratios:
-      oligos: 0.709
+      oligos: 0.713
       fructose: 3.243
-      polyols: 0.567
-      lactose: 0.391
+      polyols: 1.162
+      lactose: 0.6
     perServing:
-      fructan_g: 0.097
+      fructan_g: 0.098
       gos_g: 0.063
       excessFructose_g: 0.486
-      lactose_g: 0.391
-      sorbitol_g: 0.057
-      mannitol_g: 0.17
+      lactose_g: 0.6
+      sorbitol_g: 0.095
+      mannitol_g: 0.37
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

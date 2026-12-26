@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -87,11 +87,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1344
+    energyKcal: 338
+    energyKj: 1413
     protein_g: 2.9
     fat_g: 15.4
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 52.9
     fiber_g: 12.3
     sugar_g: 38.1
@@ -112,34 +112,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 28.5
-    nr: 42.1
-    lim: 13.6
+    nrf: 27.1
+    nr: 40.2
+    lim: 13.1
     penalties:
       satFat: 2.6
-      freeSugar: 11
+      freeSugar: 10.5
       sodium: 0
     coverage: 1
     energySources:
-      - name: "walnuts"
-        pct: 33
       - name: "quinces (about 1 kg)"
-        pct: 32
+        pct: 33
+      - name: "walnuts"
+        pct: 31
       - name: "honey"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 56
     vitC: 39
     manganese: 28
-    vitE: 20
+    vitE: 21
     zinc: 14
     vitB6: 10
   processing:
@@ -151,7 +151,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.892
+    load: 35.893
     ratios:
       oligos: 0.271
       fructose: 35.757

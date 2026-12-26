@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -58,11 +58,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 669
+    energyKcal: 159
+    energyKj: 665
     protein_g: 9.2
     fat_g: 11.9
-    satFat_g: 6.6
+    satFat_g: 6.7
     carbs_g: 4.7
     fiber_g: 2.1
     sugar_g: 0
@@ -83,28 +83,28 @@ nutrition:
     version: "2023"
     coverage: 0.35
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 49.2
-    lim: 25.8
+    nrf: 23.6
+    nr: 49.7
+    lim: 26
     penalties:
-      satFat: 20.7
+      satFat: 21
       freeSugar: 0
       sodium: 5
     coverage: 0.35
     energySources:
       - name: "fresh mozzarella"
-        pct: 73
+        pct: 74
       - name: "extra virgin olive oil"
         pct: 15
       - name: "ripe beefsteak tomatoes"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -116,24 +116,24 @@ nutrition:
     zinc: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 26.8
+    minimallyProcessedPct: 26.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.601
+    load: 0.777
     ratios:
       oligos: 0.029
-      fructose: 0.586
+      fructose: 0.763
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0
-      excessFructose_g: 0.235
+      excessFructose_g: 0.305
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -143,6 +143,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables

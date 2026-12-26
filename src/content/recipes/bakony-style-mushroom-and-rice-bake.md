@@ -132,19 +132,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 608
-    energyKj: 2543
-    protein_g: 23.8
-    fat_g: 25.8
+    energyKcal: 585
+    energyKj: 2448
+    protein_g: 22.9
+    fat_g: 25.6
     satFat_g: 10.3
-    carbs_g: 71.2
-    fiber_g: 4.9
-    sugar_g: 4.2
+    carbs_g: 68.1
+    fiber_g: 4.8
+    sugar_g: 4.1
     sodium_mg: 364
-    availableCarb_g: 66.3
+    availableCarb_g: 63.4
   glycemic:
-    gi: 64
-    gl: 42
+    gi: 63
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
@@ -164,19 +164,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 34.4
-    lim: 11.1
+    nrf: 23.1
+    nr: 34.5
+    lim: 11.5
     penalties:
-      satFat: 8.5
+      satFat: 8.8
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 48
+        pct: 46
       - name: "trappista cheese"
-        pct: 24
+        pct: 25
       - name: "sunflower oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,9 +194,9 @@ nutrition:
     thiamin: 39
     vitB6: 35
     magnesium: 32
-    vitE: 27
     calcium: 26
     vitB12: 25
+    vitE: 22
     choline: 19
     potassium: 18
     folate: 17
@@ -204,19 +204,19 @@ nutrition:
     vitA: 14
     vitC: 12
   processing:
-    minimallyProcessedPct: 70.2
-    ultraProcessedPct: 5.5
-    band: minimally-processed
+    minimallyProcessedPct: 69.7
+    ultraProcessedPct: 5.4
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.287
+    load: 9.429
     ratios:
       oligos: 6.912
       fructose: 0.181
-      polyols: 4.434
+      polyols: 4.718
       lactose: 0.135
     perServing:
       fructan_g: 1.161
@@ -224,18 +224,18 @@ nutrition:
       excessFructose_g: 0.027
       lactose_g: 0.135
       sorbitol_g: 0.094
-      mannitol_g: 1.679
+      mannitol_g: 1.793
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

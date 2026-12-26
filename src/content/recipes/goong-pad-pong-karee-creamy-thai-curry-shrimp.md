@@ -147,24 +147,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 715
-    energyKj: 2991
-    protein_g: 37
-    fat_g: 26.9
-    satFat_g: 7.9
-    carbs_g: 84.1
-    fiber_g: 7.3
-    sugar_g: 13.1
+    energyKcal: 690
+    energyKj: 2889
+    protein_g: 35.6
+    fat_g: 26.6
+    satFat_g: 7.8
+    carbs_g: 81.1
+    fiber_g: 7.2
+    sugar_g: 13
     sodium_mg: 1038
-    availableCarb_g: 76
+    availableCarb_g: 73.1
   glycemic:
-    gi: 57
-    gl: 43
+    gi: 56
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 2
@@ -179,19 +179,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.3
-    nr: 61.6
-    lim: 13.4
+    nrf: 48.9
+    nr: 62.8
+    lim: 13.8
     penalties:
-      satFat: 5.5
+      satFat: 5.7
       freeSugar: 1.6
-      sodium: 6.3
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 41
+        pct: 39
       - name: "sunflower oil"
-        pct: 17
+        pct: 18
       - name: "peeled shrimp"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,7 +199,7 @@ nutrition:
   micronutrients:
     manganese: 137
     vitC: 112
-    vitE: 74
+    vitE: 70
     vitK: 59
     selenium: 58
     copper: 51
@@ -219,23 +219,23 @@ nutrition:
     calcium: 20
     vitB12: 17
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 92
+    ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.065
+    load: 20.069
     ratios:
-      oligos: 19.499
+      oligos: 19.502
       fructose: 1
-      polyols: 0.134
+      polyols: 0.135
       lactose: 0
     perServing:
       fructan_g: 3.73
-      gos_g: 0.218
+      gos_g: 0.219
       excessFructose_g: 0.15
       lactose_g: 0
       sorbitol_g: 0.027
@@ -248,9 +248,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

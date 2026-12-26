@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 avocado
@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 680
-    energyKj: 2846
-    protein_g: 17.4
+    energyKcal: 679
+    energyKj: 2841
+    protein_g: 17.2
     fat_g: 31.1
-    satFat_g: 4.8
-    carbs_g: 91.5
-    fiber_g: 17
-    sugar_g: 21.2
+    satFat_g: 5
+    carbs_g: 91.8
+    fiber_g: 18.3
+    sugar_g: 21
     sodium_mg: 33
-    availableCarb_g: 74.5
+    availableCarb_g: 73.4
   glycemic:
     gi: 46
     gl: 34
@@ -153,11 +153,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 47.4
-    lim: 3.8
+    nrf: 44.4
+    nr: 48.3
+    lim: 4
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0.1
       sodium: 0.2
     coverage: 0.83
@@ -165,7 +165,7 @@ nutrition:
       - name: "corn tortillas"
         pct: 25
       - name: "chickpeas"
-        pct: 24
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,8 +177,8 @@ nutrition:
     vitC: 59
     vitB6: 45
     vitK: 42
+    vitE: 41
     pantothenicAcid: 40
-    vitE: 39
     iron: 35
     phosphorus: 35
     magnesium: 32
@@ -191,7 +191,7 @@ nutrition:
     calcium: 18
     choline: 12
   processing:
-    minimallyProcessedPct: 74.5
+    minimallyProcessedPct: 74.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,7 +203,7 @@ nutrition:
     ratios:
       oligos: 13.811
       fructose: 17.918
-      polyols: 0.068
+      polyols: 0.069
       lactose: 0
     perServing:
       fructan_g: 2.492

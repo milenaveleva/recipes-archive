@@ -106,9 +106,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2176
-    protein_g: 37.7
+    energyKcal: 509
+    energyKj: 2131
+    protein_g: 36.3
     fat_g: 33.1
     satFat_g: 4.6
     carbs_g: 19.2
@@ -131,35 +131,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 6
     band: moderate
-    nrf: 43
-    nr: 53.9
-    lim: 10.9
+    nrf: 42.1
+    nr: 53.3
+    lim: 11.1
     penalties:
       satFat: 4.5
-      freeSugar: 0.4
-      sodium: 6
+      freeSugar: 0.5
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 36
+        pct: 37
       - name: "sea bass fillets"
-        pct: 28
+        pct: 26
       - name: "Greek yogurt tartare sauce"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 120
-    vitE: 46
     vitB6: 44
     vitB12: 40
+    vitE: 39
     vitD: 38
     riboflavin: 38
     phosphorus: 38
@@ -179,7 +179,7 @@ nutrition:
     vitK: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 87.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,24 +187,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.211
+    load: 7.722
     ratios:
-      oligos: 5.985
-      fructose: 0.497
-      polyols: 0.001
-      lactose: 1.956
+      oligos: 6.014
+      fructose: 0.413
+      polyols: 0.002
+      lactose: 3
     perServing:
       fructan_g: 1.143
-      gos_g: 0.054
-      excessFructose_g: 0.074
-      lactose_g: 1.956
+      gos_g: 0.06
+      excessFructose_g: 0.062
+      lactose_g: 3
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

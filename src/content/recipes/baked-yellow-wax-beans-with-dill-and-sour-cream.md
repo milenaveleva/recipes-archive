@@ -95,7 +95,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp whole-wheat breadcrumbs
@@ -130,19 +130,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 613
-    energyKj: 2567
-    protein_g: 23.2
-    fat_g: 23.2
+    energyKcal: 580
+    energyKj: 2428
+    protein_g: 22.2
+    fat_g: 22.9
     satFat_g: 10
-    carbs_g: 79.9
-    fiber_g: 9.7
-    sugar_g: 7.7
+    carbs_g: 75.9
+    fiber_g: 9.2
+    sugar_g: 7
     sodium_mg: 374
-    availableCarb_g: 70.2
+    availableCarb_g: 66.7
   glycemic:
     gi: 63
-    gl: 44
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
@@ -162,20 +162,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.8
-    nr: 40.6
-    lim: 10.9
+    nrf: 30.9
+    nr: 42.4
+    lim: 11.5
     penalties:
-      satFat: 8.1
+      satFat: 8.6
       freeSugar: 0.1
-      sodium: 2.7
+      sodium: 2.8
     coverage: 0.73
     energySources:
       - name: "brown rice"
-        pct: 48
+        pct: 47
       - name: "trappista cheese"
-        pct: 24
-      - name: "yellow wax beans"
+        pct: 25
+      - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -196,14 +196,14 @@ nutrition:
     pantothenicAcid: 22
     folate: 22
     iron: 22
-    vitE: 17
+    vitE: 18
     vitB12: 17
     potassium: 15
     choline: 14
     vitA: 12
   processing:
-    minimallyProcessedPct: 68.3
-    ultraProcessedPct: 7.7
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 7.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

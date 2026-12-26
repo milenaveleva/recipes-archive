@@ -76,8 +76,8 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.3
-    fdcId: 171413
+    grams: 40.5
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -110,19 +110,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2360
-    protein_g: 23
-    fat_g: 23.4
-    satFat_g: 5.1
-    carbs_g: 72.1
+    energyKcal: 566
+    energyKj: 2367
+    protein_g: 22.8
+    fat_g: 24.2
+    satFat_g: 5.4
+    carbs_g: 69.6
     fiber_g: 10.8
-    sugar_g: 7.6
+    sugar_g: 7.5
     sodium_mg: 282
-    availableCarb_g: 61.4
+    availableCarb_g: 58.8
   glycemic:
     gi: 47
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
@@ -142,28 +142,28 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 42.8
-    lim: 6.7
+    nrf: 35.5
+    nr: 42.4
+    lim: 6.9
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
       - name: "plant-based cooking cream"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 157
     manganese: 124
     vitK: 119
-    copper: 99
+    copper: 100
     niacin: 50
     riboflavin: 46
     phosphorus: 42
@@ -182,37 +182,37 @@ nutrition:
     vitB12: 12
   processing:
     minimallyProcessedPct: 75.5
-    ultraProcessedPct: 13.5
+    ultraProcessedPct: 13.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.06
+    load: 13.223
     ratios:
       oligos: 10.75
       fructose: 1.277
-      polyols: 3.321
-      lactose: 0.023
+      polyols: 3.534
+      lactose: 0.135
     perServing:
       fructan_g: 1.955
       gos_g: 0.25
       excessFructose_g: 0.192
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0.069
-      mannitol_g: 1.259
+      mannitol_g: 1.345
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

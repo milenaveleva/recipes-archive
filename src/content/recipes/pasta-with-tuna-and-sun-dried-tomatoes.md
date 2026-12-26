@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 24 g spring onion greens, finely chopped
@@ -115,19 +115,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1651
+    energyKcal: 389
+    energyKj: 1628
     protein_g: 21.4
     fat_g: 9.6
-    satFat_g: 2.3
-    carbs_g: 60.9
+    satFat_g: 2.4
+    carbs_g: 58.4
     fiber_g: 8
-    sugar_g: 3.6
+    sugar_g: 3.5
     sodium_mg: 220
-    availableCarb_g: 53
+    availableCarb_g: 50.4
   glycemic:
     gi: 50
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -135,7 +135,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -147,13 +147,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 39
-    lim: 5.3
+    nrf: 33.9
+    nr: 39.4
+    lim: 5.5
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat farfalle"
@@ -182,7 +182,7 @@ nutrition:
     folate: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,27 +190,28 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.573
+    load: 1.711
     ratios:
       oligos: 1.054
-      fructose: 1.029
+      fructose: 1.154
       polyols: 0
-      lactose: 0.01
+      lactose: 0.06
     perServing:
       fructan_g: 0.234
       gos_g: 0.033
-      excessFructose_g: 0.154
-      lactose_g: 0.01
+      excessFructose_g: 0.173
+      lactose_g: 0.06
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

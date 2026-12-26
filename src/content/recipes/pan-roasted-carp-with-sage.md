@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 g whole-wheat flour, for dusting
@@ -91,14 +91,14 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1883
-    protein_g: 36.9
-    fat_g: 30.2
-    satFat_g: 4.8
-    carbs_g: 6
+    energyKcal: 414
+    energyKj: 1732
+    protein_g: 35.1
+    fat_g: 28
+    satFat_g: 4.7
+    carbs_g: 5.9
     fiber_g: 0.9
-    sugar_g: 0.3
+    sugar_g: 0.2
     sodium_mg: 168
     availableCarb_g: 5
   glycemic:
@@ -108,33 +108,33 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 29.4
-    nr: 36.4
-    lim: 7
+    nrf: 30.6
+    nr: 38.1
+    lim: 7.5
     penalties:
-      satFat: 5.3
+      satFat: 5.7
       freeSugar: 0.1
-      sodium: 1.6
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "skin-on carp fillets"
-        pct: 56
+        pct: 52
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 41
       - name: "whole-wheat flour"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -145,9 +145,9 @@ nutrition:
     phosphorus: 69
     selenium: 49
     zinc: 29
-    vitE: 25
     pantothenicAcid: 25
     choline: 24
+    vitE: 23
     niacin: 23
     thiamin: 22
     vitB6: 22
@@ -167,9 +167,9 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.56
+    load: 0.561
     ratios:
-      oligos: 0.546
+      oligos: 0.547
       fructose: 0.028
       polyols: 0
       lactose: 0
@@ -185,6 +185,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

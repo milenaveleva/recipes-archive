@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: ripe tomatoes or cherry tomatoes
     grams: 240
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 50 g olives
@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 92
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 50 g green beans
@@ -109,16 +109,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1649
-    protein_g: 22.3
+    energyKcal: 400
+    energyKj: 1673
+    protein_g: 22.4
     fat_g: 30.2
-    satFat_g: 4.5
-    carbs_g: 9.7
-    fiber_g: 2.5
-    sugar_g: 4.8
-    sodium_mg: 397
-    availableCarb_g: 7.1
+    satFat_g: 4.9
+    carbs_g: 10.8
+    fiber_g: 2.3
+    sugar_g: 5.5
+    sodium_mg: 395
+    availableCarb_g: 8.4
   glycemic:
     gi: 10
     gl: 1
@@ -134,39 +134,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 4
-    band: low
-    nrf: 31.1
-    nr: 41.4
-    lim: 10.2
+    score: 5
+    band: moderate
+    nrf: 33.3
+    nr: 43.8
+    lim: 10.6
     penalties:
-      satFat: 5.7
+      satFat: 6.1
       freeSugar: 0.2
-      sodium: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 52
       - name: "canned tuna in oil (2 cans)"
-        pct: 35
+        pct: 33
+      - name: "ripe tomatoes or cherry tomatoes"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 98
-    vitK: 71
+    vitK: 70
     vitB12: 64
     niacin: 57
-    vitE: 29
-    vitC: 28
+    vitE: 36
+    vitC: 32
     vitD: 23
     phosphorus: 22
     copper: 19
-    iron: 16
+    iron: 14
+    vitA: 13
     pantothenicAcid: 13
     riboflavin: 12
     vitB6: 11
@@ -175,19 +178,19 @@ nutrition:
     potassium: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 61.3
+    minimallyProcessedPct: 63.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.747
+    load: 2.4
     ratios:
-      oligos: 0.192
+      oligos: 0.196
       fructose: 2.116
-      polyols: 0.534
+      polyols: 0.186
       lactose: 0
     perServing:
       fructan_g: 0.015
@@ -195,17 +198,16 @@ nutrition:
       excessFructose_g: 0.317
       lactose_g: 0
       sorbitol_g: 0.019
-      mannitol_g: 0.088
+      mannitol_g: 0.018
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

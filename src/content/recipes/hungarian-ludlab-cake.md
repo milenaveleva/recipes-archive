@@ -88,7 +88,7 @@ ingredients:
     note: soft
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 90 g honey
@@ -121,14 +121,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1593
+    energyKcal: 382
+    energyKj: 1599
     protein_g: 5.5
     fat_g: 28.8
-    satFat_g: 7.5
+    satFat_g: 7.8
     carbs_g: 27
     fiber_g: 3.4
-    sugar_g: 17.5
+    sugar_g: 17.4
     sodium_mg: 34
     availableCarb_g: 23.5
   glycemic:
@@ -152,54 +152,54 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.1
-    nr: 26.3
-    lim: 18.2
+    nrf: 8.3
+    nr: 26.7
+    lim: 18.5
     penalties:
-      satFat: 10.1
-      freeSugar: 7.7
+      satFat: 10.5
+      freeSugar: 7.6
       sodium: 0.4
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
         pct: 37
       - name: "dark chocolate"
-        pct: 26
+        pct: 25
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 53
+    vitE: 29
     manganese: 29
-    vitE: 26
     iron: 17
     magnesium: 16
     selenium: 14
-    vitK: 11
     phosphorus: 11
     zinc: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 67.2
-    ultraProcessedPct: 32.8
+    minimallyProcessedPct: 68.2
+    ultraProcessedPct: 31.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.441
+    load: 6.752
     ratios:
       oligos: 0.947
       fructose: 4.325
-      polyols: 1.643
+      polyols: 1.953
       lactose: 0
     perServing:
       fructan_g: 0.139
       gos_g: 0.074
       excessFructose_g: 0.649
       lactose_g: 0
-      sorbitol_g: 0.329
+      sorbitol_g: 0.391
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -207,7 +207,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

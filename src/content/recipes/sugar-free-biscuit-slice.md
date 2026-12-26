@@ -74,8 +74,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1649
+    energyKcal: 400
+    energyKj: 1674
     protein_g: 15.8
     fat_g: 11.1
     satFat_g: 6.1
@@ -105,21 +105,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.4
-    nr: 26.4
-    lim: 20
+    nrf: 6.3
+    nr: 26
+    lim: 19.7
     penalties:
-      satFat: 7.7
-      freeSugar: 9.7
+      satFat: 7.6
+      freeSugar: 9.5
       sodium: 2.6
     coverage: 0.67
     energySources:
       - name: "sugar-free wholemeal digestive biscuits"
-        pct: 41
+        pct: 40
       - name: "semi-fat quark"
-        pct: 31
+        pct: 30
       - name: "honey"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,26 +128,26 @@ nutrition:
     copper: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 99.5
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 99.4
+    ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.807
+    load: 10.836
     ratios:
       oligos: 1.688
       fructose: 8.763
-      polyols: 0
+      polyols: 0.029
       lactose: 2.4
     perServing:
       fructan_g: 0.311
       gos_g: 0.126
       excessFructose_g: 1.314
       lactose_g: 2.4
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

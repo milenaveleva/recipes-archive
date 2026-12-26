@@ -59,7 +59,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 420 g red cabbage, chopped
@@ -190,18 +190,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1691
+    energyKcal: 418
+    energyKj: 1750
     protein_g: 25.2
     fat_g: 22.9
     satFat_g: 3.5
-    carbs_g: 32.2
+    carbs_g: 31.6
     fiber_g: 7.3
     sugar_g: 7.7
     sodium_mg: 610
-    availableCarb_g: 24.9
+    availableCarb_g: 24.2
   glycemic:
-    gi: 32
+    gi: 31
     gl: 8
     giBand: low
     glBand: low
@@ -215,27 +215,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 63.6
-    nr: 74.5
-    lim: 11
+    nrf: 61.4
+    nr: 72.1
+    lim: 10.6
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0.1
-      sodium: 6.6
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "super firm tofu"
-        pct: 36
-      - name: "brown rice vermicelli noodles"
-        pct: 16
+        pct: 37
       - name: "sesame oil"
+        pct: 15
+      - name: "brown rice vermicelli noodles"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -260,7 +260,7 @@ nutrition:
     pantothenicAcid: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 62.2
+    minimallyProcessedPct: 61
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -268,25 +268,25 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.884
+    load: 5.104
     ratios:
-      oligos: 4.48
-      fructose: 0.537
-      polyols: 0.27
+      oligos: 4.486
+      fructose: 0.542
+      polyols: 0.695
       lactose: 0
     perServing:
       fructan_g: 0.77
       gos_g: 0.254
       excessFructose_g: 0.081
       lactose_g: 0
-      sorbitol_g: 0.072
-      mannitol_g: 0.036
+      sorbitol_g: 0.091
+      mannitol_g: 0.187
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

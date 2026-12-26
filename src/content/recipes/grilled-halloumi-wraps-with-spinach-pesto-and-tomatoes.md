@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -107,23 +107,23 @@ ingredients:
     quantity: 16
     item: cherry tomatoes
     grams: 272
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3013
-    protein_g: 34
+    energyKcal: 718
+    energyKj: 3003
+    protein_g: 33.1
     fat_g: 53.3
-    satFat_g: 23.6
-    carbs_g: 28.9
-    fiber_g: 8.2
-    sugar_g: 5.2
-    sodium_mg: 1561
-    availableCarb_g: 20.7
+    satFat_g: 23.9
+    carbs_g: 30.3
+    fiber_g: 8
+    sugar_g: 5.9
+    sodium_mg: 1560
+    availableCarb_g: 22.3
   glycemic:
-    gi: 34
+    gi: 33
     gl: 7
     giBand: low
     glBand: low
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 53.4
-    lim: 26
+    nrf: 28.8
+    nr: 55.1
+    lim: 26.3
     penalties:
-      satFat: 16.4
+      satFat: 16.6
       freeSugar: 0.2
       sodium: 9.4
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 19
       - name: "whole-wheat tortillas"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,23 +166,23 @@ nutrition:
     calcium: 81
     selenium: 73
     phosphorus: 71
-    vitA: 51
+    vitA: 55
+    vitE: 51
     riboflavin: 49
-    vitE: 45
     copper: 43
     zinc: 42
     folate: 41
     magnesium: 39
+    vitC: 38
     thiamin: 37
     manganese: 37
-    vitC: 33
     vitB12: 25
-    iron: 21
+    iron: 20
     niacin: 19
     vitB6: 18
     potassium: 17
   processing:
-    minimallyProcessedPct: 32.8
+    minimallyProcessedPct: 34.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,14 +190,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.099
+    load: 3.103
     ratios:
-      oligos: 1.855
+      oligos: 1.859
       fructose: 1.475
       polyols: 0
       lactose: 1.014
     perServing:
-      fructan_g: 0.364
+      fructan_g: 0.365
       gos_g: 0.107
       excessFructose_g: 0.221
       lactose_g: 1.014
@@ -207,10 +207,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

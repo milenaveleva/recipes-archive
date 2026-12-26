@@ -54,13 +54,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 280.4
-    nr: 315.2
-    lim: 34.8
+    nrf: 283.1
+    nr: 319.1
+    lim: 36
     penalties:
       satFat: 0
       freeSugar: 0
-      sodium: 34.8
+      sodium: 36
     coverage: 1
     energySources:
       - name: "fresh aloe gel"

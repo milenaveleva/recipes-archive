@@ -70,11 +70,11 @@ ingredients:
     cooking: baked
   - raw: 1½ tbsp extra virgin olive oil
     quantity: 1.5
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 20.3
-    milliliters: 22.1802
-    fdcId: 171413
+    grams: 27.4
+    milliliters: 30
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 78 g honey
@@ -97,15 +97,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1224
+    energyKcal: 314
+    energyKj: 1314
     protein_g: 4.3
-    fat_g: 6.2
-    satFat_g: 1.7
+    fat_g: 7.4
+    satFat_g: 1.9
     carbs_g: 59.7
     fiber_g: 4.8
     sugar_g: 33.2
-    sodium_mg: 17
+    sodium_mg: 16
     availableCarb_g: 54.9
   glycemic:
     gi: 63
@@ -128,49 +128,49 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.2
-    nr: 23
-    lim: 25.2
+    nrf: -1.8
+    nr: 22
+    lim: 23.8
     penalties:
-      satFat: 2.8
-      freeSugar: 22.1
+      satFat: 3
+      freeSugar: 20.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "honey"
         pct: 41
       - name: "brown rice flour"
-        pct: 31
-      - name: "cocoa powder"
-        pct: 10
+        pct: 29
+      - name: "extra virgin olive oil"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 61
-    copper: 40
+    copper: 41
     magnesium: 18
     phosphorus: 12
     vitB6: 11
     zinc: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 96.8
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 97
+    ultraProcessedPct: 3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.734
+    load: 13.74
     ratios:
-      oligos: 0.25
+      oligos: 0.26
       fructose: 13.609
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.034
-      gos_g: 0.041
+      gos_g: 0.044
       excessFructose_g: 2.041
       lactose_g: 0
       sorbitol_g: 0

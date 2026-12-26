@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 90 g desiccated coconut
@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: quick oats
     grams: 90
-    fdcId: 82032140
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
   - raw: 30 g dark chocolate, melted
@@ -65,14 +65,14 @@ nutrition:
   perServing:
     energyKcal: 112
     energyKj: 468
-    protein_g: 1.4
-    fat_g: 7.9
+    protein_g: 1.5
+    fat_g: 7.8
     satFat_g: 4.4
-    carbs_g: 10.1
-    fiber_g: 2.3
+    carbs_g: 9.9
+    fiber_g: 2.2
     sugar_g: 2.9
     sodium_mg: 3
-    availableCarb_g: 7.8
+    availableCarb_g: 7.7
   glycemic:
     gi: 54
     gl: 4
@@ -88,60 +88,68 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 4.1
-    nr: 24.8
-    lim: 20.6
+    nrf: 4.6
+    nr: 25.3
+    lim: 20.8
     penalties:
-      satFat: 19.7
+      satFat: 19.8
       freeSugar: 0.9
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "desiccated coconut"
-        pct: 35
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "quick oats"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 18
     copper: 13
   processing:
-    minimallyProcessedPct: 89.3
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 89.7
+    ultraProcessedPct: 10.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.546
+    load: 0.565
     ratios:
-      oligos: 0.546
+      oligos: 0.559
       fructose: 0
-      polyols: 0
+      polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 0.111
+      fructan_g: 0.115
       gos_g: 0.026
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 165
     milliliters: 177.4416
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g dark chocolate
@@ -82,11 +82,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1446
+    energyKcal: 345
+    energyKj: 1445
     protein_g: 4.9
     fat_g: 22.4
-    satFat_g: 6.4
+    satFat_g: 6.7
     carbs_g: 32.8
     fiber_g: 3.7
     sugar_g: 19.5
@@ -102,46 +102,46 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 2.9
-    nr: 23.9
-    lim: 21
+    nrf: 3
+    nr: 24.4
+    lim: 21.3
     penalties:
-      satFat: 9.3
+      satFat: 9.6
       freeSugar: 11
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "dark chocolate"
-        pct: 29
+        pct: 28
       - name: "honey"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 42
     manganese: 37
-    vitE: 16
+    vitE: 18
     iron: 16
     selenium: 15
     magnesium: 14
     phosphorus: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 28.8
+    minimallyProcessedPct: 72.2
+    ultraProcessedPct: 27.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -166,8 +166,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -82,7 +82,7 @@ ingredients:
     note: for the stew
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 8 tbsp extra virgin olive oil, for pan-frying
@@ -92,7 +92,7 @@ ingredients:
     note: for pan-frying
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.6
     cooking: fried
@@ -107,16 +107,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1218
-    protein_g: 3.8
-    fat_g: 23.7
-    satFat_g: 3.3
-    carbs_g: 19.9
-    fiber_g: 6.1
-    sugar_g: 12
-    sodium_mg: 15
-    availableCarb_g: 13.4
+    energyKcal: 290
+    energyKj: 1214
+    protein_g: 3.5
+    fat_g: 23.6
+    satFat_g: 3.7
+    carbs_g: 19
+    fiber_g: 5.9
+    sugar_g: 11.3
+    sodium_mg: 14
+    availableCarb_g: 12.6
   glycemic:
     gi: 17
     gl: 2
@@ -132,24 +132,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 8
     band: high
-    nrf: 82.6
-    nr: 88.6
-    lim: 6
+    nrf: 80.6
+    nr: 87.2
+    lim: 6.6
     penalties:
-      satFat: 5.7
+      satFat: 6.4
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 70
+        pct: 71
       - name: "tomatoes"
         pct: 7
       - name: "aubergine"
@@ -158,7 +158,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 135
-    vitE: 38
+    vitE: 35
     vitB6: 30
     manganese: 26
     vitK: 25
@@ -180,18 +180,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.032
+    load: 7.823
     ratios:
-      oligos: 6.505
+      oligos: 6.502
       fructose: 2.501
-      polyols: 0.554
+      polyols: 0.141
       lactose: 0
     perServing:
-      fructan_g: 1.242
+      fructan_g: 1.241
       gos_g: 0.059
       excessFructose_g: 0.375
       lactose_g: 0
-      sorbitol_g: 0.111
+      sorbitol_g: 0.028
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

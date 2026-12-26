@@ -47,9 +47,9 @@ ingredients:
     note: for frying
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.041
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil, to drizzle
     quantity: 1
@@ -58,7 +58,7 @@ ingredients:
     note: to drizzle
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 whole-wheat focaccia (about 100 g)
@@ -115,14 +115,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2908
-    protein_g: 39.8
-    fat_g: 38.2
-    satFat_g: 5.7
+    energyKcal: 576
+    energyKj: 2410
+    protein_g: 39.7
+    fat_g: 25.8
+    satFat_g: 4.3
     carbs_g: 50.3
     fiber_g: 7.9
-    sugar_g: 9.8
+    sugar_g: 9.6
     sodium_mg: 2346
     availableCarb_g: 42
   glycemic:
@@ -135,83 +135,83 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
-    nr: 46
-    lim: 20.2
+    nrf: 30.5
+    nr: 53.6
+    lim: 23.1
     penalties:
-      satFat: 4.1
-      freeSugar: 1.4
-      sodium: 14.7
-    coverage: 0.7
+      satFat: 3.7
+      freeSugar: 1.7
+      sodium: 17.7
+    coverage: 0.69
     energySources:
       - name: "whole-wheat focaccia"
-        pct: 36
-      - name: "extra virgin olive oil"
-        pct: 34
+        pct: 42
       - name: "smoked salmon"
-        pct: 21
+        pct: 26
+      - name: "extra virgin olive oil"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 107
     vitC: 64
-    vitE: 56
     selenium: 47
+    vitE: 46
     thiamin: 37
-    copper: 35
+    copper: 36
     niacin: 33
-    vitK: 25
     vitB6: 25
     magnesium: 23
-    iron: 22
     riboflavin: 21
+    iron: 21
     phosphorus: 21
     potassium: 21
+    vitK: 19
     pantothenicAcid: 19
     folate: 19
     zinc: 19
     calcium: 16
     vitA: 11
   processing:
-    minimallyProcessedPct: 38.2
-    ultraProcessedPct: 40.6
+    minimallyProcessedPct: 27.5
+    ultraProcessedPct: 47
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.901
+    load: 9.735
     ratios:
-      oligos: 2.181
+      oligos: 2.179
       fructose: 8.567
-      polyols: 0.238
+      polyols: 0.073
       lactose: 0.01
     perServing:
       fructan_g: 0.329
       gos_g: 0.256
       excessFructose_g: 1.285
       lactose_g: 0.01
-      sorbitol_g: 0.048
+      sorbitol_g: 0.015
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -124,24 +124,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2879
-    protein_g: 43.5
-    fat_g: 24.3
+    energyKcal: 665
+    energyKj: 2784
+    protein_g: 41.4
+    fat_g: 24
     satFat_g: 2.8
-    carbs_g: 76.5
-    fiber_g: 5.2
-    sugar_g: 6.4
+    carbs_g: 73.5
+    fiber_g: 5.1
+    sugar_g: 6.3
     sodium_mg: 939
-    availableCarb_g: 71.3
+    availableCarb_g: 68.4
   glycemic:
     gi: 61
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: 0
@@ -149,26 +149,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.8
-    nr: 41.7
-    lim: 8.8
+    score: 4
+    band: low
+    nrf: 31.2
+    nr: 40.3
+    lim: 9.1
     penalties:
       satFat: 2.1
-      freeSugar: 0.8
-      sodium: 5.9
+      freeSugar: 0.9
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 43
+        pct: 41
       - name: "sunflower oil"
-        pct: 26
+        pct: 28
       - name: "raw prawns, shell on"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,7 +176,7 @@ nutrition:
   micronutrients:
     manganese: 135
     copper: 118
-    vitE: 73
+    vitE: 59
     phosphorus: 54
     magnesium: 46
     vitK: 45
@@ -191,7 +191,7 @@ nutrition:
     riboflavin: 14
     calcium: 13
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -199,19 +199,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.374
+    load: 15.031
     ratios:
-      oligos: 13.713
+      oligos: 13.718
       fructose: 2.571
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0
     perServing:
       fructan_g: 2.658
-      gos_g: 0.11
+      gos_g: 0.111
       excessFructose_g: 0.386
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -219,7 +219,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

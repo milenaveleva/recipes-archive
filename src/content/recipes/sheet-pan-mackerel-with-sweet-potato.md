@@ -150,18 +150,18 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1728
-    protein_g: 27.7
-    fat_g: 21
-    satFat_g: 4.4
-    carbs_g: 31.2
-    fiber_g: 6.3
-    sugar_g: 10.6
+    energyKcal: 375
+    energyKj: 1567
+    protein_g: 26.5
+    fat_g: 17.7
+    satFat_g: 3.6
+    carbs_g: 31
+    fiber_g: 6.2
+    sugar_g: 10.5
     sodium_mg: 162
-    availableCarb_g: 23.8
+    availableCarb_g: 23.7
   glycemic:
-    gi: 32
+    gi: 33
     gl: 8
     giBand: low
     glBand: low
@@ -182,19 +182,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 101.9
-    nr: 109
-    lim: 7.1
+    nrf: 112.6
+    nr: 119.4
+    lim: 6.8
     penalties:
-      satFat: 5.3
+      satFat: 4.8
       freeSugar: 0.1
-      sodium: 1.7
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "raw mackerel fillets"
-        pct: 60
+        pct: 55
       - name: "sweet potato"
-        pct: 10
+        pct: 11
       - name: "rapeseed oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -230,18 +230,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.261
+    load: 22.187
     ratios:
       oligos: 20.23
-      fructose: 2.1
-      polyols: 1.793
+      fructose: 2.075
+      polyols: 1.669
       lactose: 0.168
     perServing:
       fructan_g: 3.845
       gos_g: 0.201
-      excessFructose_g: 0.315
+      excessFructose_g: 0.311
       lactose_g: 0.168
-      sorbitol_g: 0.359
+      sorbitol_g: 0.334
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

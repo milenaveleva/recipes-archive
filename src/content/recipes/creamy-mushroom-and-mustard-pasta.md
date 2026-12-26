@@ -23,7 +23,7 @@ ingredients:
     unit: package
     item: white button mushrooms
     grams: 250
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: fried
   - raw: 1 carton plant-based cooking cream
@@ -58,7 +58,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: parsley leaves, for serving
@@ -78,24 +78,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1894
-    protein_g: 10
+    energyKcal: 436
+    energyKj: 1822
+    protein_g: 9.7
     fat_g: 17.9
-    satFat_g: 2.2
-    carbs_g: 66.4
-    fiber_g: 10.3
-    sugar_g: 2.3
-    sodium_mg: 64
-    availableCarb_g: 56
+    satFat_g: 2.3
+    carbs_g: 64.2
+    fiber_g: 9.6
+    sugar_g: 3.4
+    sodium_mg: 63
+    availableCarb_g: 53.7
   glycemic:
     gi: 57
-    gl: 32
+    gl: 30
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: A
     points: -1
@@ -110,66 +110,69 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.5
-    nr: 29.6
-    lim: 3.1
+    nrf: 26.7
+    nr: 30
+    lim: 3.3
     penalties:
-      satFat: 2.5
+      satFat: 2.7
       freeSugar: 0
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "gluten-free pasta"
-        pct: 63
+        pct: 61
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 22
       - name: "olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 51
-    selenium: 37
-    vitE: 29
+    copper: 47
+    vitE: 28
     pantothenicAcid: 26
-    riboflavin: 25
     vitK: 24
     magnesium: 24
+    selenium: 24
     manganese: 24
-    niacin: 22
+    riboflavin: 23
     phosphorus: 22
+    niacin: 21
     zinc: 18
     thiamin: 15
     vitB6: 13
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 21
+    minimallyProcessedPct: 77.4
+    ultraProcessedPct: 22
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.803
+    load: 2.852
     ratios:
       oligos: 1.32
       fructose: 0
-      polyols: 2.143
+      polyols: 2.192
       lactose: 0
     perServing:
       fructan_g: 0.051
       gos_g: 0.214
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.045
-      mannitol_g: 0.813
+      sorbitol_g: 0.053
+      mannitol_g: 0.824
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

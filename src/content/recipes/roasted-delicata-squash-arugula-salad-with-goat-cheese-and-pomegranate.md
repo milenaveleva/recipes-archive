@@ -35,7 +35,7 @@ ingredients:
     note: divided
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -73,7 +73,7 @@ ingredients:
     grams: 30
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
   - raw: 115 g soft goat cheese, crumbled
     group: Salad
     quantity: 115
@@ -91,7 +91,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
@@ -134,11 +134,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 116
-    energyKj: 486
+    energyKcal: 119
+    energyKj: 499
     protein_g: 3.4
     fat_g: 8.3
-    satFat_g: 2.4
+    satFat_g: 2.5
     carbs_g: 8.5
     fiber_g: 1.6
     sugar_g: 4.6
@@ -166,19 +166,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
-    nr: 46.7
+    nrf: 32
+    nr: 45.9
     lim: 13.9
     penalties:
-      satFat: 10.2
-      freeSugar: 1.7
+      satFat: 10.3
+      freeSugar: 1.6
       sodium: 2
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
         pct: 34
       - name: "soft goat cheese"
-        pct: 24
+        pct: 23
       - name: "delicata squash"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,7 +188,7 @@ nutrition:
     copper: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 76.2
+    minimallyProcessedPct: 76.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,8 +218,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

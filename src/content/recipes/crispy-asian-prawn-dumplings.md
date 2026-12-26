@@ -87,7 +87,7 @@ ingredients:
     item: red chilli
     note: finely chopped
     grams: 7
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp sesame oil
@@ -190,19 +190,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1349
-    protein_g: 13.6
-    fat_g: 11.6
-    satFat_g: 1.7
-    carbs_g: 41.7
-    fiber_g: 4.4
-    sugar_g: 6.9
+    energyKcal: 300
+    energyKj: 1254
+    protein_g: 13.4
+    fat_g: 10.4
+    satFat_g: 1.5
+    carbs_g: 40.4
+    fiber_g: 4.5
+    sugar_g: 7
     sodium_mg: 1062
-    availableCarb_g: 37.2
+    availableCarb_g: 35.9
   glycemic:
     gi: 62
-    gl: 23
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
@@ -215,80 +215,79 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 2
-    band: poor
-    nrf: 19.7
-    nr: 38.9
-    lim: 19.2
+    score: 3
+    band: low
+    nrf: 21.7
+    nr: 42
+    lim: 20.3
     penalties:
-      satFat: 2.6
-      freeSugar: 2.2
-      sodium: 14.3
+      satFat: 2.5
+      freeSugar: 2.4
+      sodium: 15.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 37
       - name: "sesame oil"
-        pct: 19
+        pct: 20
       - name: "cornstarch"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 67
+    manganese: 68
     vitK: 22
     copper: 22
     magnesium: 21
     selenium: 16
+    vitC: 15
     iron: 15
-    vitC: 14
     vitE: 14
     thiamin: 14
+    vitB6: 14
     phosphorus: 14
     niacin: 13
-    vitB6: 13
     zinc: 13
     folate: 12
   processing:
-    minimallyProcessedPct: 88.7
-    ultraProcessedPct: 6.9
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 7.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.658
+    load: 5.657
     ratios:
-      oligos: 5.569
-      fructose: 0.083
-      polyols: 0.094
+      oligos: 5.58
+      fructose: 0.082
+      polyols: 0.071
       lactose: 0
     perServing:
       fructan_g: 1.15
-      gos_g: 0.166
-      excessFructose_g: 0.013
+      gos_g: 0.168
+      excessFructose_g: 0.012
       lactose_g: 0
-      sorbitol_g: 0.019
+      sorbitol_g: 0.014
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

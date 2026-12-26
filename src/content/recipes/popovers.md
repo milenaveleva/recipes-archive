@@ -49,13 +49,13 @@ ingredients:
     note: divided
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 98
-    energyKj: 411
+    energyKj: 408
     protein_g: 3.6
     fat_g: 4.2
     satFat_g: 1
@@ -85,29 +85,29 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.7
-    nr: 27.4
-    lim: 6.7
+    nrf: 20.9
+    nr: 27.8
+    lim: 6.9
     penalties:
-      satFat: 5
+      satFat: 5.2
       freeSugar: 0
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 45
+        pct: 46
       - name: "eggs"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 23
     selenium: 12
   processing:
-    minimallyProcessedPct: 90.8
-    ultraProcessedPct: 9.2
+    minimallyProcessedPct: 90.7
+    ultraProcessedPct: 9.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -132,6 +132,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

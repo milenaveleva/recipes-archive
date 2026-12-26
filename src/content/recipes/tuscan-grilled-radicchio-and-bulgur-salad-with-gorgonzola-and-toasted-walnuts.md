@@ -65,8 +65,8 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    fdcId: 171413
+    grams: 33.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 25 ml balsamic vinegar
@@ -109,19 +109,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2480
-    protein_g: 18.6
-    fat_g: 29
+    energyKcal: 575
+    energyKj: 2407
+    protein_g: 18.2
+    fat_g: 28.2
     satFat_g: 7.4
-    carbs_g: 69
-    fiber_g: 8.1
-    sugar_g: 6.2
+    carbs_g: 66.1
+    fiber_g: 7.8
+    sugar_g: 6.1
     sodium_mg: 237
-    availableCarb_g: 60.9
+    availableCarb_g: 58.3
   glycemic:
     gi: 57
-    gl: 35
+    gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -141,33 +141,33 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.8
-    nr: 28.8
-    lim: 9
+    nrf: 20.1
+    nr: 29.4
+    lim: 9.3
     penalties:
-      satFat: 6.2
-      freeSugar: 1
-      sodium: 1.7
+      satFat: 6.4
+      freeSugar: 1.1
+      sodium: 1.8
     coverage: 0.93
     energySources:
       - name: "bulgur"
-        pct: 46
+        pct: 45
       - name: "walnuts"
         pct: 18
       - name: "gorgonzola cheese"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 125
+    vitK: 124
     manganese: 84
     copper: 78
     niacin: 35
     zinc: 35
     phosphorus: 30
     magnesium: 26
+    vitE: 19
     folate: 19
-    vitE: 18
     vitB6: 18
     thiamin: 17
     iron: 16
@@ -177,7 +177,7 @@ nutrition:
     vitA: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 83.9
+    minimallyProcessedPct: 83.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,7 +189,7 @@ nutrition:
     ratios:
       oligos: 5.932
       fructose: 2.209
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.227

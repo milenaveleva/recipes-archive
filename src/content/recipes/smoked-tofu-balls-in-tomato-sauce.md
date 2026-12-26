@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp tomato paste
@@ -111,24 +111,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1478
-    protein_g: 22.1
-    fat_g: 20.2
-    satFat_g: 3.5
-    carbs_g: 23.8
+    energyKcal: 352
+    energyKj: 1474
+    protein_g: 22
+    fat_g: 20.1
+    satFat_g: 3.6
+    carbs_g: 23.4
     fiber_g: 5.1
     sugar_g: 9.6
     sodium_mg: 579
-    availableCarb_g: 18.7
+    availableCarb_g: 18.4
   glycemic:
-    gi: 32
+    gi: 31
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 49
   nutriScore:
     grade: A
     points: -4
@@ -142,11 +142,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.5
-    nr: 73.6
-    lim: 12.2
+    nrf: 61.1
+    nr: 73.5
+    lim: 12.4
     penalties:
-      satFat: 4.9
+      satFat: 5.1
       freeSugar: 0.1
       sodium: 7.1
     coverage: 1
@@ -155,8 +155,8 @@ nutrition:
         pct: 42
       - name: "extra virgin olive oil"
         pct: 17
-      - name: "quick-cooking oats"
-        pct: 11
+      - name: "eggs"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -165,7 +165,7 @@ nutrition:
     vitA: 52
     magnesium: 45
     vitK: 31
-    vitE: 28
+    vitE: 27
     iron: 27
     phosphorus: 27
     vitB6: 23
@@ -181,7 +181,7 @@ nutrition:
     choline: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 46.9
+    minimallyProcessedPct: 46
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -189,19 +189,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.797
+    load: 7.312
     ratios:
-      oligos: 5.24
+      oligos: 5.247
       fructose: 2.55
-      polyols: 0.563
+      polyols: 1.58
       lactose: 0
     perServing:
-      fructan_g: 0.936
+      fructan_g: 0.937
       gos_g: 0.198
       excessFructose_g: 0.383
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.11
+      sorbitol_g: 0.062
+      mannitol_g: 0.57
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -209,7 +209,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

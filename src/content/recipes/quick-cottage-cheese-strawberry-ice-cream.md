@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 200
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 200 g cottage cheese
@@ -42,16 +42,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 814
+    energyKcal: 198
+    energyKj: 828
     protein_g: 11.9
-    fat_g: 4.6
+    fat_g: 4.5
     satFat_g: 1.7
     carbs_g: 28.5
-    fiber_g: 2
-    sugar_g: 25
-    sodium_mg: 317
-    availableCarb_g: 26.5
+    fiber_g: 2.1
+    sugar_g: 25.6
+    sodium_mg: 316
+    availableCarb_g: 26.4
   glycemic:
     gi: 48
     gl: 13
@@ -67,31 +67,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.7
-    nr: 64.2
-    lim: 29.4
+    nrf: 44.2
+    nr: 73.1
+    lim: 28.9
     penalties:
-      satFat: 4.5
-      freeSugar: 17.9
-      sodium: 7.1
+      satFat: 4.3
+      freeSugar: 17.6
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "cottage cheese"
-        pct: 50
+        pct: 49
       - name: "honey"
-        pct: 33
+        pct: 35
       - name: "fresh strawberries"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 65
+    vitC: 85
     selenium: 19
     vitB12: 18
     manganese: 18
@@ -100,7 +100,7 @@ nutrition:
     pantothenicAcid: 14
     copper: 10
   processing:
-    minimallyProcessedPct: 49.6
+    minimallyProcessedPct: 51.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -108,16 +108,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.67
+    load: 9.337
     ratios:
       oligos: 0
-      fructose: 10.335
+      fructose: 8.002
       polyols: 0
       lactose: 2.67
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 1.55
+      excessFructose_g: 1.2
       lactose_g: 2.67
       sorbitol_g: 0
       mannitol_g: 0

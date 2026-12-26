@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -145,24 +145,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1722
-    protein_g: 23.8
+    energyKcal: 395
+    energyKj: 1651
+    protein_g: 23.3
     fat_g: 9
-    satFat_g: 1.3
-    carbs_g: 63
+    satFat_g: 1.4
+    carbs_g: 60.9
     fiber_g: 11.3
-    sugar_g: 6.5
+    sugar_g: 6.4
     sodium_mg: 511
-    availableCarb_g: 51.6
+    availableCarb_g: 49.5
   glycemic:
     gi: 32
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -1
@@ -170,26 +170,26 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 7
     band: high
-    nrf: 46.8
-    nr: 53.9
-    lim: 7.2
+    nrf: 48.1
+    nr: 55.7
+    lim: 7.6
     penalties:
-      satFat: 1.6
+      satFat: 1.8
       freeSugar: 0.2
-      sodium: 5.4
+      sodium: 5.6
     coverage: 0.97
     energySources:
       - name: "brown lentils"
-        pct: 64
+        pct: 62
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -209,41 +209,41 @@ nutrition:
     phosphorus: 26
     potassium: 20
     choline: 17
-    vitE: 14
     magnesium: 14
+    vitE: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.726
+    load: 13.82
     ratios:
-      oligos: 11.255
+      oligos: 11.26
       fructose: 2.077
-      polyols: 2.798
+      polyols: 2.976
       lactose: 0.068
     perServing:
       fructan_g: 1.825
-      gos_g: 0.817
+      gos_g: 0.818
       excessFructose_g: 0.312
       lactose_g: 0.068
-      sorbitol_g: 0.07
-      mannitol_g: 1.05
+      sorbitol_g: 0.069
+      mannitol_g: 1.121
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

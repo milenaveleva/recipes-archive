@@ -144,7 +144,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ white onion, diced
@@ -218,24 +218,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2113
-    protein_g: 14.1
-    fat_g: 11.7
+    energyKcal: 487
+    energyKj: 2036
+    protein_g: 13.6
+    fat_g: 11.5
     satFat_g: 1.7
-    carbs_g: 89.4
-    fiber_g: 6.6
-    sugar_g: 10
+    carbs_g: 85.6
+    fiber_g: 6.5
+    sugar_g: 9.8
     sodium_mg: 929
-    availableCarb_g: 82.4
+    availableCarb_g: 78.7
   glycemic:
     gi: 62
-    gl: 51
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 2
@@ -250,17 +250,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 44.9
-    lim: 11.5
+    nrf: 34.3
+    nr: 46.3
+    lim: 11.9
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 1.8
-      sodium: 8
+      sodium: 8.3
     coverage: 0.42
     energySources:
       - name: "short-grain brown rice"
-        pct: 57
+        pct: 56
       - name: "chickpeas"
         pct: 16
       - name: "sesame oil"
@@ -273,14 +273,14 @@ nutrition:
     magnesium: 38
     phosphorus: 27
     folate: 19
-    iron: 17
+    iron: 16
     copper: 15
     vitE: 14
     vitB6: 14
     potassium: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 97
+    minimallyProcessedPct: 96.8
     ultraProcessedPct: 0.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -288,10 +288,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.41
+    load: 7.409
     ratios:
-      oligos: 5.711
-      fructose: 2.795
+      oligos: 5.712
+      fructose: 2.792
       polyols: 0.602
       lactose: 0
     perServing:

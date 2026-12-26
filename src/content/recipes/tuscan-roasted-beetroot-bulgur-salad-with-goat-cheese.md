@@ -85,7 +85,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -131,19 +131,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 639
-    energyKj: 2674
-    protein_g: 18.6
-    fat_g: 30.6
-    satFat_g: 6.6
-    carbs_g: 77.5
-    fiber_g: 10.9
+    energyKcal: 623
+    energyKj: 2607
+    protein_g: 18.1
+    fat_g: 30.4
+    satFat_g: 6.8
+    carbs_g: 74.5
+    fiber_g: 10.6
     sugar_g: 13
-    sodium_mg: 239
-    availableCarb_g: 66.6
+    sodium_mg: 238
+    availableCarb_g: 64
   glycemic:
     gi: 59
-    gl: 39
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -163,17 +163,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 30.5
-    lim: 7.2
+    nrf: 23.6
+    nr: 31.2
+    lim: 7.6
     penalties:
-      satFat: 5.1
+      satFat: 5.4
       freeSugar: 0.5
-      sodium: 1.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 19
       - name: "walnuts"
@@ -190,15 +190,15 @@ nutrition:
     phosphorus: 25
     vitK: 20
     vitB6: 20
-    iron: 20
     calcium: 19
+    iron: 19
+    vitE: 18
     potassium: 18
     thiamin: 17
-    vitE: 16
     pantothenicAcid: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,7 +210,7 @@ nutrition:
     ratios:
       oligos: 13.991
       fructose: 2.497
-      polyols: 0
+      polyols: 0.001
       lactose: 0.788
     perServing:
       fructan_g: 2.747

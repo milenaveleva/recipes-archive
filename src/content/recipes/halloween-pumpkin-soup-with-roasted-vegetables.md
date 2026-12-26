@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 400 g Hokkaido squash
@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2000 ml vegetable broth
@@ -152,11 +152,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1207
+    energyKcal: 282
+    energyKj: 1179
     protein_g: 9.9
     fat_g: 6.6
-    satFat_g: 1
+    satFat_g: 1.1
     carbs_g: 50.4
     fiber_g: 8.8
     sugar_g: 10
@@ -177,24 +177,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 8
     band: high
-    nrf: 77.5
-    nr: 95.3
-    lim: 17.8
+    nrf: 79.1
+    nr: 97.5
+    lim: 18.4
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 0.5
-      sodium: 15.6
+      sodium: 15.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 43
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 14
       - name: "carrots"
@@ -221,32 +221,31 @@ nutrition:
     iron: 16
     folate: 14
   processing:
-    minimallyProcessedPct: 92
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 91.7
+    ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.312
+    load: 26.029
     ratios:
-      oligos: 22.13
-      fructose: 0.484
-      polyols: 3.849
+      oligos: 22.153
+      fructose: 1.595
+      polyols: 6.127
       lactose: 0.03
     perServing:
-      fructan_g: 4.306
-      gos_g: 0.295
-      excessFructose_g: 0.073
+      fructan_g: 4.308
+      gos_g: 0.297
+      excessFructose_g: 0.239
       lactose_g: 0.03
-      sorbitol_g: 0.076
-      mannitol_g: 1.464
+      sorbitol_g: 0.15
+      mannitol_g: 2.301
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

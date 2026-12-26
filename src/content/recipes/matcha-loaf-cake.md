@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 90 g honey
@@ -140,20 +140,20 @@ ingredients:
     item: fresh strawberries
     note: to decorate
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1682
+    energyKcal: 401
+    energyKj: 1676
     protein_g: 7.7
     fat_g: 28.4
-    satFat_g: 9.3
+    satFat_g: 9.5
     carbs_g: 30
     fiber_g: 3.2
-    sugar_g: 9.7
-    sodium_mg: 83
+    sugar_g: 9.8
+    sodium_mg: 82
     availableCarb_g: 26.8
   glycemic:
     gi: 65
@@ -174,13 +174,13 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.3
-    nr: 24.6
-    lim: 16.4
+    nrf: 8.9
+    nr: 25.7
+    lim: 16.7
     penalties:
-      satFat: 11.5
+      satFat: 11.9
       freeSugar: 3.9
       sodium: 0.9
     coverage: 1
@@ -188,14 +188,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 33
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 23
       - name: "mascarpone"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 45
-    vitE: 21
+    vitE: 23
     selenium: 20
     phosphorus: 17
     copper: 16
@@ -206,7 +206,7 @@ nutrition:
     magnesium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 75.7
+    minimallyProcessedPct: 75.6
     ultraProcessedPct: 1.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,16 +214,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.655
+    load: 4.422
     ratios:
       oligos: 1.326
-      fructose: 3.618
+      fructose: 3.385
       polyols: 0
       lactose: 0.748
     perServing:
       fructan_g: 0.296
       gos_g: 0.101
-      excessFructose_g: 0.543
+      excessFructose_g: 0.508
       lactose_g: 0.748
       sorbitol_g: 0
       mannitol_g: 0

@@ -77,24 +77,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1319
+    energyKcal: 310
+    energyKj: 1298
     protein_g: 19.9
     fat_g: 15.4
     satFat_g: 3.7
-    carbs_g: 25.6
-    fiber_g: 4.5
-    sugar_g: 2.2
+    carbs_g: 25.9
+    fiber_g: 5.7
+    sugar_g: 2.4
     sodium_mg: 624
-    availableCarb_g: 21.2
+    availableCarb_g: 20.2
   glycemic:
-    gi: 46
-    gl: 10
+    gi: 45
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 2
@@ -109,21 +109,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.4
-    nr: 44.7
-    lim: 15.4
+    nrf: 31.1
+    nr: 46.9
+    lim: 15.7
     penalties:
-      satFat: 5.8
-      freeSugar: 0.9
-      sodium: 8.6
+      satFat: 5.9
+      freeSugar: 1.1
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "slices rye bread"
-        pct: 31
+        pct: 30
       - name: "guacamole"
-        pct: 25
+        pct: 26
       - name: "eggs"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,7 +149,7 @@ nutrition:
     magnesium: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 50.6
+    minimallyProcessedPct: 51.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -174,7 +174,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

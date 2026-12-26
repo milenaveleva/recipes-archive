@@ -69,8 +69,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1570
+    energyKcal: 393
+    energyKj: 1646
     protein_g: 5.3
     fat_g: 11.6
     satFat_g: 9.7
@@ -100,21 +100,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.9
-    nr: 106.2
-    lim: 22.4
+    nrf: 80
+    nr: 101.4
+    lim: 21.3
     penalties:
-      satFat: 12.9
-      freeSugar: 9.2
-      sodium: 0.3
+      satFat: 12.3
+      freeSugar: 8.8
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "banana"
         pct: 32
       - name: "reduced-fat coconut milk"
-        pct: 25
+        pct: 26
       - name: "pumpkin purée"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -134,7 +134,7 @@ nutrition:
     niacin: 14
     phosphorus: 13
   processing:
-    minimallyProcessedPct: 52.6
+    minimallyProcessedPct: 53.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -142,18 +142,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.104
+    load: 21.202
     ratios:
       oligos: 4.395
       fructose: 7.266
-      polyols: 11.641
+      polyols: 11.738
       lactose: 0
     perServing:
       fructan_g: 0.854
       gos_g: 0.058
       excessFructose_g: 1.09
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.02
       mannitol_g: 2.328
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -162,6 +162,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -65,27 +65,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
+    energyKcal: 288
+    energyKj: 1207
     protein_g: 8.8
     fat_g: 15.8
     satFat_g: 2.8
-    carbs_g: 30.3
-    fiber_g: 3.7
-    sugar_g: 13.3
+    carbs_g: 30.1
+    fiber_g: 4.9
+    sugar_g: 11.8
     sodium_mg: 5
-    availableCarb_g: 26.6
+    availableCarb_g: 25.3
   glycemic:
     gi: 56
-    gl: 15
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 70
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -96,21 +96,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 32.5
-    lim: 10.5
+    nrf: 22.8
+    nr: 33
+    lim: 10.2
     penalties:
-      satFat: 5
-      freeSugar: 5.4
+      satFat: 4.9
+      freeSugar: 5.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 41
+        pct: 42
       - name: "quick rolled oats"
-        pct: 25
+        pct: 24
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,9 +131,9 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.817
+    load: 3.818
     ratios:
-      oligos: 1.28
+      oligos: 1.281
       fructose: 3.177
       polyols: 0
       lactose: 0
@@ -151,9 +151,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

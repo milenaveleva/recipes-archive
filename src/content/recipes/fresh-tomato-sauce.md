@@ -120,16 +120,16 @@ nutrition:
   perServing:
     energyKcal: 91
     energyKj: 381
-    protein_g: 3.7
-    fat_g: 1.5
+    protein_g: 3.6
+    fat_g: 1.4
     satFat_g: 0.2
-    carbs_g: 18.5
-    fiber_g: 4
-    sugar_g: 11.4
+    carbs_g: 17.9
+    fiber_g: 3.8
+    sugar_g: 11
     sodium_mg: 190
-    availableCarb_g: 14.5
+    availableCarb_g: 14.1
   glycemic:
-    gi: 34
+    gi: 35
     gl: 5
     giBand: low
     glBand: low
@@ -150,11 +150,11 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 138.5
-    nr: 153.9
+    nrf: 137.9
+    nr: 153.2
     lim: 15.4
     penalties:
-      satFat: 1.2
+      satFat: 1.1
       freeSugar: 5.2
       sodium: 9.1
     coverage: 1
@@ -164,7 +164,7 @@ nutrition:
       - name: "nutritional yeast"
         pct: 11
       - name: "coconut aminos"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,7 +178,7 @@ nutrition:
     manganese: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 86
+    minimallyProcessedPct: 86.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -186,16 +186,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.588
+    load: 7.808
     ratios:
-      oligos: 2.99
-      fructose: 5.089
+      oligos: 2.996
+      fructose: 6.306
       polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 0.58
-      gos_g: 0.021
-      excessFructose_g: 0.763
+      gos_g: 0.022
+      excessFructose_g: 0.946
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -207,7 +207,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

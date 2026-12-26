@@ -137,24 +137,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 856
-    protein_g: 7.1
-    fat_g: 0.8
+    energyKcal: 185
+    energyKj: 773
+    protein_g: 6.6
+    fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 45.5
-    fiber_g: 7.4
-    sugar_g: 7.6
+    carbs_g: 41.5
+    fiber_g: 7
+    sugar_g: 6.9
     sodium_mg: 59
-    availableCarb_g: 37.9
+    availableCarb_g: 34.3
   glycemic:
     gi: 66
-    gl: 25
+    gl: 22
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -1
@@ -162,28 +162,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 8
-    band: high
-    nrf: 80.4
-    nr: 82.1
-    lim: 1.7
+    score: 9
+    band: excellent
+    nrf: 87.8
+    nr: 89.6
+    lim: 1.8
     penalties:
       satFat: 0.3
       freeSugar: 0.1
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 64
+        pct: 62
       - name: "portobello mushrooms"
-        pct: 12
-      - name: "carrots"
-        pct: 6
+        pct: 14
+      - name: "arrowroot starch, to thicken"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -206,7 +206,7 @@ nutrition:
     zinc: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,19 +214,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.458
+    load: 10.961
     ratios:
-      oligos: 7.826
+      oligos: 7.829
       fructose: 0.075
-      polyols: 5.189
+      polyols: 6.189
       lactose: 0
     perServing:
-      fructan_g: 1.499
+      fructan_g: 1.5
       gos_g: 0.071
       excessFructose_g: 0.011
       lactose_g: 0
-      sorbitol_g: 0.094
-      mannitol_g: 1.981
+      sorbitol_g: 0.126
+      mannitol_g: 2.349
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -239,6 +239,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

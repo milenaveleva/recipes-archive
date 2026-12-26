@@ -90,7 +90,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp red wine vinegar
@@ -106,10 +106,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 50
-    energyKj: 209
+    energyKj: 210
     protein_g: 1.3
     fat_g: 3.6
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 4.3
     fiber_g: 2.2
     sugar_g: 1.8
@@ -130,23 +130,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 135
-    nr: 141.3
-    lim: 6.3
+    nrf: 135.4
+    nr: 142.2
+    lim: 6.9
     penalties:
-      satFat: 5
+      satFat: 5.6
       freeSugar: 0
       sodium: 1.3
     coverage: 0.6
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 60
+        pct: 61
       - name: "curly kale"
         pct: 17
       - name: "frozen peas"
@@ -165,9 +165,9 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.552
+    load: 0.553
     ratios:
-      oligos: 0.193
+      oligos: 0.194
       fructose: 0.24
       polyols: 0.216
       lactose: 0
@@ -185,9 +185,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

@@ -132,24 +132,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 19
-    energyKj: 79
+    energyKcal: 18
+    energyKj: 77
     protein_g: 0.9
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 2.8
+    carbs_g: 2.7
     fiber_g: 0.6
     sugar_g: 0.4
     sodium_mg: 24
-    availableCarb_g: 2.2
+    availableCarb_g: 2.1
   glycemic:
-    gi: 58
+    gi: 57
     gl: 1
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -1
@@ -164,19 +164,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.8
-    nr: 67.4
-    lim: 8.6
+    nrf: 59.9
+    nr: 68.7
+    lim: 8.8
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0.2
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 34
+        pct: 37
       - name: "red potatoes"
-        pct: 33
+        pct: 31
       - name: "nutritional yeast"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,7 +184,7 @@ nutrition:
   micronutrients:
     thiamin: 11
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,25 +192,24 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.797
+    load: 0.847
     ratios:
-      oligos: 0.731
-      fructose: 0.107
-      polyols: 0.025
+      oligos: 0.733
+      fructose: 0.109
+      polyols: 0.119
       lactose: 0
     perServing:
       fructan_g: 0.121
       gos_g: 0.038
       excessFructose_g: 0.016
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.004
+      sorbitol_g: 0.003
+      mannitol_g: 0.021
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

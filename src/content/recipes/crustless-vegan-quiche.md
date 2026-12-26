@@ -125,7 +125,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 large cloves garlic, minced
@@ -167,16 +167,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1083
-    protein_g: 21.5
+    energyKcal: 270
+    energyKj: 1131
+    protein_g: 21.4
     fat_g: 16.1
-    satFat_g: 2.1
-    carbs_g: 12.7
+    satFat_g: 2.2
+    carbs_g: 12.6
     fiber_g: 5.5
     sugar_g: 2
     sodium_mg: 192
-    availableCarb_g: 7.2
+    availableCarb_g: 7.1
   glycemic:
     gi: 25
     gl: 2
@@ -192,28 +192,28 @@ nutrition:
     version: "2023"
     coverage: 0.85
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 8
     band: high
-    nrf: 74.2
-    nr: 81.4
-    lim: 7.3
+    nrf: 71
+    nr: 78.1
+    lim: 7.1
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 56
+        pct: 57
       - name: "marinated artichoke hearts from a jar"
         pct: 17
       - name: "extra-virgin olive oil"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -234,24 +234,24 @@ nutrition:
     potassium: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 40.4
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 39.2
+    ultraProcessedPct: 3.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.9
+    load: 38.768
     ratios:
-      oligos: 38.727
-      fructose: 0.27
+      oligos: 38.591
+      fructose: 0.277
       polyols: 0.075
       lactose: 0
     perServing:
-      fructan_g: 6.074
-      gos_g: 1.806
-      excessFructose_g: 0.04
+      fructan_g: 6.046
+      gos_g: 1.807
+      excessFructose_g: 0.042
       lactose_g: 0
       sorbitol_g: 0.015
       mannitol_g: 0
@@ -259,12 +259,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

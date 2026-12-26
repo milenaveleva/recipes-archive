@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 500
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 180 g corn tortillas (about 12)
@@ -134,7 +134,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch freshly ground black pepper
@@ -159,24 +159,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1792
+    energyKcal: 443
+    energyKj: 1852
     protein_g: 15.5
-    fat_g: 23.6
-    satFat_g: 7.3
-    carbs_g: 43.9
-    fiber_g: 10.8
-    sugar_g: 8.2
-    sodium_mg: 561
-    availableCarb_g: 33.1
+    fat_g: 23.7
+    satFat_g: 7.4
+    carbs_g: 47.5
+    fiber_g: 11.4
+    sugar_g: 9.5
+    sodium_mg: 559
+    availableCarb_g: 36.1
   glycemic:
-    gi: 42
+    gi: 40
     gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: 0
@@ -184,67 +184,67 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 7
     band: high
-    nrf: 51.6
-    nr: 65.8
-    lim: 14.3
+    nrf: 55.2
+    nr: 69.1
+    lim: 13.9
     penalties:
-      satFat: 8.5
+      satFat: 8.3
       freeSugar: 0.1
-      sodium: 5.7
+      sodium: 5.5
     coverage: 0.9
     energySources:
       - name: "grated cheddar"
-        pct: 24
-      - name: "corn tortillas"
         pct: 23
       - name: "avocado"
+        pct: 22
+      - name: "corn tortillas"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 64
     folate: 58
-    vitC: 55
     copper: 45
     manganese: 41
+    vitA: 38
     magnesium: 34
     phosphorus: 33
     pantothenicAcid: 31
-    vitA: 29
-    calcium: 29
     riboflavin: 28
+    calcium: 28
+    potassium: 27
     vitK: 26
     vitB6: 26
-    potassium: 26
+    vitE: 25
     zinc: 25
-    iron: 20
-    vitE: 18
+    iron: 19
     niacin: 18
     thiamin: 17
     selenium: 15
   processing:
-    minimallyProcessedPct: 40.5
-    ultraProcessedPct: 5.2
+    minimallyProcessedPct: 42.4
+    ultraProcessedPct: 4.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.594
+    load: 6.602
     ratios:
-      oligos: 4.855
+      oligos: 4.863
       fructose: 2.567
       polyols: 0.791
       lactose: 0.12
     perServing:
-      fructan_g: 0.83
+      fructan_g: 0.831
       gos_g: 0.188
       excessFructose_g: 0.385
       lactose_g: 0.12

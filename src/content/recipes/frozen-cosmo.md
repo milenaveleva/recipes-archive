@@ -60,8 +60,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 175
+    energyKcal: 46
+    energyKj: 191
     protein_g: 0.3
     fat_g: 0.3
     satFat_g: 0
@@ -80,32 +80,32 @@ nutrition:
     measuredGiPct: 31
   nutriScore:
     grade: B
-    points: -1
+    points: 0
     category: beverage
     version: "2023"
     coverage: 0.68
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 64.3
-    nr: 90.7
-    lim: 26.4
+    nrf: 58.8
+    nr: 83
+    lim: 24.1
     penalties:
       satFat: 0.2
-      freeSugar: 25.5
-      sodium: 0.7
+      freeSugar: 23.4
+      sodium: 0.6
     coverage: 0.68
     energySources:
       - name: "cranberry juice"
-        pct: 48
+        pct: 45
       - name: "orange juice"
-        pct: 34
+        pct: 31
       - name: "lime juice"
-        pct: 18
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

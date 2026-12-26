@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 medjool date, pitted
@@ -137,24 +137,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1561
-    protein_g: 20.5
+    energyKcal: 394
+    energyKj: 1647
+    protein_g: 20.4
     fat_g: 7
-    satFat_g: 1.2
-    carbs_g: 72
-    fiber_g: 17.9
-    sugar_g: 49
+    satFat_g: 1.3
+    carbs_g: 71.8
+    fiber_g: 18
+    sugar_g: 50.6
     sodium_mg: 161
-    availableCarb_g: 54
+    availableCarb_g: 52.3
   glycemic:
-    gi: 44
+    gi: 45
     gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 16
   nutriScore:
     grade: A
     points: -4
@@ -162,27 +162,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 147.3
-    nr: 150.9
-    lim: 3.5
+    nrf: 139.7
+    nr: 143.2
+    lim: 3.4
     penalties:
-      satFat: 1.7
+      satFat: 1.6
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "dry-packed sun-dried tomatoes"
-        pct: 38
+        pct: 39
       - name: "zucchini"
-        pct: 27
-      - name: "tomatoes"
+        pct: 28
+      - name: "medjool date"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -199,7 +199,7 @@ nutrition:
     thiamin: 65
     magnesium: 63
     folate: 60
-    iron: 55
+    iron: 56
     phosphorus: 47
     zinc: 38
     choline: 27
@@ -216,19 +216,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 50.696
+    load: 49.177
     ratios:
-      oligos: 7.285
-      fructose: 42.6
-      polyols: 4.454
+      oligos: 7.261
+      fructose: 41.732
+      polyols: 3.815
       lactose: 0
     perServing:
-      fructan_g: 1.435
+      fructan_g: 1.43
       gos_g: 0.022
-      excessFructose_g: 6.39
+      excessFructose_g: 6.26
       lactose_g: 0
-      sorbitol_g: 0.142
-      mannitol_g: 1.639
+      sorbitol_g: 0.141
+      mannitol_g: 1.385
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

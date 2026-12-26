@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1761
-    protein_g: 6.3
+    energyKcal: 398
+    energyKj: 1666
+    protein_g: 6
     fat_g: 21
     satFat_g: 2.2
-    carbs_g: 53.9
-    fiber_g: 6.6
-    sugar_g: 9.2
+    carbs_g: 49.4
+    fiber_g: 6.2
+    sugar_g: 8.9
     sodium_mg: 157
-    availableCarb_g: 47.3
+    availableCarb_g: 43.1
   glycemic:
-    gi: 75
-    gl: 35
+    gi: 74
+    gl: 32
     giBand: high
     glBand: high
     glBasis: portion
@@ -137,18 +137,18 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 49.3
-    lim: 6.7
+    nrf: 44.4
+    nr: 51.5
+    lim: 7.1
     penalties:
-      satFat: 2.6
-      freeSugar: 2.5
-      sodium: 1.6
-    coverage: 1
+      satFat: 2.8
+      freeSugar: 2.6
+      sodium: 1.7
+    coverage: 0.94
     energySources:
-      - name: "waxy potatoes"
-        pct: 46
       - name: "sunflower oil"
+        pct: 47
+      - name: "waxy potatoes"
         pct: 43
       - name: "honey"
         pct: 5
@@ -176,16 +176,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.409
+    load: 11.444
     ratios:
-      oligos: 9.944
-      fructose: 2.929
-      polyols: 0
+      oligos: 9.946
+      fructose: 2.995
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.927
       gos_g: 0.062
-      excessFructose_g: 0.439
+      excessFructose_g: 0.449
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -195,11 +195,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

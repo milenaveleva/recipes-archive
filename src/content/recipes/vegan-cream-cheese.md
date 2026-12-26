@@ -85,7 +85,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 12 g chives, chopped
@@ -110,11 +110,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1019
+    energyKcal: 256
+    energyKj: 1071
     protein_g: 17.2
     fat_g: 16.9
-    satFat_g: 2.8
+    satFat_g: 2.9
     carbs_g: 10.2
     fiber_g: 2.9
     sugar_g: 2.8
@@ -140,19 +140,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 7
-    band: high
-    nrf: 48.4
-    nr: 56.9
-    lim: 8.5
+    score: 6
+    band: moderate
+    nrf: 46
+    nr: 54.3
+    lim: 8.3
     penalties:
-      satFat: 5.8
-      freeSugar: 0.2
-      sodium: 2.6
+      satFat: 5.6
+      freeSugar: 0.1
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 45
+        pct: 47
       - name: "cashews"
         pct: 27
       - name: "olive oil"
@@ -160,7 +160,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 62
+    copper: 63
     manganese: 50
     selenium: 36
     calcium: 31
@@ -173,7 +173,7 @@ nutrition:
     vitK: 16
     vitB6: 11
   processing:
-    minimallyProcessedPct: 49.7
+    minimallyProcessedPct: 48.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -181,16 +181,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.546
+    load: 6.552
     ratios:
-      oligos: 6.347
-      fructose: 0.398
+      oligos: 6.35
+      fructose: 0.403
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.957
       gos_g: 0.501
-      excessFructose_g: 0.06
+      excessFructose_g: 0.061
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

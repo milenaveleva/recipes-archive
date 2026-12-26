@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 6 cloves garlic
@@ -95,11 +95,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1354
+    energyKcal: 320
+    energyKj: 1340
     protein_g: 5.8
-    fat_g: 14
-    satFat_g: 2
+    fat_g: 13.9
+    satFat_g: 2.2
     carbs_g: 46
     fiber_g: 6.1
     sugar_g: 2.2
@@ -127,19 +127,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 49
-    lim: 3.3
+    nrf: 46.3
+    nr: 50
+    lim: 3.7
     penalties:
-      satFat: 3
+      satFat: 3.4
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 59
+        pct: 58
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,12 +149,12 @@ nutrition:
     copper: 34
     potassium: 24
     manganese: 22
+    vitE: 17
     niacin: 17
-    vitE: 15
     thiamin: 15
     pantothenicAcid: 15
-    iron: 15
     magnesium: 15
+    iron: 14
     phosphorus: 13
     folate: 10
   processing:
@@ -170,7 +170,7 @@ nutrition:
     ratios:
       oligos: 4.044
       fructose: 0.229
-      polyols: 0.011
+      polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 0.791
@@ -191,6 +191,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -93,24 +93,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1923
-    protein_g: 11.5
-    fat_g: 8.6
-    satFat_g: 1.4
-    carbs_g: 85.7
-    fiber_g: 6.4
-    sugar_g: 4.1
+    energyKcal: 434
+    energyKj: 1814
+    protein_g: 11
+    fat_g: 8.3
+    satFat_g: 1.3
+    carbs_g: 81.8
+    fiber_g: 6.2
+    sugar_g: 3.9
     sodium_mg: 691
-    availableCarb_g: 79.2
+    availableCarb_g: 75.6
   glycemic:
-    gi: 67
-    gl: 53
+    gi: 66
+    gl: 50
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 2
@@ -124,17 +124,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35
-    nr: 43
-    lim: 8.1
+    nrf: 36.8
+    nr: 45.3
+    lim: 8.5
     penalties:
       satFat: 1.5
       freeSugar: 0
-      sodium: 6.5
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 79
+        pct: 77
       - name: "sesame oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,7 +159,7 @@ nutrition:
     vitE: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -167,19 +167,19 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.038
+    load: 2.116
     ratios:
-      oligos: 0.93
+      oligos: 0.933
       fructose: 0.773
-      polyols: 0.8
+      polyols: 0.876
       lactose: 0
     perServing:
-      fructan_g: 0.14
+      fructan_g: 0.141
       gos_g: 0.097
       excessFructose_g: 0.116
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.16
+      sorbitol_g: 0.032
+      mannitol_g: 0.318
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

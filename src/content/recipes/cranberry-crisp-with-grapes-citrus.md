@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 75 g honey
@@ -97,7 +97,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 35
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp ground cinnamon
@@ -112,16 +112,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 765
+    energyKcal: 186
+    energyKj: 780
     protein_g: 1.8
-    fat_g: 5.7
-    satFat_g: 0.8
-    carbs_g: 34
+    fat_g: 5.6
+    satFat_g: 0.9
+    carbs_g: 33.7
     fiber_g: 3.1
     sugar_g: 22.2
     sodium_mg: 2
-    availableCarb_g: 30.9
+    availableCarb_g: 30.6
   glycemic:
     gi: 59
     gl: 18
@@ -143,26 +143,26 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 39.3
+    nrf: 22.4
+    nr: 38.5
     lim: 16.1
     penalties:
-      satFat: 3
-      freeSugar: 13
+      satFat: 3.2
+      freeSugar: 12.8
       sodium: 0
     coverage: 0.73
     energySources:
       - name: "honey"
-        pct: 24
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 24
       - name: "navel oranges"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 33
-    manganese: 14
+    manganese: 19
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -172,14 +172,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.486
+    load: 7.489
     ratios:
-      oligos: 0.323
+      oligos: 0.33
       fructose: 7.324
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.059
+      fructan_g: 0.061
       gos_g: 0.018
       excessFructose_g: 1.099
       lactose_g: 0
@@ -190,6 +190,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -199,6 +200,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

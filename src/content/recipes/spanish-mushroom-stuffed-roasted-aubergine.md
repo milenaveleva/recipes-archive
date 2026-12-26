@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp smoked paprika
@@ -120,11 +120,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1163
-    protein_g: 11.6
+    energyKcal: 276
+    energyKj: 1156
+    protein_g: 11.2
     fat_g: 17
-    satFat_g: 4.5
+    satFat_g: 4.7
     carbs_g: 23.3
     fiber_g: 7
     sugar_g: 8.7
@@ -153,12 +153,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 38
-    nr: 51.6
-    lim: 13.7
+    nr: 52.1
+    lim: 14.1
     penalties:
-      satFat: 8
+      satFat: 8.4
       freeSugar: 0.4
-      sodium: 5.2
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -166,60 +166,59 @@ nutrition:
       - name: "Parmesan"
         pct: 22
       - name: "whole-wheat breadcrumbs"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 64
-    vitK: 51
     selenium: 51
+    vitK: 50
     manganese: 42
     riboflavin: 39
     pantothenicAcid: 32
     niacin: 27
     phosphorus: 23
+    vitE: 21
     calcium: 20
-    vitE: 19
     vitB6: 18
     zinc: 18
     thiamin: 17
     potassium: 17
     folate: 14
     magnesium: 13
-    iron: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 63.7
-    ultraProcessedPct: 13.9
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 13.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.862
+    load: 8.818
     ratios:
       oligos: 6.954
       fructose: 0.054
-      polyols: 3.739
-      lactose: 0.023
+      polyols: 3.54
+      lactose: 0.135
     perServing:
       fructan_g: 1.323
       gos_g: 0.091
       excessFructose_g: 0.008
-      lactose_g: 0.023
-      sorbitol_g: 0.236
-      mannitol_g: 1.259
+      lactose_g: 0.135
+      sorbitol_g: 0.071
+      mannitol_g: 1.345
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

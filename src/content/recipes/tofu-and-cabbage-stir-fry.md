@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 400 g extra-firm tofu
@@ -143,8 +143,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1448
+    energyKcal: 360
+    energyKj: 1507
     protein_g: 28.7
     fat_g: 16.5
     satFat_g: 2.4
@@ -160,7 +160,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 40
   nutriScore:
     grade: A
     points: -4
@@ -168,28 +168,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 8
     band: high
-    nrf: 73.1
-    nr: 91.5
-    lim: 18.5
+    nrf: 70
+    nr: 87.8
+    lim: 17.8
     penalties:
-      satFat: 3.4
-      freeSugar: 4.8
-      sodium: 10.3
+      satFat: 3.3
+      freeSugar: 4.6
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 55
+        pct: 57
       - name: "savoy cabbage"
-        pct: 12
+        pct: 11
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -211,26 +211,26 @@ nutrition:
     pantothenicAcid: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 40.3
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 38.9
+    ultraProcessedPct: 1.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.799
+    load: 14.643
     ratios:
-      oligos: 12.304
-      fructose: 4.015
-      polyols: 0.975
+      oligos: 12.306
+      fructose: 4.006
+      polyols: 0.668
       lactose: 0
     perServing:
       fructan_g: 2.29
-      gos_g: 0.293
-      excessFructose_g: 0.602
+      gos_g: 0.294
+      excessFructose_g: 0.601
       lactose_g: 0
-      sorbitol_g: 0.195
+      sorbitol_g: 0.134
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -244,7 +244,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 400 g extra-firm tofu, crumbled
@@ -144,7 +144,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tsp fennel seeds, lightly crushed
@@ -239,24 +239,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 496
-    energyKj: 2074
+    energyKcal: 501
+    energyKj: 2097
     protein_g: 39.6
     fat_g: 15.8
-    satFat_g: 2.1
-    carbs_g: 58.5
+    satFat_g: 2.2
+    carbs_g: 56.8
     fiber_g: 13.1
     sugar_g: 6.4
-    sodium_mg: 402
-    availableCarb_g: 45.3
+    sodium_mg: 406
+    availableCarb_g: 43.6
   glycemic:
     gi: 43
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -4
@@ -271,8 +271,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.4
-    nr: 59.2
+    nrf: 52.8
+    nr: 58.6
     lim: 5.8
     penalties:
       satFat: 2.2
@@ -281,11 +281,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentil pasta"
-        pct: 47
+        pct: 45
       - name: "extra-firm tofu"
-        pct: 23
-      - name: "silken tofu"
-        pct: 9
+        pct: 25
+      - name: "extra virgin olive oil"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -304,9 +304,9 @@ nutrition:
     pantothenicAcid: 21
     potassium: 20
     vitB6: 17
-    vitE: 11
+    vitE: 12
   processing:
-    minimallyProcessedPct: 65.1
+    minimallyProcessedPct: 64.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -314,19 +314,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.108
+    load: 15.035
     ratios:
-      oligos: 14.508
-      fructose: 0.779
-      polyols: 0.42
+      oligos: 14.515
+      fructose: 0.789
+      polyols: 0.25
       lactose: 0
     perServing:
       fructan_g: 2.315
-      gos_g: 1.038
-      excessFructose_g: 0.117
+      gos_g: 1.04
+      excessFructose_g: 0.118
       lactose_g: 0
       sorbitol_g: 0.02
-      mannitol_g: 0.064
+      mannitol_g: 0.08
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

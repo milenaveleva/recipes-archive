@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 463
+    energyKcal: 117
+    energyKj: 490
     protein_g: 3.9
     fat_g: 8.3
     satFat_g: 1.7
@@ -103,13 +103,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13
-    nr: 30.8
-    lim: 17.8
+    nrf: 12.3
+    nr: 29
+    lim: 16.8
     penalties:
-      satFat: 7.6
-      freeSugar: 5.3
-      sodium: 4.9
+      satFat: 7.1
+      freeSugar: 5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "natural peanut butter"
@@ -131,10 +131,10 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.447
+    load: 1.442
     ratios:
       oligos: 0.435
-      fructose: 1.23
+      fructose: 1.224
       polyols: 0
       lactose: 0
     perServing:
@@ -150,6 +150,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

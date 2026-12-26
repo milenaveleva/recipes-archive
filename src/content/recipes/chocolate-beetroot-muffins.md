@@ -100,7 +100,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 273
-    energyKj: 1144
+    energyKj: 1143
     protein_g: 5.9
     fat_g: 14.9
     satFat_g: 4.2
@@ -142,8 +142,8 @@ nutrition:
       - name: "sunflower oil"
         pct: 27
       - name: "whole-wheat flour"
-        pct: 20
-      - name: "dark chocolate (at least 70 %)"
+        pct: 19
+      - name: "honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -158,8 +158,8 @@ nutrition:
     zinc: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 79.4
-    ultraProcessedPct: 18.2
+    minimallyProcessedPct: 80.1
+    ultraProcessedPct: 17.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -185,7 +185,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

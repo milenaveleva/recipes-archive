@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 180
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 1 clove garlic
@@ -55,7 +55,7 @@ ingredients:
   - raw: zest of 1 organic lemon
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -64,29 +64,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1965
-    protein_g: 18
-    fat_g: 17
-    satFat_g: 2.4
-    carbs_g: 66.5
-    fiber_g: 9.3
-    sugar_g: 5.8
-    sodium_mg: 151
-    availableCarb_g: 57.2
+    energyKcal: 464
+    energyKj: 1941
+    protein_g: 16.7
+    fat_g: 17.1
+    satFat_g: 2.7
+    carbs_g: 65.5
+    fiber_g: 9
+    sugar_g: 6.4
+    sodium_mg: 149
+    availableCarb_g: 56.4
   glycemic:
-    gi: 47
-    gl: 27
+    gi: 46
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
-    nr: 41.2
-    lim: 4
+    nrf: 39.2
+    nr: 43.4
+    lim: 4.3
     penalties:
-      satFat: 2.6
+      satFat: 2.9
       freeSugar: 0
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "black mussels"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -123,19 +123,20 @@ nutrition:
     manganese: 176
     selenium: 150
     copper: 50
+    vitC: 38
     niacin: 35
-    vitC: 33
     zinc: 31
     thiamin: 28
     magnesium: 28
     phosphorus: 27
-    iron: 26
-    riboflavin: 20
+    iron: 24
+    vitE: 21
     pantothenicAcid: 20
-    vitE: 18
-    folate: 18
+    riboflavin: 19
     vitB6: 17
+    folate: 17
     potassium: 11
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -145,16 +146,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.499
+    load: 3.492
     ratios:
       oligos: 2.402
-      fructose: 2.194
+      fructose: 2.18
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.502
       gos_g: 0.034
-      excessFructose_g: 0.329
+      excessFructose_g: 0.327
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -162,14 +163,13 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

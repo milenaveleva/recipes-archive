@@ -69,7 +69,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 140 g butternut squash, diced
@@ -118,7 +118,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: freshly ground black pepper, to taste
@@ -182,27 +182,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 768
-    energyKj: 3213
-    protein_g: 31.4
-    fat_g: 29.2
-    satFat_g: 3.2
-    carbs_g: 107.8
-    fiber_g: 24.1
-    sugar_g: 15.4
-    sodium_mg: 27
-    availableCarb_g: 83.7
+    energyKcal: 757
+    energyKj: 3168
+    protein_g: 30.8
+    fat_g: 28.7
+    satFat_g: 3.4
+    carbs_g: 105.7
+    fiber_g: 23.3
+    sugar_g: 16.7
+    sodium_mg: 25
+    availableCarb_g: 81.9
   glycemic:
     gi: 42
-    gl: 35
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 83
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -214,40 +214,40 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.7
-    nr: 74.9
-    lim: 2.3
+    nrf: 75.1
+    nr: 77.5
+    lim: 2.4
     penalties:
-      satFat: 2.1
+      satFat: 2.3
       freeSugar: 0
-      sodium: 0.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "red quinoa"
-        pct: 37
+        pct: 36
       - name: "French green lentils"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 195
-    vitC: 150
+    vitC: 155
     copper: 108
     folate: 93
-    vitK: 90
-    vitE: 69
+    vitK: 89
+    vitE: 75
     magnesium: 61
     pantothenicAcid: 55
     riboflavin: 53
+    vitA: 51
     phosphorus: 51
     thiamin: 49
     vitB6: 48
-    vitA: 45
     potassium: 44
-    iron: 43
     zinc: 42
+    iron: 41
     niacin: 33
     calcium: 15
     choline: 14
@@ -261,19 +261,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.21
+    load: 12.701
     ratios:
-      oligos: 8.031
-      fructose: 4.869
-      polyols: 4.325
+      oligos: 8.032
+      fructose: 4.573
+      polyols: 4.112
       lactose: 0
     perServing:
       fructan_g: 1.431
       gos_g: 0.464
-      excessFructose_g: 0.73
+      excessFructose_g: 0.686
       lactose_g: 0
-      sorbitol_g: 0.18
-      mannitol_g: 1.55
+      sorbitol_g: 0.179
+      mannitol_g: 1.465
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -281,15 +281,16 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

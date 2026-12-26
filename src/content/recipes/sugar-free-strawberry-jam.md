@@ -22,7 +22,7 @@ ingredients:
     unit: kg
     item: fresh strawberries
     grams: 1000
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp fresh lemon juice (or 1 tsp citric acid)
@@ -47,19 +47,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 951
-    protein_g: 3.5
-    fat_g: 1.5
-    satFat_g: 0.1
-    carbs_g: 56.8
-    fiber_g: 10.1
-    sugar_g: 42.1
-    sodium_mg: 6
-    availableCarb_g: 46.7
+    energyKcal: 202
+    energyKj: 845
+    protein_g: 3.4
+    fat_g: 1
+    satFat_g: 0
+    carbs_g: 48.9
+    fiber_g: 8.5
+    sugar_g: 39.6
+    sodium_mg: 1
+    availableCarb_g: 40.5
   glycemic:
-    gi: 47
-    gl: 22
+    gi: 48
+    gl: 20
     giBand: low
     glBand: high
     glBasis: portion
@@ -72,39 +72,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 129.2
-    nr: 145
-    lim: 15.8
+    nrf: 130.9
+    nr: 148.4
+    lim: 17.4
     penalties:
-      satFat: 0.2
-      freeSugar: 15.5
-      sodium: 0.1
+      satFat: 0
+      freeSugar: 17.4
+      sodium: 0
     coverage: 1
     energySources:
       - name: "fresh strawberries"
-        pct: 70
+        pct: 64
       - name: "honey"
-        pct: 28
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 235
+    vitC: 302
     manganese: 86
     copper: 26
+    potassium: 18
     folate: 16
     magnesium: 16
-    potassium: 15
     vitB6: 14
-    iron: 12
+    iron: 13
     niacin: 11
     pantothenicAcid: 11
-    vitE: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 100
@@ -112,19 +111,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 8.405
+    load: 4.03
     ratios:
       oligos: 0.027
-      fructose: 8.392
+      fructose: 4.017
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0
-      excessFructose_g: 3.357
+      excessFructose_g: 1.607
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

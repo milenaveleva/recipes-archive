@@ -79,7 +79,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp chilli flakes
@@ -102,24 +102,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 751
-    energyKj: 3142
+    energyKcal: 754
+    energyKj: 3157
     protein_g: 28.5
     fat_g: 39.8
-    satFat_g: 11.4
-    carbs_g: 79
+    satFat_g: 11.6
+    carbs_g: 76.4
     fiber_g: 10.4
-    sugar_g: 9.6
-    sodium_mg: 426
-    availableCarb_g: 67.1
+    sugar_g: 9.4
+    sodium_mg: 425
+    availableCarb_g: 64.6
   glycemic:
     gi: 43
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 2
@@ -134,17 +134,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.9
-    nr: 67
-    lim: 10
+    nrf: 56.7
+    nr: 66.9
+    lim: 10.2
     penalties:
-      satFat: 7.6
+      satFat: 7.7
       freeSugar: 0
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 16
       - name: "ricotta cheese"
@@ -160,9 +160,9 @@ nutrition:
     riboflavin: 52
     phosphorus: 50
     vitB6: 47
+    vitE: 45
     vitA: 44
     zinc: 44
-    vitE: 43
     niacin: 43
     magnesium: 42
     vitB12: 38
@@ -173,7 +173,7 @@ nutrition:
     iron: 24
     potassium: 16
   processing:
-    minimallyProcessedPct: 74
+    minimallyProcessedPct: 74.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,17 +181,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.179
+    load: 5.254
     ratios:
       oligos: 4.511
       fructose: 0.827
       polyols: 0.277
-      lactose: 0.233
+      lactose: 0.383
     perServing:
       fructan_g: 0.935
       gos_g: 0.06
       excessFructose_g: 0.124
-      lactose_g: 0.233
+      lactose_g: 0.383
       sorbitol_g: 0.055
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -205,6 +205,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

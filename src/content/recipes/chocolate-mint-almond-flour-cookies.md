@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 ml almond milk, unsweetened
@@ -111,14 +111,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 559
+    energyKcal: 136
+    energyKj: 567
     protein_g: 2.8
     fat_g: 10.2
-    satFat_g: 2.5
+    satFat_g: 2.6
     carbs_g: 10
     fiber_g: 2.3
-    sugar_g: 5.7
+    sugar_g: 5.6
     sodium_mg: 12
     availableCarb_g: 6
   glycemic:
@@ -136,18 +136,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 22.8
-    nr: 40.5
+    nrf: 22.6
+    nr: 40.2
     lim: 17.7
     penalties:
-      satFat: 9.4
-      freeSugar: 8
+      satFat: 9.5
+      freeSugar: 7.8
       sodium: 0.4
     coverage: 1
     energySources:
@@ -160,13 +160,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 27
-    vitE: 15
+    copper: 28
+    vitE: 16
     manganese: 14
     magnesium: 12
   processing:
-    minimallyProcessedPct: 81.6
-    ultraProcessedPct: 18.4
+    minimallyProcessedPct: 81.8
+    ultraProcessedPct: 18.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

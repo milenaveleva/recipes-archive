@@ -44,7 +44,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g flaked almonds
@@ -91,19 +91,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 950
-    energyKj: 3973
-    protein_g: 31.7
+    energyKcal: 938
+    energyKj: 3923
+    protein_g: 30.9
     fat_g: 42.9
-    satFat_g: 15.2
-    carbs_g: 115.8
+    satFat_g: 15.4
+    carbs_g: 111.4
     fiber_g: 8.5
-    sugar_g: 27.8
+    sugar_g: 27.4
     sodium_mg: 1127
-    availableCarb_g: 106.8
+    availableCarb_g: 102.4
   glycemic:
     gi: 59
-    gl: 63
+    gl: 61
     giBand: medium
     glBand: high
     glBasis: meal
@@ -116,33 +116,33 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 14.4
+    nrf: 14.1
     nr: 28.9
-    lim: 14.5
+    lim: 14.8
     penalties:
-      satFat: 8
+      satFat: 8.2
       freeSugar: 1.3
       sodium: 5.2
     coverage: 0.91
     energySources:
       - name: "potato gnocchi"
-        pct: 46
+        pct: 45
       - name: "gorgonzola"
         pct: 25
-      - name: "flaked almonds"
+      - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 43
-    vitK: 34
+    vitE: 42
+    vitK: 33
     riboflavin: 32
     copper: 32
     vitA: 31
@@ -157,9 +157,9 @@ nutrition:
     vitC: 17
     folate: 15
     vitB12: 13
-    iron: 12
+    iron: 11
   processing:
-    minimallyProcessedPct: 28.5
+    minimallyProcessedPct: 29.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -188,7 +188,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

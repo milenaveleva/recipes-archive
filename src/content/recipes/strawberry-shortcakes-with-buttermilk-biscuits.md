@@ -93,7 +93,7 @@ ingredients:
     note: chilled
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 590 g small strawberries, hulled, divided
@@ -103,7 +103,7 @@ ingredients:
     item: small strawberries
     note: hulled, divided
     grams: 590
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 38 g honey, divided
@@ -149,18 +149,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1400
-    protein_g: 4.9
-    fat_g: 18.9
-    satFat_g: 2.6
-    carbs_g: 39
-    fiber_g: 2.6
-    sugar_g: 13.7
-    sodium_mg: 243
-    availableCarb_g: 36.4
+    energyKcal: 336
+    energyKj: 1405
+    protein_g: 4.8
+    fat_g: 18.8
+    satFat_g: 2.8
+    carbs_g: 37.9
+    fiber_g: 2.4
+    sugar_g: 13.3
+    sodium_mg: 242
+    availableCarb_g: 35.5
   glycemic:
-    gi: 60
+    gi: 61
     gl: 22
     giBand: medium
     glBand: high
@@ -178,15 +178,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.1
-    nr: 37.4
-    lim: 12.3
+    nrf: 27.9
+    nr: 40.4
+    lim: 12.5
     penalties:
-      satFat: 3.9
+      satFat: 4.1
       freeSugar: 5.2
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -194,13 +194,13 @@ nutrition:
       - name: "olive oil"
         pct: 28
       - name: "plant-based whipping cream"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 65
-    vitC: 35
-    vitE: 30
+    vitC: 44
+    vitE: 32
     phosphorus: 26
     copper: 18
     vitB6: 15
@@ -211,24 +211,24 @@ nutrition:
     thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 77.5
-    ultraProcessedPct: 22.5
+    minimallyProcessedPct: 77.4
+    ultraProcessedPct: 22.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.444
+    load: 4.723
     ratios:
       oligos: 1.091
-      fructose: 5.899
+      fructose: 4.178
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.051
       gos_g: 0.181
-      excessFructose_g: 0.885
+      excessFructose_g: 0.627
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

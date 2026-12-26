@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -103,19 +103,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 734
-    energyKj: 3072
-    protein_g: 20.6
-    fat_g: 38.8
-    satFat_g: 9.5
-    carbs_g: 81.9
-    fiber_g: 8.5
-    sugar_g: 19.2
+    energyKcal: 728
+    energyKj: 3044
+    protein_g: 20.1
+    fat_g: 38.6
+    satFat_g: 9.7
+    carbs_g: 79
+    fiber_g: 8.2
+    sugar_g: 19.1
     sodium_mg: 282
-    availableCarb_g: 73.4
+    availableCarb_g: 70.8
   glycemic:
     gi: 58
-    gl: 42
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
@@ -135,20 +135,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 15.4
-    nr: 24.8
-    lim: 9.3
+    nr: 24.9
+    lim: 9.6
     penalties:
-      satFat: 6.5
+      satFat: 6.7
       freeSugar: 1.2
       sodium: 1.7
     coverage: 0.92
     energySources:
       - name: "bulgur"
-        pct: 38
+        pct: 36
       - name: "walnuts"
         pct: 19
-      - name: "gorgonzola"
-        pct: 16
+      - name: "extra virgin olive oil"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,13 +157,13 @@ nutrition:
     niacin: 36
     zinc: 36
     phosphorus: 33
-    vitK: 32
+    vitK: 31
     magnesium: 28
     vitB6: 22
     thiamin: 21
+    vitE: 18
     calcium: 17
     iron: 17
-    vitE: 16
     riboflavin: 16
     folate: 16
     vitA: 15
@@ -171,7 +171,7 @@ nutrition:
     potassium: 13
     vitB12: 11
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,7 +183,7 @@ nutrition:
     ratios:
       oligos: 4.301
       fructose: 6.996
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.95
@@ -207,7 +207,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

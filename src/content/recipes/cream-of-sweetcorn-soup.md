@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -96,17 +96,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 184
-    energyKj: 771
-    protein_g: 5.4
-    fat_g: 12.4
-    satFat_g: 1.5
-    carbs_g: 13.5
-    fiber_g: 3.6
-    sugar_g: 4.9
+    energyKj: 768
+    protein_g: 5
+    fat_g: 12.3
+    satFat_g: 1.6
+    carbs_g: 15.1
+    fiber_g: 3.4
+    sugar_g: 4.7
     sodium_mg: 16
-    availableCarb_g: 9.6
+    availableCarb_g: 11.4
   glycemic:
-    gi: 18
+    gi: 17
     gl: 2
     giBand: low
     glBand: low
@@ -127,21 +127,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 45.6
-    lim: 4.5
+    nrf: 40
+    nr: 44.7
+    lim: 4.7
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0
       sodium: 0.4
-    coverage: 1
+    coverage: 0.54
     energySources:
       - name: "plant-based cooking cream"
-        pct: 41
+        pct: 42
       - name: "sweetcorn kernels"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,26 +151,26 @@ nutrition:
     copper: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 58.8
-    ultraProcessedPct: 41.2
+    minimallyProcessedPct: 58.2
+    ultraProcessedPct: 41.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.617
+    load: 13.642
     ratios:
       oligos: 12.614
       fructose: 0.036
-      polyols: 1.969
+      polyols: 2.019
       lactose: 0
     perServing:
       fructan_g: 2.211
       gos_g: 0.312
       excessFructose_g: 0.005
       lactose_g: 0
-      sorbitol_g: 0.394
+      sorbitol_g: 0.404
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -179,6 +179,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

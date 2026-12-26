@@ -107,24 +107,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1019
-    protein_g: 12
+    energyKcal: 230
+    energyKj: 962
+    protein_g: 11.8
     fat_g: 5.1
     satFat_g: 0.5
-    carbs_g: 39.8
+    carbs_g: 38.5
     fiber_g: 8.6
-    sugar_g: 8.1
+    sugar_g: 7.8
     sodium_mg: 38
-    availableCarb_g: 31.2
+    availableCarb_g: 29.9
   glycemic:
     gi: 35
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -7
@@ -132,16 +132,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 45.3
-    lim: 1.7
+    nrf: 46
+    nr: 47.8
+    lim: 1.8
     penalties:
       satFat: 1.1
       freeSugar: 0
@@ -149,7 +149,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 78
+        pct: 77
       - name: "ground golden flaxseed"
         pct: 9
       - name: "onions"
@@ -170,23 +170,23 @@ nutrition:
     pantothenicAcid: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.952
+    load: 16.964
     ratios:
-      oligos: 16.822
+      oligos: 16.834
       fructose: 0.244
       polyols: 0.017
       lactose: 0
     perServing:
       fructan_g: 3.033
-      gos_g: 0.883
+      gos_g: 0.886
       excessFructose_g: 0.037
       lactose_g: 0
       sorbitol_g: 0.003
@@ -199,7 +199,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

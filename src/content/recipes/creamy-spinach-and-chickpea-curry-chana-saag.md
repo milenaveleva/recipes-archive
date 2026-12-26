@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -141,19 +141,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2160
-    protein_g: 15.8
-    fat_g: 13.9
+    energyKcal: 501
+    energyKj: 2095
+    protein_g: 15.2
+    fat_g: 13.7
     satFat_g: 5.3
-    carbs_g: 87.5
-    fiber_g: 9.4
-    sugar_g: 9.3
+    carbs_g: 83.8
+    fiber_g: 9.2
+    sugar_g: 9.2
     sodium_mg: 237
-    availableCarb_g: 78
+    availableCarb_g: 74.6
   glycemic:
     gi: 59
-    gl: 46
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
@@ -166,27 +166,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 6
     band: moderate
-    nrf: 43
-    nr: 50.1
-    lim: 7.1
+    nrf: 43.8
+    nr: 51.1
+    lim: 7.3
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 0
-      sodium: 2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 55
+        pct: 53
       - name: "chickpeas"
-        pct: 16
-      - name: "extra virgin olive oil"
+        pct: 15
+      - name: "reduced-fat coconut milk"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -201,8 +201,8 @@ nutrition:
     thiamin: 37
     phosphorus: 30
     vitB6: 29
+    vitA: 28
     selenium: 28
-    vitA: 27
     pantothenicAcid: 26
     zinc: 26
     vitE: 25
@@ -210,7 +210,7 @@ nutrition:
     potassium: 21
     riboflavin: 15
   processing:
-    minimallyProcessedPct: 86.1
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,16 +218,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.136
+    load: 10.124
     ratios:
       oligos: 9.004
-      fructose: 2.265
-      polyols: 0
+      fructose: 2.24
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.641
       gos_g: 0.362
-      excessFructose_g: 0.34
+      excessFructose_g: 0.336
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

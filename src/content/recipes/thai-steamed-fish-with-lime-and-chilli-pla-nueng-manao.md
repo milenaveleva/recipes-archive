@@ -99,51 +99,51 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 530
-    energyKj: 2217
-    protein_g: 52.9
-    fat_g: 3.6
-    satFat_g: 0.7
-    carbs_g: 72.7
-    fiber_g: 3.6
-    sugar_g: 7.2
+    energyKcal: 467
+    energyKj: 1953
+    protein_g: 41.5
+    fat_g: 3.2
+    satFat_g: 0.6
+    carbs_g: 69.7
+    fiber_g: 3.5
+    sugar_g: 7
     sodium_mg: 2276
-    availableCarb_g: 69.1
+    availableCarb_g: 66.2
   glycemic:
-    gi: 58
+    gi: 60
     gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 54.3
-    lim: 21.1
+    nrf: 32.8
+    nr: 56.6
+    lim: 23.9
     penalties:
       satFat: 0.7
-      freeSugar: 1.7
-      sodium: 18.7
+      freeSugar: 2
+      sodium: 21.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 55
+        pct: 57
       - name: "cod fillet"
-        pct: 36
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,7 +162,7 @@ nutrition:
     zinc: 17
     iron: 15
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -170,15 +170,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.619
+    load: 6.634
     ratios:
-      oligos: 5.691
+      oligos: 5.706
       fructose: 1.817
       polyols: 0.04
       lactose: 0
     perServing:
       fructan_g: 1.081
-      gos_g: 0.074
+      gos_g: 0.077
       excessFructose_g: 0.272
       lactose_g: 0
       sorbitol_g: 0.008

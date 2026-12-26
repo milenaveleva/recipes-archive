@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g basil, fresh, divided
@@ -95,24 +95,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1227
-    protein_g: 5.4
-    fat_g: 16.5
-    satFat_g: 3.9
-    carbs_g: 35.5
-    fiber_g: 10.6
+    energyKcal: 283
+    energyKj: 1185
+    protein_g: 5
+    fat_g: 16.4
+    satFat_g: 4.2
+    carbs_g: 33.7
+    fiber_g: 9.9
     sugar_g: 2.5
     sodium_mg: 202
-    availableCarb_g: 25
+    availableCarb_g: 23.8
   glycemic:
-    gi: 40
+    gi: 41
     gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 28
   nutriScore:
     grade: A
     points: -5
@@ -127,51 +127,52 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 55.9
-    lim: 15.5
+    nrf: 39.5
+    nr: 56
+    lim: 16.5
     penalties:
-      satFat: 6.7
-      freeSugar: 5.8
-      sodium: 3
+      satFat: 7.4
+      freeSugar: 6
+      sodium: 3.1
     coverage: 0.12
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 43
       - name: "beefsteak tomatoes"
-        pct: 28
+        pct: 25
       - name: "vegan parmesan"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 57
     vitK: 28
     potassium: 16
-    vitE: 14
     magnesium: 13
+    vitE: 12
     manganese: 11
     vitB6: 10
     iron: 10
+    copper: 10
   processing:
-    minimallyProcessedPct: 78
-    ultraProcessedPct: 12.2
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 13
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.395
+    load: 20.428
     ratios:
       oligos: 15.488
-      fructose: 7.816
+      fructose: 9.88
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.964
       gos_g: 0.151
-      excessFructose_g: 1.172
+      excessFructose_g: 1.482
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

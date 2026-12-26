@@ -62,7 +62,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sriracha
@@ -172,7 +172,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp balsamic vinegar
@@ -227,66 +227,66 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 888
-    energyKj: 3715
+    energyKcal: 952
+    energyKj: 3983
     protein_g: 45.1
     fat_g: 61
-    satFat_g: 7.9
-    carbs_g: 50.8
+    satFat_g: 8.3
+    carbs_g: 64.4
     fiber_g: 17.3
-    sugar_g: 23.9
+    sugar_g: 22.5
     sodium_mg: 855
-    availableCarb_g: 33.6
+    availableCarb_g: 47.1
   glycemic:
-    gi: 33
-    gl: 11
+    gi: 30
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 37
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 4
     band: low
-    nrf: 31.7
-    nr: 44.4
-    lim: 12.7
+    nrf: 27.6
+    nr: 39.6
+    lim: 12.1
     penalties:
-      satFat: 4.5
-      freeSugar: 4.1
-      sodium: 4.2
+      satFat: 4.4
+      freeSugar: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 45
+        pct: 48
       - name: "olive oil"
-        pct: 22
+        pct: 21
       - name: "avocado oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 149
     manganese: 147
-    vitE: 100
+    vitE: 84
     riboflavin: 69
     vitB6: 55
     phosphorus: 53
     vitK: 51
     magnesium: 49
     niacin: 41
-    iron: 39
+    iron: 38
     zinc: 28
     potassium: 22
     calcium: 21
@@ -295,7 +295,7 @@ nutrition:
     folate: 17
     vitC: 10
   processing:
-    minimallyProcessedPct: 53.3
+    minimallyProcessedPct: 50.8
     ultraProcessedPct: 0.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -303,11 +303,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.657
+    load: 12.659
     ratios:
-      oligos: 7.656
+      oligos: 7.657
       fructose: 8.811
-      polyols: 0.018
+      polyols: 0.019
       lactose: 0
     perServing:
       fructan_g: 1.492

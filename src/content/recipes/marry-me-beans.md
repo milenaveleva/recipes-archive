@@ -102,16 +102,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1342
-    protein_g: 19.4
+    energyKcal: 318
+    energyKj: 1330
+    protein_g: 19
     fat_g: 6.9
     satFat_g: 2.1
-    carbs_g: 51.8
+    carbs_g: 50.8
     fiber_g: 11.6
-    sugar_g: 13.3
+    sugar_g: 12.8
     sodium_mg: 568
-    availableCarb_g: 40.1
+    availableCarb_g: 39.2
   glycemic:
     gi: 38
     gl: 15
@@ -119,7 +119,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 44
   nutriScore:
     grade: A
     points: -2
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78
-    nr: 89.5
-    lim: 11.5
+    nrf: 78.1
+    nr: 89.7
+    lim: 11.6
     penalties:
       satFat: 3.3
       freeSugar: 0.5
-      sodium: 7.7
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 38
+        pct: 37
       - name: "sun-dried tomatoes"
-        pct: 16
+        pct: 18
       - name: "Parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,34 +162,34 @@ nutrition:
     iron: 32
     thiamin: 30
     phosphorus: 27
-    vitC: 26
     vitA: 25
+    vitC: 25
     vitE: 24
     zinc: 24
     riboflavin: 23
-    niacin: 21
     calcium: 21
     selenium: 21
+    niacin: 20
     pantothenicAcid: 20
     choline: 13
   processing:
-    minimallyProcessedPct: 65.7
-    ultraProcessedPct: 9.5
+    minimallyProcessedPct: 66.3
+    ultraProcessedPct: 9.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.545
+    load: 26.549
     ratios:
-      oligos: 21.385
+      oligos: 21.388
       fructose: 10.31
-      polyols: 0
+      polyols: 0.001
       lactose: 0.011
     perServing:
       fructan_g: 3.978
-      gos_g: 0.611
+      gos_g: 0.612
       excessFructose_g: 1.546
       lactose_g: 0.011
       sorbitol_g: 0
@@ -200,7 +200,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

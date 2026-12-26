@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 599
-    energyKj: 2506
-    protein_g: 24.1
+    energyKcal: 578
+    energyKj: 2417
+    protein_g: 24
     fat_g: 29.5
     satFat_g: 13.3
-    carbs_g: 61.9
-    fiber_g: 15.3
+    carbs_g: 62.3
+    fiber_g: 16.2
     sugar_g: 4.4
     sodium_mg: 1403
-    availableCarb_g: 46.4
+    availableCarb_g: 46
   glycemic:
     gi: 55
     gl: 25
@@ -127,7 +127,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 19
   nutriScore:
     grade: C
     points: 8
@@ -140,23 +140,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 20.3
-    nr: 42.1
-    lim: 21.9
+    score: 3
+    band: low
+    nrf: 21.5
+    nr: 44.2
+    lim: 22.7
     penalties:
-      satFat: 11.1
-      freeSugar: 0.5
-      sodium: 10.2
+      satFat: 11.5
+      freeSugar: 0.6
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 47
+        pct: 45
       - name: "avocado"
-        pct: 13
+        pct: 14
       - name: "cheddar"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -181,7 +181,7 @@ nutrition:
     vitA: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 27.7
+    minimallyProcessedPct: 28
     ultraProcessedPct: 0.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -208,6 +208,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

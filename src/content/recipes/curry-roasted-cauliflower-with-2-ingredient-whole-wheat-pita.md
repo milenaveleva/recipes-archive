@@ -75,9 +75,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1119
-    protein_g: 12.7
+    energyKcal: 259
+    energyKj: 1085
+    protein_g: 12.6
     fat_g: 7.9
     satFat_g: 2.2
     carbs_g: 39.3
@@ -106,21 +106,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.9
-    nr: 76
-    lim: 8.1
+    nrf: 69.9
+    nr: 78.2
+    lim: 8.4
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0.8
-      sodium: 3.2
+      sodium: 3.3
     coverage: 0.86
     energySources:
       - name: "whole-wheat self-raising flour"
-        pct: 48
+        pct: 47
       - name: "plant-based cooking cream"
-        pct: 14
+        pct: 15
       - name: "head cauliflower"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,25 +143,25 @@ nutrition:
     potassium: 15
     iron: 14
   processing:
-    minimallyProcessedPct: 74.9
-    ultraProcessedPct: 25.1
+    minimallyProcessedPct: 74
+    ultraProcessedPct: 26
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.423
+    load: 24.662
     ratios:
-      oligos: 3.964
+      oligos: 3.987
       fructose: 0.89
       polyols: 21.128
-      lactose: 0.848
+      lactose: 1.3
     perServing:
-      fructan_g: 0.721
-      gos_g: 0.238
+      fructan_g: 0.723
+      gos_g: 0.24
       excessFructose_g: 0.133
-      lactose_g: 0.848
+      lactose_g: 1.3
       sorbitol_g: 0
       mannitol_g: 4.226
     method: FODMAP v1 (Varney 2017 cut-offs)

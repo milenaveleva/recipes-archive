@@ -87,24 +87,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1263
-    protein_g: 10.3
-    fat_g: 8.9
-    satFat_g: 1.5
-    carbs_g: 50
-    fiber_g: 7.4
-    sugar_g: 9.8
+    energyKcal: 287
+    energyKj: 1202
+    protein_g: 9.9
+    fat_g: 8.6
+    satFat_g: 1.4
+    carbs_g: 45.9
+    fiber_g: 6.8
+    sugar_g: 8.4
     sodium_mg: 33
-    availableCarb_g: 42.6
+    availableCarb_g: 39
   glycemic:
-    gi: 56
-    gl: 24
+    gi: 57
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 37
   nutriScore:
     grade: A
     points: -1
@@ -118,8 +118,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 32
+    nrf: 29.8
+    nr: 32.7
     lim: 2.9
     penalties:
       satFat: 2.4
@@ -130,9 +130,9 @@ nutrition:
       - name: "oat groats"
         pct: 52
       - name: "tahini"
-        pct: 21
+        pct: 23
       - name: "bananas"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,26 +143,26 @@ nutrition:
     vitB6: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 90.5
+    ultraProcessedPct: 9.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.755
+    load: 2.778
     ratios:
       oligos: 2.751
-      fructose: 0.007
-      polyols: 0
+      fructose: 0.011
+      polyols: 0.042
       lactose: 0
     perServing:
       fructan_g: 0.459
       gos_g: 0.266
-      excessFructose_g: 0.001
+      excessFructose_g: 0.002
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.008
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

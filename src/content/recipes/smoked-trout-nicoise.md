@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 ml white wine vinegar
@@ -117,7 +117,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 40 g pitted Kalamata olives, halved
@@ -150,24 +150,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1564
-    protein_g: 15.1
+    energyKcal: 364
+    energyKj: 1521
+    protein_g: 15
     fat_g: 22.2
-    satFat_g: 3.6
-    carbs_g: 31.1
-    fiber_g: 7.5
-    sugar_g: 4.9
-    sodium_mg: 846
-    availableCarb_g: 23.6
+    satFat_g: 3.8
+    carbs_g: 29.6
+    fiber_g: 7.2
+    sugar_g: 5
+    sodium_mg: 845
+    availableCarb_g: 22.4
   glycemic:
-    gi: 58
-    gl: 14
-    giBand: medium
+    gi: 55
+    gl: 12
+    giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 71
   nutriScore:
     grade: C
     points: 3
@@ -182,48 +182,48 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.8
-    nr: 66.4
-    lim: 14.6
+    nrf: 54.7
+    nr: 70
+    lim: 15.3
     penalties:
-      satFat: 4.8
+      satFat: 5.2
       freeSugar: 0
-      sodium: 9.8
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "small waxy potatoes"
-        pct: 23
+        pct: 21
       - name: "smoked trout"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 199
-    vitC: 64
+    vitK: 198
+    vitC: 66
     vitB12: 46
     vitB6: 43
     manganese: 33
-    copper: 29
+    vitE: 31
+    copper: 30
+    vitA: 29
     pantothenicAcid: 28
     selenium: 28
-    vitA: 27
-    vitE: 27
     riboflavin: 27
     folate: 27
     niacin: 26
     potassium: 23
     thiamin: 21
-    iron: 20
     magnesium: 20
+    iron: 19
     phosphorus: 19
     choline: 16
     zinc: 12
-    calcium: 11
     vitD: 10
+    calcium: 10
   processing:
-    minimallyProcessedPct: 77.5
+    minimallyProcessedPct: 76.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -231,11 +231,11 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.341
+    load: 1.342
     ratios:
-      oligos: 0.223
+      oligos: 0.225
       fructose: 0.807
-      polyols: 0.422
+      polyols: 0.423
       lactose: 0
     perServing:
       fructan_g: 0.039
@@ -248,12 +248,9 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

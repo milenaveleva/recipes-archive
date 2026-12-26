@@ -78,8 +78,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -129,19 +129,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 582
-    energyKj: 2434
-    protein_g: 38.7
-    fat_g: 18
-    satFat_g: 3.3
-    carbs_g: 71.8
-    fiber_g: 9.7
-    sugar_g: 9.2
+    energyKcal: 570
+    energyKj: 2387
+    protein_g: 37.4
+    fat_g: 18.4
+    satFat_g: 3.5
+    carbs_g: 68.7
+    fiber_g: 9.6
+    sugar_g: 8.9
     sodium_mg: 712
-    availableCarb_g: 61.8
+    availableCarb_g: 58.8
   glycemic:
     gi: 43
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -161,28 +161,28 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 51.9
-    lim: 8.4
+    nrf: 43.4
+    nr: 52.2
+    lim: 8.8
     penalties:
-      satFat: 2.8
+      satFat: 3.1
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 48
       - name: "sea bass fillet"
-        pct: 21
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 202
     manganese: 116
     vitK: 80
-    copper: 60
+    copper: 61
     vitC: 58
     vitB6: 53
     niacin: 49
@@ -193,7 +193,7 @@ nutrition:
     riboflavin: 36
     vitD: 32
     zinc: 31
-    vitE: 29
+    vitE: 28
     vitB12: 22
     iron: 22
     folate: 19
@@ -201,7 +201,7 @@ nutrition:
     choline: 17
     potassium: 17
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -209,30 +209,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.532
+    load: 10.712
     ratios:
-      oligos: 9.38
+      oligos: 9.386
       fructose: 1.588
       polyols: 0.064
-      lactose: 0.652
+      lactose: 1
     perServing:
       fructan_g: 1.827
-      gos_g: 0.105
+      gos_g: 0.106
       excessFructose_g: 0.238
-      lactose_g: 0.652
+      lactose_g: 1
       sorbitol_g: 0.013
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

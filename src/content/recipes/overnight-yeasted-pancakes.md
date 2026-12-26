@@ -73,7 +73,7 @@ ingredients:
     note: plus a little for frying
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground mace
@@ -89,7 +89,7 @@ ingredients:
   - raw: grated zest of 1 organic lemon
     item: grated zest of 1 organic lemon
     grams: 2
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: fried
   - raw: 80 g plum jam, to serve
@@ -122,12 +122,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2086
-    protein_g: 18.4
+    energyKcal: 482
+    energyKj: 2018
+    protein_g: 18.3
     fat_g: 10.2
     satFat_g: 3
-    carbs_g: 83.7
+    carbs_g: 83.6
     fiber_g: 8.6
     sugar_g: 20
     sodium_mg: 90
@@ -141,8 +141,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -151,21 +151,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20.3
-    nr: 29.7
-    lim: 9.4
+    score: 3
+    band: low
+    nrf: 20.8
+    nr: 30.6
+    lim: 9.8
     penalties:
-      satFat: 3
-      freeSugar: 5.6
+      satFat: 3.1
+      freeSugar: 5.8
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 54
       - name: "oat milk"
-        pct: 11
+        pct: 12
       - name: "plum jam"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,18 +187,18 @@ nutrition:
     vitE: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 13.6
+    minimallyProcessedPct: 74.7
+    ultraProcessedPct: 13.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.413
+    load: 5.411
     ratios:
-      oligos: 4.096
-      fructose: 1.841
+      oligos: 4.095
+      fructose: 1.838
       polyols: 0
       lactose: 0.795
     perServing:

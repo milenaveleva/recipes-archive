@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 13
-    energyKj: 54
+    energyKcal: 12
+    energyKj: 49
     protein_g: 0.6
     fat_g: 0
     satFat_g: 0
@@ -81,15 +81,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 139.3
-    nr: 181.5
-    lim: 42.3
+    nrf: 153.3
+    nr: 199.9
+    lim: 46.6
     penalties:
       satFat: 0
-      freeSugar: 30.7
-      sodium: 11.6
+      freeSugar: 33.8
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "canned whole peeled tomatoes in juice"
@@ -97,7 +97,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 0.8
+    minimallyProcessedPct: 0.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

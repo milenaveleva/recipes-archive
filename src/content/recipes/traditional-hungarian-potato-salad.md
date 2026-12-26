@@ -100,24 +100,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 943
-    protein_g: 10.2
+    energyKcal: 205
+    energyKj: 859
+    protein_g: 10
     fat_g: 4.3
     satFat_g: 1.5
-    carbs_g: 37.3
-    fiber_g: 5.4
-    sugar_g: 4.7
+    carbs_g: 34
+    fiber_g: 5.1
+    sugar_g: 4.3
     sodium_mg: 296
-    availableCarb_g: 31.5
+    availableCarb_g: 28.5
   glycemic:
     gi: 70
-    gl: 22
+    gl: 20
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -125,28 +125,28 @@ nutrition:
     version: "2023"
     coverage: 0.91
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63.3
-    nr: 72.6
-    lim: 9.3
+    nrf: 68.8
+    nr: 79
+    lim: 10.2
     penalties:
-      satFat: 3.6
+      satFat: 4
       freeSugar: 0
-      sodium: 5.7
+      sodium: 6.3
     coverage: 0.91
     energySources:
       - name: "waxy potatoes"
-        pct: 57
+        pct: 55
       - name: "eggs"
-        pct: 21
+        pct: 23
       - name: "Greek yogurt"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,39 +170,35 @@ nutrition:
     folate: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.207
+    load: 3.457
     ratios:
-      oligos: 2.317
+      oligos: 2.32
       fructose: 0.178
-      polyols: 1.211
-      lactose: 0.391
+      polyols: 1.495
+      lactose: 0.6
     perServing:
       fructan_g: 0.435
       gos_g: 0.029
       excessFructose_g: 0.027
-      lactose_g: 0.391
-      sorbitol_g: 0.029
-      mannitol_g: 0.455
+      lactose_g: 0.6
+      sorbitol_g: 0.043
+      mannitol_g: 0.555
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

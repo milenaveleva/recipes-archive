@@ -20,7 +20,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 white onion, cut into large slices
@@ -109,11 +109,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1248
-    protein_g: 11.4
+    energyKcal: 302
+    energyKj: 1264
+    protein_g: 11.3
     fat_g: 19.4
-    satFat_g: 3.7
+    satFat_g: 4
     carbs_g: 24
     fiber_g: 6.5
     sugar_g: 13.3
@@ -134,42 +134,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 8
     band: high
-    nrf: 73.2
-    nr: 87.7
-    lim: 14.5
+    nrf: 71.2
+    nr: 85.8
+    lim: 14.7
     penalties:
-      satFat: 6.3
+      satFat: 6.6
       freeSugar: 0
-      sodium: 8.2
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 40
-      - name: "eggs"
-        pct: 24
       - name: "canned chopped tomatoes"
-        pct: 21
+        pct: 23
+      - name: "eggs"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 83
     vitK: 71
     copper: 54
-    vitE: 41
+    vitE: 40
     vitB6: 32
     selenium: 31
     riboflavin: 30
     pantothenicAcid: 27
     choline: 27
-    iron: 26
     manganese: 26
+    iron: 25
     folate: 21
     vitA: 20
     niacin: 20
@@ -181,7 +181,7 @@ nutrition:
     zinc: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 75.5
+    minimallyProcessedPct: 74.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,14 +189,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.556
+    load: 23.498
     ratios:
-      oligos: 21.301
+      oligos: 21.242
       fructose: 4.433
       polyols: 0.078
       lactose: 0
     perServing:
-      fructan_g: 3.583
+      fructan_g: 3.572
       gos_g: 0.677
       excessFructose_g: 0.665
       lactose_g: 0
@@ -206,7 +206,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

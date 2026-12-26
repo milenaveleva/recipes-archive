@@ -60,9 +60,9 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 57
+    grams: 54
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -94,19 +94,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2325
+    energyKcal: 545
+    energyKj: 2281
     protein_g: 17.8
-    fat_g: 27.9
-    satFat_g: 4.9
-    carbs_g: 64.4
+    fat_g: 27.2
+    satFat_g: 5
+    carbs_g: 61.8
     fiber_g: 8.9
-    sugar_g: 3.2
+    sugar_g: 3.1
     sodium_mg: 290
-    availableCarb_g: 55.5
+    availableCarb_g: 53
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -119,32 +119,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 3
     band: low
-    nrf: 23.7
-    nr: 30.3
-    lim: 6.7
+    nrf: 23.5
+    nr: 30.4
+    lim: 6.9
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 142
+    vitK: 141
     manganese: 128
     selenium: 120
     copper: 87
@@ -152,7 +152,7 @@ nutrition:
     niacin: 31
     phosphorus: 30
     magnesium: 28
-    vitE: 27
+    vitE: 24
     thiamin: 23
     folate: 20
     pantothenicAcid: 19
@@ -161,7 +161,7 @@ nutrition:
     riboflavin: 16
     calcium: 13
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 92.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -169,17 +169,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.922
+    load: 3.961
     ratios:
-      oligos: 3.455
+      oligos: 3.456
       fructose: 0.919
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 0.659
       gos_g: 0.109
       excessFructose_g: 0.138
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

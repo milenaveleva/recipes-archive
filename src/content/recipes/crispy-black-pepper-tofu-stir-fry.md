@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2268
-    protein_g: 38.6
+    energyKcal: 565
+    energyKj: 2366
+    protein_g: 38.5
     fat_g: 34.6
     satFat_g: 4.5
-    carbs_g: 29.4
+    carbs_g: 29
     fiber_g: 7.7
     sugar_g: 10.3
     sodium_mg: 764
-    availableCarb_g: 21
+    availableCarb_g: 20.6
   glycemic:
     gi: 32
     gl: 7
@@ -158,36 +158,36 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 18
+    measuredGiPct: 19
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 8
     band: high
-    nrf: 75.4
-    nr: 87.1
-    lim: 11.7
+    nrf: 70.6
+    nr: 81.8
+    lim: 11.2
     penalties:
-      satFat: 4.1
+      satFat: 4
       freeSugar: 1.4
-      sodium: 6.1
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 53
+        pct: 55
       - name: "sunflower oil"
         pct: 22
       - name: "cornstarch"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,8 +196,8 @@ nutrition:
     vitC: 105
     copper: 102
     selenium: 67
-    vitE: 48
     vitK: 48
+    vitE: 38
     iron: 38
     magnesium: 38
     phosphorus: 37
@@ -211,7 +211,7 @@ nutrition:
     pantothenicAcid: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 44.7
+    minimallyProcessedPct: 43.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -219,16 +219,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.618
+    load: 12.593
     ratios:
       oligos: 11.481
-      fructose: 2.139
+      fructose: 2.089
       polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 2.065
       gos_g: 0.421
-      excessFructose_g: 0.321
+      excessFructose_g: 0.313
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0

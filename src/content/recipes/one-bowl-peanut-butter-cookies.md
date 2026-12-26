@@ -51,8 +51,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 597
+    energyKcal: 151
+    energyKj: 631
     protein_g: 4.4
     fat_g: 9.6
     satFat_g: 2
@@ -71,30 +71,30 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: E
-    points: 20
+    points: 21
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 6.6
-    nr: 25.8
-    lim: 19.2
+    nrf: 6.2
+    nr: 24.4
+    lim: 18.2
     penalties:
-      satFat: 6.9
-      freeSugar: 11.4
+      satFat: 6.5
+      freeSugar: 10.8
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "smooth natural peanut butter"
         pct: 75
       - name: "honey"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,8 +128,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

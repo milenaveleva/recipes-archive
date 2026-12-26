@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g lacinato kale, stems removed, finely sliced
@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 ml lemon juice
@@ -153,43 +153,43 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2096
+    energyKcal: 503
+    energyKj: 2104
     protein_g: 7.1
-    fat_g: 36.3
-    satFat_g: 5.1
+    fat_g: 36.2
+    satFat_g: 5.6
     carbs_g: 41.1
-    fiber_g: 6.8
-    sugar_g: 16.3
-    sodium_mg: 333
-    availableCarb_g: 34.4
+    fiber_g: 8.1
+    sugar_g: 14.6
+    sodium_mg: 332
+    availableCarb_g: 33
   glycemic:
     gi: 51
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 47
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
-    nr: 41.7
-    lim: 10.3
+    score: 5
+    band: moderate
+    nrf: 32.4
+    nr: 43.2
+    lim: 10.8
     penalties:
-      satFat: 5.1
+      satFat: 5.6
       freeSugar: 2.3
       sodium: 2.9
     coverage: 1
@@ -197,16 +197,16 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 60
       - name: "whole-wheat bread"
-        pct: 15
+        pct: 14
       - name: "delicata squash"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 146
+    vitK: 145
     manganese: 62
     vitC: 51
-    vitE: 44
+    vitE: 50
     vitB6: 29
     copper: 27
     riboflavin: 21
@@ -219,23 +219,23 @@ nutrition:
     potassium: 15
     magnesium: 14
     calcium: 13
-    iron: 13
+    iron: 12
     phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 84.9
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 85.7
+    ultraProcessedPct: 14.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.604
+    load: 10.605
     ratios:
       oligos: 4.746
       fructose: 5.424
-      polyols: 2.806
+      polyols: 2.807
       lactose: 0.003
     perServing:
       fructan_g: 0.884
@@ -252,7 +252,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

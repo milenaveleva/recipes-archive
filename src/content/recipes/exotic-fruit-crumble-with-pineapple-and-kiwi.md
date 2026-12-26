@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1000 g pineapple
@@ -100,11 +100,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1733
+    energyKcal: 415
+    energyKj: 1738
     protein_g: 7.2
     fat_g: 17.2
-    satFat_g: 2.4
+    satFat_g: 2.6
     carbs_g: 61
     fiber_g: 6.9
     sugar_g: 26.5
@@ -131,11 +131,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 39.3
-    lim: 10.2
+    nrf: 29.2
+    nr: 39.6
+    lim: 10.5
     penalties:
-      satFat: 2.9
+      satFat: 3.2
       freeSugar: 7.3
       sodium: 0
     coverage: 1
@@ -143,16 +143,16 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 34
       - name: "whole-wheat flour"
-        pct: 19
+        pct: 17
       - name: "whole-wheat semolina"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 104
     vitC: 63
-    copper: 35
-    vitE: 20
+    copper: 36
+    vitE: 23
     vitK: 20
     thiamin: 19
     selenium: 18
@@ -161,7 +161,7 @@ nutrition:
     zinc: 14
     phosphorus: 13
     vitB6: 12
-    iron: 12
+    iron: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -45,28 +45,28 @@ ingredients:
     cooking: microwaved
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp water
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: water
-    grams: 14.8
-    milliliters: 14.7868
+    grams: 20
+    milliliters: 20
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 366
-    protein_g: 2.2
-    fat_g: 3.9
-    satFat_g: 0.5
-    carbs_g: 12.7
+    energyKcal: 99
+    energyKj: 413
+    protein_g: 2.1
+    fat_g: 5.1
+    satFat_g: 0.8
+    carbs_g: 12.2
     fiber_g: 2.2
-    sugar_g: 4.2
+    sugar_g: 4.1
     sodium_mg: 2
-    availableCarb_g: 10.2
+    availableCarb_g: 9.8
   glycemic:
     gi: 42
     gl: 4
@@ -125,7 +125,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -4
@@ -133,33 +133,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 112.4
-    nr: 115.8
-    lim: 3.4
+    nrf: 99.7
+    nr: 104
+    lim: 4.2
     penalties:
-      satFat: 3.1
+      satFat: 3.9
       freeSugar: 0.2
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "kabocha squash"
-        pct: 30
-      - name: "chickpeas"
-        pct: 26
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 28
+      - name: "kabocha squash"
+        pct: 27
+      - name: "chickpeas"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 49
-    vitE: 15
+    vitE: 17
     manganese: 13
     vitA: 12
   processing:
@@ -175,7 +175,7 @@ nutrition:
     ratios:
       oligos: 1.058
       fructose: 0.1
-      polyols: 3.802
+      polyols: 3.803
       lactose: 0
     perServing:
       fructan_g: 0.178
@@ -192,7 +192,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -71,7 +71,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 112
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 100 ml vegetable broth
@@ -106,16 +106,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1995
-    protein_g: 18.5
-    fat_g: 38.8
-    satFat_g: 7.4
-    carbs_g: 16.8
-    fiber_g: 5
-    sugar_g: 5.5
-    sodium_mg: 291
-    availableCarb_g: 11.5
+    energyKcal: 472
+    energyKj: 1976
+    protein_g: 18
+    fat_g: 38.7
+    satFat_g: 7.8
+    carbs_g: 15.4
+    fiber_g: 4.7
+    sugar_g: 5
+    sodium_mg: 290
+    availableCarb_g: 10.4
   glycemic:
     gi: 21
     gl: 2
@@ -138,19 +138,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.2
-    nr: 73.6
-    lim: 10.4
+    nrf: 63.5
+    nr: 74.5
+    lim: 11
     penalties:
-      satFat: 7.7
+      satFat: 8.3
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 52
+        pct: 53
       - name: "eggs"
-        pct: 32
+        pct: 31
       - name: "butternut squash"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,17 +160,17 @@ nutrition:
     vitC: 91
     vitA: 73
     selenium: 64
+    vitE: 53
     riboflavin: 52
     choline: 51
-    vitE: 49
     folate: 37
     pantothenicAcid: 36
     vitB12: 34
     manganese: 34
     vitB6: 33
     copper: 32
-    iron: 25
     phosphorus: 25
+    iron: 24
     magnesium: 23
     potassium: 21
     zinc: 19
@@ -179,7 +179,7 @@ nutrition:
     vitD: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 99.8
+    minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,27 +187,25 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.904
+    load: 4.865
     ratios:
-      oligos: 1.403
+      oligos: 1.402
       fructose: 1.853
-      polyols: 2.297
+      polyols: 2.258
       lactose: 0.105
     perServing:
       fructan_g: 0.19
       gos_g: 0.091
       excessFructose_g: 0.278
       lactose_g: 0.105
-      sorbitol_g: 0.275
+      sorbitol_g: 0.26
       mannitol_g: 0.644
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Fineli Finnish food composition database Release 20 (THL)

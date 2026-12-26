@@ -84,7 +84,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 96
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -103,11 +103,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.239
+    load: 7.202
     ratios:
       oligos: 0.672
       fructose: 6.709
-      polyols: 0.194
+      polyols: 0.157
       lactose: 0
     perServing:
       fructan_g: 0.134
@@ -115,7 +115,7 @@ nutrition:
       excessFructose_g: 1.006
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 0.034
+      mannitol_g: 0.026
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

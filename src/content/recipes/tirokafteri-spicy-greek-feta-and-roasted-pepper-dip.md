@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -66,7 +66,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp red wine vinegar
@@ -99,16 +99,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1968
-    protein_g: 18.4
-    fat_g: 27.5
-    satFat_g: 10.2
-    carbs_g: 41.3
+    energyKcal: 443
+    energyKj: 1852
+    protein_g: 18.5
+    fat_g: 23.8
+    satFat_g: 9.8
+    carbs_g: 41.6
     fiber_g: 5.1
-    sugar_g: 7.6
+    sugar_g: 7.8
     sodium_mg: 1140
-    availableCarb_g: 35.3
+    availableCarb_g: 35.5
   glycemic:
     gi: 49
     gl: 17
@@ -118,8 +118,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -131,45 +131,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 63.4
-    lim: 22.2
+    nrf: 45.5
+    nr: 68.5
+    lim: 23.1
     penalties:
-      satFat: 10.9
+      satFat: 11.1
       freeSugar: 0.8
-      sodium: 10.5
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
-        pct: 34
+        pct: 36
       - name: "feta cheese"
-        pct: 29
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 134
+    vitC: 139
     selenium: 66
     manganese: 53
     riboflavin: 52
     vitB12: 43
-    vitB6: 40
-    thiamin: 28
+    vitB6: 41
+    thiamin: 29
     pantothenicAcid: 27
     phosphorus: 27
-    vitE: 26
-    copper: 26
+    copper: 27
+    vitE: 25
     zinc: 25
     vitA: 24
     calcium: 22
-    niacin: 20
-    folate: 19
+    niacin: 21
+    folate: 20
     iron: 15
     magnesium: 14
     vitK: 12
   processing:
-    minimallyProcessedPct: 37.5
+    minimallyProcessedPct: 33
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -177,18 +177,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.484
+    load: 3.601
     ratios:
       oligos: 1.7
-      fructose: 2.036
-      polyols: 0.26
-      lactose: 0.675
+      fructose: 2.052
+      polyols: 0.188
+      lactose: 1.023
     perServing:
       fructan_g: 0.311
       gos_g: 0.132
-      excessFructose_g: 0.305
-      lactose_g: 0.675
-      sorbitol_g: 0.052
+      excessFructose_g: 0.308
+      lactose_g: 1.023
+      sorbitol_g: 0.038
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

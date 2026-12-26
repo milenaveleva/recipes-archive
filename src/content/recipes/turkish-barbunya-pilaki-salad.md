@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g tomato paste
@@ -119,16 +119,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1456
-    protein_g: 13.1
-    fat_g: 16.1
-    satFat_g: 2.3
-    carbs_g: 40.9
-    fiber_g: 14.8
-    sugar_g: 6.7
+    energyKcal: 325
+    energyKj: 1359
+    protein_g: 12.8
+    fat_g: 16
+    satFat_g: 2.6
+    carbs_g: 39.7
+    fiber_g: 14.7
+    sugar_g: 6.4
     sodium_mg: 36
-    availableCarb_g: 26.1
+    availableCarb_g: 24.9
   glycemic:
     gi: 38
     gl: 10
@@ -144,47 +144,47 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 7
     band: high
-    nrf: 56.1
-    nr: 60.6
-    lim: 4.5
+    nrf: 58.8
+    nr: 64
+    lim: 5.2
     penalties:
-      satFat: 3.3
-      freeSugar: 0.7
+      satFat: 4
+      freeSugar: 0.8
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "borlotti beans"
-        pct: 49
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 116
+    vitK: 115
     folate: 40
-    copper: 38
+    copper: 39
     vitA: 33
     manganese: 31
     thiamin: 23
     vitC: 21
-    vitE: 19
+    vitE: 18
     magnesium: 18
-    iron: 17
     zinc: 17
+    iron: 16
     phosphorus: 16
     potassium: 16
     vitB6: 14
     selenium: 14
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,19 +192,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.158
+    load: 12.488
     ratios:
-      oligos: 11.728
+      oligos: 11.732
       fructose: 0.51
-      polyols: 0.35
+      polyols: 1.001
       lactose: 0
     perServing:
-      fructan_g: 2.114
+      fructan_g: 2.115
       gos_g: 0.619
       excessFructose_g: 0.076
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.07
+      sorbitol_g: 0.038
+      mannitol_g: 0.363
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -212,11 +212,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

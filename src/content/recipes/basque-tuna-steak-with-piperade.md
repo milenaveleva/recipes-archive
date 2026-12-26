@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2126
-    protein_g: 53.3
-    fat_g: 22.1
-    satFat_g: 3.4
-    carbs_g: 25.4
-    fiber_g: 6.3
-    sugar_g: 13
+    energyKcal: 482
+    energyKj: 2018
+    protein_g: 50.6
+    fat_g: 22
+    satFat_g: 3.7
+    carbs_g: 23.9
+    fiber_g: 6.1
+    sugar_g: 12.1
     sodium_mg: 285
-    availableCarb_g: 18.1
+    availableCarb_g: 16.9
   glycemic:
     gi: 13
     gl: 2
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 92.2
-    nr: 98
-    lim: 5.7
+    nrf: 94.8
+    nr: 101.2
+    lim: 6.4
     penalties:
-      satFat: 3.3
+      satFat: 3.8
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "fresh tuna steak"
-        pct: 43
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 38
       - name: "canned chopped tomatoes"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,10 +172,10 @@ nutrition:
     vitC: 201
     vitB12: 156
     vitB6: 141
-    vitK: 94
+    vitK: 93
     phosphorus: 52
-    vitE: 46
     copper: 46
+    vitE: 43
     riboflavin: 36
     potassium: 35
     thiamin: 34
@@ -189,7 +189,7 @@ nutrition:
     vitD: 15
     zinc: 14
   processing:
-    minimallyProcessedPct: 93.7
+    minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,13 +214,12 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

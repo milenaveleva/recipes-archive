@@ -164,14 +164,14 @@ ingredients:
     item: garlic-infused olive oil
     grams: 18
     milliliters: 19.71568
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1227
-    protein_g: 32
+    energyKcal: 285
+    energyKj: 1192
+    protein_g: 30.6
     fat_g: 12.9
     satFat_g: 2
     carbs_g: 12.8
@@ -199,21 +199,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.6
-    nr: 52.2
-    lim: 12.6
+    nrf: 39.4
+    nr: 52.5
+    lim: 13.1
     penalties:
-      satFat: 3.4
-      freeSugar: 3.8
-      sodium: 5.4
+      satFat: 3.6
+      freeSugar: 3.9
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "sushi-grade ahi tuna steaks (4"
-        pct: 43
+        pct: 39
       - name: "hulled sesame seeds"
-        pct: 15
+        pct: 16
       - name: "black sesame seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -229,14 +229,14 @@ nutrition:
     thiamin: 20
     manganese: 20
     riboflavin: 16
-    iron: 16
     vitK: 15
     choline: 15
+    iron: 15
     potassium: 15
     zinc: 15
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -244,27 +244,28 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.881
+    load: 3.598
     ratios:
       oligos: 1.349
-      fructose: 2.9
-      polyols: 0.306
+      fructose: 2.896
+      polyols: 0.028
       lactose: 0
     perServing:
       fructan_g: 0.21
       gos_g: 0.153
-      excessFructose_g: 0.435
+      excessFructose_g: 0.434
       lactose_g: 0
       sorbitol_g: 0.001
-      mannitol_g: 0.06
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

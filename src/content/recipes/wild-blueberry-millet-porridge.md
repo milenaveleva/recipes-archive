@@ -73,19 +73,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1424
-    protein_g: 9.5
-    fat_g: 2.6
+    energyKcal: 324
+    energyKj: 1356
+    protein_g: 9
+    fat_g: 2.3
     satFat_g: 0.5
-    carbs_g: 72
-    fiber_g: 4.9
+    carbs_g: 69.2
+    fiber_g: 4.8
     sugar_g: 12.2
     sodium_mg: 2
-    availableCarb_g: 67
+    availableCarb_g: 64.3
   glycemic:
     gi: 76
-    gl: 51
+    gl: 49
     giBand: high
     glBand: high
     glBasis: portion
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 22.5
-    lim: 5.8
+    nrf: 17.2
+    nr: 23.2
+    lim: 6.1
     penalties:
       satFat: 0.7
-      freeSugar: 5.1
+      freeSugar: 5.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 83
+        pct: 82
       - name: "raw honey"
-        pct: 9
+        pct: 11
       - name: "wild blueberries"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,7 +143,7 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.534
+    load: 5.535
     ratios:
       oligos: 1.567
       fructose: 4.751

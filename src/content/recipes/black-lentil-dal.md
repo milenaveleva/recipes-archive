@@ -198,24 +198,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2275
-    protein_g: 31.9
+    energyKcal: 532
+    energyKj: 2225
+    protein_g: 31.3
     fat_g: 15
     satFat_g: 1.7
-    carbs_g: 85.3
-    fiber_g: 29.4
-    sugar_g: 13.4
+    carbs_g: 82.6
+    fiber_g: 29.3
+    sugar_g: 13.1
     sodium_mg: 208
-    availableCarb_g: 56
+    availableCarb_g: 53.3
   glycemic:
     gi: 35
-    gl: 19
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 14
   nutriScore:
     grade: A
     points: -2
@@ -230,9 +230,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.4
-    nr: 76.5
-    lim: 4
+    nrf: 73.8
+    nr: 77.9
+    lim: 4.1
     penalties:
       satFat: 1.6
       freeSugar: 0.8
@@ -242,9 +242,9 @@ nutrition:
       - name: "black lentils"
         pct: 54
       - name: "plant-based cooking cream"
-        pct: 22
-      - name: "sweet potato"
-        pct: 7
+        pct: 23
+      - name: "tomato sauce"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -268,24 +268,24 @@ nutrition:
     niacin: 20
     calcium: 13
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 22.4
-    band: minimally-processed
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 23.1
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.928
+    load: 20.142
     ratios:
-      oligos: 19.795
-      fructose: 0.155
-      polyols: 0.11
+      oligos: 20.016
+      fructose: 0.142
+      polyols: 0.111
       lactose: 0
     perServing:
-      fructan_g: 3.129
-      gos_g: 1.254
-      excessFructose_g: 0.023
+      fructan_g: 3.128
+      gos_g: 1.299
+      excessFructose_g: 0.021
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0

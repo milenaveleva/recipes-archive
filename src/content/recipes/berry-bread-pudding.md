@@ -91,7 +91,7 @@ ingredients:
     item: strawberries
     note: hulled and sliced
     grams: 260
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 72 g honey
@@ -104,14 +104,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1285
+    energyKcal: 306
+    energyKj: 1279
     protein_g: 10.7
     fat_g: 11.3
     satFat_g: 1.9
     carbs_g: 42
     fiber_g: 3.7
-    sugar_g: 21.2
+    sugar_g: 21.4
     sodium_mg: 259
     availableCarb_g: 38.3
   glycemic:
@@ -133,31 +133,31 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.4
-    nr: 40.7
+    nrf: 26.2
+    nr: 42.5
     lim: 16.3
     penalties:
       satFat: 3.2
-      freeSugar: 9.4
+      freeSugar: 9.5
       sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
-        pct: 34
+        pct: 33
       - name: "plant-based cooking cream"
-        pct: 22
+        pct: 23
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 57
     selenium: 34
-    vitE: 28
+    vitE: 27
+    vitC: 24
     copper: 24
-    vitC: 19
     thiamin: 18
     riboflavin: 16
     pantothenicAcid: 15
@@ -170,24 +170,24 @@ nutrition:
     iron: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 34.4
-    ultraProcessedPct: 65.6
+    minimallyProcessedPct: 35.6
+    ultraProcessedPct: 64.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.539
+    load: 9.781
     ratios:
       oligos: 1.712
-      fructose: 9.681
+      fructose: 8.923
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.167
       gos_g: 0.252
-      excessFructose_g: 1.452
+      excessFructose_g: 1.338
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0

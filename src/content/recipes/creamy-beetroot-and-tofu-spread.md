@@ -54,18 +54,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 839
-    protein_g: 21.1
+    energyKcal: 208
+    energyKj: 872
+    protein_g: 21
     fat_g: 10.2
     satFat_g: 1.5
-    carbs_g: 11.2
-    fiber_g: 4.8
-    sugar_g: 6.8
+    carbs_g: 10.5
+    fiber_g: 4.6
+    sugar_g: 6.3
     sodium_mg: 72
-    availableCarb_g: 6.4
+    availableCarb_g: 5.9
   glycemic:
-    gi: 38
+    gi: 37
     gl: 2
     giBand: low
     glBand: low
@@ -74,30 +74,30 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -7
+    points: -8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 84.4
-    nr: 89.9
-    lim: 5.5
+    nrf: 80.8
+    nr: 86.2
+    lim: 5.3
     penalties:
-      satFat: 3.7
+      satFat: 3.5
       freeSugar: 0.3
-      sodium: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "plain firm tofu"
-        pct: 83
+        pct: 85
       - name: "beetroot"
-        pct: 16
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -114,7 +114,7 @@ nutrition:
     riboflavin: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 17.4
+    minimallyProcessedPct: 14.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

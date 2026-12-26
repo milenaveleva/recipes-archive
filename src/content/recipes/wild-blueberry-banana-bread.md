@@ -98,8 +98,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2042
+    energyKcal: 495
+    energyKj: 2072
     protein_g: 9.9
     fat_g: 10.4
     satFat_g: 1.4
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.4
-    nr: 25.3
-    lim: 16.9
+    nrf: 8.3
+    nr: 24.9
+    lim: 16.6
     penalties:
-      satFat: 1.5
-      freeSugar: 14.3
+      satFat: 1.4
+      freeSugar: 14.1
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 43
+        pct: 41
       - name: "raw honey"
-        pct: 26
+        pct: 28
       - name: "ripe bananas"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -168,18 +168,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.51
+    load: 16.573
     ratios:
       oligos: 2.809
       fructose: 15.105
-      polyols: 0
+      polyols: 0.063
       lactose: 0
     perServing:
       fructan_g: 0.516
       gos_g: 0.178
       excessFructose_g: 2.266
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.013
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

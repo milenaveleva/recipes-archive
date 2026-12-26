@@ -56,8 +56,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 773
+    energyKcal: 182
+    energyKj: 760
     protein_g: 2.9
     fat_g: 9.8
     satFat_g: 4.1
@@ -87,19 +87,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.9
-    nr: 25.5
-    lim: 16.6
+    nrf: 9
+    nr: 25.9
+    lim: 16.9
     penalties:
-      satFat: 11.1
-      freeSugar: 3.9
+      satFat: 11.3
+      freeSugar: 4
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 48
       - name: "oat milk"
-        pct: 43
+        pct: 44
       - name: "plant-based cream"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,6 +142,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

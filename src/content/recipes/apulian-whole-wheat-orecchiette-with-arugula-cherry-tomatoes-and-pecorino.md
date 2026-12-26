@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 125 g arugula
@@ -69,30 +69,30 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    fdcId: 171413
+    grams: 33.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1876
-    protein_g: 16.2
-    fat_g: 16.5
+    energyKcal: 442
+    energyKj: 1849
+    protein_g: 16.3
+    fat_g: 15.9
     satFat_g: 4.5
-    carbs_g: 64.2
-    fiber_g: 9.1
-    sugar_g: 5.3
-    sodium_mg: 345
-    availableCarb_g: 55.1
+    carbs_g: 62.9
+    fiber_g: 8.9
+    sugar_g: 5.8
+    sodium_mg: 344
+    availableCarb_g: 54
   glycemic:
     gi: 48
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 1
@@ -107,19 +107,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 41.3
-    lim: 8.3
+    nrf: 35
+    nr: 43.6
+    lim: 8.5
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette pasta"
-        pct: 63
+        pct: 62
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
       - name: "aged pecorino"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -129,8 +129,8 @@ nutrition:
     manganese: 114
     copper: 48
     vitK: 34
+    vitC: 32
     niacin: 31
-    vitC: 28
     magnesium: 28
     zinc: 24
     thiamin: 22
@@ -139,11 +139,12 @@ nutrition:
     pantothenicAcid: 18
     vitB6: 17
     calcium: 17
-    iron: 17
+    iron: 16
+    vitE: 15
     riboflavin: 14
-    vitE: 13
+    vitA: 11
   processing:
-    minimallyProcessedPct: 86.9
+    minimallyProcessedPct: 87
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -151,14 +152,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.236
+    load: 4.24
     ratios:
-      oligos: 3.414
+      oligos: 3.418
       fructose: 1.634
       polyols: 0.01
       lactose: 0
     perServing:
-      fructan_g: 0.672
+      fructan_g: 0.673
       gos_g: 0.067
       excessFructose_g: 0.245
       lactose_g: 0
@@ -175,6 +176,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

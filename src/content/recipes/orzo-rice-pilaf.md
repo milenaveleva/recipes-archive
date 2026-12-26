@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 85 g whole-wheat orzo, dry
@@ -54,24 +54,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 783
-    protein_g: 4.5
-    fat_g: 3.7
+    energyKcal: 177
+    energyKj: 743
+    protein_g: 4.4
+    fat_g: 3.6
     satFat_g: 0.6
-    carbs_g: 34.7
+    carbs_g: 33.1
     fiber_g: 2.4
-    sugar_g: 1.1
+    sugar_g: 1
     sodium_mg: 251
-    availableCarb_g: 32.3
+    availableCarb_g: 30.7
   glycemic:
     gi: 63
-    gl: 20
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: B
     points: 2
@@ -85,17 +85,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 22.9
-    lim: 7.6
+    nrf: 15.7
+    nr: 23.7
+    lim: 8
     penalties:
-      satFat: 1.5
+      satFat: 1.7
       freeSugar: 0.2
-      sodium: 5.8
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 60
+        pct: 59
       - name: "whole-wheat orzo"
         pct: 27
       - name: "olive oil"
@@ -113,7 +113,7 @@ nutrition:
     phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -121,9 +121,9 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.854
+    load: 0.857
     ratios:
-      oligos: 0.826
+      oligos: 0.829
       fructose: 0.057
       polyols: 0
       lactose: 0
@@ -139,7 +139,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

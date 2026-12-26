@@ -81,16 +81,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -114,27 +114,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2322
-    protein_g: 22.3
-    fat_g: 22.6
-    satFat_g: 7.3
-    carbs_g: 72.6
+    energyKcal: 556
+    energyKj: 2328
+    protein_g: 21.9
+    fat_g: 22.9
+    satFat_g: 7.6
+    carbs_g: 70
     fiber_g: 8.8
-    sugar_g: 5.4
+    sugar_g: 5.3
     sodium_mg: 282
-    availableCarb_g: 63.8
+    availableCarb_g: 61.3
   glycemic:
     gi: 48
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -146,21 +146,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 36.2
-    lim: 8.9
+    nrf: 26.6
+    nr: 35.7
+    lim: 9.1
     penalties:
-      satFat: 6.6
+      satFat: 6.8
       freeSugar: 0.1
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 51
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "ricotta cheese"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,11 +180,11 @@ nutrition:
     vitB12: 20
     iron: 20
     folate: 18
-    vitE: 17
+    vitE: 15
     potassium: 14
     vitA: 13
   processing:
-    minimallyProcessedPct: 77.1
+    minimallyProcessedPct: 77.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,19 +192,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.731
+    load: 15.884
     ratios:
       oligos: 13.294
       fructose: 1.398
-      polyols: 3.321
-      lactose: 0.154
+      polyols: 3.534
+      lactose: 0.248
     perServing:
       fructan_g: 2.616
       gos_g: 0.098
       excessFructose_g: 0.21
-      lactose_g: 0.154
+      lactose_g: 0.248
       sorbitol_g: 0.069
-      mannitol_g: 1.259
+      mannitol_g: 1.345
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -217,6 +217,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

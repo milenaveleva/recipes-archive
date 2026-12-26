@@ -103,8 +103,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2587
+    energyKcal: 613
+    energyKj: 2563
     protein_g: 8.1
     fat_g: 1.4
     satFat_g: 0.4
@@ -128,26 +128,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 1
     band: poor
-    nrf: 3.1
-    nr: 39.8
-    lim: 36.6
+    nrf: 3.2
+    nr: 40.1
+    lim: 37
     penalties:
       satFat: 0.3
-      freeSugar: 33.2
-      sodium: 3.1
+      freeSugar: 33.5
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 61
+        pct: 67
       - name: "celeriac"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,19 +178,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 73.102
+    load: 75.387
     ratios:
-      oligos: 6.331
-      fructose: 46.872
-      polyols: 23.064
+      oligos: 6.335
+      fructose: 49.372
+      polyols: 22.847
       lactose: 0
     perServing:
       fructan_g: 1.111
       gos_g: 0.156
-      excessFructose_g: 7.031
+      excessFructose_g: 7.406
       lactose_g: 0
-      sorbitol_g: 0.826
-      mannitol_g: 8.4
+      sorbitol_g: 0.495
+      mannitol_g: 8.644
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -198,7 +198,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

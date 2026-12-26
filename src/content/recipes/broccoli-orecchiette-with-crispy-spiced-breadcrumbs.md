@@ -42,7 +42,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves fresh garlic
@@ -68,7 +68,7 @@ ingredients:
     group: Pasta and sauce
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch black pepper
@@ -101,19 +101,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 570
-    energyKj: 2385
-    protein_g: 23.2
-    fat_g: 21.2
-    satFat_g: 4.8
-    carbs_g: 79
-    fiber_g: 12.5
-    sugar_g: 5.7
+    energyKcal: 558
+    energyKj: 2336
+    protein_g: 22.8
+    fat_g: 21.1
+    satFat_g: 5
+    carbs_g: 75.6
+    fiber_g: 12.2
+    sugar_g: 5.2
     sodium_mg: 323
-    availableCarb_g: 66
+    availableCarb_g: 62.9
   glycemic:
     gi: 50
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -126,18 +126,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    nr: 55.8
-    lim: 7
+    nrf: 49
+    nr: 56.3
+    lim: 7.3
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 0.3
       sodium: 2.5
     coverage: 1
@@ -145,7 +145,7 @@ nutrition:
       - name: "whole-wheat orecchiette"
         pct: 49
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "whole-wheat breadcrumbs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,7 +153,7 @@ nutrition:
   micronutrients:
     manganese: 139
     selenium: 136
-    vitK: 106
+    vitK: 105
     vitC: 102
     copper: 55
     niacin: 40
@@ -163,33 +163,33 @@ nutrition:
     magnesium: 33
     vitB6: 30
     riboflavin: 29
-    vitE: 27
     pantothenicAcid: 27
+    vitE: 26
     folate: 26
     calcium: 23
-    iron: 22
+    iron: 21
     potassium: 12
   processing:
-    minimallyProcessedPct: 79.5
-    ultraProcessedPct: 10.2
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 9.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.875
+    load: 7.771
     ratios:
-      oligos: 5.477
-      fructose: 2.005
-      polyols: 2.51
+      oligos: 5.474
+      fructose: 1.998
+      polyols: 2.316
       lactose: 0.279
     perServing:
       fructan_g: 0.914
       gos_g: 0.271
-      excessFructose_g: 0.301
+      excessFructose_g: 0.3
       lactose_g: 0.279
-      sorbitol_g: 0.502
+      sorbitol_g: 0.463
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
@@ -200,8 +200,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -69,9 +69,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 579
-    protein_g: 4.4
+    energyKcal: 142
+    energyKj: 594
+    protein_g: 4.2
     fat_g: 10.1
     satFat_g: 4.2
     carbs_g: 8.8
@@ -100,28 +100,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.7
-    nr: 21.6
-    lim: 28.3
+    nrf: -6.8
+    nr: 20.8
+    lim: 27.6
     penalties:
-      satFat: 15.2
-      freeSugar: 9.5
-      sodium: 3.6
+      satFat: 14.8
+      freeSugar: 9.3
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "wheel of brie"
-        pct: 54
+        pct: 52
       - name: "pecan halves"
-        pct: 28
+        pct: 29
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 46.4
+    minimallyProcessedPct: 47.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

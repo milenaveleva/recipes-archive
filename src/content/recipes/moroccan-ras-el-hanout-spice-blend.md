@@ -159,23 +159,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 0.82
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 9
     band: excellent
-    nrf: 96.3
-    nr: 103.1
-    lim: 6.9
+    nrf: 94.6
+    nr: 101.4
+    lim: 6.8
     penalties:
-      satFat: 6.4
+      satFat: 6.3
       freeSugar: 0
       sodium: 0.5
-    coverage: 0.85
+    coverage: 0.79
     energySources:
       - name: "ground ginger"
         pct: 16
@@ -196,7 +196,7 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.011
+    load: 0.012
     ratios:
       oligos: 0.004
       fructose: 0.007

@@ -127,16 +127,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 871
-    protein_g: 13.7
+    energyKcal: 212
+    energyKj: 888
+    protein_g: 13.5
     fat_g: 10.8
     satFat_g: 1.7
-    carbs_g: 18.3
-    fiber_g: 4.4
-    sugar_g: 5
+    carbs_g: 17.4
+    fiber_g: 4.3
+    sugar_g: 4.7
     sodium_mg: 1012
-    availableCarb_g: 13.9
+    availableCarb_g: 13.2
   glycemic:
     gi: 35
     gl: 5
@@ -159,44 +159,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.8
-    nr: 83.6
-    lim: 25.8
+    nrf: 56.3
+    nr: 81.6
+    lim: 25.3
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 0.5
-      sodium: 21.1
+      sodium: 20.7
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 40
+        pct: 42
       - name: "sesame oil"
         pct: 15
       - name: "cornstarch"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 47
     copper: 41
     vitA: 37
+    vitB6: 32
     selenium: 30
     pantothenicAcid: 29
     calcium: 27
+    riboflavin: 23
     vitC: 19
     vitK: 19
+    thiamin: 18
     zinc: 18
     iron: 17
     magnesium: 17
     phosphorus: 17
-    riboflavin: 16
-    vitB6: 16
     folate: 15
     niacin: 14
-    thiamin: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 52.3
+    minimallyProcessedPct: 49.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -204,24 +204,23 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.132
+    load: 6.285
     ratios:
-      oligos: 5.913
-      fructose: 0.117
-      polyols: 0.32
+      oligos: 5.923
+      fructose: 0.083
+      polyols: 0.641
       lactose: 0
     perServing:
       fructan_g: 1.1
-      gos_g: 0.15
-      excessFructose_g: 0.018
+      gos_g: 0.152
+      excessFructose_g: 0.013
       lactose_g: 0
-      sorbitol_g: 0.038
-      mannitol_g: 0.09
+      sorbitol_g: 0.054
+      mannitol_g: 0.203
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

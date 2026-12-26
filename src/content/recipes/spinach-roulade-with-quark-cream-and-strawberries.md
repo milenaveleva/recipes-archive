@@ -106,7 +106,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp honey
@@ -136,7 +136,7 @@ ingredients:
     item: fresh strawberries
     note: to serve
     grams: 250
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -144,13 +144,13 @@ nutrition:
     energyKcal: 889
     energyKj: 3720
     protein_g: 23.6
-    fat_g: 56.1
-    satFat_g: 16.7
+    fat_g: 56
+    satFat_g: 17
     carbs_g: 75.9
-    fiber_g: 7
-    sugar_g: 37.5
-    sodium_mg: 220
-    availableCarb_g: 68.9
+    fiber_g: 7.1
+    sugar_g: 37.9
+    sodium_mg: 219
+    availableCarb_g: 68.8
   glycemic:
     gi: 60
     gl: 41
@@ -172,11 +172,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
-    nr: 33.8
-    lim: 17.1
+    nrf: 18.2
+    nr: 35.4
+    lim: 17.2
     penalties:
-      satFat: 9.4
+      satFat: 9.6
       freeSugar: 6.6
       sodium: 1.1
     coverage: 1
@@ -184,7 +184,7 @@ nutrition:
       - name: "full-fat quark"
         pct: 26
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
       - name: "rapeseed oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,11 +192,11 @@ nutrition:
   micronutrients:
     vitK: 139
     manganese: 99
+    vitC: 62
     riboflavin: 56
-    vitC: 50
     selenium: 50
+    vitE: 48
     vitA: 46
-    vitE: 46
     phosphorus: 43
     copper: 38
     vitB12: 35
@@ -207,7 +207,7 @@ nutrition:
     zinc: 26
     thiamin: 23
     iron: 23
-    calcium: 21
+    calcium: 22
     niacin: 20
     vitB6: 20
     potassium: 15
@@ -220,16 +220,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.485
+    load: 16.026
     ratios:
       oligos: 2.436
-      fructose: 14.266
+      fructose: 12.808
       polyols: 0
       lactose: 4
     perServing:
       fructan_g: 0.543
       gos_g: 0.176
-      excessFructose_g: 2.14
+      excessFructose_g: 1.921
       lactose_g: 4
       sorbitol_g: 0
       mannitol_g: 0

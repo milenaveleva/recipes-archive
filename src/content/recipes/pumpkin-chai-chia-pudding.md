@@ -116,8 +116,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1226
+    energyKcal: 303
+    energyKj: 1269
     protein_g: 5.3
     fat_g: 17.4
     satFat_g: 5.7
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.8
-    nr: 39.8
-    lim: 22.1
+    nrf: 17
+    nr: 38.3
+    lim: 21.3
     penalties:
-      satFat: 9.7
-      freeSugar: 11.2
+      satFat: 9.4
+      freeSugar: 10.8
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 28
+        pct: 27
       - name: "honey"
-        pct: 21
+        pct: 22
       - name: "coconut cream"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,8 +175,8 @@ nutrition:
     niacin: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 84.2
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 84.7
+    ultraProcessedPct: 5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

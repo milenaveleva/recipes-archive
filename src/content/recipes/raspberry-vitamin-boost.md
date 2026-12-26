@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp ground cinnamon
@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1484
+    energyKcal: 358
+    energyKj: 1497
     protein_g: 5.5
     fat_g: 19.1
-    satFat_g: 5.6
+    satFat_g: 5.9
     carbs_g: 47.4
     fiber_g: 12.5
     sugar_g: 20.4
     sodium_mg: 147
-    availableCarb_g: 34.6
+    availableCarb_g: 34.8
   glycemic:
     gi: 28
     gl: 9
@@ -120,27 +120,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 54.9
-    nr: 67.2
-    lim: 12.3
+    nrf: 54.5
+    nr: 67
+    lim: 12.5
     penalties:
-      satFat: 8
+      satFat: 8.2
       freeSugar: 2.5
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 34
-      - name: "raspberries"
-        pct: 18
       - name: "coconut milk drink"
         pct: 17
+      - name: "raspberries"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,47 +152,46 @@ nutrition:
     pantothenicAcid: 28
     vitB6: 28
     magnesium: 28
-    vitE: 25
+    vitE: 27
     potassium: 23
     vitA: 18
     riboflavin: 18
-    iron: 16
+    iron: 15
     thiamin: 14
     phosphorus: 13
     zinc: 13
     niacin: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 82.6
-    ultraProcessedPct: 17.4
+    minimallyProcessedPct: 82.8
+    ultraProcessedPct: 17.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.131
+    load: 7.78
     ratios:
       oligos: 1.272
       fructose: 6.369
-      polyols: 2.125
+      polyols: 0.775
       lactose: 0
     perServing:
       fructan_g: 0.261
       gos_g: 0.007
       excessFructose_g: 0.955
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.425
+      sorbitol_g: 0.009
+      mannitol_g: 0.146
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1085
-    protein_g: 24.3
-    fat_g: 16.2
-    satFat_g: 4
-    carbs_g: 2.7
+    energyKcal: 190
+    energyKj: 794
+    protein_g: 18.6
+    fat_g: 11.7
+    satFat_g: 2.9
+    carbs_g: 2.8
     fiber_g: 0.3
     sugar_g: 1.6
     sodium_mg: 110
-    availableCarb_g: 2.4
+    availableCarb_g: 2.5
   glycemic:
     gi: 14
     gl: 0
@@ -161,7 +161,7 @@ nutrition:
     measuredGiPct: 47
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -171,21 +171,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.7
-    nr: 42.2
-    lim: 9.5
+    nrf: 41.3
+    nr: 51.5
+    lim: 10.2
     penalties:
-      satFat: 7.6
+      satFat: 7.7
       freeSugar: 0
-      sodium: 1.8
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 91
+        pct: 87
       - name: "plain yogurt"
-        pct: 6
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -210,11 +210,11 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.991
+    load: 0.902
     ratios:
       oligos: 0.264
       fructose: 0.325
-      polyols: 0.192
+      polyols: 0.014
       lactose: 0.601
     perServing:
       fructan_g: 0.051
@@ -222,7 +222,7 @@ nutrition:
       excessFructose_g: 0.049
       lactose_g: 0.601
       sorbitol_g: 0
-      mannitol_g: 0.038
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

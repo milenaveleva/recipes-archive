@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch curry powder
@@ -144,27 +144,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1446
-    protein_g: 14
-    fat_g: 12.1
+    energyKcal: 347
+    energyKj: 1452
+    protein_g: 13.9
+    fat_g: 12
     satFat_g: 2.2
     carbs_g: 50.3
     fiber_g: 9.2
-    sugar_g: 19.9
+    sugar_g: 21.5
     sodium_mg: 64
     availableCarb_g: 41.1
   glycemic:
     gi: 40
-    gl: 16
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -176,21 +176,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.6
-    nr: 61.5
-    lim: 3.9
+    nrf: 57.3
+    nr: 61.2
+    lim: 4
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 31
+        pct: 29
       - name: "cashews"
-        pct: 25
+        pct: 26
       - name: "golden raisins"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -203,9 +203,9 @@ nutrition:
     magnesium: 24
     vitB6: 22
     thiamin: 20
-    iron: 19
     phosphorus: 19
     zinc: 19
+    iron: 18
     potassium: 16
     pantothenicAcid: 15
     riboflavin: 13
@@ -220,19 +220,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.295
+    load: 13.884
     ratios:
-      oligos: 11.454
+      oligos: 11.458
       fructose: 2.992
-      polyols: 0.299
-      lactose: 0.391
+      polyols: 1.26
+      lactose: 0.6
     perServing:
-      fructan_g: 1.842
+      fructan_g: 1.843
       gos_g: 0.855
       excessFructose_g: 0.449
-      lactose_g: 0.391
-      sorbitol_g: 0.038
-      mannitol_g: 0.081
+      lactose_g: 0.6
+      sorbitol_g: 0.082
+      mannitol_g: 0.422
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

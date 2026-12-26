@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3.8 g honey
@@ -122,19 +122,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 758
-    energyKj: 3170
-    protein_g: 36
+    energyKcal: 734
+    energyKj: 3073
+    protein_g: 35
     fat_g: 34.2
-    satFat_g: 15.8
+    satFat_g: 16
     carbs_g: 77.4
     fiber_g: 11.4
     sugar_g: 1.5
     sodium_mg: 519
     availableCarb_g: 65.9
   glycemic:
-    gi: 65
-    gl: 43
+    gi: 66
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
@@ -154,19 +154,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 36.5
-    lim: 13.6
+    nrf: 23.4
+    nr: 37.6
+    lim: 14.2
     penalties:
-      satFat: 10.4
+      satFat: 10.9
       freeSugar: 0.2
-      sodium: 3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 49
+        pct: 47
       - name: "mozzarella"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,12 +187,12 @@ nutrition:
     folate: 28
     iron: 25
     vitB6: 22
+    vitE: 18
     pantothenicAcid: 18
-    vitE: 17
-    vitK: 14
+    vitK: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 62
+    minimallyProcessedPct: 61.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -200,17 +200,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.988
+    load: 5.038
     ratios:
-      oligos: 4.747
+      oligos: 4.75
       fructose: 0.329
       polyols: 0
-      lactose: 0.154
+      lactose: 0.248
     perServing:
       fructan_g: 1.07
       gos_g: 0.353
       excessFructose_g: 0.049
-      lactose_g: 0.154
+      lactose_g: 0.248
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -219,7 +219,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

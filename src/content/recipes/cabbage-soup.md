@@ -94,19 +94,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 630
-    protein_g: 5.4
+    energyKcal: 133
+    energyKj: 555
+    protein_g: 5.1
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 33
-    fiber_g: 6.7
-    sugar_g: 8
+    carbs_g: 30.1
+    fiber_g: 6.2
+    sugar_g: 7.3
     sodium_mg: 633
-    availableCarb_g: 26.4
+    availableCarb_g: 23.9
   glycemic:
     gi: 58
-    gl: 15
+    gl: 14
     giBand: medium
     glBand: low
     glBasis: meal
@@ -124,22 +124,22 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 8
-    band: high
-    nrf: 84.8
-    nr: 104.1
-    lim: 19.3
+    score: 9
+    band: excellent
+    nrf: 94.5
+    nr: 116.4
+    lim: 21.9
     penalties:
       satFat: 0.5
       freeSugar: 0.6
-      sodium: 18.3
+      sodium: 20.7
     coverage: 1
     energySources:
       - name: "potatoes"
         pct: 55
-      - name: "green peas"
-        pct: 13
       - name: "cabbage"
+        pct: 12
+      - name: "green peas"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -160,7 +160,7 @@ nutrition:
     iron: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 93.4
+    minimallyProcessedPct: 92
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -168,30 +168,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.371
+    load: 6.735
     ratios:
-      oligos: 6.027
+      oligos: 6.038
       fructose: 0.435
-      polyols: 0.253
+      polyols: 0.961
       lactose: 0
     perServing:
-      fructan_g: 1.131
-      gos_g: 0.075
+      fructan_g: 1.132
+      gos_g: 0.076
       excessFructose_g: 0.065
       lactose_g: 0
-      sorbitol_g: 0.041
-      mannitol_g: 0.06
+      sorbitol_g: 0.073
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

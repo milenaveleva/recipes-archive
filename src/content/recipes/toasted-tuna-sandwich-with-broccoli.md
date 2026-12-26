@@ -65,9 +65,9 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 7.5
+    grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 50 g plant-based sour cream
@@ -91,10 +91,10 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1602
-    protein_g: 31.7
-    fat_g: 14.3
+    energyKcal: 369
+    energyKj: 1544
+    protein_g: 31.3
+    fat_g: 13.9
     satFat_g: 5.6
     carbs_g: 32.2
     fiber_g: 5
@@ -123,21 +123,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.2
-    nr: 52.3
-    lim: 17.1
+    nrf: 36.3
+    nr: 54.1
+    lim: 17.7
     penalties:
-      satFat: 7.3
+      satFat: 7.5
       freeSugar: 1.4
-      sodium: 8.4
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
         pct: 46
       - name: "Edam cheese"
-        pct: 23
+        pct: 24
       - name: "canned tuna in water"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,31 +160,32 @@ nutrition:
     pantothenicAcid: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 10.7
-    ultraProcessedPct: 49
+    minimallyProcessedPct: 10.4
+    ultraProcessedPct: 48.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.533
+    load: 7.509
     ratios:
       oligos: 3.243
       fructose: 5.569
-      polyols: 0.3
+      polyols: 0.277
       lactose: 0.083
     perServing:
       fructan_g: 0.549
       gos_g: 0.227
       excessFructose_g: 0.835
       lactose_g: 0.083
-      sorbitol_g: 0.06
+      sorbitol_g: 0.055
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

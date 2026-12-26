@@ -190,16 +190,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1771
+    energyKcal: 434
+    energyKj: 1818
     protein_g: 17.5
     fat_g: 19.2
     satFat_g: 3.3
-    carbs_g: 53
+    carbs_g: 52.3
     fiber_g: 8.7
     sugar_g: 25
     sodium_mg: 274
-    availableCarb_g: 44
+    availableCarb_g: 43.3
   glycemic:
     gi: 44
     gl: 19
@@ -207,7 +207,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 38
   nutriScore:
     grade: A
     points: 0
@@ -215,28 +215,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 63.3
-    nr: 70.2
-    lim: 6.9
+    nrf: 61.7
+    nr: 68.4
+    lim: 6.7
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 0.2
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 36
+        pct: 37
       - name: "Medjool dates"
         pct: 16
       - name: "brown rice vermicelli noodles"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -260,23 +260,23 @@ nutrition:
     choline: 11
   processing:
     minimallyProcessedPct: 98.7
-    ultraProcessedPct: 0.6
+    ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.821
+    load: 6.812
     ratios:
-      oligos: 5.763
-      fructose: 1.47
+      oligos: 5.764
+      fructose: 1.45
       polyols: 0.643
       lactose: 0.003
     perServing:
       fructan_g: 0.998
-      gos_g: 0.324
-      excessFructose_g: 0.22
+      gos_g: 0.325
+      excessFructose_g: 0.217
       lactose_g: 0.003
       sorbitol_g: 0.129
       mannitol_g: 0
@@ -284,7 +284,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

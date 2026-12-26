@@ -92,7 +92,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 3 corn tostada shells
@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1145
-    protein_g: 8.7
+    energyKcal: 275
+    energyKj: 1150
+    protein_g: 8.6
     fat_g: 15.4
     satFat_g: 2.7
-    carbs_g: 29.7
-    fiber_g: 8.6
-    sugar_g: 2.3
+    carbs_g: 30.3
+    fiber_g: 9.8
+    sugar_g: 2
     sodium_mg: 49
-    availableCarb_g: 21.1
+    availableCarb_g: 20.6
   glycemic:
     gi: 37
     gl: 8
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 0.93
@@ -144,21 +144,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39
-    nr: 45
-    lim: 5.9
+    nrf: 40.4
+    nr: 46.4
+    lim: 6.1
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 0.3
       sodium: 0.8
     coverage: 0.93
     energySources:
       - name: "avocado"
-        pct: 39
+        pct: 40
       - name: "white beans"
-        pct: 30
+        pct: 29
       - name: "olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,8 +172,8 @@ nutrition:
     vitB6: 18
     vitK: 16
     magnesium: 16
+    vitE: 15
     potassium: 15
-    vitE: 14
     phosphorus: 14
     zinc: 14
     vitC: 12
@@ -181,24 +181,24 @@ nutrition:
     niacin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 88.8
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 88.9
+    ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.99
+    load: 5.995
     ratios:
-      oligos: 5.834
-      fructose: 0.314
+      oligos: 5.837
+      fructose: 0.317
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.042
-      gos_g: 0.333
-      excessFructose_g: 0.047
+      gos_g: 0.334
+      excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -75,21 +75,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 93
-    energyKj: 390
+    energyKcal: 95
+    energyKj: 397
     protein_g: 0.4
     fat_g: 3.5
     satFat_g: 0.5
-    carbs_g: 15.9
-    fiber_g: 0.4
+    carbs_g: 15.7
+    fiber_g: 0.3
     sugar_g: 0.2
     sodium_mg: 7
-    availableCarb_g: 15.5
+    availableCarb_g: 15.4
   glycemic:
     gi: 61
     gl: 9
@@ -97,7 +97,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 14
+    measuredGiPct: 13
   nutriScore:
     grade: C
     points: 3
@@ -105,28 +105,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 2
     band: poor
-    nrf: 9.4
-    nr: 12.3
-    lim: 2.9
+    nrf: 9.3
+    nr: 12.4
+    lim: 3.1
     penalties:
-      satFat: 2.6
+      satFat: 2.8
       freeSugar: 0
       sodium: 0.3
     coverage: 0.63
     energySources:
       - name: "tapioca starch"
-        pct: 54
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 32
       - name: "potato"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -156,8 +156,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -79,19 +79,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2107
-    protein_g: 25.6
+    energyKcal: 482
+    energyKj: 2017
+    protein_g: 25.2
     fat_g: 9
-    satFat_g: 1.3
-    carbs_g: 85
+    satFat_g: 1.4
+    carbs_g: 81.4
     fiber_g: 12.8
-    sugar_g: 2.9
+    sugar_g: 2.8
     sodium_mg: 6
-    availableCarb_g: 72.2
+    availableCarb_g: 68.6
   glycemic:
     gi: 40
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 34
-    lim: 1.3
+    nrf: 34
+    nr: 35.5
+    lim: 1.5
     penalties:
-      satFat: 1.3
+      satFat: 1.4
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "lentils"
-        pct: 52
+        pct: 51
       - name: "whole-wheat tagliatelle"
-        pct: 35
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,7 +135,7 @@ nutrition:
     folate: 46
     thiamin: 44
     zinc: 33
-    iron: 30
+    iron: 29
     niacin: 26
     pantothenicAcid: 26
     phosphorus: 26
@@ -143,7 +143,7 @@ nutrition:
     magnesium: 19
     riboflavin: 15
     choline: 13
-    vitE: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -176,6 +176,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

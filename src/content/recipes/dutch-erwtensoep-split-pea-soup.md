@@ -94,19 +94,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1254
-    protein_g: 17.4
+    energyKcal: 285
+    energyKj: 1193
+    protein_g: 17
     fat_g: 1.5
     satFat_g: 0.3
-    carbs_g: 58.6
-    fiber_g: 9.3
-    sugar_g: 6
+    carbs_g: 55.5
+    fiber_g: 9.1
+    sugar_g: 5.7
     sodium_mg: 1016
-    availableCarb_g: 49.2
+    availableCarb_g: 46.3
   glycemic:
     gi: 43
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
@@ -119,26 +119,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 52.6
-    lim: 15.7
+    nrf: 38.3
+    nr: 54.8
+    lim: 16.5
     penalties:
       satFat: 0.5
       freeSugar: 0.5
-      sodium: 14.7
+      sodium: 15.5
     coverage: 1
     energySources:
       - name: "green split peas"
-        pct: 74
+        pct: 75
       - name: "potato"
-        pct: 13
+        pct: 12
       - name: "vegetable broth"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,7 +162,7 @@ nutrition:
     riboflavin: 15
     niacin: 14
   processing:
-    minimallyProcessedPct: 94.4
+    minimallyProcessedPct: 93.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -170,19 +170,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.604
+    load: 13.9
     ratios:
-      oligos: 12.794
+      oligos: 12.807
       fructose: 0.833
-      polyols: 0.787
+      polyols: 1.353
       lactose: 0
     perServing:
       fructan_g: 2.307
-      gos_g: 0.511
+      gos_g: 0.513
       excessFructose_g: 0.125
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.157
+      sorbitol_g: 0.013
+      mannitol_g: 0.258
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -190,10 +190,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -132,19 +132,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 962
-    protein_g: 17.1
+    energyKcal: 239
+    energyKj: 1000
+    protein_g: 17
     fat_g: 6.6
     satFat_g: 1
-    carbs_g: 30.6
-    fiber_g: 2.8
-    sugar_g: 4.2
+    carbs_g: 29.3
+    fiber_g: 2.7
+    sugar_g: 4.1
     sodium_mg: 1033
-    availableCarb_g: 27.8
+    availableCarb_g: 26.6
   glycemic:
     gi: 43
-    gl: 12
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
@@ -155,30 +155,28 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 0.77
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 7
     band: high
-    nrf: 49.2
-    nr: 72.1
-    lim: 22.9
+    nrf: 47.1
+    nr: 69.2
+    lim: 22.1
     penalties:
-      satFat: 2.2
-      freeSugar: 1.2
-      sodium: 19.5
-    coverage: 0.79
+      satFat: 2.1
+      freeSugar: 1.3
+      sodium: 18.8
+    coverage: 0.72
     energySources:
       - name: "soba noodles"
         pct: 42
       - name: "extra-firm tofu"
-        pct: 35
-      - name: "frozen peas"
-        pct: 5
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -200,7 +198,7 @@ nutrition:
     folate: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 58.1
+    minimallyProcessedPct: 57
     ultraProcessedPct: 0.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -208,16 +206,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.197
+    load: 3.201
     ratios:
-      oligos: 2.88
-      fructose: 0.493
+      oligos: 2.886
+      fructose: 0.488
       polyols: 0.141
       lactose: 0
     perServing:
       fructan_g: 0.49
-      gos_g: 0.157
-      excessFructose_g: 0.074
+      gos_g: 0.158
+      excessFructose_g: 0.073
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.029
@@ -227,6 +225,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

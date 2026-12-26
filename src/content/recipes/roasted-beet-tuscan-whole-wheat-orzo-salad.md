@@ -47,8 +47,8 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    fdcId: 171413
+    grams: 33.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 ml balsamic vinegar
@@ -99,27 +99,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 569
-    energyKj: 2381
+    energyKcal: 559
+    energyKj: 2338
     protein_g: 20.6
-    fat_g: 25.3
+    fat_g: 24.6
     satFat_g: 7.5
-    carbs_g: 71.6
+    carbs_g: 69
     fiber_g: 10.8
-    sugar_g: 10.8
-    sodium_mg: 779
-    availableCarb_g: 60.8
+    sugar_g: 10.7
+    sodium_mg: 778
+    availableCarb_g: 58.2
   glycemic:
     gi: 52
-    gl: 31
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 34.9
-    lim: 12.5
+    nrf: 22.8
+    nr: 35.6
+    lim: 12.8
     penalties:
-      satFat: 6.6
+      satFat: 6.7
       freeSugar: 0
-      sodium: 5.9
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
@@ -159,16 +159,16 @@ nutrition:
     niacin: 35
     magnesium: 34
     vitB6: 31
-    vitK: 28
     thiamin: 28
+    vitK: 27
     vitB12: 26
     pantothenicAcid: 25
     iron: 22
-    vitE: 17
+    vitE: 18
     calcium: 17
     potassium: 12
   processing:
-    minimallyProcessedPct: 82.2
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -180,7 +180,7 @@ nutrition:
     ratios:
       oligos: 5.081
       fructose: 2.037
-      polyols: 0
+      polyols: 0.001
       lactose: 0.011
     perServing:
       fructan_g: 0.958
@@ -200,6 +200,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

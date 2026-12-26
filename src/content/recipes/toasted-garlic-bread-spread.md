@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2¾ tbsp extra virgin olive oil
@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 80 g plant-based sour cream
@@ -94,15 +94,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1316
+    energyKcal: 309
+    energyKj: 1293
     protein_g: 8.8
     fat_g: 18.7
-    satFat_g: 2.7
+    satFat_g: 3
     carbs_g: 28.4
     fiber_g: 4.2
     sugar_g: 3
-    sodium_mg: 294
+    sodium_mg: 293
     availableCarb_g: 24.2
   glycemic:
     gi: 69
@@ -127,25 +127,25 @@ nutrition:
     score: 3
     band: low
     nrf: 23.8
-    nr: 33.7
-    lim: 9.9
+    nr: 34.3
+    lim: 10.5
     penalties:
-      satFat: 4.3
+      satFat: 4.9
       freeSugar: 1.5
       sodium: 4.1
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 64
     manganese: 63
     selenium: 30
-    vitE: 27
+    vitE: 28
     thiamin: 21
     copper: 20
     niacin: 18
@@ -155,8 +155,8 @@ nutrition:
     zinc: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 47.1
-    ultraProcessedPct: 52.9
+    minimallyProcessedPct: 48.7
+    ultraProcessedPct: 51.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -180,12 +180,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

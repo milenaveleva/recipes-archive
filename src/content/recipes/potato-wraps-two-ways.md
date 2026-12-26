@@ -205,16 +205,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1492
-    protein_g: 11.2
+    energyKcal: 358
+    energyKj: 1497
+    protein_g: 11.1
     fat_g: 0.9
     satFat_g: 0.2
     carbs_g: 82.1
     fiber_g: 11.2
-    sugar_g: 22.2
+    sugar_g: 22.4
     sodium_mg: 66
-    availableCarb_g: 70.7
+    availableCarb_g: 70.5
   glycemic:
     gi: 71
     gl: 50
@@ -237,8 +237,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.3
-    nr: 90.4
+    nrf: 83.1
+    nr: 90.1
     lim: 7.1
     penalties:
       satFat: 0.3
@@ -247,11 +247,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "gold potatoes"
-        pct: 65
+        pct: 63
       - name: "tomato paste"
-        pct: 15
+        pct: 16
       - name: "raw honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -275,7 +275,7 @@ nutrition:
     choline: 13
     selenium: 12
   processing:
-    minimallyProcessedPct: 85.1
+    minimallyProcessedPct: 83.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -283,26 +283,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.737
+    load: 14.574
     ratios:
       oligos: 11.785
-      fructose: 4.766
-      polyols: 1.137
+      fructose: 4.662
+      polyols: 0.915
       lactose: 0
     perServing:
       fructan_g: 2.246
       gos_g: 0.111
-      excessFructose_g: 0.715
+      excessFructose_g: 0.699
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.21
+      mannitol_g: 0.166
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

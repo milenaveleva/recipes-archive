@@ -40,7 +40,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: black pepper, to taste
@@ -110,18 +110,18 @@ nutrition:
     score: 9
     band: excellent
     nrf: 89.1
-    nr: 91.9
-    lim: 2.8
+    nr: 92.2
+    lim: 3.1
     penalties:
-      satFat: 2.1
+      satFat: 2.4
       freeSugar: 0.3
       sodium: 0.5
     coverage: 0.4
     energySources:
       - name: "yellow peaches"
-        pct: 36
+        pct: 38
       - name: "beefsteak tomatoes"
-        pct: 34
+        pct: 32
       - name: "garlic-infused olive oil"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,19 +132,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 1.176
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.35
     ratios:
       oligos: 0.599
-      fructose: 0.678
+      fructose: 0.852
       polyols: 0.199
       lactose: 0
     perServing:
       fructan_g: 0.117
       gos_g: 0.003
-      excessFructose_g: 0.102
+      excessFructose_g: 0.128
       lactose_g: 0
       sorbitol_g: 0.056
       mannitol_g: 0.023

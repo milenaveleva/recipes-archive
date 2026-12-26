@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -109,24 +109,24 @@ ingredients:
     item: organic lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 610
-    energyKj: 2550
-    protein_g: 19.3
+    energyKcal: 603
+    energyKj: 2524
+    protein_g: 19.2
     fat_g: 28.6
-    satFat_g: 5
-    carbs_g: 76.2
+    satFat_g: 5.2
+    carbs_g: 73.7
     fiber_g: 12.8
-    sugar_g: 8.2
+    sugar_g: 8.1
     sodium_mg: 167
-    availableCarb_g: 62.6
+    availableCarb_g: 60.8
   glycemic:
     gi: 50
-    gl: 31
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -146,11 +146,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.1
+    nrf: 26.9
     nr: 32.4
-    lim: 5.3
+    lim: 5.5
     penalties:
-      satFat: 4.1
+      satFat: 4.3
       freeSugar: 0
       sodium: 1.2
     coverage: 1
@@ -160,7 +160,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 21
       - name: "walnuts"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,18 +171,18 @@ nutrition:
     phosphorus: 34
     magnesium: 33
     zinc: 31
-    vitK: 30
+    vitK: 29
     thiamin: 27
     folate: 25
     pantothenicAcid: 22
     vitB6: 22
     riboflavin: 20
-    vitE: 18
     calcium: 18
-    iron: 18
+    iron: 17
+    vitE: 16
     potassium: 14
   processing:
-    minimallyProcessedPct: 92
+    minimallyProcessedPct: 92.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,10 +190,10 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.646
+    load: 3.65
     ratios:
-      oligos: 3.467
-      fructose: 0.344
+      oligos: 3.468
+      fructose: 0.349
       polyols: 0
       lactose: 0.014
     perServing:

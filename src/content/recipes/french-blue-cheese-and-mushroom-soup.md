@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 sprigs thyme, fresh
@@ -130,16 +130,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 464
-    energyKj: 1941
-    protein_g: 16.1
+    energyKcal: 467
+    energyKj: 1952
+    protein_g: 15.9
     fat_g: 26.6
-    satFat_g: 6.2
+    satFat_g: 6.3
     carbs_g: 43.3
     fiber_g: 4.7
     sugar_g: 5.4
     sodium_mg: 1085
-    availableCarb_g: 38.7
+    availableCarb_g: 38.6
   glycemic:
     gi: 59
     gl: 23
@@ -155,27 +155,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 2
     band: poor
-    nrf: 15
-    nr: 32
+    nrf: 14.4
+    nr: 31.5
     lim: 17.1
     penalties:
-      satFat: 6.7
+      satFat: 6.8
       freeSugar: 0.2
-      sodium: 10.2
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 32
+        pct: 31
       - name: "blue cheese"
         pct: 15
-      - name: "walnuts"
+      - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -190,8 +190,8 @@ nutrition:
     phosphorus: 31
     zinc: 30
     manganese: 30
-    vitE: 24
     vitB6: 24
+    vitE: 23
     potassium: 19
     magnesium: 18
     vitB12: 16
@@ -199,7 +199,7 @@ nutrition:
     vitA: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 38.6
+    minimallyProcessedPct: 39.8
     ultraProcessedPct: 12.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -207,19 +207,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.85
+    load: 15.035
     ratios:
-      oligos: 11.906
+      oligos: 11.913
       fructose: 0.352
-      polyols: 5.535
+      polyols: 5.891
       lactose: 0
     perServing:
       fructan_g: 2.183
-      gos_g: 0.307
+      gos_g: 0.308
       excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
+      mannitol_g: 2.242
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

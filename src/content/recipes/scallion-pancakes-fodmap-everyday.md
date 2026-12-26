@@ -53,7 +53,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp sriracha
@@ -169,16 +169,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1383
-    protein_g: 3.8
-    fat_g: 17.7
+    energyKcal: 328
+    energyKj: 1371
+    protein_g: 3.7
+    fat_g: 17.6
     satFat_g: 1.6
-    carbs_g: 39.9
+    carbs_g: 39.6
     fiber_g: 2.2
     sugar_g: 2.6
     sodium_mg: 367
-    availableCarb_g: 37.7
+    availableCarb_g: 37.4
   glycemic:
     gi: 62
     gl: 23
@@ -186,7 +186,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 4
@@ -194,34 +194,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 2
     band: poor
-    nrf: 12.7
-    nr: 20.9
-    lim: 8.2
+    nrf: 11.6
+    nr: 19.9
+    lim: 8.3
     penalties:
       satFat: 2.5
       freeSugar: 0.9
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 40
+        pct: 41
       - name: "vegetable oil"
         pct: 39
       - name: "cornstarch"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 69
     vitK: 40
-    vitE: 22
+    vitE: 18
     vitB6: 17
     niacin: 14
     magnesium: 13
@@ -230,24 +230,24 @@ nutrition:
     thiamin: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 98
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 97.9
+    ultraProcessedPct: 0.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.993
+    load: 3.989
     ratios:
-      oligos: 3.255
-      fructose: 1.476
+      oligos: 3.256
+      fructose: 1.466
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.609
       gos_g: 0.071
-      excessFructose_g: 0.221
+      excessFructose_g: 0.22
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -260,6 +260,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

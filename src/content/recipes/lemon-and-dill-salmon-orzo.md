@@ -107,7 +107,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -122,19 +122,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1002
-    energyKj: 4193
-    protein_g: 54.2
+    energyKcal: 987
+    energyKj: 4130
+    protein_g: 52.5
     fat_g: 59.7
-    satFat_g: 12.5
-    carbs_g: 67.1
-    fiber_g: 8.9
-    sugar_g: 5.7
+    satFat_g: 12.9
+    carbs_g: 64.4
+    fiber_g: 8.8
+    sugar_g: 5.2
     sodium_mg: 1046
-    availableCarb_g: 58.2
+    availableCarb_g: 55.6
   glycemic:
     gi: 40
-    gl: 23
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
@@ -147,24 +147,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
+    nrf: 32.4
     nr: 43.7
-    lim: 10.9
+    lim: 11.3
     penalties:
-      satFat: 6.2
+      satFat: 6.5
       freeSugar: 0.2
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 31
+        pct: 30
       - name: "whole-wheat orzo"
         pct: 28
       - name: "extra virgin olive oil"
@@ -177,9 +177,9 @@ nutrition:
     vitB12: 163
     manganese: 137
     niacin: 114
-    vitE: 85
+    vitE: 83
     vitB6: 75
-    copper: 70
+    copper: 71
     vitD: 66
     phosphorus: 66
     pantothenicAcid: 58
@@ -195,25 +195,25 @@ nutrition:
     potassium: 25
     choline: 24
   processing:
-    minimallyProcessedPct: 79.4
-    ultraProcessedPct: 11.4
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 11.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.84
+    load: 6.922
     ratios:
-      oligos: 6.516
+      oligos: 6.522
       fructose: 0.619
-      polyols: 0
-      lactose: 0.03
+      polyols: 0.001
+      lactose: 0.18
     perServing:
       fructan_g: 1.052
-      gos_g: 0.306
+      gos_g: 0.308
       excessFructose_g: 0.093
-      lactose_g: 0.03
+      lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

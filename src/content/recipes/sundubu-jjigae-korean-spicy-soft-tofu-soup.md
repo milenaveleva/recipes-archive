@@ -100,18 +100,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1281
-    protein_g: 25.1
+    energyKcal: 314
+    energyKj: 1312
+    protein_g: 24.8
     fat_g: 19.6
     satFat_g: 3.8
-    carbs_g: 11.3
-    fiber_g: 2.2
-    sugar_g: 3.8
-    sodium_mg: 1271
-    availableCarb_g: 9.1
+    carbs_g: 11
+    fiber_g: 2.3
+    sugar_g: 4.8
+    sodium_mg: 1270
+    availableCarb_g: 7.8
   glycemic:
-    gi: 16
+    gi: 17
     gl: 1
     giBand: low
     glBand: low
@@ -132,19 +132,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.9
-    nr: 55.4
-    lim: 24.5
+    nrf: 30.1
+    nr: 54
+    lim: 23.9
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0.3
-      sodium: 18
+      sodium: 17.6
     coverage: 1
     energySources:
       - name: "soft tofu"
-        pct: 40
+        pct: 42
       - name: "eggs"
-        pct: 23
+        pct: 22
       - name: "sesame oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,7 +162,7 @@ nutrition:
     niacin: 26
     zinc: 24
     vitB6: 23
-    iron: 22
+    iron: 23
     calcium: 21
     thiamin: 20
     magnesium: 20
@@ -170,7 +170,7 @@ nutrition:
     vitB12: 17
     potassium: 16
   processing:
-    minimallyProcessedPct: 53.8
+    minimallyProcessedPct: 51.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -178,19 +178,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.626
+    load: 13.096
     ratios:
-      oligos: 11.64
-      fructose: 0.868
-      polyols: 3.105
+      oligos: 11.648
+      fructose: 0.248
+      polyols: 2.648
       lactose: 0
     perServing:
       fructan_g: 1.934
-      gos_g: 0.601
-      excessFructose_g: 0.13
+      gos_g: 0.603
+      excessFructose_g: 0.037
       lactose_g: 0
-      sorbitol_g: 0.071
-      mannitol_g: 1.171
+      sorbitol_g: 0.07
+      mannitol_g: 0.989
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

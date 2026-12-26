@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -112,27 +112,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 877
-    energyKj: 3668
-    protein_g: 42.1
-    fat_g: 62.3
-    satFat_g: 25.6
-    carbs_g: 40.7
-    fiber_g: 15.1
-    sugar_g: 16.5
+    energyKcal: 843
+    energyKj: 3528
+    protein_g: 39.8
+    fat_g: 62.2
+    satFat_g: 25.9
+    carbs_g: 38.2
+    fiber_g: 14.3
+    sugar_g: 15.4
     sodium_mg: 1395
-    availableCarb_g: 25.6
+    availableCarb_g: 23.9
   glycemic:
     gi: 26
-    gl: 7
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 67
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -144,27 +144,27 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.1
-    nr: 52.7
-    lim: 21.7
+    nrf: 31.4
+    nr: 54.1
+    lim: 22.7
     penalties:
-      satFat: 14.6
+      satFat: 15.4
       freeSugar: 0.1
-      sodium: 6.9
-    coverage: 1
+      sodium: 7.2
+    coverage: 0.98
     energySources:
       - name: "halloumi"
-        pct: 44
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 22
       - name: "frozen peas"
-        pct: 18
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 154
     vitC: 97
-    copper: 80
+    copper: 81
     phosphorus: 79
     calcium: 77
     zinc: 58
@@ -177,14 +177,14 @@ nutrition:
     iron: 33
     magnesium: 33
     folate: 32
+    vitE: 27
     niacin: 27
-    vitE: 25
     vitB12: 23
     potassium: 20
     choline: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 56.1
+    minimallyProcessedPct: 55
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -209,12 +209,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

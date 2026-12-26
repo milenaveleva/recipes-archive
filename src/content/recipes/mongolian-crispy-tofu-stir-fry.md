@@ -139,19 +139,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 721
-    energyKj: 3015
-    protein_g: 31.1
-    fat_g: 31.8
-    satFat_g: 4.3
-    carbs_g: 83.7
-    fiber_g: 7.5
-    sugar_g: 9.3
+    energyKcal: 713
+    energyKj: 2984
+    protein_g: 30.7
+    fat_g: 31.6
+    satFat_g: 4.2
+    carbs_g: 80.3
+    fiber_g: 7.3
+    sugar_g: 9.2
     sodium_mg: 767
-    availableCarb_g: 75.8
+    availableCarb_g: 72.6
   glycemic:
     gi: 64
-    gl: 49
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
@@ -171,19 +171,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 50.3
-    lim: 8.9
+    nrf: 40.7
+    nr: 49.7
+    lim: 9
     penalties:
       satFat: 3
       freeSugar: 1.3
-      sodium: 4.6
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 40
+        pct: 37
       - name: "firm tofu"
-        pct: 25
+        pct: 27
       - name: "sunflower oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,8 +199,8 @@ nutrition:
     selenium: 43
     vitB6: 41
     phosphorus: 41
-    vitE: 40
     zinc: 38
+    vitE: 33
     iron: 32
     niacin: 30
     pantothenicAcid: 26
@@ -208,7 +208,7 @@ nutrition:
     folate: 21
     potassium: 16
   processing:
-    minimallyProcessedPct: 73.4
+    minimallyProcessedPct: 71.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,16 +216,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.663
+    load: 11.642
     ratios:
       oligos: 10.438
-      fructose: 2.383
+      fructose: 2.342
       polyols: 0.067
       lactose: 0
     perServing:
       fructan_g: 1.896
       gos_g: 0.35
-      excessFructose_g: 0.357
+      excessFructose_g: 0.351
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0

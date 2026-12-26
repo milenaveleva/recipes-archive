@@ -49,7 +49,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 81 g butter beans, dry
@@ -58,7 +58,7 @@ ingredients:
     item: butter beans
     note: dry
     grams: 81
-    fdcId: 175202
+    fdcId: 174252
     matchConfidence: medium
     cooking: boiled
   - raw: 360 ml vegetable broth
@@ -119,24 +119,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1088
-    protein_g: 11.2
+    energyKcal: 265
+    energyKj: 1109
+    protein_g: 11.1
     fat_g: 4.9
-    satFat_g: 0.7
-    carbs_g: 49.6
-    fiber_g: 10.6
-    sugar_g: 25.1
-    sodium_mg: 287
-    availableCarb_g: 39
+    satFat_g: 0.8
+    carbs_g: 49.8
+    fiber_g: 11.4
+    sugar_g: 26.1
+    sodium_mg: 290
+    availableCarb_g: 38.4
   glycemic:
-    gi: 40
-    gl: 15
+    gi: 42
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 26
   nutriScore:
     grade: A
     points: -4
@@ -144,50 +144,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 8
-    band: high
-    nrf: 85.7
-    nr: 98.9
-    lim: 13.2
+    score: 9
+    band: excellent
+    nrf: 86.7
+    nr: 99.8
+    lim: 13.1
     penalties:
       satFat: 1.4
-      freeSugar: 7
+      freeSugar: 6.9
       sodium: 4.8
     coverage: 1
     energySources:
       - name: "vine tomatoes"
-        pct: 31
+        pct: 32
       - name: "butter beans"
-        pct: 24
+        pct: 23
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 72
-    copper: 58
-    manganese: 54
+    copper: 55
+    manganese: 53
     vitK: 47
-    thiamin: 42
-    vitB6: 35
-    potassium: 33
+    thiamin: 43
+    vitB6: 36
+    potassium: 34
     folate: 25
+    vitE: 24
+    magnesium: 24
     vitA: 23
-    vitE: 23
     niacin: 22
-    magnesium: 22
-    phosphorus: 18
-    zinc: 18
-    iron: 16
+    phosphorus: 20
+    iron: 18
+    zinc: 16
+    pantothenicAcid: 15
     riboflavin: 14
-    pantothenicAcid: 14
+    choline: 10
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 93.1
     ultraProcessedPct: 2.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -195,16 +196,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.573
+    load: 25.954
     ratios:
-      oligos: 19.735
-      fructose: 7.676
+      oligos: 22.113
+      fructose: 7.681
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.759
-      gos_g: 0.348
-      excessFructose_g: 1.151
+      fructan_g: 3.722
+      gos_g: 1.098
+      excessFructose_g: 1.152
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2087
-    protein_g: 22.6
+    energyKcal: 486
+    energyKj: 2032
+    protein_g: 22.5
     fat_g: 9.4
     satFat_g: 1.1
-    carbs_g: 87.7
-    fiber_g: 13.5
-    sugar_g: 10.3
+    carbs_g: 84.4
+    fiber_g: 13.4
+    sugar_g: 10.1
     sodium_mg: 97
-    availableCarb_g: 74.3
+    availableCarb_g: 71
   glycemic:
     gi: 47
-    gl: 35
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 47
-    lim: 3.8
+    nrf: 44.2
+    nr: 48.2
+    lim: 4
     penalties:
       satFat: 1.1
-      freeSugar: 1.9
-      sodium: 0.8
+      freeSugar: 2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 56
+        pct: 57
       - name: "lentils"
-        pct: 17
+        pct: 16
       - name: "marinara sauce"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,7 +171,7 @@ nutrition:
     pantothenicAcid: 19
     potassium: 17
   processing:
-    minimallyProcessedPct: 86.3
+    minimallyProcessedPct: 86.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -202,6 +202,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

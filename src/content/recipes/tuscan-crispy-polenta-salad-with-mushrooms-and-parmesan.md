@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 69
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp balsamic vinegar
@@ -114,27 +114,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 912
-    energyKj: 3817
-    protein_g: 24.5
+    energyKcal: 914
+    energyKj: 3823
+    protein_g: 24.3
     fat_g: 55.5
-    satFat_g: 10.1
-    carbs_g: 87.7
+    satFat_g: 10.7
+    carbs_g: 84.5
     fiber_g: 10.4
-    sugar_g: 9
-    sodium_mg: 323
-    availableCarb_g: 77.3
+    sugar_g: 8.9
+    sodium_mg: 322
+    availableCarb_g: 74.1
   glycemic:
-    gi: 55
-    gl: 42
+    gi: 54
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -146,46 +146,46 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
-    nr: 32.1
-    lim: 7.1
+    nrf: 24
+    nr: 31.4
+    lim: 7.4
     penalties:
-      satFat: 5.5
+      satFat: 5.8
       freeSugar: 0
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 33
-      - name: "Parmesan"
-        pct: 11
+        pct: 34
+      - name: "pine nuts"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 133
+    copper: 134
     selenium: 111
     manganese: 99
     riboflavin: 80
-    vitK: 70
+    vitK: 69
     niacin: 58
     pantothenicAcid: 56
     phosphorus: 56
     zinc: 49
-    vitE: 47
     vitB6: 47
     magnesium: 46
+    vitE: 43
     thiamin: 43
     calcium: 32
-    iron: 31
+    iron: 30
     potassium: 27
     folate: 25
     vitB12: 19
     vitA: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,11 +193,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.38
+    load: 9.807
     ratios:
       oligos: 3.301
       fructose: 1.073
-      polyols: 6.643
+      polyols: 7.07
       lactose: 0.028
     perServing:
       fructan_g: 0.619
@@ -205,7 +205,7 @@ nutrition:
       excessFructose_g: 0.161
       lactose_g: 0.028
       sorbitol_g: 0.138
-      mannitol_g: 2.519
+      mannitol_g: 2.69
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,7 +213,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

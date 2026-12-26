@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 vine tomatoes
@@ -131,19 +131,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2049
-    protein_g: 16.9
+    energyKcal: 479
+    energyKj: 2003
+    protein_g: 16.7
     fat_g: 16.2
-    satFat_g: 4.7
-    carbs_g: 72.5
+    satFat_g: 4.9
+    carbs_g: 71.8
     fiber_g: 10.3
     sugar_g: 3.7
     sodium_mg: 481
-    availableCarb_g: 62.1
+    availableCarb_g: 61.5
   glycemic:
     gi: 51
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -154,7 +154,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 0.79
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -163,19 +163,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 38.8
-    lim: 10.5
+    nrf: 28.6
+    nr: 39.4
+    lim: 10.8
     penalties:
-      satFat: 6.2
+      satFat: 6.4
       freeSugar: 0.1
-      sodium: 4.3
-    coverage: 0.78
+      sodium: 4.4
+    coverage: 0.79
     energySources:
       - name: "masa harina"
         pct: 47
       - name: "black beans"
-        pct: 19
+        pct: 17
       - name: "feta cheese"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,12 +197,12 @@ nutrition:
     vitC: 17
     potassium: 16
     niacin: 13
-    vitE: 11
+    vitE: 10
     pantothenicAcid: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 83.9
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 48 ml lemon juice (from 1 lemon)
@@ -47,7 +47,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 2 tsp raw honey
@@ -143,19 +143,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 940
-    protein_g: 5.7
+    energyKcal: 214
+    energyKj: 897
+    protein_g: 5.5
     fat_g: 1.6
     satFat_g: 0.3
-    carbs_g: 49.2
-    fiber_g: 5.3
-    sugar_g: 7.3
+    carbs_g: 47
+    fiber_g: 5
+    sugar_g: 7.1
     sodium_mg: 51
-    availableCarb_g: 43.9
+    availableCarb_g: 41.9
   glycemic:
     gi: 71
-    gl: 31
+    gl: 29
     giBand: high
     glBand: medium
     glBasis: meal
@@ -175,17 +175,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.3
-    nr: 56.7
-    lim: 4.4
+    nrf: 54.1
+    nr: 58.8
+    lim: 4.7
     penalties:
-      satFat: 0.6
-      freeSugar: 2.8
+      satFat: 0.7
+      freeSugar: 3
       sodium: 1
     coverage: 1
     energySources:
       - name: "red potatoes"
-        pct: 86
+        pct: 84
+      - name: "extra virgin olive oil"
+        pct: 5
       - name: "raw honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -213,16 +215,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.582
+    load: 4.58
     ratios:
-      oligos: 3.858
-      fructose: 1.445
+      oligos: 3.857
+      fructose: 1.443
       polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0.742
       gos_g: 0.029
-      excessFructose_g: 0.217
+      excessFructose_g: 0.216
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -233,7 +235,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

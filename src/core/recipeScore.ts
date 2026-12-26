@@ -19,7 +19,7 @@
 import { computeMacros, type MacroComputation } from './nutrition';
 import { computeScores, type ScoredIngredient, type ScoreResult, type ScoreOptions } from './score';
 import type { FoodRecord } from './match';
-import { applyCooking, cookingApplies, isCookingMethod, type CookingMethod } from './cooking';
+import { applyCooking, cookingApplies, DEEP_FRY_LINE, isCookingMethod, type CookingContext, type CookingMethod } from './cooking';
 import type { NutrientVector, ResolvedIngredient } from './types';
 import { PREPS, type Prep } from './fii';
 import { computeFodmap, type FodmapLine, type FodmapResult, type FodmapTable } from './fodmap';
@@ -105,7 +105,7 @@ export interface StoredScoringIngredient {
   starchForm?: string | null;
   /** Whether the fruit or vegetable is blended or juiced (re-classifies its sugars as free). */
   prep?: Prep | null;
-  /** Whether the water the food boiled in stays in the dish or is poured off (FODMAP retention). */
+  /** Whether the water the food boiled in stays in the dish or is poured off (cooking retention and yield, FODMAP retention). */
   liquid?: 'kept' | 'drained' | null;
 }
 
@@ -136,7 +136,8 @@ export function storedScoringFields(ing: Record<string, unknown>): StoredScoring
  * sees the nutrient losses but never a dilution (boiled pasta scores as dry pasta less
  * its retention losses). A juiced fruit or vegetable on its whole-food record is first taken
  * as the juice it yields (juice.ts). Excluded, weightless or unmatched ingredients pass through.
- * `line` is the ingredient text (a line naming the juice already weighs the juice).
+ * `line` is the ingredient text (a line naming the juice already weighs the juice); `ctx` carries
+ * the line's `liquid` (whether the cooking liquid is eaten) and `starchForm` (cooking.ts).
  */
 export function cookIngredient(
   grams: number | null,
@@ -146,11 +147,12 @@ export function cookIngredient(
   excluded?: boolean,
   prep?: Prep | null,
   line?: string | null,
+  ctx: CookingContext = {},
 ): { grams: number | null; nutrients: NutrientVector | null } {
   if (excluded || grams == null || !(grams > 0) || !nutrients) return { grams, nutrients };
   ({ grams, nutrients } = juiceIngredient(grams, nutrients, food, prep, line));
   if (grams == null || !nutrients || !cooking || cooking === 'raw') return { grams, nutrients };
-  const c = applyCooking(grams, nutrients, food, cooking);
+  const c = applyCooking(grams, nutrients, food, cooking, { ...ctx, deepFry: ctx.deepFry ?? DEEP_FRY_LINE.test(line ?? '') });
   return { grams: c.cookedGrams, nutrients: c.cookedPer100 };
 }
 
@@ -168,7 +170,7 @@ export function toScored(
 ): ScoredIngredient {
   const food = ing.fdcId != null ? foodById.get(ing.fdcId) : undefined;
   const s = ing.fdcId != null ? foodScoring[String(ing.fdcId)] : undefined;
-  const cooked = cookIngredient(ing.grams ?? null, nutrientsFor(food, polyphenols), food, ing.cooking, ing.excludeFromNutrition, ing.prep, ing.raw || ing.item);
+  const cooked = cookIngredient(ing.grams ?? null, nutrientsFor(food, polyphenols), food, ing.cooking, ing.excludeFromNutrition, ing.prep, ing.raw || ing.item, { liquid: ing.liquid, starchForm: ing.starchForm });
   const g = giFor(s, ing.starchForm);
   return {
     grams: cooked.grams,
@@ -193,7 +195,7 @@ export function toResolved(
   foodById: Map<number, FoodRecord>,
 ): ResolvedIngredient {
   const food = ing.fdcId != null ? foodById.get(ing.fdcId) : undefined;
-  const cooked = cookIngredient(ing.grams ?? null, food?.n ?? null, food, ing.cooking, ing.excludeFromNutrition, ing.prep, ing.raw || ing.item);
+  const cooked = cookIngredient(ing.grams ?? null, food?.n ?? null, food, ing.cooking, ing.excludeFromNutrition, ing.prep, ing.raw || ing.item, { liquid: ing.liquid, starchForm: ing.starchForm });
   return {
     grams: cooked.grams,
     excludeFromNutrition: ing.excludeFromNutrition,

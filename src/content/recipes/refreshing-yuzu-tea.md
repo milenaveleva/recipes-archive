@@ -53,8 +53,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 95
-    energyKj: 395
+    energyKcal: 104
+    energyKj: 434
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
@@ -84,17 +84,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -40.6
-    nr: 12.6
-    lim: 53.2
+    nrf: -37
+    nr: 11.5
+    lim: 48.5
     penalties:
       satFat: 0
-      freeSugar: 52.9
+      freeSugar: 48.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 97
+        pct: 96
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:

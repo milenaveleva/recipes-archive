@@ -41,8 +41,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1170
+    energyKcal: 279
+    energyKj: 1167
     protein_g: 4.8
     fat_g: 1.1
     satFat_g: 0.2
@@ -66,14 +66,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 87.6
-    nr: 89
+    nrf: 87.8
+    nr: 89.3
     lim: 1.4
     penalties:
       satFat: 0.3
@@ -84,7 +84,7 @@ nutrition:
       - name: "apples"
         pct: 68
       - name: "fresh burdock root"
-        pct: 26
+        pct: 25
       - name: "spinach"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -115,25 +115,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 124.743
+    load: 125.978
     ratios:
       oligos: 70.899
       fructose: 86.419
-      polyols: 2.875
+      polyols: 4.11
       lactose: 0
     perServing:
       fructan_g: 14.18
       gos_g: 0
       excessFructose_g: 12.963
       lactose_g: 0
-      sorbitol_g: 1.092
+      sorbitol_g: 1.586
       mannitol_g: 0.058
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

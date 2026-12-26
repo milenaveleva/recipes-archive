@@ -77,29 +77,29 @@ ingredients:
     unit: tsp
     item: olive oil
     grams: 4.6
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 2001
-    protein_g: 16.2
-    fat_g: 10.9
+    energyKcal: 458
+    energyKj: 1917
+    protein_g: 15.6
+    fat_g: 10.6
     satFat_g: 1.9
-    carbs_g: 83
-    fiber_g: 10.1
-    sugar_g: 9.9
+    carbs_g: 80.3
+    fiber_g: 10.7
+    sugar_g: 9.7
     sodium_mg: 52
-    availableCarb_g: 72.9
+    availableCarb_g: 69.7
   glycemic:
     gi: 70
-    gl: 51
+    gl: 49
     giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -1
@@ -113,9 +113,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 37.3
-    lim: 2.4
+    nrf: 36.6
+    nr: 39.1
+    lim: 2.5
     penalties:
       satFat: 2
       freeSugar: 0
@@ -123,7 +123,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 59
+        pct: 58
       - name: "chickpeas"
         pct: 17
       - name: "avocado"
@@ -134,7 +134,7 @@ nutrition:
     manganese: 108
     copper: 91
     folate: 47
-    vitK: 36
+    vitK: 35
     niacin: 34
     vitC: 30
     pantothenicAcid: 29
@@ -147,6 +147,7 @@ nutrition:
     iron: 20
     potassium: 17
     riboflavin: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -156,19 +157,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.188
+    load: 5.156
     ratios:
       oligos: 4.611
       fructose: 0.938
-      polyols: 0.217
+      polyols: 0.151
       lactose: 0
     perServing:
       fructan_g: 0.946
       gos_g: 0.306
       excessFructose_g: 0.141
       lactose_g: 0
-      sorbitol_g: 0.011
-      mannitol_g: 0.033
+      sorbitol_g: 0.005
+      mannitol_g: 0.025
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

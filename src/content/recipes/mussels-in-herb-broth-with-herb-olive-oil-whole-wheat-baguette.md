@@ -64,7 +64,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 150
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: fresh parsley, a little
@@ -97,7 +97,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -109,27 +109,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3238
-    protein_g: 34.6
-    fat_g: 53.9
-    satFat_g: 7.7
-    carbs_g: 37.9
+    energyKcal: 738
+    energyKj: 3087
+    protein_g: 27.2
+    fat_g: 53.8
+    satFat_g: 8.5
+    carbs_g: 37.5
     fiber_g: 2.7
-    sugar_g: 1.5
-    sodium_mg: 1113
-    availableCarb_g: 35.2
+    sugar_g: 1.4
+    sodium_mg: 1112
+    availableCarb_g: 34.9
   glycemic:
-    gi: 43
-    gl: 15
+    gi: 46
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -141,37 +141,37 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 37
-    lim: 11.3
+    nrf: 25.1
+    nr: 37.5
+    lim: 12.4
     penalties:
-      satFat: 5
+      satFat: 5.8
       freeSugar: 0.1
-      sodium: 6.3
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 46
       - name: "blue or black mussels"
-        pct: 28
+        pct: 24
       - name: "whole-wheat sourdough baguettes"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 1125
     manganese: 337
     selenium: 213
-    vitK: 61
-    vitE: 56
+    vitE: 63
+    vitK: 60
     thiamin: 56
-    iron: 55
+    iron: 53
     riboflavin: 50
     zinc: 43
     folate: 38
     phosphorus: 37
     niacin: 36
-    copper: 35
+    copper: 36
     choline: 31
     vitC: 28
     magnesium: 28
@@ -180,7 +180,7 @@ nutrition:
     vitB6: 16
     vitA: 14
   processing:
-    minimallyProcessedPct: 84.1
+    minimallyProcessedPct: 83.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,15 +188,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.433
+    load: 7.435
     ratios:
-      oligos: 7.351
+      oligos: 7.354
       fructose: 0.163
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.401
-      gos_g: 0.143
+      gos_g: 0.144
       excessFructose_g: 0.025
       lactose_g: 0
       sorbitol_g: 0

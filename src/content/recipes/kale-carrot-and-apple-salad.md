@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 1/2 tbsp red wine vinegar
@@ -95,15 +95,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 76
-    energyKj: 319
+    energyKj: 316
     protein_g: 0.9
     fat_g: 5.4
-    satFat_g: 0.7
+    satFat_g: 0.8
     carbs_g: 6.7
     fiber_g: 2
     sugar_g: 4.2
     sodium_mg: 66
-    availableCarb_g: 4.7
+    availableCarb_g: 4.6
   glycemic:
     gi: 53
     gl: 2
@@ -111,7 +111,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -2
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.9
-    nr: 91.4
-    lim: 11.5
+    nrf: 81
+    nr: 93.2
+    lim: 12.2
     penalties:
-      satFat: 4.9
+      satFat: 5.5
       freeSugar: 2.9
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 59
+        pct: 60
       - name: "carrots"
         pct: 12
       - name: "apple (Pink Lady)"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,19 +156,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.637
+    load: 6.17
     ratios:
-      oligos: 0.285
+      oligos: 0.288
       fructose: 5.158
-      polyols: 0.336
+      polyols: 0.868
       lactose: 0
     perServing:
       fructan_g: 0.053
       gos_g: 0.005
       excessFructose_g: 0.774
       lactose_g: 0
-      sorbitol_g: 0.089
-      mannitol_g: 0.045
+      sorbitol_g: 0.114
+      mannitol_g: 0.233
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -176,9 +176,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -110,18 +110,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2040
-    protein_g: 42.7
-    fat_g: 3.2
+    energyKcal: 436
+    energyKj: 1822
+    protein_g: 33.9
+    fat_g: 3
     satFat_g: 0.6
-    carbs_g: 73.2
-    fiber_g: 3.7
-    sugar_g: 8.1
+    carbs_g: 70
+    fiber_g: 3.6
+    sugar_g: 7.9
     sodium_mg: 2502
-    availableCarb_g: 69.4
+    availableCarb_g: 66.5
   glycemic:
-    gi: 61
+    gi: 63
     gl: 42
     giBand: medium
     glBand: high
@@ -130,7 +130,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -142,19 +142,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.4
-    nr: 54.5
-    lim: 25.1
+    nrf: 28.8
+    nr: 56.8
+    lim: 28.1
     penalties:
-      satFat: 0.6
-      freeSugar: 2.2
-      sodium: 22.3
+      satFat: 0.7
+      freeSugar: 2.4
+      sodium: 25
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 59
+        pct: 61
       - name: "raw prawns in their shells"
-        pct: 30
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -175,7 +175,7 @@ nutrition:
     calcium: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 97.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,15 +183,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.125
+    load: 7.141
     ratios:
-      oligos: 6.037
+      oligos: 6.054
       fructose: 2.135
       polyols: 0.04
       lactose: 0
     perServing:
       fructan_g: 1.147
-      gos_g: 0.078
+      gos_g: 0.081
       excessFructose_g: 0.32
       lactose_g: 0
       sorbitol_g: 0.008

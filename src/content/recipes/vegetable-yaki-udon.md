@@ -107,24 +107,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 765
-    energyKj: 3202
-    protein_g: 17
+    energyKcal: 762
+    energyKj: 3190
+    protein_g: 16.7
     fat_g: 48.5
     satFat_g: 7.6
-    carbs_g: 73.2
-    fiber_g: 9.4
-    sugar_g: 9.1
-    sodium_mg: 658
-    availableCarb_g: 63.7
+    carbs_g: 70.4
+    fiber_g: 9.5
+    sugar_g: 11.3
+    sodium_mg: 657
+    availableCarb_g: 58.6
   glycemic:
-    gi: 49
-    gl: 31
+    gi: 50
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 3
@@ -132,16 +132,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 2
     band: poor
-    nrf: 11.6
-    nr: 21.9
-    lim: 10.2
+    nrf: 10.9
+    nr: 21.1
+    lim: 10.3
     penalties:
       satFat: 5
       freeSugar: 1.5
@@ -149,11 +149,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "vegetable oil"
-        pct: 53
+        pct: 54
       - name: "whole-wheat udon noodles"
-        pct: 37
-      - name: "mushrooms"
-        pct: 5
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,15 +164,15 @@ nutrition:
     pantothenicAcid: 56
     phosphorus: 32
     zinc: 31
-    vitE: 28
     thiamin: 28
     magnesium: 28
     vitB6: 24
+    vitE: 22
     folate: 18
-    iron: 17
+    iron: 18
     potassium: 17
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,19 +180,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.492
+    load: 12.339
     ratios:
-      oligos: 8.236
-      fructose: 4.199
-      polyols: 6.175
+      oligos: 8.237
+      fructose: 2.942
+      polyols: 5.261
       lactose: 0
     perServing:
       fructan_g: 1.65
       gos_g: 0.074
-      excessFructose_g: 0.63
+      excessFructose_g: 0.441
       lactose_g: 0
-      sorbitol_g: 0.128
-      mannitol_g: 2.342
+      sorbitol_g: 0.126
+      mannitol_g: 1.979
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

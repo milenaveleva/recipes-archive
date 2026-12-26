@@ -116,15 +116,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 45
-    energyKj: 186
+    energyKj: 189
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 11
     fiber_g: 0.2
-    sugar_g: 9.8
+    sugar_g: 9.7
     sodium_mg: 108
-    availableCarb_g: 10.9
+    availableCarb_g: 10.8
   glycemic:
     gi: 60
     gl: 7
@@ -140,30 +140,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: -25.2
-    nr: 24.3
-    lim: 49.4
+    nrf: -20.7
+    nr: 29.6
+    lim: 50.4
     penalties:
       satFat: 0.1
-      freeSugar: 38.7
-      sodium: 10.6
+      freeSugar: 39.8
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 70
+        pct: 75
       - name: "ketchup"
-        pct: 21
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 77
+    minimallyProcessedPct: 81.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -171,15 +171,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.724
+    load: 3.74
     ratios:
-      oligos: 0.16
+      oligos: 0.191
       fructose: 3.64
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.029
-      gos_g: 0.003
+      fructan_g: 0.032
+      gos_g: 0.006
       excessFructose_g: 0.546
       lactose_g: 0
       sorbitol_g: 0.001

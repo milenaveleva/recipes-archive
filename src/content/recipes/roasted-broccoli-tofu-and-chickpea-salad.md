@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch garlic powder
@@ -146,7 +146,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp whole-grain mustard
@@ -197,27 +197,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1770
-    protein_g: 21
+    energyKcal: 428
+    energyKj: 1793
+    protein_g: 20.9
     fat_g: 26.9
-    satFat_g: 3.4
-    carbs_g: 31.5
-    fiber_g: 8.3
-    sugar_g: 11.3
-    sodium_mg: 110
-    availableCarb_g: 22.7
+    satFat_g: 3.6
+    carbs_g: 30.9
+    fiber_g: 10
+    sugar_g: 9
+    sodium_mg: 109
+    availableCarb_g: 20.5
   glycemic:
-    gi: 35
-    gl: 8
+    gi: 33
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 39
   nutriScore:
     grade: A
-    points: -5
+    points: -7
     category: general
     version: "2023"
     coverage: 1
@@ -229,11 +229,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.9
-    nr: 74.7
-    lim: 5.8
+    nrf: 69.5
+    nr: 75.5
+    lim: 5.9
     penalties:
-      satFat: 4
+      satFat: 4.2
       freeSugar: 0.6
       sodium: 1.1
     coverage: 1
@@ -241,13 +241,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "extra-firm tofu"
-        pct: 23
+        pct: 24
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 120
+    vitK: 119
     manganese: 109
     vitC: 105
     copper: 72
@@ -258,15 +258,15 @@ nutrition:
     phosphorus: 28
     thiamin: 27
     vitB6: 26
+    vitE: 24
     zinc: 24
-    vitE: 23
     pantothenicAcid: 23
     iron: 23
     riboflavin: 21
     potassium: 16
     niacin: 11
   processing:
-    minimallyProcessedPct: 76.6
+    minimallyProcessedPct: 75.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -274,18 +274,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.08
+    load: 6.992
     ratios:
       oligos: 4.816
       fructose: 2.02
-      polyols: 2.267
+      polyols: 2.092
       lactose: 0.24
     perServing:
       fructan_g: 0.654
       gos_g: 0.505
       excessFructose_g: 0.303
       lactose_g: 0.24
-      sorbitol_g: 0.453
+      sorbitol_g: 0.418
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

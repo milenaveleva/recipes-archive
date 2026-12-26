@@ -38,19 +38,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 1006
-    energyKj: 4209
-    protein_g: 28.9
+    energyKcal: 870
+    energyKj: 3640
+    protein_g: 27.4
     fat_g: 7.8
     satFat_g: 0.5
-    carbs_g: 234.5
-    fiber_g: 41.2
-    sugar_g: 185.2
+    carbs_g: 188.9
+    fiber_g: 33.1
+    sugar_g: 148.2
     sodium_mg: 35
-    availableCarb_g: 193.4
+    availableCarb_g: 155.8
   glycemic:
     gi: 44
-    gl: 85
+    gl: 68
     giBand: low
     glBand: high
     glBasis: portion
@@ -58,24 +58,24 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 89.7
-    nr: 90.1
-    lim: 0.4
+    nrf: 100
+    nr: 100.5
+    lim: 0.5
     penalties:
       satFat: 0.3
       freeSugar: 0
-      sodium: 0.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "fruit, e.g. apricots or plums"

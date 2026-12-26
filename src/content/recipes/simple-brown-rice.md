@@ -37,19 +37,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 934
-    protein_g: 4.6
-    fat_g: 1.7
+    energyKcal: 205
+    energyKj: 860
+    protein_g: 4.4
+    fat_g: 1.5
     satFat_g: 0.3
-    carbs_g: 47
-    fiber_g: 2.1
-    sugar_g: 0.5
+    carbs_g: 44.6
+    fiber_g: 2
+    sugar_g: 0.4
     sodium_mg: 2
-    availableCarb_g: 44.9
+    availableCarb_g: 42.6
   glycemic:
     gi: 70
-    gl: 31
+    gl: 30
     giBand: high
     glBand: high
     glBasis: portion
@@ -62,19 +62,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23
-    nr: 23.8
+    nrf: 24.6
+    nr: 25.4
     lim: 0.8
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 0
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "brown rice"

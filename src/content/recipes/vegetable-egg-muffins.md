@@ -74,13 +74,13 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 91
-    energyKj: 380
+    energyKcal: 89
+    energyKj: 373
     protein_g: 6.6
     fat_g: 5.8
     satFat_g: 2.2
@@ -110,21 +110,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.6
-    nr: 98.8
-    lim: 16.1
+    nrf: 84
+    nr: 100.5
+    lim: 16.5
     penalties:
-      satFat: 11.9
+      satFat: 12.2
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 66
+        pct: 65
       - name: "cheddar"
         pct: 19
       - name: "red bell pepper"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -136,7 +136,7 @@ nutrition:
     vitB12: 13
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 81.5
+    minimallyProcessedPct: 81.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -163,6 +163,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

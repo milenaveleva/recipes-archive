@@ -39,9 +39,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 eggs
@@ -61,10 +61,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 724
-    energyKj: 3030
+    energyKcal: 687
+    energyKj: 2875
     protein_g: 34
-    fat_g: 41
+    fat_g: 38.8
     satFat_g: 8.7
     carbs_g: 54.3
     fiber_g: 7.6
@@ -86,20 +86,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 3
     band: low
-    nrf: 25.1
-    nr: 36.9
-    lim: 11.8
+    nrf: 25.6
+    nr: 38.1
+    lim: 12.5
     penalties:
-      satFat: 6
-      freeSugar: 1.2
-      sodium: 4.6
+      satFat: 6.3
+      freeSugar: 1.3
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat bread dumplings"
@@ -116,25 +116,25 @@ nutrition:
     choline: 74
     riboflavin: 67
     pantothenicAcid: 53
-    vitE: 52
+    vitE: 48
     vitB12: 47
     phosphorus: 45
     thiamin: 44
     copper: 44
     zinc: 37
     niacin: 34
-    iron: 32
     vitB6: 31
+    iron: 31
     vitA: 27
     folate: 26
     magnesium: 26
     calcium: 22
-    vitK: 20
+    vitK: 18
     vitD: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 58.2
-    ultraProcessedPct: 41.8
+    minimallyProcessedPct: 58.1
+    ultraProcessedPct: 41.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -158,7 +158,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

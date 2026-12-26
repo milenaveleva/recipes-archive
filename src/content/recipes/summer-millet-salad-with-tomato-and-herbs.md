@@ -103,16 +103,16 @@ ingredients:
     item: garlic-infused olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 3 tbsp olive oil
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: olive oil
-    grams: 40.5
-    milliliters: 44.3604
-    fdcId: 171413
+    grams: 54.8
+    milliliters: 60
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -128,9 +128,9 @@ ingredients:
     quantity: 2
     unit: tsp
     item: lemon zest
-    grams: 5
+    grams: 4
     milliliters: 9.85784
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -142,19 +142,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 728
-    protein_g: 4
-    fat_g: 7.2
-    satFat_g: 1.1
-    carbs_g: 25
+    energyKcal: 187
+    energyKj: 784
+    protein_g: 3.9
+    fat_g: 8.9
+    satFat_g: 1.5
+    carbs_g: 24.1
     fiber_g: 2.3
     sugar_g: 4.3
     sodium_mg: 180
-    availableCarb_g: 22.3
+    availableCarb_g: 21.4
   glycemic:
     gi: 49
-    gl: 11
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
@@ -167,26 +167,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 76.8
-    nr: 84.8
-    lim: 7.9
+    nrf: 72
+    nr: 80.3
+    lim: 8.3
     penalties:
-      satFat: 3.1
+      satFat: 3.9
       freeSugar: 0.3
-      sodium: 4.5
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "hulled millet"
-        pct: 51
+        pct: 44
       - name: "olive oil"
-        pct: 26
+        pct: 33
       - name: "tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,8 +194,8 @@ nutrition:
   micronutrients:
     vitC: 76
     vitK: 48
+    vitE: 15
     vitA: 12
-    vitE: 12
     vitB6: 11
     iron: 10
     magnesium: 10
@@ -208,11 +208,11 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.779
+    load: 1.733
     ratios:
-      oligos: 1.262
-      fructose: 0.857
-      polyols: 0.176
+      oligos: 1.265
+      fructose: 0.862
+      polyols: 0.074
       lactose: 0
     perServing:
       fructan_g: 0.284
@@ -220,17 +220,17 @@ nutrition:
       excessFructose_g: 0.129
       lactose_g: 0
       sorbitol_g: 0.013
-      mannitol_g: 0.022
+      mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

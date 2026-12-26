@@ -53,8 +53,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 44
-    energyKj: 185
+    energyKcal: 43
+    energyKj: 179
     protein_g: 0.6
     fat_g: 0.1
     satFat_g: 0
@@ -85,12 +85,12 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.1
-    nr: 89.6
-    lim: 31.4
+    nrf: 60
+    nr: 92.4
+    lim: 32.4
     penalties:
       satFat: 0.4
-      freeSugar: 30.1
+      freeSugar: 31.1
       sodium: 1
     coverage: 0.78
     energySources:
@@ -108,19 +108,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.759
+    load: 0.564
     ratios:
       oligos: 0
-      fructose: 0.758
+      fructose: 0.563
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.303
+      excessFructose_g: 0.225
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

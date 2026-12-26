@@ -61,9 +61,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sunflower oil
@@ -77,15 +77,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1577
-    protein_g: 14.7
-    fat_g: 11.4
+    energyKcal: 360
+    energyKj: 1507
+    protein_g: 14.6
+    fat_g: 11
     satFat_g: 2.7
     carbs_g: 54
     fiber_g: 6.6
     sugar_g: 5.2
-    sodium_mg: 206
+    sodium_mg: 205
     availableCarb_g: 47.4
   glycemic:
     gi: 68
@@ -108,13 +108,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 36.1
-    lim: 5.9
+    nrf: 31.1
+    nr: 37.3
+    lim: 6.2
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -122,7 +122,7 @@ nutrition:
       - name: "oat milk"
         pct: 11
       - name: "eggs"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -139,12 +139,12 @@ nutrition:
     choline: 16
     pantothenicAcid: 15
     calcium: 15
-    vitE: 13
     vitB12: 13
+    vitE: 12
     vitB6: 12
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 11
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -170,6 +170,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

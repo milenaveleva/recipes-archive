@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 54 g leek greens, finely chopped
@@ -71,17 +71,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 68
-    energyKj: 286
-    protein_g: 1.3
+    energyKj: 284
+    protein_g: 1.2
     fat_g: 5.2
-    satFat_g: 0.7
-    carbs_g: 5.3
-    fiber_g: 1.9
-    sugar_g: 2.5
+    satFat_g: 0.8
+    carbs_g: 5
+    fiber_g: 1.8
+    sugar_g: 2.3
     sodium_mg: 5
-    availableCarb_g: 3.4
+    availableCarb_g: 3.2
   glycemic:
-    gi: 22
+    gi: 23
     gl: 1
     giBand: low
     glBand: low
@@ -90,31 +90,31 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 53.6
-    nr: 59.4
-    lim: 5.7
+    nrf: 51.3
+    nr: 57.7
+    lim: 6.4
     penalties:
-      satFat: 5.4
+      satFat: 6.1
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 66
+        pct: 67
       - name: "slender green beans"
-        pct: 26
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -146,9 +146,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

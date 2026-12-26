@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 500
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 200 g plant-based crème fraîche
@@ -90,16 +90,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1409
-    protein_g: 4.9
-    fat_g: 19.8
+    energyKcal: 334
+    energyKj: 1397
+    protein_g: 5
+    fat_g: 19.7
     satFat_g: 7.6
-    carbs_g: 36.8
-    fiber_g: 5.5
-    sugar_g: 24.2
-    sodium_mg: 49
-    availableCarb_g: 31.3
+    carbs_g: 36.9
+    fiber_g: 5.6
+    sugar_g: 25
+    sodium_mg: 48
+    availableCarb_g: 31.2
   glycemic:
     gi: 52
     gl: 16
@@ -115,23 +115,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.1
-    nr: 57.1
-    lim: 22
+    nrf: 42.9
+    nr: 65
+    lim: 22.2
     penalties:
       satFat: 11.3
-      freeSugar: 10.1
+      freeSugar: 10.2
       sodium: 0.6
     coverage: 0.97
     energySources:
       - name: "dark baking chocolate"
-        pct: 44
+        pct: 43
       - name: "plant-based crème fraîche"
         pct: 23
       - name: "fresh strawberries"
@@ -139,35 +139,35 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 82
+    vitC: 106
     copper: 63
     manganese: 47
     vitE: 22
-    iron: 21
+    iron: 22
     magnesium: 20
     phosphorus: 11
     zinc: 11
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 32.6
-    ultraProcessedPct: 67.4
+    minimallyProcessedPct: 33.4
+    ultraProcessedPct: 66.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.008
+    load: 5.091
     ratios:
       oligos: 1.249
-      fructose: 7.383
+      fructose: 4.466
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.075
       gos_g: 0.195
-      excessFructose_g: 1.107
+      excessFructose_g: 0.67
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -178,7 +178,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

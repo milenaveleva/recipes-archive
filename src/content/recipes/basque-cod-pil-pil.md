@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 182.3
     milliliters: 199.6218
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.6
     cooking: fried
@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 10 g parsley, fresh
@@ -76,51 +76,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2184
-    protein_g: 33.3
-    fat_g: 33.6
-    satFat_g: 4.9
-    carbs_g: 22.7
+    energyKcal: 482
+    energyKj: 2018
+    protein_g: 32
+    fat_g: 29.9
+    satFat_g: 4.8
+    carbs_g: 23
     fiber_g: 3.3
-    sugar_g: 2.2
+    sugar_g: 2.4
     sodium_mg: 327
-    availableCarb_g: 19.4
+    availableCarb_g: 19.7
   glycemic:
-    gi: 48
-    gl: 9
+    gi: 49
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 26.6
-    nr: 34.8
-    lim: 8.1
+    nrf: 28.3
+    nr: 37
+    lim: 8.7
     penalties:
-      satFat: 4.7
-      freeSugar: 0.7
-      sodium: 2.7
+      satFat: 4.9
+      freeSugar: 0.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 51
       - name: "whole-wheat sourdough bread"
-        pct: 24
+        pct: 25
       - name: "cod fillet"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -128,47 +128,47 @@ nutrition:
   micronutrients:
     vitK: 51
     manganese: 51
-    vitE: 43
+    vitE: 38
     selenium: 25
     magnesium: 19
     thiamin: 17
+    copper: 16
+    niacin: 15
     potassium: 15
-    copper: 15
-    niacin: 14
+    vitB6: 11
     iron: 11
-    vitB6: 10
   processing:
-    minimallyProcessedPct: 75.9
-    ultraProcessedPct: 24.1
+    minimallyProcessedPct: 75.1
+    ultraProcessedPct: 24.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.758
+    load: 6.729
     ratios:
       oligos: 4.778
-      fructose: 3.873
-      polyols: 0.082
+      fructose: 3.889
+      polyols: 0.01
       lactose: 0.005
     perServing:
       fructan_g: 0.92
       gos_g: 0.11
-      excessFructose_g: 0.581
+      excessFructose_g: 0.583
       lactose_g: 0.005
-      sorbitol_g: 0.016
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

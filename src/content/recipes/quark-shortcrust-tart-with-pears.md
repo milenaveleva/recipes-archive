@@ -41,14 +41,14 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: zest of 1 organic lemon
     group: Pastry
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp ice-cold water
@@ -70,7 +70,7 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -151,18 +151,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1542
-    protein_g: 11
+    energyKcal: 365
+    energyKj: 1527
+    protein_g: 10.7
     fat_g: 17.2
-    satFat_g: 4.7
-    carbs_g: 44.9
+    satFat_g: 4.9
+    carbs_g: 44.8
     fiber_g: 4.5
     sugar_g: 23
     sodium_mg: 41
-    availableCarb_g: 39
+    availableCarb_g: 38.1
   glycemic:
-    gi: 57
+    gi: 58
     gl: 22
     giBand: medium
     glBand: high
@@ -182,17 +182,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.5
-    nr: 25.2
-    lim: 14.7
+    nrf: 10.7
+    nr: 25.8
+    lim: 15
     penalties:
-      satFat: 6.4
-      freeSugar: 7.8
+      satFat: 6.7
+      freeSugar: 7.9
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 20
       - name: "quark"
@@ -202,31 +202,31 @@ nutrition:
   micronutrients:
     manganese: 36
     copper: 21
-    vitE: 18
+    vitE: 19
     selenium: 16
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 8.6
+    minimallyProcessedPct: 91.2
+    ultraProcessedPct: 8.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.613
+    load: 33.395
     ratios:
-      oligos: 1.479
-      fructose: 24.103
-      polyols: 8.146
+      oligos: 1.476
+      fructose: 24.108
+      polyols: 7.924
       lactose: 1.25
     perServing:
-      fructan_g: 0.253
+      fructan_g: 0.252
       gos_g: 0.146
-      excessFructose_g: 3.615
+      excessFructose_g: 3.616
       lactose_g: 1.25
-      sorbitol_g: 1.629
+      sorbitol_g: 1.585
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -234,6 +234,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

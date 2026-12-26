@@ -63,19 +63,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1281
-    protein_g: 10
-    fat_g: 3.8
-    satFat_g: 0.6
-    carbs_g: 59.1
-    fiber_g: 3.3
-    sugar_g: 1.7
+    energyKcal: 291
+    energyKj: 1219
+    protein_g: 9.5
+    fat_g: 3.5
+    satFat_g: 0.5
+    carbs_g: 56.3
+    fiber_g: 3.1
+    sugar_g: 1.6
     sodium_mg: 96
-    availableCarb_g: 55.9
+    availableCarb_g: 53.2
   glycemic:
     gi: 78
-    gl: 44
+    gl: 42
     giBand: high
     glBand: high
     glBasis: portion
@@ -83,7 +83,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -94,11 +94,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.2
-    nr: 24.6
-    lim: 2.3
+    nrf: 23
+    nr: 25.3
+    lim: 2.4
     penalties:
-      satFat: 1
+      satFat: 0.9
       freeSugar: 0
       sodium: 1.4
     coverage: 1
@@ -120,10 +120,10 @@ nutrition:
     phosphorus: 15
     iron: 14
     folate: 12
-    pantothenicAcid: 11
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 6.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -134,7 +134,7 @@ nutrition:
     ratios:
       oligos: 1.731
       fructose: 0.003
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.487
@@ -148,6 +148,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

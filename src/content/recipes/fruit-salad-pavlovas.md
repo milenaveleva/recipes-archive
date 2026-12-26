@@ -64,7 +64,7 @@ ingredients:
     item: strawberries
     note: hulled and sliced
     grams: 250
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 300 g kiwi fruit, peeled and thinly sliced
@@ -103,14 +103,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 576
+    energyKcal: 142
+    energyKj: 593
     protein_g: 3.2
     fat_g: 1.2
     satFat_g: 0.5
     carbs_g: 31.2
     fiber_g: 3.2
-    sugar_g: 25.7
+    sugar_g: 25.8
     sodium_mg: 37
     availableCarb_g: 28
   glycemic:
@@ -134,25 +134,25 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.8
-    nr: 76.9
-    lim: 29.1
+    nrf: 50.7
+    nr: 79
+    lim: 28.2
     penalties:
       satFat: 1.8
-      freeSugar: 26.1
-      sodium: 1.2
+      freeSugar: 25.4
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 48
+        pct: 51
       - name: "kiwi fruit"
-        pct: 17
+        pct: 16
       - name: "plain yoghurt"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 64
+    vitC: 70
     vitK: 14
     riboflavin: 10
     copper: 10
@@ -166,16 +166,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.471
+    load: 8.742
     ratios:
       oligos: 0.034
-      fructose: 9.136
+      fructose: 8.407
       polyols: 0
       lactose: 0.637
     perServing:
       fructan_g: 0.007
       gos_g: 0
-      excessFructose_g: 1.37
+      excessFructose_g: 1.261
       lactose_g: 0.637
       sorbitol_g: 0
       mannitol_g: 0

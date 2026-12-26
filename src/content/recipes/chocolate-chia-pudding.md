@@ -35,10 +35,10 @@ ingredients:
     cooking: raw
   - raw: 3 tbsp honey
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: honey
-    grams: 63.6
-    milliliters: 44.3604
+    grams: 86
+    milliliters: 60
     fdcId: 169640
     matchConfidence: high
     cooking: raw
@@ -89,83 +89,83 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1414
+    energyKcal: 384
+    energyKj: 1605
     protein_g: 9.2
     fat_g: 15.5
     satFat_g: 2.3
-    carbs_g: 48.9
+    carbs_g: 58.1
     fiber_g: 15
-    sugar_g: 31.7
-    sodium_mg: 110
-    availableCarb_g: 33.9
+    sugar_g: 40.8
+    sodium_mg: 111
+    availableCarb_g: 43.1
   glycemic:
-    gi: 56
-    gl: 19
+    gi: 57
+    gl: 24
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 91
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 29.4
-    nr: 50
-    lim: 20.6
+    nrf: 21.2
+    nr: 44.2
+    lim: 22.9
     penalties:
-      satFat: 3.4
-      freeSugar: 15.7
-      sodium: 1.4
+      satFat: 3
+      freeSugar: 18.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 48
+        pct: 42
       - name: "honey"
-        pct: 29
+        pct: 37
       - name: "almond milk"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 93
-    manganese: 81
+    copper: 94
+    manganese: 82
     magnesium: 36
     phosphorus: 27
-    iron: 22
+    iron: 23
     zinc: 22
     niacin: 19
     calcium: 18
     selenium: 10
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 91.5
+    ultraProcessedPct: 8.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.321
+    load: 16.196
     ratios:
       oligos: 2.336
-      fructose: 11.153
-      polyols: 0
+      fructose: 15.028
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.293
       gos_g: 0.407
-      excessFructose_g: 1.673
+      excessFructose_g: 2.254
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -174,7 +174,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

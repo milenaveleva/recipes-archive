@@ -69,7 +69,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: zest and juice of ½ organic lemon
@@ -111,24 +111,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 801
-    energyKj: 3353
-    protein_g: 20.7
+    energyKcal: 794
+    energyKj: 3324
+    protein_g: 20.6
     fat_g: 52.9
-    satFat_g: 9.5
-    carbs_g: 67.8
+    satFat_g: 9.9
+    carbs_g: 65.2
     fiber_g: 11.5
-    sugar_g: 4.9
-    sodium_mg: 548
-    availableCarb_g: 55.1
+    sugar_g: 4.8
+    sodium_mg: 547
+    availableCarb_g: 52.5
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: C
     points: 3
@@ -141,13 +141,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
-    nrf: 20.5
-    nr: 29.4
-    lim: 8.9
+    score: 2
+    band: poor
+    nrf: 19.8
+    nr: 29.1
+    lim: 9.3
     penalties:
-      satFat: 5.9
+      satFat: 6.2
       freeSugar: 0.1
       sodium: 3
     coverage: 1
@@ -155,7 +155,7 @@ nutrition:
       - name: "whole-wheat penne"
         pct: 35
       - name: "olive oil"
-        pct: 30
+        pct: 31
       - name: "walnuts"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,23 +164,23 @@ nutrition:
     manganese: 149
     vitK: 148
     selenium: 117
-    copper: 92
+    copper: 93
     magnesium: 36
-    vitE: 33
     niacin: 33
     zinc: 31
+    vitE: 30
     phosphorus: 29
     thiamin: 28
     folate: 27
     vitB6: 26
     calcium: 23
     pantothenicAcid: 22
-    iron: 21
     riboflavin: 20
+    iron: 20
     vitC: 19
     potassium: 13
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

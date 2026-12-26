@@ -28,7 +28,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 2
-    energyKj: 10
+    energyKj: 9
     protein_g: 0.5
     fat_g: 0
     satFat_g: 0
@@ -46,13 +46,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 91.6
-    nr: 95.9
-    lim: 4.3
+    nrf: 101.8
+    nr: 106.6
+    lim: 4.8
     penalties:
       satFat: 0
       freeSugar: 0
-      sodium: 4.3
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "green tea"

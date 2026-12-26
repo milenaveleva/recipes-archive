@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sherry vinegar
@@ -76,16 +76,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1961
+    energyKcal: 487
+    energyKj: 2037
     protein_g: 7.9
     fat_g: 42.6
-    satFat_g: 6.5
+    satFat_g: 7
     carbs_g: 19.1
     fiber_g: 2.3
     sugar_g: 5.8
-    sodium_mg: 11
-    availableCarb_g: 16.7
+    sodium_mg: 10
+    availableCarb_g: 16.8
   glycemic:
     gi: 20
     gl: 3
@@ -108,34 +108,34 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20
-    nr: 27.1
-    lim: 7.1
+    nrf: 19.5
+    nr: 26.7
+    lim: 7.3
     penalties:
-      satFat: 7
+      satFat: 7.2
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 50
       - name: "cashews"
-        pct: 41
+        pct: 42
       - name: "cucumbers"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 97
     vitK: 54
     manganese: 34
+    vitE: 32
     magnesium: 32
-    vitE: 28
     zinc: 23
     phosphorus: 21
     thiamin: 18
     pantothenicAcid: 18
-    iron: 18
+    iron: 17
     vitB6: 15
     selenium: 14
     potassium: 12
@@ -145,14 +145,14 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.724
+    load: 6.201
     ratios:
       oligos: 5.324
       fructose: 1.674
-      polyols: 1.125
+      polyols: 0.08
       lactose: 0
     perServing:
       fructan_g: 0.472
@@ -160,7 +160,7 @@ nutrition:
       excessFructose_g: 0.251
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.225
+      mannitol_g: 0.016
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

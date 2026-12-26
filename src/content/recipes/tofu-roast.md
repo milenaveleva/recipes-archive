@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 18
     milliliters: 19.71568
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium yellow onion, diced
@@ -165,24 +165,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2281
-    protein_g: 28.8
-    fat_g: 15.3
-    satFat_g: 2.3
-    carbs_g: 79.5
-    fiber_g: 8.9
-    sugar_g: 12.7
+    energyKcal: 537
+    energyKj: 2245
+    protein_g: 28.6
+    fat_g: 15.2
+    satFat_g: 2.4
+    carbs_g: 75.6
+    fiber_g: 8.8
+    sugar_g: 12.6
     sodium_mg: 672
-    availableCarb_g: 70.5
+    availableCarb_g: 66.8
   glycemic:
     gi: 66
-    gl: 47
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 1
@@ -195,23 +195,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.2
-    nr: 49.7
-    lim: 10.5
+    nrf: 39.5
+    nr: 50.2
+    lim: 10.7
     penalties:
-      satFat: 2.1
-      freeSugar: 3
+      satFat: 2.2
+      freeSugar: 3.1
       sodium: 5.4
     coverage: 1
     energySources:
-      - name: "russet potatoes"
-        pct: 27
       - name: "extra-firm tofu"
-        pct: 26
+        pct: 29
+      - name: "russet potatoes"
+        pct: 25
       - name: "whole-wheat breadcrumbs"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -223,35 +223,35 @@ nutrition:
     vitB6: 51
     magnesium: 35
     phosphorus: 35
-    iron: 34
+    iron: 33
     niacin: 29
     zinc: 29
     potassium: 26
     riboflavin: 21
     folate: 21
     pantothenicAcid: 19
-    vitE: 13
-    vitK: 13
     vitC: 12
+    vitE: 12
+    vitK: 12
   processing:
-    minimallyProcessedPct: 53.5
-    ultraProcessedPct: 19.4
+    minimallyProcessedPct: 51.8
+    ultraProcessedPct: 18.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.092
+    load: 13.099
     ratios:
-      oligos: 11.56
-      fructose: 3.063
-      polyols: 0
+      oligos: 11.565
+      fructose: 3.068
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 2.114
-      gos_g: 0.348
-      excessFructose_g: 0.459
+      gos_g: 0.349
+      excessFructose_g: 0.46
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -261,6 +261,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

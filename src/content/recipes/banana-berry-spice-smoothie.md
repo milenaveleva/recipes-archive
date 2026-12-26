@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -69,15 +69,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 824
+    energyKcal: 192
+    energyKj: 805
     protein_g: 3.9
-    fat_g: 1.4
+    fat_g: 1.3
     satFat_g: 0.5
     carbs_g: 47.2
-    fiber_g: 10.8
-    sugar_g: 25.6
-    sodium_mg: 192
+    fiber_g: 10.9
+    sugar_g: 26
+    sodium_mg: 191
     availableCarb_g: 35
   glycemic:
     gi: 43
@@ -94,36 +94,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 85.2
-    nr: 100.8
-    lim: 15.5
+    score: 9
+    band: excellent
+    nrf: 94.9
+    nr: 110.9
+    lim: 16
     penalties:
       satFat: 1.2
-      freeSugar: 10.1
-      sodium: 4.2
+      freeSugar: 10.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 53
+        pct: 57
       - name: "frozen raspberries"
-        pct: 17
+        pct: 15
       - name: "coconut water"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 83
+    vitC: 98
     manganese: 58
     vitB6: 33
     copper: 29
     magnesium: 24
-    potassium: 23
+    potassium: 24
     riboflavin: 18
     pantothenicAcid: 15
     folate: 15
@@ -138,18 +138,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.36
+    load: 6.694
     ratios:
       oligos: 2.228
-      fructose: 6.933
-      polyols: 0.313
+      fructose: 5.183
+      polyols: 0.397
       lactose: 0
     perServing:
       fructan_g: 0.457
       gos_g: 0.012
-      excessFructose_g: 1.04
+      excessFructose_g: 0.777
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0.063
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
@@ -157,8 +157,10 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

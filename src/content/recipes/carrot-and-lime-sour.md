@@ -55,8 +55,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 481
+    energyKcal: 125
+    energyKj: 522
     protein_g: 0.8
     fat_g: 0.1
     satFat_g: 0
@@ -75,37 +75,39 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: E
-    points: 13
+    points: 14
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40
-    nr: 86.6
-    lim: 46.6
+    nrf: 36.9
+    nr: 79.7
+    lim: 42.9
     penalties:
       satFat: 0.1
-      freeSugar: 44.8
-      sodium: 1.7
+      freeSugar: 41.3
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "honey"
         pct: 74
       - name: "carrot juice"
-        pct: 22
+        pct: 20
+      - name: "lime juice"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 66
     vitC: 13
   processing:
-    minimallyProcessedPct: 78.4
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -113,14 +115,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.765
+    load: 11.768
     ratios:
-      oligos: 0.754
+      oligos: 0.761
       fructose: 9.701
       polyols: 1.686
       lactose: 0
     perServing:
-      fructan_g: 0.146
+      fructan_g: 0.147
       gos_g: 0.005
       excessFructose_g: 1.455
       lactose_g: 0
@@ -132,7 +134,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

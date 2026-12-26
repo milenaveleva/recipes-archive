@@ -23,7 +23,7 @@ ingredients:
     note: for the dish
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
@@ -83,8 +83,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 164
-    energyKj: 684
-    protein_g: 5.5
+    energyKj: 685
+    protein_g: 5.4
     fat_g: 10.3
     satFat_g: 2.4
     carbs_g: 12.8
@@ -112,10 +112,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.1
-    nr: 41.5
+    score: 4
+    band: low
+    nrf: 31.9
+    nr: 41.3
     lim: 9.4
     penalties:
       satFat: 7.4
@@ -128,7 +128,7 @@ nutrition:
       - name: "russet potatoes"
         pct: 31
       - name: "Gruyère cheese"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -137,7 +137,7 @@ nutrition:
     copper: 14
   processing:
     minimallyProcessedPct: 31.5
-    ultraProcessedPct: 47.8
+    ultraProcessedPct: 48.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

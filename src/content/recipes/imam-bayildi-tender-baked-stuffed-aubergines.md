@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp honey
@@ -131,16 +131,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1360
-    protein_g: 5.7
+    energyKcal: 320
+    energyKj: 1341
+    protein_g: 5.5
     fat_g: 21.2
-    satFat_g: 3
-    carbs_g: 33.7
-    fiber_g: 12.6
-    sugar_g: 19
-    sodium_mg: 596
-    availableCarb_g: 20.8
+    satFat_g: 3.3
+    carbs_g: 33.3
+    fiber_g: 12.5
+    sugar_g: 18.6
+    sodium_mg: 595
+    availableCarb_g: 20.5
   glycemic:
     gi: 22
     gl: 5
@@ -156,26 +156,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 7
-    band: high
-    nrf: 46.7
-    nr: 59.8
-    lim: 13.1
+    score: 6
+    band: moderate
+    nrf: 45.7
+    nr: 59.5
+    lim: 13.8
     penalties:
-      satFat: 4.6
+      satFat: 5.2
       freeSugar: 0.5
-      sodium: 8
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 57
       - name: "aubergines"
-        pct: 23
+        pct: 21
       - name: "onions"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -185,7 +185,7 @@ nutrition:
     manganese: 45
     copper: 44
     vitC: 38
-    vitE: 32
+    vitE: 30
     vitB6: 29
     potassium: 26
     folate: 22
@@ -194,10 +194,10 @@ nutrition:
     thiamin: 17
     magnesium: 17
     riboflavin: 14
-    iron: 11
     phosphorus: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -205,18 +205,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.705
+    load: 18.88
     ratios:
       oligos: 18.203
       fructose: 1.354
-      polyols: 1.65
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 3.462
       gos_g: 0.178
       excessFructose_g: 0.203
       lactose_g: 0
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

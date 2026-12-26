@@ -144,24 +144,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1706
-    protein_g: 21.7
+    energyKcal: 417
+    energyKj: 1744
+    protein_g: 21.6
     fat_g: 23.4
     satFat_g: 3.2
-    carbs_g: 35.6
+    carbs_g: 34.8
     fiber_g: 9.8
-    sugar_g: 7
+    sugar_g: 6.8
     sodium_mg: 148
-    availableCarb_g: 25.7
+    availableCarb_g: 25
   glycemic:
-    gi: 29
+    gi: 28
     gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: -6
@@ -169,24 +169,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 7
     band: high
-    nrf: 65.8
-    nr: 71.4
-    lim: 5.6
+    nrf: 64.3
+    nr: 69.8
+    lim: 5.5
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 0.2
-      sodium: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 28
+        pct: 25
       - name: "tahini"
         pct: 21
       - name: "pumpkin seeds"
@@ -211,6 +211,7 @@ nutrition:
     vitB6: 20
     vitA: 17
     calcium: 17
+    selenium: 11
   processing:
     minimallyProcessedPct: 98
     ultraProcessedPct: 0
@@ -220,19 +221,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.1
+    load: 6.248
     ratios:
       oligos: 5.514
-      fructose: 0.627
-      polyols: 0.535
+      fructose: 0.632
+      polyols: 0.826
       lactose: 0.009
     perServing:
       fructan_g: 0.744
       gos_g: 0.838
-      excessFructose_g: 0.094
+      excessFructose_g: 0.095
       lactose_g: 0.009
       sorbitol_g: 0.161
-      mannitol_g: 0.053
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -242,7 +243,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -95,7 +95,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 74
-    energyKj: 308
+    energyKj: 310
     protein_g: 2.8
     fat_g: 0.5
     satFat_g: 0.1
@@ -126,8 +126,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 228.7
-    nr: 231.2
+    nrf: 227.8
+    nr: 230.3
     lim: 2.5
     penalties:
       satFat: 0.9
@@ -140,7 +140,7 @@ nutrition:
       - name: "plum tomatoes"
         pct: 28
       - name: "onion"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

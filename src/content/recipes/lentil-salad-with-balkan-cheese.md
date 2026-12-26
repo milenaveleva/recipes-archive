@@ -126,7 +126,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -140,24 +140,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1812
-    protein_g: 22
+    energyKcal: 422
+    energyKj: 1767
+    protein_g: 21.8
     fat_g: 22.3
-    satFat_g: 8.9
-    carbs_g: 38.4
+    satFat_g: 9
+    carbs_g: 37.2
     fiber_g: 6.8
     sugar_g: 4.2
     sodium_mg: 1184
-    availableCarb_g: 31.3
+    availableCarb_g: 30.1
   glycemic:
-    gi: 30
+    gi: 29
     gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 4
@@ -172,21 +172,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29
-    nr: 51.3
-    lim: 22.3
+    nrf: 29.7
+    nr: 52.7
+    lim: 23.1
     penalties:
-      satFat: 10.2
+      satFat: 10.7
       freeSugar: 0.2
-      sodium: 11.9
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "black beluga lentils"
-        pct: 41
+        pct: 39
       - name: "Balkan white cheese"
-        pct: 31
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -197,21 +197,21 @@ nutrition:
     vitB12: 35
     copper: 35
     thiamin: 33
-    vitK: 32
     vitB6: 32
+    vitK: 31
     zinc: 28
     pantothenicAcid: 27
     phosphorus: 25
     iron: 24
     calcium: 20
-    vitE: 16
+    vitE: 17
     vitA: 15
     selenium: 14
     niacin: 12
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 68
+    minimallyProcessedPct: 67
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -219,28 +219,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.453
+    load: 7.401
     ratios:
-      oligos: 6.82
+      oligos: 6.822
       fructose: 1.048
-      polyols: 0.204
+      polyols: 0.095
       lactose: 0.015
     perServing:
       fructan_g: 1.1
       gos_g: 0.492
       excessFructose_g: 0.157
       lactose_g: 0.015
-      sorbitol_g: 0.028
-      mannitol_g: 0.013
+      sorbitol_g: 0.019
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

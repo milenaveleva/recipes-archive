@@ -78,8 +78,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1127
+    energyKcal: 267
+    energyKj: 1116
     protein_g: 17.1
     fat_g: 12.4
     satFat_g: 5
@@ -110,21 +110,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.3
-    nr: 75
-    lim: 13.7
+    nrf: 61.6
+    nr: 75.5
+    lim: 13.8
     penalties:
-      satFat: 9.2
+      satFat: 9.3
       freeSugar: 0.8
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 35
+        pct: 36
       - name: "slices whole-grain bread"
-        pct: 28
+        pct: 27
       - name: "marinated tofu"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -136,9 +136,9 @@ nutrition:
     thiamin: 16
     pantothenicAcid: 16
     vitK: 15
-    vitE: 14
     niacin: 14
     magnesium: 14
+    vitE: 13
     vitB6: 13
     iron: 12
     phosphorus: 12
@@ -146,34 +146,33 @@ nutrition:
     potassium: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 58.1
-    ultraProcessedPct: 28.1
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 27
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.981
+    load: 6.661
     ratios:
-      oligos: 1.724
+      oligos: 1.734
       fructose: 2.28
-      polyols: 0.9
+      polyols: 2.575
       lactose: 1.878
     perServing:
-      fructan_g: 0.299
+      fructan_g: 0.301
       gos_g: 0.109
       excessFructose_g: 0.342
       lactose_g: 1.878
-      sorbitol_g: 0
-      mannitol_g: 0.18
+      sorbitol_g: 0.097
+      mannitol_g: 0.933
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

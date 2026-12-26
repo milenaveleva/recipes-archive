@@ -113,8 +113,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 977
+    energyKcal: 236
+    energyKj: 986
     protein_g: 3.7
     fat_g: 11
     satFat_g: 1.2
@@ -144,12 +144,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11
-    nr: 23.8
-    lim: 12.8
+    nrf: 10.9
+    nr: 23.5
+    lim: 12.6
     penalties:
       satFat: 2.5
-      freeSugar: 7.2
+      freeSugar: 7.1
       sodium: 3
     coverage: 0.9
     energySources:
@@ -157,7 +157,7 @@ nutrition:
         pct: 33
       - name: "brown rice flour"
         pct: 25
-      - name: "fine cornmeal"
+      - name: "honey"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -172,22 +172,22 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.282
+    load: 3.615
     ratios:
-      oligos: 0.508
+      oligos: 0.509
       fructose: 2.96
-      polyols: 0.068
+      polyols: 0.4
       lactose: 0
     perServing:
       fructan_g: 0.088
       gos_g: 0.028
       excessFructose_g: 0.444
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.014
+      sorbitol_g: 0.01
+      mannitol_g: 0.07
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

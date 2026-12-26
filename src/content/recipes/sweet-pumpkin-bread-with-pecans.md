@@ -108,7 +108,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 vanilla pod
@@ -139,11 +139,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2283
+    energyKcal: 550
+    energyKj: 2302
     protein_g: 11.7
     fat_g: 30.1
-    satFat_g: 3.9
+    satFat_g: 4.1
     carbs_g: 62.4
     fiber_g: 8.9
     sugar_g: 25.2
@@ -159,7 +159,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -173,17 +173,17 @@ nutrition:
     band: poor
     nrf: 17.6
     nr: 29.9
-    lim: 12.2
+    lim: 12.3
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 7.5
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 28
+        pct: 26
       - name: "pecans"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -193,20 +193,19 @@ nutrition:
     copper: 52
     phosphorus: 31
     selenium: 29
-    vitE: 26
+    vitE: 28
     zinc: 24
     thiamin: 23
     magnesium: 22
     niacin: 17
-    iron: 17
     riboflavin: 16
     vitB6: 16
+    iron: 16
     pantothenicAcid: 15
     vitA: 12
     choline: 12
     calcium: 12
     potassium: 12
-    vitK: 10
     folate: 10
   processing:
     minimallyProcessedPct: 93.7
@@ -237,6 +236,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

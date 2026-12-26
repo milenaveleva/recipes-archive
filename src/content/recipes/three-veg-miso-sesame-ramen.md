@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g pak choi, halved, white bases and green tops separated
@@ -180,24 +180,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1926
+    energyKcal: 458
+    energyKj: 1915
     protein_g: 17.2
     fat_g: 13.4
-    satFat_g: 1.9
-    carbs_g: 77.2
-    fiber_g: 15.9
-    sugar_g: 16.8
+    satFat_g: 2.1
+    carbs_g: 75.2
+    fiber_g: 15.8
+    sugar_g: 16.7
     sodium_mg: 813
-    availableCarb_g: 61.2
+    availableCarb_g: 59.2
   glycemic:
     gi: 46
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -2
@@ -205,24 +205,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 7
     band: high
-    nrf: 62.4
-    nr: 72.8
-    lim: 10.5
+    nrf: 62.7
+    nr: 73.4
+    lim: 10.6
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.7
       sodium: 7.7
     coverage: 1
     energySources:
       - name: "whole-wheat noodle nests"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 13
       - name: "white miso"
@@ -235,22 +235,22 @@ nutrition:
     copper: 93
     vitK: 87
     vitC: 67
+    vitB6: 59
     niacin: 54
     folate: 49
     magnesium: 46
+    riboflavin: 40
+    thiamin: 39
     vitA: 36
     pantothenicAcid: 36
-    vitB6: 36
     phosphorus: 36
     potassium: 36
     zinc: 33
-    riboflavin: 31
-    thiamin: 30
     iron: 27
-    vitE: 17
+    vitE: 18
     calcium: 14
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -258,30 +258,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.714
+    load: 9.512
     ratios:
-      oligos: 4.742
-      fructose: 2.512
-      polyols: 4.831
+      oligos: 4.738
+      fructose: 2.462
+      polyols: 4.682
       lactose: 0
     perServing:
       fructan_g: 0.931
       gos_g: 0.095
-      excessFructose_g: 0.377
+      excessFructose_g: 0.369
       lactose_g: 0
-      sorbitol_g: 0.243
-      mannitol_g: 1.69
+      sorbitol_g: 0.105
+      mannitol_g: 1.768
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -227,19 +227,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1926
-    protein_g: 13.3
-    fat_g: 4.4
+    energyKcal: 452
+    energyKj: 1893
+    protein_g: 13.1
+    fat_g: 4.3
     satFat_g: 0.3
-    carbs_g: 100.1
-    fiber_g: 11.1
-    sugar_g: 19.4
+    carbs_g: 95.9
+    fiber_g: 10.9
+    sugar_g: 19
     sodium_mg: 471
-    availableCarb_g: 88.5
+    availableCarb_g: 84.5
   glycemic:
     gi: 47
-    gl: 42
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
@@ -247,7 +247,7 @@ nutrition:
     measuredGiPct: 3
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -259,9 +259,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.6
-    nr: 70.4
-    lim: 5.9
+    nrf: 65.4
+    nr: 71.4
+    lim: 6
     penalties:
       satFat: 0.3
       freeSugar: 1.1
@@ -269,10 +269,10 @@ nutrition:
     coverage: 0.71
     energySources:
       - name: "brown rice rotini"
-        pct: 64
+        pct: 63
       - name: "jarred crushed tomatoes"
-        pct: 13
-      - name: "red onion"
+        pct: 14
+      - name: "tomato paste"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -296,7 +296,7 @@ nutrition:
     phosphorus: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 81.4
+    minimallyProcessedPct: 79.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -304,19 +304,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.96
+    load: 27.092
     ratios:
-      oligos: 24.098
-      fructose: 4.919
-      polyols: 0.805
+      oligos: 24.101
+      fructose: 4.847
+      polyols: 1.136
       lactose: 0
     perServing:
       fructan_g: 4.548
       gos_g: 0.289
-      excessFructose_g: 0.738
+      excessFructose_g: 0.727
       lactose_g: 0
-      sorbitol_g: 0.028
-      mannitol_g: 0.294
+      sorbitol_g: 0.046
+      mannitol_g: 0.409
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

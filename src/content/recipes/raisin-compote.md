@@ -61,16 +61,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 178
+    energyKcal: 40
+    energyKj: 167
     protein_g: 0.3
     fat_g: 0
     satFat_g: 0
-    carbs_g: 11
-    fiber_g: 0.4
-    sugar_g: 9.9
+    carbs_g: 9.8
+    fiber_g: 0.3
+    sugar_g: 8.9
     sodium_mg: 3
-    availableCarb_g: 10.6
+    availableCarb_g: 9.5
   glycemic:
     gi: 58
     gl: 6
@@ -80,8 +80,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -92,25 +92,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.8
-    nr: 14
-    lim: 23.8
+    nrf: -11.1
+    nr: 14.2
+    lim: 25.3
     penalties:
       satFat: 0.1
-      freeSugar: 23.4
+      freeSugar: 24.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "raisins"
-        pct: 53
+        pct: 49
       - name: "honey"
-        pct: 36
+        pct: 42
       - name: "red grape juice"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 91.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -137,7 +137,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

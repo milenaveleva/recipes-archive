@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 188
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 eggs
@@ -72,7 +72,7 @@ ingredients:
     group: Main ingredients
     item: zest of 1½ lemons
     grams: 4
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 250 g whole-wheat flour
@@ -103,15 +103,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1645
-    energyKj: 6884
-    protein_g: 27.3
+    energyKcal: 1651
+    energyKj: 6910
+    protein_g: 27.4
     fat_g: 108.5
-    satFat_g: 23.6
-    carbs_g: 149.2
-    fiber_g: 15.7
+    satFat_g: 24.4
+    carbs_g: 149.3
+    fiber_g: 15.8
     sugar_g: 76.7
-    sodium_mg: 343
+    sodium_mg: 342
     availableCarb_g: 133.5
   glycemic:
     gi: 60
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.1
-    nr: 22.3
-    lim: 17.2
+    nrf: 5.2
+    nr: 22.6
+    lim: 17.4
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 9.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "ground walnuts"
         pct: 21
       - name: "dark chocolate"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,15 +157,15 @@ nutrition:
     phosphorus: 73
     selenium: 68
     magnesium: 67
-    iron: 64
-    vitE: 57
+    vitE: 64
+    iron: 63
     zinc: 55
     thiamin: 36
-    riboflavin: 33
+    riboflavin: 34
     vitB6: 31
-    vitK: 29
     pantothenicAcid: 29
     choline: 29
+    vitK: 28
     calcium: 28
     niacin: 27
     vitB12: 21
@@ -173,24 +173,24 @@ nutrition:
     potassium: 20
     vitA: 10
   processing:
-    minimallyProcessedPct: 74.5
-    ultraProcessedPct: 18.2
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 17.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.841
+    load: 20.847
     ratios:
-      oligos: 6.994
-      fructose: 17.344
+      oligos: 6.988
+      fructose: 17.353
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.395
+      fructan_g: 1.394
       gos_g: 0.39
-      excessFructose_g: 2.602
+      excessFructose_g: 2.603
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

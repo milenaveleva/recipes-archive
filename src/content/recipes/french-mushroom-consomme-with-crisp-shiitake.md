@@ -100,9 +100,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1⅓ tbsp extra virgin olive oil
@@ -112,7 +112,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 18
     milliliters: 19.710804399999997
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 sprigs thyme, fresh
@@ -148,18 +148,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 488
-    protein_g: 1.9
-    fat_g: 10.3
-    satFat_g: 1.5
-    carbs_g: 5.7
+    energyKcal: 116
+    energyKj: 486
+    protein_g: 1.8
+    fat_g: 9.9
+    satFat_g: 1.6
+    carbs_g: 5.6
     fiber_g: 1.2
-    sugar_g: 3
+    sugar_g: 2.9
     sodium_mg: 766
-    availableCarb_g: 4.5
+    availableCarb_g: 4.4
   glycemic:
-    gi: 22
+    gi: 23
     gl: 1
     giBand: low
     glBand: low
@@ -173,28 +173,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 1
     band: poor
-    nrf: 2.3
-    nr: 38.3
-    lim: 36
+    nrf: 0.2
+    nr: 36.6
+    lim: 36.5
     penalties:
-      satFat: 6.3
+      satFat: 6.7
       freeSugar: 1.1
-      sodium: 28.6
+      sodium: 28.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 76
+        pct: 74
       - name: "vegetable stock"
-        pct: 10
+        pct: 11
       - name: "cremini mushrooms"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -204,9 +204,8 @@ nutrition:
     pantothenicAcid: 17
     selenium: 14
     niacin: 12
-    vitE: 10
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,28 +213,28 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.51
+    load: 4.58
     ratios:
-      oligos: 3.845
+      oligos: 3.855
       fructose: 0.103
-      polyols: 1.226
+      polyols: 1.348
       lactose: 0
     perServing:
       fructan_g: 0.742
-      gos_g: 0.027
+      gos_g: 0.029
       excessFructose_g: 0.015
       lactose_g: 0
-      sorbitol_g: 0.028
-      mannitol_g: 0.462
+      sorbitol_g: 0.032
+      mannitol_g: 0.508
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

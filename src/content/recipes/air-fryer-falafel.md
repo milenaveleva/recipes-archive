@@ -122,23 +122,23 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1170
-    protein_g: 14.5
+    energyKcal: 263
+    energyKj: 1100
+    protein_g: 14.2
     fat_g: 5.2
-    satFat_g: 0.5
-    carbs_g: 46.3
+    satFat_g: 0.6
+    carbs_g: 44.6
     fiber_g: 9.4
-    sugar_g: 8.3
+    sugar_g: 8
     sodium_mg: 82
-    availableCarb_g: 36.9
+    availableCarb_g: 35.2
   glycemic:
-    gi: 39
+    gi: 40
     gl: 14
     giBand: low
     glBand: low
@@ -147,29 +147,29 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -8
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.9
-    nr: 48.2
-    lim: 2.2
+    score: 7
+    band: high
+    nrf: 48.7
+    nr: 51.1
+    lim: 2.4
     penalties:
-      satFat: 1
+      satFat: 1.1
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 90
+        pct: 89
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -177,7 +177,7 @@ nutrition:
     vitK: 79
     folate: 44
     copper: 39
-    iron: 21
+    iron: 20
     phosphorus: 20
     thiamin: 17
     zinc: 17
@@ -200,7 +200,7 @@ nutrition:
     ratios:
       oligos: 12.55
       fructose: 0.03
-      polyols: 0.003
+      polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 2.17
@@ -213,7 +213,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

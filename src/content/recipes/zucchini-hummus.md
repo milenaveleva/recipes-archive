@@ -30,9 +30,9 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 9
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 25 g tahini
@@ -55,11 +55,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 617
+    energyKcal: 158
+    energyKj: 661
     protein_g: 4.8
-    fat_g: 11.1
-    satFat_g: 1.6
+    fat_g: 11.7
+    satFat_g: 1.8
     carbs_g: 10
     fiber_g: 3.3
     sugar_g: 5.1
@@ -80,26 +80,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 7
     band: high
-    nrf: 61.5
-    nr: 67.8
-    lim: 6.3
+    nrf: 57.7
+    nr: 64
+    lim: 6.4
     penalties:
-      satFat: 5.5
+      satFat: 5.7
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 29
       - name: "zucchini"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -116,6 +116,7 @@ nutrition:
     magnesium: 12
     potassium: 12
     zinc: 11
+    vitK: 10
     niacin: 10
   processing:
     minimallyProcessedPct: 100
@@ -128,14 +129,14 @@ nutrition:
     lowFodmap: false
     load: 6.108
     ratios:
-      oligos: 3.868
-      fructose: 4.174
+      oligos: 3.86
+      fructose: 4.178
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.715
+      fructan_g: 0.714
       gos_g: 0.132
-      excessFructose_g: 0.626
+      excessFructose_g: 0.627
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

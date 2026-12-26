@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 55 g chocolate, unsweetened, finely chopped
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 55 g cream cheese
@@ -138,7 +138,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 40 g red and white peppermint candies, crushed
@@ -154,8 +154,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
+    energyKcal: 164
+    energyKj: 684
     protein_g: 1.9
     fat_g: 9.9
     satFat_g: 2.9
@@ -185,29 +185,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.4
-    nr: 16.9
-    lim: 24.2
+    nrf: -7
+    nr: 16.5
+    lim: 23.5
     penalties:
-      satFat: 9.2
-      freeSugar: 14.7
+      satFat: 9
+      freeSugar: 14.1
       sodium: 0.4
     coverage: 0.81
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 23
       - name: "honey"
+        pct: 23
+      - name: "extra virgin olive oil"
         pct: 22
       - name: "semisweet chocolate"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 14
     manganese: 13
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 20.5
+    minimallyProcessedPct: 73.4
+    ultraProcessedPct: 22
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -73,16 +73,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 501
-    protein_g: 2.4
+    energyKcal: 123
+    energyKj: 513
+    protein_g: 2.3
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 25.7
-    fiber_g: 1.8
+    carbs_g: 25.1
+    fiber_g: 1.7
     sugar_g: 13.5
     sodium_mg: 51
-    availableCarb_g: 24
+    availableCarb_g: 23.4
   glycemic:
     gi: 67
     gl: 16
@@ -90,7 +90,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 79
   nutriScore:
     grade: C
     points: 3
@@ -98,25 +98,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.4
-    nr: 57.7
-    lim: 17.4
+    nrf: 39.2
+    nr: 56.2
+    lim: 17
     penalties:
       satFat: 0.9
-      freeSugar: 14.6
+      freeSugar: 14.3
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 45
+        pct: 44
       - name: "honey"
-        pct: 27
+        pct: 29
       - name: "agar powder"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -130,8 +130,8 @@ nutrition:
     vitE: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 54.5
-    ultraProcessedPct: 45.5
+    minimallyProcessedPct: 55.6
+    ultraProcessedPct: 44.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

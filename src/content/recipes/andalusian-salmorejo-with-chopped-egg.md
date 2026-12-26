@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp white wine vinegar
@@ -72,11 +72,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1614
+    energyKcal: 384
+    energyKj: 1608
     protein_g: 10.1
     fat_g: 27.8
-    satFat_g: 4.4
+    satFat_g: 4.8
     carbs_g: 26.1
     fiber_g: 5.3
     sugar_g: 8.3
@@ -97,37 +97,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 5
     band: moderate
-    nrf: 38.5
-    nr: 47.4
-    lim: 8.9
+    nrf: 38.8
+    nr: 48.3
+    lim: 9.4
     penalties:
-      satFat: 5.7
+      satFat: 6.2
       freeSugar: 0.7
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 54
+        pct: 55
       - name: "whole-wheat bread"
-        pct: 24
+        pct: 23
       - name: "ripe tomatoes"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 48
-    vitE: 40
+    vitE: 44
     vitC: 38
     selenium: 32
-    vitK: 31
-    copper: 28
+    vitK: 30
+    copper: 29
     thiamin: 21
     niacin: 20
     vitB6: 20
@@ -136,14 +136,14 @@ nutrition:
     pantothenicAcid: 16
     folate: 16
     choline: 16
-    potassium: 16
     phosphorus: 15
+    potassium: 15
     magnesium: 14
     zinc: 13
-    iron: 12
+    iron: 11
   processing:
-    minimallyProcessedPct: 75.5
-    ultraProcessedPct: 24.5
+    minimallyProcessedPct: 76.6
+    ultraProcessedPct: 23.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -169,7 +169,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

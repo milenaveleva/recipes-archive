@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -96,16 +96,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1822
-    protein_g: 15.5
-    fat_g: 17.7
-    satFat_g: 2.7
-    carbs_g: 56.2
-    fiber_g: 9.1
-    sugar_g: 12.1
+    energyKcal: 424
+    energyKj: 1773
+    protein_g: 15.3
+    fat_g: 17.6
+    satFat_g: 3
+    carbs_g: 55.5
+    fiber_g: 9
+    sugar_g: 11.6
     sodium_mg: 1158
-    availableCarb_g: 47.1
+    availableCarb_g: 46.6
   glycemic:
     gi: 59
     gl: 28
@@ -113,7 +113,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: B
     points: 1
@@ -129,29 +129,29 @@ nutrition:
     score: 5
     band: moderate
     nrf: 35.9
-    nr: 52.6
-    lim: 16.6
+    nr: 53.3
+    lim: 17.4
     penalties:
-      satFat: 3.1
-      freeSugar: 1.9
-      sodium: 11.6
+      satFat: 3.5
+      freeSugar: 2
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 29
       - name: "ripe tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 112
-    vitK: 53
+    vitK: 52
     selenium: 48
     copper: 47
     thiamin: 44
-    vitE: 38
+    vitE: 37
     niacin: 37
     vitC: 33
     vitB6: 28
@@ -160,29 +160,29 @@ nutrition:
     riboflavin: 21
     zinc: 21
     pantothenicAcid: 20
-    iron: 20
+    iron: 19
     folate: 18
     potassium: 18
     calcium: 16
     vitA: 14
   processing:
-    minimallyProcessedPct: 39.5
-    ultraProcessedPct: 57.9
+    minimallyProcessedPct: 40.4
+    ultraProcessedPct: 56.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.411
+    load: 15.419
     ratios:
-      oligos: 10.782
+      oligos: 10.79
       fructose: 9.249
       polyols: 0
       lactose: 0.01
     perServing:
       fructan_g: 2.035
-      gos_g: 0.27
+      gos_g: 0.272
       excessFructose_g: 1.387
       lactose_g: 0.01
       sorbitol_g: 0

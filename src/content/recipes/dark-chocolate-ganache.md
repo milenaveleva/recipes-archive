@@ -36,8 +36,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 433
+    energyKcal: 113
+    energyKj: 472
     protein_g: 1.3
     fat_g: 7.3
     satFat_g: 2.5
@@ -67,19 +67,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.9
-    nr: 23.1
-    lim: 12.2
+    nrf: 10
+    nr: 21.2
+    lim: 11.2
     penalties:
-      satFat: 12
+      satFat: 11
       freeSugar: 0
       sodium: 0.2
     coverage: 0.47
     energySources:
       - name: "semisweet chocolate"
-        pct: 78
+        pct: 80
       - name: "plant-based cooking cream"
-        pct: 22
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:

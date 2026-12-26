@@ -166,13 +166,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1022
+    energyKcal: 254
+    energyKj: 1064
     protein_g: 4.1
     fat_g: 6.6
     satFat_g: 0.5
     carbs_g: 46.9
-    fiber_g: 4.5
+    fiber_g: 4.4
     sugar_g: 11.9
     sodium_mg: 540
     availableCarb_g: 42.5
@@ -198,49 +198,49 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 57.5
-    lim: 13.8
+    nrf: 42.5
+    nr: 55.9
+    lim: 13.4
     penalties:
       satFat: 1
-      freeSugar: 3.2
-      sodium: 9.6
+      freeSugar: 3.3
+      sodium: 9.2
     coverage: 0.63
     energySources:
       - name: "gluten-free hot-dog buns"
-        pct: 74
+        pct: 76
       - name: "carrots"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 74
-    vitC: 12
+    vitC: 14
     vitK: 12
+    potassium: 11
     vitB6: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 19.3
-    ultraProcessedPct: 74
+    minimallyProcessedPct: 18
+    ultraProcessedPct: 76.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.454
+    load: 7.243
     ratios:
-      oligos: 5.636
+      oligos: 5.667
       fructose: 0.813
-      polyols: 0.823
+      polyols: 2.34
       lactose: 0
     perServing:
-      fructan_g: 1.065
-      gos_g: 0.172
+      fructan_g: 1.068
+      gos_g: 0.174
       excessFructose_g: 0.122
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.163
+      sorbitol_g: 0.089
+      mannitol_g: 0.847
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -248,7 +248,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

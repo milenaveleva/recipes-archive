@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil, for greasing the dish
@@ -87,7 +87,7 @@ ingredients:
     note: for greasing the dish
     grams: 20
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -133,11 +133,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2187
-    protein_g: 21.2
+    energyKcal: 519
+    energyKj: 2172
+    protein_g: 20.6
     fat_g: 23.9
-    satFat_g: 9.8
+    satFat_g: 9.9
     carbs_g: 60
     fiber_g: 9
     sugar_g: 7.8
@@ -153,7 +153,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -165,26 +165,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 53.5
-    lim: 12.2
+    nrf: 41.2
+    nr: 53.6
+    lim: 12.5
     penalties:
-      satFat: 9.3
+      satFat: 9.5
       freeSugar: 0
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "waxy-floury potatoes"
-        pct: 37
+        pct: 36
       - name: "Trappista cheese"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 104
-    vitK: 67
+    vitK: 66
     vitC: 62
     selenium: 62
     vitB6: 58
@@ -201,42 +201,42 @@ nutrition:
     folate: 23
     iron: 23
     vitB12: 17
-    vitE: 15
+    vitE: 14
     vitA: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 64.3
-    ultraProcessedPct: 7.5
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 7.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.226
+    load: 18.368
     ratios:
       oligos: 15.676
       fructose: 0.499
-      polyols: 4.445
+      polyols: 4.729
       lactose: 0.158
     perServing:
       fructan_g: 2.828
       gos_g: 0.388
       excessFructose_g: 0.075
       lactose_g: 0.158
-      sorbitol_g: 0.099
-      mannitol_g: 1.679
+      sorbitol_g: 0.098
+      mannitol_g: 1.793
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 49.2844044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 85 g quinoa, dry
@@ -122,24 +122,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1637
-    protein_g: 15.6
-    fat_g: 19.4
-    satFat_g: 2.3
-    carbs_g: 43.9
+    energyKcal: 388
+    energyKj: 1624
+    protein_g: 15.3
+    fat_g: 19.3
+    satFat_g: 2.4
+    carbs_g: 42.4
     fiber_g: 8
-    sugar_g: 9.4
+    sugar_g: 9.2
     sodium_mg: 242
-    availableCarb_g: 35.9
+    availableCarb_g: 34.4
   glycemic:
-    gi: 40
+    gi: 39
     gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -2
@@ -154,21 +154,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 49.6
-    lim: 5.9
+    nrf: 44
+    nr: 50.1
+    lim: 6.1
     penalties:
-      satFat: 2.9
+      satFat: 3.1
       freeSugar: 0.3
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "hulled hemp seeds"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -182,8 +182,8 @@ nutrition:
     zinc: 27
     vitK: 23
     vitB6: 23
-    vitE: 20
-    iron: 20
+    vitE: 21
+    iron: 19
     potassium: 17
     niacin: 15
     riboflavin: 13
@@ -197,19 +197,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.773
+    load: 15.776
     ratios:
       oligos: 14.793
-      fructose: 1.56
-      polyols: 0.391
+      fructose: 1.825
+      polyols: 0.131
       lactose: 0.01
     perServing:
       fructan_g: 2.65
       gos_g: 0.683
-      excessFructose_g: 0.234
+      excessFructose_g: 0.274
       lactose_g: 0.01
       sorbitol_g: 0.006
-      mannitol_g: 0.072
+      mannitol_g: 0.02
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -217,11 +217,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

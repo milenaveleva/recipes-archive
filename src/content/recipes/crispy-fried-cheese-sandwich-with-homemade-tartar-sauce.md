@@ -99,15 +99,15 @@ ingredients:
     milliliters: 200
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.15
+    eatenFraction: 0.117
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1036
-    energyKj: 4333
-    protein_g: 53.3
-    fat_g: 59.2
-    satFat_g: 26.6
+    energyKcal: 984
+    energyKj: 4116
+    protein_g: 52.1
+    fat_g: 56.2
+    satFat_g: 26.2
     carbs_g: 72.8
     fiber_g: 10.7
     sugar_g: 9.3
@@ -135,19 +135,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20.3
-    nr: 40.2
-    lim: 19.9
+    nrf: 19.7
+    nr: 40.5
+    lim: 20.8
     penalties:
-      satFat: 12.8
-      freeSugar: 0.9
-      sodium: 6.1
+      satFat: 13.3
+      freeSugar: 1
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 38
+        pct: 40
       - name: "slices whole-grain sourdough bread"
-        pct: 19
+        pct: 20
       - name: "whole-wheat breadcrumbs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,11 +158,11 @@ nutrition:
     phosphorus: 84
     calcium: 80
     zinc: 70
-    vitE: 67
     riboflavin: 67
     vitB12: 60
     copper: 58
     thiamin: 52
+    vitE: 51
     niacin: 42
     magnesium: 40
     pantothenicAcid: 39
@@ -174,7 +174,7 @@ nutrition:
     potassium: 15
     vitK: 13
   processing:
-    minimallyProcessedPct: 28.5
+    minimallyProcessedPct: 26.8
     ultraProcessedPct: 33.6
     band: highly-processed
     method: NOVA (energy-weighted)
@@ -182,17 +182,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.856
+    load: 17.065
     ratios:
       oligos: 13.376
       fructose: 6.08
       polyols: 0
-      lactose: 0.88
+      lactose: 1.298
     perServing:
       fructan_g: 2.439
       gos_g: 0.545
       excessFructose_g: 0.912
-      lactose_g: 0.88
+      lactose_g: 1.298
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

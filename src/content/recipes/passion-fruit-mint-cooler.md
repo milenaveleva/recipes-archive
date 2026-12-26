@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 784
+    energyKcal: 197
+    energyKj: 825
     protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0
@@ -104,25 +104,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -12.6
-    nr: 30.3
-    lim: 42.9
+    nrf: -12
+    nr: 28.8
+    lim: 40.8
     penalties:
       satFat: 0.1
-      freeSugar: 42.3
+      freeSugar: 40.2
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 69
+        pct: 71
       - name: "passion fruit"
-        pct: 19
+        pct: 16
       - name: "purple grape juice"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -131,7 +131,7 @@ nutrition:
     vitC: 18
     copper: 11
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -157,7 +157,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -109,7 +109,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 36 g sesame seeds, toasted
@@ -133,16 +133,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 915
-    protein_g: 3.6
-    fat_g: 14.5
-    satFat_g: 2.1
-    carbs_g: 21.4
-    fiber_g: 4.2
+    energyKcal: 218
+    energyKj: 912
+    protein_g: 3.5
+    fat_g: 14.4
+    satFat_g: 2.2
+    carbs_g: 20.7
+    fiber_g: 4.1
     sugar_g: 3.3
     sodium_mg: 122
-    availableCarb_g: 17.2
+    availableCarb_g: 16.5
   glycemic:
     gi: 47
     gl: 8
@@ -158,25 +158,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 58.7
-    nr: 66
-    lim: 7.3
+    nrf: 59
+    nr: 66.6
+    lim: 7.6
     penalties:
-      satFat: 4.7
+      satFat: 5.1
       freeSugar: 0.1
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 36
+        pct: 37
       - name: "black rice"
-        pct: 27
+        pct: 26
       - name: "sesame seeds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,9 +186,9 @@ nutrition:
     manganese: 44
     vitC: 40
     vitA: 38
+    vitE: 15
     niacin: 15
     copper: 15
-    vitE: 14
     vitB6: 13
     thiamin: 11
     magnesium: 11
@@ -198,30 +198,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.845
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.442
     ratios:
-      oligos: 0.692
+      oligos: 0.695
       fructose: 0.05
-      polyols: 0.258
+      polyols: 1.045
       lactose: 0
     perServing:
-      fructan_g: 0.11
+      fructan_g: 0.111
       gos_g: 0.052
       excessFructose_g: 0.007
       lactose_g: 0
-      sorbitol_g: 0.036
-      mannitol_g: 0.067
+      sorbitol_g: 0.072
+      mannitol_g: 0.346
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

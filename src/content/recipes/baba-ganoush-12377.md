@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp freshly ground black pepper
@@ -72,11 +72,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 433
+    energyKcal: 100
+    energyKj: 420
     protein_g: 2.8
     fat_g: 5
-    satFat_g: 0.7
+    satFat_g: 0.8
     carbs_g: 14.7
     fiber_g: 7.2
     sugar_g: 8.1
@@ -102,23 +102,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65.5
-    nr: 69.4
-    lim: 3.9
+    nrf: 67.7
+    nr: 72.1
+    lim: 4.4
     penalties:
-      satFat: 3.5
+      satFat: 3.9
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "aubergines"
-        pct: 54
+        pct: 51
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "tahini"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -136,21 +136,21 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.693
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.847
     ratios:
       oligos: 0.826
-      fructose: 0.042
-      polyols: 1.237
+      fructose: 0.043
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.152
       gos_g: 0.028
       excessFructose_g: 0.006
       lactose_g: 0
-      sorbitol_g: 0.248
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

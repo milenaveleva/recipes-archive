@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -122,15 +122,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1330
-    protein_g: 29.3
-    fat_g: 18.5
-    satFat_g: 2.2
+    energyKcal: 294
+    energyKj: 1229
+    protein_g: 23.1
+    fat_g: 18.4
+    satFat_g: 2.3
     carbs_g: 10.5
     fiber_g: 3
     sugar_g: 2.4
-    sodium_mg: 346
+    sodium_mg: 345
     availableCarb_g: 7.5
   glycemic:
     gi: 25
@@ -142,7 +142,7 @@ nutrition:
     measuredGiPct: 33
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -152,28 +152,28 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 7
-    band: high
-    nrf: 47.3
-    nr: 55.6
-    lim: 8.3
+    score: 6
+    band: moderate
+    nrf: 46.2
+    nr: 55.4
+    lim: 9.3
     penalties:
-      satFat: 3.4
+      satFat: 4
       freeSugar: 0.2
-      sodium: 4.7
+      sodium: 5.1
     coverage: 1
     energySources:
-      - name: "hake fillet"
-        pct: 34
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 31
       - name: "flaked almonds"
+        pct: 30
+      - name: "hake fillet"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 57
-    vitE: 40
+    vitE: 39
     manganese: 24
     copper: 23
     magnesium: 20
@@ -181,7 +181,7 @@ nutrition:
     potassium: 14
     iron: 10
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,15 +189,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.957
+    load: 7.96
     ratios:
-      oligos: 7.925
+      oligos: 7.928
       fructose: 0.065
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.54
-      gos_g: 0.1
+      gos_g: 0.101
       excessFructose_g: 0.01
       lactose_g: 0
       sorbitol_g: 0
@@ -206,7 +206,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

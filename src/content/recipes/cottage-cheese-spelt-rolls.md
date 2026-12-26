@@ -50,9 +50,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 845
-    protein_g: 11.1
+    energyKcal: 200
+    energyKj: 836
+    protein_g: 10.8
     fat_g: 4.3
     satFat_g: 1.3
     carbs_g: 31.2
@@ -81,19 +81,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33
-    nr: 43.7
-    lim: 10.7
+    nrf: 33.1
+    nr: 44
+    lim: 10.8
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 7.5
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "wholemeal spelt flour"
         pct: 70
       - name: "cottage cheese"
-        pct: 21
+        pct: 20
       - name: "egg"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -105,7 +105,7 @@ nutrition:
     magnesium: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 79.4
+    minimallyProcessedPct: 79.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -130,7 +130,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

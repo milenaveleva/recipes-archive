@@ -101,7 +101,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 20 g parsley, fresh
@@ -170,19 +170,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2376
-    protein_g: 24.4
+    energyKcal: 535
+    energyKj: 2240
+    protein_g: 23.8
     fat_g: 18.8
     satFat_g: 2.9
-    carbs_g: 80.5
-    fiber_g: 18.8
-    sugar_g: 8.6
+    carbs_g: 77
+    fiber_g: 18.4
+    sugar_g: 8.1
     sodium_mg: 72
-    availableCarb_g: 61.6
+    availableCarb_g: 58.6
   glycemic:
     gi: 60
-    gl: 37
+    gl: 35
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -202,17 +202,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82
-    nr: 85.2
-    lim: 3.2
+    nrf: 85.6
+    nr: 89.1
+    lim: 3.5
     penalties:
-      satFat: 2.6
+      satFat: 2.9
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.6
     coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 50
       - name: "sunflower oil"
         pct: 11
       - name: "Brussels sprouts"
@@ -225,7 +225,7 @@ nutrition:
     manganese: 161
     copper: 68
     selenium: 54
-    vitE: 49
+    vitE: 45
     thiamin: 44
     vitB6: 41
     magnesium: 41
@@ -266,7 +266,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

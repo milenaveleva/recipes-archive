@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 1/2 tbsp red wine vinegar
@@ -124,19 +124,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1013
-    protein_g: 8
+    energyKcal: 243
+    energyKj: 1016
+    protein_g: 7.9
     fat_g: 18.2
-    satFat_g: 5.4
-    carbs_g: 14.1
+    satFat_g: 5.5
+    carbs_g: 13.6
     fiber_g: 3.4
-    sugar_g: 4.8
-    sodium_mg: 571
-    availableCarb_g: 10.7
+    sugar_g: 4.7
+    sodium_mg: 570
+    availableCarb_g: 10.2
   glycemic:
     gi: 44
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
@@ -156,11 +156,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.6
+    nrf: 19.5
     nr: 42
-    lim: 22.4
+    lim: 22.5
     penalties:
-      satFat: 11.2
+      satFat: 11.3
       freeSugar: 0.9
       sodium: 10.2
     coverage: 1
@@ -168,9 +168,9 @@ nutrition:
       - name: "feta"
         pct: 31
       - name: "pecan halves"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,9 +185,9 @@ nutrition:
     phosphorus: 14
     thiamin: 13
     calcium: 13
+    vitE: 11
     pantothenicAcid: 11
     vitA: 10
-    vitE: 10
     folate: 10
     magnesium: 10
     selenium: 10
@@ -222,7 +222,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

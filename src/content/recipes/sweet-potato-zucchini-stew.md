@@ -135,19 +135,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1044
-    protein_g: 7.5
-    fat_g: 1.6
+    energyKcal: 231
+    energyKj: 967
+    protein_g: 7
+    fat_g: 1.5
     satFat_g: 0.3
-    carbs_g: 56.6
-    fiber_g: 9.2
-    sugar_g: 19.4
+    carbs_g: 51.7
+    fiber_g: 8.7
+    sugar_g: 17.7
     sodium_mg: 88
-    availableCarb_g: 47.4
+    availableCarb_g: 43
   glycemic:
     gi: 40
-    gl: 19
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -155,31 +155,31 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 113.2
-    nr: 115.8
-    lim: 2.5
+    nrf: 121
+    nr: 123.7
+    lim: 2.7
     penalties:
       satFat: 0.6
       freeSugar: 0.4
-      sodium: 1.5
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 57
+        pct: 56
       - name: "onion"
-        pct: 13
+        pct: 12
       - name: "zucchini"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -204,7 +204,7 @@ nutrition:
     zinc: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 93.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -212,14 +212,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.024
+    load: 22.019
     ratios:
-      oligos: 19.802
+      oligos: 19.795
       fructose: 4.421
-      polyols: 0.024
+      polyols: 0.025
       lactose: 0
     perServing:
-      fructan_g: 3.778
+      fructan_g: 3.777
       gos_g: 0.182
       excessFructose_g: 0.663
       lactose_g: 0

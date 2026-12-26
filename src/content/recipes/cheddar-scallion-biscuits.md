@@ -85,7 +85,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, cold, beaten
@@ -107,11 +107,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 790
+    energyKcal: 190
+    energyKj: 794
     protein_g: 4.4
     fat_g: 9.9
-    satFat_g: 2.6
+    satFat_g: 2.7
     carbs_g: 21.4
     fiber_g: 1
     sugar_g: 1
@@ -139,18 +139,18 @@ nutrition:
     score: 2
     band: poor
     nrf: 14.4
-    nr: 25.7
-    lim: 11.2
+    nr: 25.8
+    lim: 11.5
     penalties:
-      satFat: 7
+      satFat: 7.2
       freeSugar: 0.4
-      sodium: 3.9
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 47
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "extra-sharp cheddar"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,8 +159,9 @@ nutrition:
     manganese: 43
     phosphorus: 17
     vitB6: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 81
     ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,6 +188,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

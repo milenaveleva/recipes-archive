@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 1 red onion
@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -126,24 +126,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 626
-    energyKj: 2618
-    protein_g: 17.8
-    fat_g: 32
-    satFat_g: 5.9
-    carbs_g: 74.3
-    fiber_g: 10.8
-    sugar_g: 8.7
-    sodium_mg: 439
-    availableCarb_g: 63.1
+    energyKcal: 629
+    energyKj: 2631
+    protein_g: 17.9
+    fat_g: 32.1
+    satFat_g: 6.1
+    carbs_g: 72.6
+    fiber_g: 10.7
+    sugar_g: 9.1
+    sodium_mg: 437
+    availableCarb_g: 61.6
   glycemic:
     gi: 44
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 79
   nutriScore:
     grade: B
     points: 2
@@ -158,17 +158,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 50.5
-    lim: 7.8
+    nrf: 43.8
+    nr: 51.6
+    lim: 7.9
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0
       sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 14
       - name: "basil pesto"
@@ -178,26 +178,26 @@ nutrition:
   micronutrients:
     manganese: 149
     selenium: 118
-    vitC: 85
-    copper: 77
-    vitE: 48
+    vitC: 88
+    copper: 78
+    vitE: 52
     vitK: 41
     niacin: 37
     magnesium: 35
     zinc: 33
     phosphorus: 32
     riboflavin: 30
-    iron: 29
+    iron: 28
     thiamin: 27
     vitB6: 27
     pantothenicAcid: 24
     folate: 22
-    vitA: 16
+    vitA: 19
     potassium: 15
     calcium: 14
     vitB12: 13
   processing:
-    minimallyProcessedPct: 73.6
+    minimallyProcessedPct: 73.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -205,15 +205,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.222
+    load: 8.243
     ratios:
-      oligos: 6.721
+      oligos: 6.743
       fructose: 2.593
       polyols: 0.067
       lactose: 0.341
     perServing:
       fructan_g: 1.317
-      gos_g: 0.102
+      gos_g: 0.106
       excessFructose_g: 0.389
       lactose_g: 0.341
       sorbitol_g: 0.013
@@ -227,6 +227,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

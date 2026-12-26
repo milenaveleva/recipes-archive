@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -151,19 +151,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 691
-    energyKj: 2891
-    protein_g: 25.6
-    fat_g: 26.6
+    energyKcal: 685
+    energyKj: 2864
+    protein_g: 25.2
+    fat_g: 26
     satFat_g: 3.9
-    carbs_g: 98.4
-    fiber_g: 14.4
-    sugar_g: 9.6
+    carbs_g: 94.5
+    fiber_g: 14.2
+    sugar_g: 9.3
     sodium_mg: 278
-    availableCarb_g: 84
+    availableCarb_g: 80.4
   glycemic:
     gi: 45
-    gl: 38
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -174,7 +174,7 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 0.85
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -183,21 +183,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 40.8
+    nrf: 36.3
+    nr: 40.9
     lim: 4.6
     penalties:
       satFat: 2.8
-      freeSugar: 0.1
-      sodium: 1.7
+      freeSugar: 0
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 41
+        pct: 40
       - name: "cashews"
-        pct: 28
+        pct: 30
       - name: "marinated artichoke hearts"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -209,7 +209,7 @@ nutrition:
     zinc: 47
     phosphorus: 42
     iron: 39
-    thiamin: 38
+    thiamin: 37
     niacin: 34
     folate: 32
     vitB6: 28
@@ -221,21 +221,21 @@ nutrition:
     vitC: 14
   processing:
     minimallyProcessedPct: 93.2
-    ultraProcessedPct: 4.7
+    ultraProcessedPct: 4.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 71.874
+    load: 71.617
     ratios:
-      oligos: 71.587
+      oligos: 71.331
       fructose: 0.569
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 11.011
+      fructan_g: 10.959
       gos_g: 3.914
       excessFructose_g: 0.085
       lactose_g: 0

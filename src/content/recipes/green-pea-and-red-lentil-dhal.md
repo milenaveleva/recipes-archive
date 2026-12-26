@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp garam masala
@@ -163,24 +163,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 722
-    energyKj: 3021
-    protein_g: 28.1
-    fat_g: 17
-    satFat_g: 6.6
-    carbs_g: 120.9
-    fiber_g: 15.8
-    sugar_g: 10.8
+    energyKcal: 691
+    energyKj: 2890
+    protein_g: 27.1
+    fat_g: 16.7
+    satFat_g: 6.7
+    carbs_g: 115.6
+    fiber_g: 15.4
+    sugar_g: 10.4
     sodium_mg: 204
-    availableCarb_g: 105.1
+    availableCarb_g: 100.2
   glycemic:
     gi: 52
-    gl: 55
+    gl: 52
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -195,27 +195,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 43.4
-    lim: 5.8
+    nrf: 38.6
+    nr: 44.8
+    lim: 6.1
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 39
       - name: "red lentils"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 149
-    copper: 136
-    iron: 62
+    copper: 137
+    iron: 61
     thiamin: 56
     niacin: 54
     magnesium: 45
@@ -228,10 +228,10 @@ nutrition:
     selenium: 29
     pantothenicAcid: 25
     potassium: 23
-    vitE: 22
+    vitE: 21
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 88.7
+    minimallyProcessedPct: 87.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,16 +239,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.602
+    load: 13.586
     ratios:
       oligos: 11.912
-      fructose: 3.379
-      polyols: 0.001
+      fructose: 3.345
+      polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 1.999
       gos_g: 0.703
-      excessFructose_g: 0.507
+      excessFructose_g: 0.502
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

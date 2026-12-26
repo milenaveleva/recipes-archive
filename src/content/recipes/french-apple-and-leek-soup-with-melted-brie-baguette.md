@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -111,24 +111,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2038
-    protein_g: 15.4
-    fat_g: 20.9
-    satFat_g: 8.2
-    carbs_g: 62.5
-    fiber_g: 6.6
-    sugar_g: 13.9
+    energyKcal: 469
+    energyKj: 1963
+    protein_g: 14.9
+    fat_g: 20.8
+    satFat_g: 8.3
+    carbs_g: 58.9
+    fiber_g: 6.1
+    sugar_g: 11.9
     sodium_mg: 1060
-    availableCarb_g: 55.2
+    availableCarb_g: 52.3
   glycemic:
-    gi: 60
-    gl: 33
+    gi: 61
+    gl: 32
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 66
   nutriScore:
     grade: C
     points: 3
@@ -144,20 +144,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 20.1
-    nr: 38.2
-    lim: 18.1
+    nr: 38.9
+    lim: 18.9
     penalties:
-      satFat: 8.5
+      satFat: 8.9
       freeSugar: 0.2
-      sodium: 9.5
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
         pct: 31
       - name: "brie"
-        pct: 28
+        pct: 29
       - name: "leeks"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -182,26 +182,26 @@ nutrition:
     pantothenicAcid: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 31.8
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 30.3
+    ultraProcessedPct: 8.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.25
+    load: 47.512
     ratios:
-      oligos: 36.501
+      oligos: 36.508
       fructose: 20.374
-      polyols: 1.125
+      polyols: 1.634
       lactose: 0
     perServing:
       fructan_g: 6.98
-      gos_g: 0.412
+      gos_g: 0.413
       excessFructose_g: 3.056
       lactose_g: 0
-      sorbitol_g: 0.225
+      sorbitol_g: 0.327
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -214,6 +214,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

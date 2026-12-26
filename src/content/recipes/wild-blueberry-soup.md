@@ -49,7 +49,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
   - raw: ¼ tsp ground cinnamon
@@ -101,24 +101,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 948
+    energyKcal: 196
+    energyKj: 819
     protein_g: 0.2
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 57.9
-    fiber_g: 9.7
-    sugar_g: 40.9
+    carbs_g: 51.9
+    fiber_g: 7.8
+    sugar_g: 37.8
     sodium_mg: 8
-    availableCarb_g: 48.2
+    availableCarb_g: 44
   glycemic:
     gi: 61
-    gl: 30
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -1
@@ -126,25 +126,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 5.3
-    nr: 28.5
-    lim: 23.3
+    nrf: 2.7
+    nr: 29.5
+    lim: 26.9
     penalties:
       satFat: 0.2
-      freeSugar: 23
+      freeSugar: 26.5
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "wild blueberries"
-        pct: 53
       - name: "raw honey"
-        pct: 42
+        pct: 53
+      - name: "wild blueberries"
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -159,16 +159,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.122
+    load: 6.121
     ratios:
-      oligos: 0.045
-      fructose: 6.099
+      oligos: 0.044
+      fructose: 6.098
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0.002
-      excessFructose_g: 2.44
+      excessFructose_g: 2.439
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

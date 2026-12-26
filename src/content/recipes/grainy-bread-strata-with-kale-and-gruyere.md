@@ -79,18 +79,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1291
-    protein_g: 19.9
-    fat_g: 16.8
+    energyKcal: 300
+    energyKj: 1257
+    protein_g: 19.3
+    fat_g: 16.7
     satFat_g: 8.1
-    carbs_g: 19.5
-    fiber_g: 2.3
+    carbs_g: 19.3
+    fiber_g: 2.2
     sugar_g: 2.3
     sodium_mg: 445
-    availableCarb_g: 17.2
+    availableCarb_g: 17
   glycemic:
-    gi: 53
+    gi: 54
     gl: 9
     giBand: low
     glBand: low
@@ -111,13 +111,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 47.5
-    lim: 19.4
+    nrf: 28.4
+    nr: 48.3
+    lim: 19.9
     penalties:
-      satFat: 13.1
+      satFat: 13.5
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "Gruyère"
@@ -125,7 +125,7 @@ nutrition:
       - name: "eggs"
         pct: 23
       - name: "whole-wheat sourdough bread"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -147,8 +147,8 @@ nutrition:
     vitB6: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 25.7
-    ultraProcessedPct: 7.1
+    minimallyProcessedPct: 25.4
+    ultraProcessedPct: 7.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 50 g Parmesan cheese
@@ -116,32 +116,32 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2073
-    protein_g: 18.1
+    energyKcal: 489
+    energyKj: 2046
+    protein_g: 18
     fat_g: 21.5
-    satFat_g: 4.7
-    carbs_g: 64.3
-    fiber_g: 10.6
-    sugar_g: 3.2
+    satFat_g: 5
+    carbs_g: 61.2
+    fiber_g: 10.5
+    sugar_g: 3.1
     sodium_mg: 241
-    availableCarb_g: 53.7
+    availableCarb_g: 50.7
   glycemic:
-    gi: 49
-    gl: 27
+    gi: 50
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
@@ -149,20 +149,20 @@ nutrition:
     score: 6
     band: moderate
     nrf: 40.7
-    nr: 47.6
-    lim: 6.9
+    nr: 47.9
+    lim: 7.3
     penalties:
-      satFat: 4.8
+      satFat: 5.1
       freeSugar: 0
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "Parmesan cheese"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,12 +178,12 @@ nutrition:
     magnesium: 26
     thiamin: 24
     calcium: 23
-    vitE: 22
     vitA: 21
+    vitE: 21
     vitB6: 19
     pantothenicAcid: 18
     folate: 18
-    iron: 18
+    iron: 17
   processing:
     minimallyProcessedPct: 89.5
     ultraProcessedPct: 0
@@ -193,17 +193,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.647
+    load: 3.694
     ratios:
       oligos: 3.298
       fructose: 0.412
       polyols: 0.267
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.668
       gos_g: 0.047
       excessFructose_g: 0.062
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0.053
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -214,7 +214,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

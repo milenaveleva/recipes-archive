@@ -79,7 +79,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 41.1
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 ml balsamic vinegar
@@ -113,19 +113,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 898
-    energyKj: 3756
-    protein_g: 25.7
-    fat_g: 47.8
-    satFat_g: 13.5
-    carbs_g: 99.2
-    fiber_g: 11.4
+    energyKcal: 883
+    energyKj: 3693
+    protein_g: 25.2
+    fat_g: 47.5
+    satFat_g: 13.8
+    carbs_g: 96.4
+    fiber_g: 11.3
     sugar_g: 29
     sodium_mg: 273
-    availableCarb_g: 84.2
+    availableCarb_g: 79.6
   glycemic:
-    gi: 66
-    gl: 56
+    gi: 67
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: meal
@@ -145,28 +145,28 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 31.1
-    lim: 10.2
+    nrf: 21.2
+    nr: 31.8
+    lim: 10.6
     penalties:
-      satFat: 7.5
+      satFat: 7.8
       freeSugar: 1.4
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "goat cheese"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 107
     manganese: 87
-    vitE: 58
-    vitK: 55
+    vitE: 61
+    vitK: 54
     magnesium: 40
     riboflavin: 33
     phosphorus: 33
@@ -177,13 +177,13 @@ nutrition:
     vitB6: 26
     vitA: 25
     thiamin: 23
-    iron: 22
+    iron: 21
     pantothenicAcid: 19
     potassium: 15
     vitC: 14
     calcium: 14
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,30 +191,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 71.405
+    load: 70.843
     ratios:
       oligos: 2.233
       fructose: 49.126
-      polyols: 20.701
+      polyols: 20.139
       lactose: 0.924
     perServing:
       fructan_g: 0.578
       gos_g: 0.073
       excessFructose_g: 7.369
       lactose_g: 0.924
-      sorbitol_g: 4.14
+      sorbitol_g: 4.028
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

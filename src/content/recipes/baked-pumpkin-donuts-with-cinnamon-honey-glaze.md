@@ -109,8 +109,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1114
+    energyKcal: 281
+    energyKj: 1175
     protein_g: 2.8
     fat_g: 1.3
     satFat_g: 0.3
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.5
-    nr: 25.8
-    lim: 36.3
+    nrf: -9.9
+    nr: 24.5
+    lim: 34.4
     penalties:
       satFat: 0.5
-      freeSugar: 34.9
-      sodium: 1
+      freeSugar: 33
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 65
+        pct: 66
       - name: "oat flour"
-        pct: 20
+        pct: 19
       - name: "brown rice flour"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -164,7 +164,7 @@ nutrition:
     phosphorus: 13
     selenium: 11
   processing:
-    minimallyProcessedPct: 96.9
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,7 +192,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

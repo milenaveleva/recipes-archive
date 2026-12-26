@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: ½ red onion
@@ -134,29 +134,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 594
-    energyKj: 2487
-    protein_g: 28.5
-    fat_g: 34
-    satFat_g: 12.3
-    carbs_g: 47.8
-    fiber_g: 8.9
-    sugar_g: 7.8
-    sodium_mg: 676
-    availableCarb_g: 38.8
+    energyKcal: 602
+    energyKj: 2521
+    protein_g: 28.3
+    fat_g: 34.1
+    satFat_g: 12.4
+    carbs_g: 50.6
+    fiber_g: 10
+    sugar_g: 8.6
+    sodium_mg: 674
+    availableCarb_g: 40.6
   glycemic:
-    gi: 44
+    gi: 43
     gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 3
@@ -169,14 +169,14 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 4
-    band: low
-    nrf: 30.7
-    nr: 46.8
-    lim: 16.1
+    score: 5
+    band: moderate
+    nrf: 33.1
+    nr: 49.1
+    lim: 15.9
     penalties:
-      satFat: 10.4
-      freeSugar: 0.7
+      satFat: 10.3
+      freeSugar: 0.8
       sodium: 4.9
     coverage: 1
     energySources:
@@ -194,24 +194,24 @@ nutrition:
     pantothenicAcid: 57
     riboflavin: 54
     copper: 50
+    vitC: 43
     phosphorus: 42
     choline: 40
     vitB12: 38
-    vitC: 37
+    vitA: 37
     zinc: 37
     folate: 35
     vitB6: 34
-    vitA: 31
     calcium: 31
     thiamin: 29
-    iron: 24
+    vitE: 25
     vitK: 23
+    iron: 23
     magnesium: 23
-    vitE: 22
     niacin: 22
-    potassium: 20
+    potassium: 22
   processing:
-    minimallyProcessedPct: 46.8
+    minimallyProcessedPct: 47.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -219,17 +219,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.604
+    load: 5.732
     ratios:
-      oligos: 3.749
+      oligos: 3.772
       fructose: 3.26
       polyols: 0.006
-      lactose: 0.444
+      lactose: 0.653
     perServing:
-      fructan_g: 0.692
-      gos_g: 0.161
+      fructan_g: 0.694
+      gos_g: 0.163
       excessFructose_g: 0.489
-      lactose_g: 0.444
+      lactose_g: 0.653
       sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

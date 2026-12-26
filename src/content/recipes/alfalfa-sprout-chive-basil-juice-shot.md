@@ -82,16 +82,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 52
-    energyKj: 216
+    energyKcal: 56
+    energyKj: 236
     protein_g: 1.8
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 11.7
+    carbs_g: 11.8
     fiber_g: 0.4
     sugar_g: 9
     sodium_mg: 24
-    availableCarb_g: 11
+    availableCarb_g: 11.1
   glycemic:
     gi: 49
     gl: 5
@@ -107,31 +107,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 56.6
-    nr: 93.9
-    lim: 37.3
+    nrf: 49.5
+    nr: 83.6
+    lim: 34.2
     penalties:
       satFat: 0.6
-      freeSugar: 34.6
-      sodium: 2
-    coverage: 1
+      freeSugar: 31.7
+      sodium: 1.9
+    coverage: 0.22
     energySources:
       - name: "grapes"
-        pct: 65
+        pct: 64
       - name: "lime"
-        pct: 10
-      - name: "wild blueberries"
-        pct: 6
+        pct: 12
+      - name: "alfalfa sprouts"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 65
+    vitK: 35
     copper: 18
     manganese: 18
     vitC: 16

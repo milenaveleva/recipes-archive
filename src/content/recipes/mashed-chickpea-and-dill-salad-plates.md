@@ -118,16 +118,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1493
-    protein_g: 16.9
+    energyKcal: 350
+    energyKj: 1464
+    protein_g: 16.7
     fat_g: 12.7
     satFat_g: 1.7
-    carbs_g: 49.3
+    carbs_g: 48.1
     fiber_g: 11.7
-    sugar_g: 11.8
+    sugar_g: 11.5
     sodium_mg: 100
-    availableCarb_g: 37.4
+    availableCarb_g: 36.1
   glycemic:
     gi: 35
     gl: 13
@@ -135,7 +135,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -5
@@ -150,21 +150,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.5
-    nr: 61.3
-    lim: 3.8
+    nrf: 58.5
+    nr: 62.4
+    lim: 3.9
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0.3
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 53
+        pct: 50
       - name: "tahini"
-        pct: 30
+        pct: 32
       - name: "tomatoes"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -186,6 +186,7 @@ nutrition:
     niacin: 16
     calcium: 14
     choline: 12
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -195,19 +196,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.321
+    load: 16.231
     ratios:
       oligos: 14.679
-      fructose: 1.833
-      polyols: 1.45
+      fructose: 1.84
+      polyols: 1.264
       lactose: 0
     perServing:
       fructan_g: 2.654
       gos_g: 0.792
-      excessFructose_g: 0.275
+      excessFructose_g: 0.276
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.29
+      mannitol_g: 0.253
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

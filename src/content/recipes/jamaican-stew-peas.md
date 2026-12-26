@@ -183,19 +183,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 691
-    energyKj: 2892
-    protein_g: 21.4
-    fat_g: 13.4
+    energyKcal: 648
+    energyKj: 2713
+    protein_g: 20.7
+    fat_g: 13.1
     satFat_g: 7.7
-    carbs_g: 124.7
-    fiber_g: 13.5
-    sugar_g: 8.1
+    carbs_g: 118.5
+    fiber_g: 13.2
+    sugar_g: 7.7
     sodium_mg: 1091
-    availableCarb_g: 111.2
+    availableCarb_g: 105.3
   glycemic:
     gi: 58
-    gl: 65
+    gl: 61
     giBand: medium
     glBand: high
     glBasis: meal
@@ -213,23 +213,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
-    nr: 38.4
-    lim: 12.7
+    nrf: 27.1
+    nr: 40.6
+    lim: 13.5
     penalties:
-      satFat: 5.6
+      satFat: 5.9
       freeSugar: 0.2
-      sodium: 6.9
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "brown rice, dry, to serve"
         pct: 42
       - name: "kidney beans"
-        pct: 23
+        pct: 22
       - name: "reduced-fat coconut milk"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -253,7 +253,7 @@ nutrition:
     vitK: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 87.2
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -261,24 +261,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.093
+    load: 17.409
     ratios:
-      oligos: 16.823
+      oligos: 16.839
       fructose: 0.205
-      polyols: 0.336
+      polyols: 0.936
       lactose: 0
     perServing:
-      fructan_g: 3.073
-      gos_g: 0.702
+      fructan_g: 3.074
+      gos_g: 0.704
       excessFructose_g: 0.031
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.065
+      sorbitol_g: 0.037
+      mannitol_g: 0.337
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -286,6 +285,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 83
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 12 g almonds
@@ -105,27 +105,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1618
-    protein_g: 12.7
-    fat_g: 13.6
+    energyKcal: 385
+    energyKj: 1609
+    protein_g: 12.6
+    fat_g: 13.4
     satFat_g: 2.3
-    carbs_g: 59.5
-    fiber_g: 9.7
-    sugar_g: 17.6
-    sodium_mg: 36
-    availableCarb_g: 49.9
+    carbs_g: 58.7
+    fiber_g: 10.9
+    sugar_g: 15.8
+    sodium_mg: 37
+    availableCarb_g: 47.8
   glycemic:
     gi: 58
-    gl: 29
+    gl: 28
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 70
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -136,9 +136,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59
-    nr: 64
-    lim: 4.9
+    nrf: 59.3
+    nr: 64.3
+    lim: 5
     penalties:
       satFat: 3
       freeSugar: 1.5
@@ -146,45 +146,48 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 41
+        pct: 40
       - name: "pumpkin seeds"
-        pct: 17
+        pct: 18
       - name: "kiwi fruit"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 109
     vitC: 78
-    manganese: 61
-    copper: 42
-    magnesium: 39
+    copper: 58
+    magnesium: 37
     vitK: 29
+    phosphorus: 29
     vitE: 26
-    iron: 21
-    phosphorus: 19
+    thiamin: 22
+    zinc: 22
+    pantothenicAcid: 20
+    iron: 19
     potassium: 13
-    zinc: 13
     riboflavin: 12
-    pantothenicAcid: 10
+    niacin: 11
+    vitB6: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 7.3
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 7.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.669
+    load: 3.7
     ratios:
-      oligos: 1.834
+      oligos: 1.895
       fructose: 2.456
       polyols: 0.001
       lactose: 0.591
     perServing:
-      fructan_g: 0.29
-      gos_g: 0.26
+      fructan_g: 0.311
+      gos_g: 0.257
       excessFructose_g: 0.368
       lactose_g: 0.591
       sorbitol_g: 0
@@ -206,6 +209,7 @@ nutrition:
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

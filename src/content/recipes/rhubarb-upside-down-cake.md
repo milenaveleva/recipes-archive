@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 112 g honey
@@ -101,7 +101,7 @@ ingredients:
     item: olive oil
     grams: 64.1
     milliliters: 70.2373
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -134,11 +134,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1384
+    energyKcal: 340
+    energyKj: 1422
     protein_g: 4
     fat_g: 15.2
-    satFat_g: 2.4
+    satFat_g: 2.6
     carbs_g: 47.5
     fiber_g: 2.2
     sugar_g: 25.2
@@ -159,58 +159,58 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 1.9
-    nr: 21.5
-    lim: 19.6
+    nrf: 2
+    nr: 21.4
+    lim: 19.4
     penalties:
-      satFat: 3.6
-      freeSugar: 14.4
-      sodium: 1.6
+      satFat: 3.9
+      freeSugar: 14
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 35
       - name: "honey"
-        pct: 27
+        pct: 28
       - name: "brown rice flour"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
-    vitK: 21
+    vitK: 20
+    vitE: 19
     phosphorus: 19
-    vitE: 17
     vitB6: 12
     calcium: 11
     niacin: 10
     pantothenicAcid: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 97.9
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.113
+    load: 10.493
     ratios:
       oligos: 0.142
-      fructose: 10.042
+      fructose: 10.421
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.016
       gos_g: 0.023
-      excessFructose_g: 1.506
+      excessFructose_g: 1.563
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

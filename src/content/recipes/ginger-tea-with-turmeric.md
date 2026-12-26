@@ -72,8 +72,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 302
+    energyKcal: 79
+    energyKj: 329
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -104,12 +104,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -21
-    nr: 28.5
-    lim: 49.5
+    nrf: -19.3
+    nr: 26.1
+    lim: 45.4
     penalties:
       satFat: 0.2
-      freeSugar: 48.9
+      freeSugar: 44.8
       sodium: 0.4
     coverage: 1
     energySources:
@@ -118,7 +118,7 @@ nutrition:
       - name: "ground turmeric"
         pct: 6
       - name: "lemon juice"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -132,11 +132,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.783
+    load: 2.784
     ratios:
       oligos: 0.027
       fructose: 2.769
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.005

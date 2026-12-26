@@ -150,24 +150,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 782
-    energyKj: 3274
-    protein_g: 25.3
-    fat_g: 29.2
+    energyKcal: 754
+    energyKj: 3155
+    protein_g: 24.4
+    fat_g: 28.9
     satFat_g: 9.8
-    carbs_g: 111.7
-    fiber_g: 15.6
-    sugar_g: 12.9
+    carbs_g: 106.6
+    fiber_g: 15.3
+    sugar_g: 12.2
     sodium_mg: 44
-    availableCarb_g: 96.1
+    availableCarb_g: 91.3
   glycemic:
     gi: 56
-    gl: 54
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -182,29 +182,29 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
-    nr: 42.5
-    lim: 6.5
+    nrf: 36.3
+    nr: 43.1
+    lim: 6.7
     penalties:
-      satFat: 6.3
+      satFat: 6.5
       freeSugar: 0
-      sodium: 0.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 36
+        pct: 35
       - name: "chickpeas"
-        pct: 26
+        pct: 25
       - name: "sliced almonds"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 209
     copper: 102
-    vitE: 53
     magnesium: 51
     niacin: 50
+    vitE: 49
     thiamin: 47
     folate: 47
     iron: 45
@@ -220,7 +220,7 @@ nutrition:
     potassium: 20
     choline: 15
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -228,19 +228,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.115
+    load: 14.381
     ratios:
-      oligos: 13.59
-      fructose: 0.748
-      polyols: 0.301
+      oligos: 13.594
+      fructose: 0.715
+      polyols: 0.859
       lactose: 0
     perServing:
       fructan_g: 2.46
       gos_g: 0.767
-      excessFructose_g: 0.112
+      excessFructose_g: 0.107
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.06
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -248,10 +248,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

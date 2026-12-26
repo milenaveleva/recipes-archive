@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp curry powder
@@ -163,19 +163,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 717
-    energyKj: 3000
-    protein_g: 25.5
-    fat_g: 19.9
-    satFat_g: 9.4
-    carbs_g: 115
-    fiber_g: 13.5
-    sugar_g: 10
+    energyKcal: 688
+    energyKj: 2880
+    protein_g: 24.7
+    fat_g: 19.6
+    satFat_g: 9.5
+    carbs_g: 109.8
+    fiber_g: 13.2
+    sugar_g: 9.4
     sodium_mg: 417
-    availableCarb_g: 101.6
+    availableCarb_g: 96.6
   glycemic:
-    gi: 55
-    gl: 55
+    gi: 54
+    gl: 53
     giBand: low
     glBand: high
     glBasis: meal
@@ -195,21 +195,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.1
-    nr: 34.3
-    lim: 9.2
+    nrf: 25.5
+    nr: 35.2
+    lim: 9.6
     penalties:
-      satFat: 6.6
+      satFat: 6.9
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 39
       - name: "red lentils"
-        pct: 31
+        pct: 30
       - name: "reduced-fat coconut milk"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -226,12 +226,12 @@ nutrition:
     vitB6: 25
     pantothenicAcid: 22
     potassium: 20
-    vitK: 17
-    vitE: 15
+    vitK: 16
+    vitE: 14
     vitC: 10
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 88
+    minimallyProcessedPct: 86.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,16 +239,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.256
+    load: 16.244
     ratios:
-      oligos: 15.528
-      fructose: 1.455
+      oligos: 15.533
+      fructose: 1.421
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 2.674
-      gos_g: 0.762
-      excessFructose_g: 0.218
+      gos_g: 0.763
+      excessFructose_g: 0.213
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

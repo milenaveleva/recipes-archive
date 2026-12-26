@@ -83,8 +83,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 459
+    energyKcal: 113
+    energyKj: 475
     protein_g: 3
     fat_g: 6
     satFat_g: 0.8
@@ -114,19 +114,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.2
-    nr: 24.3
-    lim: 18.1
+    nrf: 6
+    nr: 23.5
+    lim: 17.5
     penalties:
-      satFat: 3.9
-      freeSugar: 13.6
+      satFat: 3.7
+      freeSugar: 13.1
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 45
       - name: "raw honey"
-        pct: 25
+        pct: 26
       - name: "sesame seeds"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -144,14 +144,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.656
+    load: 3.573
     ratios:
-      oligos: 1.023
-      fructose: 3.144
+      oligos: 0.851
+      fructose: 3.147
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.145
+      fructan_g: 0.093
       gos_g: 0.162
       excessFructose_g: 0.472
       lactose_g: 0
@@ -162,7 +162,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

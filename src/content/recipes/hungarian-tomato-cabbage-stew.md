@@ -104,24 +104,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1005
-    protein_g: 6.7
+    energyKcal: 230
+    energyKj: 961
+    protein_g: 6.4
     fat_g: 7.6
     satFat_g: 0.9
-    carbs_g: 39.9
-    fiber_g: 9.9
-    sugar_g: 17.7
+    carbs_g: 38.7
+    fiber_g: 9.4
+    sugar_g: 16.9
     sodium_mg: 254
-    availableCarb_g: 30
+    availableCarb_g: 29.2
   glycemic:
-    gi: 30
+    gi: 31
     gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 30
+    measuredGiPct: 31
   nutriScore:
     grade: A
     points: -4
@@ -129,35 +129,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 9
     band: excellent
-    nrf: 90.6
-    nr: 101.6
-    lim: 10.9
+    nrf: 91.8
+    nr: 103.2
+    lim: 11.4
     penalties:
       satFat: 1.9
-      freeSugar: 4.5
-      sodium: 4.6
+      freeSugar: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
-      - name: "white cabbage"
-        pct: 26
-      - name: "tomato purée"
-        pct: 25
       - name: "sunflower oil"
-        pct: 25
+        pct: 27
+      - name: "white cabbage"
+        pct: 24
+      - name: "tomato purée"
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 163
     vitC: 75
-    vitE: 41
     manganese: 41
+    vitE: 36
     copper: 33
     vitB6: 32
     potassium: 31
@@ -172,7 +172,7 @@ nutrition:
     choline: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 75.2
+    minimallyProcessedPct: 75.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

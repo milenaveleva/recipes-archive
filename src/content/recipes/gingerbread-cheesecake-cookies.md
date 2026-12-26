@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -140,11 +140,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 420
-    energyKj: 1759
-    protein_g: 7.1
+    energyKcal: 425
+    energyKj: 1779
+    protein_g: 7
     fat_g: 19.7
-    satFat_g: 5.7
+    satFat_g: 5.9
     carbs_g: 56.9
     fiber_g: 4.4
     sugar_g: 32.1
@@ -172,19 +172,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.5
-    nr: 19.6
+    nrf: -5.4
+    nr: 19.7
     lim: 25.1
     penalties:
-      satFat: 6.8
-      freeSugar: 14.8
-      sodium: 3.5
+      satFat: 7
+      freeSugar: 14.7
+      sodium: 3.4
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 28
       - name: "honey"
-        pct: 27
+        pct: 30
+      - name: "whole-wheat flour"
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -193,7 +193,7 @@ nutrition:
     manganese: 74
     selenium: 21
     copper: 19
-    vitE: 15
+    vitE: 17
     magnesium: 12
     phosphorus: 12
     zinc: 12
@@ -201,7 +201,7 @@ nutrition:
     niacin: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 85.1
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -209,7 +209,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.26
+    load: 14.261
     ratios:
       oligos: 1.54
       fructose: 13.168
@@ -230,6 +230,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

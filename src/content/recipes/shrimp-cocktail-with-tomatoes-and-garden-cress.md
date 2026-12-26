@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 120
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 200 g Greek yogurt
@@ -79,16 +79,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 566
+    energyKcal: 139
+    energyKj: 581
     protein_g: 22.9
     fat_g: 3
     satFat_g: 1.3
-    carbs_g: 4.6
+    carbs_g: 5.2
     fiber_g: 0.6
-    sugar_g: 3.5
+    sugar_g: 3.8
     sodium_mg: 126
-    availableCarb_g: 4
+    availableCarb_g: 4.7
   glycemic:
     gi: 10
     gl: 0
@@ -110,28 +110,28 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.9
-    nr: 77.1
-    lim: 9.3
+    nrf: 69.6
+    nr: 78.6
+    lim: 9
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 0.4
-      sodium: 4.1
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "cocktail shrimp"
-        pct: 56
+        pct: 55
       - name: "Greek yogurt"
-        pct: 36
+        pct: 35
       - name: "cherry tomatoes"
-        pct: 5
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 42
     phosphorus: 22
+    vitC: 17
     vitB12: 16
-    vitC: 15
     vitK: 14
     zinc: 14
     riboflavin: 12
@@ -142,31 +142,32 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.048
+    load: 2.745
     ratios:
-      oligos: 0.781
+      oligos: 0.783
       fructose: 0.706
       polyols: 0
-      lactose: 1.304
+      lactose: 2
     perServing:
-      fructan_g: 0.151
+      fructan_g: 0.152
       gos_g: 0.005
       excessFructose_g: 0.106
-      lactose_g: 1.304
+      lactose_g: 2
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 500
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 40 g honey
@@ -35,16 +35,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 236
+    energyKcal: 58
+    energyKj: 241
     protein_g: 0.7
-    fat_g: 0.3
+    fat_g: 0.2
     satFat_g: 0
     carbs_g: 14.3
-    fiber_g: 2
-    sugar_g: 11.5
-    sodium_mg: 1
-    availableCarb_g: 12.3
+    fiber_g: 2.1
+    sugar_g: 12.1
+    sodium_mg: 0
+    availableCarb_g: 12.2
   glycemic:
     gi: 51
     gl: 6
@@ -60,29 +60,29 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 105.6
-    nr: 129.2
-    lim: 23.6
+    nrf: 113.8
+    nr: 136.6
+    lim: 22.8
     penalties:
-      satFat: 0.1
-      freeSugar: 23.3
-      sodium: 0.1
+      satFat: 0
+      freeSugar: 22.8
+      sodium: 0
     coverage: 1
     energySources:
       - name: "strawberries"
-        pct: 57
+        pct: 54
       - name: "honey"
-        pct: 43
+        pct: 46
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 52
+    vitC: 68
     manganese: 17
   processing:
     minimallyProcessedPct: 100
@@ -90,19 +90,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 2.163
+    load: 1.288
     ratios:
       oligos: 0
-      fructose: 2.163
+      fructose: 1.288
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.865
+      excessFructose_g: 0.515
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

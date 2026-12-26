@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 80
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: baked
   - raw: 1 thin spring onion
@@ -69,7 +69,7 @@ ingredients:
     item: cooking oil
     grams: 13.6
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 ml soup broth
@@ -83,27 +83,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1282
-    protein_g: 4.2
-    fat_g: 14
-    satFat_g: 2
-    carbs_g: 44.1
-    fiber_g: 6.5
-    sugar_g: 13.4
-    sodium_mg: 377
-    availableCarb_g: 37.6
+    energyKcal: 315
+    energyKj: 1316
+    protein_g: 4.4
+    fat_g: 14.1
+    satFat_g: 2.2
+    carbs_g: 45.7
+    fiber_g: 6.3
+    sugar_g: 14.3
+    sodium_mg: 376
+    availableCarb_g: 39.4
   glycemic:
-    gi: 42
+    gi: 41
     gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -115,33 +115,33 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.9
-    nr: 86.6
-    lim: 8.7
+    nrf: 80
+    nr: 88.8
+    lim: 8.8
     penalties:
-      satFat: 3.2
+      satFat: 3.5
       freeSugar: 0.1
-      sodium: 5.4
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 42
+        pct: 41
       - name: "cooking oil"
         pct: 39
-      - name: "carrot"
+      - name: "cherry tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 113
-    vitC: 54
+    vitA: 118
+    vitC: 59
     vitK: 44
     copper: 37
     pantothenicAcid: 29
     vitB6: 29
     manganese: 29
-    vitE: 20
-    potassium: 20
+    vitE: 26
+    potassium: 21
     thiamin: 18
     riboflavin: 13
     niacin: 12
@@ -149,7 +149,7 @@ nutrition:
     magnesium: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -157,19 +157,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.826
+    load: 11.399
     ratios:
-      oligos: 9.634
+      oligos: 9.649
       fructose: 1.783
-      polyols: 0.6
+      polyols: 1.717
       lactose: 0
     perServing:
-      fructan_g: 1.886
-      gos_g: 0.041
+      fructan_g: 1.888
+      gos_g: 0.042
       excessFructose_g: 0.267
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.12
+      sorbitol_g: 0.064
+      mannitol_g: 0.622
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -177,7 +177,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

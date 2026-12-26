@@ -52,16 +52,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 516
+    energyKcal: 126
+    energyKj: 526
     protein_g: 0.1
     fat_g: 13.8
     satFat_g: 1.6
-    carbs_g: 0.2
+    carbs_g: 0.3
     fiber_g: 0.1
     sugar_g: 0.1
     sodium_mg: 26
-    availableCarb_g: 0.1
+    availableCarb_g: 0.2
   glycemic:
     gi: 12
     gl: 0
@@ -77,17 +77,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 35.8
-    lim: 7.5
+    nrf: 27.8
+    nr: 35.1
+    lim: 7.3
     penalties:
-      satFat: 6.5
+      satFat: 6.3
       freeSugar: 0.1
       sodium: 0.9
     coverage: 0.81
@@ -99,7 +99,7 @@ nutrition:
   micronutrients:
     vitE: 41
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -107,10 +107,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.02
+    load: 0.019
     ratios:
       oligos: 0.016
-      fructose: 0.006
+      fructose: 0.005
       polyols: 0
       lactose: 0
     perServing:
@@ -125,9 +125,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

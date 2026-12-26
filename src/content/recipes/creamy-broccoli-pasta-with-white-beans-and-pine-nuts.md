@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g nutritional yeast flakes
@@ -132,19 +132,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2755
-    protein_g: 26
+    energyKcal: 656
+    energyKj: 2747
+    protein_g: 25.6
     fat_g: 27.3
-    satFat_g: 3.2
-    carbs_g: 89.5
-    fiber_g: 17.1
-    sugar_g: 7
+    satFat_g: 3.4
+    carbs_g: 85.8
+    fiber_g: 16.9
+    sugar_g: 6.5
     sodium_mg: 192
-    availableCarb_g: 72
+    availableCarb_g: 68.5
   glycemic:
     gi: 44
-    gl: 32
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -152,33 +152,33 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 7
     band: high
-    nrf: 47.4
-    nr: 51.2
-    lim: 3.8
+    nrf: 46.8
+    nr: 50.8
+    lim: 4
     penalties:
-      satFat: 2.4
+      satFat: 2.6
       freeSugar: 0.1
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (e.g. shells or fusilli)"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 18
       - name: "pine nuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,8 +196,8 @@ nutrition:
     pantothenicAcid: 37
     riboflavin: 34
     vitB6: 33
-    vitE: 30
-    iron: 30
+    vitE: 29
+    iron: 29
     potassium: 21
     calcium: 10
   processing:
@@ -209,18 +209,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.572
+    load: 12.534
     ratios:
-      oligos: 10.237
-      fructose: 2.459
-      polyols: 2
+      oligos: 10.261
+      fructose: 2.49
+      polyols: 1.845
       lactose: 0.21
     perServing:
       fructan_g: 1.801
-      gos_g: 0.499
-      excessFructose_g: 0.369
+      gos_g: 0.504
+      excessFructose_g: 0.374
       lactose_g: 0.21
-      sorbitol_g: 0.4
+      sorbitol_g: 0.369
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"

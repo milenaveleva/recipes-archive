@@ -77,7 +77,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 200
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 10 g mint, fresh
@@ -102,16 +102,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 464
-    energyKj: 1943
-    protein_g: 13.9
+    energyKcal: 470
+    energyKj: 1965
+    protein_g: 13.8
     fat_g: 6.6
     satFat_g: 1.5
     carbs_g: 93.2
-    fiber_g: 8.7
-    sugar_g: 34.9
-    sodium_mg: 185
-    availableCarb_g: 84.5
+    fiber_g: 8.8
+    sugar_g: 35.3
+    sodium_mg: 184
+    availableCarb_g: 84.4
   glycemic:
     gi: 59
     gl: 49
@@ -133,25 +133,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.5
-    nr: 41.9
-    lim: 13.3
+    nrf: 31
+    nr: 44.2
+    lim: 13.2
     penalties:
       satFat: 1.6
-      freeSugar: 10
+      freeSugar: 9.9
       sodium: 1.7
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 51
+        pct: 50
       - name: "honey"
-        pct: 19
+        pct: 20
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 47
+    vitC: 60
     magnesium: 25
     manganese: 24
     iron: 23
@@ -166,26 +166,26 @@ nutrition:
     calcium: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 92.2
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 92.3
+    ultraProcessedPct: 7.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.767
+    load: 12.24
     ratios:
       oligos: 3.913
-      fructose: 11.81
-      polyols: 0
+      fructose: 10.254
+      polyols: 0.029
       lactose: 0
     perServing:
       fructan_g: 0.801
       gos_g: 0.305
-      excessFructose_g: 1.772
+      excessFructose_g: 1.538
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -194,7 +194,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

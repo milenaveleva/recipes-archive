@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cinnamon
@@ -154,11 +154,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1178
+    energyKcal: 291
+    energyKj: 1216
     protein_g: 10.3
     fat_g: 17.3
-    satFat_g: 5
+    satFat_g: 5.1
     carbs_g: 24.4
     fiber_g: 3.1
     sugar_g: 17.3
@@ -171,7 +171,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 5
@@ -185,17 +185,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.4
-    nr: 31.4
-    lim: 15
+    nrf: 15.9
+    nr: 30.6
+    lim: 14.7
     penalties:
-      satFat: 9
-      freeSugar: 5.7
+      satFat: 8.8
+      freeSugar: 5.5
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "semi-skimmed quark"
-        pct: 27
+        pct: 26
       - name: "cashews"
         pct: 25
       - name: "extra virgin olive oil"
@@ -206,11 +206,11 @@ nutrition:
     copper: 45
     manganese: 25
     magnesium: 17
-    vitE: 13
+    vitE: 14
     vitK: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 72.6
+    minimallyProcessedPct: 73.4
     ultraProcessedPct: 0.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,7 +218,7 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.377
+    load: 4.378
     ratios:
       oligos: 1.696
       fructose: 2.623
@@ -236,7 +236,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

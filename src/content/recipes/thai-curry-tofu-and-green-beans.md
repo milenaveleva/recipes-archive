@@ -31,7 +31,7 @@ ingredients:
     note: divided
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 16 g spring onion greens, chopped
@@ -143,18 +143,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 215
-    energyKj: 899
-    protein_g: 13.4
+    energyKcal: 225
+    energyKj: 940
+    protein_g: 13.3
     fat_g: 16.4
     satFat_g: 6.7
-    carbs_g: 8.1
-    fiber_g: 3.5
-    sugar_g: 4.2
+    carbs_g: 7.7
+    fiber_g: 3.4
+    sugar_g: 3.9
     sodium_mg: 19
-    availableCarb_g: 4.6
+    availableCarb_g: 4.3
   glycemic:
-    gi: 12
+    gi: 13
     gl: 1
     giBand: low
     glBand: low
@@ -168,28 +168,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 7
     band: high
-    nrf: 52.7
-    nr: 68.6
-    lim: 15.9
+    nrf: 49.6
+    nr: 65
+    lim: 15.4
     penalties:
-      satFat: 15.5
+      satFat: 15
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 45
+        pct: 46
       - name: "reduced-fat coconut milk"
-        pct: 25
+        pct: 26
       - name: "garlic-infused olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -206,7 +206,7 @@ nutrition:
     vitC: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 30.4
+    minimallyProcessedPct: 28.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -214,16 +214,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.416
+    load: 1.414
     ratios:
       oligos: 1.05
-      fructose: 0.494
+      fructose: 0.488
       polyols: 0.239
       lactose: 0
     perServing:
       fructan_g: 0.146
       gos_g: 0.131
-      excessFructose_g: 0.074
+      excessFructose_g: 0.073
       lactose_g: 0
       sorbitol_g: 0.058
       mannitol_g: 0.038
@@ -231,8 +231,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
@@ -241,6 +241,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

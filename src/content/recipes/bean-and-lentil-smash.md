@@ -140,24 +140,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1118
-    protein_g: 17.8
+    energyKcal: 249
+    energyKj: 1043
+    protein_g: 17.6
     fat_g: 2.8
     satFat_g: 0.6
-    carbs_g: 44.7
+    carbs_g: 43.5
     fiber_g: 10.1
-    sugar_g: 3.5
+    sugar_g: 3.4
     sodium_mg: 390
-    availableCarb_g: 34.7
+    availableCarb_g: 33.5
   glycemic:
     gi: 34
-    gl: 12
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: -7
@@ -172,21 +172,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57
-    nr: 64.7
-    lim: 7.7
+    nrf: 60.9
+    nr: 69.1
+    lim: 8.2
     penalties:
-      satFat: 1.2
-      freeSugar: 0.1
-      sodium: 6.3
+      satFat: 1.3
+      freeSugar: 0.2
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "brown lentils"
         pct: 43
       - name: "pinto beans"
-        pct: 38
+        pct: 35
       - name: "Greek yogurt"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -207,7 +207,7 @@ nutrition:
     potassium: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,17 +215,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.487
+    load: 6.597
     ratios:
-      oligos: 5.853
-      fructose: 0.802
-      polyols: 0.076
-      lactose: 0.391
+      oligos: 5.855
+      fructose: 0.806
+      polyols: 0.077
+      lactose: 0.6
     perServing:
       fructan_g: 0.91
-      gos_g: 0.636
-      excessFructose_g: 0.12
-      lactose_g: 0.391
+      gos_g: 0.637
+      excessFructose_g: 0.121
+      lactose_g: 0.6
       sorbitol_g: 0.015
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -235,7 +235,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

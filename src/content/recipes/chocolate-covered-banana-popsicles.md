@@ -73,16 +73,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 435
+    energyKcal: 112
+    energyKj: 467
     protein_g: 0.9
     fat_g: 6.2
-    satFat_g: 3.6
+    satFat_g: 3.7
     carbs_g: 13.5
     fiber_g: 1
     sugar_g: 6.3
@@ -103,23 +103,23 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -3.6
-    nr: 21.9
-    lim: 25.5
+    nrf: -3.3
+    nr: 20.5
+    lim: 23.7
     penalties:
-      satFat: 17.5
-      freeSugar: 7.8
+      satFat: 16.3
+      freeSugar: 7.3
       sodium: 0.1
     coverage: 0.9
     energySources:
       - name: "semisweet chocolate"
-        pct: 32
+        pct: 33
       - name: "reduced-fat coconut milk"
         pct: 25
       - name: "very ripe bananas"
@@ -127,33 +127,35 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 42.3
-    ultraProcessedPct: 32.4
+    minimallyProcessedPct: 41.3
+    ultraProcessedPct: 33.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.48
+    load: 1.498
     ratios:
       oligos: 0.515
       fructose: 1.223
-      polyols: 0
+      polyols: 0.018
       lactose: 0
     perServing:
       fructan_g: 0.107
       gos_g: 0.005
       excessFructose_g: 0.183
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp vanilla extract
@@ -59,10 +59,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp cornstarch
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: cornstarch
-    grams: 9.4
-    milliliters: 14.7868
+    grams: 10.8
+    milliliters: 20
     fdcId: 169698
     matchConfidence: high
     cooking: baked
@@ -85,16 +85,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 990
+    energyKcal: 244
+    energyKj: 1019
     protein_g: 4
     fat_g: 16.2
-    satFat_g: 2
-    carbs_g: 21
+    satFat_g: 2.2
+    carbs_g: 21.1
     fiber_g: 1.8
     sugar_g: 16.7
     sodium_mg: 14
-    availableCarb_g: 19.1
+    availableCarb_g: 19.3
   glycemic:
     gi: 57
     gl: 11
@@ -102,7 +102,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: D
     points: 12
@@ -116,25 +116,25 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.4
-    nr: 28.5
-    lim: 16.1
+    nrf: 12.2
+    nr: 28.1
+    lim: 15.9
     penalties:
-      satFat: 4.3
-      freeSugar: 11.6
-      sodium: 0.3
+      satFat: 4.5
+      freeSugar: 11.2
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 33
       - name: "almond flour"
-        pct: 31
+        pct: 30
       - name: "honey"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 30
+    vitE: 32
     copper: 16
     manganese: 14
     riboflavin: 11
@@ -147,15 +147,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.072
+    load: 6.073
     ratios:
-      oligos: 0.31
+      oligos: 0.313
       fructose: 5.917
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.077
-      gos_g: 0.015
+      fructan_g: 0.078
+      gos_g: 0.016
       excessFructose_g: 0.887
       lactose_g: 0
       sorbitol_g: 0
@@ -165,7 +165,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

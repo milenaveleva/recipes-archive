@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: juice and zest of 1 organic lemon (about 45 ml juice)
@@ -113,19 +113,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2209
+    energyKcal: 523
+    energyKj: 2189
     protein_g: 19.6
     fat_g: 23.9
-    satFat_g: 4.8
-    carbs_g: 64.8
+    satFat_g: 5
+    carbs_g: 62.3
     fiber_g: 9.8
-    sugar_g: 3.6
-    sodium_mg: 478
-    availableCarb_g: 55
+    sugar_g: 3.5
+    sodium_mg: 477
+    availableCarb_g: 52.5
   glycemic:
     gi: 48
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -138,20 +138,20 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 4
     band: low
-    nrf: 30.9
-    nr: 39.5
-    lim: 8.6
+    nrf: 31.2
+    nr: 40.1
+    lim: 8.9
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0.1
-      sodium: 3.9
+      sodium: 4
     coverage: 0.98
     energySources:
       - name: "whole-wheat orzo"
@@ -167,7 +167,7 @@ nutrition:
     manganese: 115
     vitK: 80
     copper: 57
-    vitE: 33
+    vitE: 35
     niacin: 32
     phosphorus: 32
     magnesium: 31
@@ -181,7 +181,7 @@ nutrition:
     pantothenicAcid: 17
     vitB6: 15
   processing:
-    minimallyProcessedPct: 85.8
+    minimallyProcessedPct: 86
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,14 +189,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.718
+    load: 25.621
     ratios:
-      oligos: 25.496
+      oligos: 25.399
       fructose: 0.427
       polyols: 0
       lactose: 0.017
     perServing:
-      fructan_g: 4.119
+      fructan_g: 4.099
       gos_g: 1.054
       excessFructose_g: 0.064
       lactose_g: 0.017
@@ -213,6 +213,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

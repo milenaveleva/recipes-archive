@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 500
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 200 g mascarpone
@@ -56,9 +56,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g Parmesan
@@ -113,76 +113,76 @@ nutrition:
   perServing:
     energyKcal: 661
     energyKj: 2766
-    protein_g: 19.4
-    fat_g: 35.8
-    satFat_g: 16.5
-    carbs_g: 71.2
-    fiber_g: 10.3
-    sugar_g: 9.7
-    sodium_mg: 145
-    availableCarb_g: 60.9
+    protein_g: 19.6
+    fat_g: 35.3
+    satFat_g: 16.7
+    carbs_g: 71.1
+    fiber_g: 9.9
+    sugar_g: 11
+    sodium_mg: 143
+    availableCarb_g: 61.2
   glycemic:
-    gi: 45
-    gl: 27
+    gi: 43
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 35.7
-    lim: 13.4
+    nrf: 24.7
+    nr: 38.2
+    lim: 13.5
     penalties:
-      satFat: 12.5
+      satFat: 12.6
       freeSugar: 0
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 43
+        pct: 42
       - name: "mascarpone"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 118
     manganese: 115
     copper: 51
-    vitC: 37
+    vitC: 45
+    vitA: 33
     phosphorus: 33
     niacin: 32
     zinc: 30
     magnesium: 29
-    vitA: 26
     thiamin: 26
+    vitE: 23
     pantothenicAcid: 22
     riboflavin: 21
-    vitE: 20
     vitB6: 20
     calcium: 18
-    iron: 18
-    vitK: 17
     folate: 17
-    potassium: 12
+    vitK: 16
+    iron: 16
+    potassium: 13
     vitB12: 11
   processing:
-    minimallyProcessedPct: 66.2
+    minimallyProcessedPct: 66.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,14 +190,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.998
+    load: 11.005
     ratios:
-      oligos: 8.818
+      oligos: 8.826
       fructose: 2.852
       polyols: 0
       lactose: 1.506
     perServing:
-      fructan_g: 1.711
+      fructan_g: 1.713
       gos_g: 0.108
       excessFructose_g: 0.428
       lactose_g: 1.506
@@ -207,13 +207,13 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

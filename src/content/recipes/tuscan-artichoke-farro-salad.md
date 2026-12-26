@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 organic lemon, zest and juice
@@ -113,27 +113,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 553
-    energyKj: 2316
-    protein_g: 17.1
-    fat_g: 27.4
-    satFat_g: 5.7
-    carbs_g: 68.4
-    fiber_g: 10.1
-    sugar_g: 11
+    energyKcal: 552
+    energyKj: 2312
+    protein_g: 16.6
+    fat_g: 27.1
+    satFat_g: 5.8
+    carbs_g: 65.5
+    fiber_g: 9.8
+    sugar_g: 10.7
     sodium_mg: 528
-    availableCarb_g: 58.3
+    availableCarb_g: 55.7
   glycemic:
     gi: 61
-    gl: 36
+    gl: 34
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.4
+    nrf: 31.2
     nr: 40.8
-    lim: 9.4
+    lim: 9.6
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 0.1
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 50
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 19
       - name: "aged pecorino"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,10 +170,10 @@ nutrition:
     zinc: 37
     vitC: 33
     phosphorus: 30
+    vitE: 27
     thiamin: 27
-    vitE: 26
     vitK: 24
-    iron: 22
+    iron: 21
     selenium: 19
     potassium: 18
     pantothenicAcid: 17
@@ -182,7 +182,7 @@ nutrition:
     riboflavin: 15
     folate: 12
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 87.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,16 +190,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.635
+    load: 25.927
     ratios:
-      oligos: 24.31
-      fructose: 2.65
+      oligos: 24.228
+      fructose: 3.398
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 4.036
+      fructan_g: 4.02
       gos_g: 1.206
-      excessFructose_g: 0.398
+      excessFructose_g: 0.51
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -210,7 +210,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

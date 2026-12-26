@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp Dijon mustard
@@ -79,16 +79,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 726
+    energyKcal: 170
+    energyKj: 709
     protein_g: 2.3
     fat_g: 10
-    satFat_g: 1.3
-    carbs_g: 20.9
+    satFat_g: 1.5
+    carbs_g: 21
     fiber_g: 6.9
-    sugar_g: 9.8
+    sugar_g: 9.7
     sodium_mg: 187
-    availableCarb_g: 13.4
+    availableCarb_g: 14.1
   glycemic:
     gi: 43
     gl: 6
@@ -96,7 +96,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: A
     points: -3
@@ -104,28 +104,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 89.9
-    nr: 98.4
-    lim: 8.5
+    nrf: 94.8
+    nr: 104
+    lim: 9.1
     penalties:
-      satFat: 3.8
+      satFat: 4.3
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 48
       - name: "parsnips"
         pct: 26
       - name: "baby carrots"
-        pct: 23
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,13 +133,13 @@ nutrition:
     vitK: 28
     copper: 20
     folate: 17
+    vitE: 16
     manganese: 15
     potassium: 14
     pantothenicAcid: 13
     vitB6: 12
     vitC: 11
     niacin: 11
-    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -149,14 +149,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.758
+    load: 3.763
     ratios:
-      oligos: 2.171
+      oligos: 2.182
       fructose: 0
-      polyols: 2.672
+      polyols: 2.673
       lactose: 0
     perServing:
-      fructan_g: 0.414
+      fructan_g: 0.416
       gos_g: 0.02
       excessFructose_g: 0
       lactose_g: 0
@@ -172,6 +172,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

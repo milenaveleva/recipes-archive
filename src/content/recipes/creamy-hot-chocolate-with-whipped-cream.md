@@ -66,8 +66,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1881
+    energyKcal: 439
+    energyKj: 1839
     protein_g: 6.6
     fat_g: 28.1
     satFat_g: 13.1
@@ -91,25 +91,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 8.7
-    nr: 29.5
-    lim: 20.8
+    nrf: 8.9
+    nr: 30.2
+    lim: 21.3
     penalties:
-      satFat: 14.6
-      freeSugar: 5.3
+      satFat: 14.9
+      freeSugar: 5.5
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 67
+        pct: 66
       - name: "oat milk"
-        pct: 20
+        pct: 21
       - name: "plant-based whipping cream"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -124,8 +124,8 @@ nutrition:
     vitE: 17
     potassium: 10
   processing:
-    minimallyProcessedPct: 3.1
-    ultraProcessedPct: 96.9
+    minimallyProcessedPct: 3.2
+    ultraProcessedPct: 96.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -156,6 +156,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

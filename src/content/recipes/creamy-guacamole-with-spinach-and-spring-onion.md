@@ -74,7 +74,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 68 g tomato, finely diced
@@ -115,13 +115,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 57
-    energyKj: 239
+    energyKcal: 58
+    energyKj: 244
     protein_g: 0.9
     fat_g: 5.1
     satFat_g: 1.2
-    carbs_g: 2.6
-    fiber_g: 1.3
+    carbs_g: 3
+    fiber_g: 1.7
     sugar_g: 0.6
     sodium_mg: 16
     availableCarb_g: 1.3
@@ -135,7 +135,7 @@ nutrition:
     measuredGiPct: 23
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 0.9
@@ -147,11 +147,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 55.9
-    lim: 11.9
+    nrf: 45.6
+    nr: 57.4
+    lim: 11.8
     penalties:
-      satFat: 10.6
+      satFat: 10.5
       freeSugar: 0.1
       sodium: 1.2
     coverage: 0.9
@@ -168,7 +168,7 @@ nutrition:
     vitK: 16
     vitC: 10
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,6 +193,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

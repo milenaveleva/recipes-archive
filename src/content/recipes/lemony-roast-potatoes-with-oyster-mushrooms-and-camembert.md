@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground rosemary
@@ -112,24 +112,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 833
-    energyKj: 3484
-    protein_g: 29.7
+    energyKcal: 832
+    energyKj: 3481
+    protein_g: 28.8
     fat_g: 50.1
-    satFat_g: 20
+    satFat_g: 20.4
     carbs_g: 72.2
     fiber_g: 11.3
     sugar_g: 10.3
-    sodium_mg: 611
-    availableCarb_g: 60.3
+    sodium_mg: 610
+    availableCarb_g: 60.7
   glycemic:
     gi: 65
-    gl: 39
+    gl: 40
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: C
     points: 3
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
-    nr: 47.4
-    lim: 15.3
+    nrf: 32
+    nr: 47.6
+    lim: 15.6
     penalties:
-      satFat: 12
+      satFat: 12.2
       freeSugar: 0.1
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "Camembert"
-        pct: 36
+        pct: 35
       - name: "baby red potatoes"
         pct: 27
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,13 +178,13 @@ nutrition:
     thiamin: 39
     manganese: 39
     selenium: 36
-    iron: 33
+    vitE: 32
+    iron: 32
     magnesium: 32
-    vitE: 29
     vitB12: 27
     choline: 26
   processing:
-    minimallyProcessedPct: 64.2
+    minimallyProcessedPct: 65.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,11 +192,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.372
+    load: 26.447
     ratios:
       oligos: 25.422
       fructose: 1.145
-      polyols: 0.755
+      polyols: 0.905
       lactose: 0
     perServing:
       fructan_g: 4.978
@@ -204,12 +204,11 @@ nutrition:
       excessFructose_g: 0.172
       lactose_g: 0
       sorbitol_g: 0.062
-      mannitol_g: 0.24
+      mannitol_g: 0.3
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -218,6 +217,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

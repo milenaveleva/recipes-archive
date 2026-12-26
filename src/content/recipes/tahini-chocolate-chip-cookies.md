@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g unhulled tahini
@@ -93,11 +93,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1039
+    energyKcal: 254
+    energyKj: 1061
     protein_g: 4
     fat_g: 15.5
-    satFat_g: 4.6
+    satFat_g: 4.7
     carbs_g: 27.6
     fiber_g: 2.8
     sugar_g: 14.9
@@ -124,12 +124,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.2
-    nr: 22.3
-    lim: 22.4
+    nrf: -0.1
+    nr: 22
+    lim: 22.1
     penalties:
       satFat: 9.3
-      freeSugar: 11.9
+      freeSugar: 11.7
       sodium: 1.2
     coverage: 1
     energySources:
@@ -149,24 +149,24 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 72.8
-    ultraProcessedPct: 27.2
+    minimallyProcessedPct: 73.4
+    ultraProcessedPct: 26.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.777
+    load: 3.781
     ratios:
       oligos: 0.621
-      fructose: 3.467
+      fructose: 3.47
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.078
       gos_g: 0.108
-      excessFructose_g: 0.52
+      excessFructose_g: 0.521
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -175,7 +175,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

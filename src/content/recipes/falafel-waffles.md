@@ -111,7 +111,7 @@ ingredients:
     item: cherry tomatoes
     note: roughly chopped, to serve
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp red pepper flakes, to serve (optional)
@@ -187,24 +187,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
-    protein_g: 16.4
-    fat_g: 3.3
+    energyKcal: 378
+    energyKj: 1581
+    protein_g: 16.1
+    fat_g: 3.4
     satFat_g: 0.4
-    carbs_g: 79.4
-    fiber_g: 13.9
-    sugar_g: 14
-    sodium_mg: 45
-    availableCarb_g: 64
+    carbs_g: 78
+    fiber_g: 13.3
+    sugar_g: 14.5
+    sodium_mg: 43
+    availableCarb_g: 63.3
   glycemic:
-    gi: 60
-    gl: 38
+    gi: 59
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -2
@@ -212,32 +212,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 8
     band: high
-    nrf: 78.4
-    nr: 81
-    lim: 2.6
+    nrf: 84.2
+    nr: 86.9
+    lim: 2.7
     penalties:
       satFat: 0.5
-      freeSugar: 1.6
+      freeSugar: 1.7
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 44
+        pct: 42
       - name: "chickpeas"
-        pct: 24
+        pct: 23
       - name: "chickpea flour"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 120
+    vitC: 125
     manganese: 83
     vitK: 74
     vitB6: 65
@@ -246,13 +246,14 @@ nutrition:
     potassium: 37
     pantothenicAcid: 34
     thiamin: 33
-    iron: 30
+    iron: 29
     magnesium: 29
     phosphorus: 25
     niacin: 24
     zinc: 21
     choline: 19
     riboflavin: 17
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -262,14 +263,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.338
+    load: 25.043
     ratios:
-      oligos: 13.073
+      oligos: 12.483
       fructose: 3.644
       polyols: 15.157
       lactose: 0
     perServing:
-      fructan_g: 2.418
+      fructan_g: 2.24
       gos_g: 0.516
       excessFructose_g: 0.547
       lactose_g: 0

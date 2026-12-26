@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 297 g honey
@@ -140,7 +140,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 120 g honey
@@ -185,15 +185,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1318
+    energyKcal: 324
+    energyKj: 1354
     protein_g: 3.6
-    fat_g: 17.1
-    satFat_g: 2.4
+    fat_g: 17
+    satFat_g: 2.6
     carbs_g: 39.4
     fiber_g: 2.1
     sugar_g: 19.8
-    sodium_mg: 71
+    sodium_mg: 70
     availableCarb_g: 37.2
   glycemic:
     gi: 62
@@ -205,7 +205,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -216,13 +216,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.6
+    nrf: 0.7
     nr: 16.2
-    lim: 15.6
+    lim: 15.5
     penalties:
-      satFat: 3.8
-      freeSugar: 10.9
-      sodium: 1
+      satFat: 4
+      freeSugar: 10.6
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -230,13 +230,13 @@ nutrition:
       - name: "brown rice flour"
         pct: 25
       - name: "honey"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 54
+    vitE: 16
     copper: 16
-    vitE: 14
     vitB6: 11
     phosphorus: 11
     thiamin: 10
@@ -249,18 +249,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.584
+    load: 11.701
     ratios:
       oligos: 0.225
       fructose: 11.212
-      polyols: 0.259
+      polyols: 0.376
       lactose: 0
     perServing:
       fructan_g: 0.041
       gos_g: 0.026
       excessFructose_g: 1.682
       lactose_g: 0
-      sorbitol_g: 0.052
+      sorbitol_g: 0.075
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

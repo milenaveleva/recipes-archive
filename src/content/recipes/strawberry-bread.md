@@ -22,7 +22,7 @@ ingredients:
     item: frozen unsweetened strawberries
     note: thawed
     grams: 140
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: medium
     cooking: baked
   - raw: 165 ml canola oil
@@ -96,14 +96,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
+    energyKcal: 301
+    energyKj: 1258
     protein_g: 3.7
     fat_g: 20
     satFat_g: 1.8
     carbs_g: 27.2
     fiber_g: 1.7
-    sugar_g: 11.1
+    sugar_g: 11.2
     sodium_mg: 66
     availableCarb_g: 25.5
   glycemic:
@@ -121,15 +121,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8
-    nr: 18.9
-    lim: 10.9
+    nrf: 8.6
+    nr: 19.4
+    lim: 10.8
     penalties:
       satFat: 3.1
       freeSugar: 6.8
@@ -155,19 +155,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.739
+    load: 4.467
     ratios:
       oligos: 0.182
-      fructose: 4.648
+      fructose: 4.375
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.032
       gos_g: 0.023
-      excessFructose_g: 0.697
+      excessFructose_g: 0.656
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

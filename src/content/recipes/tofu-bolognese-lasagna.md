@@ -24,7 +24,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 397 g extra-firm tofu
@@ -289,24 +289,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2082
-    protein_g: 30.9
+    energyKcal: 499
+    energyKj: 2090
+    protein_g: 30.8
     fat_g: 22
     satFat_g: 3.2
-    carbs_g: 51.5
+    carbs_g: 50.7
     fiber_g: 12.1
-    sugar_g: 15.6
-    sodium_mg: 315
-    availableCarb_g: 39.5
+    sugar_g: 15.8
+    sodium_mg: 316
+    availableCarb_g: 38.4
   glycemic:
     gi: 42
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 48
   nutriScore:
     grade: A
     points: -2
@@ -314,15 +314,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 61.6
-    nr: 70.2
+    nrf: 61.3
+    nr: 69.9
     lim: 8.6
     penalties:
       satFat: 3.2
@@ -331,11 +331,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 29
+        pct: 31
       - name: "whole-wheat no-boil lasagna sheets"
-        pct: 18
-      - name: "low-sodium marinara sauce"
         pct: 17
+      - name: "low-sodium marinara sauce"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -347,19 +347,19 @@ nutrition:
     calcium: 60
     magnesium: 45
     vitB6: 40
-    vitE: 39
     iron: 39
     phosphorus: 39
+    vitE: 38
     zinc: 37
     vitK: 34
     riboflavin: 32
-    folate: 30
+    folate: 29
     potassium: 29
     vitA: 22
     pantothenicAcid: 22
     vitC: 11
   processing:
-    minimallyProcessedPct: 37.8
+    minimallyProcessedPct: 37
     ultraProcessedPct: 1.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -367,19 +367,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.123
+    load: 8.884
     ratios:
-      oligos: 7.64
-      fructose: 1.642
-      polyols: 1.323
+      oligos: 7.649
+      fructose: 1.535
+      polyols: 0.936
       lactose: 0
     perServing:
       fructan_g: 1.372
-      gos_g: 0.754
-      excessFructose_g: 0.246
+      gos_g: 0.755
+      excessFructose_g: 0.23
       lactose_g: 0
-      sorbitol_g: 0.014
-      mannitol_g: 0.251
+      sorbitol_g: 0.03
+      mannitol_g: 0.344
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

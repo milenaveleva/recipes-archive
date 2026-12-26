@@ -43,8 +43,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 301
+    energyKcal: 76
+    energyKj: 316
     protein_g: 0.8
     fat_g: 6
     satFat_g: 0.5
@@ -63,7 +63,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -75,18 +75,18 @@ nutrition:
     score: 1
     band: poor
     nrf: 0
-    nr: 14.3
-    lim: 14.3
+    nr: 13.6
+    lim: 13.6
     penalties:
-      satFat: 3.6
-      freeSugar: 10.8
+      satFat: 3.4
+      freeSugar: 10.2
       sodium: 0
     coverage: 1
     energySources:
       - name: "pecan halves"
-        pct: 80
+        pct: 79
       - name: "honey"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

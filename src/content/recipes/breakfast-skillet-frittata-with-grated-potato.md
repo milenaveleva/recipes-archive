@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g baby spinach
@@ -93,18 +93,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 970
-    protein_g: 9.2
+    energyKcal: 230
+    energyKj: 964
+    protein_g: 9.1
     fat_g: 17.5
-    satFat_g: 4.5
+    satFat_g: 4.7
     carbs_g: 9.8
     fiber_g: 1.2
     sugar_g: 2.8
     sodium_mg: 272
     availableCarb_g: 8.4
   glycemic:
-    gi: 45
+    gi: 46
     gl: 4
     giBand: low
     glBand: low
@@ -125,19 +125,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 50.5
-    lim: 14.8
+    nrf: 34.7
+    nr: 50
+    lim: 15.3
     penalties:
-      satFat: 9.7
+      satFat: 10.1
       freeSugar: 0
       sodium: 5.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 40
       - name: "eggs"
-        pct: 31
+        pct: 30
       - name: "feta-style white cheese"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,9 +150,9 @@ nutrition:
     choline: 23
     vitB12: 19
     vitA: 17
-    vitE: 17
     pantothenicAcid: 17
     vitB6: 16
+    vitE: 15
     phosphorus: 13
     folate: 11
     copper: 11
@@ -184,13 +184,13 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

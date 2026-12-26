@@ -129,7 +129,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp hemp hearts
@@ -143,19 +143,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 724
-    protein_g: 9.3
+    energyKcal: 168
+    energyKj: 703
+    protein_g: 9.1
     fat_g: 4.9
     satFat_g: 0.7
-    carbs_g: 24.6
+    carbs_g: 23.9
     fiber_g: 4
     sugar_g: 5.2
     sodium_mg: 111
-    availableCarb_g: 20.6
+    availableCarb_g: 20
   glycemic:
     gi: 37
-    gl: 8
+    gl: 7
     giBand: low
     glBand: low
     glBasis: portion
@@ -175,20 +175,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
-    nr: 46.4
-    lim: 4.7
+    nrf: 42.8
+    nr: 47.7
+    lim: 4.9
     penalties:
-      satFat: 1.9
+      satFat: 2.1
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 50
-      - name: "chickpea flour"
-        pct: 11
+        pct: 48
       - name: "olive oil"
+        pct: 12
+      - name: "Medjool dates"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -210,14 +210,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.222
+    load: 3.958
     ratios:
-      oligos: 4
-      fructose: 0.325
+      oligos: 3.735
+      fructose: 0.326
       polyols: 0.119
       lactose: 0.001
     perServing:
-      fructan_g: 0.505
+      fructan_g: 0.425
       gos_g: 0.598
       excessFructose_g: 0.049
       lactose_g: 0.001

@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -89,11 +89,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 789
-    energyKj: 3302
-    protein_g: 28.9
+    energyKcal: 781
+    energyKj: 3268
+    protein_g: 28
     fat_g: 44.5
-    satFat_g: 17.5
+    satFat_g: 17.8
     carbs_g: 70.9
     fiber_g: 7.6
     sugar_g: 5.2
@@ -122,16 +122,16 @@ nutrition:
     score: 2
     band: poor
     nrf: 12.3
-    nr: 36.1
-    lim: 23.8
+    nr: 36.6
+    lim: 24.3
     penalties:
-      satFat: 11.1
+      satFat: 11.4
       freeSugar: 0
-      sodium: 12.8
+      sodium: 12.9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 38
+        pct: 37
       - name: "feta"
         pct: 34
       - name: "extra virgin olive oil"
@@ -151,7 +151,7 @@ nutrition:
     zinc: 43
     vitB12: 39
     calcium: 37
-    vitE: 30
+    vitE: 33
     vitK: 27
     magnesium: 23
     vitA: 22
@@ -160,7 +160,7 @@ nutrition:
     potassium: 14
     iron: 13
   processing:
-    minimallyProcessedPct: 27.9
+    minimallyProcessedPct: 28.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

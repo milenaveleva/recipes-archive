@@ -40,7 +40,7 @@ ingredients:
     note: plus a little for the tin
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g honey
@@ -106,11 +106,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1185
+    energyKcal: 282
+    energyKj: 1181
     protein_g: 4.7
     fat_g: 10.7
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 43.4
     fiber_g: 3.2
     sugar_g: 20.1
@@ -126,7 +126,7 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -137,19 +137,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.9
-    nr: 21.7
-    lim: 17.8
+    nrf: 4
+    nr: 22.1
+    lim: 18.1
     penalties:
-      satFat: 2.9
+      satFat: 3.2
       freeSugar: 13.7
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "plum jam"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,10 +159,10 @@ nutrition:
     copper: 20
     phosphorus: 15
     selenium: 14
-    vitE: 11
+    vitE: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 79.1
+    minimallyProcessedPct: 79.2
     ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,6 +189,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

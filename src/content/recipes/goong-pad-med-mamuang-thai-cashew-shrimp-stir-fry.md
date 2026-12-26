@@ -63,7 +63,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 160 g brown jasmine rice, dry
@@ -129,27 +129,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 968
-    energyKj: 4048
-    protein_g: 45
-    fat_g: 47
-    satFat_g: 7.7
-    carbs_g: 97.5
+    energyKcal: 894
+    energyKj: 3739
+    protein_g: 43.4
+    fat_g: 39.3
+    satFat_g: 6.4
+    carbs_g: 95.1
     fiber_g: 6.6
-    sugar_g: 17.6
-    sodium_mg: 1123
-    availableCarb_g: 90.2
+    sugar_g: 18
+    sodium_mg: 1124
+    availableCarb_g: 87.8
   glycemic:
     gi: 54
-    gl: 49
+    gl: 47
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -161,64 +161,64 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 51.1
-    lim: 11.1
+    nrf: 44.2
+    nr: 55.5
+    lim: 11.3
     penalties:
-      satFat: 4
-      freeSugar: 2.1
-      sodium: 5
+      satFat: 3.6
+      freeSugar: 2.3
+      sodium: 5.5
     coverage: 1
     energySources:
+      - name: "raw cashews"
+        pct: 33
       - name: "brown jasmine rice"
         pct: 30
-      - name: "raw cashews"
-        pct: 29
       - name: "peeled raw shrimp"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 159
-    manganese: 150
-    vitC: 109
+    copper: 160
+    manganese: 151
+    vitC: 120
     magnesium: 81
-    vitE: 77
-    vitK: 70
-    vitB6: 51
-    thiamin: 49
-    iron: 49
+    vitE: 71
+    vitK: 71
+    vitB6: 53
+    thiamin: 50
+    iron: 50
+    selenium: 47
     zinc: 46
-    selenium: 46
-    niacin: 43
+    niacin: 44
     phosphorus: 43
-    potassium: 29
+    potassium: 30
     pantothenicAcid: 28
+    riboflavin: 22
     calcium: 22
-    riboflavin: 21
     folate: 17
     vitA: 13
   processing:
-    minimallyProcessedPct: 98.5
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.116
+    load: 20.065
     ratios:
-      oligos: 18.776
-      fructose: 2.38
-      polyols: 0.298
+      oligos: 18.783
+      fructose: 2.412
+      polyols: 0.153
       lactose: 0
     perServing:
       fructan_g: 2.832
-      gos_g: 1.52
-      excessFructose_g: 0.357
+      gos_g: 1.522
+      excessFructose_g: 0.362
       lactose_g: 0
-      sorbitol_g: 0.06
+      sorbitol_g: 0.031
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -227,10 +227,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

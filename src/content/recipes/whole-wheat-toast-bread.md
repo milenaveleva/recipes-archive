@@ -53,9 +53,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 25 g honey
@@ -75,10 +75,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 147
-    energyKj: 616
+    energyKcal: 140
+    energyKj: 585
     protein_g: 5.2
-    fat_g: 3.3
+    fat_g: 3.1
     satFat_g: 0.6
     carbs_g: 24.3
     fiber_g: 3.2
@@ -95,7 +95,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -106,13 +106,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 32
-    lim: 4.6
+    nrf: 28.8
+    nr: 33.6
+    lim: 4.9
     penalties:
-      satFat: 1.9
-      freeSugar: 2.3
-      sodium: 0.4
+      satFat: 2
+      freeSugar: 2.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -120,7 +120,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 11
       - name: "oat milk"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,8 +133,8 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 93.6
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 93.2
+    ultraProcessedPct: 6.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -160,6 +160,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

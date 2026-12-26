@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 16 g coriander, fresh, finely chopped
@@ -102,8 +102,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 83
-    energyKj: 346
+    energyKcal: 87
+    energyKj: 366
     protein_g: 4.1
     fat_g: 3.9
     satFat_g: 1.3
@@ -127,57 +127,57 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 4
     band: low
-    nrf: 30.8
-    nr: 43.8
-    lim: 13
+    nrf: 29.2
+    nr: 41.6
+    lim: 12.4
     penalties:
-      satFat: 7.8
+      satFat: 7.5
       freeSugar: 0.1
-      sodium: 5.1
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "corn on the cob"
-        pct: 47
+        pct: 49
       - name: "Greek yogurt"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 84.1
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.275
+    load: 1.392
     ratios:
       oligos: 0.073
       fructose: 0.005
       polyols: 1.036
-      lactose: 0.396
+      lactose: 0.628
     perServing:
       fructan_g: 0.001
       gos_g: 0.013
       excessFructose_g: 0.001
-      lactose_g: 0.396
+      lactose_g: 0.628
       sorbitol_g: 0.207
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

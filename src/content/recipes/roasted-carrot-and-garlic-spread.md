@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 100 g semi-skimmed quark
@@ -104,8 +104,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 494
+    energyKcal: 115
+    energyKj: 483
     protein_g: 4.3
     fat_g: 5.4
     satFat_g: 1.4
@@ -136,60 +136,60 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.4
-    nr: 93.8
-    lim: 11.4
+    nrf: 84.3
+    nr: 96.1
+    lim: 11.7
     penalties:
-      satFat: 5.8
+      satFat: 6.1
       freeSugar: 1.1
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "slices whole-grain bread"
-        pct: 34
+        pct: 33
       - name: "carrots"
-        pct: 22
+        pct: 21
       - name: "semi-skimmed quark"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 56
     manganese: 20
-    vitK: 15
+    vitK: 14
     vitE: 12
   processing:
-    minimallyProcessedPct: 65.8
-    ultraProcessedPct: 34.2
+    minimallyProcessedPct: 66.7
+    ultraProcessedPct: 33.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.477
+    load: 4.409
     ratios:
-      oligos: 2.349
+      oligos: 2.356
       fructose: 1.255
-      polyols: 0.625
+      polyols: 1.788
       lactose: 0.377
     perServing:
-      fructan_g: 0.452
+      fructan_g: 0.453
       gos_g: 0.042
       excessFructose_g: 0.188
       lactose_g: 0.377
-      sorbitol_g: 0
-      mannitol_g: 0.125
+      sorbitol_g: 0.067
+      mannitol_g: 0.648
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -148,53 +148,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1900
-    protein_g: 15.4
-    fat_g: 10.7
-    satFat_g: 1.3
-    carbs_g: 81
-    fiber_g: 11.9
-    sugar_g: 12
+    energyKcal: 440
+    energyKj: 1841
+    protein_g: 15.2
+    fat_g: 10.6
+    satFat_g: 1.2
+    carbs_g: 77.1
+    fiber_g: 11.7
+    sugar_g: 11.3
     sodium_mg: 388
-    availableCarb_g: 68.2
+    availableCarb_g: 64.7
   glycemic:
     gi: 48
-    gl: 33
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 7
     band: high
-    nrf: 54.5
-    nr: 60.8
-    lim: 6.3
+    nrf: 54.9
+    nr: 61.4
+    lim: 6.5
     penalties:
       satFat: 1.4
       freeSugar: 1.2
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 62
+        pct: 63
       - name: "sunflower oil"
-        pct: 13
+        pct: 14
       - name: "carrots"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -206,7 +206,7 @@ nutrition:
     niacin: 35
     vitC: 33
     magnesium: 31
-    vitE: 30
+    vitE: 26
     thiamin: 26
     phosphorus: 26
     zinc: 26
@@ -217,27 +217,27 @@ nutrition:
     folate: 17
     potassium: 15
   processing:
-    minimallyProcessedPct: 94.5
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 94.6
+    ultraProcessedPct: 3.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.366
+    load: 9.805
     ratios:
-      oligos: 7.119
-      fructose: 1.769
-      polyols: 2.656
+      oligos: 7.13
+      fructose: 1.686
+      polyols: 3.597
       lactose: 0.068
     perServing:
-      fructan_g: 1.315
+      fructan_g: 1.317
       gos_g: 0.199
-      excessFructose_g: 0.265
+      excessFructose_g: 0.253
       lactose_g: 0.068
-      sorbitol_g: 0.055
-      mannitol_g: 1.008
+      sorbitol_g: 0.111
+      mannitol_g: 1.328
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -248,7 +248,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

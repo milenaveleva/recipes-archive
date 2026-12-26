@@ -147,7 +147,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground ginger
@@ -168,19 +168,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 792
-    energyKj: 3312
-    protein_g: 24.4
-    fat_g: 35.7
-    satFat_g: 5.9
-    carbs_g: 102
+    energyKcal: 793
+    energyKj: 3319
+    protein_g: 24.3
+    fat_g: 35.6
+    satFat_g: 6
+    carbs_g: 99
     fiber_g: 10.4
     sugar_g: 23.3
     sodium_mg: 888
-    availableCarb_g: 91.6
+    availableCarb_g: 88.6
   glycemic:
-    gi: 49
-    gl: 44
+    gi: 48
+    gl: 43
     giBand: low
     glBand: high
     glBasis: meal
@@ -200,19 +200,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.3
-    nr: 43.2
-    lim: 11.9
+    nrf: 30.9
+    nr: 42.9
+    lim: 12
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 3.3
       sodium: 4.9
     coverage: 1
     energySources:
       - name: "wide brown rice noodles"
-        pct: 36
+        pct: 35
       - name: "peanut butter"
-        pct: 9
+        pct: 10
       - name: "eggs"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -223,7 +223,7 @@ nutrition:
     manganese: 51
     copper: 49
     magnesium: 44
-    vitE: 41
+    vitE: 40
     selenium: 37
     riboflavin: 32
     niacin: 30
@@ -248,19 +248,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.371
+    load: 24.311
     ratios:
-      oligos: 19.985
+      oligos: 19.996
       fructose: 5.763
-      polyols: 1.01
+      polyols: 2.866
       lactose: 0
     perServing:
-      fructan_g: 3.823
+      fructan_g: 3.825
       gos_g: 0.309
       excessFructose_g: 0.864
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.2
+      sorbitol_g: 0.109
+      mannitol_g: 1.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -268,7 +268,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -101,7 +101,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -116,16 +116,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2466
-    protein_g: 23.9
+    energyKcal: 574
+    energyKj: 2400
+    protein_g: 23.4
     fat_g: 21
-    satFat_g: 9.2
-    carbs_g: 77.9
+    satFat_g: 9.3
+    carbs_g: 77.5
     fiber_g: 9.4
     sugar_g: 3.3
-    sodium_mg: 767
-    availableCarb_g: 68.5
+    sodium_mg: 766
+    availableCarb_g: 68.1
   glycemic:
     gi: 64
     gl: 44
@@ -133,7 +133,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 3
@@ -148,21 +148,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 35.9
-    lim: 13.5
+    nrf: 22.6
+    nr: 36.6
+    lim: 13.9
     penalties:
-      satFat: 7.8
+      satFat: 8.1
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguettes"
-        pct: 51
+        pct: 50
       - name: "grated gouda"
         pct: 25
       - name: "extra virgin olive oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,10 +179,10 @@ nutrition:
     vitB6: 21
     vitC: 19
     iron: 18
-    vitK: 17
-    vitE: 14
+    vitK: 16
     potassium: 14
     manganese: 14
+    vitE: 13
     vitB12: 13
     vitA: 11
   processing:

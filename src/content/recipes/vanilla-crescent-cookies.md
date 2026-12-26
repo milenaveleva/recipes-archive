@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp applesauce, unsweetened
@@ -110,8 +110,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 424
+    energyKcal: 104
+    energyKj: 433
     protein_g: 1.9
     fat_g: 5.1
     satFat_g: 0.6
@@ -141,28 +141,28 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.4
-    nr: 27.1
-    lim: 16.7
+    nrf: 10.2
+    nr: 26.7
+    lim: 16.5
     penalties:
-      satFat: 2.8
-      freeSugar: 13.8
+      satFat: 2.9
+      freeSugar: 13.5
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "almond flour"
         pct: 29
       - name: "raw honey"
-        pct: 25
+        pct: 27
       - name: "oat flour"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 14
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -118,24 +118,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 773
-    energyKj: 3234
-    protein_g: 32.8
-    fat_g: 38.2
+    energyKcal: 793
+    energyKj: 3318
+    protein_g: 32.3
+    fat_g: 37.9
     satFat_g: 13.4
-    carbs_g: 84.1
-    fiber_g: 12.6
-    sugar_g: 6.8
+    carbs_g: 86.9
+    fiber_g: 12.4
+    sugar_g: 6.1
     sodium_mg: 688
-    availableCarb_g: 71.6
+    availableCarb_g: 74.5
   glycemic:
-    gi: 61
+    gi: 57
     gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 72
   nutriScore:
     grade: B
     points: 2
@@ -150,20 +150,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.1
-    nr: 43.8
-    lim: 12.7
+    nrf: 29.9
+    nr: 42.2
+    lim: 12.3
     penalties:
-      satFat: 8.7
+      satFat: 8.4
       freeSugar: 0.1
-      sodium: 3.9
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 36
+        pct: 34
       - name: "tempeh"
-        pct: 23
-      - name: "reduced-fat coconut milk"
+        pct: 25
+      - name: "peanut butter"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -176,7 +176,7 @@ nutrition:
     phosphorus: 51
     iron: 47
     riboflavin: 39
-    vitE: 38
+    vitE: 36
     thiamin: 35
     zinc: 34
     vitB6: 33
@@ -188,24 +188,24 @@ nutrition:
     vitC: 15
     calcium: 14
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 58.4
+    ultraProcessedPct: 2.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.409
+    load: 12.414
     ratios:
-      oligos: 12.307
-      fructose: 0.204
+      oligos: 12.322
+      fructose: 0.184
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.365
-      gos_g: 0.2
-      excessFructose_g: 0.031
+      gos_g: 0.203
+      excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

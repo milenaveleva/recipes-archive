@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 60
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 28 g ground flaxseed
@@ -122,15 +122,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 223
-    energyKj: 932
-    protein_g: 3.5
-    fat_g: 10.7
-    satFat_g: 1.3
-    carbs_g: 30.1
-    fiber_g: 3.3
-    sugar_g: 14.2
+    energyKj: 933
+    protein_g: 3.4
+    fat_g: 10.6
+    satFat_g: 1.2
+    carbs_g: 29.8
+    fiber_g: 3.2
+    sugar_g: 14.1
     sodium_mg: 85
-    availableCarb_g: 26.7
+    availableCarb_g: 26.5
   glycemic:
     gi: 63
     gl: 17
@@ -152,8 +152,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.5
-    nr: 31.3
+    nrf: 16.2
+    nr: 30.9
     lim: 14.7
     penalties:
       satFat: 2.8
@@ -164,18 +164,19 @@ nutrition:
       - name: "avocado oil"
         pct: 36
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 23
       - name: "honey"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 35
     vitE: 29
-    manganese: 29
+    copper: 15
     selenium: 13
-    copper: 13
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 96.2
+    minimallyProcessedPct: 95.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,18 +184,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.524
+    load: 12.601
     ratios:
-      oligos: 0.947
+      oligos: 0.961
       fructose: 11.894
-      polyols: 0.156
+      polyols: 0.227
       lactose: 0
     perServing:
-      fructan_g: 0.201
-      gos_g: 0.081
+      fructan_g: 0.203
+      gos_g: 0.083
       excessFructose_g: 1.784
       lactose_g: 0
-      sorbitol_g: 0.031
+      sorbitol_g: 0.045
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -207,8 +208,11 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

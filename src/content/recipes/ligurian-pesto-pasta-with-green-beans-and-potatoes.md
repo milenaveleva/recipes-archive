@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -103,27 +103,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2322
-    protein_g: 18.8
+    energyKcal: 548
+    energyKj: 2291
+    protein_g: 18.7
     fat_g: 24.3
-    satFat_g: 4.5
-    carbs_g: 72.1
-    fiber_g: 10
-    sugar_g: 4.2
+    satFat_g: 4.7
+    carbs_g: 68.5
+    fiber_g: 9.9
+    sugar_g: 3.9
     sodium_mg: 155
-    availableCarb_g: 62.1
+    availableCarb_g: 58.6
   glycemic:
     gi: 52
-    gl: 32
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -135,27 +135,27 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.7
-    nr: 36
-    lim: 5.2
+    nrf: 31.1
+    nr: 36.6
+    lim: 5.5
     penalties:
-      satFat: 4
+      satFat: 4.3
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 22
       - name: "pine nuts"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 147
     selenium: 119
-    vitK: 68
+    vitK: 67
     copper: 66
     niacin: 36
     magnesium: 33
@@ -163,7 +163,7 @@ nutrition:
     zinc: 32
     thiamin: 25
     vitB6: 25
-    vitE: 22
+    vitE: 24
     iron: 22
     riboflavin: 19
     pantothenicAcid: 18
@@ -172,7 +172,7 @@ nutrition:
     vitC: 15
     potassium: 10
   processing:
-    minimallyProcessedPct: 91.2
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -204,6 +204,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

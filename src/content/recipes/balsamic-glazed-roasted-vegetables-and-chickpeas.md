@@ -54,7 +54,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp dried thyme and oregano
@@ -118,16 +118,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1303
-    protein_g: 11.8
+    energyKcal: 297
+    energyKj: 1243
+    protein_g: 11.6
     fat_g: 5.2
     satFat_g: 0.7
-    carbs_g: 56.9
+    carbs_g: 56
     fiber_g: 10.3
-    sugar_g: 19.5
+    sugar_g: 19.4
     sodium_mg: 502
-    availableCarb_g: 46.6
+    availableCarb_g: 45.7
   glycemic:
     gi: 52
     gl: 24
@@ -135,7 +135,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: B
     points: 1
@@ -150,21 +150,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.3
-    nr: 84.2
-    lim: 11.9
+    nrf: 75.8
+    nr: 88.3
+    lim: 12.5
     penalties:
-      satFat: 1.1
-      freeSugar: 3.8
-      sodium: 7
+      satFat: 1.2
+      freeSugar: 4
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 42
+        pct: 41
       - name: "baby potatoes"
         pct: 17
       - name: "Brussels sprouts"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -174,7 +174,7 @@ nutrition:
     vitB6: 44
     vitA: 41
     folate: 35
-    copper: 33
+    copper: 34
     thiamin: 22
     potassium: 21
     pantothenicAcid: 16
@@ -187,27 +187,27 @@ nutrition:
     vitE: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 90.9
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.966
+    load: 6.481
     ratios:
-      oligos: 4.569
+      oligos: 4.574
       fructose: 2.307
-      polyols: 0.487
+      polyols: 1.507
       lactose: 0
     perServing:
-      fructan_g: 0.804
+      fructan_g: 0.805
       gos_g: 0.394
       excessFructose_g: 0.346
       lactose_g: 0
-      sorbitol_g: 0.108
-      mannitol_g: 0.086
+      sorbitol_g: 0.155
+      mannitol_g: 0.448
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -215,7 +215,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

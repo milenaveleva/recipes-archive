@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 285
+    energyKcal: 75
+    energyKj: 315
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
@@ -90,30 +90,30 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -35.3
-    nr: 17
-    lim: 52.2
+    nrf: -31.9
+    nr: 15.4
+    lim: 47.3
     penalties:
       satFat: 0
-      freeSugar: 51.8
-      sodium: 0.5
+      freeSugar: 46.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 94
+        pct: 93
       - name: "lime juice"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:

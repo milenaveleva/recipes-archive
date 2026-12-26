@@ -127,16 +127,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1017
+    energyKcal: 246
+    energyKj: 1028
     protein_g: 4.4
     fat_g: 13.5
     satFat_g: 1.5
-    carbs_g: 29.1
-    fiber_g: 4.4
-    sugar_g: 20.3
+    carbs_g: 28.9
+    fiber_g: 4.9
+    sugar_g: 19.5
     sodium_mg: 2
-    availableCarb_g: 24.8
+    availableCarb_g: 24
   glycemic:
     gi: 50
     gl: 12
@@ -144,23 +144,23 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 25.2
-    lim: 3.2
+    nrf: 22.6
+    nr: 25.7
+    lim: 3.1
     penalties:
       satFat: 3.1
       freeSugar: 0
@@ -168,9 +168,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 52
+        pct: 51
       - name: "Medjool dates"
-        pct: 30
+        pct: 32
       - name: "quinoa"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,10 +191,10 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.942
+    load: 0.944
     ratios:
-      oligos: 0.651
-      fructose: 0.052
+      oligos: 0.653
+      fructose: 0.053
       polyols: 0.53
       lactose: 0
     perServing:

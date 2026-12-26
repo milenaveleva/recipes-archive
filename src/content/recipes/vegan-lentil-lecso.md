@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sweet paprika
@@ -100,24 +100,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1728
-    protein_g: 15.2
-    fat_g: 15.7
-    satFat_g: 2.2
-    carbs_g: 59.7
-    fiber_g: 12
-    sugar_g: 17.7
+    energyKcal: 403
+    energyKj: 1684
+    protein_g: 14.6
+    fat_g: 15.6
+    satFat_g: 2.4
+    carbs_g: 56.7
+    fiber_g: 11.7
+    sugar_g: 16.5
     sodium_mg: 23
-    availableCarb_g: 47.7
+    availableCarb_g: 45
   glycemic:
     gi: 24
-    gl: 12
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 45
   nutriScore:
     grade: A
     points: -6
@@ -125,39 +125,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 9
     band: excellent
-    nrf: 99.8
-    nr: 102.8
-    lim: 2.9
+    nrf: 101.1
+    nr: 104.3
+    lim: 3.3
     penalties:
-      satFat: 2.7
+      satFat: 3
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "lentils"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "Hungarian wax peppers"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 207
-    vitK: 106
+    vitK: 105
     vitB6: 86
     copper: 70
     manganese: 63
     folate: 51
     thiamin: 40
-    vitE: 34
+    vitE: 32
     vitA: 28
     iron: 27
     potassium: 27
@@ -194,12 +194,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

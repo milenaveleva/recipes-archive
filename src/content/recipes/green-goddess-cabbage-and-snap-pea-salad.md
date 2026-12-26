@@ -112,14 +112,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 321
+    energyKcal: 78
+    energyKj: 325
     protein_g: 3.7
     fat_g: 4.2
     satFat_g: 0.8
     carbs_g: 7.6
     fiber_g: 2.5
-    sugar_g: 3.2
+    sugar_g: 3.1
     sodium_mg: 21
     availableCarb_g: 5
   glycemic:
@@ -137,27 +137,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 90.3
-    nr: 98.5
-    lim: 8.2
+    nrf: 89
+    nr: 97.1
+    lim: 8.1
     penalties:
-      satFat: 4.9
-      freeSugar: 2.2
+      satFat: 4.8
+      freeSugar: 2.1
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 56
-      - name: "sugar snap peas"
-        pct: 13
+        pct: 57
       - name: "Greek yogurt"
+        pct: 12
+      - name: "savoy cabbage"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -177,18 +177,18 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.93
+    load: 1.961
     ratios:
       oligos: 1.376
-      fructose: 0.637
-      polyols: 0.228
-      lactose: 0.245
+      fructose: 0.639
+      polyols: 0.156
+      lactose: 0.375
     perServing:
       fructan_g: 0.235
       gos_g: 0.085
       excessFructose_g: 0.096
-      lactose_g: 0.245
-      sorbitol_g: 0.046
+      lactose_g: 0.375
+      sorbitol_g: 0.031
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

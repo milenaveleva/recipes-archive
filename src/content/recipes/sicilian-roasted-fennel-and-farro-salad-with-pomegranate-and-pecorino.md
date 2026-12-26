@@ -76,8 +76,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 organic lemon (juice and zest)
@@ -101,19 +101,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2373
-    protein_g: 19
-    fat_g: 25.6
-    satFat_g: 5.7
-    carbs_g: 73
-    fiber_g: 11.5
-    sugar_g: 13.1
+    energyKcal: 564
+    energyKj: 2361
+    protein_g: 18.5
+    fat_g: 25.8
+    satFat_g: 5.9
+    carbs_g: 70.1
+    fiber_g: 11.2
+    sugar_g: 12.8
     sodium_mg: 385
-    availableCarb_g: 61.5
+    availableCarb_g: 58.9
   glycemic:
     gi: 59
-    gl: 36
+    gl: 35
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -121,7 +121,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -132,19 +132,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
-    nr: 43.4
-    lim: 8.1
+    nrf: 35.3
+    nr: 43.6
+    lim: 8.3
     penalties:
-      satFat: 5
+      satFat: 5.2
       freeSugar: 0.1
       sodium: 3
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 49
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "shelled plain pistachios"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,7 +160,7 @@ nutrition:
     thiamin: 32
     vitB6: 31
     folate: 29
-    vitE: 26
+    vitE: 28
     vitC: 25
     potassium: 23
     pantothenicAcid: 22
@@ -170,7 +170,7 @@ nutrition:
     vitA: 15
     riboflavin: 15
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 89.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

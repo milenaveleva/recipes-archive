@@ -47,7 +47,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp sriracha
@@ -106,8 +106,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 31
-    energyKj: 130
+    energyKcal: 30
+    energyKj: 126
     protein_g: 0.2
     fat_g: 1.2
     satFat_g: 0.2
@@ -131,48 +131,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: -0.9
-    nr: 37.8
-    lim: 38.7
+    nrf: 1.4
+    nr: 42.7
+    lim: 41.3
     penalties:
-      satFat: 2.7
-      freeSugar: 13.8
-      sodium: 22.3
+      satFat: 3.1
+      freeSugar: 15.2
+      sodium: 23
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 32
+        pct: 34
       - name: "Worcestershire sauce"
-        pct: 20
+        pct: 21
       - name: "balsamic vinegar"
-        pct: 17
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 64.3
-    ultraProcessedPct: 4.9
+    minimallyProcessedPct: 65.6
+    ultraProcessedPct: 4.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.237
+    load: 1.245
     ratios:
-      oligos: 0.211
+      oligos: 0.225
       fructose: 1.131
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.04
-      gos_g: 0.003
+      gos_g: 0.005
       excessFructose_g: 0.17
       lactose_g: 0
       sorbitol_g: 0
@@ -187,7 +187,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -65,7 +65,7 @@ ingredients:
     item: strawberries
     note: sliced, to serve
     grams: 36
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 3 lemon slices, to serve
@@ -79,18 +79,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 339
+    energyKcal: 85
+    energyKj: 355
     protein_g: 1
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 20.7
     fiber_g: 1.2
-    sugar_g: 18.7
+    sugar_g: 18.8
     sodium_mg: 11
     availableCarb_g: 19.5
   glycemic:
-    gi: 57
+    gi: 58
     gl: 11
     giBand: medium
     glBand: medium
@@ -104,31 +104,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 1.1
-    nr: 45.6
-    lim: 44.5
+    nrf: 5.3
+    nr: 47.8
+    lim: 42.5
     penalties:
-      satFat: 0.1
-      freeSugar: 43.9
-      sodium: 0.6
+      satFat: 0
+      freeSugar: 41.9
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 79
-      - name: "chaga powder"
-        pct: 9
+        pct: 83
       - name: "strawberries"
         pct: 7
+      - name: "fresh lemon juice"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 19
+    vitC: 22
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -138,19 +138,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.293
+    load: 7.818
     ratios:
       oligos: 0.027
-      fructose: 7.988
-      polyols: 0.291
+      fructose: 7.568
+      polyols: 0.236
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0
-      excessFructose_g: 1.198
+      excessFructose_g: 1.135
       lactose_g: 0
       sorbitol_g: 0.008
-      mannitol_g: 0.051
+      mannitol_g: 0.039
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

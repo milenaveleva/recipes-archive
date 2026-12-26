@@ -65,8 +65,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 97
-    energyKj: 406
+    energyKcal: 102
+    energyKj: 426
     protein_g: 2.6
     fat_g: 1.5
     satFat_g: 0.3
@@ -97,21 +97,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 210.9
-    nr: 212.6
-    lim: 1.8
+    nrf: 201.1
+    nr: 202.7
+    lim: 1.7
     penalties:
-      satFat: 1.4
+      satFat: 1.3
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 77
+        pct: 78
       - name: "pumpkin seeds"
-        pct: 15
-      - name: "balsamic vinegar"
-        pct: 5
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -140,7 +138,7 @@ nutrition:
     ratios:
       oligos: 2.302
       fructose: 0.353
-      polyols: 10.729
+      polyols: 10.73
       lactose: 0
     perServing:
       fructan_g: 0.418
@@ -153,9 +151,7 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

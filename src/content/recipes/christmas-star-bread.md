@@ -45,8 +45,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1668
+    energyKcal: 397
+    energyKj: 1660
     protein_g: 5.9
     fat_g: 27.5
     satFat_g: 7.1
@@ -100,22 +100,22 @@ nutrition:
     copper: 11
   processing:
     minimallyProcessedPct: 3.4
-    ultraProcessedPct: 95
+    ultraProcessedPct: 95.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.747
+    load: 1.75
     ratios:
-      oligos: 1.746
+      oligos: 1.749
       fructose: 0
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.307
-      gos_g: 0.196
+      gos_g: 0.197
       excessFructose_g: 0
       lactose_g: 0.003
       sorbitol_g: 0

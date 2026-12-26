@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
@@ -132,19 +132,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2470
-    protein_g: 17.1
-    fat_g: 25
-    satFat_g: 5.7
-    carbs_g: 79.6
-    fiber_g: 5.8
+    energyKcal: 585
+    energyKj: 2446
+    protein_g: 16.6
+    fat_g: 24.7
+    satFat_g: 5.9
+    carbs_g: 76.7
+    fiber_g: 5.6
     sugar_g: 9.4
     sodium_mg: 55
-    availableCarb_g: 73.8
+    availableCarb_g: 71
   glycemic:
     gi: 71
-    gl: 53
+    gl: 50
     giBand: high
     glBand: high
     glBasis: meal
@@ -164,19 +164,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.7
-    nr: 45.4
-    lim: 6.7
+    nrf: 38.9
+    nr: 45.8
+    lim: 6.9
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 1.5
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 48
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "ricotta"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,19 +191,19 @@ nutrition:
     vitB6: 31
     phosphorus: 31
     zinc: 31
+    vitE: 28
     thiamin: 27
-    vitE: 26
     folate: 26
     selenium: 26
     pantothenicAcid: 25
     vitC: 24
-    iron: 24
+    iron: 23
     potassium: 16
     riboflavin: 15
     calcium: 14
     vitB12: 13
   processing:
-    minimallyProcessedPct: 90.5
+    minimallyProcessedPct: 90.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,7 +211,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.929
+    load: 10.93
     ratios:
       oligos: 4.114
       fructose: 2.383
@@ -231,6 +231,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

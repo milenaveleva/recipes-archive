@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 114.7
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 ml oat milk, unsweetened
@@ -127,11 +127,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 823
+    energyKcal: 194
+    energyKj: 813
     protein_g: 5.1
     fat_g: 8.8
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 25.3
     fiber_g: 3.2
     sugar_g: 6
@@ -156,23 +156,23 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20
-    nr: 27.6
-    lim: 7.5
+    score: 3
+    band: low
+    nrf: 20.4
+    nr: 28.3
+    lim: 7.9
     penalties:
-      satFat: 3.1
+      satFat: 3.4
       freeSugar: 4.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,8 +180,8 @@ nutrition:
     copper: 19
     selenium: 14
     thiamin: 13
+    vitE: 11
     zinc: 11
-    vitE: 10
     niacin: 10
     magnesium: 10
   processing:

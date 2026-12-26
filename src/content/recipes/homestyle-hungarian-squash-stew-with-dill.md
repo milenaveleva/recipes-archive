@@ -129,16 +129,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 768
-    protein_g: 7
+    energyKcal: 186
+    energyKj: 779
+    protein_g: 6.6
     fat_g: 9
     satFat_g: 1
-    carbs_g: 23.9
-    fiber_g: 7.1
-    sugar_g: 12.1
+    carbs_g: 23.2
+    fiber_g: 6.9
+    sugar_g: 11.4
     sodium_mg: 29
-    availableCarb_g: 16.8
+    availableCarb_g: 16.2
   glycemic:
     gi: 19
     gl: 3
@@ -154,16 +154,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 9
     band: excellent
-    nrf: 137.7
-    nr: 141.2
-    lim: 3.5
+    nrf: 132.4
+    nr: 135.9
+    lim: 3.4
     penalties:
       satFat: 2.8
       freeSugar: 0
@@ -173,7 +173,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 33
       - name: "shredded summer squash"
-        pct: 22
+        pct: 21
       - name: "onions"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,7 +184,7 @@ nutrition:
     manganese: 42
     copper: 36
     riboflavin: 35
-    vitE: 33
+    vitE: 28
     folate: 25
     potassium: 23
     vitA: 19
@@ -197,22 +197,22 @@ nutrition:
     pantothenicAcid: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 91.6
+    ultraProcessedPct: 8.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.163
+    load: 16.152
     ratios:
-      oligos: 13.537
+      oligos: 13.525
       fructose: 5.019
       polyols: 0.167
       lactose: 0.068
     perServing:
-      fructan_g: 2.524
+      fructan_g: 2.522
       gos_g: 0.218
       excessFructose_g: 0.753
       lactose_g: 0.068

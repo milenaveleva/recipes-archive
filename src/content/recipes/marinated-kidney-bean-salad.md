@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 791
-    protein_g: 6
+    energyKcal: 182
+    energyKj: 761
+    protein_g: 5.9
     fat_g: 10.8
-    satFat_g: 1.5
-    carbs_g: 18
+    satFat_g: 1.7
+    carbs_g: 17.5
     fiber_g: 4.5
     sugar_g: 2.6
     sodium_mg: 52
-    availableCarb_g: 13.5
+    availableCarb_g: 13
   glycemic:
     gi: 39
     gl: 5
@@ -124,7 +124,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 0.98
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 50.4
-    lim: 5.9
+    nrf: 46.3
+    nr: 52.9
+    lim: 6.6
     penalties:
-      satFat: 3.9
+      satFat: 4.5
       freeSugar: 0.8
       sodium: 1.2
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 50
       - name: "red kidney beans"
-        pct: 39
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,7 +157,7 @@ nutrition:
     folate: 16
     copper: 16
     manganese: 16
-    vitE: 12
+    vitE: 13
     iron: 12
   processing:
     minimallyProcessedPct: 100
@@ -187,8 +187,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

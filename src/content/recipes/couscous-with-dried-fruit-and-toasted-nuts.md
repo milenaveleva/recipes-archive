@@ -104,7 +104,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 small pomegranate
@@ -142,9 +142,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: grated lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp parsley, fresh, roughly chopped
@@ -181,19 +181,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 627
-    energyKj: 2623
+    energyKcal: 640
+    energyKj: 2677
     protein_g: 15.1
     fat_g: 30.6
-    satFat_g: 7.2
-    carbs_g: 79.9
-    fiber_g: 8.8
+    satFat_g: 7.5
+    carbs_g: 81.1
+    fiber_g: 9.2
     sugar_g: 16.7
     sodium_mg: 12
-    availableCarb_g: 70.1
+    availableCarb_g: 70.9
   glycemic:
     gi: 62
-    gl: 43
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: portion
@@ -201,7 +201,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -212,14 +212,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.8
-    nr: 27.8
-    lim: 5.9
+    nrf: 21.7
+    nr: 27.7
+    lim: 6
     penalties:
       satFat: 5.8
       freeSugar: 0.1
       sodium: 0.1
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "couscous"
         pct: 42
@@ -232,8 +232,8 @@ nutrition:
   micronutrients:
     manganese: 70
     copper: 65
-    vitE: 38
-    vitK: 36
+    vitE: 40
+    vitK: 35
     pantothenicAcid: 25
     magnesium: 24
     niacin: 23
@@ -256,10 +256,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.618
+    load: 7.619
     ratios:
       oligos: 5.559
-      fructose: 4.113
+      fructose: 4.116
       polyols: 0.006
       lactose: 0
     perServing:

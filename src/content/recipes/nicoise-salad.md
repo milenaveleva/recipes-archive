@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 150 g butterhead lettuce
@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp white wine vinegar
@@ -145,24 +145,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1540
-    protein_g: 19.2
+    energyKcal: 358
+    energyKj: 1497
+    protein_g: 19
     fat_g: 19.1
-    satFat_g: 3.7
-    carbs_g: 31.9
-    fiber_g: 6.8
-    sugar_g: 5.9
-    sodium_mg: 717
-    availableCarb_g: 25.2
+    satFat_g: 3.9
+    carbs_g: 30.5
+    fiber_g: 6.4
+    sugar_g: 6.1
+    sodium_mg: 716
+    availableCarb_g: 24.1
   glycemic:
-    gi: 57
-    gl: 14
-    giBand: medium
+    gi: 54
+    gl: 13
+    giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: 0
@@ -176,18 +176,18 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.5
-    nr: 63
-    lim: 13.5
+    nrf: 52.9
+    nr: 67
+    lim: 14.1
     penalties:
-      satFat: 5
+      satFat: 5.4
       freeSugar: 0
-      sodium: 8.5
+      sodium: 8.7
     coverage: 0.96
     energySources:
-      - name: "potatoes"
-        pct: 26
       - name: "extra virgin olive oil"
+        pct: 25
+      - name: "potatoes"
         pct: 24
       - name: "eggs"
         pct: 19
@@ -195,28 +195,28 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 71
-    vitK: 65
-    vitC: 45
+    vitK: 64
+    vitC: 48
     niacin: 42
     vitB12: 42
     vitB6: 40
-    copper: 34
+    copper: 35
     riboflavin: 33
-    iron: 32
+    iron: 31
     choline: 30
     pantothenicAcid: 26
+    vitE: 24
+    vitA: 23
     folate: 23
     phosphorus: 23
     potassium: 22
     manganese: 22
-    vitA: 20
-    vitE: 20
     magnesium: 19
     thiamin: 18
     zinc: 17
     calcium: 11
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -224,17 +224,17 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.813
+    load: 1.829
     ratios:
-      oligos: 0.219
+      oligos: 0.222
       fructose: 1.2
       polyols: 0.478
-      lactose: 0.052
+      lactose: 0.08
     perServing:
       fructan_g: 0.023
       gos_g: 0.021
       excessFructose_g: 0.18
-      lactose_g: 0.052
+      lactose_g: 0.08
       sorbitol_g: 0.115
       mannitol_g: 0.076
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -244,8 +244,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -66,7 +66,7 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice (1 lemon)
@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 500 ml water
@@ -123,18 +123,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 968
-    protein_g: 7.4
-    fat_g: 11.9
-    satFat_g: 4
-    carbs_g: 26.3
+    energyKcal: 230
+    energyKj: 964
+    protein_g: 7.3
+    fat_g: 11.8
+    satFat_g: 4.1
+    carbs_g: 25.4
     fiber_g: 3.4
     sugar_g: 4
     sodium_mg: 375
-    availableCarb_g: 22.8
+    availableCarb_g: 22
   glycemic:
-    gi: 54
+    gi: 53
     gl: 12
     giBand: low
     glBand: low
@@ -148,32 +148,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 56.2
-    lim: 15.9
+    nrf: 41.1
+    nr: 57.3
+    lim: 16.2
     penalties:
-      satFat: 8.6
+      satFat: 8.8
       freeSugar: 0.3
       sodium: 7.1
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "bulgur"
-        pct: 37
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 26
       - name: "feta cheese"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 55
+    vitC: 57
     manganese: 24
     riboflavin: 17
     vitB6: 16
@@ -181,10 +181,10 @@ nutrition:
     vitB12: 14
     zinc: 14
     phosphorus: 13
+    vitE: 12
     niacin: 12
-    vitE: 11
   processing:
-    minimallyProcessedPct: 76.7
+    minimallyProcessedPct: 76.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,19 +192,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.192
+    load: 11.132
     ratios:
-      oligos: 10.694
-      fructose: 0.789
-      polyols: 0.202
+      oligos: 10.696
+      fructose: 0.803
+      polyols: 0.063
       lactose: 0.006
     perServing:
       fructan_g: 2.129
       gos_g: 0.128
-      excessFructose_g: 0.118
+      excessFructose_g: 0.12
       lactose_g: 0.006
-      sorbitol_g: 0.01
-      mannitol_g: 0.03
+      sorbitol_g: 0.011
+      mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

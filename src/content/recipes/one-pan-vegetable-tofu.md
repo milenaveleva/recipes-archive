@@ -147,16 +147,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 361
-    energyKj: 1509
-    protein_g: 23.1
+    energyKcal: 371
+    energyKj: 1554
+    protein_g: 22.9
     fat_g: 16.4
     satFat_g: 2
-    carbs_g: 37.6
+    carbs_g: 37.3
     fiber_g: 7.6
     sugar_g: 17.6
     sodium_mg: 829
-    availableCarb_g: 29.2
+    availableCarb_g: 28.8
   glycemic:
     gi: 38
     gl: 11
@@ -172,24 +172,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 9
     band: excellent
-    nrf: 95.3
-    nr: 112.9
-    lim: 17.6
+    nrf: 91.9
+    nr: 108.9
+    lim: 17.1
     penalties:
-      satFat: 2.7
-      freeSugar: 4.9
-      sodium: 10
+      satFat: 2.6
+      freeSugar: 4.7
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "plain firm tofu"
-        pct: 40
+        pct: 41
       - name: "rapeseed oil"
         pct: 17
       - name: "honey"
@@ -212,12 +212,12 @@ nutrition:
     thiamin: 25
     iron: 24
     zinc: 22
-    vitE: 21
+    vitE: 19
     pantothenicAcid: 19
     potassium: 19
     niacin: 14
   processing:
-    minimallyProcessedPct: 56.7
+    minimallyProcessedPct: 55.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -225,19 +225,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.288
+    load: 14.669
     ratios:
-      oligos: 11.194
-      fructose: 4.898
-      polyols: 1.133
+      oligos: 11.199
+      fructose: 4.882
+      polyols: 1.901
       lactose: 0.158
     perServing:
-      fructan_g: 1.965
-      gos_g: 0.379
-      excessFructose_g: 0.735
+      fructan_g: 1.966
+      gos_g: 0.38
+      excessFructose_g: 0.732
       lactose_g: 0.158
-      sorbitol_g: 0.358
-      mannitol_g: 0.095
+      sorbitol_g: 0.372
+      mannitol_g: 0.388
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

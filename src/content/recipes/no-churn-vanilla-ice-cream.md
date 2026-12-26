@@ -44,8 +44,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 820
+    energyKcal: 207
+    energyKj: 867
     protein_g: 1.7
     fat_g: 7.1
     satFat_g: 0.8
@@ -75,26 +75,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -19.7
-    nr: 15.9
-    lim: 35.6
+    nrf: -18.7
+    nr: 15
+    lim: 33.7
     penalties:
-      satFat: 2
-      freeSugar: 33.3
+      satFat: 1.9
+      freeSugar: 31.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 62
+        pct: 63
       - name: "plant-based cooking cream"
-        pct: 37
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 17
   processing:
-    minimallyProcessedPct: 62.8
-    ultraProcessedPct: 37.2
+    minimallyProcessedPct: 64.5
+    ultraProcessedPct: 35.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

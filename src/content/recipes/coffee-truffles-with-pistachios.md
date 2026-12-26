@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 g unsalted pistachios
@@ -68,15 +68,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 722
+    energyKcal: 171
+    energyKj: 716
     protein_g: 2.3
     fat_g: 14.3
-    satFat_g: 4.4
+    satFat_g: 4.5
     carbs_g: 9.2
     fiber_g: 1.8
     sugar_g: 5
-    sodium_mg: 7
+    sodium_mg: 6
     availableCarb_g: 7.5
   glycemic:
     gi: 47
@@ -93,25 +93,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 11
-    nr: 28.9
-    lim: 17.9
+    nrf: 11.1
+    nr: 29.5
+    lim: 18.3
     penalties:
-      satFat: 12.7
+      satFat: 13
       freeSugar: 5.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "unsalted pistachios"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -119,12 +119,12 @@ nutrition:
   micronutrients:
     copper: 28
     manganese: 13
-    vitE: 11
+    vitE: 12
     iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 39.9
-    ultraProcessedPct: 60.1
+    minimallyProcessedPct: 40.9
+    ultraProcessedPct: 59.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -150,7 +150,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -41,7 +41,7 @@ ingredients:
     note: dough and filling
     grams: 90
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing
@@ -49,9 +49,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for greasing
-    grams: 7.5
+    grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -89,11 +89,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 370
-    energyKj: 1546
+    energyKcal: 372
+    energyKj: 1556
     protein_g: 8.6
-    fat_g: 15.1
-    satFat_g: 2.3
+    fat_g: 15
+    satFat_g: 2.5
     carbs_g: 53.8
     fiber_g: 6.2
     sugar_g: 11.6
@@ -108,38 +108,38 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 26
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
     nrf: 17.2
-    nr: 26.2
-    lim: 9
+    nr: 26.4
+    lim: 9.2
     penalties:
-      satFat: 3.1
-      freeSugar: 5.6
+      satFat: 3.3
+      freeSugar: 5.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 28
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 17
     manganese: 17
-    vitE: 16
     magnesium: 15
     iron: 14
   processing:
@@ -155,7 +155,7 @@ nutrition:
     ratios:
       oligos: 2.534
       fructose: 4.358
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.526

@@ -48,16 +48,16 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: zest of ½ lemon
     group: Main ingredients
     item: zest of ½ lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp vanilla extract
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2115
+    energyKcal: 502
+    energyKj: 2101
     protein_g: 26.6
-    fat_g: 22
-    satFat_g: 10
-    carbs_g: 51.8
-    fiber_g: 3.1
+    fat_g: 21.8
+    satFat_g: 10.1
+    carbs_g: 50.9
+    fiber_g: 3.2
     sugar_g: 24
     sodium_mg: 171
-    availableCarb_g: 48.7
+    availableCarb_g: 47.7
   glycemic:
     gi: 54
     gl: 26
@@ -127,10 +127,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 51
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -141,11 +141,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.2
-    nr: 27.2
-    lim: 19.1
+    nrf: 8.4
+    nr: 27.7
+    lim: 19.3
     penalties:
-      satFat: 9.9
+      satFat: 10
       freeSugar: 7.7
       sodium: 1.5
     coverage: 1
@@ -153,34 +153,34 @@ nutrition:
       - name: "quark"
         pct: 38
       - name: "whole-wheat semolina"
-        pct: 20
+        pct: 19
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 22
     manganese: 20
     magnesium: 19
-    calcium: 14
+    calcium: 15
     choline: 12
     copper: 12
     vitE: 11
     riboflavin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 50.5
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 50.7
+    ultraProcessedPct: 11.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.025
+    load: 12.029
     ratios:
-      oligos: 2.013
-      fructose: 9.098
+      oligos: 2.01
+      fructose: 9.103
       polyols: 0
       lactose: 3.842
     perServing:
@@ -196,6 +196,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 200 ml plant-based cooking cream
@@ -85,18 +85,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 257
-    energyKj: 1076
-    protein_g: 11.8
+    energyKcal: 248
+    energyKj: 1036
+    protein_g: 9.5
     fat_g: 19.3
-    satFat_g: 2.6
+    satFat_g: 2.8
     carbs_g: 9.9
     fiber_g: 2.1
     sugar_g: 3.3
     sodium_mg: 216
     availableCarb_g: 7.8
   glycemic:
-    gi: 10
+    gi: 12
     gl: 1
     giBand: low
     glBand: low
@@ -105,7 +105,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -115,23 +115,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 7
-    band: high
-    nrf: 46.8
-    nr: 55.5
-    lim: 8.7
+    score: 6
+    band: moderate
+    nrf: 45.8
+    nr: 55.2
+    lim: 9.4
     penalties:
-      satFat: 5
+      satFat: 5.6
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 37
       - name: "plant-based cooking cream"
-        pct: 30
+        pct: 31
       - name: "mussels"
-        pct: 25
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -139,7 +139,7 @@ nutrition:
     vitK: 140
     manganese: 111
     selenium: 56
-    vitE: 32
+    vitE: 31
     vitC: 22
     iron: 20
     copper: 19
@@ -154,9 +154,9 @@ nutrition:
     vitA: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 29.6
-    band: minimally-processed
+    minimallyProcessedPct: 69
+    ultraProcessedPct: 31
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
@@ -179,7 +179,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -81,8 +81,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 700
+    energyKcal: 165
+    energyKj: 691
     protein_g: 11.1
     fat_g: 5.1
     satFat_g: 1.3
@@ -106,28 +106,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 9
     band: excellent
-    nrf: 106.4
-    nr: 112.9
-    lim: 6.5
+    nrf: 107.7
+    nr: 114.3
+    lim: 6.6
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 35
       - name: "eggs"
-        pct: 29
+        pct: 28
       - name: "broccoli"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -147,32 +147,31 @@ nutrition:
     potassium: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 86.6
-    ultraProcessedPct: 13.4
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 12.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.501
+    load: 6.424
     ratios:
       oligos: 4.69
       fructose: 1.323
-      polyols: 2
+      polyols: 1.845
       lactose: 0.3
     perServing:
       fructan_g: 0.7
       gos_g: 0.36
       excessFructose_g: 0.198
       lactose_g: 0.3
-      sorbitol_g: 0.4
+      sorbitol_g: 0.369
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

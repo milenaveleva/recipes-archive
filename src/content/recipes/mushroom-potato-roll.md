@@ -150,53 +150,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1241
-    protein_g: 10
-    fat_g: 1.3
+    energyKcal: 279
+    energyKj: 1166
+    protein_g: 9.4
+    fat_g: 1.2
     satFat_g: 0.1
-    carbs_g: 64.6
-    fiber_g: 44
-    sugar_g: 9.8
+    carbs_g: 62
+    fiber_g: 7.4
+    sugar_g: 11.9
     sodium_mg: 17
-    availableCarb_g: 20.6
+    availableCarb_g: 52.5
   glycemic:
-    gi: 32
-    gl: 7
+    gi: 22
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 11
   nutriScore:
     grade: A
-    points: -5
+    points: 0
     category: general
     version: "2023"
     coverage: 0.35
   inflammation:
-    score: -1.5
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 9
-    band: excellent
-    nrf: 103.3
-    nr: 108.1
-    lim: 4.8
+    score: 7
+    band: high
+    nrf: 62.9
+    nr: 68
+    lim: 5.1
     penalties:
-      satFat: 0.5
-      freeSugar: 4
+      satFat: 0.6
+      freeSugar: 4.3
       sodium: 0.3
     coverage: 0.35
     energySources:
       - name: "gold potatoes"
         pct: 72
       - name: "mushrooms"
-        pct: 11
+        pct: 10
       - name: "raw honey"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -211,9 +211,9 @@ nutrition:
     phosphorus: 25
     selenium: 25
     thiamin: 21
-    magnesium: 21
+    magnesium: 20
     zinc: 18
-    iron: 10
+    iron: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -223,19 +223,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.18
+    load: 17.175
     ratios:
       oligos: 12.364
-      fructose: 5.86
-      polyols: 5.771
+      fructose: 4.703
+      polyols: 4.918
       lactose: 0
     perServing:
       fructan_g: 2.374
       gos_g: 0.099
-      excessFructose_g: 0.879
+      excessFructose_g: 0.705
       lactose_g: 0
-      sorbitol_g: 0.123
-      mannitol_g: 2.186
+      sorbitol_g: 0.121
+      mannitol_g: 1.847
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -246,9 +246,11 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

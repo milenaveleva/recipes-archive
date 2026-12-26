@@ -82,16 +82,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 65
-    energyKj: 273
+    energyKcal: 69
+    energyKj: 290
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 17.2
-    fiber_g: 0.9
+    carbs_g: 17
+    fiber_g: 0.8
     sugar_g: 15.6
     sodium_mg: 4
-    availableCarb_g: 16.4
+    availableCarb_g: 16.2
   glycemic:
     gi: 59
     gl: 9
@@ -99,7 +99,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: E
     points: 13
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -22
-    nr: 25.3
-    lim: 47.3
+    nrf: -21.2
+    nr: 23.3
+    lim: 44.5
     penalties:
       satFat: 0.1
-      freeSugar: 46.9
+      freeSugar: 44.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 86
+        pct: 88
       - name: "rhubarb"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -137,16 +137,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.419
+    load: 2.491
     ratios:
       oligos: 0.036
-      fructose: 2.4
+      fructose: 2.472
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0.002
-      excessFructose_g: 0.96
+      excessFructose_g: 0.989
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -156,6 +156,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

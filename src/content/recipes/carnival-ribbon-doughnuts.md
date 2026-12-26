@@ -67,9 +67,9 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: zest of 1 lemon
@@ -77,7 +77,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: sunflower oil, for frying (about 60 g absorbed)
@@ -100,14 +100,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 814
-    energyKj: 3405
-    protein_g: 22.7
-    fat_g: 34.9
-    satFat_g: 5.3
-    carbs_g: 103.5
-    fiber_g: 13.9
-    sugar_g: 10.8
+    energyKcal: 798
+    energyKj: 3341
+    protein_g: 22.6
+    fat_g: 35.4
+    satFat_g: 5.6
+    carbs_g: 103.6
+    fiber_g: 14
+    sugar_g: 10.9
     sodium_mg: 33
     availableCarb_g: 89.6
   glycemic:
@@ -119,8 +119,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -131,34 +131,34 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 26
-    nr: 31.4
-    lim: 5.5
+    nrf: 25.1
+    nr: 30.8
+    lim: 5.7
     penalties:
-      satFat: 3.3
-      freeSugar: 2
+      satFat: 3.5
+      freeSugar: 2.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 57
+        pct: 55
       - name: "sunflower oil, for frying"
-        pct: 16
+        pct: 17
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 198
     selenium: 72
     copper: 68
-    vitE: 62
     thiamin: 55
+    vitE: 50
     zinc: 48
     niacin: 45
     phosphorus: 44
     magnesium: 42
-    iron: 32
+    iron: 31
     choline: 29
     pantothenicAcid: 28
     folate: 28
@@ -175,16 +175,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.833
+    load: 7.843
     ratios:
-      oligos: 6.097
-      fructose: 3.46
+      oligos: 6.1
+      fructose: 3.474
       polyols: 0
       lactose: 0.012
     perServing:
       fructan_g: 1.365
       gos_g: 0.464
-      excessFructose_g: 0.519
+      excessFructose_g: 0.521
       lactose_g: 0.012
       sorbitol_g: 0
       mannitol_g: 0
@@ -194,6 +194,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

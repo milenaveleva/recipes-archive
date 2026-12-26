@@ -84,8 +84,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 760
+    energyKcal: 175
+    energyKj: 732
     protein_g: 7.4
     fat_g: 4.8
     satFat_g: 0.7
@@ -104,7 +104,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -113,11 +113,11 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.9
-    nr: 41
-    lim: 2
+    nrf: 40.4
+    nr: 42.5
+    lim: 2.1
     penalties:
       satFat: 2
       freeSugar: 0
@@ -125,7 +125,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 68
+        pct: 66
       - name: "sesame seeds"
         pct: 9
       - name: "pumpkin seeds"

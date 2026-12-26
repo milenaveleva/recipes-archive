@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 80 g whole-wheat breadcrumbs
@@ -111,18 +111,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 514
-    energyKj: 2149
+    energyKcal: 502
+    energyKj: 2099
     protein_g: 28.9
-    fat_g: 27.9
-    satFat_g: 10.9
-    carbs_g: 37.3
+    fat_g: 27.8
+    satFat_g: 11.1
+    carbs_g: 36.6
     fiber_g: 5.4
-    sugar_g: 6.1
+    sugar_g: 5.9
     sodium_mg: 245
-    availableCarb_g: 31.9
+    availableCarb_g: 31.2
   glycemic:
-    gi: 54
+    gi: 53
     gl: 17
     giBand: low
     glBand: low
@@ -142,20 +142,20 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23
-    nr: 36.1
-    lim: 13.1
+    nrf: 23.1
+    nr: 36.7
+    lim: 13.6
     penalties:
-      satFat: 10.6
-      freeSugar: 0.4
+      satFat: 11
+      freeSugar: 0.5
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 37
-      - name: "whole-wheat semolina"
-        pct: 18
+        pct: 38
       - name: "extra virgin olive oil"
+        pct: 18
+      - name: "whole-wheat semolina"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -164,9 +164,9 @@ nutrition:
     selenium: 40
     copper: 29
     vitK: 23
-    vitE: 21
     magnesium: 21
     thiamin: 20
+    vitE: 19
     phosphorus: 19
     niacin: 18
     calcium: 18
@@ -181,8 +181,8 @@ nutrition:
     potassium: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 80.6
-    ultraProcessedPct: 19.4
+    minimallyProcessedPct: 81.2
+    ultraProcessedPct: 18.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -193,7 +193,7 @@ nutrition:
     ratios:
       oligos: 3.952
       fructose: 0.216
-      polyols: 0.011
+      polyols: 0.012
       lactose: 3.84
     perServing:
       fructan_g: 0.716
@@ -207,7 +207,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

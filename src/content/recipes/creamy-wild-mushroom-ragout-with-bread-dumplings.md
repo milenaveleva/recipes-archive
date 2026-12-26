@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 300 ml plant-based cooking cream
@@ -126,7 +126,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 whole-wheat bread rolls
@@ -196,15 +196,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2081
-    protein_g: 12.5
+    energyKcal: 503
+    energyKj: 2105
+    protein_g: 12.3
     fat_g: 37.7
-    satFat_g: 5.3
+    satFat_g: 5.6
     carbs_g: 30.8
     fiber_g: 4.2
     sugar_g: 7.9
-    sodium_mg: 206
+    sodium_mg: 205
     availableCarb_g: 26.6
   glycemic:
     gi: 45
@@ -221,24 +221,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 4
     band: low
-    nrf: 28.6
-    nr: 36.2
-    lim: 7.6
+    nrf: 27.3
+    nr: 35.1
+    lim: 7.8
     penalties:
-      satFat: 5.3
+      satFat: 5.6
       freeSugar: 0.5
       sodium: 1.8
     coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "plant-based cooking cream"
         pct: 29
       - name: "whole-wheat bread rolls"
@@ -247,11 +247,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 78
-    vitE: 64
+    vitE: 62
     selenium: 59
     riboflavin: 47
     pantothenicAcid: 44
-    vitK: 29
+    vitK: 28
     niacin: 27
     phosphorus: 21
     manganese: 21
@@ -266,19 +266,19 @@ nutrition:
     vitA: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 71.3
-    ultraProcessedPct: 28.7
+    minimallyProcessedPct: 71.4
+    ultraProcessedPct: 28.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.617
+    load: 14.736
     ratios:
       oligos: 12.417
       fructose: 0.024
-      polyols: 4.375
+      polyols: 4.613
       lactose: 0
     perServing:
       fructan_g: 2.047
@@ -286,7 +286,7 @@ nutrition:
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0.096
-      mannitol_g: 1.654
+      mannitol_g: 1.749
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

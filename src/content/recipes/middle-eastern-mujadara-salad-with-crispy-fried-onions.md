@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 3½ tbsp extra virgin olive oil
@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 ml lemon juice (1 lemon)
@@ -141,24 +141,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2432
-    protein_g: 24
+    energyKcal: 570
+    energyKj: 2383
+    protein_g: 23.5
     fat_g: 19.5
-    satFat_g: 5.6
-    carbs_g: 83.4
-    fiber_g: 13.2
-    sugar_g: 14.2
-    sodium_mg: 481
-    availableCarb_g: 70.2
+    satFat_g: 5.8
+    carbs_g: 81.5
+    fiber_g: 13
+    sugar_g: 14.5
+    sodium_mg: 480
+    availableCarb_g: 68.5
   glycemic:
     gi: 41
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 37
   nutriScore:
     grade: A
     points: -1
@@ -173,36 +173,36 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
-    nr: 41.3
-    lim: 8.5
+    nrf: 33.8
+    nr: 42.6
+    lim: 8.9
     penalties:
-      satFat: 4.8
+      satFat: 5.1
       freeSugar: 0.1
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 30
+        pct: 29
       - name: "bulgur"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 77
+    vitK: 76
     manganese: 73
     copper: 61
     folate: 44
     thiamin: 40
-    vitC: 36
+    vitC: 39
     zinc: 35
     phosphorus: 31
     pantothenicAcid: 30
     vitB6: 30
-    iron: 30
     riboflavin: 29
+    iron: 29
     niacin: 23
     magnesium: 21
     potassium: 19
@@ -211,8 +211,9 @@ nutrition:
     calcium: 15
     choline: 14
     selenium: 12
+    vitA: 10
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,11 +221,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.874
+    load: 25.703
     ratios:
-      oligos: 23.42
+      oligos: 23.422
       fructose: 4.526
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0.008
     perServing:
       fructan_g: 4.297
@@ -232,12 +233,11 @@ nutrition:
       excessFructose_g: 0.679
       lactose_g: 0.008
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -246,6 +246,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

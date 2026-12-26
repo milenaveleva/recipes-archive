@@ -91,24 +91,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 582
-    energyKj: 2437
-    protein_g: 16.1
-    fat_g: 22
-    satFat_g: 2.8
-    carbs_g: 84.5
-    fiber_g: 7.9
-    sugar_g: 9.9
+    energyKcal: 567
+    energyKj: 2370
+    protein_g: 15.6
+    fat_g: 21.7
+    satFat_g: 2.9
+    carbs_g: 81
+    fiber_g: 7.8
+    sugar_g: 9.8
     sodium_mg: 214
-    availableCarb_g: 76.6
+    availableCarb_g: 73.2
   glycemic:
     gi: 59
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
@@ -128,27 +128,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
-    nr: 36.9
-    lim: 4.1
+    nrf: 33.3
+    nr: 37.5
+    lim: 4.2
     penalties:
-      satFat: 2.4
+      satFat: 2.6
       freeSugar: 0
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 48
+        pct: 47
       - name: "soy cooking cream"
         pct: 20
       - name: "chickpeas"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 109
-    copper: 75
-    vitE: 48
+    copper: 76
+    vitE: 47
     niacin: 45
     magnesium: 35
     thiamin: 34
@@ -163,8 +163,8 @@ nutrition:
     vitK: 14
     vitC: 13
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 19.6
+    minimallyProcessedPct: 73
+    ultraProcessedPct: 20.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -193,7 +193,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

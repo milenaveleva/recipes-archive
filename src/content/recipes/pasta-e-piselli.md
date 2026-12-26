@@ -68,7 +68,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 10 g fresh basil
@@ -93,24 +93,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 643
-    energyKj: 2691
-    protein_g: 26
+    energyKcal: 612
+    energyKj: 2560
+    protein_g: 25.1
     fat_g: 24.7
-    satFat_g: 7.1
-    carbs_g: 84.9
-    fiber_g: 16.8
-    sugar_g: 12.3
-    sodium_mg: 563
-    availableCarb_g: 68.1
+    satFat_g: 7.3
+    carbs_g: 80.5
+    fiber_g: 16.2
+    sugar_g: 11.4
+    sodium_mg: 562
+    availableCarb_g: 64.2
   glycemic:
     gi: 48
-    gl: 33
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: -1
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
-    nr: 45.8
-    lim: 9.3
+    nrf: 37.2
+    nr: 47.1
+    lim: 10
     penalties:
-      satFat: 5.5
+      satFat: 6
       freeSugar: 0
-      sodium: 3.8
+      sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 44
-      - name: "frozen green peas"
-        pct: 19
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
+      - name: "frozen green peas"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,15 +155,15 @@ nutrition:
     phosphorus: 32
     vitB6: 31
     folate: 29
-    iron: 27
+    iron: 26
     riboflavin: 25
     calcium: 24
-    vitE: 18
+    vitE: 16
     pantothenicAcid: 16
     potassium: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -194,6 +194,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

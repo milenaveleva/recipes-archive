@@ -118,9 +118,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 250 ml oat milk, unsweetened
@@ -154,21 +154,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2369
-    protein_g: 21.9
-    fat_g: 16.4
-    satFat_g: 2.5
-    carbs_g: 85
-    fiber_g: 11.9
-    sugar_g: 7.7
+    energyKcal: 526
+    energyKj: 2202
+    protein_g: 21.4
+    fat_g: 15.9
+    satFat_g: 2.6
+    carbs_g: 79.5
+    fiber_g: 11.5
+    sugar_g: 7.4
     sodium_mg: 428
-    availableCarb_g: 73.1
+    availableCarb_g: 68
   glycemic:
-    gi: 58
-    gl: 42
+    gi: 57
+    gl: 39
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
@@ -184,23 +184,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.5
-    nr: 43.2
-    lim: 5.8
+    nrf: 39.5
+    nr: 45.7
+    lim: 6.2
     penalties:
-      satFat: 2.5
+      satFat: 2.7
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.5
     coverage: 0.91
     energySources:
-      - name: "floury potatoes"
-        pct: 34
       - name: "red lentils"
         pct: 32
+      - name: "floury potatoes"
+        pct: 32
       - name: "rapeseed or sunflower oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -217,31 +217,31 @@ nutrition:
     zinc: 24
     folate: 22
     niacin: 21
-    vitE: 18
     riboflavin: 18
     pantothenicAcid: 17
+    vitE: 16
     vitB12: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 93.6
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 5.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7
+    load: 7.261
     ratios:
       oligos: 6.352
       fructose: 0.295
       polyols: 0.024
-      lactose: 0.978
+      lactose: 1.5
     perServing:
       fructan_g: 1.017
       gos_g: 0.497
       excessFructose_g: 0.044
-      lactose_g: 0.978
+      lactose_g: 1.5
       sorbitol_g: 0
       mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -250,13 +250,11 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

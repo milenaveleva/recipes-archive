@@ -167,19 +167,19 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 765
-    energyKj: 3202
-    protein_g: 35.9
-    fat_g: 12.7
-    satFat_g: 1.9
-    carbs_g: 136.1
-    fiber_g: 20.7
-    sugar_g: 35
+    energyKcal: 726
+    energyKj: 3036
+    protein_g: 34.1
+    fat_g: 11.9
+    satFat_g: 1.8
+    carbs_g: 130.2
+    fiber_g: 19.6
+    sugar_g: 34.2
     sodium_mg: 391
-    availableCarb_g: 115.4
+    availableCarb_g: 110.7
   glycemic:
     gi: 58
-    gl: 67
+    gl: 64
     giBand: medium
     glBand: high
     glBasis: meal
@@ -187,50 +187,50 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 7
     band: high
-    nrf: 61.1
-    nr: 69.4
-    lim: 8.2
+    nrf: 62.6
+    nr: 71.2
+    lim: 8.6
     penalties:
-      satFat: 1.3
-      freeSugar: 4.8
-      sodium: 2.2
+      satFat: 1.2
+      freeSugar: 5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 38
+        pct: 37
       - name: "frozen shelled edamame"
         pct: 26
-      - name: "corn kernels"
-        pct: 9
+      - name: "honey"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 200
-    vitC: 170
-    folate: 136
-    copper: 115
+    vitC: 169
+    folate: 117
+    copper: 112
     vitK: 109
-    thiamin: 72
-    vitB6: 66
-    niacin: 65
-    magnesium: 65
-    riboflavin: 58
-    phosphorus: 56
-    zinc: 51
-    iron: 44
-    potassium: 41
+    vitB6: 77
+    thiamin: 76
+    niacin: 64
+    magnesium: 63
+    riboflavin: 62
+    phosphorus: 53
+    zinc: 50
+    iron: 42
+    potassium: 38
     pantothenicAcid: 37
     selenium: 31
     choline: 27
@@ -238,7 +238,7 @@ nutrition:
     vitA: 24
     calcium: 16
   processing:
-    minimallyProcessedPct: 96.8
+    minimallyProcessedPct: 96.7
     ultraProcessedPct: 0.8
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -246,16 +246,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.837
+    load: 26.814
     ratios:
-      oligos: 19.384
-      fructose: 12.821
-      polyols: 2.085
+      oligos: 19.387
+      fructose: 12.768
+      polyols: 2.086
       lactose: 0
     perServing:
       fructan_g: 3.268
-      gos_g: 0.884
-      excessFructose_g: 1.923
+      gos_g: 0.885
+      excessFructose_g: 1.915
       lactose_g: 0
       sorbitol_g: 0.417
       mannitol_g: 0
@@ -266,7 +266,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

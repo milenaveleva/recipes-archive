@@ -84,8 +84,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 986
+    energyKcal: 242
+    energyKj: 1013
     protein_g: 6.6
     fat_g: 14.2
     satFat_g: 5.6
@@ -115,21 +115,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39.2
-    nr: 62.1
-    lim: 23
+    nrf: 38.1
+    nr: 60.5
+    lim: 22.4
     penalties:
-      satFat: 11.9
-      freeSugar: 11
+      satFat: 11.6
+      freeSugar: 10.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 49
+        pct: 47
       - name: "reduced-fat coconut milk"
-        pct: 21
+        pct: 22
       - name: "honey"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -145,7 +145,7 @@ nutrition:
     calcium: 13
     vitC: 10
   processing:
-    minimallyProcessedPct: 78.8
+    minimallyProcessedPct: 77.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

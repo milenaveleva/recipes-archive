@@ -34,7 +34,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g brown rice flour, plus extra for kneading
@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g honey
@@ -143,11 +143,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 625
-    energyKj: 2615
+    energyKcal: 647
+    energyKj: 2707
     protein_g: 9
     fat_g: 42.3
-    satFat_g: 5.2
+    satFat_g: 5.5
     carbs_g: 59.3
     fiber_g: 3.9
     sugar_g: 40.8
@@ -174,27 +174,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.3
-    nr: 16.7
-    lim: 17
+    nrf: -0.2
+    nr: 16.4
+    lim: 16.6
     penalties:
       satFat: 4.2
-      freeSugar: 12.5
+      freeSugar: 12.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "pecans"
         pct: 33
       - name: "honey"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 95
-    copper: 52
-    vitE: 28
+    copper: 53
+    vitE: 30
     zinc: 22
     thiamin: 21
     selenium: 20
@@ -206,8 +206,8 @@ nutrition:
     vitB6: 15
     iron: 11
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -233,6 +233,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

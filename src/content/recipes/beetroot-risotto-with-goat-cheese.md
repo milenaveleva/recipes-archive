@@ -62,7 +62,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 75
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 100 g mascarpone
@@ -128,8 +128,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: ¾ tsp black pepper
@@ -143,24 +143,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 873
-    energyKj: 3652
-    protein_g: 20.5
-    fat_g: 51.6
-    satFat_g: 17.4
-    carbs_g: 84.3
-    fiber_g: 7.3
-    sugar_g: 14.8
-    sodium_mg: 1951
-    availableCarb_g: 77
+    energyKcal: 856
+    energyKj: 3583
+    protein_g: 20.2
+    fat_g: 51.8
+    satFat_g: 17.9
+    carbs_g: 81
+    fiber_g: 7.1
+    sugar_g: 14.5
+    sodium_mg: 1950
+    availableCarb_g: 73.9
   glycemic:
     gi: 63
-    gl: 48
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: C
     points: 4
@@ -168,35 +168,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 2
     band: poor
-    nrf: 8.7
-    nr: 28.7
-    lim: 20
+    nrf: 8.9
+    nr: 29.6
+    lim: 20.7
     penalties:
-      satFat: 9.9
+      satFat: 10.4
       freeSugar: 0.3
-      sodium: 9.7
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 159
-    copper: 46
+    copper: 47
+    vitE: 43
     magnesium: 40
-    vitE: 38
     vitB6: 37
     thiamin: 36
     phosphorus: 36
@@ -205,15 +205,15 @@ nutrition:
     vitA: 29
     niacin: 29
     zinc: 27
-    vitK: 26
+    vitK: 25
     riboflavin: 25
     calcium: 22
-    iron: 19
+    iron: 18
     potassium: 18
     vitC: 17
     selenium: 13
   processing:
-    minimallyProcessedPct: 72.3
+    minimallyProcessedPct: 71.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -221,17 +221,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.938
+    load: 18.003
     ratios:
-      oligos: 16.422
+      oligos: 16.44
       fructose: 1.882
       polyols: 0
-      lactose: 1.151
+      lactose: 1.245
     perServing:
       fructan_g: 3.057
-      gos_g: 0.245
+      gos_g: 0.248
       excessFructose_g: 0.282
-      lactose_g: 1.151
+      lactose_g: 1.245
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -112,14 +112,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 610
+    energyKcal: 149
+    energyKj: 624
     protein_g: 3.5
     fat_g: 7.4
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 19
     fiber_g: 3.5
-    sugar_g: 7
+    sugar_g: 7.1
     sodium_mg: 82
     availableCarb_g: 15.5
   glycemic:
@@ -137,27 +137,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 70.7
-    nr: 83.6
-    lim: 12.9
+    nrf: 69
+    nr: 82
+    lim: 13
     penalties:
-      satFat: 3.7
-      freeSugar: 6.8
+      satFat: 4
+      freeSugar: 6.6
       sodium: 2.4
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
         pct: 41
       - name: "whole-wheat pita"
         pct: 29
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,9 +169,10 @@ nutrition:
     iron: 15
     copper: 15
     selenium: 14
+    vitE: 10
     thiamin: 10
   processing:
-    minimallyProcessedPct: 70.9
+    minimallyProcessedPct: 71.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,28 +180,29 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.416
+    load: 5.255
     ratios:
       oligos: 2.873
       fructose: 3.705
-      polyols: 0.274
+      polyols: 0.112
       lactose: 0.002
     perServing:
       fructan_g: 0.533
       gos_g: 0.069
       excessFructose_g: 0.556
       lactose_g: 0.002
-      sorbitol_g: 0.042
-      mannitol_g: 0.068
+      sorbitol_g: 0.02
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

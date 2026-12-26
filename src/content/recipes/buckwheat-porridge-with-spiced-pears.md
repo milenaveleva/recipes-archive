@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground cinnamon
@@ -127,8 +127,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
+    energyKcal: 453
+    energyKj: 1897
     protein_g: 12
     fat_g: 10.3
     satFat_g: 1.3
@@ -136,7 +136,7 @@ nutrition:
     fiber_g: 12.5
     sugar_g: 21
     sodium_mg: 107
-    availableCarb_g: 71.3
+    availableCarb_g: 70.4
   glycemic:
     gi: 55
     gl: 39
@@ -144,7 +144,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 23
   nutriScore:
     grade: A
     points: 0
@@ -152,18 +152,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33
-    nr: 39
+    nrf: 32.5
+    nr: 38.6
     lim: 6.1
     penalties:
       satFat: 1.4
-      freeSugar: 3.7
+      freeSugar: 3.6
       sodium: 1
     coverage: 1
     energySources:
@@ -172,7 +172,7 @@ nutrition:
       - name: "almond butter"
         pct: 11
       - name: "firm pears"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -200,29 +200,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.941
+    load: 31.803
     ratios:
       oligos: 0.843
       fructose: 26.128
-      polyols: 5.391
+      polyols: 5.252
       lactose: 0
     perServing:
       fructan_g: 0.218
       gos_g: 0.035
       excessFructose_g: 3.919
       lactose_g: 0
-      sorbitol_g: 2.077
+      sorbitol_g: 2.022
       mannitol_g: 0.079
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

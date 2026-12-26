@@ -86,9 +86,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 sprigs thyme, fresh
@@ -149,11 +149,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1370
-    protein_g: 10.1
-    fat_g: 13.4
-    satFat_g: 1.8
+    energyKcal: 324
+    energyKj: 1357
+    protein_g: 9.9
+    fat_g: 12.9
+    satFat_g: 1.9
     carbs_g: 44.6
     fiber_g: 4.8
     sugar_g: 6.2
@@ -174,28 +174,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 3
     band: low
-    nrf: 21.9
-    nr: 37.7
-    lim: 15.8
+    nrf: 21.1
+    nr: 37.2
+    lim: 16.1
     penalties:
-      satFat: 2.8
+      satFat: 3
       freeSugar: 0.4
-      sodium: 12.5
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 46
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 33
       - name: "cremini mushrooms"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -211,13 +211,13 @@ nutrition:
     vitB6: 22
     zinc: 22
     potassium: 19
-    vitE: 16
     manganese: 15
+    vitE: 14
     magnesium: 14
     vitC: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 48.9
+    minimallyProcessedPct: 49.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -225,19 +225,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.495
+    load: 18.681
     ratios:
-      oligos: 15.459
+      oligos: 15.467
       fructose: 0.536
-      polyols: 5.535
+      polyols: 5.891
       lactose: 0
     perServing:
       fructan_g: 2.997
-      gos_g: 0.187
+      gos_g: 0.189
       excessFructose_g: 0.08
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
+      mannitol_g: 2.242
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -245,11 +245,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

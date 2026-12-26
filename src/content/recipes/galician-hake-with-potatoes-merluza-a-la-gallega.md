@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves garlic
@@ -111,27 +111,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1566
-    protein_g: 30.1
-    fat_g: 14.5
-    satFat_g: 2.1
-    carbs_g: 32.1
-    fiber_g: 5.9
-    sugar_g: 4.9
+    energyKcal: 330
+    energyKj: 1380
+    protein_g: 23.6
+    fat_g: 14.4
+    satFat_g: 2.3
+    carbs_g: 29.2
+    fiber_g: 5.5
+    sugar_g: 4.4
     sodium_mg: 113
-    availableCarb_g: 26.3
+    availableCarb_g: 23.7
   glycemic:
-    gi: 53
-    gl: 14
-    giBand: low
+    gi: 56
+    gl: 13
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -143,32 +143,32 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.9
-    nr: 57.1
-    lim: 4.1
+    nrf: 54.7
+    nr: 59.7
+    lim: 5
     penalties:
-      satFat: 2.8
+      satFat: 3.5
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
-      - name: "hake fillets"
-        pct: 28
+        pct: 37
       - name: "potatoes"
         pct: 26
+      - name: "hake fillets"
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 68
+    vitK: 67
     vitC: 42
     vitB6: 30
     copper: 25
     potassium: 24
-    vitE: 19
     magnesium: 19
     manganese: 18
+    vitE: 17
     thiamin: 16
     iron: 15
     niacin: 13
@@ -200,7 +200,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

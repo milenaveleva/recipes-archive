@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp chopped chives
@@ -148,13 +148,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1345
+    energyKcal: 320
+    energyKj: 1338
     protein_g: 26.1
     fat_g: 18.7
-    satFat_g: 4.7
+    satFat_g: 4.8
     carbs_g: 13.5
-    fiber_g: 2.8
+    fiber_g: 2.7
     sugar_g: 7.3
     sodium_mg: 506
     availableCarb_g: 9.9
@@ -180,13 +180,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74
-    nr: 88.4
-    lim: 14.5
+    nrf: 74.4
+    nr: 89.1
+    lim: 14.7
     penalties:
-      satFat: 7.2
+      satFat: 7.5
       freeSugar: 0.4
-      sodium: 6.8
+      sodium: 6.9
     coverage: 0.95
     energySources:
       - name: "eggs"
@@ -207,10 +207,10 @@ nutrition:
     choline: 38
     vitA: 29
     pantothenicAcid: 29
+    vitE: 26
     phosphorus: 26
-    vitE: 25
-    vitK: 21
     copper: 21
+    vitK: 20
     manganese: 19
     folate: 18
     iron: 17
@@ -220,7 +220,7 @@ nutrition:
     magnesium: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 76.3
+    minimallyProcessedPct: 76.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -228,17 +228,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.204
+    load: 8.448
     ratios:
       oligos: 7.387
       fructose: 0.569
       polyols: 0.151
-      lactose: 0.913
+      lactose: 1.4
     perServing:
       fructan_g: 1.411
       gos_g: 0.066
       excessFructose_g: 0.085
-      lactose_g: 0.913
+      lactose_g: 1.4
       sorbitol_g: 0.03
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -248,7 +248,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

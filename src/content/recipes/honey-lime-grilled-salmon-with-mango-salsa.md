@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -99,18 +99,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2815
-    protein_g: 33.7
-    fat_g: 45.6
-    satFat_g: 8.7
-    carbs_g: 35.8
-    fiber_g: 6.2
+    energyKcal: 636
+    energyKj: 2661
+    protein_g: 32.1
+    fat_g: 41.5
+    satFat_g: 8
+    carbs_g: 37.2
+    fiber_g: 7.5
     sugar_g: 25.5
     sodium_mg: 98
     availableCarb_g: 29.7
   glycemic:
-    gi: 33
+    gi: 34
     gl: 10
     giBand: low
     glBand: low
@@ -119,7 +119,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -131,21 +131,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 43.6
-    lim: 9.8
+    nrf: 36.8
+    nr: 46.6
+    lim: 9.9
     penalties:
-      satFat: 6.5
-      freeSugar: 2.7
-      sodium: 0.6
+      satFat: 6.3
+      freeSugar: 2.9
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 46
+        pct: 41
       - name: "ripe avocado"
-        pct: 18
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,8 +156,8 @@ nutrition:
     selenium: 68
     vitD: 66
     pantothenicAcid: 65
-    vitE: 59
-    vitK: 44
+    vitE: 61
+    vitK: 43
     copper: 42
     folate: 39
     thiamin: 35
@@ -196,6 +196,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

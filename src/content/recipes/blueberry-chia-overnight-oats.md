@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 120
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp honey
@@ -78,18 +78,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 364
-    energyKj: 1522
-    protein_g: 8.8
-    fat_g: 12
+    energyKj: 1523
+    protein_g: 8.7
+    fat_g: 11.9
     satFat_g: 5.2
-    carbs_g: 61
+    carbs_g: 60.4
     fiber_g: 9.6
-    sugar_g: 21.4
+    sugar_g: 21.3
     sodium_mg: 179
-    availableCarb_g: 51.4
+    availableCarb_g: 50.8
   glycemic:
     gi: 52
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     glBasis: portion
@@ -108,8 +108,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 38.6
+    nrf: 21.6
+    nr: 37.3
     lim: 15.7
     penalties:
       satFat: 7.2
@@ -118,39 +118,44 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 42
+        pct: 41
       - name: "plain coconut yogurt"
         pct: 16
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 41
-    magnesium: 26
-    copper: 24
-    iron: 19
+    manganese: 88
+    copper: 40
+    magnesium: 24
+    thiamin: 17
+    iron: 17
+    phosphorus: 17
     calcium: 15
-    vitE: 13
+    zinc: 15
+    pantothenicAcid: 13
+    vitE: 12
     vitK: 12
+    niacin: 10
   processing:
     minimallyProcessedPct: 74.9
     ultraProcessedPct: 25.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.328
+    load: 6.358
     ratios:
-      oligos: 1.538
+      oligos: 1.597
       fructose: 5.318
-      polyols: 0
+      polyols: 0.001
       lactose: 0.482
     perServing:
-      fructan_g: 0.241
-      gos_g: 0.221
+      fructan_g: 0.261
+      gos_g: 0.218
       excessFructose_g: 0.798
       lactose_g: 0.482
       sorbitol_g: 0
@@ -169,8 +174,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

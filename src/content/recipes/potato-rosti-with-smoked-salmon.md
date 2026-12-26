@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g smoked salmon
@@ -83,15 +83,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1209
-    energyKj: 5058
+    energyKcal: 1206
+    energyKj: 5044
     protein_g: 41.3
-    fat_g: 67.4
-    satFat_g: 9.6
+    fat_g: 67.3
+    satFat_g: 10.7
     carbs_g: 115.6
     fiber_g: 14.3
-    sugar_g: 10
-    sodium_mg: 1949
+    sugar_g: 9.6
+    sodium_mg: 1948
     availableCarb_g: 101.3
   glycemic:
     gi: 72
@@ -115,19 +115,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.6
-    nr: 40.9
-    lim: 11.3
+    nrf: 28.4
+    nr: 40.2
+    lim: 11.8
     penalties:
-      satFat: 4
+      satFat: 4.4
       freeSugar: 0.3
       sodium: 7
     coverage: 0.85
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "potatoes"
-        pct: 38
+        pct: 37
       - name: "smoked salmon"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -135,15 +135,15 @@ nutrition:
   micronutrients:
     vitC: 138
     vitB6: 106
-    copper: 85
+    copper: 86
     potassium: 69
-    vitE: 61
     manganese: 55
-    vitK: 44
+    vitE: 53
+    vitK: 42
     niacin: 39
-    iron: 38
     magnesium: 38
     pantothenicAcid: 36
+    iron: 36
     thiamin: 35
     phosphorus: 32
     folate: 28
@@ -152,8 +152,8 @@ nutrition:
     choline: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 85.4
+    ultraProcessedPct: 2.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -164,7 +164,7 @@ nutrition:
     ratios:
       oligos: 9.258
       fructose: 0.22
-      polyols: 0
+      polyols: 0.001
       lactose: 0.126
     perServing:
       fructan_g: 1.634
@@ -178,11 +178,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

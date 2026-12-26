@@ -26,10 +26,10 @@ ingredients:
     cooking: baked
   - raw: 3 tbsp boiling water
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: boiling water
-    grams: 44.4
-    milliliters: 44.3604
+    grams: 60.1
+    milliliters: 60
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -104,8 +104,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1158
+    energyKcal: 282
+    energyKj: 1179
     protein_g: 3.3
     fat_g: 17.1
     satFat_g: 1.7
@@ -135,9 +135,9 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.7
-    nr: 30.5
-    lim: 8.8
+    nrf: 21.3
+    nr: 30
+    lim: 8.6
     penalties:
       satFat: 3.1
       freeSugar: 4.9
@@ -187,7 +187,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -104,7 +104,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -138,16 +138,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1901
-    protein_g: 22.8
+    energyKcal: 447
+    energyKj: 1872
+    protein_g: 22.1
     fat_g: 23
-    satFat_g: 10
-    carbs_g: 42.4
+    satFat_g: 10.2
+    carbs_g: 42.3
     fiber_g: 7.1
     sugar_g: 13.1
     sodium_mg: 869
-    availableCarb_g: 33.3
+    availableCarb_g: 33.2
   glycemic:
     gi: 47
     gl: 16
@@ -163,28 +163,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 9
     band: excellent
-    nrf: 97.4
-    nr: 117.6
-    lim: 20.3
+    nrf: 98.6
+    nr: 119.4
+    lim: 20.7
     penalties:
-      satFat: 11
+      satFat: 11.3
       freeSugar: 0.9
-      sodium: 8.3
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 28
       - name: "slices whole-wheat bread"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,7 +193,7 @@ nutrition:
     vitA: 52
     vitB6: 49
     riboflavin: 48
-    vitE: 45
+    vitE: 46
     copper: 41
     selenium: 37
     calcium: 34
@@ -201,27 +201,27 @@ nutrition:
     niacin: 32
     phosphorus: 31
     folate: 30
-    vitK: 29
     zinc: 29
+    vitK: 28
     pantothenicAcid: 24
     vitB12: 22
     iron: 21
     magnesium: 21
     potassium: 16
   processing:
-    minimallyProcessedPct: 25.7
-    ultraProcessedPct: 30.5
-    band: highly-processed
+    minimallyProcessedPct: 26.5
+    ultraProcessedPct: 29.5
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.273
+    load: 7.274
     ratios:
       oligos: 2.208
       fructose: 5.806
-      polyols: 0.355
+      polyols: 0.356
       lactose: 0.017
     perServing:
       fructan_g: 0.415
@@ -237,7 +237,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

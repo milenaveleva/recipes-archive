@@ -90,7 +90,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 227 g Brussels sprouts, trimmed
@@ -125,24 +125,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1755
+    energyKcal: 433
+    energyKj: 1811
     protein_g: 26
     fat_g: 18.6
-    satFat_g: 2.6
-    carbs_g: 45.2
+    satFat_g: 2.7
+    carbs_g: 46.1
     fiber_g: 11.5
     sugar_g: 15.7
     sodium_mg: 546
-    availableCarb_g: 33.6
+    availableCarb_g: 34.5
   glycemic:
-    gi: 55
-    gl: 18
+    gi: 54
+    gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -2
@@ -150,26 +150,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 9
-    band: excellent
-    nrf: 87.5
-    nr: 100.7
-    lim: 13.2
+    score: 8
+    band: high
+    nrf: 84.9
+    nr: 97.8
+    lim: 12.9
     penalties:
       satFat: 3.1
-      freeSugar: 4.4
-      sodium: 5.7
+      freeSugar: 4.3
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 34
+        pct: 35
       - name: "baby yellow potatoes"
-        pct: 21
+        pct: 20
       - name: "olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,11 +190,11 @@ nutrition:
     folate: 27
     zinc: 24
     riboflavin: 19
+    vitE: 17
     pantothenicAcid: 17
-    vitE: 16
     niacin: 16
   processing:
-    minimallyProcessedPct: 66
+    minimallyProcessedPct: 64.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -202,11 +202,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.417
+    load: 6.419
     ratios:
       oligos: 3.202
       fructose: 3.912
-      polyols: 0.904
+      polyols: 0.906
       lactose: 0
     perServing:
       fructan_g: 0.537

@@ -19,7 +19,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 140 g whole-wheat flour
@@ -137,11 +137,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2326
-    protein_g: 21.6
+    energyKcal: 550
+    energyKj: 2301
+    protein_g: 21.3
     fat_g: 38.5
-    satFat_g: 10.4
+    satFat_g: 10.7
     carbs_g: 32.9
     fiber_g: 6.6
     sugar_g: 3.5
@@ -162,36 +162,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 4
     band: low
-    nrf: 30.8
-    nr: 42.4
-    lim: 11.6
+    nrf: 31.2
+    nr: 43.2
+    lim: 12
     penalties:
-      satFat: 9.4
+      satFat: 9.8
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 22
       - name: "gouda cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 129
+    vitK: 128
     manganese: 72
     selenium: 55
     copper: 52
-    vitE: 45
+    vitE: 48
     riboflavin: 39
     phosphorus: 36
     zinc: 33
@@ -209,27 +209,27 @@ nutrition:
     vitC: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 72.1
-    ultraProcessedPct: 10.3
+    minimallyProcessedPct: 71.9
+    ultraProcessedPct: 10.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.2
+    load: 19.144
     ratios:
-      oligos: 17.766
+      oligos: 17.702
       fructose: 2.418
-      polyols: 0.45
+      polyols: 0.465
       lactose: 0
     perServing:
-      fructan_g: 3.427
+      fructan_g: 3.414
       gos_g: 0.292
       excessFructose_g: 0.363
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.09
+      mannitol_g: 0.093
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -242,6 +242,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

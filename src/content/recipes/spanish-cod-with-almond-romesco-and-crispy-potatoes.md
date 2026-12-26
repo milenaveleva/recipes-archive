@@ -64,9 +64,9 @@ ingredients:
     quantity: 3.667
     unit: tbsp
     item: extra virgin olive oil
-    grams: 46
+    grams: 49.5
     milliliters: 54.2231956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp white wine vinegar
@@ -111,18 +111,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 712
-    energyKj: 2978
-    protein_g: 47.3
-    fat_g: 37.2
-    satFat_g: 4.5
+    energyKcal: 723
+    energyKj: 3026
+    protein_g: 45.5
+    fat_g: 39
+    satFat_g: 5.2
     carbs_g: 53.4
     fiber_g: 10.4
     sugar_g: 9.4
-    sodium_mg: 151
+    sodium_mg: 150
     availableCarb_g: 41.5
   glycemic:
-    gi: 50
+    gi: 51
     gl: 21
     giBand: low
     glBand: medium
@@ -131,39 +131,39 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 9
-    band: excellent
-    nrf: 86.6
-    nr: 90.7
-    lim: 4.1
+    score: 8
+    band: high
+    nrf: 84
+    nr: 88.5
+    lim: 4.5
     penalties:
-      satFat: 3.2
+      satFat: 3.6
       freeSugar: 0
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 31
       - name: "potatoes"
-        pct: 22
-      - name: "cod fillet"
+        pct: 21
+      - name: "almonds"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 251
-    vitK: 159
-    vitE: 94
+    vitK: 160
+    vitE: 92
     vitB6: 67
     copper: 65
     manganese: 51
@@ -172,8 +172,8 @@ nutrition:
     riboflavin: 44
     vitA: 37
     niacin: 29
-    iron: 28
     folate: 27
+    iron: 27
     pantothenicAcid: 24
     thiamin: 23
     phosphorus: 22
@@ -192,7 +192,7 @@ nutrition:
     ratios:
       oligos: 4.633
       fructose: 1.111
-      polyols: 0.31
+      polyols: 0.311
       lactose: 0
     perServing:
       fructan_g: 0.941
@@ -205,13 +205,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

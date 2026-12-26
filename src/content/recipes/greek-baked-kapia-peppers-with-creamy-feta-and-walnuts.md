@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -124,11 +124,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3012
-    protein_g: 27.6
+    energyKcal: 722
+    energyKj: 3022
+    protein_g: 26.5
     fat_g: 55.7
-    satFat_g: 19.4
+    satFat_g: 19.6
     carbs_g: 32.3
     fiber_g: 5.2
     sugar_g: 21.8
@@ -156,17 +156,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57
-    nr: 84.1
-    lim: 27.1
+    nrf: 56.5
+    nr: 83.7
+    lim: 27.2
     penalties:
-      satFat: 13.4
+      satFat: 13.6
       freeSugar: 2.4
-      sodium: 11.3
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 38
+        pct: 37
       - name: "walnuts"
         pct: 24
       - name: "extra virgin olive oil"
@@ -182,8 +182,8 @@ nutrition:
     vitA: 59
     manganese: 57
     vitB12: 51
+    vitE: 45
     phosphorus: 44
-    vitE: 42
     zinc: 42
     folate: 39
     calcium: 39
@@ -195,7 +195,7 @@ nutrition:
     potassium: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 62.5
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -203,17 +203,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.048
+    load: 7.396
     ratios:
       oligos: 3.108
       fructose: 4.399
       polyols: 0.427
-      lactose: 1.334
+      lactose: 2.03
     perServing:
       fructan_g: 0.619
       gos_g: 0.044
       excessFructose_g: 0.66
-      lactose_g: 1.334
+      lactose_g: 2.03
       sorbitol_g: 0.085
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

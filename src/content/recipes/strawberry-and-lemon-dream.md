@@ -21,14 +21,14 @@ ingredients:
     item: strawberries
     note: plus extra to decorate
     grams: 500
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: zest of 2 large lemons
     group: Main ingredients
     item: zest of 2 large lemons
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 90 ml lemon juice
@@ -92,14 +92,14 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 838
+    energyKcal: 201
+    energyKj: 840
     protein_g: 6.2
     fat_g: 11.7
     satFat_g: 1.6
-    carbs_g: 18.3
-    fiber_g: 1.9
-    sugar_g: 6.9
+    carbs_g: 18.4
+    fiber_g: 2.1
+    sugar_g: 7.3
     sodium_mg: 56
     availableCarb_g: 16.3
   glycemic:
@@ -123,9 +123,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.8
-    nr: 62.4
-    lim: 7.6
+    nrf: 61.5
+    nr: 69
+    lim: 7.5
     penalties:
       satFat: 3.9
       freeSugar: 2.5
@@ -133,38 +133,38 @@ nutrition:
     coverage: 0.94
     energySources:
       - name: "cold plant-based whipping cream"
-        pct: 47
+        pct: 48
       - name: "ladyfingers"
-        pct: 23
+        pct: 22
       - name: "plant-based sour cream"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 52
+    vitC: 64
     vitE: 24
     manganese: 23
     copper: 19
     folate: 13
   processing:
-    minimallyProcessedPct: 16
-    ultraProcessedPct: 84
+    minimallyProcessedPct: 16.7
+    ultraProcessedPct: 83.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.964
+    load: 2.904
     ratios:
-      oligos: 2.165
-      fructose: 2.825
+      oligos: 2.161
+      fructose: 1.374
       polyols: 0
       lactose: 0.112
     perServing:
       fructan_g: 0.107
       gos_g: 0.408
-      excessFructose_g: 0.424
+      excessFructose_g: 0.206
       lactose_g: 0.112
       sorbitol_g: 0
       mannitol_g: 0

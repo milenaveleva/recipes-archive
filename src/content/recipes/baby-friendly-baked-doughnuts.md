@@ -75,8 +75,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 697
+    energyKcal: 164
+    energyKj: 685
     protein_g: 3.5
     fat_g: 7
     satFat_g: 0.6
@@ -106,8 +106,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 30
+    nrf: 26.1
+    nr: 30.5
     lim: 4.3
     penalties:
       satFat: 1.8
@@ -116,9 +116,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 43
       - name: "rapeseed oil"
-        pct: 32
+        pct: 33
       - name: "mashed banana"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -128,26 +128,26 @@ nutrition:
     phosphorus: 13
     copper: 13
   processing:
-    minimallyProcessedPct: 86.7
-    ultraProcessedPct: 8.7
+    minimallyProcessedPct: 86.3
+    ultraProcessedPct: 8.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.977
+    load: 4.99
     ratios:
       oligos: 1.363
       fructose: 4.296
-      polyols: 0
+      polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 0.293
       gos_g: 0.083
       excessFructose_g: 0.644
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

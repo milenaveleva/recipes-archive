@@ -102,19 +102,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 347
-    energyKj: 1451
-    protein_g: 13.1
-    fat_g: 3.2
-    satFat_g: 0.7
-    carbs_g: 69.5
-    fiber_g: 5.4
-    sugar_g: 5.1
+    energyKcal: 331
+    energyKj: 1384
+    protein_g: 12.5
+    fat_g: 3
+    satFat_g: 0.6
+    carbs_g: 66.5
+    fiber_g: 5.3
+    sugar_g: 5.9
     sodium_mg: 1010
-    availableCarb_g: 64.1
+    availableCarb_g: 60.5
   glycemic:
     gi: 71
-    gl: 45
+    gl: 43
     giBand: high
     glBand: high
     glBasis: meal
@@ -132,15 +132,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.4
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 46
-    lim: 14.1
+    score: 5
+    band: moderate
+    nrf: 33.1
+    nr: 47.8
+    lim: 14.7
     penalties:
       satFat: 1
       freeSugar: 0.4
-      sodium: 12.7
+      sodium: 13.3
     coverage: 1
     energySources:
       - name: "millet"
@@ -163,14 +163,14 @@ nutrition:
     riboflavin: 26
     zinc: 26
     magnesium: 24
+    iron: 23
     vitB6: 22
-    iron: 22
     folate: 21
     phosphorus: 21
     vitA: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 95.2
+    minimallyProcessedPct: 94.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -178,19 +178,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.808
+    load: 17.443
     ratios:
-      oligos: 16.324
-      fructose: 0.795
-      polyols: 2.172
+      oligos: 16.336
+      fructose: 0.361
+      polyols: 1.853
       lactose: 0
     perServing:
       fructan_g: 3.265
-      gos_g: 0.157
-      excessFructose_g: 0.119
+      gos_g: 0.159
+      excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0.049
-      mannitol_g: 0.82
+      mannitol_g: 0.692
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

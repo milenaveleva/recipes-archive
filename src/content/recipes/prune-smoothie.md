@@ -118,13 +118,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1422
+    energyKcal: 349
+    energyKj: 1459
     protein_g: 23.1
     fat_g: 14.2
     satFat_g: 1.7
-    carbs_g: 36.8
-    fiber_g: 7.5
+    carbs_g: 36.7
+    fiber_g: 7.4
     sugar_g: 22.9
     sodium_mg: 194
     availableCarb_g: 27.2
@@ -143,26 +143,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 7
     band: high
-    nrf: 65.3
-    nr: 73.5
-    lim: 8.1
+    nrf: 63.6
+    nr: 71.5
+    lim: 7.9
     penalties:
-      satFat: 2.5
-      freeSugar: 3.2
-      sodium: 2.5
+      satFat: 2.4
+      freeSugar: 3.1
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "prunes"
-        pct: 18
+        pct: 17
       - name: "scoop unsweetened pea protein powder"
-        pct: 16
+        pct: 17
       - name: "frozen mango"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,15 +187,15 @@ nutrition:
     vitA: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 69.7
-    ultraProcessedPct: 30.3
+    minimallyProcessedPct: 69.9
+    ultraProcessedPct: 30.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.196
+    load: 27.197
     ratios:
       oligos: 5.201
       fructose: 14.699
@@ -212,7 +212,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

@@ -133,8 +133,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 562
+    energyKcal: 138
+    energyKj: 576
     protein_g: 2.6
     fat_g: 4.6
     satFat_g: 0.9
@@ -153,32 +153,32 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 0.82
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -2.3
-    nr: 24.2
-    lim: 26.4
+    nrf: -2.2
+    nr: 23.6
+    lim: 25.8
     penalties:
       satFat: 3.3
-      freeSugar: 18.3
-      sodium: 4.7
+      freeSugar: 17.9
+      sodium: 4.6
     coverage: 0.82
     energySources:
       - name: "brown rice flour"
-        pct: 33
+        pct: 32
       - name: "honey"
-        pct: 28
+        pct: 30
       - name: "canola oil"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -214,7 +214,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

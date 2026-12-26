@@ -60,21 +60,21 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 893
-    protein_g: 11.6
+    energyKcal: 202
+    energyKj: 846
+    protein_g: 11.3
     fat_g: 4.4
     satFat_g: 0.7
-    carbs_g: 34.3
+    carbs_g: 32.9
     fiber_g: 7.4
     sugar_g: 0.6
     sodium_mg: 4
-    availableCarb_g: 26.9
+    availableCarb_g: 25.5
   glycemic:
     gi: 34
     gl: 9
@@ -94,21 +94,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.6
-    nr: 40.2
-    lim: 1.6
+    nrf: 40.1
+    nr: 42
+    lim: 1.9
     penalties:
-      satFat: 1.5
+      satFat: 1.8
       freeSugar: 0
       sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "red lentils"
-        pct: 81
+        pct: 79
       - name: "olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -145,8 +145,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

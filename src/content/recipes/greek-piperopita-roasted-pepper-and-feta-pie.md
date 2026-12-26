@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -103,9 +103,9 @@ nutrition:
   perServing:
     energyKcal: 526
     energyKj: 2201
-    protein_g: 21.6
+    protein_g: 21
     fat_g: 32.5
-    satFat_g: 11.4
+    satFat_g: 11.6
     carbs_g: 39.5
     fiber_g: 3
     sugar_g: 7.4
@@ -120,8 +120,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 7
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -133,11 +133,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41
-    nr: 62.4
-    lim: 21.3
+    nrf: 40.9
+    nr: 62.5
+    lim: 21.6
     penalties:
-      satFat: 10.8
+      satFat: 11
       freeSugar: 0.1
       sodium: 10.4
     coverage: 1
@@ -145,7 +145,7 @@ nutrition:
       - name: "whole-wheat filo pastry"
         pct: 29
       - name: "feta"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,8 +158,8 @@ nutrition:
     vitB6: 35
     vitA: 32
     manganese: 32
+    vitE: 31
     phosphorus: 30
-    vitE: 29
     copper: 24
     zinc: 23
     pantothenicAcid: 22
@@ -172,7 +172,7 @@ nutrition:
     iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 74.3
+    minimallyProcessedPct: 74.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -180,17 +180,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.86
+    load: 2.335
     ratios:
       oligos: 1.087
       fructose: 0.341
       polyols: 0.213
-      lactose: 0.993
+      lactose: 1.515
     perServing:
       fructan_g: 0.183
       gos_g: 0.143
       excessFructose_g: 0.051
-      lactose_g: 0.993
+      lactose_g: 1.515
       sorbitol_g: 0.043
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

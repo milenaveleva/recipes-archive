@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp toasted sesame oil
@@ -198,53 +198,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2257
-    protein_g: 23.9
-    fat_g: 17.1
-    satFat_g: 2.8
-    carbs_g: 73.6
-    fiber_g: 4.6
+    energyKcal: 503
+    energyKj: 2107
+    protein_g: 19.7
+    fat_g: 16.8
+    satFat_g: 2.9
+    carbs_g: 70.6
+    fiber_g: 4.5
     sugar_g: 9.2
-    sodium_mg: 608
-    availableCarb_g: 69
+    sodium_mg: 607
+    availableCarb_g: 66.1
   glycemic:
     gi: 64
-    gl: 44
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 39.4
-    lim: 9.4
+    nrf: 31.3
+    nr: 41.5
+    lim: 10.2
     penalties:
-      satFat: 2.6
-      freeSugar: 1.9
-      sodium: 4.9
+      satFat: 2.9
+      freeSugar: 2.1
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "brown rice noodles"
         pct: 54
       - name: "garlic-infused olive oil"
-        pct: 15
+        pct: 16
       - name: "medium raw prawns"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -253,14 +253,14 @@ nutrition:
     magnesium: 37
     copper: 35
     thiamin: 34
+    vitE: 31
     vitA: 30
     vitB6: 28
     vitK: 27
-    vitE: 26
     selenium: 26
     phosphorus: 23
-    iron: 20
     pantothenicAcid: 19
+    iron: 19
     zinc: 19
     potassium: 14
     riboflavin: 13
@@ -268,7 +268,7 @@ nutrition:
     folate: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -276,28 +276,30 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.988
+    load: 3.368
     ratios:
-      oligos: 1.398
-      fructose: 1.817
-      polyols: 0.473
+      oligos: 1.402
+      fructose: 1.8
+      polyols: 0.867
       lactose: 0
     perServing:
       fructan_g: 0.239
       gos_g: 0.073
-      excessFructose_g: 0.272
+      excessFructose_g: 0.27
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.093
+      sorbitol_g: 0.033
+      mannitol_g: 0.313
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

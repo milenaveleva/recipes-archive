@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp extra virgin olive oil, for greasing the tins
@@ -38,7 +38,7 @@ ingredients:
     note: for greasing the tins
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -97,11 +97,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 983
+    energyKcal: 232
+    energyKj: 972
     protein_g: 5.9
     fat_g: 10.1
-    satFat_g: 2.7
+    satFat_g: 2.8
     carbs_g: 31.7
     fiber_g: 4.4
     sugar_g: 11.5
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 34.1
-    lim: 15.4
+    nrf: 19
+    nr: 34.8
+    lim: 15.8
     penalties:
-      satFat: 5.7
-      freeSugar: 8.4
+      satFat: 6
+      freeSugar: 8.5
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,8 +155,8 @@ nutrition:
     zinc: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 81.7
-    ultraProcessedPct: 18.3
+    minimallyProcessedPct: 82
+    ultraProcessedPct: 18
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -181,6 +181,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

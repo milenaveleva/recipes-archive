@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g honey
@@ -106,10 +106,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 266
-    energyKj: 1111
+    energyKj: 1113
     protein_g: 4.6
     fat_g: 10.8
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 39.2
     fiber_g: 3
     sugar_g: 18.6
@@ -124,8 +124,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -137,20 +137,20 @@ nutrition:
     score: 4
     band: low
     nrf: 28.6
-    nr: 46.4
-    lim: 17.8
+    nr: 46.7
+    lim: 18.1
     penalties:
-      satFat: 3.1
+      satFat: 3.4
       freeSugar: 13.5
       sodium: 1.2
     coverage: 0.78
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "honey"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -159,10 +159,10 @@ nutrition:
     copper: 18
     phosphorus: 15
     selenium: 13
-    vitE: 11
+    vitE: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 2.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,6 +189,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

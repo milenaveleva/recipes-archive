@@ -127,23 +127,23 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 781
-    energyKj: 3268
-    protein_g: 24.3
+    energyKcal: 794
+    energyKj: 3321
+    protein_g: 23.7
     fat_g: 19.1
     satFat_g: 2.1
-    carbs_g: 148.4
-    fiber_g: 28.6
-    sugar_g: 30.4
+    carbs_g: 146.4
+    fiber_g: 28.3
+    sugar_g: 29.2
     sodium_mg: 196
-    availableCarb_g: 118.5
+    availableCarb_g: 116.7
   glycemic:
     gi: 45
     gl: 52
@@ -154,7 +154,7 @@ nutrition:
     measuredGiPct: 22
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -165,8 +165,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 117.7
-    nr: 120.5
+    nrf: 115.6
+    nr: 118.3
     lim: 2.7
     penalties:
       satFat: 1.3
@@ -175,11 +175,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Japanese sweet potato"
-        pct: 41
+        pct: 42
       - name: "walnuts"
         pct: 18
       - name: "white beans"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -212,19 +212,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.93
+    load: 38.24
     ratios:
-      oligos: 33.377
+      oligos: 33.263
       fructose: 5.784
-      polyols: 1.322
+      polyols: 4.17
       lactose: 0
     perServing:
-      fructan_g: 6.494
+      fructan_g: 6.471
       gos_g: 0.524
       excessFructose_g: 0.868
       lactose_g: 0
-      sorbitol_g: 0.109
-      mannitol_g: 0.42
+      sorbitol_g: 0.238
+      mannitol_g: 1.43
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

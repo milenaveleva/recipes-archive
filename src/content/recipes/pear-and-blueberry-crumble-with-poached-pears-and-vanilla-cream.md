@@ -74,7 +74,7 @@ ingredients:
     note: for the crumble
     grams: 112.5
     milliliters: 123.2184044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the dish
@@ -85,7 +85,7 @@ ingredients:
     note: for greasing the dish
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -114,7 +114,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 50 g ground almonds
@@ -211,9 +211,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the cream
-    grams: 18.8
+    grams: 18
     milliliters: 19.710804399999997
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 200 ml plant-based whipping cream
@@ -306,19 +306,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 837
-    energyKj: 3502
-    protein_g: 11.5
-    fat_g: 36.3
-    satFat_g: 5
-    carbs_g: 124.3
-    fiber_g: 12.4
-    sugar_g: 70.9
+    energyKcal: 812
+    energyKj: 3398
+    protein_g: 11.3
+    fat_g: 36
+    satFat_g: 5.4
+    carbs_g: 118.6
+    fiber_g: 11.4
+    sugar_g: 67.9
     sodium_mg: 35
-    availableCarb_g: 107.4
+    availableCarb_g: 101.2
   glycemic:
-    gi: 56
-    gl: 61
+    gi: 57
+    gl: 58
     giBand: medium
     glBand: high
     glBasis: portion
@@ -326,73 +326,73 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.6
-    nr: 24.1
-    lim: 13.5
+    nrf: 10.3
+    nr: 24.5
+    lim: 14.1
     penalties:
-      satFat: 3
-      freeSugar: 10.3
+      satFat: 3.3
+      freeSugar: 10.6
       sodium: 0.2
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "honey"
-        pct: 17
+        pct: 19
       - name: "whole-wheat flour"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 68
-    vitE: 54
-    copper: 51
-    vitK: 27
+    manganese: 87
+    vitE: 57
+    copper: 57
+    vitK: 26
     magnesium: 26
-    iron: 18
-    selenium: 18
+    phosphorus: 21
+    zinc: 20
+    selenium: 20
+    thiamin: 19
     riboflavin: 17
-    phosphorus: 17
-    zinc: 16
-    thiamin: 15
-    niacin: 13
+    iron: 17
+    niacin: 14
+    pantothenicAcid: 14
+    vitB6: 14
     potassium: 13
     vitC: 12
-    vitB6: 12
-    pantothenicAcid: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 89.8
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 89.4
+    ultraProcessedPct: 8.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 101.068
+    load: 100.388
     ratios:
-      oligos: 2.704
+      oligos: 2.728
       fructose: 74.222
-      polyols: 25.492
+      polyols: 24.8
       lactose: 0.004
     perServing:
-      fructan_g: 0.455
-      gos_g: 0.282
+      fructan_g: 0.463
+      gos_g: 0.281
       excessFructose_g: 11.133
       lactose_g: 0.004
-      sorbitol_g: 5.098
+      sorbitol_g: 4.96
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -408,8 +408,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

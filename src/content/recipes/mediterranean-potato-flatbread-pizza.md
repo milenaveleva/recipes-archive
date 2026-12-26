@@ -60,7 +60,7 @@ ingredients:
     item: cherry tomato
     note: thinly sliced
     grams: 17
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 g basil leaves, fresh, to serve
@@ -215,24 +215,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1689
+    energyKcal: 409
+    energyKj: 1712
     protein_g: 6.5
     fat_g: 4
     satFat_g: 0.5
-    carbs_g: 88.9
-    fiber_g: 8.3
-    sugar_g: 5.1
+    carbs_g: 90.9
+    fiber_g: 8.2
+    sugar_g: 5.3
     sodium_mg: 85
-    availableCarb_g: 80.4
+    availableCarb_g: 82.4
   glycemic:
     gi: 69
-    gl: 55
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 28
   nutriScore:
     grade: B
     points: 1
@@ -247,8 +247,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.4
-    nr: 49.9
+    nrf: 48.1
+    nr: 49.6
     lim: 1.5
     penalties:
       satFat: 0.6
@@ -257,16 +257,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 37
+        pct: 38
       - name: "potatoes"
-        pct: 29
+        pct: 27
       - name: "potato starch"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 73
-    vitC: 69
+    vitC: 70
     copper: 53
     thiamin: 44
     manganese: 43
@@ -280,9 +280,9 @@ nutrition:
     pantothenicAcid: 16
     phosphorus: 15
     zinc: 12
-    vitA: 10
+    vitA: 11
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -290,19 +290,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.092
+    load: 11
     ratios:
       oligos: 10.217
-      fructose: 0.978
-      polyols: 0.772
+      fructose: 0.904
+      polyols: 0.663
       lactose: 0
     perServing:
       fructan_g: 1.956
       gos_g: 0.096
-      excessFructose_g: 0.147
+      excessFructose_g: 0.136
       lactose_g: 0
       sorbitol_g: 0.014
-      mannitol_g: 0.14
+      mannitol_g: 0.119
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

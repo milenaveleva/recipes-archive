@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 30
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 120 ml oat milk, unsweetened
@@ -85,15 +85,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 182
-    energyKj: 763
-    protein_g: 5.6
+    energyKj: 760
+    protein_g: 5.5
     fat_g: 5.5
     satFat_g: 0.6
-    carbs_g: 30.2
+    carbs_g: 30
     fiber_g: 4.8
     sugar_g: 9.7
     sodium_mg: 35
-    availableCarb_g: 25.4
+    availableCarb_g: 25.2
   glycemic:
     gi: 57
     gl: 14
@@ -115,8 +115,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 46.4
+    nrf: 43.1
+    nr: 45.7
     lim: 2.6
     penalties:
       satFat: 1.7
@@ -125,41 +125,42 @@ nutrition:
     coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 31
+        pct: 30
       - name: "banana"
-        pct: 20
+        pct: 21
       - name: "oat milk"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 37
-    copper: 19
+    manganese: 55
+    copper: 25
     magnesium: 13
     vitC: 12
     vitE: 12
-    vitB6: 11
+    vitB6: 12
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 75.7
-    ultraProcessedPct: 24.3
+    minimallyProcessedPct: 76.2
+    ultraProcessedPct: 23.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.957
+    load: 1.993
     ratios:
-      oligos: 1.668
+      oligos: 1.69
       fructose: 0.505
-      polyols: 0
+      polyols: 0.029
       lactose: 0.072
     perServing:
-      fructan_g: 0.253
-      gos_g: 0.177
+      fructan_g: 0.261
+      gos_g: 0.176
       excessFructose_g: 0.076
       lactose_g: 0.072
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -174,8 +175,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

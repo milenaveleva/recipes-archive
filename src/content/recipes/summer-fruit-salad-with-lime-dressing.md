@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 1 kiwi
@@ -87,16 +87,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1234
+    energyKcal: 300
+    energyKj: 1257
     protein_g: 15.8
-    fat_g: 8.5
+    fat_g: 8.4
     satFat_g: 3.7
     carbs_g: 43.1
-    fiber_g: 5.7
-    sugar_g: 34.5
-    sodium_mg: 58
-    availableCarb_g: 37.4
+    fiber_g: 5.8
+    sugar_g: 35
+    sodium_mg: 57
+    availableCarb_g: 37.3
   glycemic:
     gi: 43
     gl: 16
@@ -112,31 +112,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 77.6
-    nr: 86.8
-    lim: 9.2
+    nrf: 81.1
+    nr: 90.1
+    lim: 9
     penalties:
-      satFat: 6.3
-      freeSugar: 2.1
+      satFat: 6.2
+      freeSugar: 2
       sodium: 0.8
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "Greek yogurt"
-        pct: 49
+        pct: 48
       - name: "mango"
-        pct: 20
+        pct: 21
       - name: "blueberries"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 134
+    vitC: 148
     vitB12: 47
     riboflavin: 40
     copper: 30
@@ -148,7 +148,7 @@ nutrition:
     pantothenicAcid: 19
     vitB6: 18
     calcium: 15
-    potassium: 14
+    potassium: 15
     vitE: 13
     magnesium: 12
     zinc: 11
@@ -162,17 +162,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.107
+    load: 23.402
     ratios:
       oligos: 0.016
-      fructose: 22.143
+      fructose: 20.393
       polyols: 0
-      lactose: 3.912
+      lactose: 6
     perServing:
       fructan_g: 0.003
       gos_g: 0
-      excessFructose_g: 3.321
-      lactose_g: 3.912
+      excessFructose_g: 3.059
+      lactose_g: 6
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -180,9 +180,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

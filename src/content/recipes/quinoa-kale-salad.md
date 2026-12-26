@@ -76,7 +76,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic, finely grated
@@ -197,16 +197,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2081
-    protein_g: 16.9
-    fat_g: 27.7
-    satFat_g: 3.9
-    carbs_g: 50.7
-    fiber_g: 11
-    sugar_g: 11.6
-    sodium_mg: 358
-    availableCarb_g: 39.6
+    energyKcal: 490
+    energyKj: 2050
+    protein_g: 16.6
+    fat_g: 27.6
+    satFat_g: 4.1
+    carbs_g: 49.5
+    fiber_g: 11.5
+    sugar_g: 11.4
+    sodium_mg: 357
+    availableCarb_g: 38
   glycemic:
     gi: 44
     gl: 17
@@ -227,23 +227,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.2
-    nr: 47
-    lim: 7.8
+    nrf: 40.1
+    nr: 48.2
+    lim: 8.1
     penalties:
-      satFat: 3.9
+      satFat: 4.2
       freeSugar: 0.7
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 33
+        pct: 31
       - name: "extra-virgin olive oil"
-        pct: 24
-      - name: "quinoa"
-        pct: 11
+        pct: 25
+      - name: "pumpkin seeds"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -252,8 +252,8 @@ nutrition:
     copper: 61
     folate: 48
     vitC: 36
+    vitE: 34
     magnesium: 34
-    vitE: 32
     iron: 25
     phosphorus: 25
     zinc: 25
@@ -277,7 +277,7 @@ nutrition:
     ratios:
       oligos: 5.706
       fructose: 2.574
-      polyols: 0.173
+      polyols: 0.174
       lactose: 0
     perServing:
       fructan_g: 0.952

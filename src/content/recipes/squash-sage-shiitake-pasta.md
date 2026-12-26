@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 onion, peeled
@@ -136,19 +136,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 484
-    energyKj: 2026
-    protein_g: 16.8
+    energyKcal: 485
+    energyKj: 2029
+    protein_g: 16.7
     fat_g: 13.6
-    satFat_g: 2.1
-    carbs_g: 83.3
+    satFat_g: 2.2
+    carbs_g: 80.7
     fiber_g: 13.4
-    sugar_g: 10.2
+    sugar_g: 10.1
     sodium_mg: 15
-    availableCarb_g: 69.9
+    availableCarb_g: 67.3
   glycemic:
     gi: 50
-    gl: 35
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
@@ -168,20 +168,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.5
-    nr: 63.8
-    lim: 2.3
+    nrf: 61
+    nr: 63.4
+    lim: 2.4
     penalties:
-      satFat: 2.1
+      satFat: 2.3
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 58
-      - name: "butternut squash"
-        pct: 12
+        pct: 57
       - name: "extra virgin olive oil"
+        pct: 13
+      - name: "butternut squash"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -196,11 +196,11 @@ nutrition:
     pantothenicAcid: 39
     phosphorus: 37
     zinc: 35
-    thiamin: 33
     vitC: 32
+    thiamin: 32
     iron: 25
-    vitE: 24
     riboflavin: 24
+    vitE: 23
     folate: 21
     potassium: 19
   processing:
@@ -212,11 +212,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.889
+    load: 14.801
     ratios:
       oligos: 8.407
       fructose: 2.158
-      polyols: 8.528
+      polyols: 8.44
       lactose: 0
     perServing:
       fructan_g: 1.599
@@ -224,7 +224,7 @@ nutrition:
       excessFructose_g: 0.324
       lactose_g: 0
       sorbitol_g: 0.016
-      mannitol_g: 1.69
+      mannitol_g: 1.672
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -235,6 +235,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -114,24 +114,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1027
+    energyKcal: 239
+    energyKj: 1002
     protein_g: 2.9
     fat_g: 7.8
     satFat_g: 0.9
-    carbs_g: 44.4
-    fiber_g: 2.2
-    sugar_g: 41.1
+    carbs_g: 40.4
+    fiber_g: 1.8
+    sugar_g: 37.8
     sodium_mg: 14
-    availableCarb_g: 40.2
+    availableCarb_g: 37.1
   glycemic:
     gi: 60
-    gl: 24
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 68
   nutriScore:
     grade: C
     points: 3
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.1
-    nr: 33.7
-    lim: 25.6
+    nrf: 8.5
+    nr: 33.9
+    lim: 25.3
     penalties:
-      satFat: 1.7
-      freeSugar: 23.6
-      sodium: 0.2
+      satFat: 1.8
+      freeSugar: 23.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 35
+        pct: 39
       - name: "plant-based whipping cream"
-        pct: 31
+        pct: 32
       - name: "plums"
-        pct: 28
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -168,8 +168,8 @@ nutrition:
     copper: 18
     vitK: 11
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 31
+    minimallyProcessedPct: 68
+    ultraProcessedPct: 32
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

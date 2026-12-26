@@ -57,7 +57,7 @@ ingredients:
     quantity: 12
     item: spears green asparagus
     grams: 200
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: fried
   - raw: 1 small onion
@@ -109,7 +109,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 112
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 2-3 l vegetable broth
@@ -134,7 +134,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: salt, to taste
@@ -153,24 +153,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 932
-    energyKj: 3901
-    protein_g: 35.8
-    fat_g: 54.4
-    satFat_g: 10.7
-    carbs_g: 75.7
-    fiber_g: 5.9
-    sugar_g: 7.5
-    sodium_mg: 2435
-    availableCarb_g: 69.8
+    energyKcal: 902
+    energyKj: 3773
+    protein_g: 34.1
+    fat_g: 54.1
+    satFat_g: 11.2
+    carbs_g: 72.3
+    fiber_g: 5.6
+    sugar_g: 7.4
+    sodium_mg: 2434
+    availableCarb_g: 66.7
   glycemic:
     gi: 59
-    gl: 41
+    gl: 39
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 3
@@ -185,48 +185,48 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 33
-    lim: 17.4
+    nrf: 15.7
+    nr: 34
+    lim: 18.3
     penalties:
-      satFat: 5.7
+      satFat: 6.2
       freeSugar: 0.4
-      sodium: 11.4
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "salmon fillet"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 147
+    manganese: 146
     vitB12: 105
     niacin: 87
-    vitB6: 69
-    vitE: 61
+    vitB6: 68
+    vitE: 67
     thiamin: 59
-    pantothenicAcid: 55
-    vitK: 54
-    selenium: 50
+    pantothenicAcid: 56
+    copper: 55
+    vitK: 53
+    selenium: 52
     phosphorus: 49
-    copper: 48
     vitD: 44
     magnesium: 42
-    riboflavin: 36
-    vitC: 32
-    zinc: 28
-    vitA: 21
-    potassium: 21
+    riboflavin: 37
+    zinc: 29
+    vitC: 28
+    vitA: 22
+    iron: 21
+    potassium: 20
     folate: 19
-    iron: 19
+    calcium: 19
     choline: 18
-    calcium: 18
   processing:
-    minimallyProcessedPct: 91.1
+    minimallyProcessedPct: 90.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -234,19 +234,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.909
+    load: 15.733
     ratios:
-      oligos: 14.99
-      fructose: 1.574
-      polyols: 0.247
-      lactose: 0.019
+      oligos: 14.69
+      fructose: 1.741
+      polyols: 0.232
+      lactose: 0.113
     perServing:
-      fructan_g: 2.864
-      gos_g: 0.15
-      excessFructose_g: 0.236
-      lactose_g: 0.019
+      fructan_g: 2.8
+      gos_g: 0.155
+      excessFructose_g: 0.261
+      lactose_g: 0.113
       sorbitol_g: 0
-      mannitol_g: 0.049
+      mannitol_g: 0.046
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

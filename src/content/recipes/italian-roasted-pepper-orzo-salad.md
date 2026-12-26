@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -122,19 +122,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 652
-    energyKj: 2727
+    energyKcal: 650
+    energyKj: 2721
     protein_g: 23.2
     fat_g: 34.1
-    satFat_g: 10
-    carbs_g: 70.7
+    satFat_g: 10.2
+    carbs_g: 68.1
     fiber_g: 10
-    sugar_g: 9.2
-    sodium_mg: 426
-    availableCarb_g: 59.6
+    sugar_g: 9.1
+    sodium_mg: 425
+    availableCarb_g: 57
   glycemic:
     gi: 47
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
@@ -147,28 +147,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 7
     band: high
-    nrf: 49.5
-    nr: 60
-    lim: 10.5
+    nrf: 49.7
+    nr: 60.4
+    lim: 10.7
     penalties:
-      satFat: 7.6
+      satFat: 7.8
       freeSugar: 0
       sodium: 2.8
     coverage: 0.95
     energySources:
       - name: "whole-wheat orzo"
-        pct: 43
+        pct: 42
       - name: "mozzarella"
         pct: 20
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,8 +178,8 @@ nutrition:
     copper: 62
     vitB6: 43
     zinc: 41
+    vitE: 40
     riboflavin: 39
-    vitE: 38
     vitK: 38
     niacin: 38
     vitA: 36
@@ -193,7 +193,7 @@ nutrition:
     iron: 19
     potassium: 10
   processing:
-    minimallyProcessedPct: 76.1
+    minimallyProcessedPct: 76
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -205,7 +205,7 @@ nutrition:
     ratios:
       oligos: 2.182
       fructose: 1.176
-      polyols: 0.2
+      polyols: 0.201
       lactose: 0
     perServing:
       fructan_g: 0.457
@@ -225,6 +225,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

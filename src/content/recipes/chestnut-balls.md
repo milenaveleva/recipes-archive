@@ -42,7 +42,7 @@ ingredients:
     item: rolled oats
     note: finely ground
     grams: 25
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 20 g desiccated coconut
@@ -61,7 +61,7 @@ nutrition:
     protein_g: 0.8
     fat_g: 1.5
     satFat_g: 1.2
-    carbs_g: 6.3
+    carbs_g: 6.2
     fiber_g: 0.6
     sugar_g: 1
     sodium_mg: 1
@@ -73,7 +73,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 26
   nutriScore:
     grade: C
     points: 7
@@ -87,8 +87,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -21.5
-    nr: 23.1
+    nrf: -22.2
+    nr: 22.4
     lim: 44.6
     penalties:
       satFat: 41.7
@@ -101,7 +101,7 @@ nutrition:
       - name: "plain unsweetened chestnut purée"
         pct: 30
       - name: "rolled oats"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -113,15 +113,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.509
+    load: 1.516
     ratios:
-      oligos: 0.335
+      oligos: 0.347
       fructose: 0
       polyols: 1.342
       lactose: 0
     perServing:
-      fructan_g: 0.063
-      gos_g: 0.026
+      fructan_g: 0.064
+      gos_g: 0.029
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.268
@@ -131,8 +131,15 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

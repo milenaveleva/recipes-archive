@@ -88,16 +88,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 768
+    energyKcal: 190
+    energyKj: 795
     protein_g: 4.5
     fat_g: 12
-    satFat_g: 2.2
-    carbs_g: 19.1
-    fiber_g: 7.6
+    satFat_g: 2.3
+    carbs_g: 20.4
+    fiber_g: 8.9
     sugar_g: 7.6
     sodium_mg: 107
-    availableCarb_g: 11.4
+    availableCarb_g: 11.5
   glycemic:
     gi: 25
     gl: 3
@@ -120,11 +120,11 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 90
-    nr: 99.1
-    lim: 9.1
+    nrf: 89.4
+    nr: 98.2
+    lim: 8.8
     penalties:
-      satFat: 6.1
+      satFat: 5.9
       freeSugar: 0.4
       sodium: 2.5
     coverage: 1
@@ -165,11 +165,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.994
+    load: 3.855
     ratios:
       oligos: 2.84
       fructose: 2
-      polyols: 0.304
+      polyols: 0.025
       lactose: 0.004
     perServing:
       fructan_g: 0.535
@@ -177,7 +177,7 @@ nutrition:
       excessFructose_g: 0.3
       lactose_g: 0.004
       sorbitol_g: 0.001
-      mannitol_g: 0.06
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -189,7 +189,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

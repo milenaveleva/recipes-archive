@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp ground cumin
@@ -133,11 +133,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2363
+    energyKcal: 574
+    energyKj: 2401
     protein_g: 11.6
     fat_g: 42.5
-    satFat_g: 5.5
+    satFat_g: 5.8
     carbs_g: 44.4
     fiber_g: 16.1
     sugar_g: 22
@@ -165,30 +165,30 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38
-    nr: 43.4
-    lim: 5.3
+    nrf: 37.5
+    nr: 43.1
+    lim: 5.6
     penalties:
-      satFat: 4.9
+      satFat: 5.1
       freeSugar: 0.2
       sodium: 0.3
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "tahini"
-        pct: 30
+        pct: 31
       - name: "eggplants"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 137
+    vitK: 136
     copper: 113
     manganese: 96
     thiamin: 50
+    vitE: 38
     vitC: 36
-    vitE: 35
     folate: 34
     phosphorus: 31
     niacin: 28
@@ -200,6 +200,7 @@ nutrition:
     vitB6: 24
     iron: 21
     calcium: 15
+    selenium: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -209,18 +210,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.801
+    load: 7.223
     ratios:
       oligos: 4.856
-      fructose: 4.722
-      polyols: 1.65
+      fructose: 4.733
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.845
       gos_g: 0.325
-      excessFructose_g: 0.708
+      excessFructose_g: 0.71
       lactose_g: 0
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

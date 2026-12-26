@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 400 g fresh strawberries
@@ -69,7 +69,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 400
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 750 g semi-skimmed quark (curd cheese)
@@ -113,19 +113,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1689
+    energyKcal: 410
+    energyKj: 1717
     protein_g: 17.8
     fat_g: 24.2
-    satFat_g: 9.2
+    satFat_g: 9.3
     carbs_g: 32
     fiber_g: 3.1
-    sugar_g: 17.1
-    sodium_mg: 58
-    availableCarb_g: 28.9
+    sugar_g: 17.4
+    sodium_mg: 57
+    availableCarb_g: 28.8
   glycemic:
     gi: 47
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
@@ -138,32 +138,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 18
-    nr: 34.5
-    lim: 16.6
+    nrf: 20.1
+    nr: 36.6
+    lim: 16.5
     penalties:
       satFat: 11.4
-      freeSugar: 4.6
+      freeSugar: 4.5
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "semi-skimmed quark"
         pct: 35
       - name: "fine rolled oats"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 55
-    vitC: 33
+    vitC: 43
     copper: 21
     vitE: 14
     magnesium: 14
@@ -171,7 +171,7 @@ nutrition:
     pantothenicAcid: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 64.7
+    minimallyProcessedPct: 65.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,16 +179,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.695
+    load: 6.529
     ratios:
       oligos: 0.685
-      fructose: 5.392
+      fructose: 4.226
       polyols: 0
       lactose: 3.921
     perServing:
       fructan_g: 0.14
       gos_g: 0.065
-      excessFructose_g: 0.809
+      excessFructose_g: 0.634
       lactose_g: 3.921
       sorbitol_g: 0
       mannitol_g: 0
@@ -199,7 +199,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

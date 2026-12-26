@@ -57,7 +57,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 85 g walnuts, toasted and finely chopped
@@ -74,7 +74,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 124 g honey
@@ -106,15 +106,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 230
-    energyKj: 963
-    protein_g: 2.7
+    energyKj: 964
+    protein_g: 2.6
     fat_g: 9.7
-    satFat_g: 1.2
-    carbs_g: 34.4
+    satFat_g: 1.3
+    carbs_g: 34.1
     fiber_g: 1.7
     sugar_g: 15.2
     sodium_mg: 35
-    availableCarb_g: 32.7
+    availableCarb_g: 32.4
   glycemic:
     gi: 62
     gl: 20
@@ -122,7 +122,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: D
     points: 13
@@ -136,28 +136,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.5
-    nr: 15.7
-    lim: 16.2
+    nrf: -0.8
+    nr: 15.6
+    lim: 16.4
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 12.9
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 21
+      - name: "olive oil"
+        pct: 21
       - name: "strawberry jam"
         pct: 21
-      - name: "olive oil"
-        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 32
-    copper: 15
+    manganese: 39
+    copper: 18
   processing:
-    minimallyProcessedPct: 78.1
+    minimallyProcessedPct: 78.3
     ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -165,14 +165,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.815
+    load: 2.819
     ratios:
-      oligos: 0.266
+      oligos: 0.275
       fructose: 2.682
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.043
+      fructan_g: 0.047
       gos_g: 0.036
       excessFructose_g: 0.402
       lactose_g: 0
@@ -193,8 +193,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

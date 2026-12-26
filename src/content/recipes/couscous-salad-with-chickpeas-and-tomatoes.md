@@ -27,7 +27,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 36 g chickpeas, dry
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp white wine vinegar
@@ -113,24 +113,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 797
-    energyKj: 3334
-    protein_g: 16.9
-    fat_g: 48.7
-    satFat_g: 6.7
-    carbs_g: 77.9
+    energyKcal: 795
+    energyKj: 3326
+    protein_g: 16.5
+    fat_g: 48.6
+    satFat_g: 7.4
+    carbs_g: 77.1
     fiber_g: 8.4
-    sugar_g: 6.7
-    sodium_mg: 20
-    availableCarb_g: 69.5
+    sugar_g: 7.3
+    sodium_mg: 18
+    availableCarb_g: 68.7
   glycemic:
-    gi: 59
-    gl: 41
+    gi: 58
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 2
@@ -138,43 +138,43 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 20.5
-    nr: 24.8
-    lim: 4.4
+    nrf: 22.2
+    nr: 27
+    lim: 4.8
     penalties:
-      satFat: 4.2
+      satFat: 4.7
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "couscous"
-        pct: 36
+        pct: 34
       - name: "chickpeas"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 72
-    copper: 51
-    vitE: 43
-    vitK: 35
-    vitC: 27
+    vitE: 52
+    copper: 52
+    vitK: 34
+    vitC: 32
     niacin: 24
     magnesium: 24
     folate: 23
     pantothenicAcid: 22
     thiamin: 21
-    iron: 20
     phosphorus: 20
+    iron: 18
     zinc: 18
     vitB6: 14
     selenium: 14
@@ -188,14 +188,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.647
+    load: 6.652
     ratios:
-      oligos: 5.868
+      oligos: 5.873
       fructose: 1.557
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.168
+      fructan_g: 1.169
       gos_g: 0.586
       excessFructose_g: 0.234
       lactose_g: 0
@@ -208,11 +208,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

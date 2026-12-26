@@ -44,7 +44,7 @@ ingredients:
     quantity: 4
     item: slices whole-wheat sandwich bread
     grams: 112
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: grilled
   - raw: 10 g basil, fresh
@@ -58,24 +58,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1571
-    protein_g: 28.9
-    fat_g: 14.4
-    satFat_g: 9
-    carbs_g: 35.8
-    fiber_g: 5.1
-    sugar_g: 5.4
-    sodium_mg: 572
-    availableCarb_g: 30.8
+    energyKcal: 360
+    energyKj: 1507
+    protein_g: 29
+    fat_g: 15.4
+    satFat_g: 9.1
+    carbs_g: 28.8
+    fiber_g: 4.9
+    sugar_g: 5.7
+    sodium_mg: 632
+    availableCarb_g: 23.9
   glycemic:
-    gi: 45
-    gl: 14
+    gi: 51
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 1
@@ -83,69 +83,70 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 53.3
-    lim: 19.5
+    nrf: 36.9
+    nr: 58.4
+    lim: 21.5
     penalties:
-      satFat: 12
-      freeSugar: 0.9
-      sodium: 6.6
+      satFat: 12.7
+      freeSugar: 1.2
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 43
+        pct: 44
       - name: "slices whole-wheat sandwich bread"
-        pct: 40
+        pct: 37
       - name: "canned tuna in water"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 116
+    selenium: 97
     vitB12: 77
-    manganese: 52
-    niacin: 46
-    copper: 31
-    phosphorus: 30
-    riboflavin: 28
-    zinc: 28
-    vitB6: 27
+    manganese: 62
+    niacin: 52
+    riboflavin: 32
+    phosphorus: 31
+    zinc: 30
+    vitK: 29
+    calcium: 27
+    copper: 27
     vitA: 26
-    vitK: 26
-    calcium: 23
-    thiamin: 22
+    thiamin: 25
+    vitB6: 25
     vitC: 19
-    magnesium: 18
-    iron: 17
-    pantothenicAcid: 15
-    folate: 12
+    magnesium: 19
+    vitE: 17
+    iron: 15
+    pantothenicAcid: 13
+    folate: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 6.2
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 6.7
+    ultraProcessedPct: 37.3
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 9
     band: high
     lowFodmap: false
-    load: 3.108
+    load: 5.677
     ratios:
-      oligos: 0.993
-      fructose: 2.608
+      oligos: 0.869
+      fructose: 5.24
       polyols: 0
-      lactose: 0.007
+      lactose: 0.006
     perServing:
-      fructan_g: 0.174
-      gos_g: 0.121
-      excessFructose_g: 0.391
-      lactose_g: 0.007
+      fructan_g: 0.152
+      gos_g: 0.105
+      excessFructose_g: 0.786
+      lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -154,7 +155,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

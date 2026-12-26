@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice
@@ -82,11 +82,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1463
-    protein_g: 21.6
+    energyKcal: 341
+    energyKj: 1427
+    protein_g: 20.9
     fat_g: 16.4
-    satFat_g: 2.4
+    satFat_g: 2.7
     carbs_g: 29.4
     fiber_g: 3.7
     sugar_g: 3.6
@@ -94,7 +94,7 @@ nutrition:
     availableCarb_g: 25.7
   glycemic:
     gi: 53
-    gl: 13
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
@@ -114,21 +114,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 50.9
-    lim: 15.2
+    nrf: 36.3
+    nr: 52.2
+    lim: 15.9
     penalties:
-      satFat: 3.5
+      satFat: 3.9
       freeSugar: 1.4
-      sodium: 10.3
+      sodium: 10.6
     coverage: 1
     energySources:
-      - name: "slices whole-grain sourdough bread"
-        pct: 36
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 36
+      - name: "slices whole-grain sourdough bread"
+        pct: 35
       - name: "razor clams in the shell"
-        pct: 25
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -136,9 +136,9 @@ nutrition:
     selenium: 80
     manganese: 57
     vitC: 33
-    vitE: 27
+    vitE: 30
     phosphorus: 26
-    copper: 23
+    copper: 24
     thiamin: 20
     iron: 19
     niacin: 18
@@ -152,8 +152,8 @@ nutrition:
     pantothenicAcid: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 64
-    ultraProcessedPct: 36
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 35.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

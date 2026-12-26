@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -102,10 +102,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1385
+    energyKcal: 327
+    energyKj: 1367
     protein_g: 10.5
-    fat_g: 9.8
+    fat_g: 9.7
     satFat_g: 2
     carbs_g: 51.7
     fiber_g: 5
@@ -133,21 +133,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.9
-    nr: 30.6
-    lim: 10.7
+    nrf: 20.2
+    nr: 31.2
+    lim: 10.9
     penalties:
-      satFat: 3
-      freeSugar: 6.7
+      satFat: 3.1
+      freeSugar: 6.8
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 36
       - name: "eggs"
         pct: 14
-      - name: "plums"
-        pct: 12
+      - name: "honey"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,11 +155,11 @@ nutrition:
     selenium: 33
     copper: 28
     phosphorus: 18
-    thiamin: 17
     riboflavin: 17
+    thiamin: 16
     choline: 16
     zinc: 16
-    pantothenicAcid: 15
+    pantothenicAcid: 14
     magnesium: 14
     niacin: 13
     vitE: 12
@@ -167,15 +167,15 @@ nutrition:
     vitB6: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 88.6
-    ultraProcessedPct: 11.4
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 11.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.976
+    load: 10.977
     ratios:
       oligos: 1.773
       fructose: 4.673

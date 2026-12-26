@@ -98,24 +98,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1525
-    protein_g: 8.9
-    fat_g: 5
+    energyKcal: 351
+    energyKj: 1467
+    protein_g: 8.5
+    fat_g: 4.8
     satFat_g: 1
-    carbs_g: 73.9
-    fiber_g: 3.3
-    sugar_g: 4.9
+    carbs_g: 70
+    fiber_g: 3.1
+    sugar_g: 4.5
     sodium_mg: 715
-    availableCarb_g: 70.6
+    availableCarb_g: 66.8
   glycemic:
     gi: 66
-    gl: 46
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 1
@@ -130,21 +130,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.5
-    nr: 40.7
-    lim: 10.3
+    nrf: 31.4
+    nr: 41.9
+    lim: 10.6
     penalties:
       satFat: 1.4
       freeSugar: 0.3
-      sodium: 8.5
+      sodium: 8.9
     coverage: 0.63
     energySources:
       - name: "short-grain brown rice"
-        pct: 80
+        pct: 78
       - name: "pumpkin seeds"
         pct: 8
       - name: "pumpkin"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,7 +158,7 @@ nutrition:
     riboflavin: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -166,16 +166,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.981
+    load: 11.473
     ratios:
-      oligos: 9.503
-      fructose: 0.072
+      oligos: 9.511
+      fructose: 1.038
       polyols: 2.885
       lactose: 0
     perServing:
       fructan_g: 1.759
-      gos_g: 0.187
-      excessFructose_g: 0.011
+      gos_g: 0.188
+      excessFructose_g: 0.156
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.577

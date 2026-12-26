@@ -83,51 +83,51 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 852
-    energyKj: 3566
-    protein_g: 88.4
-    fat_g: 25.1
-    satFat_g: 4.7
-    carbs_g: 70
-    fiber_g: 10.7
-    sugar_g: 6.4
+    energyKcal: 691
+    energyKj: 2892
+    protein_g: 69.4
+    fat_g: 18.7
+    satFat_g: 3.5
+    carbs_g: 66.7
+    fiber_g: 10.5
+    sugar_g: 5.9
     sodium_mg: 209
-    availableCarb_g: 59.3
+    availableCarb_g: 56.1
   glycemic:
-    gi: 33
-    gl: 19
+    gi: 36
+    gl: 20
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -5
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 53
+    nrf: 56
+    nr: 59.8
     lim: 3.8
     penalties:
-      satFat: 2.7
+      satFat: 2.5
       freeSugar: 0
-      sodium: 1.1
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "carp"
-        pct: 56
+        pct: 48
       - name: "whole-wheat thin noodles"
-        pct: 33
+        pct: 40
       - name: "carp roe"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

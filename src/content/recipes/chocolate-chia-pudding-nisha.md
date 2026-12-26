@@ -94,24 +94,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 963
+    energyKcal: 233
+    energyKj: 975
     protein_g: 6.3
     fat_g: 10
     satFat_g: 1.2
-    carbs_g: 34
-    fiber_g: 10.5
-    sugar_g: 21
+    carbs_g: 33.9
+    fiber_g: 11.3
+    sugar_g: 19.8
     sodium_mg: 97
-    availableCarb_g: 23.5
+    availableCarb_g: 22.6
   glycemic:
-    gi: 50
-    gl: 12
+    gi: 49
+    gl: 11
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: 0
@@ -119,25 +119,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
-    nr: 53.4
-    lim: 8.1
+    nrf: 46
+    nr: 54
+    lim: 8
     penalties:
       satFat: 2.5
-      freeSugar: 3.7
+      freeSugar: 3.6
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 40
+        pct: 39
       - name: "Medjool dates"
-        pct: 29
+        pct: 30
       - name: "almond milk"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,8 +152,8 @@ nutrition:
     iron: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 91.3
-    ultraProcessedPct: 8.7
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 8.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -164,7 +164,7 @@ nutrition:
     ratios:
       oligos: 1.602
       fructose: 0.236
-      polyols: 0.478
+      polyols: 0.479
       lactose: 0.002
     perServing:
       fructan_g: 0.226

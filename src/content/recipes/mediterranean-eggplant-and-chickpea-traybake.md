@@ -62,7 +62,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: baked
   - raw: 4 tbsp extra virgin olive oil
@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -118,23 +118,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 299
-    energyKj: 1251
+    energyKj: 1252
     protein_g: 8.9
-    fat_g: 15.6
-    satFat_g: 2.1
-    carbs_g: 35.4
-    fiber_g: 10.4
-    sugar_g: 14.1
-    sodium_mg: 201
-    availableCarb_g: 24.9
+    fat_g: 15.7
+    satFat_g: 2.4
+    carbs_g: 35.8
+    fiber_g: 10.2
+    sugar_g: 14.5
+    sodium_mg: 199
+    availableCarb_g: 25.5
   glycemic:
-    gi: 30
+    gi: 29
     gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 44
   nutriScore:
     grade: A
     points: -4
@@ -142,49 +142,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 7
     band: high
-    nrf: 53.8
-    nr: 60.3
-    lim: 6.5
+    nrf: 56.5
+    nr: 63.4
+    lim: 6.8
     penalties:
-      satFat: 3.5
+      satFat: 3.9
       freeSugar: 0
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
       - name: "chickpeas"
-        pct: 29
+        pct: 27
       - name: "chopped tomatoes"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 73
-    vitK: 53
-    copper: 50
-    vitC: 32
+    vitK: 52
+    copper: 51
+    vitC: 36
+    vitE: 31
     folate: 28
-    vitE: 26
     vitB6: 24
-    iron: 20
     potassium: 20
     thiamin: 19
     pantothenicAcid: 19
+    iron: 19
     niacin: 16
     magnesium: 16
     riboflavin: 12
     phosphorus: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,24 +192,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.117
+    load: 11.776
     ratios:
-      oligos: 10.222
+      oligos: 10.225
       fructose: 3.103
-      polyols: 0.688
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.871
+      fructan_g: 1.872
       gos_g: 0.42
       excessFructose_g: 0.465
       lactose_g: 0
-      sorbitol_g: 0.138
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

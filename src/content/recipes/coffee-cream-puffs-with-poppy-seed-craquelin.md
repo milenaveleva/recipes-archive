@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 14 g honey
@@ -104,7 +104,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 110 g dark chocolate, chopped
@@ -200,7 +200,7 @@ ingredients:
     note: for the filling
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 40 ml brewed espresso
@@ -244,16 +244,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1817
+    energyKcal: 431
+    energyKj: 1804
     protein_g: 9.3
     fat_g: 25.2
-    satFat_g: 5.6
-    carbs_g: 43.6
+    satFat_g: 5.8
+    carbs_g: 43.4
     fiber_g: 3.6
     sugar_g: 17.6
     sodium_mg: 67
-    availableCarb_g: 40
+    availableCarb_g: 39.8
   glycemic:
     gi: 62
     gl: 25
@@ -264,7 +264,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 0.98
@@ -275,27 +275,27 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.3
-    nr: 25.3
-    lim: 14
+    nrf: 11.5
+    nr: 25.8
+    lim: 14.4
     penalties:
-      satFat: 6.5
+      satFat: 6.8
       freeSugar: 6.9
       sodium: 0.7
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "whole-wheat flour"
-        pct: 19
-      - name: "dark chocolate"
-        pct: 13
+        pct: 18
+      - name: "honey"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 52
     copper: 40
-    vitE: 28
+    vitE: 29
     selenium: 27
     magnesium: 17
     phosphorus: 17
@@ -309,9 +309,9 @@ nutrition:
     vitB6: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 70
-    ultraProcessedPct: 30
-    band: highly-processed
+    minimallyProcessedPct: 70.1
+    ultraProcessedPct: 29.9
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -336,6 +336,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

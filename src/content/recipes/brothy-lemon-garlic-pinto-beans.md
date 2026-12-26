@@ -76,9 +76,9 @@ ingredients:
     quantity: 2
     unit: tsp
     item: lemon zest
-    grams: 8.8
+    grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 60 ml lemon juice
@@ -124,24 +124,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 832
-    protein_g: 11
-    fat_g: 1
+    energyKcal: 178
+    energyKj: 743
+    protein_g: 10.6
+    fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 38.1
-    fiber_g: 8.9
-    sugar_g: 4.5
+    carbs_g: 35.9
+    fiber_g: 8.6
+    sugar_g: 4
     sodium_mg: 120
-    availableCarb_g: 29.2
+    availableCarb_g: 27.3
   glycemic:
     gi: 43
-    gl: 13
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 1
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -8
@@ -156,17 +156,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.8
-    nr: 79.2
-    lim: 3.4
+    nrf: 82.6
+    nr: 86.5
+    lim: 3.8
     penalties:
-      satFat: 0.4
+      satFat: 0.5
       freeSugar: 0.4
-      sodium: 2.6
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "pinto beans"
-        pct: 73
+        pct: 72
       - name: "leek"
         pct: 7
       - name: "yellow onion"
@@ -176,7 +176,7 @@ nutrition:
   micronutrients:
     vitK: 196
     copper: 37
-    vitC: 34
+    vitC: 32
     folate: 32
     manganese: 32
     selenium: 23
@@ -188,7 +188,7 @@ nutrition:
     potassium: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 95.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -196,16 +196,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.213
+    load: 20.193
     ratios:
-      oligos: 19.802
-      fructose: 0.818
+      oligos: 19.793
+      fructose: 0.796
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 3.699
+      fructan_g: 3.697
       gos_g: 0.586
-      excessFructose_g: 0.123
+      excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -219,8 +219,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

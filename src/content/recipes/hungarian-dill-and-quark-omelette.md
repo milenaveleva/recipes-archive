@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ¼ tsp ground black pepper
@@ -103,14 +103,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1833
-    protein_g: 29.6
+    energyKcal: 433
+    energyKj: 1810
+    protein_g: 28.8
     fat_g: 32.8
-    satFat_g: 14.5
+    satFat_g: 14.7
     carbs_g: 6.1
     fiber_g: 1.2
-    sugar_g: 3.7
+    sugar_g: 3.4
     sodium_mg: 380
     availableCarb_g: 4.9
   glycemic:
@@ -123,29 +123,29 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 3
     band: low
-    nrf: 22.3
+    nrf: 21.8
     nr: 42.6
-    lim: 20.4
+    lim: 20.8
     penalties:
-      satFat: 16.6
+      satFat: 16.9
       freeSugar: 0
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 33
+        pct: 32
       - name: "quark"
         pct: 26
       - name: "trappista cheese"
@@ -164,7 +164,7 @@ nutrition:
     calcium: 27
     zinc: 23
     iron: 18
-    vitE: 17
+    vitE: 16
     folate: 16
     copper: 15
     vitB6: 13
@@ -173,8 +173,8 @@ nutrition:
     manganese: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 75
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 75.1
+    ultraProcessedPct: 2.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -199,6 +199,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

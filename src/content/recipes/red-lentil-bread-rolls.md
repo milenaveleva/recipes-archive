@@ -40,7 +40,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 ml water
@@ -82,16 +82,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 909
-    protein_g: 11.8
+    energyKcal: 206
+    energyKj: 862
+    protein_g: 11.6
     fat_g: 5
-    satFat_g: 0.7
-    carbs_g: 34.9
+    satFat_g: 0.8
+    carbs_g: 33.6
     fiber_g: 9.7
     sugar_g: 0.6
     sodium_mg: 201
-    availableCarb_g: 25.2
+    availableCarb_g: 23.9
   glycemic:
     gi: 32
     gl: 8
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 46.9
-    lim: 5.7
+    nrf: 43.3
+    nr: 49.4
+    lim: 6.2
     penalties:
-      satFat: 1.7
+      satFat: 1.9
       freeSugar: 0
-      sodium: 4
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 79
+        pct: 78
       - name: "olive oil"
-        pct: 14
+        pct: 15
       - name: "psyllium husks"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,7 +166,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

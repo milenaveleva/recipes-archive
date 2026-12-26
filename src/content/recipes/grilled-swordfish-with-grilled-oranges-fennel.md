@@ -80,7 +80,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: 20 g spring onion greens
@@ -112,10 +112,10 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 970
-    protein_g: 28.2
-    fat_g: 10
+    energyKcal: 226
+    energyKj: 944
+    protein_g: 26.9
+    fat_g: 9.8
     satFat_g: 1.9
     carbs_g: 8.9
     fiber_g: 2.7
@@ -132,31 +132,31 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.5
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 58.4
-    nr: 66.1
-    lim: 7.7
+    nrf: 59
+    nr: 66.9
+    lim: 8
     penalties:
-      satFat: 4
+      satFat: 4.2
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.8
     coverage: 0.97
     energySources:
       - name: "swordfish steaks"
-        pct: 63
+        pct: 62
       - name: "garlic-infused olive oil"
-        pct: 17
+        pct: 18
       - name: "navel oranges"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -167,7 +167,7 @@ nutrition:
     potassium: 18
     magnesium: 14
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 95.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -114,21 +114,21 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 553
-    energyKj: 2314
-    protein_g: 32.4
-    fat_g: 14.8
-    satFat_g: 3.3
-    carbs_g: 74.4
-    fiber_g: 5.6
+    energyKcal: 510
+    energyKj: 2136
+    protein_g: 30.9
+    fat_g: 12
+    satFat_g: 2.7
+    carbs_g: 72.6
+    fiber_g: 5.8
     sugar_g: 9.3
     sodium_mg: 102
-    availableCarb_g: 68.8
+    availableCarb_g: 66.8
   glycemic:
     gi: 58
-    gl: 40
+    gl: 39
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
@@ -139,26 +139,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 39
-    lim: 5
+    nrf: 37
+    nr: 41.8
+    lim: 4.9
     penalties:
-      satFat: 3
-      freeSugar: 1.3
-      sodium: 0.8
+      satFat: 2.6
+      freeSugar: 1.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "couscous"
-        pct: 51
+        pct: 54
       - name: "salmon fillet"
-        pct: 38
+        pct: 34
+      - name: "cucumber"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,11 +193,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.597
+    load: 11.272
     ratios:
       oligos: 10.057
       fructose: 2.353
-      polyols: 0.727
+      polyols: 0.077
       lactose: 0
     perServing:
       fructan_g: 2.039
@@ -203,7 +205,7 @@ nutrition:
       excessFructose_g: 0.353
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 0.14
+      mannitol_g: 0.01
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

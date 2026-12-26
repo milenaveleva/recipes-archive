@@ -92,8 +92,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 504
+    energyKcal: 126
+    energyKj: 528
     protein_g: 1.2
     fat_g: 1.5
     satFat_g: 0.2
@@ -123,34 +123,34 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -19.4
-    nr: 10.5
-    lim: 29.9
+    nrf: -18.5
+    nr: 10.1
+    lim: 28.6
     penalties:
-      satFat: 1
-      freeSugar: 27.2
-      sodium: 1.7
+      satFat: 0.9
+      freeSugar: 26.1
+      sodium: 1.6
     coverage: 0.85
     energySources:
       - name: "honey"
-        pct: 50
+        pct: 52
       - name: "oat milk"
-        pct: 47
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB6: 14
     manganese: 11
   processing:
-    minimallyProcessedPct: 51.2
-    ultraProcessedPct: 48.8
+    minimallyProcessedPct: 53.1
+    ultraProcessedPct: 46.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.077
+    load: 7.078
     ratios:
       oligos: 0.311
       fructose: 6.922
@@ -177,6 +177,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

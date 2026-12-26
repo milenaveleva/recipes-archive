@@ -167,16 +167,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2707
-    protein_g: 43.2
+    energyKcal: 672
+    energyKj: 2810
+    protein_g: 42.9
     fat_g: 36.9
     satFat_g: 4.8
-    carbs_g: 48.7
+    carbs_g: 48.5
     fiber_g: 12.6
     sugar_g: 29.7
     sodium_mg: 1038
-    availableCarb_g: 35.3
+    availableCarb_g: 35.1
   glycemic:
     gi: 34
     gl: 12
@@ -184,7 +184,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: -4
@@ -192,28 +192,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 8
     band: high
-    nrf: 80.3
-    nr: 96
-    lim: 15.7
+    nrf: 75.9
+    nr: 91
+    lim: 15.2
     penalties:
-      satFat: 3.7
-      freeSugar: 5.1
-      sodium: 7
+      satFat: 3.5
+      freeSugar: 4.9
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 45
+        pct: 46
       - name: "sunflower oil"
-        pct: 19
+        pct: 18
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -222,7 +222,6 @@ nutrition:
     copper: 123
     calcium: 111
     selenium: 77
-    vitE: 52
     vitB6: 51
     vitK: 50
     phosphorus: 50
@@ -233,11 +232,12 @@ nutrition:
     thiamin: 46
     pantothenicAcid: 46
     zinc: 46
+    vitE: 42
     niacin: 35
     folate: 35
     potassium: 28
   processing:
-    minimallyProcessedPct: 53.1
+    minimallyProcessedPct: 51.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -245,19 +245,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.128
+    load: 14.546
     ratios:
-      oligos: 9.819
-      fructose: 7.999
-      polyols: 0.618
+      oligos: 9.824
+      fructose: 7.949
+      polyols: 1.496
       lactose: 0
     perServing:
       fructan_g: 1.707
       gos_g: 0.468
-      excessFructose_g: 1.2
+      excessFructose_g: 1.192
       lactose_g: 0
-      sorbitol_g: 0.047
-      mannitol_g: 0.201
+      sorbitol_g: 0.09
+      mannitol_g: 0.509
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

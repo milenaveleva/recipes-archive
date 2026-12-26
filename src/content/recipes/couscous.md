@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 400 ml boiling water
@@ -46,19 +46,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1053
-    protein_g: 8
-    fat_g: 4.1
+    energyKcal: 244
+    energyKj: 1022
+    protein_g: 7.6
+    fat_g: 4
     satFat_g: 0.6
-    carbs_g: 47.4
-    fiber_g: 2.8
-    sugar_g: 1.4
+    carbs_g: 46
+    fiber_g: 3
+    sugar_g: 1.3
     sodium_mg: 3
-    availableCarb_g: 44.6
+    availableCarb_g: 43
   glycemic:
     gi: 65
-    gl: 29
+    gl: 28
     giBand: medium
     glBand: high
     glBasis: portion
@@ -77,11 +77,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18
-    nr: 19.2
-    lim: 1.2
+    nrf: 18.6
+    nr: 19.9
+    lim: 1.3
     penalties:
-      satFat: 1.1
+      satFat: 1.2
       freeSugar: 0
       sodium: 0.1
     coverage: 1
@@ -94,7 +94,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
-    copper: 16
+    copper: 17
     niacin: 14
     pantothenicAcid: 12
   processing:

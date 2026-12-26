@@ -22,7 +22,7 @@ ingredients:
     item: strawberries
     note: hulled and quartered
     grams: 380
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 45 ml lemon juice
@@ -42,7 +42,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
   - raw: ¼ cup raw honey
@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp water
@@ -131,21 +131,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 363
-    energyKj: 1520
+    energyKcal: 367
+    energyKj: 1536
     protein_g: 8.5
     fat_g: 28.3
     satFat_g: 4.9
-    carbs_g: 23.4
-    fiber_g: 6
-    sugar_g: 15.5
-    sodium_mg: 5
-    availableCarb_g: 17.3
+    carbs_g: 22.6
+    fiber_g: 5.9
+    sugar_g: 15.2
+    sodium_mg: 4
+    availableCarb_g: 16.7
   glycemic:
     gi: 48
     gl: 8
@@ -167,29 +167,29 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.5
-    nr: 43.7
-    lim: 13.2
+    nrf: 31.7
+    nr: 44.8
+    lim: 13.1
     penalties:
       satFat: 6.7
       freeSugar: 6.4
-      sodium: 0.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "almond flour"
         pct: 42
       - name: "walnuts"
-        pct: 22
+        pct: 21
       - name: "raw honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 60
     manganese: 55
     vitE: 48
+    vitC: 28
     magnesium: 25
-    vitC: 22
     riboflavin: 16
     phosphorus: 14
     zinc: 13
@@ -200,19 +200,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.732
+    load: 5.746
     ratios:
-      oligos: 1.085
-      fructose: 6.19
+      oligos: 1.084
+      fructose: 5.204
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.244
       gos_g: 0.08
-      excessFructose_g: 0.929
+      excessFructose_g: 0.781
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

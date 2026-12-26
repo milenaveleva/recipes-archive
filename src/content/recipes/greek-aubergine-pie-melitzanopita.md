@@ -95,7 +95,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -120,19 +120,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2402
-    protein_g: 20.9
+    energyKcal: 570
+    energyKj: 2385
+    protein_g: 20.5
     fat_g: 33
-    satFat_g: 10.8
+    satFat_g: 11.1
     carbs_g: 52.3
     fiber_g: 8.6
     sugar_g: 9.3
-    sodium_mg: 1330
+    sodium_mg: 1329
     availableCarb_g: 43.4
   glycemic:
     gi: 47
-    gl: 20
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
@@ -153,19 +153,19 @@ nutrition:
     score: 2
     band: poor
     nrf: 12.9
-    nr: 32.5
-    lim: 19.6
+    nr: 32.8
+    lim: 19.9
     penalties:
-      satFat: 9.4
+      satFat: 9.7
       freeSugar: 0.1
       sodium: 10.1
     coverage: 1
     energySources:
       - name: "filo pastry"
         pct: 33
-      - name: "feta cheese"
-        pct: 24
       - name: "extra virgin olive oil"
+        pct: 24
+      - name: "feta cheese"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -178,21 +178,21 @@ nutrition:
     phosphorus: 29
     vitB6: 27
     vitB12: 27
+    vitE: 25
     pantothenicAcid: 25
     zinc: 24
-    vitE: 22
     thiamin: 22
     calcium: 20
     folate: 18
     niacin: 16
     magnesium: 16
     choline: 15
-    iron: 15
     potassium: 15
     vitA: 14
+    iron: 14
     vitC: 12
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 76.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,30 +200,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.942
+    load: 7.392
     ratios:
       oligos: 7.372
       fructose: 0.024
-      polyols: 1.1
+      polyols: 0
       lactose: 0.015
     perServing:
       fructan_g: 1.375
       gos_g: 0.232
       excessFructose_g: 0.004
       lactose_g: 0.015
-      sorbitol_g: 0.22
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

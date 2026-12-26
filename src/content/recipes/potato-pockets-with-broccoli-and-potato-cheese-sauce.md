@@ -168,24 +168,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1197
-    protein_g: 7.4
+    energyKcal: 268
+    energyKj: 1123
+    protein_g: 7.1
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 65.6
-    fiber_g: 8
-    sugar_g: 3.9
+    carbs_g: 62.7
+    fiber_g: 7.6
+    sugar_g: 3.7
     sodium_mg: 38
-    availableCarb_g: 57.5
+    availableCarb_g: 55
   glycemic:
     gi: 73
-    gl: 42
+    gl: 40
     giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: 0
@@ -193,16 +193,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
     score: 8
     band: high
-    nrf: 71.8
-    nr: 72.7
-    lim: 0.9
+    nrf: 75.7
+    nr: 76.6
+    lim: 1
     penalties:
       satFat: 0.3
       freeSugar: 0.1
@@ -210,11 +210,11 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "potatoes"
-        pct: 57
+        pct: 56
       - name: "potato"
-        pct: 25
+        pct: 24
       - name: "tapioca flour"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -240,32 +240,31 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.785
+    load: 1.953
     ratios:
-      oligos: 1.363
+      oligos: 1.364
       fructose: 0.419
-      polyols: 0.365
+      polyols: 0.697
       lactose: 0.06
     perServing:
       fructan_g: 0.225
       gos_g: 0.048
       excessFructose_g: 0.063
       lactose_g: 0.06
-      sorbitol_g: 0.116
-      mannitol_g: 0.03
+      sorbitol_g: 0.123
+      mannitol_g: 0.156
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

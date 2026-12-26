@@ -22,7 +22,7 @@ ingredients:
     note: divided
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g desiccated coconut, unsweetened
@@ -140,19 +140,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 863
-    protein_g: 4.3
-    fat_g: 9.3
+    energyKcal: 202
+    energyKj: 847
+    protein_g: 4.2
+    fat_g: 9.2
     satFat_g: 3.7
-    carbs_g: 28.2
-    fiber_g: 2.8
-    sugar_g: 2.5
+    carbs_g: 27
+    fiber_g: 2.7
+    sugar_g: 2.4
     sodium_mg: 180
-    availableCarb_g: 25.4
+    availableCarb_g: 24.3
   glycemic:
     gi: 67
-    gl: 17
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -172,21 +172,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.9
-    nr: 39.6
-    lim: 12.7
+    nrf: 26.8
+    nr: 39.8
+    lim: 13
     penalties:
-      satFat: 8.9
+      satFat: 9.1
       freeSugar: 0
-      sodium: 3.8
-    coverage: 1
+      sodium: 3.9
+    coverage: 0.99
     energySources:
       - name: "brown basmati rice"
-        pct: 55
+        pct: 53
       - name: "desiccated coconut"
-        pct: 16
+        pct: 17
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -209,9 +209,9 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.988
+    load: 0.989
     ratios:
-      oligos: 0.766
+      oligos: 0.767
       fructose: 0.431
       polyols: 0.013
       lactose: 0
@@ -228,10 +228,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

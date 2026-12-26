@@ -43,7 +43,7 @@ ingredients:
     milliliters: 80
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.3
+    eatenFraction: 0.08
     cooking: fried
   - raw: 4 cloves garlic
     group: Three-flavour chilli sauce
@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 664
-    energyKj: 2779
-    protein_g: 43.5
-    fat_g: 14.8
-    satFat_g: 1.8
-    carbs_g: 90.5
-    fiber_g: 3.8
-    sugar_g: 12.1
+    energyKcal: 561
+    energyKj: 2347
+    protein_g: 41.4
+    fat_g: 6.4
+    satFat_g: 0.9
+    carbs_g: 86.2
+    fiber_g: 3.6
+    sugar_g: 11.9
     sodium_mg: 1573
-    availableCarb_g: 86.7
+    availableCarb_g: 82.6
   glycemic:
     gi: 62
-    gl: 54
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
@@ -134,39 +134,38 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 25.2
-    nr: 39.8
-    lim: 14.7
+    nrf: 25.4
+    nr: 42
+    lim: 16.5
     penalties:
-      satFat: 1.4
-      freeSugar: 3
-      sodium: 10.3
+      satFat: 0.8
+      freeSugar: 3.5
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 44
+        pct: 48
       - name: "cod fillet"
-        pct: 23
-      - name: "sunflower oil"
-        pct: 15
+        pct: 26
+      - name: "cornstarch"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 108
     magnesium: 44
-    vitE: 43
     niacin: 37
     vitB6: 35
     copper: 34
@@ -175,12 +174,13 @@ nutrition:
     selenium: 31
     potassium: 24
     phosphorus: 21
+    vitE: 19
     zinc: 18
-    vitK: 16
     pantothenicAcid: 16
+    vitK: 15
     iron: 12
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,15 +188,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.953
+    load: 7.963
     ratios:
-      oligos: 5.853
+      oligos: 5.863
       fructose: 4.16
       polyols: 0.04
       lactose: 0
     perServing:
       fructan_g: 1.125
-      gos_g: 0.084
+      gos_g: 0.085
       excessFructose_g: 0.624
       lactose_g: 0
       sorbitol_g: 0.008

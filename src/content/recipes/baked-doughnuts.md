@@ -160,7 +160,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1/4 tsp vanilla extract
@@ -175,12 +175,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1118
+    energyKcal: 274
+    energyKj: 1145
     protein_g: 3.9
     fat_g: 7.9
     satFat_g: 1
-    carbs_g: 47
+    carbs_g: 46.9
     fiber_g: 1.3
     sugar_g: 22.9
     sodium_mg: 137
@@ -206,19 +206,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.2
-    nr: 17.7
-    lim: 20.9
+    nrf: -3.1
+    nr: 17.3
+    lim: 20.4
     penalties:
       satFat: 1.9
-      freeSugar: 16.8
+      freeSugar: 16.4
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 37
+        pct: 36
       - name: "honey"
-        pct: 31
+        pct: 33
       - name: "canola oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -231,15 +231,15 @@ nutrition:
     vitE: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 95.9
+    ultraProcessedPct: 4.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.612
+    load: 9.613
     ratios:
       oligos: 0.297
       fructose: 9.446

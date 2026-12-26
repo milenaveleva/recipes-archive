@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 908 g cream cheese, at room temperature
@@ -101,7 +101,7 @@ ingredients:
     item: small strawberries
     note: hulled
     grams: 680
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 225 g strawberries, finely chopped, for the glaze
@@ -111,7 +111,7 @@ ingredients:
     item: strawberries
     note: finely chopped, for the glaze
     grams: 225
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 38 g honey
@@ -157,15 +157,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 228
-    energyKj: 955
-    protein_g: 5.8
+    energyKj: 954
+    protein_g: 5.6
     fat_g: 16.3
     satFat_g: 8.2
-    carbs_g: 15.5
+    carbs_g: 15.4
     fiber_g: 1.6
-    sugar_g: 8.6
-    sodium_mg: 192
-    availableCarb_g: 14
+    sugar_g: 8.7
+    sodium_mg: 191
+    availableCarb_g: 13.8
   glycemic:
     gi: 48
     gl: 7
@@ -181,54 +181,54 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.7
-    nr: 33.9
-    lim: 26.2
+    nrf: 10.6
+    nr: 36.9
+    lim: 26.3
     penalties:
-      satFat: 18
+      satFat: 18.1
       freeSugar: 4.5
-      sodium: 3.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 58
+        pct: 57
       - name: "graham crackers"
         pct: 13
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 24
+    vitC: 31
     vitA: 14
     selenium: 14
     manganese: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 27.3
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 27.6
+    ultraProcessedPct: 1.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.112
+    load: 3.232
     ratios:
       oligos: 0.259
-      fructose: 3.3
+      fructose: 2.42
       polyols: 0
       lactose: 1.365
     perServing:
       fructan_g: 0.031
       gos_g: 0.046
-      excessFructose_g: 0.495
+      excessFructose_g: 0.363
       lactose_g: 1.365
       sorbitol_g: 0
       mannitol_g: 0

@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp sherry vinegar
@@ -80,16 +80,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 629
-    protein_g: 3.2
-    fat_g: 9.4
-    satFat_g: 1.3
-    carbs_g: 14.5
-    fiber_g: 2.1
+    energyKcal: 148
+    energyKj: 618
+    protein_g: 3.1
+    fat_g: 9.3
+    satFat_g: 1.4
+    carbs_g: 13.9
+    fiber_g: 2
     sugar_g: 3.6
     sodium_mg: 13
-    availableCarb_g: 12.5
+    availableCarb_g: 11.9
   glycemic:
     gi: 52
     gl: 6
@@ -97,7 +97,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: 0
@@ -111,28 +111,28 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
-    nr: 41.9
-    lim: 6.1
+    nrf: 36.3
+    nr: 43.1
+    lim: 6.8
     penalties:
-      satFat: 5.6
+      satFat: 6.3
       freeSugar: 0
       sodium: 0.5
     coverage: 0.76
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 49
       - name: "quinoa"
-        pct: 29
+        pct: 27
       - name: "chickpeas"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 23
     vitK: 19
     vitC: 16
-    vitE: 11
+    vitE: 12
     copper: 11
   processing:
     minimallyProcessedPct: 100
@@ -163,10 +163,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

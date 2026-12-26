@@ -46,16 +46,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 506
-    protein_g: 6
+    energyKcal: 115
+    energyKj: 481
+    protein_g: 5.9
     fat_g: 4
     satFat_g: 0.4
-    carbs_g: 15.8
+    carbs_g: 15.1
     fiber_g: 2.7
     sugar_g: 0.3
     sodium_mg: 2
-    availableCarb_g: 13.1
+    availableCarb_g: 12.4
   glycemic:
     gi: 32
     gl: 4
@@ -77,19 +77,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
-    nr: 34.3
-    lim: 1.5
+    nrf: 33.5
+    nr: 35
+    lim: 1.6
     penalties:
-      satFat: 1.4
+      satFat: 1.5
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "split red lentils"
-        pct: 74
+        pct: 73
       - name: "rapeseed oil"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -123,7 +123,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

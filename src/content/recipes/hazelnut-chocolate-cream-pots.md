@@ -67,9 +67,9 @@ ingredients:
     quantity: 1.333
     unit: tbsp
     item: extra virgin olive oil
-    grams: 18.8
+    grams: 18
     milliliters: 19.710804399999997
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 400 g plant-based sour cream
@@ -92,16 +92,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1560
+    energyKcal: 370
+    energyKj: 1548
     protein_g: 7.8
-    fat_g: 20
+    fat_g: 19.7
     satFat_g: 4.8
-    carbs_g: 42.2
+    carbs_g: 41.9
     fiber_g: 3.1
     sugar_g: 27.1
-    sodium_mg: 80
-    availableCarb_g: 39.1
+    sodium_mg: 79
+    availableCarb_g: 38.8
   glycemic:
     gi: 59
     gl: 23
@@ -117,41 +117,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 6.5
-    nr: 26
-    lim: 19.5
+    nrf: 6.6
+    nr: 26.3
+    lim: 19.8
     penalties:
-      satFat: 6.4
-      freeSugar: 12.2
+      satFat: 6.5
+      freeSugar: 12.3
       sodium: 0.9
     coverage: 0.94
     energySources:
       - name: "dark baking chocolate"
         pct: 24
-      - name: "plant-based sour cream"
-        pct: 16
       - name: "honey"
+        pct: 16
+      - name: "ground hazelnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 52
     manganese: 51
-    vitE: 19
+    vitE: 20
     magnesium: 15
-    iron: 14
+    iron: 13
     vitC: 12
     vitK: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 49.7
-    ultraProcessedPct: 50.3
+    minimallyProcessedPct: 51
+    ultraProcessedPct: 49
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -177,6 +177,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

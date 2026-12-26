@@ -45,8 +45,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 394
+    energyKcal: 96
+    energyKj: 402
     protein_g: 1.3
     fat_g: 1.8
     satFat_g: 0.3
@@ -70,32 +70,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -5
-    nr: 11.4
-    lim: 16.4
+    nrf: -4.9
+    nr: 11.1
+    lim: 16
     penalties:
       satFat: 1.4
-      freeSugar: 12.3
+      freeSugar: 12.1
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 77
+        pct: 76
       - name: "honey"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 10
   processing:
-    minimallyProcessedPct: 22.8
-    ultraProcessedPct: 77.2
+    minimallyProcessedPct: 24.3
+    ultraProcessedPct: 75.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -127,6 +127,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

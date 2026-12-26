@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g dark chocolate (min. 70%)
@@ -84,15 +84,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1811
+    energyKcal: 435
+    energyKj: 1821
     protein_g: 7.3
     fat_g: 25.7
-    satFat_g: 6
+    satFat_g: 6.2
     carbs_g: 47.1
     fiber_g: 7.1
     sugar_g: 20.7
-    sodium_mg: 7
+    sodium_mg: 6
     availableCarb_g: 40
   glycemic:
     gi: 62
@@ -104,29 +104,29 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
     nrf: 10
-    nr: 25.6
+    nr: 25.7
     lim: 15.6
     penalties:
-      satFat: 7
+      satFat: 7.1
       freeSugar: 8.5
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 21
       - name: "pecans"
+        pct: 21
+      - name: "whole-wheat flour"
         pct: 20
       - name: "extra virgin olive oil"
         pct: 19
@@ -141,11 +141,11 @@ nutrition:
     phosphorus: 16
     thiamin: 15
     selenium: 15
-    vitE: 12
+    vitE: 13
     niacin: 11
   processing:
-    minimallyProcessedPct: 82.7
-    ultraProcessedPct: 17.3
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 16.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

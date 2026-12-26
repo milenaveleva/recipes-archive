@@ -192,27 +192,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 760
-    energyKj: 3179
-    protein_g: 32
-    fat_g: 21.8
+    energyKcal: 732
+    energyKj: 3064
+    protein_g: 31.5
+    fat_g: 21.5
     satFat_g: 2.4
-    carbs_g: 118.8
-    fiber_g: 20.4
-    sugar_g: 14.3
+    carbs_g: 113.3
+    fiber_g: 20
+    sugar_g: 13.4
     sodium_mg: 405
-    availableCarb_g: 98.3
+    availableCarb_g: 93.2
   glycemic:
     gi: 43
-    gl: 43
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -224,21 +224,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 40.6
-    lim: 4.5
+    nrf: 37.1
+    nr: 41.8
+    lim: 4.6
     penalties:
       satFat: 1.6
       freeSugar: 0.6
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 37
+        pct: 38
       - name: "red lentils"
-        pct: 30
+        pct: 29
       - name: "walnuts"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -268,18 +268,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.545
+    load: 15.881
     ratios:
-      oligos: 13.622
-      fructose: 3.533
-      polyols: 0.315
+      oligos: 13.77
+      fructose: 4.218
+      polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 2.389
-      gos_g: 0.716
-      excessFructose_g: 0.53
+      fructan_g: 2.388
+      gos_g: 0.746
+      excessFructose_g: 0.633
       lactose_g: 0
-      sorbitol_g: 0.063
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

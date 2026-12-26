@@ -226,24 +226,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1890
-    protein_g: 23.7
+    energyKcal: 457
+    energyKj: 1911
+    protein_g: 23.5
     fat_g: 13
     satFat_g: 1.8
-    carbs_g: 67.6
-    fiber_g: 10.7
-    sugar_g: 18
+    carbs_g: 66.8
+    fiber_g: 10.6
+    sugar_g: 17.8
     sodium_mg: 639
-    availableCarb_g: 56.9
+    availableCarb_g: 56.2
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: 0
@@ -251,16 +251,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 7
     band: high
-    nrf: 57.9
-    nr: 68.4
-    lim: 10.4
+    nrf: 57.2
+    nr: 67.5
+    lim: 10.3
     penalties:
       satFat: 2
       freeSugar: 2.2
@@ -268,10 +268,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 25
+        pct: 24
       - name: "tofu"
-        pct: 21
-      - name: "farro"
+        pct: 22
+      - name: "tahini"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -288,15 +288,15 @@ nutrition:
     phosphorus: 33
     zinc: 33
     vitB6: 31
+    selenium: 31
     magnesium: 30
-    selenium: 28
     iron: 26
     potassium: 24
     riboflavin: 23
     niacin: 20
     vitE: 13
   processing:
-    minimallyProcessedPct: 73.5
+    minimallyProcessedPct: 72.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -304,16 +304,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.144
+    load: 7.16
     ratios:
-      oligos: 5.751
-      fructose: 2.777
-      polyols: 0.009
+      oligos: 5.763
+      fructose: 2.784
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.908
-      gos_g: 0.544
-      excessFructose_g: 0.417
+      gos_g: 0.546
+      excessFructose_g: 0.418
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
@@ -329,6 +329,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

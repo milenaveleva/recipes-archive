@@ -86,16 +86,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 119
-    energyKj: 497
+    energyKcal: 117
+    energyKj: 490
     protein_g: 1.3
     fat_g: 8.2
     satFat_g: 2
-    carbs_g: 10.8
-    fiber_g: 1.7
-    sugar_g: 6.7
+    carbs_g: 10.6
+    fiber_g: 2.4
+    sugar_g: 5.7
     sodium_mg: 2
-    availableCarb_g: 9.1
+    availableCarb_g: 8.2
   glycemic:
     gi: 56
     gl: 5
@@ -103,34 +103,34 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 52
   nutriScore:
     grade: D
-    points: 15
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 3.6
-    nr: 19
-    lim: 15.5
+    nrf: 5.8
+    nr: 21.5
+    lim: 15.7
     penalties:
-      satFat: 8.6
-      freeSugar: 6.8
+      satFat: 8.7
+      freeSugar: 6.9
       sodium: 0.1
-    coverage: 1
+    coverage: 0.83
     energySources:
       - name: "dry-roasted macadamia nuts"
-        pct: 54
-      - name: "dried cranberries"
-        pct: 11
+        pct: 55
       - name: "honey"
+        pct: 12
+      - name: "dark chocolate"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -138,8 +138,8 @@ nutrition:
     manganese: 29
     copper: 17
   processing:
-    minimallyProcessedPct: 88.8
-    ultraProcessedPct: 11.2
+    minimallyProcessedPct: 89.1
+    ultraProcessedPct: 10.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

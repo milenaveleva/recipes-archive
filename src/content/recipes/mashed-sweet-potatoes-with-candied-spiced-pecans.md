@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper, freshly ground, to taste
@@ -101,21 +101,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 857
-    protein_g: 3.9
+    energyKcal: 196
+    energyKj: 819
+    protein_g: 3.7
     fat_g: 7.3
     satFat_g: 0.8
-    carbs_g: 33.3
-    fiber_g: 3.6
-    sugar_g: 6.7
-    sodium_mg: 12
-    availableCarb_g: 29.7
+    carbs_g: 30.4
+    fiber_g: 3.4
+    sugar_g: 6.3
+    sodium_mg: 11
+    availableCarb_g: 27
   glycemic:
     gi: 68
-    gl: 20
+    gl: 18
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
@@ -126,28 +126,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 41.9
-    lim: 4.3
+    nrf: 38.9
+    nr: 43.5
+    lim: 4.6
     penalties:
-      satFat: 1.9
-      freeSugar: 2.1
-      sodium: 0.2
+      satFat: 2.1
+      freeSugar: 2.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 44
+        pct: 42
       - name: "pecan halves"
-        pct: 21
+        pct: 23
       - name: "sweet potatoes"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

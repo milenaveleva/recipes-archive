@@ -85,7 +85,7 @@ nutrition:
   perServing:
     energyKcal: 143
     energyKj: 599
-    protein_g: 7.7
+    protein_g: 7.5
     fat_g: 7
     satFat_g: 2.9
     carbs_g: 14.5
@@ -103,7 +103,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -114,8 +114,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 41.8
+    nrf: 28.8
+    nr: 41.5
     lim: 12.7
     penalties:
       satFat: 10
@@ -128,7 +128,7 @@ nutrition:
       - name: "quark"
         pct: 35
       - name: "sesame seeds"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:

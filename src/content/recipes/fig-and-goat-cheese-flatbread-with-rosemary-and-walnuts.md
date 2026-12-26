@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 180 g fresh goat cheese
@@ -129,11 +129,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 633
-    energyKj: 2647
-    protein_g: 21.8
+    energyKcal: 616
+    energyKj: 2577
+    protein_g: 21.5
     fat_g: 24
-    satFat_g: 6.3
+    satFat_g: 6.5
     carbs_g: 84.6
     fiber_g: 12.3
     sugar_g: 17.6
@@ -161,17 +161,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 32.7
-    lim: 9.3
+    nrf: 24
+    nr: 33.6
+    lim: 9.7
     penalties:
-      satFat: 5
-      freeSugar: 3
+      satFat: 5.2
+      freeSugar: 3.1
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 51
+        pct: 50
       - name: "walnuts"
         pct: 14
       - name: "fresh goat cheese"
@@ -180,7 +180,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 161
-    copper: 72
+    copper: 73
     thiamin: 48
     selenium: 39
     magnesium: 38
@@ -192,11 +192,11 @@ nutrition:
     vitB6: 22
     calcium: 20
     riboflavin: 17
+    vitE: 15
     pantothenicAcid: 15
-    vitE: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 87.1
+    minimallyProcessedPct: 87
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -204,9 +204,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.087
+    load: 12.09
     ratios:
-      oligos: 9.59
+      oligos: 9.593
       fructose: 4.048
       polyols: 0
       lactose: 0.945

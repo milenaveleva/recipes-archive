@@ -25,11 +25,11 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp oat milk, unsweetened
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: oat milk
     note: unsweetened
-    grams: 15.2
-    milliliters: 14.7868
+    grams: 20.6
+    milliliters: 20
     fdcId: 9000103
     matchConfidence: high
     cooking: fried
@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 38 g baby spinach
@@ -77,24 +77,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1498
-    protein_g: 20.9
-    fat_g: 28.8
+    energyKcal: 361
+    energyKj: 1510
+    protein_g: 20.6
+    fat_g: 28.9
     satFat_g: 9.3
-    carbs_g: 4.9
+    carbs_g: 5.3
     fiber_g: 1.3
-    sugar_g: 1.5
-    sodium_mg: 804
-    availableCarb_g: 3.6
+    sugar_g: 1.7
+    sodium_mg: 806
+    availableCarb_g: 4
   glycemic:
-    gi: 27
+    gi: 29
     gl: 1
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 42
   nutriScore:
     grade: D
     points: 12
@@ -109,37 +109,37 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.6
-    nr: 51.3
-    lim: 22.7
+    nrf: 28
+    nr: 50.7
+    lim: 22.6
     penalties:
       satFat: 12.9
       freeSugar: 0
-      sodium: 9.8
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 40
+        pct: 38
       - name: "feta"
-        pct: 26
+        pct: 25
       - name: "pine nuts"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 161
     selenium: 66
     riboflavin: 63
-    manganese: 57
+    manganese: 58
     choline: 49
     vitB12: 45
     vitA: 40
     pantothenicAcid: 31
     phosphorus: 31
     copper: 30
-    zinc: 28
+    zinc: 29
     folate: 27
-    vitE: 23
+    vitE: 22
     vitB6: 21
     iron: 20
     calcium: 18
@@ -148,23 +148,23 @@ nutrition:
     vitC: 10
     vitD: 10
   processing:
-    minimallyProcessedPct: 72.5
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 72.3
+    ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.484
+    load: 0.496
     ratios:
-      oligos: 0.428
+      oligos: 0.441
       fructose: 0.101
       polyols: 0
       lactose: 0.01
     perServing:
-      fructan_g: 0.096
-      gos_g: 0.018
+      fructan_g: 0.098
+      gos_g: 0.02
       excessFructose_g: 0.015
       lactose_g: 0.01
       sorbitol_g: 0
@@ -175,6 +175,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

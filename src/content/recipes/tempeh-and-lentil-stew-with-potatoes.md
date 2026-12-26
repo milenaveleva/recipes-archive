@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp low-sodium soy sauce
@@ -155,53 +155,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2268
-    protein_g: 29.1
+    energyKcal: 541
+    energyKj: 2264
+    protein_g: 28.7
     fat_g: 17.4
-    satFat_g: 2.3
-    carbs_g: 74.2
-    fiber_g: 35.2
-    sugar_g: 13.5
+    satFat_g: 2.4
+    carbs_g: 74.8
+    fiber_g: 14.3
+    sugar_g: 12.7
     sodium_mg: 1288
-    availableCarb_g: 38.7
+    availableCarb_g: 60.2
   glycemic:
-    gi: 30
-    gl: 11
+    gi: 25
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 31
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 0.63
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 61
-    nr: 75.2
-    lim: 14.2
+    nrf: 46.6
+    nr: 61.1
+    lim: 14.5
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 0.5
       sodium: 10.3
     coverage: 0.63
     energySources:
       - name: "tempeh"
-        pct: 25
+        pct: 28
       - name: "Yukon Gold potatoes"
-        pct: 22
+        pct: 20
       - name: "green lentils"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -220,11 +220,11 @@ nutrition:
     thiamin: 32
     zinc: 27
     folate: 26
-    vitE: 19
     pantothenicAcid: 19
+    vitE: 18
     calcium: 15
   processing:
-    minimallyProcessedPct: 66.6
+    minimallyProcessedPct: 62.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -232,19 +232,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.803
+    load: 17.864
     ratios:
-      oligos: 15.956
+      oligos: 15.972
       fructose: 1.955
-      polyols: 1.74
+      polyols: 1.83
       lactose: 0
     perServing:
-      fructan_g: 2.927
-      gos_g: 0.445
+      fructan_g: 2.928
+      gos_g: 0.447
       excessFructose_g: 0.293
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.348
+      sorbitol_g: 0.044
+      mannitol_g: 0.688
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

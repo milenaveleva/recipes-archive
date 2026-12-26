@@ -107,8 +107,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 478
+    energyKcal: 115
+    energyKj: 481
     protein_g: 3.4
     fat_g: 6.6
     satFat_g: 0.8
@@ -139,11 +139,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.3
-    nr: 70.6
-    lim: 12.3
+    nrf: 58
+    nr: 70.2
+    lim: 12.2
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 7.7
       sodium: 1
     coverage: 1
@@ -151,7 +151,7 @@ nutrition:
       - name: "pistachios"
         pct: 52
       - name: "honey"
-        pct: 14
+        pct: 15
       - name: "sesame seeds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,19 +173,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.065
+    load: 7.309
     ratios:
-      oligos: 5.898
+      oligos: 5.901
       fructose: 1.999
-      polyols: 0.334
+      polyols: 0.816
       lactose: 0
     perServing:
-      fructan_g: 0.879
+      fructan_g: 0.88
       gos_g: 0.48
       excessFructose_g: 0.3
       lactose_g: 0
-      sorbitol_g: 0.012
-      mannitol_g: 0.055
+      sorbitol_g: 0.041
+      mannitol_g: 0.285
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

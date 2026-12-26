@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ red onion
@@ -145,16 +145,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1843
-    protein_g: 34.9
-    fat_g: 12.1
-    satFat_g: 1.8
-    carbs_g: 53.1
+    energyKcal: 444
+    energyKj: 1857
+    protein_g: 33.7
+    fat_g: 11.8
+    satFat_g: 1.9
+    carbs_g: 54.6
     fiber_g: 8.2
-    sugar_g: 7.3
+    sugar_g: 7.7
     sodium_mg: 779
-    availableCarb_g: 44.9
+    availableCarb_g: 46.4
   glycemic:
     gi: 40
     gl: 18
@@ -162,7 +162,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -1
@@ -177,17 +177,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.4
-    nr: 57.1
+    nrf: 45.1
+    nr: 55.8
     lim: 10.7
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.9
-      sodium: 7.7
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
-        pct: 38
+        pct: 39
       - name: "seitan gyros strips"
         pct: 33
       - name: "extra virgin olive oil"
@@ -201,11 +201,11 @@ nutrition:
     copper: 61
     niacin: 60
     thiamin: 28
-    iron: 28
     vitA: 27
+    iron: 27
     vitC: 25
-    vitE: 25
     zinc: 25
+    vitE: 24
     vitB6: 23
     magnesium: 23
     pantothenicAcid: 20
@@ -213,21 +213,21 @@ nutrition:
     phosphorus: 20
     potassium: 14
     riboflavin: 13
-    calcium: 11
+    calcium: 10
   processing:
-    minimallyProcessedPct: 56.4
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 56.5
+    ultraProcessedPct: 4.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.042
+    load: 10.949
     ratios:
-      oligos: 9.408
+      oligos: 9.407
       fructose: 2.949
-      polyols: 0.223
+      polyols: 0.037
       lactose: 0.098
     perServing:
       fructan_g: 1.743
@@ -235,7 +235,7 @@ nutrition:
       excessFructose_g: 0.442
       lactose_g: 0.098
       sorbitol_g: 0.005
-      mannitol_g: 0.04
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -248,7 +248,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

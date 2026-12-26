@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 609
+    energyKcal: 156
+    energyKj: 651
     protein_g: 1
     fat_g: 0.4
     satFat_g: 0
@@ -89,25 +89,25 @@ nutrition:
     version: "2023"
     coverage: 0.68
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 1.8
-    nr: 40.8
-    lim: 39
+    nrf: 1.7
+    nr: 38.2
+    lim: 36.5
     penalties:
       satFat: 0
-      freeSugar: 38.6
-      sodium: 0.5
+      freeSugar: 36.1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 66
+        pct: 68
       - name: "lulo fruits"
-        pct: 31
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

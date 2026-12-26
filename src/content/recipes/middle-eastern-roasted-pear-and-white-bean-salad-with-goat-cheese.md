@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice (1 lemon)
@@ -129,24 +129,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1055
-    energyKj: 4414
-    protein_g: 38.4
+    energyKcal: 1047
+    energyKj: 4380
+    protein_g: 38.1
     fat_g: 57.5
-    satFat_g: 16.4
-    carbs_g: 110.9
+    satFat_g: 16.8
+    carbs_g: 109.1
     fiber_g: 25
-    sugar_g: 42.9
+    sugar_g: 42
     sodium_mg: 371
-    availableCarb_g: 82.2
+    availableCarb_g: 78.5
   glycemic:
-    gi: 40
-    gl: 33
+    gi: 41
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -4
@@ -154,18 +154,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 42.8
-    lim: 10.9
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 43.3
+    lim: 11.2
     penalties:
-      satFat: 7.8
+      satFat: 8
       freeSugar: 1.6
       sodium: 1.5
     coverage: 1
@@ -173,26 +173,26 @@ nutrition:
       - name: "white beans"
         pct: 23
       - name: "soft goat cheese"
-        pct: 20
+        pct: 21
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 234
+    vitK: 233
     copper: 146
     manganese: 136
     folate: 78
     magnesium: 52
     vitA: 50
-    iron: 46
+    iron: 45
     phosphorus: 43
     zinc: 41
     vitC: 40
     potassium: 39
+    vitE: 38
     thiamin: 37
     selenium: 37
-    vitE: 35
     riboflavin: 34
     vitB6: 32
     calcium: 23
@@ -200,7 +200,7 @@ nutrition:
     choline: 18
     niacin: 10
   processing:
-    minimallyProcessedPct: 79.5
+    minimallyProcessedPct: 79.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,18 +208,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 84.022
+    load: 83.46
     ratios:
       oligos: 17.395
       fructose: 54.047
-      polyols: 20.7
+      polyols: 20.138
       lactose: 1.155
     perServing:
       fructan_g: 3.093
       gos_g: 1.057
       excessFructose_g: 8.107
       lactose_g: 1.155
-      sorbitol_g: 4.14
+      sorbitol_g: 4.028
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

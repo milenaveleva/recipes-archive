@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -109,7 +109,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ¾ tbsp extra virgin olive oil
@@ -117,9 +117,9 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 10.5
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 g frozen peas
@@ -146,9 +146,9 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 10.5
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 20 g pea shoots
@@ -172,11 +172,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1836
-    protein_g: 37.2
-    fat_g: 26.2
-    satFat_g: 5.5
+    energyKcal: 420
+    energyKj: 1758
+    protein_g: 35.7
+    fat_g: 26
+    satFat_g: 5.8
     carbs_g: 13.1
     fiber_g: 4.7
     sugar_g: 4.7
@@ -204,21 +204,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 53
-    lim: 9.5
+    nrf: 44.3
+    nr: 54.6
+    lim: 10.3
     penalties:
-      satFat: 6.3
+      satFat: 6.9
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 43
       - name: "halibut fillets"
-        pct: 31
+        pct: 29
       - name: "frozen peas"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -226,7 +226,7 @@ nutrition:
     niacin: 71
     vitB12: 69
     vitB6: 55
-    vitK: 51
+    vitK: 50
     phosphorus: 43
     vitC: 40
     vitD: 32
@@ -245,7 +245,7 @@ nutrition:
     vitA: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 88.2
+    minimallyProcessedPct: 87.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -253,17 +253,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.012
+    load: 7.059
     ratios:
       oligos: 6.252
       fructose: 1.501
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 1.195
       gos_g: 0.056
       excessFructose_g: 0.225
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

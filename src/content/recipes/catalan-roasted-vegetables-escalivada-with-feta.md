@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp red wine vinegar
@@ -109,11 +109,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1446
+    energyKcal: 343
+    energyKj: 1434
     protein_g: 11.6
     fat_g: 24.9
-    satFat_g: 7.6
+    satFat_g: 7.8
     carbs_g: 22
     fiber_g: 7.3
     sugar_g: 12.2
@@ -141,19 +141,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.3
-    nr: 87.1
-    lim: 19.8
+    nrf: 68
+    nr: 88.2
+    lim: 20.2
     penalties:
-      satFat: 10.9
+      satFat: 11.3
       freeSugar: 0
-      sodium: 8.8
+      sodium: 8.9
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "feta cheese"
-        pct: 29
+        pct: 30
       - name: "flaked almonds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,7 +162,7 @@ nutrition:
     vitC: 133
     vitK: 66
     riboflavin: 42
-    vitE: 37
+    vitE: 38
     vitB6: 36
     copper: 34
     manganese: 33
@@ -180,7 +180,7 @@ nutrition:
     selenium: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 70.7
+    minimallyProcessedPct: 70.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,18 +188,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.94
+    load: 18.527
     ratios:
       oligos: 18.289
       fructose: 0.304
-      polyols: 0.985
+      polyols: 0.16
       lactose: 0.011
     perServing:
       fructan_g: 3.479
       gos_g: 0.197
       excessFructose_g: 0.046
       lactose_g: 0.011
-      sorbitol_g: 0.197
+      sorbitol_g: 0.032
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -212,6 +212,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

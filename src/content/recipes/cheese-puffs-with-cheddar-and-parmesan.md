@@ -40,9 +40,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 130 g whole-grain spelt flour
@@ -81,10 +81,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 672
-    protein_g: 7
-    fat_g: 9.4
+    energyKcal: 156
+    energyKj: 651
+    protein_g: 6.8
+    fat_g: 9
     satFat_g: 3.4
     carbs_g: 12.6
     fiber_g: 1.5
@@ -106,35 +106,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 2
     band: poor
-    nrf: 19.4
-    nr: 33.6
-    lim: 14.2
+    nrf: 19.8
+    nr: 34.5
+    lim: 14.7
     penalties:
-      satFat: 10.5
+      satFat: 10.8
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 36
       - name: "cheddar"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     calcium: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 62.8
+    minimallyProcessedPct: 62.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -162,7 +162,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

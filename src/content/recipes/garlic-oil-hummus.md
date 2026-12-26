@@ -47,7 +47,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 65 ml water
@@ -69,24 +69,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1233
-    protein_g: 6.7
+    energyKcal: 298
+    energyKj: 1247
+    protein_g: 6.6
     fat_g: 24.4
-    satFat_g: 3.4
-    carbs_g: 15.2
+    satFat_g: 3.6
+    carbs_g: 14.9
     fiber_g: 3.7
-    sugar_g: 1.9
+    sugar_g: 1.8
     sodium_mg: 19
-    availableCarb_g: 11.5
+    availableCarb_g: 11.1
   glycemic:
     gi: 31
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: B
     points: 2
@@ -102,29 +102,29 @@ nutrition:
     score: 2
     band: poor
     nrf: 17.5
-    nr: 23.7
-    lim: 6.1
+    nr: 23.9
+    lim: 6.5
     penalties:
-      satFat: 5.7
+      satFat: 6
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 40
+        pct: 41
       - name: "garlic-infused olive oil"
-        pct: 40
+        pct: 41
       - name: "chickpeas"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 45
     manganese: 40
     thiamin: 26
+    vitE: 16
     folate: 15
     phosphorus: 15
-    vitE: 14
     zinc: 12
     riboflavin: 10
   processing:
@@ -136,16 +136,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.429
+    load: 2.432
     ratios:
       oligos: 2.384
-      fructose: 0.089
+      fructose: 0.097
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.346
       gos_g: 0.368
-      excessFructose_g: 0.013
+      excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -156,6 +156,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

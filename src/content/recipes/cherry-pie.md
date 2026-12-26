@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 cups oat flour
@@ -139,15 +139,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 753
-    energyKj: 3150
+    energyKcal: 773
+    energyKj: 3236
     protein_g: 8.3
     fat_g: 25.3
-    satFat_g: 5.3
+    satFat_g: 5.6
     carbs_g: 132.7
     fiber_g: 9.3
     sugar_g: 78.2
-    sodium_mg: 7
+    sodium_mg: 6
     availableCarb_g: 120.4
   glycemic:
     gi: 57
@@ -171,19 +171,19 @@ nutrition:
     score: 1
     band: poor
     nrf: 2.2
-    nr: 19.7
-    lim: 17.5
+    nr: 19.4
+    lim: 17.3
     penalties:
-      satFat: 3.5
-      freeSugar: 14
+      satFat: 3.6
+      freeSugar: 13.6
       sodium: 0
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
         pct: 21
-      - name: "oat flour"
-        pct: 16
       - name: "raw honey"
+        pct: 16
+      - name: "oat flour"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -191,9 +191,9 @@ nutrition:
     manganese: 92
     copper: 43
     magnesium: 26
+    vitE: 24
     selenium: 24
     thiamin: 23
-    vitE: 22
     phosphorus: 20
     iron: 19
     vitB6: 17
@@ -205,7 +205,7 @@ nutrition:
     vitK: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,18 +213,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.65
+    load: 42.706
     ratios:
-      oligos: 3.665
+      oligos: 3.678
       fructose: 26.83
-      polyols: 18.988
+      polyols: 14.038
       lactose: 0
     perServing:
       fructan_g: 0.704
-      gos_g: 0.135
+      gos_g: 0.139
       excessFructose_g: 4.024
       lactose_g: 0
-      sorbitol_g: 3.798
+      sorbitol_g: 2.808
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

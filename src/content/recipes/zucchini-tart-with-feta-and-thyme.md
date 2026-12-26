@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 small zucchini (4-5 cm across, about 300 g)
@@ -109,8 +109,9 @@ ingredients:
     note: for frying
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
+    eatenFraction: 0.222
     cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry staples
@@ -135,18 +136,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 825
-    energyKj: 3450
-    protein_g: 31.7
-    fat_g: 54.8
-    satFat_g: 16.9
+    energyKcal: 789
+    energyKj: 3302
+    protein_g: 30.9
+    fat_g: 51.2
+    satFat_g: 16.8
     carbs_g: 55.1
     fiber_g: 8.1
     sugar_g: 3.8
     sodium_mg: 1410
     availableCarb_g: 47
   glycemic:
-    gi: 51
+    gi: 52
     gl: 24
     giBand: low
     glBand: medium
@@ -160,28 +161,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 34.8
-    lim: 17.7
+    nrf: 17.6
+    nr: 36.1
+    lim: 18.4
     penalties:
-      satFat: 10.2
+      satFat: 10.7
       freeSugar: 0
-      sodium: 7.4
+      sodium: 7.8
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 32
       - name: "whole spelt flour"
-        pct: 29
+        pct: 30
+      - name: "extra virgin olive oil"
+        pct: 30
       - name: "feta"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,35 +194,35 @@ nutrition:
     calcium: 33
     zinc: 30
     vitC: 29
-    iron: 29
     magnesium: 29
+    iron: 28
     pantothenicAcid: 27
     vitB6: 27
     choline: 24
     vitA: 22
-    vitK: 22
     copper: 21
+    vitK: 20
     manganese: 19
     folate: 16
     potassium: 16
     thiamin: 11
   processing:
-    minimallyProcessedPct: 71.4
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 70.7
+    ultraProcessedPct: 3.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.423
+    load: 5.419
     ratios:
-      oligos: 4.301
+      oligos: 4.297
       fructose: 2.096
-      polyols: 0
+      polyols: 0.001
       lactose: 0.147
     perServing:
-      fructan_g: 0.774
+      fructan_g: 0.773
       gos_g: 0.45
       excessFructose_g: 0.314
       lactose_g: 0.147

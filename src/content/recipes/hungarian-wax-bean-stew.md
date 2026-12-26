@@ -103,19 +103,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 792
-    energyKj: 3315
-    protein_g: 24.5
-    fat_g: 37.4
+    energyKcal: 751
+    energyKj: 3142
+    protein_g: 23.1
+    fat_g: 37.3
     satFat_g: 7.1
-    carbs_g: 100.8
-    fiber_g: 28.4
-    sugar_g: 37.8
+    carbs_g: 93.8
+    fiber_g: 26.6
+    sugar_g: 35.4
     sodium_mg: 194
-    availableCarb_g: 72.4
+    availableCarb_g: 67.2
   glycemic:
     gi: 41
-    gl: 30
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
@@ -135,21 +135,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.4
-    nr: 74.9
-    lim: 5.5
+    nrf: 70.9
+    nr: 76.8
+    lim: 5.8
     penalties:
-      satFat: 4.5
+      satFat: 4.7
       freeSugar: 0
       sodium: 1.1
     coverage: 0.5
     energySources:
       - name: "rapeseed oil"
-        pct: 32
+        pct: 34
       - name: "yellow wax beans"
-        pct: 23
+        pct: 22
       - name: "plain yogurt"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,11 +160,11 @@ nutrition:
     manganese: 72
     vitB6: 69
     vitA: 64
-    vitE: 58
     thiamin: 55
     magnesium: 54
     potassium: 54
     folate: 53
+    vitE: 49
     iron: 46
     phosphorus: 44
     niacin: 43
@@ -183,19 +183,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.573
+    load: 32.288
     ratios:
-      oligos: 20.218
+      oligos: 20.225
       fructose: 12.342
-      polyols: 4.164
+      polyols: 5.581
       lactose: 6.206
     perServing:
-      fructan_g: 3.799
+      fructan_g: 3.801
       gos_g: 0.244
       excessFructose_g: 1.851
       lactose_g: 6.206
-      sorbitol_g: 0.931
-      mannitol_g: 0.734
+      sorbitol_g: 0.996
+      mannitol_g: 1.237
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -203,7 +203,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

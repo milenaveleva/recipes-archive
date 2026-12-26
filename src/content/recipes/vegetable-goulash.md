@@ -141,24 +141,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 490
-    protein_g: 3.8
+    energyKcal: 115
+    energyKj: 483
+    protein_g: 3.6
     fat_g: 2.3
     satFat_g: 1.2
-    carbs_g: 23.7
-    fiber_g: 8.6
-    sugar_g: 10.9
+    carbs_g: 22.3
+    fiber_g: 3.9
+    sugar_g: 10.4
     sodium_mg: 393
-    availableCarb_g: 14.6
+    availableCarb_g: 17.9
   glycemic:
-    gi: 31
+    gi: 28
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 23
   nutriScore:
     grade: A
     points: 0
@@ -166,28 +166,28 @@ nutrition:
     version: "2023"
     coverage: 0.71
   inflammation:
-    score: -1.8
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 145.1
-    nr: 171.9
-    lim: 26.8
+    nrf: 132.4
+    nr: 159.6
+    lim: 27.2
     penalties:
-      satFat: 7
-      freeSugar: 5.3
-      sodium: 14.6
+      satFat: 7.1
+      freeSugar: 5.4
+      sodium: 14.8
     coverage: 0.71
     energySources:
       - name: "gold potatoes"
-        pct: 23
+        pct: 21
       - name: "red bell pepper"
-        pct: 12
-      - name: "onion"
-        pct: 9
+        pct: 11
+      - name: "canned diced tomatoes"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -206,7 +206,7 @@ nutrition:
     thiamin: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 77.6
+    minimallyProcessedPct: 74.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,19 +214,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.425
+    load: 10.704
     ratios:
-      oligos: 8.458
+      oligos: 8.464
       fructose: 2.612
-      polyols: 1.322
+      polyols: 1.867
       lactose: 0
     perServing:
-      fructan_g: 1.616
-      gos_g: 0.079
+      fructan_g: 1.617
+      gos_g: 0.08
       excessFructose_g: 0.392
       lactose_g: 0
-      sorbitol_g: 0.055
-      mannitol_g: 0.474
+      sorbitol_g: 0.077
+      mannitol_g: 0.67
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -234,10 +234,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 30 g pine nuts
@@ -78,7 +78,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 organic lemon, juiced
@@ -101,24 +101,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 769
-    energyKj: 3218
-    protein_g: 33.4
+    energyKcal: 784
+    energyKj: 3279
+    protein_g: 33.3
     fat_g: 37.7
-    satFat_g: 8.2
-    carbs_g: 85.7
-    fiber_g: 14.1
-    sugar_g: 17.8
-    sodium_mg: 489
-    availableCarb_g: 71.7
+    satFat_g: 8.4
+    carbs_g: 84.7
+    fiber_g: 13.8
+    sugar_g: 18.5
+    sodium_mg: 488
+    availableCarb_g: 70.8
   glycemic:
-    gi: 50
-    gl: 36
+    gi: 49
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 69
   nutriScore:
     grade: B
     points: 1
@@ -133,21 +133,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48
-    nr: 56.2
+    nrf: 47.9
+    nr: 56.1
     lim: 8.2
     penalties:
-      satFat: 5.3
+      satFat: 5.4
       freeSugar: 0.1
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
-        pct: 37
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 16
       - name: "pine nuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,25 +155,25 @@ nutrition:
     manganese: 210
     selenium: 154
     copper: 126
-    magnesium: 60
-    vitC: 58
+    vitC: 62
+    magnesium: 59
     phosphorus: 56
     riboflavin: 54
-    niacin: 53
+    niacin: 52
     zinc: 51
     folate: 48
-    iron: 48
-    vitA: 43
-    thiamin: 43
+    vitA: 47
+    iron: 47
     pantothenicAcid: 43
-    potassium: 38
-    vitE: 37
+    thiamin: 42
+    vitE: 39
+    potassium: 39
     vitB6: 32
     choline: 31
-    calcium: 31
+    calcium: 30
     vitB12: 27
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,17 +181,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.792
+    load: 17.869
     ratios:
-      oligos: 1.318
+      oligos: 1.322
       fructose: 17.118
       polyols: 0
-      lactose: 0.03
+      lactose: 0.18
     perServing:
-      fructan_g: 0.31
+      fructan_g: 0.311
       gos_g: 0.047
       excessFructose_g: 2.568
-      lactose_g: 0.03
+      lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -203,6 +203,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -64,7 +64,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp olive oil
@@ -74,7 +74,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium onion, diced
@@ -206,24 +206,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 1999
-    protein_g: 29.3
+    energyKcal: 482
+    energyKj: 2019
+    protein_g: 29.2
     fat_g: 16.8
-    satFat_g: 2.5
-    carbs_g: 61.6
+    satFat_g: 2.6
+    carbs_g: 59.8
     fiber_g: 12.1
     sugar_g: 9.8
     sodium_mg: 1235
-    availableCarb_g: 49
+    availableCarb_g: 47.1
   glycemic:
     gi: 43
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 1
@@ -238,19 +238,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.6
-    nr: 70.8
+    nrf: 55.8
+    nr: 70
     lim: 14.2
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0.3
-      sodium: 11.2
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 42
+        pct: 40
       - name: "extra-firm tofu"
-        pct: 30
+        pct: 32
       - name: "olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -276,7 +276,7 @@ nutrition:
     vitC: 18
     vitE: 12
   processing:
-    minimallyProcessedPct: 65.9
+    minimallyProcessedPct: 63.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -284,30 +284,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.137
+    load: 13.932
     ratios:
-      oligos: 11.986
-      fructose: 0.491
-      polyols: 3.81
+      oligos: 12.01
+      fructose: 0.499
+      polyols: 3.346
       lactose: 0
     perServing:
-      fructan_g: 2.218
-      gos_g: 0.294
-      excessFructose_g: 0.074
+      fructan_g: 2.22
+      gos_g: 0.298
+      excessFructose_g: 0.075
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.762
+      sorbitol_g: 0.066
+      mannitol_g: 1.273
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

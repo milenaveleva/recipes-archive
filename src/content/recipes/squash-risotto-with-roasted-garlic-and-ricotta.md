@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 white onion
@@ -135,19 +135,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2280
-    protein_g: 16.5
-    fat_g: 18.5
-    satFat_g: 6.2
-    carbs_g: 80.2
-    fiber_g: 4.1
-    sugar_g: 8
+    energyKcal: 529
+    energyKj: 2215
+    protein_g: 16.2
+    fat_g: 18.2
+    satFat_g: 6.3
+    carbs_g: 77.1
+    fiber_g: 4
+    sugar_g: 7.8
     sodium_mg: 1021
-    availableCarb_g: 76
+    availableCarb_g: 73.1
   glycemic:
     gi: 63
-    gl: 48
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
@@ -167,17 +167,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 49.7
-    lim: 14.1
+    nrf: 36.2
+    nr: 50.8
+    lim: 14.5
     penalties:
-      satFat: 5.7
+      satFat: 5.9
       freeSugar: 0.2
-      sodium: 8.1
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 53
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 11
       - name: "ricotta"
@@ -195,7 +195,7 @@ nutrition:
     thiamin: 34
     riboflavin: 31
     niacin: 30
-    vitE: 29
+    vitE: 28
     zinc: 26
     calcium: 23
     vitB12: 20
@@ -205,32 +205,31 @@ nutrition:
     selenium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 73.4
+    ultraProcessedPct: 4.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.568
+    load: 15.624
     ratios:
-      oligos: 11.483
-      fructose: 0.089
+      oligos: 11.492
+      fructose: 2.089
       polyols: 5.969
-      lactose: 0.113
+      lactose: 0.207
     perServing:
       fructan_g: 2.105
-      gos_g: 0.209
-      excessFructose_g: 0.013
-      lactose_g: 0.113
+      gos_g: 0.21
+      excessFructose_g: 0.313
+      lactose_g: 0.207
       sorbitol_g: 0
       mannitol_g: 1.194
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

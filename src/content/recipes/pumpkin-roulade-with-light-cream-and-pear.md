@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g cream cheese
@@ -149,16 +149,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1236
+    energyKcal: 294
+    energyKj: 1231
     protein_g: 7.1
     fat_g: 15.3
-    satFat_g: 4.8
-    carbs_g: 34.4
-    fiber_g: 2.8
-    sugar_g: 22.5
+    satFat_g: 4.9
+    carbs_g: 33.4
+    fiber_g: 2.6
+    sugar_g: 21.9
     sodium_mg: 196
-    availableCarb_g: 30.9
+    availableCarb_g: 30
   glycemic:
     gi: 58
     gl: 18
@@ -166,7 +166,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: C
     points: 8
@@ -174,15 +174,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 8.8
-    nr: 31.7
-    lim: 22.9
+    nrf: 8.6
+    nr: 31.6
+    lim: 23
     penalties:
       satFat: 8.2
       freeSugar: 11.9
@@ -190,7 +190,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "cream cheese"
         pct: 21
       - name: "ground hazelnuts"
@@ -205,26 +205,26 @@ nutrition:
     copper: 16
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 9.4
+    minimallyProcessedPct: 69
+    ultraProcessedPct: 9.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.628
+    load: 18.82
     ratios:
       oligos: 1.27
-      fructose: 15.477
-      polyols: 2.191
+      fructose: 15.72
+      polyols: 2.142
       lactose: 0.648
     perServing:
       fructan_g: 0.215
       gos_g: 0.116
-      excessFructose_g: 2.322
+      excessFructose_g: 2.358
       lactose_g: 0.648
-      sorbitol_g: 0.732
+      sorbitol_g: 0.712
       mannitol_g: 0.145
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -235,6 +235,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

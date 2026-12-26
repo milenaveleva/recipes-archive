@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp vanilla extract
@@ -87,8 +87,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 920
+    energyKcal: 234
+    energyKj: 977
     protein_g: 4.9
     fat_g: 13.5
     satFat_g: 3.2
@@ -107,7 +107,7 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 0.77
@@ -118,21 +118,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.3
-    nr: 23.2
-    lim: 13.9
+    nrf: 8.8
+    nr: 21.9
+    lim: 13.1
     penalties:
-      satFat: 7.3
-      freeSugar: 6.5
+      satFat: 6.9
+      freeSugar: 6.1
       sodium: 0.1
     coverage: 0.66
     energySources:
       - name: "natural creamy peanut butter"
         pct: 34
       - name: "semisweet chocolate (50–60 %)"
-        pct: 23
+        pct: 24
       - name: "roasted peanuts"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -142,8 +142,8 @@ nutrition:
     vitE: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 76
+    ultraProcessedPct: 24
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -168,7 +168,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

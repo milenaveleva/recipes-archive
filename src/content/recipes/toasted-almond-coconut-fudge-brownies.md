@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 170 g dark chocolate (70 % cocoa), finely chopped
@@ -97,11 +97,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 964
+    energyKcal: 232
+    energyKj: 971
     protein_g: 4
     fat_g: 17.6
-    satFat_g: 7.1
+    satFat_g: 7.2
     carbs_g: 15.5
     fiber_g: 2.9
     sugar_g: 10.9
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.6
-    nr: 29.2
+    nrf: 4.7
+    nr: 29.3
     lim: 24.6
     penalties:
-      satFat: 15.4
+      satFat: 15.5
       freeSugar: 8.8
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate (70 % cocoa)"
-        pct: 28
+        pct: 26
       - name: "olive oil"
         pct: 20
       - name: "almond flour"
@@ -148,12 +148,12 @@ nutrition:
   micronutrients:
     copper: 39
     manganese: 23
-    vitE: 16
+    vitE: 17
     magnesium: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.6
+    minimallyProcessedPct: 73.6
+    ultraProcessedPct: 26.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -178,7 +178,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

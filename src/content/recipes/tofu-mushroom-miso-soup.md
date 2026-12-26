@@ -99,19 +99,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 688
-    protein_g: 14.9
-    fat_g: 6
+    energyKcal: 166
+    energyKj: 695
+    protein_g: 14.6
+    fat_g: 5.9
     satFat_g: 1
-    carbs_g: 17.4
+    carbs_g: 16.9
     fiber_g: 6.5
-    sugar_g: 9.1
+    sugar_g: 8.7
     sodium_mg: 743
-    availableCarb_g: 10.9
+    availableCarb_g: 10.5
   glycemic:
-    gi: 24
-    gl: 3
+    gi: 23
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
@@ -124,28 +124,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 7
     band: high
-    nrf: 65
-    nr: 90.1
-    lim: 25.1
+    nrf: 63.8
+    nr: 88.6
+    lim: 24.8
     penalties:
       satFat: 3
       freeSugar: 2.4
-      sodium: 19.7
+      sodium: 19.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 51
+        pct: 54
       - name: "shiitake mushrooms"
         pct: 12
       - name: "low-sodium vegetable broth"
-        pct: 12
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,7 +167,7 @@ nutrition:
     potassium: 14
     thiamin: 10
   processing:
-    minimallyProcessedPct: 28.8
+    minimallyProcessedPct: 27.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -175,24 +175,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.618
+    load: 16.982
     ratios:
-      oligos: 16.195
-      fructose: 0.273
-      polyols: 0.574
+      oligos: 16.624
+      fructose: 0.24
+      polyols: 0.475
       lactose: 0
     perServing:
-      fructan_g: 3.035
-      gos_g: 0.249
-      excessFructose_g: 0.041
+      fructan_g: 3.034
+      gos_g: 0.336
+      excessFructose_g: 0.036
       lactose_g: 0
       sorbitol_g: 0.049
-      mannitol_g: 0.181
+      mannitol_g: 0.141
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

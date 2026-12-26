@@ -155,19 +155,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 922
-    energyKj: 3859
-    protein_g: 47
-    fat_g: 44.1
-    satFat_g: 5.9
-    carbs_g: 96.2
-    fiber_g: 13.4
-    sugar_g: 18.5
+    energyKcal: 925
+    energyKj: 3870
+    protein_g: 46.5
+    fat_g: 43.9
+    satFat_g: 5.8
+    carbs_g: 92.9
+    fiber_g: 13.3
+    sugar_g: 18.4
     sodium_mg: 925
-    availableCarb_g: 82
+    availableCarb_g: 78.9
   glycemic:
-    gi: 59
-    gl: 48
+    gi: 58
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
@@ -187,19 +187,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54
-    nr: 63.4
+    nrf: 52.8
+    nr: 62.1
     lim: 9.3
     penalties:
       satFat: 3.2
       freeSugar: 1.8
-      sodium: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
-      - name: "brown jasmine rice"
-        pct: 32
       - name: "firm tofu"
-        pct: 31
+        pct: 33
+      - name: "brown jasmine rice"
+        pct: 29
       - name: "sunflower oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -216,16 +216,16 @@ nutrition:
     magnesium: 65
     niacin: 64
     zinc: 60
-    vitE: 52
     riboflavin: 49
     vitK: 47
     pantothenicAcid: 47
     iron: 45
+    vitE: 43
     vitA: 36
     folate: 33
     potassium: 28
   processing:
-    minimallyProcessedPct: 67.3
+    minimallyProcessedPct: 65.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -233,19 +233,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.49
+    load: 14.789
     ratios:
-      oligos: 12.221
-      fructose: 3.973
-      polyols: 0.563
+      oligos: 12.225
+      fructose: 3.923
+      polyols: 1.206
       lactose: 0
     perServing:
       fructan_g: 2.162
       gos_g: 0.51
-      excessFructose_g: 0.596
+      excessFructose_g: 0.588
       lactose_g: 0
-      sorbitol_g: 0.045
-      mannitol_g: 0.181
+      sorbitol_g: 0.077
+      mannitol_g: 0.405
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

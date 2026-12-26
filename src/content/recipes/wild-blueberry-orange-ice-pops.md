@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 62
-    energyKj: 258
+    energyKcal: 61
+    energyKj: 256
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
@@ -114,27 +114,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 60.4
-    nr: 89
-    lim: 28.6
+    nrf: 60.7
+    nr: 89.4
+    lim: 28.7
     penalties:
       satFat: 0.3
-      freeSugar: 27.3
+      freeSugar: 27.4
       sodium: 1
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 34
+        pct: 35
       - name: "raw honey"
-        pct: 26
+        pct: 29
       - name: "frozen wild blueberries"
-        pct: 24
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 180 ml cold water (for the dough)
@@ -110,19 +110,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2186
+    energyKcal: 496
+    energyKj: 2074
     protein_g: 24.9
     fat_g: 21.1
-    satFat_g: 4.8
-    carbs_g: 58.3
+    satFat_g: 4.9
+    carbs_g: 56
     fiber_g: 8.7
     sugar_g: 3.9
     sodium_mg: 148
-    availableCarb_g: 49.5
+    availableCarb_g: 47.3
   glycemic:
     gi: 67
-    gl: 33
+    gl: 32
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -130,32 +130,32 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 41.3
-    lim: 6.8
+    nrf: 35.9
+    nr: 43.2
+    lim: 7.3
     penalties:
-      satFat: 4.6
+      satFat: 5
       freeSugar: 1
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 53
+        pct: 51
       - name: "eggs"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -163,20 +163,20 @@ nutrition:
     selenium: 89
     vitK: 66
     choline: 50
-    copper: 47
+    copper: 48
     riboflavin: 44
     phosphorus: 39
     pantothenicAcid: 35
     zinc: 35
     vitB12: 32
     thiamin: 31
-    iron: 31
     vitA: 30
+    iron: 30
     magnesium: 29
     folate: 27
     niacin: 25
     vitB6: 24
-    vitE: 20
+    vitE: 18
     potassium: 12
   processing:
     minimallyProcessedPct: 100
@@ -205,9 +205,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

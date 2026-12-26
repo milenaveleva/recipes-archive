@@ -66,7 +66,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -216,24 +216,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2721
-    protein_g: 41.1
-    fat_g: 21.5
-    satFat_g: 2.9
-    carbs_g: 83.2
-    fiber_g: 18.3
-    sugar_g: 12.3
+    energyKcal: 647
+    energyKj: 2705
+    protein_g: 39.5
+    fat_g: 20.6
+    satFat_g: 2.8
+    carbs_g: 84.8
+    fiber_g: 17.8
+    sugar_g: 11.4
     sodium_mg: 1111
-    availableCarb_g: 64.6
+    availableCarb_g: 66.6
   glycemic:
-    gi: 44
-    gl: 29
+    gi: 42
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: 0
@@ -248,21 +248,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58
-    nr: 68.7
+    nrf: 57.7
+    nr: 68.4
     lim: 10.7
     penalties:
       satFat: 2.2
       freeSugar: 1.1
-      sodium: 7.4
+      sodium: 7.5
     coverage: 0.95
     energySources:
       - name: "quinoa"
-        pct: 44
+        pct: 41
       - name: "tempeh"
-        pct: 25
+        pct: 28
       - name: "frozen shelled edamame"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -274,7 +274,7 @@ nutrition:
     magnesium: 71
     phosphorus: 61
     vitB6: 56
-    thiamin: 54
+    thiamin: 55
     iron: 45
     zinc: 45
     vitK: 43
@@ -287,7 +287,7 @@ nutrition:
     selenium: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 69.7
+    minimallyProcessedPct: 66.1
     ultraProcessedPct: 3.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -295,15 +295,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.417
+    load: 12.429
     ratios:
-      oligos: 10.856
-      fructose: 2.784
+      oligos: 10.867
+      fructose: 2.788
       polyols: 0.337
       lactose: 0
     perServing:
       fructan_g: 1.817
-      gos_g: 0.603
+      gos_g: 0.605
       excessFructose_g: 0.418
       lactose_g: 0
       sorbitol_g: 0.06
@@ -315,7 +315,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

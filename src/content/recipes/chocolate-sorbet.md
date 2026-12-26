@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 909
+    energyKcal: 218
+    energyKj: 911
     protein_g: 3.3
     fat_g: 10.8
     satFat_g: 6.3
@@ -94,18 +94,18 @@ nutrition:
     score: 1
     band: poor
     nrf: 0.2
-    nr: 33.5
+    nr: 33.4
     lim: 33.3
     penalties:
       satFat: 14.4
-      freeSugar: 18.8
+      freeSugar: 18.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "dark chocolate (at least 60 %)"
-        pct: 58
+        pct: 56
       - name: "honey"
-        pct: 26
+        pct: 28
       - name: "Dutch-processed cocoa powder"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -118,8 +118,8 @@ nutrition:
     zinc: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 41.5
-    ultraProcessedPct: 58.5
+    minimallyProcessedPct: 43.7
+    ultraProcessedPct: 56.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -118,7 +118,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 480 ml water
@@ -133,24 +133,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 806
-    energyKj: 3374
-    protein_g: 36.5
+    energyKcal: 780
+    energyKj: 3264
+    protein_g: 36
     fat_g: 26.2
-    satFat_g: 3.2
-    carbs_g: 116.5
+    satFat_g: 3.4
+    carbs_g: 114
     fiber_g: 27.6
-    sugar_g: 33
+    sugar_g: 32.9
     sodium_mg: 602
-    availableCarb_g: 88.9
+    availableCarb_g: 86.3
   glycemic:
-    gi: 43
+    gi: 44
     gl: 38
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -5
@@ -158,28 +158,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 64.4
-    nr: 69.7
-    lim: 5.4
+    nrf: 66.4
+    nr: 72.1
+    lim: 5.7
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "green lentils"
-        pct: 42
+        pct: 40
       - name: "beets"
         pct: 19
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -187,7 +187,7 @@ nutrition:
     manganese: 178
     copper: 152
     folate: 143
-    iron: 80
+    iron: 79
     vitC: 76
     magnesium: 68
     thiamin: 61
@@ -195,9 +195,9 @@ nutrition:
     potassium: 54
     vitA: 51
     zinc: 48
+    vitE: 43
     pantothenicAcid: 43
     phosphorus: 42
-    vitE: 41
     riboflavin: 36
     choline: 28
     niacin: 24
@@ -216,14 +216,14 @@ nutrition:
     ratios:
       oligos: 37.238
       fructose: 7.591
-      polyols: 0.001
+      polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 6.704
       gos_g: 1.205
       excessFructose_g: 1.139
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

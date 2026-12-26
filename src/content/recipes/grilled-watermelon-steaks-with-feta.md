@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 pinch freshly ground black pepper
@@ -80,14 +80,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2195
+    energyKcal: 534
+    energyKj: 2233
     protein_g: 17.7
     fat_g: 38.4
-    satFat_g: 13.7
+    satFat_g: 14
     carbs_g: 31.1
     fiber_g: 2.9
-    sugar_g: 23.8
+    sugar_g: 23.9
     sodium_mg: 1387
     availableCarb_g: 27.5
   glycemic:
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.9
-    nr: 32.2
-    lim: 25.3
+    nrf: 6.8
+    nr: 31.9
+    lim: 25.1
     penalties:
       satFat: 13.1
-      freeSugar: 0.8
-      sodium: 11.5
-    coverage: 1
+      freeSugar: 0.7
+      sodium: 11.3
+    coverage: 0.99
     energySources:
       - name: "feta"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 23
       - name: "thick slices watermelon"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -142,35 +142,35 @@ nutrition:
     selenium: 25
     vitC: 23
     vitA: 20
-    vitE: 17
+    vitE: 18
     manganese: 17
     magnesium: 14
-    iron: 13
+    iron: 12
     vitK: 11
     folate: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 57.3
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 58.2
+    ultraProcessedPct: 3.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.847
+    load: 39.252
     ratios:
-      oligos: 7.078
+      oligos: 7.087
       fructose: 35.68
-      polyols: 3.617
+      polyols: 0.017
       lactose: 0.023
     perServing:
       fructan_g: 1.007
-      gos_g: 0.657
+      gos_g: 0.659
       excessFructose_g: 5.352
       lactose_g: 0.023
       sorbitol_g: 0.003
-      mannitol_g: 0.72
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

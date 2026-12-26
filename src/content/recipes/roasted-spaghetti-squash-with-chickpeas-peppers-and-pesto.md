@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -67,27 +67,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 725
-    energyKj: 3032
-    protein_g: 19.8
+    energyKcal: 712
+    energyKj: 2979
+    protein_g: 19.5
     fat_g: 40.2
-    satFat_g: 5.1
-    carbs_g: 78.1
+    satFat_g: 5.3
+    carbs_g: 76.3
     fiber_g: 16
-    sugar_g: 21.5
+    sugar_g: 21.1
     sodium_mg: 673
-    availableCarb_g: 61.5
+    availableCarb_g: 59.7
   glycemic:
-    gi: 29
-    gl: 18
+    gi: 28
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 58
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -99,29 +99,29 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.9
-    nr: 57.5
-    lim: 7.5
+    nrf: 50.8
+    nr: 58.6
+    lim: 7.8
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0
-      sodium: 4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 37
+        pct: 35
       - name: "basil pesto"
         pct: 34
       - name: "spaghetti squash"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 168
     vitC: 121
-    vitE: 91
+    vitE: 93
     copper: 78
-    vitK: 72
+    vitK: 71
     folate: 65
     vitB6: 46
     pantothenicAcid: 40
@@ -137,7 +137,7 @@ nutrition:
     vitA: 18
     calcium: 16
   processing:
-    minimallyProcessedPct: 66.5
+    minimallyProcessedPct: 65.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -145,15 +145,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.112
+    load: 13.175
     ratios:
-      oligos: 9.083
+      oligos: 9.146
       fructose: 0.57
       polyols: 6.768
       lactose: 0.72
     perServing:
       fructan_g: 1.526
-      gos_g: 0.862
+      gos_g: 0.874
       excessFructose_g: 0.086
       lactose_g: 0.72
       sorbitol_g: 0.021
@@ -162,7 +162,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

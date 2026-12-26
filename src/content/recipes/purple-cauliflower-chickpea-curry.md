@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 48 g spring onion greens, chopped
@@ -112,7 +112,7 @@ ingredients:
     unit: g
     item: purple cauliflower florets
     grams: 340
-    fdcId: 81006054
+    fdcId: 169986
     matchConfidence: medium
     cooking: boiled
   - raw: 158 g chickpeas, dry
@@ -160,68 +160,68 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 650
-    protein_g: 7.1
+    energyKcal: 149
+    energyKj: 625
+    protein_g: 6.5
     fat_g: 5.6
-    satFat_g: 1
-    carbs_g: 21.7
-    fiber_g: 5.6
-    sugar_g: 6.7
-    sodium_mg: 115
-    availableCarb_g: 16.1
+    satFat_g: 1.1
+    carbs_g: 21
+    fiber_g: 5.2
+    sugar_g: 6.2
+    sodium_mg: 114
+    availableCarb_g: 15.2
   glycemic:
-    gi: 33
+    gi: 34
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -4
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 75.3
-    nr: 81.7
-    lim: 6.4
+    nrf: 66.6
+    nr: 73.5
+    lim: 6.9
     penalties:
-      satFat: 3.2
+      satFat: 3.5
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 48
+        pct: 47
       - name: "garlic-infused olive oil"
-        pct: 19
+        pct: 20
       - name: "canned fire-roasted diced tomatoes"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 55
-    vitC: 38
-    copper: 24
-    vitK: 17
-    folate: 15
+    manganese: 57
+    vitC: 26
+    copper: 25
+    vitK: 22
+    folate: 19
     iron: 15
-    potassium: 11
-    vitE: 10
-    vitB6: 10
-    magnesium: 10
+    vitB6: 14
+    pantothenicAcid: 13
+    thiamin: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 89.4
+    minimallyProcessedPct: 88.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -229,19 +229,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.575
+    load: 9.644
     ratios:
-      oligos: 3.836
-      fructose: 1.299
-      polyols: 8.147
+      oligos: 3.805
+      fructose: 1.54
+      polyols: 5.99
       lactose: 0.421
     perServing:
-      fructan_g: 0.684
-      gos_g: 0.24
-      excessFructose_g: 0.195
+      fructan_g: 0.679
+      gos_g: 0.239
+      excessFructose_g: 0.231
       lactose_g: 0.421
       sorbitol_g: 0.001
-      mannitol_g: 1.629
+      mannitol_g: 1.197
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -252,12 +252,13 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

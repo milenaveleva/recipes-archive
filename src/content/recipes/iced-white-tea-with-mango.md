@@ -45,8 +45,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 26
-    energyKj: 111
+    energyKcal: 28
+    energyKj: 115
     protein_g: 0.9
     fat_g: 0.2
     satFat_g: 0
@@ -76,8 +76,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 113
-    nr: 114.5
+    nrf: 108.5
+    nr: 109.8
     lim: 1.4
     penalties:
       satFat: 0.7
@@ -86,9 +86,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "ripe mango flesh"
-        pct: 91
+        pct: 92
       - name: "white tea"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp honey
@@ -115,11 +115,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 963
-    energyKj: 4028
+    energyKcal: 965
+    energyKj: 4039
     protein_g: 41
     fat_g: 50.1
-    satFat_g: 16.6
+    satFat_g: 16.7
     carbs_g: 96.3
     fiber_g: 17.6
     sugar_g: 25.7
@@ -151,13 +151,13 @@ nutrition:
     nr: 67.7
     lim: 16.1
     penalties:
-      satFat: 8.6
+      satFat: 8.7
       freeSugar: 1.2
       sodium: 6.2
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
-        pct: 26
+        pct: 27
       - name: "burrata"
         pct: 19
       - name: "Greek yogurt"
@@ -170,7 +170,7 @@ nutrition:
     manganese: 110
     selenium: 105
     copper: 79
-    vitE: 68
+    vitE: 70
     riboflavin: 66
     thiamin: 48
     vitB12: 47
@@ -179,7 +179,7 @@ nutrition:
     vitB6: 43
     calcium: 43
     pantothenicAcid: 42
-    magnesium: 41
+    magnesium: 42
     niacin: 39
     iron: 34
     zinc: 34
@@ -187,7 +187,7 @@ nutrition:
     folate: 29
     choline: 15
   processing:
-    minimallyProcessedPct: 42.8
+    minimallyProcessedPct: 42.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -195,29 +195,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.862
+    load: 17.58
     ratios:
-      oligos: 6.381
+      oligos: 6.426
       fructose: 4.119
-      polyols: 2.5
-      lactose: 4.104
+      polyols: 7.152
+      lactose: 6.192
     perServing:
-      fructan_g: 1.222
-      gos_g: 0.255
+      fructan_g: 1.227
+      gos_g: 0.258
       excessFructose_g: 0.618
-      lactose_g: 4.104
-      sorbitol_g: 0
-      mannitol_g: 0.5
+      lactose_g: 6.192
+      sorbitol_g: 0.268
+      mannitol_g: 2.593
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 541
+    energyKcal: 132
+    energyKj: 551
     protein_g: 4.2
     fat_g: 9.9
     satFat_g: 1.4
@@ -129,17 +129,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 55.9
-    lim: 8.4
+    nrf: 46.6
+    nr: 54.9
+    lim: 8.2
     penalties:
-      satFat: 5.3
+      satFat: 5.2
       freeSugar: 1.5
-      sodium: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 88
+        pct: 90
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,16 +161,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.763
+    load: 2.766
     ratios:
       oligos: 2.531
-      fructose: 0.456
-      polyols: 0.006
+      fructose: 0.464
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 0.417
       gos_g: 0.207
-      excessFructose_g: 0.068
+      excessFructose_g: 0.07
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0

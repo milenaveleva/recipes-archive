@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -83,24 +83,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 741
-    protein_g: 7.7
+    energyKcal: 173
+    energyKj: 726
+    protein_g: 7.3
     fat_g: 9
-    satFat_g: 1.6
-    carbs_g: 19
-    fiber_g: 4.7
-    sugar_g: 4.9
+    satFat_g: 1.7
+    carbs_g: 18.3
+    fiber_g: 4.4
+    sugar_g: 4.7
     sodium_mg: 606
-    availableCarb_g: 13.8
+    availableCarb_g: 13.4
   glycemic:
-    gi: 37
+    gi: 38
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 39
   nutriScore:
     grade: B
     points: 1
@@ -115,21 +115,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 89.8
-    nr: 110.3
-    lim: 20.5
+    nrf: 89.9
+    nr: 111.1
+    lim: 21.2
     penalties:
-      satFat: 4.6
+      satFat: 5
       freeSugar: 1
-      sodium: 14.9
+      sodium: 15.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "broccoli florets"
-        pct: 24
+        pct: 23
       - name: "slices whole-wheat bread"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,26 +150,26 @@ nutrition:
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 75.5
-    ultraProcessedPct: 19.9
+    minimallyProcessedPct: 75.6
+    ultraProcessedPct: 19.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.703
+    load: 11.612
     ratios:
-      oligos: 8.982
+      oligos: 8.987
       fructose: 2.68
-      polyols: 2.5
+      polyols: 2.306
       lactose: 0.264
     perServing:
       fructan_g: 1.531
-      gos_g: 0.286
+      gos_g: 0.288
       excessFructose_g: 0.402
       lactose_g: 0.264
-      sorbitol_g: 0.5
+      sorbitol_g: 0.461
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

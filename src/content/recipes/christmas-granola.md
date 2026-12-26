@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 180
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 50 g hazelnuts
@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 g honey
@@ -75,19 +75,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1690
-    protein_g: 9.7
-    fat_g: 21.5
-    satFat_g: 2.4
-    carbs_g: 48.5
-    fiber_g: 6.9
-    sugar_g: 13.8
+    energyKcal: 398
+    energyKj: 1667
+    protein_g: 9.3
+    fat_g: 21
+    satFat_g: 2.5
+    carbs_g: 46.3
+    fiber_g: 6.6
+    sugar_g: 13.7
     sodium_mg: 2
-    availableCarb_g: 41.6
+    availableCarb_g: 39.7
   glycemic:
     gi: 58
-    gl: 24
+    gl: 23
     giBand: medium
     glBand: high
     glBasis: portion
@@ -106,29 +106,34 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.4
-    nr: 33.5
-    lim: 9.1
+    nrf: 23.2
+    nr: 32.6
+    lim: 9.3
     penalties:
-      satFat: 3
-      freeSugar: 6.1
+      satFat: 3.1
+      freeSugar: 6.2
       sodium: 0
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 43
+        pct: 39
       - name: "hazelnuts"
-        pct: 19
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 51
+    manganese: 103
+    copper: 51
     vitE: 35
-    copper: 34
-    magnesium: 25
-    iron: 18
+    magnesium: 23
+    thiamin: 19
+    iron: 16
+    phosphorus: 15
+    zinc: 15
+    pantothenicAcid: 11
+    vitB6: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -138,15 +143,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.953
+    load: 5.986
     ratios:
-      oligos: 1.525
+      oligos: 1.591
       fructose: 5.19
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.293
-      gos_g: 0.164
+      fructan_g: 0.316
+      gos_g: 0.161
       excessFructose_g: 0.778
       lactose_g: 0
       sorbitol_g: 0
@@ -156,8 +161,17 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

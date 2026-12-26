@@ -141,24 +141,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 594
-    energyKj: 2484
-    protein_g: 21.6
-    fat_g: 25
-    satFat_g: 4.6
-    carbs_g: 73.8
-    fiber_g: 7.9
+    energyKcal: 575
+    energyKj: 2407
+    protein_g: 21.3
+    fat_g: 24.7
+    satFat_g: 4.5
+    carbs_g: 70.8
+    fiber_g: 7.8
     sugar_g: 5.5
     sodium_mg: 187
-    availableCarb_g: 65.8
+    availableCarb_g: 62.9
   glycemic:
     gi: 67
-    gl: 44
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -172,9 +172,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 48.6
-    lim: 5.2
+    nrf: 44.6
+    nr: 50
+    lim: 5.4
     penalties:
       satFat: 3.9
       freeSugar: 0
@@ -182,9 +182,9 @@ nutrition:
     coverage: 0.93
     energySources:
       - name: "brown rice"
-        pct: 49
+        pct: 47
       - name: "toasted sesame oil"
-        pct: 13
+        pct: 14
       - name: "egg"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -212,7 +212,7 @@ nutrition:
     vitE: 14
     potassium: 14
   processing:
-    minimallyProcessedPct: 92.5
+    minimallyProcessedPct: 91.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,24 +220,23 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.5
+    load: 1.416
     ratios:
       oligos: 0.964
       fructose: 0.622
-      polyols: 0.396
+      polyols: 0.284
       lactose: 0
     perServing:
       fructan_g: 0.091
       gos_g: 0.198
       excessFructose_g: 0.093
       lactose_g: 0
-      sorbitol_g: 0.079
+      sorbitol_g: 0.057
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

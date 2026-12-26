@@ -59,7 +59,7 @@ ingredients:
     note: for brushing
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.95
     cooking: baked
@@ -102,11 +102,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1902
+    energyKcal: 458
+    energyKj: 1916
     protein_g: 10.4
     fat_g: 25
-    satFat_g: 3.1
+    satFat_g: 3.2
     carbs_g: 53.1
     fiber_g: 9.5
     sugar_g: 26.3
@@ -127,19 +127,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 42
-    lim: 11.8
+    nrf: 30.1
+    nr: 41.9
+    lim: 11.9
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 6.6
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "ground poppy seeds"
@@ -159,14 +159,14 @@ nutrition:
     phosphorus: 29
     zinc: 28
     iron: 23
-    vitE: 18
+    vitE: 19
     selenium: 17
     vitC: 12
     vitK: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 92.9
-    ultraProcessedPct: 7.1
+    minimallyProcessedPct: 93.3
+    ultraProcessedPct: 6.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -177,14 +177,14 @@ nutrition:
     ratios:
       oligos: 1.908
       fructose: 6.106
-      polyols: 6.577
+      polyols: 6.578
       lactose: 0
     perServing:
       fructan_g: 0.349
       gos_g: 0.223
       excessFructose_g: 0.916
       lactose_g: 0
-      sorbitol_g: 1.315
+      sorbitol_g: 1.316
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -95,7 +95,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp curry powder
@@ -130,19 +130,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 790
-    energyKj: 3306
-    protein_g: 28
-    fat_g: 19.4
-    satFat_g: 9.3
-    carbs_g: 133.9
-    fiber_g: 15.2
-    sugar_g: 13.2
+    energyKcal: 760
+    energyKj: 3180
+    protein_g: 27.1
+    fat_g: 19.1
+    satFat_g: 9.4
+    carbs_g: 127.2
+    fiber_g: 14.9
+    sugar_g: 12.7
     sodium_mg: 251
-    availableCarb_g: 118.7
+    availableCarb_g: 112.3
   glycemic:
     gi: 51
-    gl: 61
+    gl: 58
     giBand: low
     glBand: high
     glBasis: meal
@@ -160,22 +160,22 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.48
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39
-    nr: 46.3
-    lim: 7.3
+    nrf: 40
+    nr: 47.6
+    lim: 7.6
     penalties:
-      satFat: 5.9
+      satFat: 6.2
       freeSugar: 0
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 36
+        pct: 35
       - name: "brown lentils"
-        pct: 28
-      - name: "sweet potatoes"
+        pct: 27
+      - name: "reduced-fat coconut milk"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -185,7 +185,7 @@ nutrition:
     vitK: 114
     thiamin: 63
     niacin: 56
-    iron: 56
+    iron: 55
     folate: 54
     vitA: 49
     pantothenicAcid: 48
@@ -196,12 +196,12 @@ nutrition:
     vitC: 35
     potassium: 29
     selenium: 29
-    vitE: 28
+    vitE: 27
     riboflavin: 20
     choline: 18
     calcium: 10
   processing:
-    minimallyProcessedPct: 85.8
+    minimallyProcessedPct: 84.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -209,16 +209,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.412
+    load: 12.396
     ratios:
       oligos: 10.748
-      fructose: 3.328
-      polyols: 0
+      fructose: 3.295
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.804
       gos_g: 0.675
-      excessFructose_g: 0.499
+      excessFructose_g: 0.494
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

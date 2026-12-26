@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 10 g basil, fresh
@@ -101,24 +101,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 506
-    energyKj: 2119
+    energyKcal: 504
+    energyKj: 2110
     protein_g: 25
     fat_g: 13.2
-    satFat_g: 5.2
-    carbs_g: 80.2
+    satFat_g: 5.3
+    carbs_g: 77.6
     fiber_g: 12.4
-    sugar_g: 13.5
+    sugar_g: 13.4
     sodium_mg: 804
-    availableCarb_g: 67.8
+    availableCarb_g: 65.2
   glycemic:
     gi: 45
-    gl: 31
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: B
     points: 1
@@ -134,20 +134,20 @@ nutrition:
     score: 6
     band: moderate
     nrf: 43.4
-    nr: 55.5
-    lim: 12.1
+    nr: 55.6
+    lim: 12.2
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0
       sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 56
+        pct: 55
       - name: "Parmesan cheese"
         pct: 20
       - name: "canned chopped tomatoes"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,7 +172,7 @@ nutrition:
     vitB12: 15
     vitA: 11
   processing:
-    minimallyProcessedPct: 66.9
+    minimallyProcessedPct: 66
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -180,30 +180,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.099
+    load: 19.193
     ratios:
       oligos: 16.555
       fructose: 5.042
       polyols: 0.01
-      lactose: 0.038
+      lactose: 0.225
     perServing:
       fructan_g: 3.273
       gos_g: 0.093
       excessFructose_g: 0.756
-      lactose_g: 0.038
+      lactose_g: 0.225
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

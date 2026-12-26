@@ -69,8 +69,8 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    fdcId: 171413
+    grams: 33.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -78,9 +78,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ¾ tsp ground black pepper
@@ -114,27 +114,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 560
-    energyKj: 2342
-    protein_g: 20.2
-    fat_g: 21.4
-    satFat_g: 5
-    carbs_g: 79.1
+    energyKcal: 546
+    energyKj: 2285
+    protein_g: 20.1
+    fat_g: 20.3
+    satFat_g: 5.1
+    carbs_g: 76.5
     fiber_g: 11.4
-    sugar_g: 11.5
-    sodium_mg: 281
-    availableCarb_g: 67.7
+    sugar_g: 11.4
+    sodium_mg: 280
+    availableCarb_g: 65.1
   glycemic:
     gi: 54
-    gl: 36
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -146,11 +146,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.8
-    nr: 38.6
-    lim: 6.9
+    nrf: 31.9
+    nr: 39
+    lim: 7.1
     penalties:
-      satFat: 4.5
+      satFat: 4.7
       freeSugar: 0.2
       sodium: 2.2
     coverage: 1
@@ -158,7 +158,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "shallots"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,7 +166,7 @@ nutrition:
   micronutrients:
     selenium: 124
     manganese: 123
-    vitK: 63
+    vitK: 62
     copper: 60
     vitB6: 35
     niacin: 34
@@ -175,7 +175,7 @@ nutrition:
     magnesium: 30
     thiamin: 24
     iron: 24
-    vitE: 23
+    vitE: 20
     pantothenicAcid: 20
     calcium: 20
     riboflavin: 19
@@ -183,7 +183,7 @@ nutrition:
     vitC: 16
     potassium: 14
   processing:
-    minimallyProcessedPct: 86.3
+    minimallyProcessedPct: 85.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,30 +191,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.823
+    load: 46.879
     ratios:
       oligos: 45.673
       fructose: 2.268
       polyols: 0.01
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 8.973
       gos_g: 0.217
       excessFructose_g: 0.34
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

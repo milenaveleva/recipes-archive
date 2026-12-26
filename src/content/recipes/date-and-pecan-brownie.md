@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g sugar-free dark chocolate
@@ -65,8 +65,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 843
+    energyKcal: 209
+    energyKj: 873
     protein_g: 2.6
     fat_g: 9
     satFat_g: 2.5
@@ -85,7 +85,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 17
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -96,21 +96,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
-    nr: 29.3
-    lim: 12.5
+    nrf: 16.2
+    nr: 28.3
+    lim: 12.1
     penalties:
-      satFat: 6.2
-      freeSugar: 6.2
+      satFat: 6.1
+      freeSugar: 6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pitted dates"
-        pct: 52
+        pct: 53
       - name: "pecans"
         pct: 17
       - name: "sugar-free dark chocolate"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -145,6 +145,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

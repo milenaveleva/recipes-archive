@@ -134,8 +134,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 285
+    energyKcal: 64
+    energyKj: 269
     protein_g: 3.7
     fat_g: 1.1
     satFat_g: 0.1
@@ -166,17 +166,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.6
-    nr: 76.4
-    lim: 3.7
+    nrf: 77
+    nr: 80.9
+    lim: 4
     penalties:
-      satFat: 0.9
-      freeSugar: 0
-      sodium: 2.8
+      satFat: 1
+      freeSugar: 0.1
+      sodium: 3
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 85
+        pct: 84
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,25 +193,24 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.132
+    load: 3.432
     ratios:
-      oligos: 4.001
+      oligos: 3.216
       fructose: 0.211
-      polyols: 0.051
+      polyols: 0.221
       lactose: 0
     perServing:
-      fructan_g: 0.718
+      fructan_g: 0.483
       gos_g: 0.24
       excessFructose_g: 0.032
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.007
+      sorbitol_g: 0.007
+      mannitol_g: 0.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

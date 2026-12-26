@@ -54,7 +54,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 12
-    energyKj: 50
+    energyKj: 49
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -64,13 +64,13 @@ nutrition:
     sodium_mg: 137
     availableCarb_g: 2.1
   glycemic:
-    gi: 58
+    gi: 64
     gl: 1
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 0
   nutriScore:
     grade: B
     points: 1
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 66.5
-    lim: 50.8
+    nrf: 15.9
+    nr: 67.2
+    lim: 51.3
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 50.2
+      sodium: 50.7
     coverage: 1
     energySources:
       - name: "pomegranate seeds"
-        pct: 76
+        pct: 78
       - name: "fresh pear"
-        pct: 24
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -108,18 +108,18 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.512
+    load: 2.496
     ratios:
       oligos: 0.019
       fructose: 1.927
-      polyols: 0.575
+      polyols: 0.559
       lactose: 0
     perServing:
       fructan_g: 0.004
       gos_g: 0
       excessFructose_g: 0.289
       lactose_g: 0
-      sorbitol_g: 0.115
+      sorbitol_g: 0.112
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -127,7 +127,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables

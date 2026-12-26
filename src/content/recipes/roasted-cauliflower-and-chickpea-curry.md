@@ -150,24 +150,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2474
-    protein_g: 17.2
-    fat_g: 19.6
-    satFat_g: 5.4
-    carbs_g: 93.6
-    fiber_g: 11.5
-    sugar_g: 11.9
+    energyKcal: 576
+    energyKj: 2410
+    protein_g: 16.7
+    fat_g: 19.4
+    satFat_g: 5.3
+    carbs_g: 90.1
+    fiber_g: 11.3
+    sugar_g: 11.7
     sodium_mg: 209
-    availableCarb_g: 80.4
+    availableCarb_g: 77
   glycemic:
     gi: 58
-    gl: 47
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -1
@@ -182,21 +182,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 49.8
-    lim: 6.1
+    nrf: 44.1
+    nr: 50.4
+    lim: 6.2
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 48
+        pct: 46
       - name: "rapeseed oil"
         pct: 16
       - name: "chickpeas"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -213,13 +213,13 @@ nutrition:
     vitB6: 36
     phosphorus: 33
     selenium: 29
-    vitE: 27
     zinc: 27
+    vitE: 24
     potassium: 24
     choline: 18
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 86.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,16 +227,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.204
+    load: 25.176
     ratios:
-      oligos: 9.421
-      fructose: 2.887
-      polyols: 17.607
+      oligos: 9.43
+      fructose: 2.853
+      polyols: 17.608
       lactose: 0
     perServing:
-      fructan_g: 1.708
+      fructan_g: 1.71
       gos_g: 0.378
-      excessFructose_g: 0.433
+      excessFructose_g: 0.428
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.521

@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 337
+    energyKcal: 72
+    energyKj: 299
     protein_g: 3.4
     fat_g: 0.6
     satFat_g: 0.2
@@ -103,17 +103,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 183.7
-    nr: 194.9
-    lim: 11.2
+    nrf: 207.1
+    nr: 219.7
+    lim: 12.6
     penalties:
-      satFat: 1.1
+      satFat: 1.3
       freeSugar: 0.5
-      sodium: 9.6
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "radishes"
-        pct: 89
+        pct: 87
       - name: "garlic"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,24 +141,23 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.208
+    load: 3.599
     ratios:
       oligos: 2.806
       fructose: 0.105
-      polyols: 2.7
+      polyols: 1.481
       lactose: 0
     perServing:
       fructan_g: 0.53
       gos_g: 0.031
       excessFructose_g: 0.016
       lactose_g: 0
-      sorbitol_g: 0.63
-      mannitol_g: 0.45
+      sorbitol_g: 0.296
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -167,6 +166,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

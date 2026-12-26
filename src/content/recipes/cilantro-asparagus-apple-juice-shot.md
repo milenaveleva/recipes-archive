@@ -79,8 +79,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 45
-    energyKj: 187
+    energyKcal: 47
+    energyKj: 195
     protein_g: 1.3
     fat_g: 0.3
     satFat_g: 0
@@ -104,31 +104,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 77.5
-    nr: 114.4
-    lim: 36.9
+    nrf: 64.4
+    nr: 99.8
+    lim: 35.4
     penalties:
       satFat: 0.5
-      freeSugar: 34.5
-      sodium: 1.9
-    coverage: 1
+      freeSugar: 33.2
+      sodium: 1.8
+    coverage: 0.15
     energySources:
       - name: "apple"
-        pct: 64
+        pct: 62
       - name: "spring onions"
         pct: 10
-      - name: "asparagus spears"
-        pct: 7
+      - name: "lime"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 65
     vitC: 19
     copper: 11
   processing:
@@ -140,26 +139,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.441
+    load: 18.641
     ratios:
-      oligos: 5.971
+      oligos: 5.958
       fructose: 14.629
-      polyols: 0.827
+      polyols: 1.033
       lactose: 0
     perServing:
-      fructan_g: 1.176
+      fructan_g: 1.174
       gos_g: 0.018
       excessFructose_g: 2.194
       lactose_g: 0
-      sorbitol_g: 0.181
+      sorbitol_g: 0.263
       mannitol_g: 0.15
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

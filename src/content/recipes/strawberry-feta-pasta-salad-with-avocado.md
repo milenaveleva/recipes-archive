@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 ml honey
@@ -99,7 +99,7 @@ ingredients:
     item: strawberries
     note: hulled and sliced
     grams: 455
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 188 g romaine lettuce, shredded
@@ -154,27 +154,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 552
-    energyKj: 2308
+    energyKcal: 550
+    energyKj: 2300
     protein_g: 17.9
-    fat_g: 22.4
-    satFat_g: 5.1
-    carbs_g: 77.5
-    fiber_g: 11.6
-    sugar_g: 15.4
-    sodium_mg: 288
-    availableCarb_g: 65.8
+    fat_g: 22.3
+    satFat_g: 5.2
+    carbs_g: 75.6
+    fiber_g: 12.4
+    sugar_g: 15.7
+    sodium_mg: 287
+    availableCarb_g: 63.3
   glycemic:
     gi: 50
-    gl: 33
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -184,19 +184,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
-    nr: 41.9
-    lim: 10.1
+    score: 5
+    band: moderate
+    nrf: 34.5
+    nr: 44.7
+    lim: 10.2
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 3.2
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 11
       - name: "avocado"
@@ -207,7 +207,7 @@ nutrition:
     manganese: 127
     selenium: 122
     copper: 62
-    vitC: 42
+    vitC: 53
     niacin: 37
     vitK: 35
     riboflavin: 34
@@ -216,34 +216,34 @@ nutrition:
     magnesium: 31
     pantothenicAcid: 30
     phosphorus: 30
+    vitE: 26
     thiamin: 26
-    vitE: 25
     vitB6: 24
     iron: 18
     vitB12: 15
     vitA: 14
+    potassium: 12
     calcium: 11
-    potassium: 11
   processing:
-    minimallyProcessedPct: 93.1
+    minimallyProcessedPct: 93
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.306
+    load: 6.103
     ratios:
       oligos: 1.035
-      fructose: 6.554
+      fructose: 5.226
       polyols: 0.002
-      lactose: 0.467
+      lactose: 0.714
     perServing:
       fructan_g: 0.225
       gos_g: 0.054
-      excessFructose_g: 0.983
-      lactose_g: 0.467
+      excessFructose_g: 0.784
+      lactose_g: 0.714
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -258,7 +258,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

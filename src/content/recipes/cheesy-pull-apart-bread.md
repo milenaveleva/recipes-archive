@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: whole-wheat sourdough bread
     grams: 455
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: baked
   - raw: 7½ tbsp garlic-infused olive oil
@@ -30,7 +30,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 101.3
     milliliters: 110.901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -69,19 +69,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 881
-    protein_g: 8
-    fat_g: 12.5
-    satFat_g: 4
-    carbs_g: 18
-    fiber_g: 2.1
-    sugar_g: 1.3
-    sodium_mg: 216
-    availableCarb_g: 16
+    energyKcal: 203
+    energyKj: 847
+    protein_g: 8.2
+    fat_g: 13.1
+    satFat_g: 4.2
+    carbs_g: 14
+    fiber_g: 2
+    sugar_g: 1.5
+    sodium_mg: 250
+    availableCarb_g: 12
   glycemic:
-    gi: 56
-    gl: 9
+    gi: 68
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
@@ -89,62 +89,63 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 30.5
-    lim: 14.8
+    nrf: 18.3
+    nr: 35.2
+    lim: 16.9
     penalties:
-      satFat: 9.4
-      freeSugar: 0.9
-      sodium: 4.5
+      satFat: 10.4
+      freeSugar: 1.2
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "whole-wheat sourdough bread"
-        pct: 41
+        pct: 39
       - name: "garlic-infused olive oil"
-        pct: 30
+        pct: 32
       - name: "Gruyère"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 30
-    manganese: 25
-    calcium: 13
-    phosphorus: 11
-    copper: 11
-    thiamin: 10
-    zinc: 10
+    manganese: 31
+    selenium: 19
+    calcium: 15
+    vitE: 14
+    phosphorus: 12
+    thiamin: 11
+    zinc: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 30.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 32.2
+    ultraProcessedPct: 38.5
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.223
+    load: 2.714
     ratios:
-      oligos: 0.557
-      fructose: 0.943
+      oligos: 0.485
+      fructose: 2.47
       polyols: 0
-      lactose: 0.004
+      lactose: 0.003
     perServing:
-      fructan_g: 0.097
-      gos_g: 0.07
-      excessFructose_g: 0.141
-      lactose_g: 0.004
+      fructan_g: 0.084
+      gos_g: 0.061
+      excessFructose_g: 0.371
+      lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -153,8 +154,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -97,12 +97,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 350
+    energyKcal: 86
+    energyKj: 362
     protein_g: 2.4
     fat_g: 6
     satFat_g: 0.8
-    carbs_g: 6.4
+    carbs_g: 6.5
     fiber_g: 1.4
     sugar_g: 2.5
     sodium_mg: 47
@@ -129,19 +129,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 31.9
-    lim: 10.8
+    nrf: 20.4
+    nr: 30.9
+    lim: 10.4
     penalties:
-      satFat: 5
-      freeSugar: 3.4
-      sodium: 2.5
+      satFat: 4.8
+      freeSugar: 3.2
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 82
-      - name: "balsamic vinegar"
-        pct: 5
       - name: "honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,16 +157,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.919
+    load: 1.921
     ratios:
       oligos: 1.479
-      fructose: 0.88
-      polyols: 0
+      fructose: 0.884
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.243
       gos_g: 0.123
-      excessFructose_g: 0.132
+      excessFructose_g: 0.133
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -180,7 +178,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

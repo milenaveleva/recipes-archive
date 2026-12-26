@@ -140,22 +140,22 @@ nutrition:
   perServing:
     energyKcal: 273
     energyKj: 1143
-    protein_g: 23
+    protein_g: 22.8
     fat_g: 9.6
     satFat_g: 1.4
-    carbs_g: 28.9
-    fiber_g: 7.2
-    sugar_g: 6.6
+    carbs_g: 27.3
+    fiber_g: 7
+    sugar_g: 6.3
     sodium_mg: 44
-    availableCarb_g: 21.7
+    availableCarb_g: 20.3
   glycemic:
-    gi: 48
-    gl: 10
+    gi: 47
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -4
@@ -170,8 +170,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 98.8
-    nr: 102.2
+    nrf: 98.4
+    nr: 101.8
     lim: 3.5
     penalties:
       satFat: 2.5
@@ -180,11 +180,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 53
+        pct: 56
       - name: "russet potatoes"
-        pct: 18
+        pct: 17
       - name: "green peas"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -205,7 +205,7 @@ nutrition:
     vitK: 15
     niacin: 14
   processing:
-    minimallyProcessedPct: 47.3
+    minimallyProcessedPct: 43.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -213,16 +213,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.767
+    load: 8.463
     ratios:
-      oligos: 8.249
-      fructose: 0.962
+      oligos: 7.948
+      fructose: 0.956
       polyols: 0.074
       lactose: 0
     perServing:
-      fructan_g: 1.454
+      fructan_g: 1.363
       gos_g: 0.328
-      excessFructose_g: 0.144
+      excessFructose_g: 0.143
       lactose_g: 0
       sorbitol_g: 0.015
       mannitol_g: 0

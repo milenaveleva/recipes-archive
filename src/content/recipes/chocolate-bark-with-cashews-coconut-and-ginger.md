@@ -60,8 +60,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 645
+    energyKcal: 156
+    energyKj: 652
     protein_g: 3.2
     fat_g: 11.8
     satFat_g: 5.2
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.7
-    nr: 30
-    lim: 22.3
+    nrf: 7.6
+    nr: 29.7
+    lim: 22.1
     penalties:
-      satFat: 16.9
-      freeSugar: 5.3
+      satFat: 16.7
+      freeSugar: 5.2
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "dark chocolate chips"
-        pct: 36
       - name: "raw cashews"
-        pct: 36
+        pct: 37
+      - name: "dark chocolate chips"
+        pct: 34
       - name: "coconut flakes"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -115,8 +115,8 @@ nutrition:
     iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 58.9
-    ultraProcessedPct: 41.1
+    minimallyProcessedPct: 60.7
+    ultraProcessedPct: 39.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -140,7 +140,7 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

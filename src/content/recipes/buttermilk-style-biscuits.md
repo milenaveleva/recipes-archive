@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, cold, beaten
@@ -89,11 +89,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
+    energyKcal: 158
+    energyKj: 663
     protein_g: 2.7
     fat_g: 7.3
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 21
     fiber_g: 1
     sugar_g: 0.9
@@ -114,19 +114,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
     nrf: 15.2
-    nr: 22.7
-    lim: 7.5
+    nr: 22.9
+    lim: 7.8
     penalties:
-      satFat: 3.8
+      satFat: 4.1
       freeSugar: 0.5
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -142,8 +142,8 @@ nutrition:
     phosphorus: 14
     vitB6: 10
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -169,6 +169,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

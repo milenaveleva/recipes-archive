@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 red onions
@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp dried oregano
@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1654
-    protein_g: 12
-    fat_g: 29.4
-    satFat_g: 9.8
-    carbs_g: 24.9
-    fiber_g: 6.5
-    sugar_g: 13.3
-    sodium_mg: 1105
-    availableCarb_g: 17.7
+    energyKcal: 404
+    energyKj: 1689
+    protein_g: 11.7
+    fat_g: 29.5
+    satFat_g: 10.1
+    carbs_g: 26.5
+    fiber_g: 6.3
+    sugar_g: 14
+    sodium_mg: 1103
+    availableCarb_g: 19.1
   glycemic:
     gi: 17
     gl: 3
@@ -149,17 +149,17 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 95.7
-    nr: 120.3
-    lim: 24.6
+    nrf: 96.1
+    nr: 120.4
+    lim: 24.4
     penalties:
-      satFat: 12.4
+      satFat: 12.5
       freeSugar: 0
-      sodium: 12.2
+      sodium: 11.9
     coverage: 0.94
     energySources:
       - name: "feta"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 30
       - name: "pitted black olives"
@@ -167,15 +167,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 290
+    vitC: 294
     riboflavin: 53
     vitB6: 51
-    vitE: 38
-    vitA: 29
-    vitK: 27
+    vitE: 43
+    vitA: 33
     manganese: 27
+    vitK: 26
     folate: 25
-    iron: 23
+    iron: 22
     calcium: 21
     phosphorus: 21
     copper: 21
@@ -184,11 +184,11 @@ nutrition:
     zinc: 19
     thiamin: 18
     niacin: 17
-    potassium: 15
+    potassium: 16
     selenium: 15
     magnesium: 12
   processing:
-    minimallyProcessedPct: 55
+    minimallyProcessedPct: 56.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -196,14 +196,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.299
+    load: 13.303
     ratios:
-      oligos: 12.179
+      oligos: 12.183
       fructose: 1.869
       polyols: 0.357
       lactose: 0.015
     perServing:
-      fructan_g: 2.317
+      fructan_g: 2.318
       gos_g: 0.119
       excessFructose_g: 0.28
       lactose_g: 0.015
@@ -213,7 +213,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

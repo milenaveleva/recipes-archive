@@ -103,27 +103,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2137
+    energyKcal: 503
+    energyKj: 2107
     protein_g: 22.6
     fat_g: 16.5
     satFat_g: 5.4
-    carbs_g: 74.3
-    fiber_g: 12.2
-    sugar_g: 7.3
+    carbs_g: 72.6
+    fiber_g: 13.1
+    sugar_g: 7.2
     sodium_mg: 384
-    availableCarb_g: 62
+    availableCarb_g: 59.5
   glycemic:
     gi: 50
-    gl: 31
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -134,11 +134,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 49.2
-    lim: 8.6
+    nrf: 41.8
+    nr: 50.5
+    lim: 8.8
     penalties:
-      satFat: 5.3
+      satFat: 5.4
       freeSugar: 0.1
       sodium: 3.3
     coverage: 1
@@ -173,32 +173,31 @@ nutrition:
     potassium: 13
     vitB12: 12
   processing:
-    minimallyProcessedPct: 77.8
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.578
+    load: 2.653
     ratios:
       oligos: 2.046
       fructose: 1.022
       polyols: 0.012
-      lactose: 0.03
+      lactose: 0.18
     perServing:
       fructan_g: 0.413
       gos_g: 0.068
       excessFructose_g: 0.153
-      lactose_g: 0.03
+      lactose_g: 0.18
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

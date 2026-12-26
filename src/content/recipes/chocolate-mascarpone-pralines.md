@@ -60,8 +60,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 955
+    energyKcal: 222
+    energyKj: 930
     protein_g: 3.3
     fat_g: 17.9
     satFat_g: 11
@@ -85,25 +85,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 0.5
-    nr: 30.7
-    lim: 30.2
+    nr: 31.6
+    lim: 31.1
     penalties:
-      satFat: 24.1
-      freeSugar: 5.9
+      satFat: 24.8
+      freeSugar: 6.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 74
+        pct: 73
       - name: "mascarpone"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -114,7 +114,7 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 1.1
-    ultraProcessedPct: 73.7
+    ultraProcessedPct: 72.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

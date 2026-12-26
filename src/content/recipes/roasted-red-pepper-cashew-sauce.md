@@ -107,8 +107,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 577
+    energyKcal: 144
+    energyKj: 603
     protein_g: 4.1
     fat_g: 7.9
     satFat_g: 1.4
@@ -132,24 +132,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 9
     band: excellent
-    nrf: 109.9
-    nr: 122.7
-    lim: 12.9
+    nrf: 105.1
+    nr: 117.4
+    lim: 12.3
     penalties:
-      satFat: 5.1
-      freeSugar: 6.6
-      sodium: 1.2
+      satFat: 4.9
+      freeSugar: 6.3
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 70
+        pct: 71
       - name: "honey"
         pct: 12
       - name: "roasted red peppers from a jar"
@@ -167,7 +167,7 @@ nutrition:
     iron: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 90.9
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,7 +179,7 @@ nutrition:
     ratios:
       oligos: 4.691
       fructose: 3.04
-      polyols: 0.116
+      polyols: 0.117
       lactose: 0
     perServing:
       fructan_g: 0.634

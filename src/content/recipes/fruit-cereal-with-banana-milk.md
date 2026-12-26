@@ -56,8 +56,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 431
-    energyKj: 1802
+    energyKcal: 445
+    energyKj: 1860
     protein_g: 6.1
     fat_g: 2.1
     satFat_g: 0.4
@@ -87,8 +87,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.4
-    nr: 79.1
+    nrf: 76
+    nr: 76.6
     lim: 0.6
     penalties:
       satFat: 0.5
@@ -97,11 +97,11 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "mango"
-        pct: 28
+        pct: 29
       - name: "banana"
-        pct: 24
+        pct: 25
       - name: "frozen banana"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -129,18 +129,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.934
+    load: 41.119
     ratios:
       oligos: 4.164
-      fructose: 38.852
-      polyols: 0
+      fructose: 38.868
+      polyols: 0.169
       lactose: 0
     perServing:
       fructan_g: 0.833
       gos_g: 0
-      excessFructose_g: 5.828
+      excessFructose_g: 5.83
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.034
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

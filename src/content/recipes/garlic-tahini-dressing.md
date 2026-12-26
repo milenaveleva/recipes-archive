@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 garlic cloves
@@ -58,15 +58,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 257
-    energyKj: 1074
+    energyKcal: 265
+    energyKj: 1108
     protein_g: 5.7
     fat_g: 21.2
-    satFat_g: 3
+    satFat_g: 3.1
     carbs_g: 14.6
     fiber_g: 3.5
     sugar_g: 5.5
-    sodium_mg: 23
+    sodium_mg: 22
     availableCarb_g: 11.2
   glycemic:
     gi: 36
@@ -90,9 +90,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.6
-    nr: 22.8
-    lim: 6.1
+    nrf: 16.2
+    nr: 22.4
+    lim: 6.2
     penalties:
       satFat: 5.8
       freeSugar: 0
@@ -115,6 +115,7 @@ nutrition:
     zinc: 13
     riboflavin: 12
     niacin: 12
+    selenium: 12
     calcium: 10
   processing:
     minimallyProcessedPct: 100
@@ -125,16 +126,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.632
+    load: 4.637
     ratios:
       oligos: 4.522
-      fructose: 0.068
+      fructose: 0.079
       polyols: 0.15
       lactose: 0
     perServing:
       fructan_g: 0.767
       gos_g: 0.314
-      excessFructose_g: 0.01
+      excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0.03
       mannitol_g: 0

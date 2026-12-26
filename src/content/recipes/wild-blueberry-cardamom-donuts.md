@@ -84,8 +84,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1164
+    energyKcal: 286
+    energyKj: 1195
     protein_g: 3.9
     fat_g: 2.1
     satFat_g: 0.4
@@ -104,30 +104,30 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 1.4
-    nr: 19.8
-    lim: 18.4
+    nr: 19.3
+    lim: 17.9
     penalties:
       satFat: 0.7
-      freeSugar: 16.7
+      freeSugar: 16.3
       sodium: 0.9
     coverage: 0.91
     energySources:
       - name: "raw honey"
-        pct: 31
+        pct: 33
       - name: "gluten-free oat flour"
-        pct: 24
+        pct: 23
       - name: "brown rice flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,18 +150,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.669
+    load: 10.697
     ratios:
       oligos: 1.073
       fructose: 10.133
-      polyols: 0
+      polyols: 0.028
       lactose: 0
     perServing:
       fructan_g: 0.194
       gos_g: 0.062
       excessFructose_g: 1.52
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -170,6 +170,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

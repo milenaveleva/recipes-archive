@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: juice and zest of 1 organic lemon
@@ -104,19 +104,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 485
-    energyKj: 2030
+    energyKcal: 480
+    energyKj: 2008
     protein_g: 18.1
     fat_g: 19.7
-    satFat_g: 4.5
-    carbs_g: 65.1
+    satFat_g: 4.7
+    carbs_g: 62.5
     fiber_g: 10
-    sugar_g: 3.5
+    sugar_g: 3.3
     sodium_mg: 413
-    availableCarb_g: 55
+    availableCarb_g: 52.5
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -136,17 +136,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.2
+    nrf: 28.8
     nr: 37.6
-    lim: 8.4
+    lim: 8.8
     penalties:
-      satFat: 4.6
+      satFat: 4.9
       freeSugar: 0.1
       sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 25
       - name: "Parmesan"
@@ -163,7 +163,7 @@ nutrition:
     zinc: 28
     magnesium: 26
     folate: 22
-    vitE: 21
+    vitE: 20
     thiamin: 20
     vitC: 19
     pantothenicAcid: 17
@@ -172,7 +172,7 @@ nutrition:
     iron: 16
     vitB6: 15
   processing:
-    minimallyProcessedPct: 84.1
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -180,14 +180,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.573
+    load: 31.456
     ratios:
-      oligos: 31.338
+      oligos: 31.221
       fructose: 0.452
       polyols: 0.001
       lactose: 0.017
     perServing:
-      fructan_g: 5.071
+      fructan_g: 5.047
       gos_g: 1.253
       excessFructose_g: 0.068
       lactose_g: 0.017
@@ -197,13 +197,13 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

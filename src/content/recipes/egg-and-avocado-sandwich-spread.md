@@ -97,27 +97,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1729
+    energyKcal: 406
+    energyKj: 1699
     protein_g: 20.2
     fat_g: 22.1
     satFat_g: 5.2
-    carbs_g: 35
-    fiber_g: 8.5
+    carbs_g: 36.7
+    fiber_g: 9.8
     sugar_g: 5.7
     sodium_mg: 576
-    availableCarb_g: 26.3
+    availableCarb_g: 26.6
   glycemic:
-    gi: 58
+    gi: 57
     gl: 15
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -127,21 +127,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.7
-    nr: 51.3
-    lim: 13.5
+    nrf: 39.6
+    nr: 53.3
+    lim: 13.7
     penalties:
-      satFat: 6.3
-      freeSugar: 1.1
-      sodium: 6.1
+      satFat: 6.4
+      freeSugar: 1.2
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 37
+        pct: 35
       - name: "ripe avocados"
-        pct: 29
+        pct: 30
       - name: "eggs"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
@@ -169,25 +169,25 @@ nutrition:
     vitA: 17
     calcium: 14
   processing:
-    minimallyProcessedPct: 63.4
-    ultraProcessedPct: 36.6
+    minimallyProcessedPct: 64.5
+    ultraProcessedPct: 35.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.758
+    load: 6.811
     ratios:
       oligos: 1.141
       fructose: 5.086
       polyols: 1.001
-      lactose: 0.202
+      lactose: 0.306
     perServing:
       fructan_g: 0.203
       gos_g: 0.114
       excessFructose_g: 0.763
-      lactose_g: 0.202
+      lactose_g: 0.306
       sorbitol_g: 0
       mannitol_g: 0.2
     method: FODMAP v1 (Varney 2017 cut-offs)

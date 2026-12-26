@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp cumin seeds
@@ -145,30 +145,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1555
-    protein_g: 18.3
-    fat_g: 5.1
-    satFat_g: 0.4
-    carbs_g: 65.8
-    fiber_g: 12.2
+    energyKcal: 343
+    energyKj: 1434
+    protein_g: 17.8
+    fat_g: 4.8
+    satFat_g: 0.5
+    carbs_g: 63
+    fiber_g: 12
     sugar_g: 2.9
     sodium_mg: 22
-    availableCarb_g: 53.6
+    availableCarb_g: 51
   glycemic:
     gi: 43
-    gl: 23
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -6
+    points: -1
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 0.48
   inflammation:
     score: -1.7
     band: anti-inflammatory
@@ -177,19 +177,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 57.7
-    lim: 1
+    nrf: 60.3
+    nr: 62
+    lim: 1.7
     penalties:
-      satFat: 0.7
+      satFat: 1.4
       freeSugar: 0
       sodium: 0.3
-    coverage: 0.83
+    coverage: 0.48
     energySources:
       - name: "red lentils"
-        pct: 46
+        pct: 47
       - name: "steel-cut oats"
-        pct: 41
+        pct: 39
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -208,24 +208,24 @@ nutrition:
     potassium: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.116
+    load: 9.112
     ratios:
       oligos: 8.866
-      fructose: 0.367
+      fructose: 0.357
       polyols: 0.134
       lactose: 0
     perServing:
       fructan_g: 1.484
       gos_g: 0.598
-      excessFructose_g: 0.055
+      excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0
@@ -233,7 +233,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

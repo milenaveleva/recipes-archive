@@ -30,10 +30,10 @@ ingredients:
   - raw: 1½ tbsp low-sodium soy sauce
     group: Broth
     quantity: 1.5
-    unit: tbsp
+    unit: AU tbsp
     item: low-sodium soy sauce
-    grams: 20.3
-    milliliters: 22.1802
+    grams: 27.4
+    milliliters: 30
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
@@ -170,27 +170,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 669
-    energyKj: 2798
-    protein_g: 36.2
-    fat_g: 24.5
+    energyKcal: 667
+    energyKj: 2790
+    protein_g: 36.5
+    fat_g: 24.3
     satFat_g: 4.1
-    carbs_g: 83.1
-    fiber_g: 10.2
+    carbs_g: 80.5
+    fiber_g: 10.1
     sugar_g: 9.9
-    sodium_mg: 1258
-    availableCarb_g: 73
+    sodium_mg: 1514
+    availableCarb_g: 70.4
   glycemic:
-    gi: 62
-    gl: 44
+    gi: 61
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -200,47 +200,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 7
-    band: high
-    nrf: 47.4
-    nr: 58.8
-    lim: 11.4
+    score: 6
+    band: moderate
+    nrf: 46.4
+    nr: 59.4
+    lim: 13
     penalties:
       satFat: 3.1
       freeSugar: 0.1
-      sodium: 8.2
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 44
+        pct: 40
       - name: "firm tofu"
-        pct: 26
+        pct: 28
       - name: "peanut butter"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 195
-    copper: 97
+    manganese: 198
+    copper: 98
     calcium: 69
     selenium: 66
+    magnesium: 57
     niacin: 56
-    magnesium: 56
     thiamin: 55
     vitA: 51
-    phosphorus: 50
+    phosphorus: 51
     vitB6: 47
-    zinc: 43
+    zinc: 44
     vitC: 38
-    riboflavin: 33
-    folate: 33
+    riboflavin: 35
+    folate: 34
     vitK: 32
-    iron: 31
+    iron: 32
     pantothenicAcid: 27
-    potassium: 22
+    potassium: 23
     vitE: 17
   processing:
-    minimallyProcessedPct: 69.1
+    minimallyProcessedPct: 66.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -248,29 +248,27 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.954
+    load: 5.626
     ratios:
-      oligos: 4.615
-      fructose: 0.36
-      polyols: 0.318
+      oligos: 4.713
+      fructose: 0.327
+      polyols: 1.499
       lactose: 0
     perServing:
-      fructan_g: 0.648
-      gos_g: 0.551
-      excessFructose_g: 0.054
+      fructan_g: 0.67
+      gos_g: 0.558
+      excessFructose_g: 0.049
       lactose_g: 0
-      sorbitol_g: 0.027
-      mannitol_g: 0.1
+      sorbitol_g: 0.081
+      mannitol_g: 0.519
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

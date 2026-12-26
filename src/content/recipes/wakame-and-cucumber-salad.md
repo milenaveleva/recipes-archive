@@ -125,8 +125,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 284
+    energyKcal: 70
+    energyKj: 294
     protein_g: 2
     fat_g: 2.9
     satFat_g: 0.4
@@ -157,17 +157,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.7
-    nr: 65.2
-    lim: 34.5
+    nrf: 29.7
+    nr: 63
+    lim: 33.3
     penalties:
-      satFat: 3.1
-      freeSugar: 5.9
-      sodium: 25.5
+      satFat: 3
+      freeSugar: 5.7
+      sodium: 24.6
     coverage: 1
     energySources:
       - name: "mirin"
-        pct: 24
+        pct: 23
       - name: "toasted sesame oil"
         pct: 22
       - name: "sesame seeds"
@@ -177,19 +177,19 @@ nutrition:
   micronutrients:
     vitC: 13
   processing:
-    minimallyProcessedPct: 64.1
+    minimallyProcessedPct: 65.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.211
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.118
     ratios:
       oligos: 0.846
-      fructose: 0.334
-      polyols: 0.396
+      fructose: 0.331
+      polyols: 0.213
       lactose: 0
     perServing:
       fructan_g: 0.158
@@ -197,15 +197,13 @@ nutrition:
       excessFructose_g: 0.05
       lactose_g: 0
       sorbitol_g: 0.003
-      mannitol_g: 0.077
+      mannitol_g: 0.04
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

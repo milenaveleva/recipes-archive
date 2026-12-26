@@ -124,7 +124,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -149,24 +149,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 559
-    energyKj: 2338
-    protein_g: 22.6
+    energyKcal: 552
+    energyKj: 2311
+    protein_g: 22.2
     fat_g: 28.7
-    satFat_g: 3.6
-    carbs_g: 58.7
+    satFat_g: 3.8
+    carbs_g: 57.1
     fiber_g: 11.7
     sugar_g: 9.4
     sodium_mg: 23
-    availableCarb_g: 47.1
+    availableCarb_g: 45.4
   glycemic:
     gi: 35
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -6
@@ -174,26 +174,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 36.4
-    lim: 3.5
+    nrf: 32.6
+    nr: 36.3
+    lim: 3.7
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 0.1
       sodium: 0.2
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "brown lentils"
-        pct: 39
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,12 +201,12 @@ nutrition:
   micronutrients:
     copper: 130
     manganese: 78
-    vitK: 67
+    vitK: 66
     thiamin: 52
     folate: 49
     pantothenicAcid: 43
     riboflavin: 42
-    selenium: 38
+    selenium: 42
     zinc: 34
     phosphorus: 31
     iron: 30
@@ -214,8 +214,8 @@ nutrition:
     vitB6: 27
     potassium: 20
     vitC: 19
-    vitE: 18
     magnesium: 17
+    vitE: 16
     choline: 15
   processing:
     minimallyProcessedPct: 100
@@ -226,19 +226,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.214
+    load: 14.322
     ratios:
       oligos: 10.808
-      fructose: 3.489
-      polyols: 3.321
+      fructose: 3.493
+      polyols: 3.535
       lactose: 0
     perServing:
       fructan_g: 1.786
       gos_g: 0.747
-      excessFructose_g: 0.523
+      excessFructose_g: 0.524
       lactose_g: 0
       sorbitol_g: 0.069
-      mannitol_g: 1.259
+      mannitol_g: 1.345
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

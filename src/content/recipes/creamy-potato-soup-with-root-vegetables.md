@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -92,24 +92,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1047
-    protein_g: 5.9
+    energyKcal: 225
+    energyKj: 943
+    protein_g: 5.5
     fat_g: 5.7
     satFat_g: 0.9
-    carbs_g: 46.2
-    fiber_g: 7.1
-    sugar_g: 6.7
+    carbs_g: 42.1
+    fiber_g: 6.6
+    sugar_g: 6.1
     sodium_mg: 117
-    availableCarb_g: 37.3
+    availableCarb_g: 33.8
   glycemic:
     gi: 64
-    gl: 24
+    gl: 22
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -1
@@ -117,28 +117,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 8
     band: high
-    nrf: 75.3
-    nr: 79.1
-    lim: 3.7
+    nrf: 82.1
+    nr: 86.4
+    lim: 4.3
     penalties:
-      satFat: 1.7
+      satFat: 2.1
       freeSugar: 0
-      sodium: 2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 20
       - name: "celeriac"
-        pct: 13
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,31 +167,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.472
+    load: 9.308
     ratios:
-      oligos: 5.333
-      fructose: 0.633
-      polyols: 5.172
+      oligos: 5.338
+      fructose: 1
+      polyols: 5.639
       lactose: 0
     perServing:
-      fructan_g: 0.993
+      fructan_g: 0.994
       gos_g: 0.074
-      excessFructose_g: 0.095
+      excessFructose_g: 0.15
       lactose_g: 0
-      sorbitol_g: 0.165
-      mannitol_g: 1.904
+      sorbitol_g: 0.139
+      mannitol_g: 2.117
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

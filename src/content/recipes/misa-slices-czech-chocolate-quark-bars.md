@@ -84,9 +84,9 @@ ingredients:
     quantity: 8
     unit: tbsp
     item: extra virgin olive oil
-    grams: 112.5
+    grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 150 g dark chocolate
@@ -111,11 +111,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
+    energyKcal: 215
+    energyKj: 901
     protein_g: 7.5
-    fat_g: 15.9
-    satFat_g: 5.7
+    fat_g: 15.7
+    satFat_g: 5.8
     carbs_g: 11.8
     fiber_g: 1.5
     sugar_g: 6.4
@@ -142,29 +142,30 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.5
-    nr: 26.3
-    lim: 18.8
+    nrf: 7.6
+    nr: 26.8
+    lim: 19.2
     penalties:
-      satFat: 13.1
+      satFat: 13.4
       freeSugar: 4.7
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 23
       - name: "dark chocolate"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 22
     manganese: 15
+    vitE: 10
   processing:
-    minimallyProcessedPct: 78.8
-    ultraProcessedPct: 21.2
+    minimallyProcessedPct: 79.3
+    ultraProcessedPct: 20.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

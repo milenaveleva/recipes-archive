@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -80,7 +80,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 255
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 8 g dill, fresh, chopped
@@ -117,7 +117,7 @@ ingredients:
     note: finely grated
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -130,24 +130,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1239
+    energyKcal: 297
+    energyKj: 1244
     protein_g: 8.6
     fat_g: 10.8
-    satFat_g: 1.5
-    carbs_g: 45.6
-    fiber_g: 6.3
-    sugar_g: 3.9
-    sodium_mg: 12
-    availableCarb_g: 39.3
+    satFat_g: 1.7
+    carbs_g: 44.5
+    fiber_g: 6.2
+    sugar_g: 4.1
+    sodium_mg: 11
+    availableCarb_g: 38.3
   glycemic:
-    gi: 48
-    gl: 19
+    gi: 47
+    gl: 18
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: 0
@@ -162,17 +162,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 37.6
-    lim: 2.8
+    nrf: 37
+    nr: 40.1
+    lim: 3
     penalties:
-      satFat: 2.5
+      satFat: 2.8
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 67
+        pct: 66
       - name: "extra virgin olive oil"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,16 +182,16 @@ nutrition:
     manganese: 78
     copper: 33
     vitK: 30
+    vitC: 23
     niacin: 22
-    vitC: 20
     magnesium: 17
     zinc: 17
+    vitE: 15
     thiamin: 15
     phosphorus: 15
     pantothenicAcid: 12
-    iron: 12
-    vitE: 11
     folate: 11
+    iron: 11
     vitB6: 10
   processing:
     minimallyProcessedPct: 99.9
@@ -199,33 +199,33 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.855
+    load: 1.75
     ratios:
       oligos: 0.749
-      fructose: 1.373
-      polyols: 0.108
+      fructose: 1.368
+      polyols: 0.008
       lactose: 0
     perServing:
       fructan_g: 0.166
       gos_g: 0.023
-      excessFructose_g: 0.206
+      excessFructose_g: 0.205
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.022
+      mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

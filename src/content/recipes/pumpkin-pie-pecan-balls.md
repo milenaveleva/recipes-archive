@@ -44,19 +44,19 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp honey
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: honey
-    grams: 42.4
-    milliliters: 29.5736
+    grams: 57.3
+    milliliters: 40
     fdcId: 169640
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp pumpkin pie spice
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: pumpkin pie spice
-    grams: 5.6
-    milliliters: 14.7868
+    grams: 7.6
+    milliliters: 20
     fdcId: 171332
     matchConfidence: high
     cooking: raw
@@ -79,56 +79,56 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 723
+    energyKcal: 185
+    energyKj: 772
     protein_g: 2.8
     fat_g: 14.8
     satFat_g: 4.9
-    carbs_g: 10.7
+    carbs_g: 11.6
     fiber_g: 3.2
-    sugar_g: 5.3
+    sugar_g: 6.3
     sodium_mg: 3
-    availableCarb_g: 7.5
+    availableCarb_g: 8.5
   glycemic:
-    gi: 53
-    gl: 4
+    gi: 54
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 33.1
+    nrf: 13.7
+    nr: 31.2
     lim: 17.5
     penalties:
-      satFat: 14.1
-      freeSugar: 3.4
+      satFat: 13.2
+      freeSugar: 4.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pecans"
-        pct: 50
+        pct: 49
       - name: "desiccated coconut"
-        pct: 25
-      - name: "pumpkin seeds"
+        pct: 24
+      - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 41
+    manganese: 42
     copper: 27
     magnesium: 10
   processing:
@@ -140,16 +140,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.81
+    load: 4.24
     ratios:
       oligos: 0.94
-      fructose: 1.226
+      fructose: 1.656
       polyols: 2.114
       lactose: 0
     perServing:
       fructan_g: 0.193
       gos_g: 0.057
-      excessFructose_g: 0.184
+      excessFructose_g: 0.248
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.423

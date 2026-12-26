@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ cup raw honey
@@ -62,7 +62,7 @@ ingredients:
   - raw: zest of 1 large lemon
     item: zest of 1 large lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
@@ -76,16 +76,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 517
+    energyKcal: 127
+    energyKj: 531
     protein_g: 1.2
     fat_g: 9.9
-    satFat_g: 6.1
+    satFat_g: 6.2
     carbs_g: 8.9
     fiber_g: 1.9
     sugar_g: 6.8
     sodium_mg: 4
-    availableCarb_g: 7
+    availableCarb_g: 6.9
   glycemic:
     gi: 59
     gl: 4
@@ -93,7 +93,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: E
     points: 19
@@ -107,19 +107,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.2
-    nr: 21.3
-    lim: 34.5
+    nrf: -12.8
+    nr: 20.9
+    lim: 33.7
     penalties:
-      satFat: 24.8
-      freeSugar: 9.5
+      satFat: 24.3
+      freeSugar: 9.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "shredded coconut"
         pct: 53
       - name: "raw honey"
-        pct: 17
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,16 +136,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.626
+    load: 2.623
     ratios:
-      oligos: 0.308
-      fructose: 2.472
+      oligos: 0.307
+      fructose: 2.469
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.076
       gos_g: 0.016
-      excessFructose_g: 0.371
+      excessFructose_g: 0.37
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -154,9 +154,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

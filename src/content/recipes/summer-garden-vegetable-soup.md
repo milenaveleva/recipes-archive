@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 garlic cloves, peeled and left whole
@@ -149,24 +149,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 710
-    protein_g: 5.3
-    fat_g: 8.5
-    satFat_g: 1.6
-    carbs_g: 20.2
-    fiber_g: 4.3
-    sugar_g: 6.4
+    energyKcal: 164
+    energyKj: 685
+    protein_g: 5
+    fat_g: 8.4
+    satFat_g: 1.7
+    carbs_g: 19.1
+    fiber_g: 4
+    sugar_g: 5.9
     sodium_mg: 762
-    availableCarb_g: 15.8
+    availableCarb_g: 15
   glycemic:
-    gi: 46
+    gi: 45
     gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 55
   nutriScore:
     grade: B
     points: 2
@@ -181,21 +181,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.4
-    nr: 72.3
-    lim: 24.8
+    nrf: 47.2
+    nr: 73.3
+    lim: 26
     penalties:
-      satFat: 4.7
+      satFat: 5.2
       freeSugar: 0.6
-      sodium: 19.5
-    coverage: 1
+      sodium: 20.2
+    coverage: 0.96
     energySources:
       - name: "olive oil"
-        pct: 35
+        pct: 37
       - name: "red potatoes"
-        pct: 23
+        pct: 22
       - name: "vegetable stock"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -208,11 +208,11 @@ nutrition:
     potassium: 14
     thiamin: 12
     riboflavin: 12
-    vitE: 11
     niacin: 11
+    vitE: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 85.8
+    minimallyProcessedPct: 85
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,19 +220,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.259
+    load: 4.451
     ratios:
-      oligos: 3.477
+      oligos: 3.486
       fructose: 1.081
-      polyols: 0.48
+      polyols: 0.846
       lactose: 0.004
     perServing:
       fructan_g: 0.651
-      gos_g: 0.044
+      gos_g: 0.046
       excessFructose_g: 0.162
       lactose_g: 0.004
-      sorbitol_g: 0.13
-      mannitol_g: 0.062
+      sorbitol_g: 0.149
+      mannitol_g: 0.189
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -240,7 +240,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

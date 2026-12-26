@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: black pepper, freshly ground, to taste
@@ -43,11 +43,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 341
-    protein_g: 1.6
+    energyKcal: 77
+    energyKj: 322
+    protein_g: 1.5
     fat_g: 5.3
-    satFat_g: 0.8
+    satFat_g: 0.9
     carbs_g: 7.8
     fiber_g: 3.7
     sugar_g: 4.2
@@ -75,19 +75,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.3
-    nr: 91.8
-    lim: 9.5
+    nrf: 85.3
+    nr: 95.9
+    lim: 10.6
     penalties:
-      satFat: 4.8
+      satFat: 5.6
       freeSugar: 0
-      sodium: 4.7
+      sodium: 5
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 55
+        pct: 59
       - name: "red radishes with tops (about 4 bunches)"
-        pct: 45
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -101,27 +101,27 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.391
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.775
     ratios:
       oligos: 0.052
       fructose: 0
-      polyols: 1.365
+      polyols: 0.748
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.01
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.319
-      mannitol_g: 0.228
+      sorbitol_g: 0.15
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

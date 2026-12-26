@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 998
+    energyKcal: 245
+    energyKj: 1027
     protein_g: 0.8
     fat_g: 0
     satFat_g: 0
@@ -93,19 +93,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -32.9
-    nr: 13.2
-    lim: 46.1
+    nrf: -32
+    nr: 12.8
+    lim: 44.8
     penalties:
       satFat: 0
-      freeSugar: 45.7
+      freeSugar: 44.4
       sodium: 0.4
     coverage: 0.63
     energySources:
       - name: "raw honey"
-        pct: 54
+        pct: 57
       - name: "wild blueberry juice"
-        pct: 46
+        pct: 43
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -120,16 +120,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.739
+    load: 7.154
     ratios:
       oligos: 0.029
-      fructose: 7.725
+      fructose: 7.139
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0.001
-      excessFructose_g: 3.09
+      excessFructose_g: 2.856
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -138,7 +138,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

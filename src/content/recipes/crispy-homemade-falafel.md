@@ -76,24 +76,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2233
-    protein_g: 21.7
+    energyKcal: 510
+    energyKj: 2133
+    protein_g: 21.2
     fat_g: 21.3
     satFat_g: 2.2
-    carbs_g: 67.6
+    carbs_g: 65
     fiber_g: 13.4
-    sugar_g: 12.1
+    sugar_g: 11.5
     sodium_mg: 31
-    availableCarb_g: 54.1
+    availableCarb_g: 51.6
   glycemic:
     gi: 39
-    gl: 21
+    gl: 20
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -6
@@ -108,19 +108,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 42.9
-    lim: 2.3
+    nrf: 40.4
+    nr: 42.8
+    lim: 2.4
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 71
+        pct: 69
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,7 +128,7 @@ nutrition:
     vitK: 144
     folate: 66
     copper: 58
-    vitE: 47
+    vitE: 37
     iron: 27
     thiamin: 26
     vitB6: 26
@@ -166,7 +166,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

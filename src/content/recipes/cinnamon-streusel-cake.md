@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 cup oat flour
@@ -165,7 +165,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
@@ -180,11 +180,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2044
+    energyKcal: 502
+    energyKj: 2102
     protein_g: 5.5
     fat_g: 16.4
-    satFat_g: 2.4
+    satFat_g: 2.6
     carbs_g: 85
     fiber_g: 4.2
     sugar_g: 37.4
@@ -211,18 +211,18 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.8
-    nr: 19.1
-    lim: 18.3
+    nrf: 0.9
+    nr: 18.9
+    lim: 18
     penalties:
-      satFat: 2.4
-      freeSugar: 14.4
+      satFat: 2.6
+      freeSugar: 14
       sodium: 1.4
     coverage: 1
     energySources:
-      - name: "brown rice flour"
-        pct: 26
       - name: "raw honey"
+        pct: 28
+      - name: "brown rice flour"
         pct: 26
       - name: "extra virgin olive oil"
         pct: 24
@@ -232,7 +232,7 @@ nutrition:
     manganese: 101
     phosphorus: 28
     copper: 23
-    vitE: 19
+    vitE: 21
     magnesium: 18
     thiamin: 16
     niacin: 16
@@ -254,7 +254,7 @@ nutrition:
     ratios:
       oligos: 0.623
       fructose: 19.523
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.09
@@ -274,6 +274,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

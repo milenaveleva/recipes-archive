@@ -96,29 +96,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 587
-    energyKj: 2457
-    protein_g: 21.4
+    energyKcal: 593
+    energyKj: 2480
+    protein_g: 21.2
     fat_g: 28.7
-    satFat_g: 3.2
-    carbs_g: 74.6
+    satFat_g: 3.4
+    carbs_g: 73.7
     fiber_g: 22.5
-    sugar_g: 29
+    sugar_g: 28.7
     sodium_mg: 103
-    availableCarb_g: 52.1
+    availableCarb_g: 51.2
   glycemic:
-    gi: 36
+    gi: 37
     gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -5
@@ -133,19 +133,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.8
-    nr: 83.7
-    lim: 3.9
+    nrf: 79
+    nr: 83.1
+    lim: 4.1
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 0.4
       sodium: 0.8
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "slivered almonds"
         pct: 27
       - name: "white beans"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,7 +155,7 @@ nutrition:
     vitC: 132
     copper: 103
     manganese: 95
-    vitE: 72
+    vitE: 73
     folate: 60
     magnesium: 49
     potassium: 44
@@ -180,7 +180,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.825
+    load: 18.826
     ratios:
       oligos: 16.187
       fructose: 4.684
@@ -200,7 +200,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

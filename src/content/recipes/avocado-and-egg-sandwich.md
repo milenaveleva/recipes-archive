@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 3.5
     milliliters: 3.69669
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tomato
@@ -99,13 +99,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1676
+    energyKcal: 398
+    energyKj: 1663
     protein_g: 15.2
     fat_g: 26.3
-    satFat_g: 7.5
-    carbs_g: 28.2
-    fiber_g: 7.6
+    satFat_g: 7.6
+    carbs_g: 29.5
+    fiber_g: 8.9
     sugar_g: 6.2
     sodium_mg: 308
     availableCarb_g: 20.6
@@ -116,7 +116,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: 0
@@ -131,21 +131,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.1
-    nr: 50.5
-    lim: 13.4
+    nrf: 38.2
+    nr: 51.9
+    lim: 13.6
     penalties:
-      satFat: 9.4
-      freeSugar: 0.7
-      sodium: 3.3
-    coverage: 1
+      satFat: 9.5
+      freeSugar: 0.8
+      sodium: 3.4
+    coverage: 0.95
     energySources:
       - name: "avocado"
-        pct: 30
+        pct: 31
       - name: "slice whole-wheat bread"
-        pct: 25
+        pct: 24
       - name: "egg"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,9 +155,9 @@ nutrition:
     copper: 39
     riboflavin: 34
     vitC: 30
-    vitE: 29
     folate: 29
     choline: 29
+    vitE: 28
     vitB6: 28
     vitK: 26
     vitA: 24
@@ -171,24 +171,24 @@ nutrition:
     iron: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 61.8
-    ultraProcessedPct: 25.2
+    minimallyProcessedPct: 62.7
+    ultraProcessedPct: 24.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.01
+    load: 5.049
     ratios:
       oligos: 1.156
-      fructose: 4.163
+      fructose: 4.202
       polyols: 0
       lactose: 0.539
     perServing:
       fructan_g: 0.203
       gos_g: 0.088
-      excessFructose_g: 0.624
+      excessFructose_g: 0.63
       lactose_g: 0.539
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,7 +196,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -204,7 +203,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

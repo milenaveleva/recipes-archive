@@ -33,7 +33,7 @@ ingredients:
     item: olive oil from the sun-dried tomato jar
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 large shallot, finely chopped
@@ -142,7 +142,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 7
     milliliters: 7.39338
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 200 g whole-wheat baguette, sliced
@@ -157,19 +157,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 794
-    energyKj: 3324
-    protein_g: 38.3
+    energyKcal: 774
+    energyKj: 3239
+    protein_g: 37.8
     fat_g: 34.3
-    satFat_g: 9.1
-    carbs_g: 87.8
+    satFat_g: 9.2
+    carbs_g: 85.9
     fiber_g: 14.7
-    sugar_g: 18.6
+    sugar_g: 18.2
     sodium_mg: 982
-    availableCarb_g: 73.2
+    availableCarb_g: 71.2
   glycemic:
     gi: 51
-    gl: 37
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -189,17 +189,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 45.4
-    lim: 11.1
+    nrf: 34.8
+    nr: 46.3
+    lim: 11.5
     penalties:
-      satFat: 5.7
+      satFat: 6
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 36
+        pct: 34
       - name: "grated Parmesan"
         pct: 20
       - name: "whole-wheat baguette"
@@ -218,10 +218,10 @@ nutrition:
     riboflavin: 42
     zinc: 37
     vitB6: 36
-    vitE: 32
     magnesium: 32
-    iron: 29
+    vitE: 31
     niacin: 28
+    iron: 28
     potassium: 27
     vitK: 23
     pantothenicAcid: 23
@@ -230,23 +230,23 @@ nutrition:
     vitB12: 11
   processing:
     minimallyProcessedPct: 58.5
-    ultraProcessedPct: 5.7
+    ultraProcessedPct: 5.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.896
+    load: 20.669
     ratios:
-      oligos: 17.044
-      fructose: 5.641
-      polyols: 0.016
+      oligos: 17.047
+      fructose: 7.183
+      polyols: 0.017
       lactose: 0.045
     perServing:
       fructan_g: 3.007
       gos_g: 1.074
-      excessFructose_g: 0.846
+      excessFructose_g: 1.078
       lactose_g: 0.045
       sorbitol_g: 0.003
       mannitol_g: 0
@@ -260,6 +260,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

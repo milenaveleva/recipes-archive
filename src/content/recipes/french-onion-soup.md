@@ -176,16 +176,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1157
-    protein_g: 7.2
+    energyKcal: 275
+    energyKj: 1151
+    protein_g: 7.1
     fat_g: 10.7
     satFat_g: 1.6
-    carbs_g: 39.9
+    carbs_g: 39.6
     fiber_g: 3.8
     sugar_g: 14.6
     sodium_mg: 1119
-    availableCarb_g: 36
+    availableCarb_g: 35.7
   glycemic:
     gi: 53
     gl: 19
@@ -201,7 +201,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.37
@@ -209,20 +209,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 8.9
-    nr: 32.7
-    lim: 23.8
+    nr: 32.9
+    lim: 23.9
     penalties:
       satFat: 2.9
       freeSugar: 3.4
-      sodium: 17.6
+      sodium: 17.7
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 35
+        pct: 37
       - name: "slices whole-grain gluten-free bread"
-        pct: 31
+        pct: 30
       - name: "white onions"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -237,23 +237,23 @@ nutrition:
     iron: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 58.2
-    ultraProcessedPct: 31.3
+    minimallyProcessedPct: 59.2
+    ultraProcessedPct: 30.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.857
+    load: 23.865
     ratios:
-      oligos: 23.778
+      oligos: 23.786
       fructose: 0.155
       polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 4.252
-      gos_g: 0.715
+      gos_g: 0.717
       excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0.001
@@ -265,6 +265,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

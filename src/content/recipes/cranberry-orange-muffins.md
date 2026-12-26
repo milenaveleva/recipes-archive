@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g dried cranberries
@@ -105,16 +105,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 879
+    energyKcal: 212
+    energyKj: 889
     protein_g: 2.2
     fat_g: 7.9
-    satFat_g: 1.1
-    carbs_g: 34.9
-    fiber_g: 1.8
-    sugar_g: 16.3
+    satFat_g: 1.2
+    carbs_g: 34.7
+    fiber_g: 3
+    sugar_g: 14.8
     sodium_mg: 73
-    availableCarb_g: 33
+    availableCarb_g: 31.8
   glycemic:
     gi: 61
     gl: 20
@@ -122,10 +122,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 70
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -136,27 +136,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.4
-    nr: 21.2
-    lim: 15.8
+    nrf: 7.4
+    nr: 23.3
+    lim: 15.9
     penalties:
-      satFat: 2.7
-      freeSugar: 11.6
+      satFat: 2.9
+      freeSugar: 11.5
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "brown rice flour"
         pct: 23
       - name: "raw honey"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 40
     phosphorus: 13
-    vitE: 11
+    vitE: 12
     copper: 11
   processing:
     minimallyProcessedPct: 97.6
@@ -185,6 +185,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

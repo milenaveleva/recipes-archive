@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1647
+    energyKcal: 392
+    energyKj: 1641
     protein_g: 10.5
     fat_g: 17.4
     satFat_g: 11.8
@@ -125,20 +125,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 16.1
-    nr: 32.4
-    lim: 16.3
+    nr: 32.5
+    lim: 16.4
     penalties:
-      satFat: 15
+      satFat: 15.1
       freeSugar: 1.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 58
+        pct: 55
       - name: "reduced-fat coconut milk"
-        pct: 24
+        pct: 26
       - name: "banana"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,7 +155,7 @@ nutrition:
     folate: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 73.8
+    minimallyProcessedPct: 72
     ultraProcessedPct: 2.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -163,18 +163,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.812
+    load: 2.821
     ratios:
-      oligos: 2.287
+      oligos: 2.288
       fructose: 0.978
-      polyols: 0
+      polyols: 0.017
       lactose: 0.071
     perServing:
       fructan_g: 0.409
       gos_g: 0.237
       excessFructose_g: 0.147
       lactose_g: 0.071
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"

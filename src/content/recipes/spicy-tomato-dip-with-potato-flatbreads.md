@@ -75,7 +75,7 @@ ingredients:
     group: Dip
     item: zest of ½ lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp raw honey
@@ -151,24 +151,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 131
-    energyKj: 548
+    energyKcal: 137
+    energyKj: 574
     protein_g: 3.2
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 31.3
+    carbs_g: 32
     fiber_g: 4.1
     sugar_g: 7.9
     sodium_mg: 44
-    availableCarb_g: 27.2
+    availableCarb_g: 27.9
   glycemic:
     gi: 61
-    gl: 16
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 26
   nutriScore:
     grade: A
     points: -4
@@ -183,21 +183,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.5
-    nr: 86.5
-    lim: 5.1
+    nrf: 78
+    nr: 82.8
+    lim: 4.8
     penalties:
       satFat: 0.4
-      freeSugar: 3.2
-      sodium: 1.5
+      freeSugar: 3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "cassava flour"
         pct: 38
       - name: "potato"
-        pct: 22
+        pct: 20
       - name: "ripe tomatoes"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -207,11 +207,11 @@ nutrition:
     vitB6: 17
     potassium: 15
     manganese: 15
-    niacin: 11
     vitE: 10
+    niacin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 89.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -219,19 +219,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.816
+    load: 3.635
     ratios:
-      oligos: 2.536
-      fructose: 2.155
-      polyols: 0.392
+      oligos: 2.535
+      fructose: 2.158
+      polyols: 0.044
       lactose: 0
     perServing:
-      fructan_g: 0.48
+      fructan_g: 0.479
       gos_g: 0.028
-      excessFructose_g: 0.323
+      excessFructose_g: 0.324
       lactose_g: 0
       sorbitol_g: 0.003
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -241,6 +241,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

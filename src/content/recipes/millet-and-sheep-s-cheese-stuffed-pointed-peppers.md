@@ -123,51 +123,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2043
-    protein_g: 21.6
-    fat_g: 28.4
+    energyKcal: 481
+    energyKj: 2011
+    protein_g: 20.6
+    fat_g: 28.3
     satFat_g: 13.8
-    carbs_g: 39.8
-    fiber_g: 4.1
-    sugar_g: 7.4
+    carbs_g: 38.5
+    fiber_g: 4
+    sugar_g: 7.3
     sodium_mg: 1129
-    availableCarb_g: 34.2
+    availableCarb_g: 33
   glycemic:
-    gi: 61
-    gl: 21
+    gi: 60
+    gl: 20
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 63.4
+    nrf: 63
     nr: 87.6
-    lim: 24.2
+    lim: 24.6
     penalties:
-      satFat: 14.2
+      satFat: 14.4
       freeSugar: 0
-      sodium: 10.1
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "sheep's curd cheese"
         pct: 28
       - name: "millet"
-        pct: 27
+        pct: 26
       - name: "trappista cheese"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,9 +179,9 @@ nutrition:
     manganese: 44
     vitB6: 43
     vitA: 42
-    vitE: 39
     phosphorus: 36
     zinc: 36
+    vitE: 35
     calcium: 33
     selenium: 30
     vitK: 29
@@ -194,8 +194,8 @@ nutrition:
     iron: 16
     potassium: 12
   processing:
-    minimallyProcessedPct: 49.9
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 49.8
+    ultraProcessedPct: 2.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

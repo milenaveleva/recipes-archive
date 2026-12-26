@@ -130,7 +130,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp vanilla extract
@@ -145,11 +145,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2259
+    energyKcal: 546
+    energyKj: 2283
     protein_g: 12
     fat_g: 38.9
-    satFat_g: 14.5
+    satFat_g: 14.6
     carbs_g: 37.7
     fiber_g: 3
     sugar_g: 17.8
@@ -174,11 +174,11 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.6
-    nr: 28.6
-    lim: 20
+    nrf: 8.5
+    nr: 28.5
+    lim: 19.9
     penalties:
       satFat: 13.4
       freeSugar: 4.1
@@ -186,7 +186,7 @@ nutrition:
     coverage: 0.96
     energySources:
       - name: "cream cheese"
-        pct: 39
+        pct: 38
       - name: "whole-grain spelt flour"
         pct: 13
       - name: "extra virgin olive oil"
@@ -194,7 +194,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 39
+    vitE: 41
     riboflavin: 24
     vitA: 23
     selenium: 22
@@ -210,7 +210,7 @@ nutrition:
     vitC: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 60.9
+    minimallyProcessedPct: 61.3
     ultraProcessedPct: 0.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -218,18 +218,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.526
+    load: 6.543
     ratios:
       oligos: 1.546
       fructose: 4.683
-      polyols: 0
+      polyols: 0.018
       lactose: 2.138
     perServing:
       fructan_g: 0.326
       gos_g: 0.098
       excessFructose_g: 0.703
       lactose_g: 2.138
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

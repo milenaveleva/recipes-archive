@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 310 g peaches, chopped
@@ -69,16 +69,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2086
-    protein_g: 7.4
-    fat_g: 2.2
-    satFat_g: 0.3
+    energyKcal: 527
+    energyKj: 2207
+    protein_g: 7.5
+    fat_g: 1.9
+    satFat_g: 0.2
     carbs_g: 127.5
-    fiber_g: 13.9
-    sugar_g: 105.1
-    sodium_mg: 12
-    availableCarb_g: 112.6
+    fiber_g: 14.2
+    sugar_g: 106.9
+    sodium_mg: 9
+    availableCarb_g: 112.4
   glycemic:
     gi: 54
     gl: 61
@@ -100,35 +100,35 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.2
-    nr: 85.8
-    lim: 7.6
+    nrf: 85.3
+    nr: 92.4
+    lim: 7.1
     penalties:
-      satFat: 0.3
-      freeSugar: 7.2
+      satFat: 0.2
+      freeSugar: 6.8
       sodium: 0.1
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "red grapes"
-        pct: 42
+        pct: 43
       - name: "peaches"
         pct: 24
       - name: "strawberries"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 241
+    vitC: 298
     copper: 88
     manganese: 72
     vitK: 49
-    potassium: 36
+    potassium: 38
     vitB6: 32
     riboflavin: 30
     thiamin: 29
     niacin: 27
-    vitE: 25
     folate: 25
+    vitE: 23
     magnesium: 23
     iron: 22
     pantothenicAcid: 21
@@ -144,16 +144,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.353
+    load: 34.353
     ratios:
       oligos: 6.227
-      fructose: 34.956
+      fructose: 27.956
       polyols: 3.284
       lactose: 0
     perServing:
       fructan_g: 1.245
       gos_g: 0
-      excessFructose_g: 5.243
+      excessFructose_g: 4.193
       lactose_g: 0
       sorbitol_g: 0.93
       mannitol_g: 0.383
@@ -163,7 +163,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables

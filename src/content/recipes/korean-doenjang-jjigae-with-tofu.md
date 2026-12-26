@@ -93,7 +93,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sesame oil
@@ -108,24 +108,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1889
-    protein_g: 29.1
-    fat_g: 26.9
-    satFat_g: 4.1
-    carbs_g: 30.4
-    fiber_g: 7.4
-    sugar_g: 7.8
+    energyKcal: 391
+    energyKj: 1637
+    protein_g: 28.8
+    fat_g: 19.4
+    satFat_g: 2.9
+    carbs_g: 29.2
+    fiber_g: 7.3
+    sugar_g: 8.6
     sodium_mg: 1535
-    availableCarb_g: 23
+    availableCarb_g: 21.2
   glycemic:
-    gi: 42
-    gl: 10
+    gi: 41
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 49
   nutriScore:
     grade: A
     points: 0
@@ -138,45 +138,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.2
-    nr: 62.9
-    lim: 19.6
+    score: 7
+    band: high
+    nrf: 53.7
+    nr: 74.8
+    lim: 21.1
     penalties:
-      satFat: 4.6
+      satFat: 3.7
       freeSugar: 0.3
-      sodium: 14.8
+      sodium: 17.1
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 40
-      - name: "red chilli"
-        pct: 15
+        pct: 49
+      - name: "sesame oil"
+        pct: 16
       - name: "potato"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 97
+    copper: 99
     manganese: 88
     calcium: 70
     selenium: 51
-    riboflavin: 41
-    vitK: 37
-    vitB6: 37
-    vitC: 34
-    thiamin: 34
+    vitC: 46
+    riboflavin: 42
+    vitB6: 39
+    vitK: 38
+    thiamin: 35
     phosphorus: 32
     zinc: 31
+    iron: 30
     magnesium: 30
-    iron: 29
+    niacin: 25
     pantothenicAcid: 25
-    niacin: 24
     potassium: 24
-    folate: 20
+    folate: 21
   processing:
-    minimallyProcessedPct: 49.1
+    minimallyProcessedPct: 38
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -184,19 +184,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.956
+    load: 16.2
     ratios:
-      oligos: 9.937
-      fructose: 9.847
-      polyols: 2.141
+      oligos: 9.943
+      fructose: 9.465
+      polyols: 1.764
       lactose: 0
     perServing:
-      fructan_g: 1.848
-      gos_g: 0.207
-      excessFructose_g: 1.477
+      fructan_g: 1.847
+      gos_g: 0.209
+      excessFructose_g: 1.42
       lactose_g: 0
-      sorbitol_g: 0.076
-      mannitol_g: 0.781
+      sorbitol_g: 0.046
+      mannitol_g: 0.66
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -204,7 +204,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 1 long cucumber
@@ -104,7 +104,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 41.1
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 lemon
@@ -154,16 +154,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 795
-    energyKj: 3324
-    protein_g: 35.9
+    energyKcal: 780
+    energyKj: 3263
+    protein_g: 35.6
     fat_g: 31.7
-    satFat_g: 8.4
-    carbs_g: 99.3
-    fiber_g: 21.1
-    sugar_g: 17.2
-    sodium_mg: 926
-    availableCarb_g: 78.1
+    satFat_g: 8.6
+    carbs_g: 98.5
+    fiber_g: 20.9
+    sugar_g: 17.5
+    sodium_mg: 925
+    availableCarb_g: 77.6
   glycemic:
     gi: 46
     gl: 36
@@ -171,7 +171,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -1
@@ -186,21 +186,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 47.7
-    lim: 10.9
+    nrf: 38.4
+    nr: 49.6
+    lim: 11.2
     penalties:
-      satFat: 5.3
+      satFat: 5.5
       freeSugar: 0.5
-      sodium: 5.1
-    coverage: 1
+      sodium: 5.2
+    coverage: 0.99
     energySources:
       - name: "mung beans"
-        pct: 33
+        pct: 30
       - name: "whole-wheat pita breads"
-        pct: 20
-      - name: "feta cheese"
-        pct: 13
+        pct: 21
+      - name: "shelled walnuts"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -210,23 +210,23 @@ nutrition:
     folate: 77
     selenium: 72
     thiamin: 57
-    iron: 52
+    iron: 51
     magnesium: 49
     phosphorus: 47
+    vitC: 46
     pantothenicAcid: 46
     riboflavin: 45
     zinc: 44
     vitB6: 43
-    vitC: 42
     potassium: 29
     calcium: 28
     vitB12: 26
     niacin: 25
-    vitE: 20
+    vitE: 23
     choline: 20
-    vitA: 12
+    vitA: 15
   processing:
-    minimallyProcessedPct: 67.2
+    minimallyProcessedPct: 66.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -234,19 +234,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.859
+    load: 21.438
     ratios:
-      oligos: 18.589
-      fructose: 6.147
-      polyols: 0.375
+      oligos: 18.592
+      fructose: 5.647
+      polyols: 0.028
       lactose: 0.019
     perServing:
-      fructan_g: 3.553
+      fructan_g: 3.554
       gos_g: 1.31
-      excessFructose_g: 0.922
+      excessFructose_g: 0.847
       lactose_g: 0.019
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

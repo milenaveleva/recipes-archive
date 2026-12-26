@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1051
+    energyKcal: 258
+    energyKj: 1079
     protein_g: 8
     fat_g: 13.8
     satFat_g: 2.1
@@ -118,25 +118,25 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 46
-    lim: 11.7
+    nrf: 33.4
+    nr: 44.9
+    lim: 11.4
     penalties:
-      satFat: 4.2
-      freeSugar: 7.1
+      satFat: 4.1
+      freeSugar: 6.9
       sodium: 0.5
     coverage: 0.97
     energySources:
       - name: "plant-based whipping cream"
         pct: 30
       - name: "peaches"
-        pct: 23
+        pct: 24
       - name: "flaked almonds"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,25 +153,25 @@ nutrition:
     niacin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 69.8
-    ultraProcessedPct: 30.2
-    band: highly-processed
+    minimallyProcessedPct: 70.2
+    ultraProcessedPct: 29.8
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.805
+    load: 8.066
     ratios:
       oligos: 4.006
       fructose: 3.724
       polyols: 1.589
-      lactose: 0.978
+      lactose: 1.5
     perServing:
       fructan_g: 0.64
       gos_g: 0.179
       excessFructose_g: 0.559
-      lactose_g: 0.978
+      lactose_g: 1.5
       sorbitol_g: 0.45
       mannitol_g: 0.186
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -181,7 +181,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

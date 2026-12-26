@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch chilli flakes
@@ -103,24 +103,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 600
-    energyKj: 2510
+    energyKcal: 595
+    energyKj: 2489
     protein_g: 19.3
     fat_g: 29.3
-    satFat_g: 5.1
-    carbs_g: 71.8
+    satFat_g: 5.3
+    carbs_g: 69.3
     fiber_g: 10.3
-    sugar_g: 8.9
+    sugar_g: 8.8
     sodium_mg: 150
-    availableCarb_g: 60.1
+    availableCarb_g: 57.5
   glycemic:
     gi: 46
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: 0
@@ -128,24 +128,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 7
     band: high
-    nrf: 64.1
-    nr: 69.4
-    lim: 5.3
+    nrf: 64.7
+    nr: 70.2
+    lim: 5.6
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 0
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 20
       - name: "walnuts"
@@ -159,7 +159,7 @@ nutrition:
     copper: 76
     vitB6: 43
     niacin: 39
-    vitE: 33
+    vitE: 35
     phosphorus: 33
     magnesium: 32
     zinc: 32
@@ -173,7 +173,7 @@ nutrition:
     calcium: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 91.8
+    minimallyProcessedPct: 92
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

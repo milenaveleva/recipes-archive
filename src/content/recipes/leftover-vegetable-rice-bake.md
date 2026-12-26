@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil, for the dish
@@ -97,7 +97,7 @@ ingredients:
     note: for the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
@@ -132,19 +132,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1853
-    protein_g: 19.7
-    fat_g: 24.3
-    satFat_g: 10.5
-    carbs_g: 36.8
-    fiber_g: 4
+    energyKcal: 428
+    energyKj: 1791
+    protein_g: 19.1
+    fat_g: 24.2
+    satFat_g: 10.6
+    carbs_g: 35.5
+    fiber_g: 3.9
     sugar_g: 4
     sodium_mg: 425
-    availableCarb_g: 32.8
+    availableCarb_g: 31.6
   glycemic:
-    gi: 58
-    gl: 19
+    gi: 57
+    gl: 18
     giBand: medium
     glBand: low
     glBasis: meal
@@ -164,19 +164,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 44.3
-    lim: 16.2
+    nrf: 28.6
+    nr: 45.4
+    lim: 16.8
     penalties:
-      satFat: 11.9
+      satFat: 12.4
       freeSugar: 0.1
-      sodium: 4.2
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 33
+        pct: 34
       - name: "brown rice"
-        pct: 27
+        pct: 26
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -203,35 +203,36 @@ nutrition:
     iron: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 57.3
-    ultraProcessedPct: 9.4
+    minimallyProcessedPct: 56.7
+    ultraProcessedPct: 9.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.08
+    load: 6.407
     ratios:
-      oligos: 5.776
+      oligos: 5.78
       fructose: 0.156
-      polyols: 0.361
+      polyols: 1.007
       lactose: 0.09
     perServing:
-      fructan_g: 0.996
+      fructan_g: 0.997
       gos_g: 0.224
       excessFructose_g: 0.023
       lactose_g: 0.09
-      sorbitol_g: 0.002
-      mannitol_g: 0.07
+      sorbitol_g: 0.04
+      mannitol_g: 0.363
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

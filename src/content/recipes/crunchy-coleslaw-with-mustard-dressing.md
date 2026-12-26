@@ -92,16 +92,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 65
-    energyKj: 272
+    energyKcal: 64
+    energyKj: 268
     protein_g: 3
     fat_g: 2.9
     satFat_g: 0.5
-    carbs_g: 7.6
+    carbs_g: 7.7
     fiber_g: 2.8
     sugar_g: 4.2
     sodium_mg: 75
-    availableCarb_g: 4.9
+    availableCarb_g: 5
   glycemic:
     gi: 30
     gl: 1
@@ -109,7 +109,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 52
   nutriScore:
     grade: A
     points: -5
@@ -124,13 +124,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 139.3
-    nr: 150.3
-    lim: 11
+    nrf: 141.2
+    nr: 152.3
+    lim: 11.1
     penalties:
       satFat: 3.7
-      freeSugar: 2.2
-      sodium: 5
+      freeSugar: 2.3
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "sunflower seeds"
@@ -155,22 +155,22 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.896
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.616
     ratios:
-      oligos: 0.481
+      oligos: 0.484
       fructose: 0.315
-      polyols: 0.209
-      lactose: 0.261
+      polyols: 0.859
+      lactose: 0.4
     perServing:
-      fructan_g: 0.097
+      fructan_g: 0.098
       gos_g: 0.011
       excessFructose_g: 0.047
-      lactose_g: 0.261
-      sorbitol_g: 0.029
-      mannitol_g: 0.055
+      lactose_g: 0.4
+      sorbitol_g: 0.058
+      mannitol_g: 0.285
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -178,7 +178,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -119,13 +119,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1094
+    energyKcal: 269
+    energyKj: 1124
     protein_g: 10.2
     fat_g: 12.6
     satFat_g: 2.4
-    carbs_g: 36.4
-    fiber_g: 12.6
+    carbs_g: 37.7
+    fiber_g: 13.9
     sugar_g: 17.8
     sodium_mg: 64
     availableCarb_g: 18.1
@@ -144,28 +144,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 9
     band: excellent
-    nrf: 125.6
-    nr: 138.1
-    lim: 12.5
+    nrf: 124
+    nr: 136.1
+    lim: 12.1
     penalties:
-      satFat: 4.6
-      freeSugar: 6.9
-      sodium: 1.1
+      satFat: 4.4
+      freeSugar: 6.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "avocados"
         pct: 46
       - name: "cauliflowers"
-        pct: 36
+        pct: 35
       - name: "raw honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -195,14 +195,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 65.081
+    load: 65.095
     ratios:
-      oligos: 4.85
+      oligos: 4.878
       fructose: 6.29
       polyols: 56.366
       lactose: 0
     perServing:
-      fructan_g: 0.898
+      fructan_g: 0.904
       gos_g: 0.072
       excessFructose_g: 0.943
       lactose_g: 0

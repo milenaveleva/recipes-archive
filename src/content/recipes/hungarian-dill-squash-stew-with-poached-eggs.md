@@ -144,19 +144,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 1001
-    protein_g: 12.8
+    energyKcal: 234
+    energyKj: 979
+    protein_g: 12.5
     fat_g: 13.3
     satFat_g: 2.5
-    carbs_g: 19.3
-    fiber_g: 4.7
-    sugar_g: 8.1
+    carbs_g: 18.3
+    fiber_g: 4.5
+    sugar_g: 7.4
     sodium_mg: 97
-    availableCarb_g: 14.6
+    availableCarb_g: 13.8
   glycemic:
     gi: 31
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
@@ -169,18 +169,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 8
     band: high
-    nrf: 70.7
-    nr: 78.3
-    lim: 7.6
+    nrf: 69.7
+    nr: 77.5
+    lim: 7.7
     penalties:
-      satFat: 5.3
+      satFat: 5.4
       freeSugar: 0.5
       sodium: 1.8
     coverage: 1
@@ -188,7 +188,7 @@ nutrition:
       - name: "eggs"
         pct: 30
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
       - name: "shredded summer squash"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,8 +200,8 @@ nutrition:
     vitB6: 38
     selenium: 33
     copper: 28
-    vitE: 27
     choline: 25
+    vitE: 22
     folate: 22
     pantothenicAcid: 20
     phosphorus: 20
@@ -214,22 +214,22 @@ nutrition:
     thiamin: 14
     niacin: 10
   processing:
-    minimallyProcessedPct: 90.7
-    ultraProcessedPct: 9.3
+    minimallyProcessedPct: 91
+    ultraProcessedPct: 9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.089
+    load: 9.078
     ratios:
-      oligos: 7.134
+      oligos: 7.123
       fructose: 3.808
-      polyols: 0.011
+      polyols: 0.012
       lactose: 0.09
     perServing:
-      fructan_g: 1.318
+      fructan_g: 1.315
       gos_g: 0.179
       excessFructose_g: 0.571
       lactose_g: 0.09
@@ -241,7 +241,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

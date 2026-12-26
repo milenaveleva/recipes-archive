@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp sesame seeds
@@ -112,18 +112,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1948
-    protein_g: 16.5
+    energyKcal: 459
+    energyKj: 1921
+    protein_g: 16
     fat_g: 28
-    satFat_g: 10.1
+    satFat_g: 10.3
     carbs_g: 40.3
     fiber_g: 8.7
     sugar_g: 7.7
-    sodium_mg: 945
+    sodium_mg: 944
     availableCarb_g: 31.4
   glycemic:
-    gi: 64
+    gi: 65
     gl: 20
     giBand: medium
     glBand: medium
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 42.1
-    lim: 19.7
+    nrf: 22.7
+    nr: 42.8
+    lim: 20.2
     penalties:
-      satFat: 10.8
+      satFat: 11.2
       freeSugar: 0
-      sodium: 8.8
-    coverage: 1
+      sodium: 8.9
+    coverage: 0.99
     energySources:
       - name: "feta"
         pct: 29
       - name: "extra virgin olive oil"
         pct: 26
       - name: "potatoes"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,13 +176,13 @@ nutrition:
     thiamin: 21
     niacin: 21
     calcium: 21
+    vitE: 19
     magnesium: 19
-    vitE: 17
     folate: 17
     vitK: 15
     iron: 14
   processing:
-    minimallyProcessedPct: 71
+    minimallyProcessedPct: 70.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,18 +190,18 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.429
+    load: 2.19
     ratios:
       oligos: 1.67
       fructose: 0.024
-      polyols: 0.825
-      lactose: 0.667
+      polyols: 0
+      lactose: 1.015
     perServing:
       fructan_g: 0.324
       gos_g: 0.043
       excessFructose_g: 0.004
-      lactose_g: 0.667
-      sorbitol_g: 0.165
+      lactose_g: 1.015
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

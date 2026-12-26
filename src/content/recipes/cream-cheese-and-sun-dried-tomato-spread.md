@@ -33,8 +33,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1788
+    energyKcal: 433
+    energyKj: 1813
     protein_g: 10.1
     fat_g: 37.9
     satFat_g: 20.5
@@ -58,25 +58,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 8.5
-    nr: 36.6
-    lim: 28.1
+    nrf: 8.4
+    nr: 36.1
+    lim: 27.8
     penalties:
-      satFat: 24
+      satFat: 23.7
       freeSugar: 0
       sodium: 4.1
     coverage: 1
     energySources:
       - name: "plain cream cheese"
-        pct: 81
+        pct: 80
       - name: "sun-dried tomatoes in oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -91,7 +91,7 @@ nutrition:
     vitE: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 18.7
+    minimallyProcessedPct: 19.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -99,16 +99,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.498
+    load: 7.9
     ratios:
       oligos: 0.087
-      fructose: 4.673
+      fructose: 6.075
       polyols: 0
       lactose: 3.564
     perServing:
       fructan_g: 0.017
       gos_g: 0
-      excessFructose_g: 0.701
+      excessFructose_g: 0.911
       lactose_g: 3.564
       sorbitol_g: 0
       mannitol_g: 0

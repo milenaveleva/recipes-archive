@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 32 g capers, drained and patted dry
@@ -89,7 +89,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 40 ml lemon juice
@@ -136,7 +136,7 @@ ingredients:
     item: cherry tomatoes
     note: whole or halved
     grams: 120
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 30 g Niçoise olives, pitted
@@ -150,53 +150,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1384
-    protein_g: 18.9
-    fat_g: 24.1
-    satFat_g: 4.7
-    carbs_g: 10.1
-    fiber_g: 3.6
-    sugar_g: 1.8
-    sodium_mg: 360
-    availableCarb_g: 6.5
+    energyKcal: 309
+    energyKj: 1292
+    protein_g: 18.3
+    fat_g: 22.6
+    satFat_g: 4.6
+    carbs_g: 9.8
+    fiber_g: 3.5
+    sugar_g: 1.9
+    sodium_mg: 359
+    availableCarb_g: 6.3
   glycemic:
-    gi: 40
-    gl: 3
+    gi: 37
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 62
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37
-    nr: 48.9
-    lim: 12
+    nrf: 40.3
+    nr: 52.9
+    lim: 12.6
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 36
+        pct: 32
       - name: "extra-virgin olive oil"
-        pct: 23
+        pct: 25
       - name: "eggs"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -206,43 +206,43 @@ nutrition:
     niacin: 38
     pantothenicAcid: 38
     folate: 32
+    vitE: 31
     vitB6: 31
     vitD: 29
-    vitE: 29
     choline: 28
     riboflavin: 27
-    vitC: 21
+    vitC: 22
     phosphorus: 21
     copper: 21
-    vitA: 18
+    vitA: 19
     thiamin: 18
     manganese: 17
     potassium: 14
     zinc: 13
-    iron: 12
+    iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 1.193
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.265
     ratios:
-      oligos: 0.603
+      oligos: 0.604
       fructose: 0.755
-      polyols: 0.137
+      polyols: 0.208
       lactose: 0
     perServing:
       fructan_g: 0.07
       gos_g: 0.051
       excessFructose_g: 0.113
       lactose_g: 0
-      sorbitol_g: 0.033
-      mannitol_g: 0.022
+      sorbitol_g: 0.027
+      mannitol_g: 0.015
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -252,6 +252,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

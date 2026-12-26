@@ -126,7 +126,7 @@ ingredients:
     milliliters: 1000
     fdcId: 84006159
     matchConfidence: high
-    eatenFraction: 0.05
+    eatenFraction: 0.032
     cooking: fried
   - raw: 74 g honey
     group: Topping & Filling
@@ -158,10 +158,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 152
-    energyKj: 635
+    energyKcal: 143
+    energyKj: 599
     protein_g: 2
-    fat_g: 5.8
+    fat_g: 4.7
     satFat_g: 0.6
     carbs_g: 23.5
     fiber_g: 0.8
@@ -177,41 +177,41 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 60
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -1.3
-    nr: 15.9
-    lim: 17.2
+    nrf: -2.6
+    nr: 15.4
+    lim: 18
     penalties:
-      satFat: 2.1
-      freeSugar: 14.7
+      satFat: 1.9
+      freeSugar: 15.5
       sodium: 0.5
     coverage: 1
     energySources:
-      - name: "canola oil"
-        pct: 28
       - name: "brown rice flour"
-        pct: 26
+        pct: 28
       - name: "strawberry jam"
-        pct: 24
+        pct: 25
+      - name: "canola oil"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
     thiamin: 10
   processing:
-    minimallyProcessedPct: 73.7
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 72.4
+    ultraProcessedPct: 2.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1094
+    energyKcal: 274
+    energyKj: 1147
     protein_g: 1.1
     fat_g: 0.2
     satFat_g: 0
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -19.9
-    nr: 23.2
-    lim: 43.1
+    nrf: -19
+    nr: 22.2
+    lim: 41.2
     penalties:
       satFat: 0.1
-      freeSugar: 42.8
+      freeSugar: 40.9
       sodium: 0.3
     coverage: 0.56
     energySources:
       - name: "raw honey"
-        pct: 49
+        pct: 51
       - name: "wild blueberry juice"
-        pct: 42
+        pct: 39
       - name: "fresh lemon juice"
-        pct: 5
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -140,16 +140,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.2
+    load: 19.638
     ratios:
       oligos: 0.105
-      fructose: 21.147
+      fructose: 19.586
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.021
       gos_g: 0
-      excessFructose_g: 3.172
+      excessFructose_g: 2.938
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -158,7 +158,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -135,24 +135,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2174
-    protein_g: 25.9
-    fat_g: 22.5
+    energyKcal: 502
+    energyKj: 2102
+    protein_g: 25.7
+    fat_g: 22.4
     satFat_g: 3.6
-    carbs_g: 52.9
-    fiber_g: 4.7
-    sugar_g: 4.6
+    carbs_g: 51.7
+    fiber_g: 4.6
+    sugar_g: 4.5
     sodium_mg: 932
-    availableCarb_g: 48.2
+    availableCarb_g: 47.1
   glycemic:
     gi: 66
-    gl: 32
+    gl: 31
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: C
     points: 3
@@ -167,21 +167,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 38.7
-    lim: 11.7
+    nrf: 27.9
+    nr: 39.9
+    lim: 12.1
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0.4
-      sodium: 7.8
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 23
-      - name: "brown rice"
-        pct: 21
+        pct: 24
       - name: "whole-wheat flour"
         pct: 21
+      - name: "brown rice"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -203,25 +203,25 @@ nutrition:
     calcium: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 76.3
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 76.4
+    ultraProcessedPct: 6.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.527
+    load: 4.636
     ratios:
-      oligos: 3.903
+      oligos: 3.907
       fructose: 0.857
       polyols: 0
-      lactose: 0.391
+      lactose: 0.6
     perServing:
       fructan_g: 0.787
-      gos_g: 0.161
+      gos_g: 0.162
       excessFructose_g: 0.129
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -68,14 +68,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 475
+    energyKcal: 119
+    energyKj: 497
     protein_g: 3.8
     fat_g: 8.8
     satFat_g: 1.6
     carbs_g: 6.5
     fiber_g: 0.8
-    sugar_g: 1.3
+    sugar_g: 1.2
     sodium_mg: 4
     availableCarb_g: 5.8
   glycemic:
@@ -100,13 +100,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.2
-    nr: 36.3
-    lim: 7
+    nrf: 27.9
+    nr: 34.6
+    lim: 6.7
     penalties:
-      satFat: 6.9
+      satFat: 6.6
       freeSugar: 0
-      sodium: 0.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -146,7 +146,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

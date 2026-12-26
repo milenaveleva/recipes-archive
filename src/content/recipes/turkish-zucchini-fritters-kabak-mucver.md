@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: quick oats
     grams: 30
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: fried
   - raw: 2 eggs
@@ -92,6 +92,7 @@ ingredients:
     milliliters: 44.3604
     fdcId: 171017
     matchConfidence: high
+    eatenFraction: 0.361
     cooking: fried
   - raw: 1 pinch salt
     group: Pantry staples
@@ -115,86 +116,88 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 976
-    protein_g: 8.8
-    fat_g: 17.9
-    satFat_g: 4.9
-    carbs_g: 10.5
-    fiber_g: 2.1
+    energyKcal: 172
+    energyKj: 721
+    protein_g: 8.5
+    fat_g: 11.3
+    satFat_g: 4.2
+    carbs_g: 10.1
+    fiber_g: 2
     sugar_g: 3.2
     sodium_mg: 452
-    availableCarb_g: 8.4
+    availableCarb_g: 8.1
   glycemic:
-    gi: 33
-    gl: 3
+    gi: 32
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 53
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 31.6
-    nr: 50.6
-    lim: 18.9
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 55.7
+    lim: 23.7
     penalties:
-      satFat: 10.5
+      satFat: 12.3
       freeSugar: 0
-      sodium: 8.4
+      sodium: 11.4
     coverage: 1
     energySources:
-      - name: "sunflower oil"
-        pct: 39
       - name: "white brined cheese"
-        pct: 23
+        pct: 31
       - name: "eggs"
-        pct: 15
+        pct: 20
+      - name: "sunflower oil"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 55
-    vitE: 31
     riboflavin: 27
-    selenium: 20
+    selenium: 21
     vitC: 19
+    manganese: 17
     vitB12: 16
-    vitB6: 14
-    pantothenicAcid: 13
+    vitB6: 15
+    pantothenicAcid: 14
+    phosphorus: 14
     choline: 13
-    phosphorus: 12
-    zinc: 11
+    zinc: 13
+    vitE: 11
+    copper: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 76.8
+    minimallyProcessedPct: 69
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.727
+    load: 5.735
     ratios:
-      oligos: 4.949
+      oligos: 4.957
       fructose: 1.55
       polyols: 0
       lactose: 0.006
     perServing:
-      fructan_g: 0.934
-      gos_g: 0.073
+      fructan_g: 0.937
+      gos_g: 0.072
       excessFructose_g: 0.232
       lactose_g: 0.006
       sorbitol_g: 0
@@ -203,12 +206,17 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

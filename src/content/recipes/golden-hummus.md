@@ -114,7 +114,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch garlic powder
@@ -128,16 +128,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1616
-    protein_g: 14.5
+    energyKcal: 384
+    energyKj: 1607
+    protein_g: 14.4
     fat_g: 20.5
     satFat_g: 2.8
-    carbs_g: 40.9
+    carbs_g: 39.8
     fiber_g: 8.5
-    sugar_g: 8.3
-    sodium_mg: 33
-    availableCarb_g: 32.4
+    sugar_g: 8.1
+    sodium_mg: 32
+    availableCarb_g: 31.3
   glycemic:
     gi: 37
     gl: 12
@@ -145,7 +145,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -3
@@ -160,19 +160,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 33.1
-    lim: 5.8
+    nrf: 27.4
+    nr: 33.2
+    lim: 5.9
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 1.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 44
+        pct: 46
       - name: "chickpeas"
-        pct: 42
+        pct: 39
       - name: "olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,6 +191,7 @@ nutrition:
     magnesium: 14
     pantothenicAcid: 13
     calcium: 12
+    selenium: 12
     vitC: 11
   processing:
     minimallyProcessedPct: 100
@@ -201,16 +202,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.088
+    load: 8.093
     ratios:
       oligos: 7.363
-      fructose: 1.45
+      fructose: 1.461
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.205
       gos_g: 0.787
-      excessFructose_g: 0.218
+      excessFructose_g: 0.219
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

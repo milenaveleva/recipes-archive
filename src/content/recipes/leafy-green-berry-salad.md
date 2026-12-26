@@ -119,8 +119,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 606
-    energyKj: 2535
+    energyKcal: 613
+    energyKj: 2566
     protein_g: 9.9
     fat_g: 3
     satFat_g: 0.4
@@ -144,16 +144,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 9
     band: excellent
-    nrf: 95.6
-    nr: 103.9
-    lim: 8.3
+    nrf: 94.4
+    nr: 102.6
+    lim: 8.2
     penalties:
       satFat: 0.3
       freeSugar: 7.7
@@ -161,11 +161,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "mixed berries"
-        pct: 24
+        pct: 22
       - name: "banana, sliced"
-        pct: 17
+        pct: 18
       - name: "mango, diced"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -197,18 +197,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 53.869
+    load: 53.953
     ratios:
       oligos: 8.252
       fructose: 49.742
-      polyols: 0
+      polyols: 0.084
       lactose: 0
     perServing:
       fructan_g: 1.541
       gos_g: 0.109
       excessFructose_g: 7.461
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

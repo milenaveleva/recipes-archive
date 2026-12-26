@@ -56,7 +56,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 red bell pepper
@@ -103,18 +103,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1370
-    protein_g: 20.5
+    energyKcal: 312
+    energyKj: 1307
+    protein_g: 16.7
     fat_g: 17.5
-    satFat_g: 2.7
-    carbs_g: 24.5
+    satFat_g: 2.9
+    carbs_g: 24.4
     fiber_g: 4.1
-    sugar_g: 10.6
-    sodium_mg: 893
-    availableCarb_g: 19.7
+    sugar_g: 10.5
+    sodium_mg: 892
+    availableCarb_g: 19.6
   glycemic:
-    gi: 15
+    gi: 16
     gl: 3
     giBand: low
     glBand: low
@@ -135,21 +135,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.2
-    nr: 99.3
-    lim: 16.1
+    nrf: 83.7
+    nr: 100.9
+    lim: 17.2
     penalties:
-      satFat: 4.1
+      satFat: 4.6
       freeSugar: 0.2
-      sodium: 11.9
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 36
+        pct: 39
       - name: "black mussels in the shell"
-        pct: 33
+        pct: 28
       - name: "canned chopped tomatoes"
-        pct: 12
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,8 +158,8 @@ nutrition:
     vitC: 127
     selenium: 96
     copper: 48
-    iron: 38
-    vitE: 37
+    iron: 37
+    vitE: 35
     niacin: 33
     vitB6: 33
     riboflavin: 32
@@ -174,7 +174,7 @@ nutrition:
     magnesium: 18
     vitK: 16
   processing:
-    minimallyProcessedPct: 82
+    minimallyProcessedPct: 80.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,15 +182,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.353
+    load: 13.363
     ratios:
-      oligos: 11.812
+      oligos: 11.821
       fructose: 2.95
       polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 2.27
-      gos_g: 0.092
+      gos_g: 0.094
       excessFructose_g: 0.442
       lactose_g: 0
       sorbitol_g: 0.027
@@ -199,12 +199,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp paprika
@@ -155,16 +155,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2428
-    protein_g: 21.4
+    energyKcal: 566
+    energyKj: 2369
+    protein_g: 21.3
     fat_g: 27.4
     satFat_g: 6.2
-    carbs_g: 67.5
+    carbs_g: 66.6
     fiber_g: 15.9
-    sugar_g: 7.2
+    sugar_g: 7
     sodium_mg: 472
-    availableCarb_g: 51.6
+    availableCarb_g: 50.7
   glycemic:
     gi: 48
     gl: 25
@@ -172,7 +172,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 35
   nutriScore:
     grade: A
     points: -1
@@ -187,21 +187,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31
-    nr: 40.7
-    lim: 9.8
+    nrf: 31.7
+    nr: 41.7
+    lim: 10
     penalties:
-      satFat: 5.3
+      satFat: 5.5
       freeSugar: 0.9
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
-      - name: "whole-wheat tortillas"
-        pct: 37
       - name: "tahini"
-        pct: 35
+        pct: 37
+      - name: "whole-wheat tortillas"
+        pct: 36
       - name: "chickpeas"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -210,8 +210,8 @@ nutrition:
     thiamin: 96
     manganese: 95
     folate: 65
+    selenium: 62
     phosphorus: 48
-    selenium: 48
     niacin: 38
     riboflavin: 37
     zinc: 36
@@ -225,7 +225,7 @@ nutrition:
     potassium: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 62.6
+    minimallyProcessedPct: 64
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -233,16 +233,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.313
+    load: 8.319
     ratios:
       oligos: 7.921
-      fructose: 0.67
+      fructose: 0.683
       polyols: 0.115
       lactose: 0
     perServing:
       fructan_g: 1.284
       gos_g: 0.905
-      excessFructose_g: 0.1
+      excessFructose_g: 0.102
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0

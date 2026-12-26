@@ -159,19 +159,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 638
-    energyKj: 2669
-    protein_g: 25.5
-    fat_g: 13.8
+    energyKcal: 590
+    energyKj: 2468
+    protein_g: 25
+    fat_g: 13.7
     satFat_g: 2.2
-    carbs_g: 106.6
-    fiber_g: 21.1
-    sugar_g: 20.8
+    carbs_g: 101.8
+    fiber_g: 20.7
+    sugar_g: 19.4
     sodium_mg: 210
-    availableCarb_g: 85.5
+    availableCarb_g: 81.1
   glycemic:
-    gi: 63
-    gl: 54
+    gi: 62
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
@@ -179,33 +179,33 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 7
     band: high
-    nrf: 58.8
-    nr: 62
-    lim: 3.3
+    nrf: 62.4
+    nr: 65.9
+    lim: 3.5
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 0.93
     energySources:
       - name: "whole-wheat flour"
-        pct: 58
+        pct: 57
       - name: "beetroot"
-        pct: 13
+        pct: 12
       - name: "sunflower oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -222,16 +222,16 @@ nutrition:
     iron: 41
     niacin: 40
     vitB6: 38
-    vitE: 35
     potassium: 32
+    vitE: 31
     riboflavin: 30
     pantothenicAcid: 26
     choline: 20
     vitA: 18
     calcium: 10
   processing:
-    minimallyProcessedPct: 97.4
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 2.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -255,13 +255,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

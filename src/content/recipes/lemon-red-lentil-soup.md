@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 360 g carrots, peeled and sliced
@@ -116,29 +116,29 @@ ingredients:
     item: zest of 1 lemon
     note: optional
     grams: 2
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 689
-    energyKj: 2881
-    protein_g: 30.8
+    energyKcal: 644
+    energyKj: 2694
+    protein_g: 30
     fat_g: 16.9
-    satFat_g: 2.4
-    carbs_g: 108.5
-    fiber_g: 20.8
-    sugar_g: 21.7
+    satFat_g: 2.7
+    carbs_g: 103.5
+    fiber_g: 20.3
+    sugar_g: 20.6
     sodium_mg: 609
-    availableCarb_g: 86.8
+    availableCarb_g: 82.4
   glycemic:
     gi: 34
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -1
@@ -153,29 +153,29 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.5
-    nr: 67.2
-    lim: 6.7
+    nrf: 63.6
+    nr: 71
+    lim: 7.3
     penalties:
-      satFat: 1.8
-      freeSugar: 1.1
-      sodium: 3.8
+      satFat: 2.1
+      freeSugar: 1.2
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "red lentils"
         pct: 58
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 19
       - name: "carrots"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 153
     copper: 127
     manganese: 114
-    vitK: 57
-    iron: 49
+    vitK: 56
+    iron: 48
     thiamin: 41
     vitB6: 40
     folate: 39
@@ -183,14 +183,14 @@ nutrition:
     potassium: 33
     phosphorus: 32
     vitC: 29
-    vitE: 25
     magnesium: 25
+    vitE: 23
     riboflavin: 20
     niacin: 20
     pantothenicAcid: 14
     calcium: 13
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 96.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,19 +198,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.738
+    load: 38.993
     ratios:
-      oligos: 34.147
-      fructose: 0.881
-      polyols: 6.3
+      oligos: 34.855
+      fructose: 0.876
+      polyols: 7.4
       lactose: 0
     perServing:
-      fructan_g: 5.974
-      gos_g: 1.37
-      excessFructose_g: 0.132
+      fructan_g: 5.975
+      gos_g: 1.51
+      excessFructose_g: 0.131
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 1.26
+      sorbitol_g: 0.193
+      mannitol_g: 2.767
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -220,7 +220,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

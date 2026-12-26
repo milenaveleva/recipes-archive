@@ -104,9 +104,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 g basil, fresh
@@ -131,16 +131,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1920
-    protein_g: 21.4
-    fat_g: 32.5
-    satFat_g: 12.6
-    carbs_g: 23.8
+    energyKcal: 468
+    energyKj: 1956
+    protein_g: 20.6
+    fat_g: 33.4
+    satFat_g: 12.8
+    carbs_g: 23.7
     fiber_g: 4.2
     sugar_g: 10
     sodium_mg: 721
-    availableCarb_g: 18.4
+    availableCarb_g: 18.3
   glycemic:
     gi: 27
     gl: 5
@@ -156,36 +156,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 9
     band: excellent
-    nrf: 90.3
-    nr: 111
-    lim: 20.8
+    nrf: 88.4
+    nr: 109.1
+    lim: 20.7
     penalties:
       satFat: 13.7
       freeSugar: 0.2
-      sodium: 6.8
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 18
-      - name: "Parmesan"
+        pct: 19
+      - name: "pine nuts"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 284
     manganese: 61
+    vitE: 46
     riboflavin: 46
     vitA: 45
-    vitE: 43
     vitB6: 43
     copper: 35
     vitK: 34
@@ -199,11 +199,11 @@ nutrition:
     thiamin: 18
     magnesium: 18
     pantothenicAcid: 16
-    iron: 16
+    iron: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 42.1
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 44.5
+    ultraProcessedPct: 7.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -230,7 +230,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

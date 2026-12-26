@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp chopped coriander, fresh
@@ -137,16 +137,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 584
+    energyKcal: 145
+    energyKj: 607
     protein_g: 11.1
     fat_g: 9.7
-    satFat_g: 1.8
-    carbs_g: 3.9
+    satFat_g: 1.9
+    carbs_g: 4.1
     fiber_g: 1.9
     sugar_g: 1.7
     sodium_mg: 367
-    availableCarb_g: 2
+    availableCarb_g: 2.2
   glycemic:
     gi: 14
     gl: 0
@@ -162,28 +162,28 @@ nutrition:
     version: "2023"
     coverage: 0.87
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 68.3
-    lim: 19.1
+    nrf: 47.3
+    nr: 66
+    lim: 18.7
     penalties:
       satFat: 7.5
       freeSugar: 0.2
-      sodium: 11.4
+      sodium: 11
     coverage: 0.87
     energySources:
       - name: "firm tofu"
-        pct: 44
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 21
       - name: "egg"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -197,7 +197,7 @@ nutrition:
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 53.6
+    minimallyProcessedPct: 52.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -205,29 +205,29 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.09
+    load: 3.195
     ratios:
       oligos: 2.836
       fructose: 0.109
       polyols: 0.008
-      lactose: 0.391
+      lactose: 0.6
     perServing:
       fructan_g: 0.515
       gos_g: 0.083
       excessFructose_g: 0.016
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0
       mannitol_g: 0.001
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

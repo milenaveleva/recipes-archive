@@ -100,8 +100,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 883
+    energyKcal: 217
+    energyKj: 909
     protein_g: 10
     fat_g: 6
     satFat_g: 2.4
@@ -132,19 +132,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.7
-    nr: 63.9
-    lim: 12.2
+    nrf: 50.2
+    nr: 62.1
+    lim: 11.9
     penalties:
-      satFat: 5.6
-      freeSugar: 5.9
+      satFat: 5.5
+      freeSugar: 5.7
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 41
+        pct: 40
       - name: "mango"
-        pct: 35
+        pct: 36
       - name: "Medjool date"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,17 +172,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.616
+    load: 24.243
     ratios:
       oligos: 0.269
       fructose: 22.083
-      polyols: 0.225
-      lactose: 2.347
+      polyols: 0.226
+      lactose: 3.6
     perServing:
       fructan_g: 0.037
       gos_g: 0.033
       excessFructose_g: 3.312
-      lactose_g: 2.347
+      lactose_g: 3.6
       sorbitol_g: 0.045
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

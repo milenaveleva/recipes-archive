@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -185,24 +185,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 759
-    energyKj: 3177
-    protein_g: 32.9
-    fat_g: 22.1
+    energyKcal: 749
+    energyKj: 3136
+    protein_g: 32
+    fat_g: 22
     satFat_g: 3.9
-    carbs_g: 118.9
-    fiber_g: 17.3
-    sugar_g: 9
+    carbs_g: 116.6
+    fiber_g: 21.2
+    sugar_g: 8.9
     sodium_mg: 874
-    availableCarb_g: 101
+    availableCarb_g: 95.2
   glycemic:
-    gi: 46
-    gl: 46
+    gi: 45
+    gl: 43
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 35
   nutriScore:
     grade: B
     points: 1
@@ -215,23 +215,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.3
-    nr: 46
-    lim: 7.8
+    nrf: 40.3
+    nr: 48.2
+    lim: 7.9
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0.2
-      sodium: 5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 35
+        pct: 34
       - name: "cashews"
-        pct: 25
+        pct: 27
       - name: "red lentils"
-        pct: 23
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -256,7 +256,7 @@ nutrition:
     choline: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 96.8
+    minimallyProcessedPct: 96.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -264,19 +264,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.681
+    load: 28.746
     ratios:
-      oligos: 27.916
+      oligos: 27.924
       fructose: 0.95
-      polyols: 0.581
+      polyols: 0.695
       lactose: 0
     perServing:
       fructan_g: 5.298
-      gos_g: 1.534
+      gos_g: 1.536
       excessFructose_g: 0.143
       lactose_g: 0
       sorbitol_g: 0.051
-      mannitol_g: 0.182
+      mannitol_g: 0.227
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -284,6 +284,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

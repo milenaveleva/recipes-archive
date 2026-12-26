@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 80
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 150 g whole-grain spelt flour
@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 170 ml still water
@@ -92,16 +92,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 400
-    protein_g: 3.5
-    fat_g: 1.7
+    energyKcal: 94
+    energyKj: 392
+    protein_g: 3.4
+    fat_g: 1.6
     satFat_g: 0.4
-    carbs_g: 17.4
-    fiber_g: 2
+    carbs_g: 17.1
+    fiber_g: 1.9
     sugar_g: 3.4
     sodium_mg: 65
-    availableCarb_g: 15.4
+    availableCarb_g: 15.1
   glycemic:
     gi: 58
     gl: 9
@@ -109,7 +109,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 46
   nutriScore:
     grade: C
     points: 3
@@ -117,25 +117,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.5
-    nr: 42.3
-    lim: 10.7
+    score: 5
+    band: moderate
+    nrf: 32.6
+    nr: 43.6
+    lim: 10.9
     penalties:
       satFat: 2.1
-      freeSugar: 5.7
+      freeSugar: 5.8
       sodium: 3
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 46
+        pct: 47
       - name: "rolled oats"
-        pct: 27
+        pct: 25
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -149,16 +149,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.773
+    load: 1.583
     ratios:
-      oligos: 0.728
-      fructose: 1.409
+      oligos: 0.737
+      fructose: 1.214
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.144
+      fructan_g: 0.148
       gos_g: 0.074
-      excessFructose_g: 0.211
+      excessFructose_g: 0.182
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -169,8 +169,15 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

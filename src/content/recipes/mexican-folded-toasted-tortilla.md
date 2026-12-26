@@ -66,13 +66,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2165
-    protein_g: 21.2
+    energyKcal: 503
+    energyKj: 2104
+    protein_g: 20.8
     fat_g: 26.4
     satFat_g: 10.9
-    carbs_g: 51.3
-    fiber_g: 12.3
+    carbs_g: 52
+    fiber_g: 12.9
     sugar_g: 2.1
     sodium_mg: 772
     availableCarb_g: 39
@@ -97,21 +97,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 40.2
-    lim: 17.4
+    nrf: 23.8
+    nr: 41.7
+    lim: 17.9
     penalties:
-      satFat: 10.5
+      satFat: 10.8
       freeSugar: 0.3
-      sodium: 6.5
+      sodium: 6.7
     coverage: 0.6
     energySources:
-      - name: "whole-wheat tortillas"
-        pct: 30
       - name: "cheddar"
+        pct: 30
+      - name: "whole-wheat tortillas"
         pct: 29
       - name: "canned beans in tomato sauce"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -134,8 +134,8 @@ nutrition:
     pantothenicAcid: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 11.8
-    ultraProcessedPct: 9.2
+    minimallyProcessedPct: 12.4
+    ultraProcessedPct: 9.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

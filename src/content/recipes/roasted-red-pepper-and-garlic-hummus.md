@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp Greek yogurt
@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 950
-    protein_g: 6.9
+    energyKcal: 225
+    energyKj: 940
+    protein_g: 6.8
     fat_g: 14
-    satFat_g: 2
-    carbs_g: 20.5
+    satFat_g: 2.2
+    carbs_g: 19.9
     fiber_g: 3.9
-    sugar_g: 4.5
+    sugar_g: 4.4
     sodium_mg: 13
-    availableCarb_g: 16.2
+    availableCarb_g: 15.6
   glycemic:
     gi: 38
     gl: 6
@@ -122,7 +122,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: -4
@@ -137,21 +137,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.6
-    nr: 58.5
-    lim: 4.9
+    nrf: 54.3
+    nr: 59.6
+    lim: 5.3
     penalties:
-      satFat: 4.4
+      satFat: 4.9
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 41
       - name: "chickpeas"
-        pct: 36
+        pct: 34
       - name: "tahini"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -159,10 +159,10 @@ nutrition:
     manganese: 51
     copper: 23
     folate: 19
+    vitE: 17
     vitB6: 17
-    vitE: 15
     thiamin: 13
-    iron: 12
+    iron: 11
     riboflavin: 10
   processing:
     minimallyProcessedPct: 100
@@ -173,17 +173,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.972
+    load: 9.026
     ratios:
       oligos: 8.698
-      fructose: 0.287
+      fructose: 0.288
       polyols: 0.067
-      lactose: 0.196
+      lactose: 0.3
     perServing:
       fructan_g: 1.623
       gos_g: 0.309
       excessFructose_g: 0.043
-      lactose_g: 0.196
+      lactose_g: 0.3
       sorbitol_g: 0.013
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

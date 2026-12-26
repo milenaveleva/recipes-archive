@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ¼ tsp black pepper, freshly ground
@@ -46,11 +46,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 446
-    protein_g: 1.1
+    energyKcal: 105
+    energyKj: 438
+    protein_g: 1
     fat_g: 7
-    satFat_g: 1
+    satFat_g: 1.1
     carbs_g: 11
     fiber_g: 3.2
     sugar_g: 5.4
@@ -66,7 +66,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -78,19 +78,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 120.3
-    nr: 128.1
-    lim: 7.8
+    nrf: 120.9
+    nr: 129.3
+    lim: 8.4
     penalties:
-      satFat: 4.5
+      satFat: 5.2
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 56
+        pct: 58
       - name: "carrots"
-        pct: 44
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -103,27 +103,27 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 8
+    band: high
     lowFodmap: false
-    load: 1.944
+    load: 3.949
     ratios:
-      oligos: 1.375
+      oligos: 1.388
       fructose: 0
-      polyols: 1.138
+      polyols: 3.254
       lactose: 0
     perServing:
-      fructan_g: 0.265
+      fructan_g: 0.268
       gos_g: 0.01
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.228
+      sorbitol_g: 0.122
+      mannitol_g: 1.18
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

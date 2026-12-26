@@ -69,7 +69,7 @@ ingredients:
     quantity: 1
     item: red chili
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 4 tbsp gochujang (Korean chili paste)
@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -154,19 +154,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2412
-    protein_g: 16.8
-    fat_g: 24.7
-    satFat_g: 3.7
-    carbs_g: 75.5
-    fiber_g: 8.7
-    sugar_g: 8.9
-    sodium_mg: 1199
-    availableCarb_g: 66.6
+    energyKcal: 527
+    energyKj: 2204
+    protein_g: 16.5
+    fat_g: 20.9
+    satFat_g: 3.2
+    carbs_g: 72.6
+    fiber_g: 8.6
+    sugar_g: 8.8
+    sodium_mg: 1200
+    availableCarb_g: 63.9
   glycemic:
     gi: 50
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -179,51 +179,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 19
-    nr: 32
-    lim: 13
+    score: 3
+    band: low
+    nrf: 20.9
+    nr: 34.5
+    lim: 13.6
     penalties:
-      satFat: 3.2
-      freeSugar: 0.7
-      sodium: 9
+      satFat: 3
+      freeSugar: 0.8
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "whole-wheat egg noodles"
-        pct: 53
+        pct: 55
       - name: "sunflower oil"
-        pct: 10
+        pct: 12
       - name: "sesame oil"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 122
-    vitK: 113
+    vitK: 114
     copper: 49
     riboflavin: 46
-    manganese: 40
+    manganese: 41
     niacin: 37
+    vitB6: 36
     iron: 36
-    vitB6: 35
     pantothenicAcid: 30
-    vitE: 29
     zinc: 25
     folate: 24
     phosphorus: 24
+    vitE: 22
     magnesium: 21
     choline: 20
     thiamin: 15
     potassium: 14
+    vitC: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -231,19 +232,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.124
+    load: 10.144
     ratios:
-      oligos: 9.723
-      fructose: 0.246
-      polyols: 0.558
+      oligos: 9.739
+      fructose: 0.261
+      polyols: 0.549
       lactose: 0
     perServing:
       fructan_g: 1.922
-      gos_g: 0.078
-      excessFructose_g: 0.037
+      gos_g: 0.081
+      excessFructose_g: 0.039
       lactose_g: 0
-      sorbitol_g: 0.103
-      mannitol_g: 0.12
+      sorbitol_g: 0.088
+      mannitol_g: 0.131
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

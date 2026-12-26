@@ -73,9 +73,9 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -137,19 +137,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 947
-    energyKj: 3961
-    protein_g: 38.8
-    fat_g: 55.9
-    satFat_g: 15.7
-    carbs_g: 79.6
-    fiber_g: 18.5
-    sugar_g: 20.1
-    sodium_mg: 1635
-    availableCarb_g: 61
+    energyKcal: 936
+    energyKj: 3915
+    protein_g: 37.7
+    fat_g: 56.9
+    satFat_g: 16.2
+    carbs_g: 77.1
+    fiber_g: 17.7
+    sugar_g: 19
+    sodium_mg: 1634
+    availableCarb_g: 59.3
   glycemic:
     gi: 44
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     glBasis: portion
@@ -157,7 +157,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 0.96
@@ -170,18 +170,18 @@ nutrition:
     score: 5
     band: moderate
     nrf: 38.4
-    nr: 54.7
-    lim: 16.3
+    nr: 55.2
+    lim: 16.8
     penalties:
-      satFat: 8.3
+      satFat: 8.7
       freeSugar: 0.5
-      sodium: 7.5
+      sodium: 7.6
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
       - name: "feta cheese"
-        pct: 21
+        pct: 22
       - name: "whole-wheat pitas"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,13 +194,13 @@ nutrition:
     riboflavin: 91
     selenium: 80
     thiamin: 77
-    vitE: 68
+    vitE: 72
     zinc: 63
     phosphorus: 60
     vitB6: 57
     vitB12: 53
     magnesium: 53
-    iron: 52
+    iron: 51
     niacin: 48
     folate: 48
     pantothenicAcid: 42
@@ -209,7 +209,7 @@ nutrition:
     vitA: 26
     choline: 18
   processing:
-    minimallyProcessedPct: 60.7
+    minimallyProcessedPct: 59.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -217,11 +217,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.738
+    load: 25.39
     ratios:
       oligos: 21.973
       fructose: 6.75
-      polyols: 0.751
+      polyols: 0.054
       lactose: 0.031
     perServing:
       fructan_g: 4.144
@@ -229,7 +229,7 @@ nutrition:
       excessFructose_g: 1.013
       lactose_g: 0.031
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

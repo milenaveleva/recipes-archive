@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 223 g honey
@@ -97,11 +97,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1153
+    energyKcal: 282
+    energyKj: 1178
     protein_g: 4
     fat_g: 11.9
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 40.7
     fiber_g: 2.1
     sugar_g: 16.4
@@ -117,32 +117,32 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 3
-    nr: 17.8
-    lim: 14.8
+    nr: 17.7
+    lim: 14.7
     penalties:
-      satFat: 3
-      freeSugar: 9.5
-      sodium: 2.4
+      satFat: 3.1
+      freeSugar: 9.3
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 20
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,6 +151,7 @@ nutrition:
     vitB6: 18
     niacin: 11
     magnesium: 11
+    vitE: 10
     thiamin: 10
     pantothenicAcid: 10
     phosphorus: 10
@@ -163,18 +164,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.808
+    load: 5.825
     ratios:
       oligos: 0.59
       fructose: 5.513
-      polyols: 0
+      polyols: 0.017
       lactose: 0
     perServing:
       fructan_g: 0.108
       gos_g: 0.027
       excessFructose_g: 0.827
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

@@ -156,16 +156,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 638
-    energyKj: 2667
-    protein_g: 24.8
-    fat_g: 49.6
-    satFat_g: 8.1
-    carbs_g: 34.1
-    fiber_g: 12.7
-    sugar_g: 14.1
+    energyKcal: 652
+    energyKj: 2726
+    protein_g: 24.1
+    fat_g: 49.3
+    satFat_g: 8
+    carbs_g: 34.7
+    fiber_g: 13.7
+    sugar_g: 14
     sodium_mg: 401
-    availableCarb_g: 21.4
+    availableCarb_g: 21.1
   glycemic:
     gi: 33
     gl: 7
@@ -173,7 +173,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 28
   nutriScore:
     grade: A
     points: 0
@@ -181,24 +181,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 53.5
-    lim: 11
+    nrf: 41.9
+    nr: 52.7
+    lim: 10.7
     penalties:
-      satFat: 6.3
-      freeSugar: 2
+      satFat: 6.2
+      freeSugar: 1.9
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 40
+        pct: 42
       - name: "avocado"
         pct: 17
       - name: "slivered almonds"
@@ -233,16 +233,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.146
+    load: 6.141
     ratios:
-      oligos: 4.311
-      fructose: 3.553
+      oligos: 4.312
+      fructose: 3.54
       polyols: 0.117
       lactose: 0
     perServing:
       fructan_g: 0.834
       gos_g: 0.267
-      excessFructose_g: 0.533
+      excessFructose_g: 0.531
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0

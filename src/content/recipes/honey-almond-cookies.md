@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ cup raw honey
@@ -80,8 +80,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 435
+    energyKcal: 108
+    energyKj: 451
     protein_g: 2.1
     fat_g: 5.8
     satFat_g: 0.5
@@ -105,25 +105,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 35.8
-    lim: 19.8
+    nrf: 15.5
+    nr: 34.6
+    lim: 19.1
     penalties:
-      satFat: 2.5
-      freeSugar: 16.8
+      satFat: 2.4
+      freeSugar: 16.2
       sodium: 0.5
     coverage: 0.92
     energySources:
       - name: "almond flour"
-        pct: 55
+        pct: 54
       - name: "raw honey"
-        pct: 31
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -140,7 +140,7 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.79
+    load: 3.791
     ratios:
       oligos: 0.228
       fructose: 3.676
@@ -158,6 +158,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

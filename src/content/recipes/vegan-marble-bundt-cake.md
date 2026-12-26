@@ -108,8 +108,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1024
+    energyKcal: 244
+    energyKj: 1023
     protein_g: 5
     fat_g: 8
     satFat_g: 1
@@ -141,7 +141,7 @@ nutrition:
     band: poor
     nrf: 13.8
     nr: 29.8
-    lim: 15.9
+    lim: 16
     penalties:
       satFat: 2
       freeSugar: 12.2
@@ -149,11 +149,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 43
+      - name: "honey"
+        pct: 25
       - name: "sunflower oil"
         pct: 24
-      - name: "honey"
-        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -194,7 +194,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

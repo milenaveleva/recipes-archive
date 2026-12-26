@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 135
     milliliters: 147.868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g cocoa powder, sifted
@@ -96,15 +96,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1122
+    energyKcal: 274
+    energyKj: 1146
     protein_g: 5.4
-    fat_g: 20.1
-    satFat_g: 3
+    fat_g: 20
+    satFat_g: 3.2
     carbs_g: 19.1
     fiber_g: 2.9
     sugar_g: 14.8
-    sodium_mg: 74
+    sodium_mg: 73
     availableCarb_g: 16.1
   glycemic:
     gi: 55
@@ -127,12 +127,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.4
-    nr: 33.4
+    nrf: 16.2
+    nr: 33.2
     lim: 17
     penalties:
-      satFat: 5.6
-      freeSugar: 10.2
+      satFat: 5.8
+      freeSugar: 10
       sodium: 1.2
     coverage: 1
     energySources:
@@ -141,12 +141,12 @@ nutrition:
       - name: "almond flour"
         pct: 28
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 35
     copper: 34
-    vitE: 33
     manganese: 21
     magnesium: 14
     riboflavin: 13
@@ -159,7 +159,7 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.311
+    load: 6.312
     ratios:
       oligos: 0.305
       fructose: 6.107
@@ -177,9 +177,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

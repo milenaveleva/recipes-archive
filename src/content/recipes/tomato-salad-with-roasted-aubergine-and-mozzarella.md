@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g red bell pepper
@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 tbsp red wine vinegar
@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1949
-    protein_g: 22.3
-    fat_g: 34.4
-    satFat_g: 15.8
-    carbs_g: 20.2
-    fiber_g: 8.7
-    sugar_g: 11.9
-    sodium_mg: 992
-    availableCarb_g: 11.1
+    energyKcal: 470
+    energyKj: 1966
+    protein_g: 22.5
+    fat_g: 34.5
+    satFat_g: 16
+    carbs_g: 21.7
+    fiber_g: 8.4
+    sugar_g: 12.7
+    sodium_mg: 990
+    availableCarb_g: 12.8
   glycemic:
     gi: 10
     gl: 1
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 68.7
+    nrf: 44.8
+    nr: 71
     lim: 26.2
     penalties:
-      satFat: 16.9
+      satFat: 17
       freeSugar: 0
-      sodium: 9.3
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -148,20 +148,20 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "aubergine"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 105
+    vitC: 110
     vitB12: 71
     riboflavin: 45
-    vitA: 37
-    copper: 35
+    vitA: 42
+    copper: 36
+    vitE: 33
     calcium: 31
     zinc: 31
     manganese: 30
     phosphorus: 28
-    vitE: 27
     vitB6: 27
     folate: 25
     vitK: 23
@@ -172,26 +172,26 @@ nutrition:
     niacin: 14
     selenium: 13
   processing:
-    minimallyProcessedPct: 43.6
+    minimallyProcessedPct: 43.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.845
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.723
     ratios:
-      oligos: 0.029
-      fructose: 1.641
-      polyols: 1.189
+      oligos: 0.034
+      fructose: 0.615
+      polyols: 0.091
       lactose: 0
     perServing:
-      fructan_g: 0.006
+      fructan_g: 0.007
       gos_g: 0
       excessFructose_g: 0.246
       lactose_g: 0
-      sorbitol_g: 0.238
+      sorbitol_g: 0.018
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -200,8 +200,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -93,27 +93,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 710
+    energyKcal: 164
+    energyKj: 688
     protein_g: 6.5
     fat_g: 6
     satFat_g: 2.6
-    carbs_g: 21.9
-    fiber_g: 3.9
-    sugar_g: 15.6
+    carbs_g: 21
+    fiber_g: 3.4
+    sugar_g: 15.3
     sodium_mg: 25
-    availableCarb_g: 17.9
+    availableCarb_g: 17.5
   glycemic:
-    gi: 48
+    gi: 49
     gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 75
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -124,21 +124,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20.1
-    nr: 41.7
-    lim: 21.5
+    nrf: 19.7
+    nr: 41.9
+    lim: 22.2
     penalties:
-      satFat: 7.8
-      freeSugar: 13.1
-      sodium: 0.6
+      satFat: 8
+      freeSugar: 13.5
+      sodium: 0.7
     coverage: 0.99
     energySources:
       - name: "dark chocolate"
         pct: 35
       - name: "honey"
-        pct: 19
+        pct: 21
       - name: "plain skyr"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -148,24 +148,24 @@ nutrition:
     riboflavin: 13
     selenium: 10
   processing:
-    minimallyProcessedPct: 61.8
-    ultraProcessedPct: 38.2
+    minimallyProcessedPct: 61.9
+    ultraProcessedPct: 38.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.903
+    load: 5.858
     ratios:
       oligos: 0.025
-      fructose: 5.068
+      fructose: 5.022
       polyols: 0.188
       lactose: 1.27
     perServing:
       fructan_g: 0.004
       gos_g: 0.004
-      excessFructose_g: 0.76
+      excessFructose_g: 0.753
       lactose_g: 1.27
       sorbitol_g: 0
       mannitol_g: 0.038

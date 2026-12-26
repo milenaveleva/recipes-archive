@@ -38,7 +38,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp toasted sesame oil
@@ -133,30 +133,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1362
-    protein_g: 14.5
+    energyKcal: 330
+    energyKj: 1379
+    protein_g: 14.4
     fat_g: 17.4
-    satFat_g: 3.4
-    carbs_g: 31.4
+    satFat_g: 3.5
+    carbs_g: 30.2
     fiber_g: 2.5
-    sugar_g: 3.9
+    sugar_g: 3.8
     sodium_mg: 1183
-    availableCarb_g: 28.7
+    availableCarb_g: 27.6
   glycemic:
     gi: 45
-    gl: 13
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 0.77
   inflammation:
     score: 0
     band: neutral
@@ -164,72 +164,73 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 43.5
+    nrf: 20.6
+    nr: 42.4
     lim: 21.8
     penalties:
-      satFat: 5.2
-      freeSugar: 0.8
-      sodium: 15.8
-    coverage: 0.85
+      satFat: 5.3
+      freeSugar: 0.9
+      sodium: 15.6
+    coverage: 0.77
     energySources:
       - name: "soba noodles"
         pct: 30
       - name: "eggs"
-        pct: 22
+        pct: 21
       - name: "garlic-infused olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    riboflavin: 35
+    riboflavin: 40
     copper: 33
     selenium: 32
     pantothenicAcid: 30
     manganese: 30
     vitA: 28
+    vitB6: 27
     choline: 26
+    thiamin: 23
     phosphorus: 21
     niacin: 19
-    thiamin: 18
     folate: 18
     zinc: 18
     vitB12: 16
     iron: 16
     vitC: 15
-    vitB6: 15
     magnesium: 14
-    vitE: 13
+    vitE: 12
     vitK: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 91.3
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.76
+    load: 4.808
     ratios:
-      oligos: 2.438
+      oligos: 2.447
       fructose: 3.174
-      polyols: 0.368
+      polyols: 0.41
       lactose: 0
     perServing:
       fructan_g: 0.471
-      gos_g: 0.052
+      gos_g: 0.054
       excessFructose_g: 0.476
       lactose_g: 0
       sorbitol_g: 0.05
-      mannitol_g: 0.097
+      mannitol_g: 0.114
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

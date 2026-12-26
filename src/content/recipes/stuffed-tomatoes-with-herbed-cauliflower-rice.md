@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 444
+    energyKcal: 110
+    energyKj: 459
     protein_g: 6
     fat_g: 1
     satFat_g: 0.2
@@ -122,28 +122,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 10
     band: excellent
-    nrf: 200.9
-    nr: 212.1
-    lim: 11.2
+    nrf: 197.7
+    nr: 208.5
+    lim: 10.8
     penalties:
       satFat: 0.8
-      freeSugar: 8.5
-      sodium: 1.9
+      freeSugar: 8.2
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "tomatoes"
         pct: 38
       - name: "cauliflower florets"
-        pct: 35
+        pct: 34
       - name: "raw honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -173,14 +173,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.004
+    load: 29.01
     ratios:
-      oligos: 3.549
+      oligos: 3.56
       fructose: 4.684
       polyols: 22.545
       lactose: 0
     perServing:
-      fructan_g: 0.672
+      fructan_g: 0.674
       gos_g: 0.038
       excessFructose_g: 0.703
       lactose_g: 0

@@ -203,8 +203,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 921
+    energyKcal: 227
+    energyKj: 949
     protein_g: 3.6
     fat_g: 9.9
     satFat_g: 3
@@ -228,36 +228,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 1
     band: poor
-    nrf: -10.5
-    nr: 19.9
-    lim: 30.3
+    nrf: -10.2
+    nr: 19.3
+    lim: 29.5
     penalties:
-      satFat: 6.8
-      freeSugar: 21.3
+      satFat: 6.6
+      freeSugar: 20.7
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 29
+        pct: 30
       - name: "white chocolate"
         pct: 26
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
     vitE: 15
   processing:
-    minimallyProcessedPct: 48.8
-    ultraProcessedPct: 51.2
+    minimallyProcessedPct: 49.6
+    ultraProcessedPct: 50.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -286,7 +286,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

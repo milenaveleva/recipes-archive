@@ -80,8 +80,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 612
+    energyKcal: 152
+    energyKj: 638
     protein_g: 1
     fat_g: 0.7
     satFat_g: 0
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.9
-    nr: 64.5
-    lim: 38.6
+    nrf: 24.8
+    nr: 61.9
+    lim: 37.1
     penalties:
       satFat: 0.2
-      freeSugar: 38.1
+      freeSugar: 36.6
       sodium: 0.3
     coverage: 0.65
     energySources:
       - name: "fresh orange juice"
-        pct: 39
+        pct: 38
       - name: "raw honey"
-        pct: 33
+        pct: 34
       - name: "cranberry juice"
-        pct: 27
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,7 +160,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

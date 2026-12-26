@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 300
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 75 g pecan halves
@@ -121,27 +121,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 605
-    protein_g: 2.3
-    fat_g: 6.7
+    energyKcal: 141
+    energyKj: 590
+    protein_g: 2.2
+    fat_g: 6.6
     satFat_g: 0.6
-    carbs_g: 20.3
-    fiber_g: 2.1
-    sugar_g: 9.1
+    carbs_g: 19.5
+    fiber_g: 2.7
+    sugar_g: 8.2
     sodium_mg: 1
-    availableCarb_g: 18.2
+    availableCarb_g: 16.9
   glycemic:
     gi: 59
-    gl: 11
+    gl: 10
     giBand: medium
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 9
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -153,27 +153,28 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.9
-    nr: 24.8
-    lim: 9.9
+    nrf: 15.6
+    nr: 25.6
+    lim: 10.1
     penalties:
       satFat: 2.2
-      freeSugar: 7.7
+      freeSugar: 7.9
       sodium: 0
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 36
+        pct: 34
       - name: "canola oil"
-        pct: 20
+        pct: 21
       - name: "pecan halves"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 13
+    manganese: 29
+    copper: 12
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,15 +182,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.353
+    load: 3.363
     ratios:
-      oligos: 0.498
+      oligos: 0.518
       fructose: 2.339
       polyols: 0.765
       lactose: 0
     perServing:
-      fructan_g: 0.089
-      gos_g: 0.049
+      fructan_g: 0.096
+      gos_g: 0.048
       excessFructose_g: 0.351
       lactose_g: 0
       sorbitol_g: 0
@@ -201,13 +202,16 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

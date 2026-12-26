@@ -169,23 +169,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 346
-    energyKj: 1447
-    protein_g: 15.3
-    fat_g: 14.6
+    energyKj: 1449
+    protein_g: 15
+    fat_g: 14.5
     satFat_g: 1.9
-    carbs_g: 47.1
-    fiber_g: 13.1
-    sugar_g: 8.8
+    carbs_g: 45.9
+    fiber_g: 14.2
+    sugar_g: 7.4
     sodium_mg: 66
-    availableCarb_g: 34
+    availableCarb_g: 31.8
   glycemic:
     gi: 46
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 49
   nutriScore:
     grade: A
     points: -5
@@ -200,8 +200,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.1
-    nr: 85.5
+    nrf: 82
+    nr: 86.4
     lim: 4.4
     penalties:
       satFat: 2.8
@@ -210,10 +210,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 23
+        pct: 22
       - name: "tahini"
         pct: 20
-      - name: "quinoa"
+      - name: "butternut squash"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -224,8 +224,8 @@ nutrition:
     vitA: 59
     vitC: 53
     riboflavin: 44
+    selenium: 39
     thiamin: 37
-    selenium: 34
     magnesium: 33
     phosphorus: 30
     vitB6: 26
@@ -246,16 +246,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.965
+    load: 5.968
     ratios:
       oligos: 4.11
-      fructose: 0.888
-      polyols: 2.823
+      fructose: 0.892
+      polyols: 2.824
       lactose: 0
     perServing:
       fructan_g: 0.579
       gos_g: 0.529
-      excessFructose_g: 0.133
+      excessFructose_g: 0.134
       lactose_g: 0
       sorbitol_g: 0.037
       mannitol_g: 1.092
@@ -268,7 +268,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

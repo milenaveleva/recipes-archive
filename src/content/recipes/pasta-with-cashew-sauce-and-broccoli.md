@@ -47,7 +47,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 100 g marinated tofu
@@ -97,24 +97,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2160
-    protein_g: 26.2
+    energyKcal: 524
+    energyKj: 2193
+    protein_g: 26.1
     fat_g: 14
     satFat_g: 2.5
-    carbs_g: 82.3
-    fiber_g: 14.8
-    sugar_g: 9
-    sodium_mg: 72
-    availableCarb_g: 66.9
+    carbs_g: 80.7
+    fiber_g: 14.3
+    sugar_g: 9.6
+    sodium_mg: 70
+    availableCarb_g: 65.8
   glycemic:
-    gi: 43
-    gl: 29
+    gi: 42
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -2
@@ -122,15 +122,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 73.8
-    nr: 76.9
+    nrf: 74.8
+    nr: 77.8
     lim: 3
     penalties:
       satFat: 2.4
@@ -139,16 +139,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 55
+        pct: 53
       - name: "cashews"
-        pct: 21
+        pct: 22
       - name: "broccoli"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 153
     manganese: 151
-    vitC: 148
     selenium: 136
     vitK: 122
     copper: 115
@@ -160,13 +160,14 @@ nutrition:
     niacin: 43
     pantothenicAcid: 40
     vitB6: 37
-    iron: 34
+    iron: 33
     riboflavin: 32
     potassium: 23
     calcium: 17
-    vitE: 13
+    vitE: 16
+    vitA: 12
   processing:
-    minimallyProcessedPct: 92.4
+    minimallyProcessedPct: 92.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -174,28 +175,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.448
+    load: 9.234
     ratios:
-      oligos: 4.513
-      fructose: 4.034
-      polyols: 3
+      oligos: 4.527
+      fructose: 4.046
+      polyols: 2.767
       lactose: 0.315
     perServing:
-      fructan_g: 0.34
-      gos_g: 0.866
-      excessFructose_g: 0.605
+      fructan_g: 0.341
+      gos_g: 0.867
+      excessFructose_g: 0.607
       lactose_g: 0.315
-      sorbitol_g: 0.6
+      sorbitol_g: 0.554
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

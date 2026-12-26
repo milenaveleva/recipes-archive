@@ -216,13 +216,13 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 770
-    energyKj: 3220
+    energyKcal: 778
+    energyKj: 3254
     protein_g: 15.1
     fat_g: 44.9
     satFat_g: 15.1
@@ -252,19 +252,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.3
-    nr: 30.3
-    lim: 25
+    nrf: 5.5
+    nr: 30.2
+    lim: 24.7
     penalties:
-      satFat: 9.8
-      freeSugar: 13.4
+      satFat: 9.7
+      freeSugar: 13.2
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "dark chocolate"
-        pct: 18
+        pct: 17
       - name: "plant-based whipping cream"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -286,26 +286,27 @@ nutrition:
     calcium: 12
     thiamin: 11
     niacin: 11
+    vitC: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 62.5
-    ultraProcessedPct: 33.8
+    minimallyProcessedPct: 63.4
+    ultraProcessedPct: 32.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.148
+    load: 21.954
     ratios:
       oligos: 2.685
-      fructose: 19.653
+      fructose: 19.458
       polyols: 0
       lactose: 2.305
     perServing:
       fructan_g: 0.293
       gos_g: 0.346
-      excessFructose_g: 2.948
+      excessFructose_g: 2.919
       lactose_g: 2.305
       sorbitol_g: 0
       mannitol_g: 0

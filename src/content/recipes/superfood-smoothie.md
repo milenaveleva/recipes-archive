@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 80
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -98,15 +98,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1565
+    energyKcal: 375
+    energyKj: 1568
     protein_g: 7.3
-    fat_g: 18.6
+    fat_g: 18.5
     satFat_g: 2.5
     carbs_g: 51.8
-    fiber_g: 12.8
-    sugar_g: 35
-    sodium_mg: 197
+    fiber_g: 12.9
+    sugar_g: 35.5
+    sodium_mg: 196
     availableCarb_g: 37.1
   glycemic:
     gi: 54
@@ -123,18 +123,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 48.7
-    nr: 58.6
+    nrf: 52.8
+    nr: 62.8
     lim: 9.9
     penalties:
       satFat: 3.3
-      freeSugar: 4.3
+      freeSugar: 4.4
       sodium: 2.3
     coverage: 1
     energySources:
@@ -143,11 +143,11 @@ nutrition:
       - name: "dark cherries"
         pct: 19
       - name: "blueberries"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 78
+    vitC: 93
     manganese: 76
     copper: 62
     magnesium: 27
@@ -172,16 +172,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.231
+    load: 13.375
     ratios:
-      oligos: 2.816
-      fructose: 5.25
+      oligos: 2.837
+      fructose: 3.383
       polyols: 8.573
       lactose: 0
     perServing:
       fructan_g: 0.551
-      gos_g: 0.129
-      excessFructose_g: 0.787
+      gos_g: 0.135
+      excessFructose_g: 0.507
       lactose_g: 0
       sorbitol_g: 1.715
       mannitol_g: 0

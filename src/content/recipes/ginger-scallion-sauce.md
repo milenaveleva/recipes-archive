@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 130
-    energyKj: 545
+    energyKcal: 133
+    energyKj: 554
     protein_g: 0.5
     fat_g: 13.7
     satFat_g: 1.3
@@ -84,23 +84,23 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 9
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 3
-    band: low
-    nrf: 22.9
-    nr: 29.9
-    lim: 7
+    score: 2
+    band: poor
+    nrf: 17.5
+    nr: 24.4
+    lim: 6.9
     penalties:
-      satFat: 5.1
+      satFat: 5
       freeSugar: 0
       sodium: 1.9
     coverage: 1
@@ -111,7 +111,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 29
-    vitE: 27
+    vitE: 20
   processing:
     minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
@@ -121,16 +121,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.214
+    load: 4.201
     ratios:
       oligos: 4.135
-      fructose: 0.158
+      fructose: 0.131
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.81
       gos_g: 0.019
-      excessFructose_g: 0.024
+      excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -140,8 +140,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

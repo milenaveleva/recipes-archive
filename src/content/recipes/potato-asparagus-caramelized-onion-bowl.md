@@ -62,19 +62,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 942
-    protein_g: 8.3
+    energyKcal: 211
+    energyKj: 883
+    protein_g: 7.9
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 50.4
-    fiber_g: 8.6
-    sugar_g: 6.8
+    carbs_g: 48
+    fiber_g: 8.2
+    sugar_g: 6.6
     sodium_mg: 18
-    availableCarb_g: 41.6
+    availableCarb_g: 39.8
   glycemic:
     gi: 68
-    gl: 28
+    gl: 27
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -92,23 +92,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 8
-    band: high
-    nrf: 82.2
-    nr: 82.9
-    lim: 0.6
+    score: 9
+    band: excellent
+    nrf: 86.5
+    nr: 87.2
+    lim: 0.7
     penalties:
       satFat: 0.3
       freeSugar: 0
-      sodium: 0.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 77
+        pct: 76
       - name: "asparagus"
-        pct: 12
+        pct: 13
       - name: "onion"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -138,19 +138,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.705
+    load: 25.628
     ratios:
-      oligos: 23.814
+      oligos: 23.728
       fructose: 3.174
-      polyols: 0.607
+      polyols: 0.627
       lactose: 0
     perServing:
-      fructan_g: 4.644
+      fructan_g: 4.627
       gos_g: 0.119
       excessFructose_g: 0.476
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.122
+      mannitol_g: 0.125
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

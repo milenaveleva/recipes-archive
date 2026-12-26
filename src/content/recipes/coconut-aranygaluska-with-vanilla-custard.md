@@ -50,7 +50,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 3
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 2¾ tbsp extra virgin olive oil
@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 egg yolks
@@ -133,7 +133,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ vanilla pod, scraped
@@ -183,24 +183,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1132
-    energyKj: 4738
+    energyKcal: 1119
+    energyKj: 4681
     protein_g: 24.4
-    fat_g: 49
-    satFat_g: 13.6
-    carbs_g: 153.7
+    fat_g: 48.9
+    satFat_g: 14.2
+    carbs_g: 153.2
     fiber_g: 16
-    sugar_g: 42.8
+    sugar_g: 42.7
     sodium_mg: 254
-    availableCarb_g: 137.7
+    availableCarb_g: 137.2
   glycemic:
     gi: 67
-    gl: 92
+    gl: 91
     giBand: medium
     glBand: high
     glBasis: portion
@@ -213,27 +213,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 11
-    nr: 23.8
-    lim: 12.8
+    nrf: 11.2
+    nr: 24.5
+    lim: 13.2
     penalties:
-      satFat: 6
-      freeSugar: 5.8
+      satFat: 6.3
+      freeSugar: 5.9
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 25
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -242,38 +242,38 @@ nutrition:
     selenium: 72
     thiamin: 67
     phosphorus: 62
+    vitE: 48
     niacin: 46
     magnesium: 46
     zinc: 46
-    vitE: 44
-    iron: 35
-    pantothenicAcid: 27
+    iron: 34
+    pantothenicAcid: 26
     vitB6: 26
     riboflavin: 25
     folate: 24
     choline: 23
-    vitK: 19
-    calcium: 18
+    vitK: 18
+    calcium: 17
     potassium: 14
   processing:
-    minimallyProcessedPct: 91.2
-    ultraProcessedPct: 8.8
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 8.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.427
+    load: 17.423
     ratios:
-      oligos: 6.971
-      fructose: 13.937
+      oligos: 6.969
+      fructose: 13.933
       polyols: 0
       lactose: 0.009
     perServing:
       fructan_g: 1.544
       gos_g: 0.547
-      excessFructose_g: 2.091
+      excessFructose_g: 2.09
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
@@ -283,6 +283,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

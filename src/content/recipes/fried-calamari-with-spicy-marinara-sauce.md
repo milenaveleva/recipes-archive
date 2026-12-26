@@ -107,16 +107,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 873
-    protein_g: 6
+    energyKcal: 199
+    energyKj: 834
+    protein_g: 5.8
     fat_g: 9
     satFat_g: 0.8
-    carbs_g: 25
+    carbs_g: 24.5
     fiber_g: 1.7
     sugar_g: 3.9
     sodium_mg: 35
-    availableCarb_g: 23.4
+    availableCarb_g: 22.9
   glycemic:
     gi: 57
     gl: 13
@@ -139,33 +139,33 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 32.7
-    lim: 5.1
+    nrf: 28
+    nr: 33.4
+    lim: 5.4
     penalties:
-      satFat: 1.9
-      freeSugar: 2.5
-      sodium: 0.7
+      satFat: 2
+      freeSugar: 2.6
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 32
+        pct: 34
       - name: "cornstarch"
-        pct: 20
-      - name: "marinara sauce"
+        pct: 19
+      - name: "white rice flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 66
     selenium: 25
-    vitE: 23
+    vitE: 21
     niacin: 21
     vitK: 13
     vitB12: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 83.2
+    minimallyProcessedPct: 83.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,7 +190,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

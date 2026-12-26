@@ -107,7 +107,7 @@ ingredients:
     note: 3½ tbsp for the chocolate layer, 3 tbsp for the peanut layer
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 150 g crunchy peanut butter
@@ -194,20 +194,20 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2043
+    energyKcal: 492
+    energyKj: 2059
     protein_g: 12.7
     fat_g: 32
-    satFat_g: 11
+    satFat_g: 11.1
     carbs_g: 40.9
     fiber_g: 5.2
-    sugar_g: 26.2
+    sugar_g: 26.1
     sodium_mg: 75
     availableCarb_g: 35.7
   glycemic:
@@ -232,19 +232,19 @@ nutrition:
     score: 2
     band: poor
     nrf: 10.3
-    nr: 31.7
-    lim: 21.4
+    nr: 31.6
+    lim: 21.3
     penalties:
-      satFat: 11.2
-      freeSugar: 9.5
+      satFat: 11.3
+      freeSugar: 9.4
       sodium: 0.7
     coverage: 0.97
     energySources:
       - name: "dark chocolate"
         pct: 20
       - name: "crunchy peanut butter"
-        pct: 15
-      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -253,7 +253,7 @@ nutrition:
     manganese: 48
     selenium: 32
     magnesium: 25
-    vitE: 22
+    vitE: 23
     iron: 22
     phosphorus: 21
     riboflavin: 20
@@ -266,8 +266,8 @@ nutrition:
     vitA: 13
     vitB6: 10
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 24.6
+    minimallyProcessedPct: 67.1
+    ultraProcessedPct: 23.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -299,6 +299,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

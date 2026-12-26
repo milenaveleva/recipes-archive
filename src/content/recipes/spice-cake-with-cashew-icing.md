@@ -193,8 +193,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 625
-    energyKj: 2614
+    energyKcal: 647
+    energyKj: 2709
     protein_g: 14.2
     fat_g: 24
     satFat_g: 3.3
@@ -225,19 +225,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.4
-    nr: 29.2
-    lim: 23.7
+    nrf: 5.2
+    nr: 28.1
+    lim: 22.9
     penalties:
-      satFat: 2.6
-      freeSugar: 18.9
-      sodium: 2.3
+      satFat: 2.5
+      freeSugar: 18.2
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 34
+        pct: 36
       - name: "gluten-free oat flour"
-        pct: 22
+        pct: 21
       - name: "raw cashews, soaked"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -259,7 +259,7 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 97.8
-    ultraProcessedPct: 1.3
+    ultraProcessedPct: 1.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -268,9 +268,9 @@ nutrition:
     lowFodmap: false
     load: 30.238
     ratios:
-      oligos: 4.001
+      oligos: 4.002
       fructose: 28.237
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.397

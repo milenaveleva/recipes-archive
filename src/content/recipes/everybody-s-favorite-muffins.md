@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 101 g honey
@@ -85,8 +85,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 760
+    energyKcal: 184
+    energyKj: 771
     protein_g: 3.5
     fat_g: 6.9
     satFat_g: 1.2
@@ -116,21 +116,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.3
+    nrf: 9.2
     nr: 23.9
     lim: 14.7
     penalties:
-      satFat: 3.2
-      freeSugar: 7.6
+      satFat: 3.4
+      freeSugar: 7.5
       sodium: 3.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 25
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -138,8 +138,8 @@ nutrition:
     phosphorus: 18
     vitB6: 10
   processing:
-    minimallyProcessedPct: 95.3
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 4.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -165,7 +165,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

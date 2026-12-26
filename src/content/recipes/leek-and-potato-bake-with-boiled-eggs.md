@@ -61,9 +61,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the dish
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp ground paprika
@@ -86,24 +86,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1945
-    protein_g: 18.7
-    fat_g: 24.5
+    energyKcal: 442
+    energyKj: 1849
+    protein_g: 18.2
+    fat_g: 24.1
     satFat_g: 8.4
-    carbs_g: 43.8
-    fiber_g: 5.3
-    sugar_g: 4.6
+    carbs_g: 40.5
+    fiber_g: 5
+    sugar_g: 4.5
     sodium_mg: 298
-    availableCarb_g: 38.5
+    availableCarb_g: 35.5
   glycemic:
-    gi: 72
-    gl: 28
+    gi: 71
+    gl: 25
     giBand: high
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: B
     points: 2
@@ -118,21 +118,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 49.4
-    lim: 11.9
+    nrf: 39
+    nr: 51.5
+    lim: 12.5
     penalties:
-      satFat: 9.1
+      satFat: 9.5
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 33
+        pct: 31
       - name: "grated cheese"
-        pct: 21
+        pct: 22
       - name: "plant-based cooking cream"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -142,14 +142,14 @@ nutrition:
     selenium: 37
     phosphorus: 31
     vitE: 29
-    vitK: 29
     riboflavin: 29
     manganese: 29
+    vitK: 28
     choline: 27
     pantothenicAcid: 25
     vitB12: 25
-    iron: 23
     vitA: 22
+    iron: 22
     potassium: 22
     zinc: 22
     calcium: 21
@@ -158,8 +158,8 @@ nutrition:
     thiamin: 16
     niacin: 14
   processing:
-    minimallyProcessedPct: 62.5
-    ultraProcessedPct: 16.3
+    minimallyProcessedPct: 60.6
+    ultraProcessedPct: 17.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -188,7 +188,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

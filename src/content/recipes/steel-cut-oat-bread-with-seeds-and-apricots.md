@@ -106,19 +106,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 881
-    protein_g: 8.2
-    fat_g: 9.1
+    energyKcal: 205
+    energyKj: 856
+    protein_g: 8.1
+    fat_g: 9
     satFat_g: 1.2
-    carbs_g: 27.3
-    fiber_g: 6.9
+    carbs_g: 26.6
+    fiber_g: 6.8
     sugar_g: 4.8
     sodium_mg: 7
-    availableCarb_g: 19.4
+    availableCarb_g: 18.7
   glycemic:
-    gi: 51
-    gl: 10
+    gi: 50
+    gl: 9
     giBand: low
     glBand: low
     glBasis: portion
@@ -137,19 +137,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45
-    nr: 49.7
-    lim: 4.7
+    nrf: 46
+    nr: 50.9
+    lim: 4.8
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0
       sodium: 0.1
     coverage: 0.63
     energySources:
       - name: "steel cut oats"
-        pct: 36
+        pct: 33
       - name: "pumpkin seeds"
-        pct: 29
+        pct: 31
       - name: "whole flax seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,7 +171,7 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.089
+    load: 2.09
     ratios:
       oligos: 2.067
       fructose: 0.044
@@ -190,7 +190,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

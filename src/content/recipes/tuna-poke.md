@@ -133,24 +133,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2412
-    protein_g: 32.4
-    fat_g: 18.2
-    satFat_g: 5.1
-    carbs_g: 69.2
-    fiber_g: 3.2
-    sugar_g: 4.8
+    energyKcal: 555
+    energyKj: 2320
+    protein_g: 32.1
+    fat_g: 18
+    satFat_g: 5
+    carbs_g: 66.2
+    fiber_g: 3.1
+    sugar_g: 4.6
     sodium_mg: 303
-    availableCarb_g: 66
+    availableCarb_g: 63.1
   glycemic:
-    gi: 64
-    gl: 42
+    gi: 63
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -158,25 +158,25 @@ nutrition:
     version: "2023"
     coverage: 0.94
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 41.2
-    lim: 7.8
+    nrf: 34.5
+    nr: 42.6
+    lim: 8.1
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 1.1
-      sodium: 2.3
+      sodium: 2.4
     coverage: 0.73
     energySources:
       - name: "short-grain brown sushi rice"
-        pct: 50
+        pct: 48
       - name: "sushi-grade raw tuna"
-        pct: 31
+        pct: 33
       - name: "ripe avocado flesh"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,7 +200,7 @@ nutrition:
     riboflavin: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,11 +208,11 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.335
+    load: 1.277
     ratios:
       oligos: 1.015
       fructose: 0.513
-      polyols: 0.127
+      polyols: 0.011
       lactose: 0
     perServing:
       fructan_g: 0.16
@@ -220,13 +220,12 @@ nutrition:
       excessFructose_g: 0.077
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.025
+      mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

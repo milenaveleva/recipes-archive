@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 ml pasta cooking water
@@ -124,19 +124,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2538
-    protein_g: 21.5
+    energyKcal: 599
+    energyKj: 2504
+    protein_g: 21.4
     fat_g: 27.7
-    satFat_g: 7.5
-    carbs_g: 73.9
+    satFat_g: 7.7
+    carbs_g: 71.3
     fiber_g: 10.8
-    sugar_g: 7.3
+    sugar_g: 7.2
     sodium_mg: 274
-    availableCarb_g: 63.1
+    availableCarb_g: 60.5
   glycemic:
-    gi: 47
-    gl: 29
+    gi: 46
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
@@ -144,7 +144,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -157,10 +157,10 @@ nutrition:
     score: 5
     band: moderate
     nrf: 37.9
-    nr: 46.1
-    lim: 8.2
+    nr: 46.4
+    lim: 8.5
     penalties:
-      satFat: 6.2
+      satFat: 6.5
       freeSugar: 0
       sodium: 2
     coverage: 1
@@ -168,9 +168,9 @@ nutrition:
       - name: "whole-wheat penne"
         pct: 46
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "ricotta"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -189,32 +189,32 @@ nutrition:
     vitB12: 24
     calcium: 24
     vitK: 22
-    vitE: 19
+    vitE: 18
     iron: 18
     folate: 15
     potassium: 12
   processing:
-    minimallyProcessedPct: 79.6
+    minimallyProcessedPct: 79.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 3.982
+    load: 4.924
     ratios:
-      oligos: 3.235
+      oligos: 3.247
       fructose: 0.344
-      polyols: 1
+      polyols: 2.861
       lactose: 0.149
     perServing:
-      fructan_g: 0.664
+      fructan_g: 0.667
       gos_g: 0.051
       excessFructose_g: 0.052
       lactose_g: 0.149
-      sorbitol_g: 0
-      mannitol_g: 0.2
+      sorbitol_g: 0.107
+      mannitol_g: 1.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

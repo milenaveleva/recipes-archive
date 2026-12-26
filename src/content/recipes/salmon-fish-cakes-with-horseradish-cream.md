@@ -73,7 +73,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: fried
     proxyOk: true
@@ -94,7 +94,7 @@ ingredients:
     item: olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -132,7 +132,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -178,53 +178,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1559
-    protein_g: 24
-    fat_g: 21.8
-    satFat_g: 4.2
-    carbs_g: 20
-    fiber_g: 2.8
-    sugar_g: 1.8
-    sodium_mg: 124
-    availableCarb_g: 17.2
+    energyKcal: 303
+    energyKj: 1266
+    protein_g: 18.8
+    fat_g: 17.7
+    satFat_g: 3.4
+    carbs_g: 18.3
+    fiber_g: 2.6
+    sugar_g: 1.7
+    sodium_mg: 123
+    availableCarb_g: 15.6
   glycemic:
-    gi: 51
+    gi: 55
     gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.6
-    nr: 44.8
-    lim: 7.2
+    nrf: 43.5
+    nr: 51.1
+    lim: 7.6
     penalties:
       satFat: 5.7
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "skinless salmon fillet"
-        pct: 56
-      - name: "floury potatoes"
-        pct: 21
+        pct: 48
       - name: "olive oil"
-        pct: 18
+        pct: 23
+      - name: "floury potatoes"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -236,7 +236,7 @@ nutrition:
     vitD: 40
     vitC: 34
     pantothenicAcid: 27
-    vitE: 25
+    vitE: 24
     phosphorus: 24
     copper: 23
     thiamin: 20
@@ -247,24 +247,24 @@ nutrition:
     manganese: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 96.3
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.926
+    load: 0.924
     ratios:
-      oligos: 0.804
-      fructose: 0.192
+      oligos: 0.802
+      fructose: 0.189
       polyols: 0
       lactose: 0.054
     perServing:
       fructan_g: 0.098
       gos_g: 0.09
-      excessFructose_g: 0.029
+      excessFructose_g: 0.028
       lactose_g: 0.054
       sorbitol_g: 0
       mannitol_g: 0
@@ -274,11 +274,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

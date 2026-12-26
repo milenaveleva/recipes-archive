@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp rapeseed oil, for the pan
@@ -81,9 +81,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 367
-    energyKj: 1534
-    protein_g: 14.7
+    energyKcal: 353
+    energyKj: 1476
+    protein_g: 14.6
     fat_g: 10.2
     satFat_g: 2.5
     carbs_g: 54
@@ -112,17 +112,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.5
-    nr: 36.3
-    lim: 5.8
+    nrf: 31.4
+    nr: 37.5
+    lim: 6.1
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 63
+        pct: 62
       - name: "oat milk"
         pct: 11
       - name: "eggs"
@@ -145,10 +145,10 @@ nutrition:
     calcium: 15
     vitB12: 13
     vitB6: 12
-    vitE: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 89.1
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 11.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

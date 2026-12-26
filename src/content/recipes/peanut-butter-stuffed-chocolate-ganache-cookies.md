@@ -63,7 +63,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 320 g honey
@@ -144,11 +144,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1240
+    energyKcal: 312
+    energyKj: 1303
     protein_g: 5.9
     fat_g: 18.6
-    satFat_g: 4.3
+    satFat_g: 4.4
     carbs_g: 30.9
     fiber_g: 2.3
     sugar_g: 12.4
@@ -169,27 +169,27 @@ nutrition:
     version: "2023"
     coverage: 0.84
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 5.9
-    nr: 22.3
-    lim: 16.4
+    nrf: 5.7
+    nr: 21.4
+    lim: 15.8
     penalties:
-      satFat: 7.2
-      freeSugar: 8.4
+      satFat: 7
+      freeSugar: 8
       sodium: 0.7
     coverage: 0.84
     energySources:
       - name: "creamy peanut butter"
         pct: 34
       - name: "semisweet chocolate"
-        pct: 17
+        pct: 18
       - name: "olive oil"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -199,8 +199,8 @@ nutrition:
     niacin: 18
     magnesium: 15
   processing:
-    minimallyProcessedPct: 81.1
-    ultraProcessedPct: 18.9
+    minimallyProcessedPct: 80.1
+    ultraProcessedPct: 19.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -226,7 +226,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

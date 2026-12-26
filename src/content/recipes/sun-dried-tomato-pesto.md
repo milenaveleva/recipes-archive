@@ -56,16 +56,16 @@ ingredients:
     item: garlic-infused olive oil
     grams: 216
     milliliters: 236.5888
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1553
+    energyKcal: 380
+    energyKj: 1591
     protein_g: 7
     fat_g: 37.1
-    satFat_g: 6.4
+    satFat_g: 6.9
     carbs_g: 5.2
     fiber_g: 1.2
     sugar_g: 2.8
@@ -86,40 +86,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 25.5
-    lim: 11.2
+    nrf: 14.3
+    nr: 25.8
+    lim: 11.5
     penalties:
-      satFat: 8.6
+      satFat: 9
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 64
       - name: "pine nuts"
-        pct: 17
+        pct: 18
       - name: "Parmesan"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 42
-    vitE: 32
+    vitE: 36
     vitK: 27
-    copper: 25
+    copper: 26
     calcium: 13
     phosphorus: 13
     magnesium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 86
+    minimallyProcessedPct: 86.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -127,17 +127,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.265
+    load: 3.312
     ratios:
       oligos: 0.262
       fructose: 3.125
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.064
       gos_g: 0.012
       excessFructose_g: 0.469
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -146,7 +146,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

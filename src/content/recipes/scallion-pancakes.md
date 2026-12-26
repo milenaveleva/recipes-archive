@@ -111,16 +111,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2372
+    energyKcal: 573
+    energyKj: 2397
     protein_g: 10.8
     fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 135.8
+    carbs_g: 137
     fiber_g: 12.8
     sugar_g: 31.3
     sodium_mg: 55
-    availableCarb_g: 123
+    availableCarb_g: 124.3
   glycemic:
     gi: 71
     gl: 88
@@ -128,7 +128,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 2
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 50.6
-    lim: 9.9
+    nrf: 40.3
+    nr: 50.1
+    lim: 9.8
     penalties:
       satFat: 0.2
-      freeSugar: 9.3
+      freeSugar: 9.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 61
+        pct: 59
       - name: "cassava flour"
-        pct: 17
+        pct: 18
       - name: "raw honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

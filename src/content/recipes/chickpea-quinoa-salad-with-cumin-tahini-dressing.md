@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -146,24 +146,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 937
-    energyKj: 3919
-    protein_g: 35.6
-    fat_g: 39.1
+    energyKcal: 907
+    energyKj: 3796
+    protein_g: 34.8
+    fat_g: 38.6
     satFat_g: 5.4
-    carbs_g: 120.8
-    fiber_g: 22.4
-    sugar_g: 17.6
+    carbs_g: 116.7
+    fiber_g: 23.1
+    sugar_g: 17.1
     sodium_mg: 44
-    availableCarb_g: 98.4
+    availableCarb_g: 93.6
   glycemic:
     gi: 43
-    gl: 43
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -2
@@ -178,21 +178,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 44.2
-    lim: 3.2
+    nrf: 42.5
+    nr: 45.8
+    lim: 3.3
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 31
+        pct: 29
       - name: "quinoa"
-        pct: 30
-      - name: "avocado"
-        pct: 9
+        pct: 29
+      - name: "roasted pistachios"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -207,14 +207,14 @@ nutrition:
     zinc: 55
     vitC: 51
     pantothenicAcid: 48
-    iron: 47
+    iron: 46
     riboflavin: 43
     potassium: 39
-    vitE: 36
+    vitE: 37
     niacin: 30
     choline: 28
+    selenium: 21
     calcium: 16
-    selenium: 15
     vitA: 10
   processing:
     minimallyProcessedPct: 100
@@ -225,19 +225,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.774
+    load: 19.701
     ratios:
       oligos: 18.831
-      fructose: 1.457
-      polyols: 0.43
+      fructose: 1.462
+      polyols: 0.279
       lactose: 0
     perServing:
       fructan_g: 2.847
       gos_g: 1.972
-      excessFructose_g: 0.218
+      excessFructose_g: 0.219
       lactose_g: 0
       sorbitol_g: 0.032
-      mannitol_g: 0.14
+      mannitol_g: 0.08
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

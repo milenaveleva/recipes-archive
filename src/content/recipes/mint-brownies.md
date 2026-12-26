@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 112 g honey
@@ -100,7 +100,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 135 g honey
@@ -148,7 +148,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 43.9
     milliliters: 48.0571
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 115 g semisweet chocolate, coarsely chopped
@@ -163,11 +163,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 724
+    energyKcal: 183
+    energyKj: 764
     protein_g: 1.2
     fat_g: 11.8
-    satFat_g: 2.6
+    satFat_g: 2.7
     carbs_g: 18.1
     fiber_g: 0.6
     sugar_g: 10.8
@@ -183,37 +183,39 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: E
-    points: 19
+    points: 21
     category: general
     version: "2023"
     coverage: 0.76
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -10.8
-    nr: 13.2
-    lim: 24
+    nrf: -10.1
+    nr: 13.1
+    lim: 23.2
     penalties:
       satFat: 7.4
-      freeSugar: 16.4
+      freeSugar: 15.6
       sodium: 0.2
     coverage: 0.76
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 42
       - name: "semisweet chocolate"
-        pct: 25
+        pct: 27
       - name: "honey"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 10
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 73.1
+    ultraProcessedPct: 26.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -239,6 +241,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

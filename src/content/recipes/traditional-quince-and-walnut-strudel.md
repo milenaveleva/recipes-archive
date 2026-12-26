@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 75 g honey
@@ -110,11 +110,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 560
-    energyKj: 2344
+    energyKcal: 571
+    energyKj: 2389
     protein_g: 9.9
     fat_g: 31.4
-    satFat_g: 3.6
+    satFat_g: 3.8
     carbs_g: 66.9
     fiber_g: 10.8
     sugar_g: 26.9
@@ -141,19 +141,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16
-    nr: 26.2
+    nrf: 15.7
+    nr: 26
     lim: 10.2
     penalties:
-      satFat: 3.2
-      freeSugar: 4.7
-      sodium: 2.4
+      satFat: 3.3
+      freeSugar: 4.6
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "walnuts"
         pct: 31
       - name: "whole-wheat filo pastry"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,7 +161,7 @@ nutrition:
   micronutrients:
     copper: 74
     manganese: 74
-    vitE: 26
+    vitE: 27
     vitC: 22
     zinc: 17
     thiamin: 16
@@ -172,8 +172,8 @@ nutrition:
     niacin: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 94.3
-    ultraProcessedPct: 5.7
+    minimallyProcessedPct: 94.6
+    ultraProcessedPct: 5.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -184,7 +184,7 @@ nutrition:
     ratios:
       oligos: 1.412
       fructose: 23.021
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.265

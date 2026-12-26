@@ -63,16 +63,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 142
-    energyKj: 593
+    energyKcal: 145
+    energyKj: 607
     protein_g: 2.9
     fat_g: 1.8
     satFat_g: 0.3
-    carbs_g: 31.3
+    carbs_g: 31.2
     fiber_g: 3.8
     sugar_g: 16.5
     sodium_mg: 58
-    availableCarb_g: 27.5
+    availableCarb_g: 27.3
   glycemic:
     gi: 56
     gl: 15
@@ -88,25 +88,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 61.4
-    nr: 68.5
-    lim: 7.1
+    nrf: 60
+    nr: 67
+    lim: 6.9
     penalties:
-      satFat: 1.1
+      satFat: 1
       freeSugar: 4.2
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "oat milk"
         pct: 38
       - name: "ripe banana"
-        pct: 37
+        pct: 38
       - name: "blueberries"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -120,26 +120,26 @@ nutrition:
     riboflavin: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 61.6
-    ultraProcessedPct: 38.4
+    minimallyProcessedPct: 62.4
+    ultraProcessedPct: 37.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.5
+    load: 1.521
     ratios:
       oligos: 1.308
       fructose: 0.225
-      polyols: 0.158
+      polyols: 0.2
       lactose: 0
     perServing:
       fructan_g: 0.244
       gos_g: 0.045
       excessFructose_g: 0.034
       lactose_g: 0
-      sorbitol_g: 0.032
+      sorbitol_g: 0.04
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 710
+    energyKcal: 171
+    energyKj: 714
     protein_g: 10.9
     fat_g: 11.9
     satFat_g: 6.1
@@ -93,21 +93,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 37.2
-    lim: 20.1
+    nrf: 16.7
+    nr: 36.7
+    lim: 20
     penalties:
-      satFat: 18.1
+      satFat: 18
       freeSugar: 1.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "salmon carpaccio"
-        pct: 61
+        pct: 59
       - name: "coconut cream"
-        pct: 29
+        pct: 31
       - name: "balsamic glaze"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -117,28 +117,28 @@ nutrition:
     selenium: 22
     vitB6: 20
     pantothenicAcid: 17
-    vitE: 13
+    vitE: 12
     phosphorus: 11
     thiamin: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.233
+    load: 0.238
     ratios:
-      oligos: 0.233
+      oligos: 0.238
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.054
-      gos_g: 0.01
+      gos_g: 0.011
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
@@ -147,7 +147,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

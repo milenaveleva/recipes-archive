@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 45 g honey
@@ -103,24 +103,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1728
+    energyKcal: 410
+    energyKj: 1716
     protein_g: 6.3
     fat_g: 24.8
-    satFat_g: 2.8
+    satFat_g: 3
     carbs_g: 44.6
     fiber_g: 6.6
     sugar_g: 20.5
     sodium_mg: 149
-    availableCarb_g: 35.3
+    availableCarb_g: 33.8
   glycemic:
-    gi: 49
+    gi: 50
     gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 61
   nutriScore:
     grade: B
     points: 2
@@ -134,11 +134,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.8
-    nr: 21
-    lim: 8.2
+    nrf: 12.9
+    nr: 21.4
+    lim: 8.4
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 3.2
       sodium: 1.6
     coverage: 1
@@ -148,38 +148,38 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "pears"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 52
+    copper: 53
     manganese: 51
-    vitE: 14
+    vitE: 15
     magnesium: 12
     vitK: 11
     thiamin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 3.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 52.842
+    load: 52.426
     ratios:
       oligos: 0.823
       fructose: 37.097
-      polyols: 15.334
+      polyols: 14.917
       lactose: 0.001
     perServing:
       fructan_g: 0.159
       gos_g: 0.087
       excessFructose_g: 5.565
       lactose_g: 0.001
-      sorbitol_g: 3.067
+      sorbitol_g: 2.983
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -188,7 +188,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

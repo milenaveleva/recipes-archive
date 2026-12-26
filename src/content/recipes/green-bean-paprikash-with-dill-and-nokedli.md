@@ -160,19 +160,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2052
-    protein_g: 20.7
+    energyKcal: 459
+    energyKj: 1920
+    protein_g: 20.4
     fat_g: 12.8
     satFat_g: 2
-    carbs_g: 76.3
-    fiber_g: 15
-    sugar_g: 9.1
+    carbs_g: 72.9
+    fiber_g: 14.8
+    sugar_g: 8.4
     sodium_mg: 67
-    availableCarb_g: 61.2
+    availableCarb_g: 58.1
   glycemic:
     gi: 59
-    gl: 36
+    gl: 34
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -192,19 +192,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60
-    nr: 62.8
-    lim: 2.8
+    nrf: 62.7
+    nr: 65.7
+    lim: 3
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0
       sodium: 0.6
     coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
-        pct: 60
+        pct: 59
       - name: "sunflower oil"
-        pct: 12
+        pct: 13
       - name: "green beans"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,13 +217,13 @@ nutrition:
     selenium: 52
     magnesium: 40
     thiamin: 39
-    vitE: 34
     niacin: 34
     iron: 34
     phosphorus: 34
     vitB6: 33
     zinc: 33
     riboflavin: 31
+    vitE: 29
     pantothenicAcid: 23
     folate: 23
     choline: 20
@@ -258,7 +258,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

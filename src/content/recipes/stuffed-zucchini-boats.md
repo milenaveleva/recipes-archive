@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 16 g spring onion greens, finely chopped
@@ -42,7 +42,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 136
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: large pinch of dried basil
@@ -136,7 +136,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
   - raw: pinch of dried basil
@@ -170,24 +170,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1480
-    protein_g: 20.9
+    energyKcal: 357
+    energyKj: 1493
+    protein_g: 20.6
     fat_g: 17.4
-    satFat_g: 5.9
-    carbs_g: 32.5
-    fiber_g: 5.7
-    sugar_g: 9
+    satFat_g: 6
+    carbs_g: 32.3
+    fiber_g: 5.5
+    sugar_g: 9.4
     sodium_mg: 265
-    availableCarb_g: 26.9
+    availableCarb_g: 26.7
   glycemic:
-    gi: 48
-    gl: 13
+    gi: 46
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: -2
@@ -202,27 +202,27 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.8
-    nr: 68.4
+    nrf: 57.3
+    nr: 68.9
     lim: 11.6
     penalties:
       satFat: 8.4
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 26
-      - name: "mozzarella"
-        pct: 21
+        pct: 24
       - name: "extra-firm tofu"
+        pct: 22
+      - name: "mozzarella"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 79
     copper: 54
-    vitC: 45
+    vitC: 47
     calcium: 39
     selenium: 35
     vitB6: 34
@@ -237,12 +237,12 @@ nutrition:
     potassium: 20
     folate: 19
     vitK: 18
-    vitA: 15
+    vitA: 17
+    vitE: 15
     vitB12: 15
-    vitE: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 53.4
+    minimallyProcessedPct: 52.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -250,14 +250,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.578
+    load: 6.576
     ratios:
-      oligos: 2.078
+      oligos: 2.073
       fructose: 5.538
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.35
+      fructan_g: 0.349
       gos_g: 0.107
       excessFructose_g: 0.831
       lactose_g: 0
@@ -272,7 +272,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -92,19 +92,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 874
+    energyKcal: 202
+    energyKj: 844
     protein_g: 13.7
     fat_g: 3
     satFat_g: 0.3
-    carbs_g: 34.5
-    fiber_g: 2.2
-    sugar_g: 22.6
+    carbs_g: 30.9
+    fiber_g: 1.9
+    sugar_g: 19.4
     sodium_mg: 213
-    availableCarb_g: 32.3
+    availableCarb_g: 29
   glycemic:
     gi: 56
-    gl: 18
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -124,21 +124,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.9
-    nr: 38.9
-    lim: 9
+    nrf: 31.2
+    nr: 39.7
+    lim: 8.5
     penalties:
-      satFat: 0.7
-      freeSugar: 3.8
-      sodium: 4.4
+      satFat: 0.8
+      freeSugar: 3.2
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 39
-      - name: "Medjool date"
-        pct: 32
+        pct: 41
       - name: "scoop unsweetened pea protein powder"
-        pct: 27
+        pct: 29
+      - name: "Medjool date"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -146,8 +146,8 @@ nutrition:
     iron: 22
     copper: 17
   processing:
-    minimallyProcessedPct: 34.3
-    ultraProcessedPct: 65.7
+    minimallyProcessedPct: 30.9
+    ultraProcessedPct: 69.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

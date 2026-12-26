@@ -96,16 +96,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 620
+    energyKcal: 149
+    energyKj: 623
     protein_g: 2.8
     fat_g: 3.9
     satFat_g: 0.4
-    carbs_g: 26.9
-    fiber_g: 2.3
-    sugar_g: 22
+    carbs_g: 26.1
+    fiber_g: 2.1
+    sugar_g: 21.6
     sodium_mg: 31
-    availableCarb_g: 24.6
+    availableCarb_g: 24
   glycemic:
     gi: 58
     gl: 14
@@ -113,7 +113,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 5
@@ -127,29 +127,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.3
-    nr: 31.6
-    lim: 28.3
+    nrf: 3
+    nr: 31
+    lim: 28
     penalties:
       satFat: 1.4
-      freeSugar: 26
+      freeSugar: 25.7
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 46
+        pct: 50
       - name: "plant-based whipping cream"
         pct: 26
       - name: "frozen mixed berries"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 18
     vitE: 12
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 25.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

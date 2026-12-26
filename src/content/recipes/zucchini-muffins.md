@@ -95,13 +95,13 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 540
+    energyKcal: 131
+    energyKj: 547
     protein_g: 3.3
     fat_g: 5.2
     satFat_g: 0.9
@@ -131,21 +131,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 32.9
-    lim: 12.3
+    nrf: 20.4
+    nr: 32.8
+    lim: 12.4
     penalties:
-      satFat: 3.4
-      freeSugar: 5.3
-      sodium: 3.6
+      satFat: 3.6
+      freeSugar: 5.2
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 26
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -159,7 +159,7 @@ nutrition:
     lowFodmap: false
     load: 2.942
     ratios:
-      oligos: 0.906
+      oligos: 0.905
       fructose: 2.489
       polyols: 0
       lactose: 0
@@ -175,9 +175,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

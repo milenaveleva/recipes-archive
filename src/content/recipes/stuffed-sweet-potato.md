@@ -131,21 +131,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 686
-    energyKj: 2872
+    energyKcal: 700
+    energyKj: 2930
     protein_g: 12.4
     fat_g: 27
-    satFat_g: 4.3
-    carbs_g: 110.2
-    fiber_g: 17
-    sugar_g: 28.8
+    satFat_g: 4.5
+    carbs_g: 111.1
+    fiber_g: 18.3
+    sugar_g: 28.7
     sodium_mg: 218
-    availableCarb_g: 93.1
+    availableCarb_g: 92.8
   glycemic:
     gi: 41
     gl: 38
@@ -167,17 +167,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.7
-    nr: 85
-    lim: 5.3
+    nrf: 78.8
+    nr: 84.2
+    lim: 5.4
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.8
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 17
       - name: "avocado"
@@ -187,12 +187,12 @@ nutrition:
   micronutrients:
     vitC: 183
     vitA: 153
-    copper: 101
+    copper: 102
     manganese: 86
     pantothenicAcid: 83
     vitB6: 73
     vitK: 65
-    vitE: 50
+    vitE: 52
     folate: 49
     potassium: 47
     thiamin: 40
@@ -213,19 +213,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.268
+    load: 7.677
     ratios:
       oligos: 4.031
-      fructose: 4.923
-      polyols: 0.33
+      fructose: 5.506
+      polyols: 0.155
       lactose: 0
     perServing:
       fructan_g: 0.735
       gos_g: 0.199
-      excessFructose_g: 0.738
+      excessFructose_g: 0.826
       lactose_g: 0
-      sorbitol_g: 0.046
-      mannitol_g: 0.02
+      sorbitol_g: 0.031
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -233,7 +233,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

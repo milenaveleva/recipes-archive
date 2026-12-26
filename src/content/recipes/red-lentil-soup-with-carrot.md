@@ -103,19 +103,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1252
-    protein_g: 10.7
+    energyKcal: 282
+    energyKj: 1181
+    protein_g: 10.4
     fat_g: 11
     satFat_g: 1.2
-    carbs_g: 41.8
-    fiber_g: 7.5
-    sugar_g: 4.6
+    carbs_g: 39
+    fiber_g: 7.2
+    sugar_g: 4.2
     sodium_mg: 41
-    availableCarb_g: 34.3
+    availableCarb_g: 31.8
   glycemic:
     gi: 49
-    gl: 17
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
@@ -123,33 +123,33 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 59.1
-    nr: 61.7
-    lim: 2.6
+    nrf: 62.2
+    nr: 64.9
+    lim: 2.8
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 40
+        pct: 39
       - name: "sunflower oil"
-        pct: 30
+        pct: 32
       - name: "potatoes"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -177,31 +177,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.591
+    load: 14.062
     ratios:
-      oligos: 13.196
+      oligos: 13.202
       fructose: 0.29
-      polyols: 0.5
+      polyols: 1.431
       lactose: 0
     perServing:
-      fructan_g: 2.416
+      fructan_g: 2.417
       gos_g: 0.376
       excessFructose_g: 0.044
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.1
+      sorbitol_g: 0.054
+      mannitol_g: 0.519
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

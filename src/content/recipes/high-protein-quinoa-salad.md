@@ -40,7 +40,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 255
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g pecans
@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -124,27 +124,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2907
-    protein_g: 19.3
-    fat_g: 43.6
-    satFat_g: 4.7
-    carbs_g: 65.5
-    fiber_g: 12
-    sugar_g: 7.9
-    sodium_mg: 504
-    availableCarb_g: 53.4
+    energyKcal: 697
+    energyKj: 2916
+    protein_g: 18.9
+    fat_g: 43.2
+    satFat_g: 4.9
+    carbs_g: 64
+    fiber_g: 11.6
+    sugar_g: 8.7
+    sodium_mg: 502
+    availableCarb_g: 52.4
   glycemic:
-    gi: 48
-    gl: 26
+    gi: 47
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 83
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 39.8
-    lim: 6.6
+    nrf: 34.9
+    nr: 41.6
+    lim: 6.7
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0.1
-      sodium: 3.2
-    coverage: 1
+      sodium: 3.1
+    coverage: 0.99
     energySources:
       - name: "quinoa"
-        pct: 41
+        pct: 38
       - name: "pecans"
-        pct: 33
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,21 +179,22 @@ nutrition:
     magnesium: 57
     folate: 53
     thiamin: 45
+    vitC: 42
     phosphorus: 42
     zinc: 42
-    vitC: 36
+    vitE: 38
     vitB6: 33
-    vitE: 32
-    iron: 32
     riboflavin: 31
+    iron: 31
+    potassium: 24
     pantothenicAcid: 23
-    potassium: 23
     vitK: 19
     choline: 16
     niacin: 15
     selenium: 15
+    vitA: 11
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -201,14 +202,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.692
+    load: 4.698
     ratios:
-      oligos: 3.454
+      oligos: 3.459
       fructose: 2.218
-      polyols: 0.259
+      polyols: 0.26
       lactose: 0
     perServing:
-      fructan_g: 0.563
+      fructan_g: 0.564
       gos_g: 0.371
       excessFructose_g: 0.333
       lactose_g: 0
@@ -221,7 +222,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

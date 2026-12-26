@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 73 g brown rice flour
@@ -189,16 +189,16 @@ ingredients:
     item: olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1209
+    energyKcal: 295
+    energyKj: 1236
     protein_g: 3.2
-    fat_g: 13.3
-    satFat_g: 1.7
+    fat_g: 13.2
+    satFat_g: 1.8
     carbs_g: 41.6
     fiber_g: 1.5
     sugar_g: 29.3
@@ -226,17 +226,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.1
-    nr: 30.1
-    lim: 15.9
+    nrf: 13.9
+    nr: 29.7
+    lim: 15.8
     penalties:
-      satFat: 3
-      freeSugar: 11.2
+      satFat: 3.1
+      freeSugar: 11
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 21
+        pct: 22
       - name: "olive oil"
         pct: 19
       - name: "canned pumpkin purée"
@@ -248,11 +248,11 @@ nutrition:
     manganese: 34
     copper: 20
     phosphorus: 16
-    vitE: 11
+    vitE: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 73.6
-    ultraProcessedPct: 7.5
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 7.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

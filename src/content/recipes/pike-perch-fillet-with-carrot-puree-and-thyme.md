@@ -34,9 +34,9 @@ ingredients:
     note: for frying
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.133
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil, for basting
     group: Fish
@@ -46,7 +46,7 @@ ingredients:
     note: for basting
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
@@ -87,29 +87,29 @@ ingredients:
     note: for the purée
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2806
-    protein_g: 39.5
-    fat_g: 49.5
+    energyKcal: 607
+    energyKj: 2540
+    protein_g: 37.5
+    fat_g: 43.9
     satFat_g: 6.9
-    carbs_g: 19.7
-    fiber_g: 5.3
-    sugar_g: 9.9
-    sodium_mg: 736
-    availableCarb_g: 14.4
+    carbs_g: 18.1
+    fiber_g: 5
+    sugar_g: 9
+    sodium_mg: 735
+    availableCarb_g: 13.1
   glycemic:
     gi: 25
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -124,19 +124,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51
-    nr: 61
-    lim: 10.1
+    nrf: 55.2
+    nr: 66.2
+    lim: 11.1
     penalties:
-      satFat: 5.2
+      satFat: 5.7
       freeSugar: 0.1
-      sodium: 4.8
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 63
       - name: "pike-perch fillet"
-        pct: 24
+        pct: 25
       - name: "carrots"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -144,39 +144,39 @@ nutrition:
   micronutrients:
     vitA: 160
     vitE: 71
-    vitK: 46
+    vitK: 42
     potassium: 27
     magnesium: 19
     vitB6: 16
     calcium: 13
+    copper: 13
     vitC: 12
     thiamin: 12
     niacin: 12
-    copper: 12
     riboflavin: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.584
+    load: 7.201
     ratios:
-      oligos: 3.646
+      oligos: 3.674
       fructose: 0
-      polyols: 1.875
+      polyols: 5.364
       lactose: 0
     perServing:
-      fructan_g: 0.7
-      gos_g: 0.029
+      fructan_g: 0.705
+      gos_g: 0.03
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.375
+      sorbitol_g: 0.201
+      mannitol_g: 1.944
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -184,7 +184,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

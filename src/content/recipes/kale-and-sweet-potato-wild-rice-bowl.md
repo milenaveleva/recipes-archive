@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic, minced
@@ -59,7 +59,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium sweet potato, cut into 2 cm pieces
@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -156,24 +156,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2759
-    protein_g: 15.8
-    fat_g: 30.3
-    satFat_g: 4.2
-    carbs_g: 87.1
-    fiber_g: 6.4
+    energyKcal: 656
+    energyKj: 2744
+    protein_g: 15.4
+    fat_g: 30.1
+    satFat_g: 4.5
+    carbs_g: 83.9
+    fiber_g: 6.3
     sugar_g: 15
     sodium_mg: 71
-    availableCarb_g: 80.6
+    availableCarb_g: 77.6
   glycemic:
-    gi: 57
-    gl: 46
+    gi: 58
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 23
   nutriScore:
     grade: C
     points: 3
@@ -188,17 +188,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.5
-    nr: 34.1
-    lim: 6.6
+    nrf: 27.2
+    nr: 34
+    lim: 6.9
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 2.9
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "wild rice"
-        pct: 44
+        pct: 42
       - name: "olive oil"
         pct: 12
       - name: "extra virgin olive oil"
@@ -209,13 +209,13 @@ nutrition:
     vitK: 86
     manganese: 73
     magnesium: 59
-    copper: 44
+    copper: 45
     phosphorus: 27
     vitE: 25
     vitB6: 25
     vitC: 23
-    iron: 21
     vitA: 20
+    iron: 20
     zinc: 19
     thiamin: 18
     potassium: 15
@@ -231,18 +231,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.12
+    load: 7.121
     ratios:
       oligos: 4.259
       fructose: 4.89
-      polyols: 0.097
+      polyols: 0.098
       lactose: 0.007
     perServing:
       fructan_g: 0.731
       gos_g: 0.251
       excessFructose_g: 0.734
       lactose_g: 0.007
-      sorbitol_g: 0.019
+      sorbitol_g: 0.02
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

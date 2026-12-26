@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g honey
@@ -98,19 +98,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 668
-    energyKj: 2795
-    protein_g: 18.6
-    fat_g: 16.7
-    satFat_g: 2.7
-    carbs_g: 115.7
-    fiber_g: 15.4
-    sugar_g: 34.4
-    sodium_mg: 291
-    availableCarb_g: 99.1
+    energyKcal: 640
+    energyKj: 2678
+    protein_g: 18.4
+    fat_g: 16.6
+    satFat_g: 2.9
+    carbs_g: 112.2
+    fiber_g: 15.2
+    sugar_g: 34.3
+    sodium_mg: 290
+    availableCarb_g: 95.8
   glycemic:
     gi: 64
-    gl: 64
+    gl: 61
     giBand: medium
     glBand: high
     glBasis: portion
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 36.1
-    lim: 8.7
+    nrf: 28
+    nr: 37.3
+    lim: 9.3
     penalties:
-      satFat: 2
-      freeSugar: 4.8
-      sodium: 1.9
+      satFat: 2.3
+      freeSugar: 5
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 24
       - name: "whole-wheat breadcrumbs"
         pct: 22
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,37 +156,37 @@ nutrition:
     magnesium: 34
     phosphorus: 31
     zinc: 28
-    vitE: 27
-    iron: 27
     vitC: 26
+    iron: 26
+    vitE: 25
     pantothenicAcid: 23
     riboflavin: 22
     potassium: 21
-    vitK: 16
+    vitK: 15
     folate: 15
     choline: 14
     calcium: 12
   processing:
-    minimallyProcessedPct: 78.3
-    ultraProcessedPct: 21.7
+    minimallyProcessedPct: 78.5
+    ultraProcessedPct: 21.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.796
+    load: 47.882
     ratios:
       oligos: 2.988
       fructose: 42.901
-      polyols: 2.4
+      polyols: 3.486
       lactose: 0
     perServing:
       fructan_g: 0.63
       gos_g: 0.267
       excessFructose_g: 6.435
       lactose_g: 0
-      sorbitol_g: 0.48
+      sorbitol_g: 0.697
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -195,9 +195,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

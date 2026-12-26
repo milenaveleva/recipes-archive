@@ -61,8 +61,8 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    fdcId: 171413
+    grams: 33.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan cheese
@@ -93,24 +93,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 494
-    energyKj: 2069
-    protein_g: 20.3
-    fat_g: 15.7
-    satFat_g: 3.9
-    carbs_g: 76.7
+    energyKcal: 487
+    energyKj: 2039
+    protein_g: 20.1
+    fat_g: 15.1
+    satFat_g: 4
+    carbs_g: 74.1
     fiber_g: 12.6
-    sugar_g: 12.2
+    sugar_g: 12.1
     sodium_mg: 410
-    availableCarb_g: 64.1
+    availableCarb_g: 61.6
   glycemic:
     gi: 51
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: B
     points: 1
@@ -125,44 +125,44 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
+    nrf: 37.7
     nr: 45.4
-    lim: 7.6
+    lim: 7.7
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 16
       - name: "sun-dried tomatoes"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 131
     selenium: 122
     copper: 84
-    vitK: 67
+    vitK: 66
     niacin: 43
     phosphorus: 36
     magnesium: 35
     zinc: 31
-    thiamin: 28
+    thiamin: 27
     pantothenicAcid: 26
-    iron: 26
+    iron: 25
     potassium: 25
     riboflavin: 24
     vitB6: 20
     calcium: 19
-    vitC: 17
     folate: 17
-    vitE: 15
+    vitC: 16
+    vitE: 13
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -170,17 +170,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.423
+    load: 12.47
     ratios:
       oligos: 3.58
       fructose: 10.369
-      polyols: 0.254
-      lactose: 0.019
+      polyols: 0.255
+      lactose: 0.113
     perServing:
       fructan_g: 0.684
       gos_g: 0.088
       excessFructose_g: 1.555
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0.051
     method: FODMAP v1 (Varney 2017 cut-offs)

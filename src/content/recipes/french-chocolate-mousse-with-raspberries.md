@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1502
+    energyKcal: 364
+    energyKj: 1523
     protein_g: 4.3
     fat_g: 23.7
     satFat_g: 17
@@ -99,21 +99,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.4
-    nr: 31.7
-    lim: 37.1
+    nrf: -5.3
+    nr: 31.3
+    lim: 36.6
     penalties:
-      satFat: 23.8
-      freeSugar: 13.2
+      satFat: 23.4
+      freeSugar: 13
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 44
+        pct: 42
       - name: "reduced-fat coconut milk"
-        pct: 29
+        pct: 31
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -125,8 +125,8 @@ nutrition:
     phosphorus: 13
     vitC: 10
   processing:
-    minimallyProcessedPct: 26.3
-    ultraProcessedPct: 44.4
+    minimallyProcessedPct: 26.8
+    ultraProcessedPct: 42.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

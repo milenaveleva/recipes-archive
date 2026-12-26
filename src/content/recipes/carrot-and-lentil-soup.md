@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 large yellow onion, finely diced
@@ -150,24 +150,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 405
-    energyKj: 1696
-    protein_g: 22.4
+    energyKcal: 387
+    energyKj: 1620
+    protein_g: 21.9
     fat_g: 6.6
-    satFat_g: 0.9
-    carbs_g: 69.2
-    fiber_g: 13.3
-    sugar_g: 13.4
+    satFat_g: 1
+    carbs_g: 66.8
+    fiber_g: 13.2
+    sugar_g: 13.1
     sodium_mg: 442
-    availableCarb_g: 55.6
+    availableCarb_g: 53.3
   glycemic:
     gi: 30
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -3
@@ -180,21 +180,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66
-    nr: 72.5
-    lim: 6.4
+    nrf: 68.6
+    nr: 75.4
+    lim: 6.8
     penalties:
-      satFat: 1.1
-      freeSugar: 0.5
-      sodium: 4.7
+      satFat: 1.3
+      freeSugar: 0.6
+      sodium: 5
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 66
+        pct: 64
       - name: "canned diced tomatoes"
-        pct: 11
+        pct: 12
       - name: "olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -209,7 +209,7 @@ nutrition:
     iron: 37
     vitA: 30
     pantothenicAcid: 29
-    vitE: 27
+    vitE: 26
     zinc: 26
     niacin: 23
     potassium: 22
@@ -219,7 +219,7 @@ nutrition:
     magnesium: 18
     vitK: 17
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 85.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,19 +227,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.544
+    load: 15.972
     ratios:
-      oligos: 13.07
+      oligos: 13.296
       fructose: 4.62
-      polyols: 0.329
+      polyols: 0.731
       lactose: 0
     perServing:
       fructan_g: 2.177
-      gos_g: 0.786
+      gos_g: 0.831
       excessFructose_g: 0.693
       lactose_g: 0
-      sorbitol_g: 0.018
-      mannitol_g: 0.048
+      sorbitol_g: 0.044
+      mannitol_g: 0.249
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

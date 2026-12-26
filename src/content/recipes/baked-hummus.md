@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1483
-    protein_g: 15.1
+    energyKcal: 349
+    energyKj: 1462
+    protein_g: 14.9
     fat_g: 16.5
     satFat_g: 2
-    carbs_g: 41.3
+    carbs_g: 40
     fiber_g: 9.1
-    sugar_g: 7.2
+    sugar_g: 6.9
     sodium_mg: 60
-    availableCarb_g: 32.2
+    availableCarb_g: 30.9
   glycemic:
     gi: 35
     gl: 11
@@ -121,7 +121,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -7
@@ -136,9 +136,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 41.2
-    lim: 3.8
+    nrf: 37.8
+    nr: 41.7
+    lim: 3.9
     penalties:
       satFat: 2.8
       freeSugar: 0.3
@@ -146,11 +146,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 53
+        pct: 50
       - name: "tahini"
-        pct: 32
+        pct: 34
       - name: "pine nuts"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,7 +171,7 @@ nutrition:
     choline: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,16 +179,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.582
+    load: 7.586
     ratios:
       oligos: 7.332
-      fructose: 0.501
+      fructose: 0.508
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.223
       gos_g: 0.769
-      excessFructose_g: 0.075
+      excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -203,6 +203,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

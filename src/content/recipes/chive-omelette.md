@@ -52,16 +52,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1748
+    energyKcal: 411
+    energyKj: 1720
     protein_g: 26.3
     fat_g: 32.8
     satFat_g: 7.7
-    carbs_g: 3.2
-    fiber_g: 1.1
-    sugar_g: 1.5
+    carbs_g: 3.1
+    fiber_g: 1
+    sugar_g: 1.4
     sodium_mg: 285
-    availableCarb_g: 2.1
+    availableCarb_g: 2.2
   glycemic:
     gi: 10
     gl: 0
@@ -77,26 +77,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 39.3
-    nr: 51.4
-    lim: 12.1
+    nrf: 37.5
+    nr: 49.8
+    lim: 12.3
     penalties:
-      satFat: 9.2
+      satFat: 9.3
       freeSugar: 0
       sodium: 3
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 68
+        pct: 67
       - name: "sunflower oil"
-        pct: 29
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -105,9 +105,9 @@ nutrition:
     vitK: 72
     riboflavin: 71
     vitB12: 63
-    vitE: 51
     pantothenicAcid: 51
     vitA: 44
+    vitE: 41
     phosphorus: 34
     zinc: 26
     folate: 25
@@ -145,7 +145,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

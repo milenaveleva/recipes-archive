@@ -102,19 +102,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3239
-    protein_g: 30.4
-    fat_g: 37.1
-    satFat_g: 5.2
-    carbs_g: 85.4
-    fiber_g: 7.1
+    energyKcal: 765
+    energyKj: 3200
+    protein_g: 30.1
+    fat_g: 36.9
+    satFat_g: 5.1
+    carbs_g: 81.7
+    fiber_g: 7
     sugar_g: 3.1
     sodium_mg: 886
-    availableCarb_g: 78.3
+    availableCarb_g: 74.7
   glycemic:
     gi: 65
-    gl: 51
+    gl: 48
     giBand: medium
     glBand: high
     glBasis: meal
@@ -134,9 +134,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.6
-    nr: 36.9
-    lim: 8.3
+    nrf: 27.5
+    nr: 35.9
+    lim: 8.4
     penalties:
       satFat: 3.4
       freeSugar: 0
@@ -144,9 +144,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 38
+        pct: 35
       - name: "tofu"
-        pct: 21
+        pct: 24
       - name: "sunflower oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,18 +160,18 @@ nutrition:
     magnesium: 50
     calcium: 47
     phosphorus: 45
-    vitE: 44
     thiamin: 43
     zinc: 42
     niacin: 41
     vitB6: 41
+    vitE: 35
     iron: 35
     riboflavin: 21
     choline: 18
     folate: 15
     potassium: 15
   processing:
-    minimallyProcessedPct: 76.8
+    minimallyProcessedPct: 74.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,16 +179,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.822
+    load: 14.772
     ratios:
       oligos: 14.605
-      fructose: 0.434
+      fructose: 0.334
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.717
       gos_g: 0.386
-      excessFructose_g: 0.065
+      excessFructose_g: 0.05
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,7 +196,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

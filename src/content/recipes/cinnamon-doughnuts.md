@@ -19,9 +19,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.5
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 5 ml lemon juice
@@ -88,11 +88,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 191
-    energyKj: 798
+    energyKcal: 200
+    energyKj: 837
     protein_g: 2.7
-    fat_g: 7.2
-    satFat_g: 1
+    fat_g: 7.7
+    satFat_g: 1.2
     carbs_g: 31.2
     fiber_g: 2.3
     sugar_g: 14.8
@@ -113,32 +113,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 0.5
-    nr: 21.3
-    lim: 20.8
+    nrf: 0.7
+    nr: 20.9
+    lim: 20.3
     penalties:
-      satFat: 2.6
-      freeSugar: 14.4
-      sodium: 3.8
+      satFat: 2.9
+      freeSugar: 13.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 37
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "honey"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 94
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 5.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -165,7 +165,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

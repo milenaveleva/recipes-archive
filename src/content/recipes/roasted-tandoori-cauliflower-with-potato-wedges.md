@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g tomato paste
@@ -111,16 +111,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 605
-    energyKj: 2532
-    protein_g: 19.4
-    fat_g: 41.8
-    satFat_g: 6.1
-    carbs_g: 45.4
-    fiber_g: 11.9
-    sugar_g: 15.8
+    energyKcal: 597
+    energyKj: 2497
+    protein_g: 18.6
+    fat_g: 41.7
+    satFat_g: 6.3
+    carbs_g: 44.2
+    fiber_g: 11.4
+    sugar_g: 15.5
     sodium_mg: 655
-    availableCarb_g: 29.3
+    availableCarb_g: 28.7
   glycemic:
     gi: 49
     gl: 14
@@ -143,17 +143,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.1
-    nr: 70
-    lim: 10
+    nrf: 60
+    nr: 70.2
+    lim: 10.2
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 0.2
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 31
+        pct: 32
       - name: "Greek yogurt"
         pct: 16
       - name: "extra virgin olive oil"
@@ -164,11 +164,11 @@ nutrition:
     vitC: 157
     manganese: 109
     vitK: 56
-    vitE: 54
+    vitE: 53
     copper: 51
     vitB6: 50
     pantothenicAcid: 46
-    iron: 45
+    iron: 44
     riboflavin: 43
     folate: 40
     potassium: 39
@@ -182,7 +182,7 @@ nutrition:
     thiamin: 19
     calcium: 19
   processing:
-    minimallyProcessedPct: 86.9
+    minimallyProcessedPct: 86.6
     ultraProcessedPct: 10.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,18 +190,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 49.282
+    load: 49.921
     ratios:
-      oligos: 7.238
-      fructose: 2.102
-      polyols: 42.257
-      lactose: 2.608
+      oligos: 7.288
+      fructose: 2.019
+      polyols: 42.259
+      lactose: 4
     perServing:
-      fructan_g: 1.379
-      gos_g: 0.069
-      excessFructose_g: 0.315
-      lactose_g: 2.608
-      sorbitol_g: 0
+      fructan_g: 1.383
+      gos_g: 0.075
+      excessFructose_g: 0.303
+      lactose_g: 4
+      sorbitol_g: 0.001
       mannitol_g: 8.451
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

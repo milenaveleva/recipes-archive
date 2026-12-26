@@ -135,7 +135,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 240 g plain soy yogurt, unsweetened
@@ -195,7 +195,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 10 g mint, fresh, chopped
@@ -238,11 +238,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1603
+    energyKcal: 385
+    energyKj: 1611
     protein_g: 13.4
     fat_g: 27
-    satFat_g: 3.7
+    satFat_g: 4.1
     carbs_g: 29.1
     fiber_g: 10.4
     sugar_g: 10.3
@@ -270,35 +270,35 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 86.9
-    nr: 93
-    lim: 6.2
+    nrf: 86.5
+    nr: 93.2
+    lim: 6.6
     penalties:
-      satFat: 4.8
+      satFat: 5.3
       freeSugar: 0.3
       sodium: 1
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 52
+        pct: 53
       - name: "cauliflower"
         pct: 18
       - name: "plain soy yogurt"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 167
-    vitK: 73
+    vitK: 72
     manganese: 54
     folate: 48
     pantothenicAcid: 42
     copper: 42
     vitB6: 40
-    vitE: 33
+    vitE: 36
     potassium: 28
     choline: 26
-    iron: 26
+    iron: 25
     magnesium: 21
     phosphorus: 19
     riboflavin: 18
@@ -307,7 +307,7 @@ nutrition:
     niacin: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 83.7
+    minimallyProcessedPct: 84.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -315,16 +315,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 49.938
+    load: 49.916
     ratios:
-      oligos: 8.268
-      fructose: 3.379
-      polyols: 42.298
+      oligos: 8.289
+      fructose: 3.346
+      polyols: 42.299
       lactose: 0.252
     perServing:
-      fructan_g: 1.344
+      fructan_g: 1.348
       gos_g: 0.439
-      excessFructose_g: 0.507
+      excessFructose_g: 0.502
       lactose_g: 0.252
       sorbitol_g: 0.009
       mannitol_g: 8.451

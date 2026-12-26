@@ -94,14 +94,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 283
+    energyKcal: 69
+    energyKj: 287
     protein_g: 1.6
     fat_g: 3.3
     satFat_g: 1
     carbs_g: 8.7
     fiber_g: 1.1
-    sugar_g: 3.2
+    sugar_g: 3.1
     sodium_mg: 31
     availableCarb_g: 7.6
   glycemic:
@@ -125,29 +125,29 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.1
-    nr: 33.3
-    lim: 18.2
+    nrf: 14.9
+    nr: 32.9
+    lim: 18
     penalties:
-      satFat: 7.3
-      freeSugar: 8.9
+      satFat: 7.2
+      freeSugar: 8.8
       sodium: 2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 28
+        pct: 27
       - name: "hazelnuts"
-        pct: 23
+        pct: 24
       - name: "dark chocolate chips"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 20
     copper: 17
   processing:
-    minimallyProcessedPct: 79.7
-    ultraProcessedPct: 20.3
+    minimallyProcessedPct: 80.6
+    ultraProcessedPct: 19.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -172,7 +172,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

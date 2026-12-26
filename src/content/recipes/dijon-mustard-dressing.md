@@ -47,18 +47,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1760
+    energyKcal: 427
+    energyKj: 1786
     protein_g: 0.3
     fat_g: 46.5
     satFat_g: 4.7
-    carbs_g: 1.8
+    carbs_g: 1.9
     fiber_g: 0.2
     sugar_g: 1.7
     sodium_mg: 88
-    availableCarb_g: 1.6
+    availableCarb_g: 1.8
   glycemic:
-    gi: 64
+    gi: 59
     gl: 1
     giBand: medium
     glBand: low
@@ -72,17 +72,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 31
-    lim: 6.5
+    nrf: 24.2
+    nr: 30.6
+    lim: 6.4
     penalties:
-      satFat: 5.6
+      satFat: 5.5
       freeSugar: 0
       sodium: 0.9
     coverage: 1
@@ -121,7 +121,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

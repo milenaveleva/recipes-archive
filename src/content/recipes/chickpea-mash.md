@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2102
-    protein_g: 19
+    energyKcal: 499
+    energyKj: 2090
+    protein_g: 18.9
     fat_g: 23
     satFat_g: 3.1
-    carbs_g: 62.7
+    carbs_g: 61.9
     fiber_g: 14.8
-    sugar_g: 10.8
+    sugar_g: 10.6
     sodium_mg: 702
-    availableCarb_g: 47.7
+    availableCarb_g: 46.8
   glycemic:
     gi: 41
     gl: 19
@@ -138,7 +138,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -1
@@ -151,10 +151,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 49.7
+    nrf: 39.5
+    nr: 49.9
     lim: 10.4
     penalties:
       satFat: 3.1
@@ -163,9 +163,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 45
+        pct: 47
       - name: "chickpeas"
-        pct: 32
+        pct: 30
       - name: "rye crispbread"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,11 +186,12 @@ nutrition:
     iron: 19
     calcium: 18
     pantothenicAcid: 17
+    selenium: 16
     potassium: 14
     vitK: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,19 +199,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.033
+    load: 10.296
     ratios:
-      oligos: 9.003
-      fructose: 1.891
-      polyols: 0.169
+      oligos: 9.006
+      fructose: 1.905
+      polyols: 0.677
       lactose: 0
     perServing:
-      fructan_g: 1.568
+      fructan_g: 1.569
       gos_g: 0.972
-      excessFructose_g: 0.284
+      excessFructose_g: 0.286
       lactose_g: 0
-      sorbitol_g: 0.025
-      mannitol_g: 0.043
+      sorbitol_g: 0.048
+      mannitol_g: 0.223
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -222,6 +223,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

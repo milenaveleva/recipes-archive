@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 75 ml honey
@@ -60,16 +60,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 896
-    protein_g: 5.9
-    fat_g: 12.5
+    energyKcal: 219
+    energyKj: 918
+    protein_g: 5.8
+    fat_g: 12.4
     satFat_g: 3.5
-    carbs_g: 22.6
+    carbs_g: 22.5
     fiber_g: 2.8
     sugar_g: 12.2
     sodium_mg: 5
-    availableCarb_g: 19.8
+    availableCarb_g: 19.7
   glycemic:
     gi: 57
     gl: 11
@@ -80,7 +80,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -91,48 +91,47 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.1
-    nr: 29.1
-    lim: 18
+    nrf: 10.3
+    nr: 27.9
+    lim: 17.6
     penalties:
-      satFat: 8.1
-      freeSugar: 9.8
+      satFat: 7.9
+      freeSugar: 9.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "smooth natural peanut butter"
-        pct: 38
+        pct: 39
       - name: "dark chocolate (55-65% cacao)"
-        pct: 20
-      - name: "rolled oats"
         pct: 18
+      - name: "rolled oats"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 25
-    manganese: 19
-    niacin: 14
+    manganese: 31
+    copper: 29
+    niacin: 15
     magnesium: 14
     vitE: 11
-    iron: 10
   processing:
-    minimallyProcessedPct: 80.4
-    ultraProcessedPct: 19.6
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 18.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.031
+    load: 4.038
     ratios:
-      oligos: 0.622
+      oligos: 0.637
       fructose: 3.719
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.14
-      gos_g: 0.047
+      fructan_g: 0.145
+      gos_g: 0.046
       excessFructose_g: 0.558
       lactose_g: 0
       sorbitol_g: 0
@@ -142,7 +141,16 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

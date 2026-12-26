@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 11 g honey
@@ -91,11 +91,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1069
-    protein_g: 7.4
+    energyKcal: 251
+    energyKj: 1051
+    protein_g: 7.3
     fat_g: 13.1
-    satFat_g: 3.3
+    satFat_g: 3.4
     carbs_g: 28.7
     fiber_g: 5.3
     sugar_g: 10.3
@@ -116,25 +116,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 24.9
-    nr: 38.1
-    lim: 13.2
+    nrf: 25.3
+    nr: 39
+    lim: 13.7
     penalties:
-      satFat: 6.5
-      freeSugar: 5.9
+      satFat: 6.8
+      freeSugar: 6
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 24
       - name: "ricotta"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -144,15 +144,15 @@ nutrition:
     selenium: 19
     copper: 16
     vitC: 15
+    vitE: 14
     riboflavin: 14
-    vitE: 13
     phosphorus: 12
     magnesium: 11
     pantothenicAcid: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 84.1
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 83.9
+    ultraProcessedPct: 1.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -179,7 +179,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -57,7 +57,7 @@ ingredients:
     item: cooking oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -69,11 +69,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 517
-    protein_g: 15.5
-    fat_g: 6
-    satFat_g: 1
+    energyKcal: 116
+    energyKj: 486
+    protein_g: 14.7
+    fat_g: 5.9
+    satFat_g: 1.1
     carbs_g: 1.1
     fiber_g: 0.2
     sugar_g: 0.3
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -99,21 +99,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.3
-    nr: 51.7
-    lim: 5.4
+    score: 7
+    band: high
+    nrf: 48.1
+    nr: 54
+    lim: 5.9
     penalties:
-      satFat: 4.2
+      satFat: 4.6
       freeSugar: 0.4
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole trout"
-        pct: 72
+        pct: 69
       - name: "cooking oil"
-        pct: 24
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

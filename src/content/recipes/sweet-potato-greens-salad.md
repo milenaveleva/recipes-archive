@@ -140,23 +140,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 280
-    energyKj: 1170
-    protein_g: 5.3
+    energyKj: 1173
+    protein_g: 5.2
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 68.4
-    fiber_g: 6.5
-    sugar_g: 30.2
+    carbs_g: 66.3
+    fiber_g: 6.3
+    sugar_g: 29.7
     sodium_mg: 117
-    availableCarb_g: 61.5
+    availableCarb_g: 59.7
   glycemic:
     gi: 48
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
@@ -171,9 +171,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.2
-    nr: 89.1
-    lim: 15
+    nrf: 73.6
+    nr: 88.5
+    lim: 14.9
     penalties:
       satFat: 0.3
       freeSugar: 12.9
@@ -181,9 +181,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 62
+        pct: 58
       - name: "raw honey"
-        pct: 23
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -213,11 +213,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.877
+    load: 13.575
     ratios:
       oligos: 6.514
       fructose: 8.285
-      polyols: 2.336
+      polyols: 2.034
       lactose: 0
     perServing:
       fructan_g: 1.22
@@ -225,7 +225,7 @@ nutrition:
       excessFructose_g: 1.243
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.465
+      mannitol_g: 0.405
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -233,7 +233,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -112,16 +112,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 725
-    protein_g: 4.1
-    fat_g: 7.4
+    energyKcal: 171
+    energyKj: 717
+    protein_g: 3.8
+    fat_g: 7.3
     satFat_g: 0.8
-    carbs_g: 27.3
-    fiber_g: 5.5
-    sugar_g: 7.2
+    carbs_g: 25.2
+    fiber_g: 5.2
+    sugar_g: 6.6
     sodium_mg: 33
-    availableCarb_g: 21.9
+    availableCarb_g: 20
   glycemic:
     gi: 43
     gl: 9
@@ -129,7 +129,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -5
@@ -144,8 +144,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 149.7
-    nr: 152.8
+    nrf: 147.6
+    nr: 150.7
     lim: 3.1
     penalties:
       satFat: 2.3
@@ -154,19 +154,19 @@ nutrition:
     coverage: 1
     energySources:
       - name: "winter squash"
-        pct: 39
+        pct: 38
       - name: "sunflower oil"
-        pct: 35
+        pct: 36
       - name: "cremini mushrooms"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 111
     copper: 49
     vitK: 40
-    vitE: 38
     vitC: 35
+    vitE: 33
     selenium: 29
     riboflavin: 28
     niacin: 27
@@ -189,30 +189,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.207
+    load: 13.095
     ratios:
-      oligos: 7.893
+      oligos: 7.896
       fructose: 0.499
-      polyols: 7.762
+      polyols: 8.648
       lactose: 0
     perServing:
-      fructan_g: 1.489
+      fructan_g: 1.49
       gos_g: 0.09
       excessFructose_g: 0.075
       lactose_g: 0
-      sorbitol_g: 0.064
-      mannitol_g: 3.041
+      sorbitol_g: 0.096
+      mannitol_g: 3.363
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

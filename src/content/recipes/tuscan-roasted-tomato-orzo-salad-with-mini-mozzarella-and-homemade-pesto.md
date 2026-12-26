@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 150 g mini mozzarella balls, drained
@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -124,24 +124,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2574
-    protein_g: 24.3
+    energyKcal: 621
+    energyKj: 2600
+    protein_g: 24.4
     fat_g: 31.5
-    satFat_g: 9.5
-    carbs_g: 65.6
-    fiber_g: 9.5
-    sugar_g: 5.6
-    sodium_mg: 329
-    availableCarb_g: 56.1
+    satFat_g: 9.7
+    carbs_g: 64.5
+    fiber_g: 9.2
+    sugar_g: 6.3
+    sodium_mg: 327
+    availableCarb_g: 55.3
   glycemic:
-    gi: 48
-    gl: 27
+    gi: 47
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 3
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.9
-    nr: 38.9
-    lim: 10.1
+    nrf: 30.5
+    nr: 40.7
+    lim: 10.2
     penalties:
-      satFat: 7.7
+      satFat: 7.8
       freeSugar: 0
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 46
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "mini mozzarella balls"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,26 +176,26 @@ nutrition:
   micronutrients:
     manganese: 146
     selenium: 122
-    copper: 61
+    copper: 62
     vitK: 49
     zinc: 41
     phosphorus: 38
     niacin: 33
     magnesium: 33
     vitB12: 32
+    vitC: 31
+    vitE: 28
     riboflavin: 28
-    vitC: 26
     thiamin: 25
     calcium: 25
-    vitE: 23
-    iron: 21
+    vitA: 24
     pantothenicAcid: 20
     folate: 20
-    vitA: 19
     vitB6: 19
+    iron: 19
     potassium: 10
   processing:
-    minimallyProcessedPct: 77.6
+    minimallyProcessedPct: 77.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,17 +203,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.124
+    load: 3.166
     ratios:
-      oligos: 2.18
+      oligos: 2.185
       fructose: 1.873
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
-      fructan_g: 0.457
+      fructan_g: 0.458
       gos_g: 0.054
       excessFructose_g: 0.281
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -227,6 +227,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

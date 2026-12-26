@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 180 g oat flour
@@ -125,15 +125,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 719
-    energyKj: 3009
+    energyKcal: 720
+    energyKj: 3012
     protein_g: 9.1
-    fat_g: 24.1
-    satFat_g: 3.3
+    fat_g: 24
+    satFat_g: 3.6
     carbs_g: 125.9
     fiber_g: 13.4
     sugar_g: 72.3
-    sodium_mg: 14
+    sodium_mg: 13
     availableCarb_g: 105.3
   glycemic:
     gi: 61
@@ -145,7 +145,7 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -156,29 +156,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.7
-    nr: 27.4
-    lim: 19.7
+    nrf: 7.8
+    nr: 27.7
+    lim: 19.9
     penalties:
-      satFat: 2.3
-      freeSugar: 17.4
+      satFat: 2.5
+      freeSugar: 17.3
       sodium: 0.1
     coverage: 0.98
     energySources:
       - name: "raw honey"
-        pct: 32
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 22
       - name: "oat flour"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 139
     copper: 58
-    vitK: 38
+    vitK: 37
+    vitE: 36
     vitC: 33
-    vitE: 33
     magnesium: 28
     thiamin: 27
     zinc: 24
@@ -192,7 +192,7 @@ nutrition:
     potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,18 +200,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 72.102
+    load: 62.626
     ratios:
-      oligos: 0.997
+      oligos: 1.01
       fructose: 31.937
-      polyols: 39.667
+      polyols: 30.184
       lactose: 0
     perServing:
       fructan_g: 0.166
-      gos_g: 0.131
+      gos_g: 0.135
       excessFructose_g: 4.791
       lactose_g: 0
-      sorbitol_g: 7.933
+      sorbitol_g: 6.037
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

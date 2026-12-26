@@ -137,19 +137,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1197
-    protein_g: 17.8
-    fat_g: 2.5
+    energyKcal: 276
+    energyKj: 1155
+    protein_g: 17.4
+    fat_g: 2.4
     satFat_g: 0.4
-    carbs_g: 55.3
-    fiber_g: 13.5
-    sugar_g: 7.2
+    carbs_g: 53
+    fiber_g: 13.3
+    sugar_g: 6
     sodium_mg: 202
-    availableCarb_g: 41.5
+    availableCarb_g: 39.3
   glycemic:
     gi: 32
-    gl: 13
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
@@ -162,20 +162,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 8
     band: high
-    nrf: 82
-    nr: 86.3
-    lim: 4.3
+    nrf: 84.6
+    nr: 89
+    lim: 4.5
     penalties:
-      satFat: 0.7
+      satFat: 0.8
       freeSugar: 0.5
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "white beans"
@@ -197,33 +197,33 @@ nutrition:
     iron: 22
     potassium: 21
     phosphorus: 20
-    selenium: 18
+    selenium: 19
     riboflavin: 14
     pantothenicAcid: 11
     choline: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 96.2
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 1.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.779
+    load: 13.999
     ratios:
-      oligos: 13.249
-      fructose: 0.758
-      polyols: 0.302
+      oligos: 13.255
+      fructose: 0.761
+      polyols: 0.727
       lactose: 0
     perServing:
       fructan_g: 2.343
-      gos_g: 0.881
+      gos_g: 0.882
       excessFructose_g: 0.114
       lactose_g: 0
-      sorbitol_g: 0.012
-      mannitol_g: 0.049
+      sorbitol_g: 0.038
+      mannitol_g: 0.253
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

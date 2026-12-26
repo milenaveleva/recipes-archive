@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 sprigs thyme, fresh
@@ -123,16 +123,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 986
-    protein_g: 5.3
+    energyKcal: 241
+    energyKj: 1010
+    protein_g: 5.1
     fat_g: 19.7
-    satFat_g: 2.6
+    satFat_g: 2.9
     carbs_g: 12.7
     fiber_g: 3.6
     sugar_g: 4.5
-    sodium_mg: 643
-    availableCarb_g: 9.1
+    sodium_mg: 642
+    availableCarb_g: 9
   glycemic:
     gi: 29
     gl: 3
@@ -148,37 +148,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 40.8
-    lim: 17.9
+    nrf: 20.9
+    nr: 38.8
+    lim: 18
     penalties:
-      satFat: 5.6
-      freeSugar: 0.5
-      sodium: 11.9
-    coverage: 0.84
+      satFat: 5.9
+      freeSugar: 0.4
+      sodium: 11.6
+    coverage: 0.85
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 50
       - name: "plant-based whipping cream"
         pct: 24
       - name: "wild mushrooms"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 73
+    copper: 74
     riboflavin: 38
     pantothenicAcid: 36
     selenium: 33
     niacin: 32
-    vitE: 26
+    vitE: 25
     manganese: 21
     vitD: 20
     potassium: 17
@@ -188,27 +188,27 @@ nutrition:
     thiamin: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 71.3
-    ultraProcessedPct: 24.2
+    minimallyProcessedPct: 71.5
+    ultraProcessedPct: 23.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.726
+    load: 12.777
     ratios:
-      oligos: 10.924
+      oligos: 10.931
       fructose: 0.352
-      polyols: 3.253
+      polyols: 3.338
       lactose: 0
     perServing:
       fructan_g: 2.006
-      gos_g: 0.179
+      gos_g: 0.18
       excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0.083
-      mannitol_g: 1.218
+      mannitol_g: 1.252
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

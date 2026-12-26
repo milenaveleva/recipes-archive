@@ -45,20 +45,20 @@ ingredients:
     cooking: boiled
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 320 g brown arborio rice
@@ -124,10 +124,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp prepared horseradish
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: prepared horseradish
-    grams: 20
-    milliliters: 14.7868
+    grams: 20.3
+    milliliters: 20
     fdcId: 173472
     matchConfidence: high
     cooking: baked
@@ -153,24 +153,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 714
     energyKj: 2989
-    protein_g: 24.7
-    fat_g: 28.6
-    satFat_g: 8.5
-    carbs_g: 90
-    fiber_g: 5.1
-    sugar_g: 3.2
+    protein_g: 23.6
+    fat_g: 31.9
+    satFat_g: 9.2
+    carbs_g: 85.6
+    fiber_g: 4.8
+    sugar_g: 2.9
     sodium_mg: 1361
-    availableCarb_g: 85
+    availableCarb_g: 80.8
   glycemic:
     gi: 65
-    gl: 55
+    gl: 52
     giBand: medium
     glBand: high
     glBasis: meal
@@ -189,21 +189,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 27.1
-    lim: 14.5
+    nrf: 11.9
+    nr: 26.9
+    lim: 15
     penalties:
-      satFat: 6
+      satFat: 6.5
       freeSugar: 0.2
       sodium: 8.3
     coverage: 0.97
     energySources:
       - name: "brown arborio rice"
-        pct: 41
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 16
       - name: "mozzarella"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -214,20 +214,20 @@ nutrition:
     pantothenicAcid: 28
     phosphorus: 28
     zinc: 28
+    vitE: 27
     thiamin: 27
-    vitE: 25
     riboflavin: 25
     niacin: 24
     vitB12: 21
     vitA: 19
     selenium: 19
-    vitK: 16
+    vitK: 17
     calcium: 15
-    iron: 15
+    iron: 14
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 78.5
+    minimallyProcessedPct: 78.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,15 +235,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.385
+    load: 2.391
     ratios:
-      oligos: 2.293
+      oligos: 2.299
       fructose: 0.184
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.412
-      gos_g: 0.077
+      gos_g: 0.078
       excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0
@@ -254,6 +254,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

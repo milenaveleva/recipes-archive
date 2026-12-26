@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 40 g sriracha sauce
@@ -144,11 +144,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1952
+    energyKcal: 459
+    energyKj: 1920
     protein_g: 18.3
     fat_g: 20.2
-    satFat_g: 3.9
+    satFat_g: 4.1
     carbs_g: 57.6
     fiber_g: 10.9
     sugar_g: 12.9
@@ -176,21 +176,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.7
-    nr: 65.5
-    lim: 10.8
+    nrf: 55.7
+    nr: 66.9
+    lim: 11.2
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 2.3
       sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "Greek yogurt"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -204,37 +204,37 @@ nutrition:
     folate: 33
     riboflavin: 32
     phosphorus: 30
+    vitE: 29
     thiamin: 28
-    vitE: 27
     magnesium: 27
     niacin: 26
     zinc: 25
-    iron: 22
     potassium: 22
     choline: 21
+    iron: 21
     vitB12: 19
     calcium: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 96
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 3.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.59
+    load: 39.02
     ratios:
-      oligos: 9.682
+      oligos: 9.707
       fructose: 4.774
       polyols: 28.192
-      lactose: 1.565
+      lactose: 2.4
     perServing:
-      fructan_g: 1.944
-      gos_g: 0.229
+      fructan_g: 1.947
+      gos_g: 0.231
       excessFructose_g: 0.716
-      lactose_g: 1.565
+      lactose_g: 2.4
       sorbitol_g: 0.004
       mannitol_g: 5.634
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -247,6 +247,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

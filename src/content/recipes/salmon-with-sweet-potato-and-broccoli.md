@@ -45,8 +45,8 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
-    fdcId: 171413
+    grams: 13.5
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground chilli
@@ -96,11 +96,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1795
-    protein_g: 25.7
-    fat_g: 25.8
-    satFat_g: 8.6
+    energyKcal: 394
+    energyKj: 1647
+    protein_g: 24.7
+    fat_g: 22.7
+    satFat_g: 8
     carbs_g: 24.6
     fiber_g: 3.6
     sugar_g: 6.1
@@ -127,21 +127,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51
-    nr: 63.2
-    lim: 12.2
+    nrf: 55.8
+    nr: 68.3
+    lim: 12.5
     penalties:
-      satFat: 10.1
+      satFat: 10.2
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 48
+        pct: 44
       - name: "cream cheese"
-        pct: 20
+        pct: 22
       - name: "sweet potato"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,7 +158,7 @@ nutrition:
     phosphorus: 28
     riboflavin: 27
     thiamin: 26
-    copper: 25
+    copper: 26
     choline: 20
     potassium: 19
     folate: 18
@@ -166,7 +166,7 @@ nutrition:
     magnesium: 14
     zinc: 10
   processing:
-    minimallyProcessedPct: 79.8
+    minimallyProcessedPct: 77.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -174,18 +174,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.244
+    load: 3.147
     ratios:
       oligos: 1.082
       fructose: 0.929
-      polyols: 1.263
+      polyols: 1.166
       lactose: 1.022
     perServing:
       fructan_g: 0.123
       gos_g: 0.094
       excessFructose_g: 0.139
       lactose_g: 1.022
-      sorbitol_g: 0.253
+      sorbitol_g: 0.233
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
@@ -199,6 +199,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

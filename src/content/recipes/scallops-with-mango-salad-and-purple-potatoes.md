@@ -47,16 +47,16 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.5
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 360 g small purple potatoes (about 6)
@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 ripe mango
@@ -137,24 +137,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1539
-    protein_g: 18.8
-    fat_g: 22.3
-    satFat_g: 3.3
-    carbs_g: 26
-    fiber_g: 3.6
-    sugar_g: 8
+    energyKcal: 344
+    energyKj: 1440
+    protein_g: 18.2
+    fat_g: 19.3
+    satFat_g: 3
+    carbs_g: 26.3
+    fiber_g: 3.7
+    sugar_g: 8.2
     sodium_mg: 127
-    availableCarb_g: 22.4
+    availableCarb_g: 22.6
   glycemic:
-    gi: 56
-    gl: 12
+    gi: 57
+    gl: 13
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 1
@@ -167,38 +167,38 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.5
-    nr: 50.5
+    score: 7
+    band: high
+    nrf: 48.1
+    nr: 54.1
     lim: 6
     penalties:
       satFat: 4.4
       freeSugar: 0.1
-      sodium: 1.5
-    coverage: 1
+      sodium: 1.6
+    coverage: 0.69
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 35
       - name: "small purple potatoes"
-        pct: 19
+        pct: 20
       - name: "scallops"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 40
-    copper: 38
-    vitE: 33
-    vitB6: 22
+    vitC: 45
+    copper: 39
+    vitE: 31
+    vitB6: 23
     magnesium: 22
     manganese: 22
-    vitK: 19
+    vitK: 20
     potassium: 17
     iron: 15
     thiamin: 12
+    folate: 12
     phosphorus: 12
-    folate: 11
     niacin: 10
   processing:
     minimallyProcessedPct: 100
@@ -209,18 +209,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.647
+    load: 9.593
     ratios:
       oligos: 1.285
-      fructose: 8.922
-      polyols: 0.083
+      fructose: 8.941
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.206
       gos_g: 0.11
-      excessFructose_g: 1.338
+      excessFructose_g: 1.341
       lactose_g: 0
-      sorbitol_g: 0.017
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

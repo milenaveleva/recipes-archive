@@ -111,35 +111,35 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2539
-    protein_g: 19.7
-    fat_g: 22.5
+    energyKcal: 618
+    energyKj: 2584
+    protein_g: 19.5
+    fat_g: 22.4
     satFat_g: 2.8
-    carbs_g: 91.1
-    fiber_g: 15.6
-    sugar_g: 43.6
+    carbs_g: 91.8
+    fiber_g: 15.5
+    sugar_g: 47.7
     sodium_mg: 56
-    availableCarb_g: 74.6
+    availableCarb_g: 75.4
   glycemic:
     gi: 49
-    gl: 36
+    gl: 37
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 78
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 0.75
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -147,27 +147,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
-    nr: 41.1
-    lim: 2.8
+    nrf: 36.9
+    nr: 40.2
+    lim: 3.4
     penalties:
-      satFat: 2.4
+      satFat: 3
       freeSugar: 0
       sodium: 0.4
-    coverage: 0.94
+    coverage: 0.75
     energySources:
       - name: "steel-cut oats"
-        pct: 17
+        pct: 15
       - name: "Medjool dates"
         pct: 15
       - name: "plant-based Greek-style yogurt"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 154
     copper: 101
-    magnesium: 73
+    magnesium: 72
     phosphorus: 53
     zinc: 38
     thiamin: 33
@@ -181,26 +181,26 @@ nutrition:
     folate: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 91.2
+    ultraProcessedPct: 8.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.281
+    load: 33.101
     ratios:
-      oligos: 3.313
-      fructose: 28.199
-      polyols: 2.421
+      oligos: 3.312
+      fructose: 28.196
+      polyols: 3.245
       lactose: 0.009
     perServing:
-      fructan_g: 0.472
+      fructan_g: 0.471
       gos_g: 0.494
-      excessFructose_g: 4.23
+      excessFructose_g: 4.229
       lactose_g: 0.009
-      sorbitol_g: 0.484
+      sorbitol_g: 0.649
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

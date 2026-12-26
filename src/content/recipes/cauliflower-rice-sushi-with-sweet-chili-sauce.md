@@ -92,7 +92,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 240 ml cold water
@@ -166,24 +166,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1486
-    protein_g: 12.1
+    energyKcal: 377
+    energyKj: 1576
+    protein_g: 12.2
     fat_g: 12.7
     satFat_g: 2.4
-    carbs_g: 60.3
-    fiber_g: 15.8
-    sugar_g: 35.7
-    sodium_mg: 204
-    availableCarb_g: 41
+    carbs_g: 63.1
+    fiber_g: 16.9
+    sugar_g: 36.5
+    sodium_mg: 203
+    availableCarb_g: 42.8
   glycemic:
-    gi: 42
+    gi: 40
     gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: -4
@@ -191,49 +191,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 144.8
-    nr: 160.7
-    lim: 15.9
+    nrf: 141
+    nr: 156.1
+    lim: 15
     penalties:
-      satFat: 3.4
-      freeSugar: 10
-      sodium: 2.5
+      satFat: 3.2
+      freeSugar: 9.5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 34
+        pct: 33
       - name: "raw honey"
-        pct: 18
+        pct: 19
       - name: "cauliflower"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 284
+    vitC: 289
     vitB12: 121
     vitK: 80
     pantothenicAcid: 69
     folate: 64
     vitB6: 63
     copper: 63
-    vitA: 57
+    vitA: 62
     manganese: 57
     riboflavin: 46
-    potassium: 45
+    potassium: 46
     magnesium: 35
     thiamin: 34
-    iron: 34
+    iron: 33
     niacin: 31
+    vitE: 26
     choline: 24
     phosphorus: 24
-    vitE: 22
     zinc: 21
     calcium: 13
     selenium: 12
@@ -246,19 +246,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.074
+    load: 31.445
     ratios:
-      oligos: 2.778
+      oligos: 2.8
       fructose: 14.955
-      polyols: 14.73
+      polyols: 15.09
       lactose: 0
     perServing:
-      fructan_g: 0.515
+      fructan_g: 0.52
       gos_g: 0.04
       excessFructose_g: 2.243
       lactose_g: 0
-      sorbitol_g: 0.048
-      mannitol_g: 5.844
+      sorbitol_g: 0.08
+      mannitol_g: 5.956
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

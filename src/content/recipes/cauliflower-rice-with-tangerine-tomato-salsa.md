@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: ½ red onion, quartered
@@ -131,18 +131,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 920
-    protein_g: 9.5
-    fat_g: 2.3
+    energyKcal: 234
+    energyKj: 979
+    protein_g: 9.6
+    fat_g: 2.4
     satFat_g: 0.4
-    carbs_g: 49.3
-    fiber_g: 12
-    sugar_g: 27
-    sodium_mg: 64
-    availableCarb_g: 33.7
+    carbs_g: 50.8
+    fiber_g: 11.8
+    sugar_g: 27.8
+    sodium_mg: 62
+    availableCarb_g: 35.4
   glycemic:
-    gi: 53
+    gi: 51
     gl: 18
     giBand: low
     glBand: medium
@@ -163,41 +163,41 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 180.3
-    nr: 182.4
-    lim: 2.1
+    nrf: 174.8
+    nr: 176.7
+    lim: 2
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "tangerine segments"
         pct: 49
       - name: "cauliflower"
-        pct: 27
+        pct: 25
       - name: "cherry tomatoes"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 215
+    vitC: 220
     folate: 42
     manganese: 42
     pantothenicAcid: 39
     vitB6: 37
     vitK: 36
     copper: 34
-    potassium: 32
+    potassium: 33
+    vitA: 24
     choline: 21
-    iron: 21
     magnesium: 21
-    vitA: 19
+    iron: 20
+    vitE: 19
     thiamin: 17
     riboflavin: 17
     phosphorus: 17
     calcium: 16
-    vitE: 15
     niacin: 13
     zinc: 12
   processing:
@@ -209,16 +209,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 49.467
+    load: 49.446
     ratios:
-      oligos: 10.431
-      fructose: 8.981
-      polyols: 35.271
+      oligos: 10.453
+      fructose: 8.948
+      polyols: 35.272
       lactose: 0
     perServing:
-      fructan_g: 1.973
+      fructan_g: 1.977
       gos_g: 0.114
-      excessFructose_g: 1.347
+      excessFructose_g: 1.342
       lactose_g: 0
       sorbitol_g: 0.012
       mannitol_g: 7.043

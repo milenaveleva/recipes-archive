@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 15 ml plant-based cooking cream
@@ -52,16 +52,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1504
+    energyKcal: 355
+    energyKj: 1486
     protein_g: 19.6
     fat_g: 30
-    satFat_g: 6.8
+    satFat_g: 7
     carbs_g: 1.8
-    fiber_g: 0.3
+    fiber_g: 0.2
     sugar_g: 1
     sodium_mg: 217
-    availableCarb_g: 1.5
+    availableCarb_g: 1.6
   glycemic:
     gi: 10
     gl: 0
@@ -71,8 +71,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -83,19 +83,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.9
-    nr: 38
-    lim: 12.1
+    nrf: 25.2
+    nr: 37.8
+    lim: 12.6
     penalties:
-      satFat: 9.5
+      satFat: 9.9
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "plant-based cooking cream"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -107,8 +107,8 @@ nutrition:
     vitB12: 47
     pantothenicAcid: 38
     vitA: 30
-    vitE: 28
-    vitK: 26
+    vitE: 26
+    vitK: 25
     phosphorus: 25
     zinc: 19
     folate: 16
@@ -117,8 +117,8 @@ nutrition:
     copper: 15
     vitD: 14
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 93.5
+    ultraProcessedPct: 6.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

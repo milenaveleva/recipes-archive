@@ -90,8 +90,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 256
+    energyKcal: 68
+    energyKj: 285
     protein_g: 1.3
     fat_g: 0.4
     satFat_g: 0.1
@@ -99,7 +99,7 @@ nutrition:
     fiber_g: 1.4
     sugar_g: 11.2
     sodium_mg: 25
-    availableCarb_g: 14.1
+    availableCarb_g: 14.2
   glycemic:
     gi: 45
     gl: 6
@@ -115,27 +115,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.2
-    nr: 64.2
-    lim: 32
+    score: 4
+    band: low
+    nrf: 28.9
+    nr: 57.7
+    lim: 28.8
     penalties:
-      satFat: 0.8
-      freeSugar: 29.5
-      sodium: 1.8
+      satFat: 0.7
+      freeSugar: 26.5
+      sodium: 1.6
     coverage: 0.98
     energySources:
       - name: "raw honey"
-        pct: 52
+        pct: 51
       - name: "English cucumbers"
         pct: 28
-      - name: "Korean chili flakes"
+      - name: "fresh lemon juice"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -148,22 +148,22 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.746
+    load: 6.214
     ratios:
       oligos: 2.736
-      fructose: 4.755
-      polyols: 0.623
+      fructose: 4.745
+      polyols: 0.1
       lactose: 0
     perServing:
       fructan_g: 0.536
       gos_g: 0.011
-      excessFructose_g: 0.713
+      excessFructose_g: 0.712
       lactose_g: 0
       sorbitol_g: 0.012
-      mannitol_g: 0.113
+      mannitol_g: 0.008
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -171,7 +171,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

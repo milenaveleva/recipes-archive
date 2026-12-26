@@ -45,19 +45,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 2000
-    protein_g: 12.8
+    energyKcal: 457
+    energyKj: 1913
+    protein_g: 12.3
     fat_g: 8.6
     satFat_g: 1.8
-    carbs_g: 91.5
-    fiber_g: 10.3
-    sugar_g: 13.5
+    carbs_g: 87.5
+    fiber_g: 9.7
+    sugar_g: 13.3
     sodium_mg: 28
-    availableCarb_g: 81.2
+    availableCarb_g: 77.8
   glycemic:
-    gi: 76
-    gl: 61
+    gi: 75
+    gl: 59
     giBand: high
     glBand: high
     glBasis: portion
@@ -76,21 +76,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.3
-    nr: 64.8
-    lim: 5.5
+    nrf: 61.4
+    nr: 67.1
+    lim: 5.8
     penalties:
-      satFat: 1.8
-      freeSugar: 3.4
+      satFat: 1.9
+      freeSugar: 3.6
       sodium: 0.3
     coverage: 0.96
     energySources:
       - name: "potatoes"
-        pct: 72
+        pct: 70
       - name: "peanut butter"
-        pct: 20
+        pct: 22
       - name: "fruit-only jam"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -111,7 +111,7 @@ nutrition:
     choline: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 92.5
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -137,7 +137,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

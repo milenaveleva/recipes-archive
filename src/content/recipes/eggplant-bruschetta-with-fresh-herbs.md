@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -95,15 +95,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1276
+    energyKcal: 296
+    energyKj: 1238
     protein_g: 8.1
-    fat_g: 17.3
-    satFat_g: 2.5
+    fat_g: 17.2
+    satFat_g: 2.8
     carbs_g: 31.1
     fiber_g: 8
     sugar_g: 7.5
-    sodium_mg: 235
+    sodium_mg: 234
     availableCarb_g: 23
   glycemic:
     gi: 60
@@ -120,24 +120,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 5
     band: moderate
-    nrf: 34.4
-    nr: 43.1
-    lim: 8.7
+    nrf: 35.6
+    nr: 45
+    lim: 9.4
     penalties:
-      satFat: 4.1
-      freeSugar: 1.2
-      sodium: 3.3
-    coverage: 1
+      satFat: 4.7
+      freeSugar: 1.3
+      sodium: 3.4
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 46
       - name: "slices whole-wheat sourdough bread"
         pct: 41
       - name: "eggplants"
@@ -145,10 +145,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 67
+    vitK: 66
     manganese: 66
-    copper: 28
-    vitE: 27
+    vitE: 29
+    copper: 29
     selenium: 25
     thiamin: 22
     niacin: 20
@@ -162,38 +162,37 @@ nutrition:
     potassium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 58.7
-    ultraProcessedPct: 41.3
+    minimallyProcessedPct: 59.4
+    ultraProcessedPct: 40.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.697
+    load: 4.873
     ratios:
       oligos: 2.09
       fructose: 3.824
-      polyols: 0.825
+      polyols: 0.001
       lactose: 0.005
     perServing:
       fructan_g: 0.393
       gos_g: 0.099
       excessFructose_g: 0.574
       lactose_g: 0.005
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

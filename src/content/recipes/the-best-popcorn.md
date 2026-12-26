@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp honey
@@ -60,14 +60,14 @@ nutrition:
   perServing:
     energyKcal: 130
     energyKj: 543
-    protein_g: 1.6
-    fat_g: 8.6
-    satFat_g: 1
-    carbs_g: 12.8
+    protein_g: 1.5
+    fat_g: 8.5
+    satFat_g: 1.1
+    carbs_g: 12.4
     fiber_g: 1.1
     sugar_g: 5.1
     sodium_mg: 0
-    availableCarb_g: 11.7
+    availableCarb_g: 11.4
   glycemic:
     gi: 60
     gl: 7
@@ -75,7 +75,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 44
   nutriScore:
     grade: C
     points: 7
@@ -83,31 +83,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.6
-    nr: 20.3
-    lim: 11.7
+    nrf: 6.5
+    nr: 18.3
+    lim: 11.9
     penalties:
-      satFat: 4
+      satFat: 4.2
       freeSugar: 7.7
       sodium: 0
     coverage: 1
     energySources:
       - name: "popcorn kernels"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "sunflower oil"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 15
+    vitE: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -135,6 +135,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

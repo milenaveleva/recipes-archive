@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -136,9 +136,9 @@ ingredients:
     quantity: 1.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 23.6
     milliliters: 25.8769
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g roasted artichoke hearts in oil, drained
@@ -178,29 +178,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 848
-    energyKj: 3549
-    protein_g: 37.1
+    energyKcal: 821
+    energyKj: 3437
+    protein_g: 35.9
     fat_g: 42.8
-    satFat_g: 9.7
-    carbs_g: 78.8
-    fiber_g: 5.3
-    sugar_g: 6.4
+    satFat_g: 10.3
+    carbs_g: 75.7
+    fiber_g: 5.1
+    sugar_g: 6.2
     sodium_mg: 1783
-    availableCarb_g: 73.6
+    availableCarb_g: 70.6
   glycemic:
     gi: 60
-    gl: 44
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 3
@@ -216,31 +216,31 @@ nutrition:
     score: 2
     band: poor
     nrf: 20
-    nr: 35.1
-    lim: 15.1
+    nr: 36
+    lim: 15.9
     penalties:
-      satFat: 5.7
+      satFat: 6.3
       freeSugar: 0.2
-      sodium: 9.1
+      sodium: 9.4
     coverage: 1
     energySources:
-      - name: "brown arborio rice"
-        pct: 34
       - name: "extra virgin olive oil"
+        pct: 34
+      - name: "brown arborio rice"
         pct: 32
       - name: "Parmesan"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 275
+    copper: 276
     manganese: 144
     selenium: 106
-    vitK: 91
+    vitK: 90
     vitB12: 67
     phosphorus: 57
     riboflavin: 52
-    vitE: 48
+    vitE: 49
     magnesium: 44
     zinc: 42
     niacin: 41
@@ -249,13 +249,13 @@ nutrition:
     calcium: 35
     thiamin: 34
     vitC: 23
-    iron: 21
+    iron: 20
     potassium: 17
     vitA: 16
     choline: 16
     folate: 12
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 82.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -263,15 +263,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.264
+    load: 34.239
     ratios:
-      oligos: 33.815
+      oligos: 33.79
       fructose: 0.866
       polyols: 0
       lactose: 0.033
     perServing:
-      fructan_g: 6.206
-      gos_g: 0.574
+      fructan_g: 6.198
+      gos_g: 0.577
       excessFructose_g: 0.13
       lactose_g: 0.033
       sorbitol_g: 0
@@ -280,13 +280,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

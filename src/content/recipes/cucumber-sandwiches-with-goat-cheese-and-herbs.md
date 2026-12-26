@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 806
+    energyKcal: 189
+    energyKj: 789
     protein_g: 11.6
     fat_g: 7.4
     satFat_g: 4.3
@@ -113,17 +113,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 45.6
-    lim: 19.3
+    nrf: 26.9
+    nr: 46.6
+    lim: 19.7
     penalties:
-      satFat: 11.2
+      satFat: 11.4
       freeSugar: 1.6
-      sodium: 6.6
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "whole-grain sandwich bread"
-        pct: 52
+        pct: 51
       - name: "fresh goat cheese"
         pct: 24
       - name: "semi-fat quark"
@@ -140,19 +140,19 @@ nutrition:
     niacin: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 24
-    ultraProcessedPct: 52.3
+    minimallyProcessedPct: 25.2
+    ultraProcessedPct: 50.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.804
+    load: 4.571
     ratios:
       oligos: 0.955
       fructose: 3.436
-      polyols: 0.25
+      polyols: 0.018
       lactose: 1.279
     perServing:
       fructan_g: 0.175
@@ -160,7 +160,7 @@ nutrition:
       excessFructose_g: 0.515
       lactose_g: 1.279
       sorbitol_g: 0
-      mannitol_g: 0.05
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -168,7 +168,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

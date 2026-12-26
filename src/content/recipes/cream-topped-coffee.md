@@ -49,8 +49,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 31
-    energyKj: 130
+    energyKcal: 32
+    energyKj: 135
     protein_g: 0.4
     fat_g: 1.5
     satFat_g: 0.2
@@ -80,24 +80,24 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.1
-    nr: 24.6
-    lim: 29.7
+    nrf: -4.9
+    nr: 23.6
+    lim: 28.5
     penalties:
-      satFat: 2.7
-      freeSugar: 26.5
+      satFat: 2.6
+      freeSugar: 25.4
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 49
+        pct: 51
       - name: "plant-based whipping cream"
-        pct: 49
+        pct: 48
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 51
-    ultraProcessedPct: 49
+    minimallyProcessedPct: 52.5
+    ultraProcessedPct: 47.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

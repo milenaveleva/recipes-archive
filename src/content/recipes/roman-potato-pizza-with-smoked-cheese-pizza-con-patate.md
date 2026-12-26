@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -123,16 +123,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1246
-    energyKj: 5215
-    protein_g: 56.7
+    energyKcal: 1203
+    energyKj: 5031
+    protein_g: 55.4
     fat_g: 46
-    satFat_g: 20.9
-    carbs_g: 153.5
+    satFat_g: 21.1
+    carbs_g: 153.4
     fiber_g: 23.1
     sugar_g: 3.6
-    sodium_mg: 626
-    availableCarb_g: 130.4
+    sodium_mg: 625
+    availableCarb_g: 130.3
   glycemic:
     gi: 70
     gl: 91
@@ -148,33 +148,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 4
     band: low
-    nrf: 28.5
-    nr: 39.2
-    lim: 10.8
+    nrf: 29.3
+    nr: 40.5
+    lim: 11.2
     penalties:
-      satFat: 8.4
+      satFat: 8.8
       freeSugar: 0.2
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 51
       - name: "mozzarella"
-        pct: 15
+        pct: 16
       - name: "smoked parenica cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 291
-    copper: 109
+    copper: 110
     selenium: 98
     phosphorus: 93
     zinc: 90
@@ -190,12 +190,12 @@ nutrition:
     vitA: 36
     pantothenicAcid: 33
     potassium: 29
-    vitE: 24
+    vitE: 26
     vitC: 23
     vitK: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 71.3
+    minimallyProcessedPct: 70.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,11 +203,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.284
+    load: 11.288
     ratios:
-      oligos: 10.991
+      oligos: 10.995
       fructose: 0.585
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 2.399

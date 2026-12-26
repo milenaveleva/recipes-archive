@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 62
-    energyKj: 258
+    energyKcal: 65
+    energyKj: 271
     protein_g: 1.2
     fat_g: 2.4
     satFat_g: 0.7
@@ -101,26 +101,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.4
-    nr: 19.7
-    lim: 28.1
+    nrf: -8
+    nr: 18.8
+    lim: 26.8
     penalties:
-      satFat: 5.5
-      freeSugar: 22.5
+      satFat: 5.3
+      freeSugar: 21.5
       sodium: 0.1
     coverage: 0.51
     energySources:
       - name: "puffed rice cereal squares"
-        pct: 31
+        pct: 29
       - name: "smooth peanut butter"
         pct: 27
       - name: "honey"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 82.4
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 81.3
+    ultraProcessedPct: 18.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

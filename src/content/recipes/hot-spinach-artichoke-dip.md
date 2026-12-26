@@ -33,7 +33,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp red wine vinegar
@@ -164,11 +164,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 443
-    protein_g: 4.3
+    energyKcal: 104
+    energyKj: 436
+    protein_g: 4.2
     fat_g: 5.6
-    satFat_g: 2.5
+    satFat_g: 2.6
     carbs_g: 9.8
     fiber_g: 1.2
     sugar_g: 0.7
@@ -195,19 +195,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.9
-    nr: 43.9
-    lim: 19
+    nrf: 25.1
+    nr: 44.6
+    lim: 19.4
     penalties:
-      satFat: 12
+      satFat: 12.3
       freeSugar: 0
-      sodium: 7
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "round whole-wheat sourdough loaf"
-        pct: 37
+        pct: 36
       - name: "cream cheese"
-        pct: 26
+        pct: 27
       - name: "garlic-infused olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,25 +217,25 @@ nutrition:
     selenium: 14
     folate: 11
   processing:
-    minimallyProcessedPct: 17
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 17.6
+    ultraProcessedPct: 1.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.823
+    load: 3.833
     ratios:
-      oligos: 3.595
+      oligos: 3.581
       fructose: 0.045
       polyols: 0
-      lactose: 0.412
+      lactose: 0.458
     perServing:
-      fructan_g: 0.566
+      fructan_g: 0.563
       gos_g: 0.181
       excessFructose_g: 0.007
-      lactose_g: 0.412
+      lactose_g: 0.458
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

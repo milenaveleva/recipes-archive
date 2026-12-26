@@ -30,7 +30,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 medium onion, diced
@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g pickled red onions
@@ -140,19 +140,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1528
-    protein_g: 19.9
+    energyKcal: 361
+    energyKj: 1511
+    protein_g: 19.8
     fat_g: 7.7
-    satFat_g: 0.8
-    carbs_g: 60.9
-    fiber_g: 13.7
-    sugar_g: 7.1
-    sodium_mg: 259
-    availableCarb_g: 47.1
+    satFat_g: 0.9
+    carbs_g: 60
+    fiber_g: 13.5
+    sugar_g: 7.6
+    sodium_mg: 258
+    availableCarb_g: 46.4
   glycemic:
-    gi: 41
-    gl: 19
+    gi: 40
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
@@ -165,38 +165,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 61.8
-    nr: 65.9
-    lim: 4.1
+    nrf: 64
+    nr: 68.3
+    lim: 4.3
     penalties:
-      satFat: 1.1
+      satFat: 1.2
       freeSugar: 0
       sodium: 3.1
     coverage: 1
     energySources:
       - name: "rice-shaped chickpea pasta"
-        pct: 37
+        pct: 39
       - name: "black beans"
-        pct: 36
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 60
+    vitK: 59
     copper: 47
     folate: 34
-    iron: 31
     manganese: 31
-    vitA: 27
-    vitC: 27
+    vitA: 30
+    vitC: 30
+    iron: 30
     thiamin: 27
     magnesium: 25
     potassium: 22
@@ -205,30 +205,30 @@ nutrition:
     pantothenicAcid: 16
     vitB6: 16
     niacin: 15
+    vitE: 13
     zinc: 12
-    vitE: 11
   processing:
-    minimallyProcessedPct: 61.7
-    ultraProcessedPct: 37.2
+    minimallyProcessedPct: 60
+    ultraProcessedPct: 39
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.163
+    load: 15.383
     ratios:
-      oligos: 14.248
+      oligos: 14.253
       fructose: 1.48
-      polyols: 0.351
+      polyols: 0.781
       lactose: 0
     perServing:
-      fructan_g: 2.436
+      fructan_g: 2.437
       gos_g: 0.819
       excessFructose_g: 0.222
       lactose_g: 0
-      sorbitol_g: 0.036
-      mannitol_g: 0.105
+      sorbitol_g: 0.045
+      mannitol_g: 0.267
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -239,9 +239,9 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

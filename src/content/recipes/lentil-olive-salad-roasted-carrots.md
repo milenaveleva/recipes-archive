@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey
@@ -177,24 +177,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2713
-    protein_g: 25.1
+    energyKcal: 641
+    energyKj: 2680
+    protein_g: 24.7
     fat_g: 28.4
-    satFat_g: 3.4
-    carbs_g: 81.4
+    satFat_g: 3.5
+    carbs_g: 79.8
     fiber_g: 16.4
     sugar_g: 22.3
     sodium_mg: 664
-    availableCarb_g: 65
+    availableCarb_g: 63.3
   glycemic:
     gi: 40
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -4
@@ -209,21 +209,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.2
-    nr: 58
-    lim: 8.8
+    nrf: 49.7
+    nr: 58.8
+    lim: 9.1
     penalties:
-      satFat: 2.6
+      satFat: 2.8
       freeSugar: 1.8
       sodium: 4.5
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 36
+        pct: 34
+      - name: "roasted almonds"
+        pct: 14
       - name: "sun-dried tomato hummus"
         pct: 14
-      - name: "roasted almonds"
-        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -231,7 +231,7 @@ nutrition:
     vitK: 93
     copper: 86
     manganese: 86
-    vitE: 53
+    vitE: 55
     folate: 50
     thiamin: 46
     iron: 39
@@ -248,7 +248,7 @@ nutrition:
     selenium: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -256,29 +256,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.265
+    load: 18.204
     ratios:
-      oligos: 13.381
+      oligos: 13.392
       fructose: 6.753
-      polyols: 1.015
+      polyols: 2.869
       lactose: 0
     perServing:
-      fructan_g: 2.33
+      fructan_g: 2.332
       gos_g: 0.912
       excessFructose_g: 1.013
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.2
+      sorbitol_g: 0.111
+      mannitol_g: 1.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

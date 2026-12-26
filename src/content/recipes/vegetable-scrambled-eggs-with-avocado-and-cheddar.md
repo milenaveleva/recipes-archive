@@ -126,13 +126,13 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1615
-    protein_g: 19.8
+    energyKcal: 385
+    energyKj: 1611
+    protein_g: 19.5
     fat_g: 29.5
     satFat_g: 8.8
-    carbs_g: 11.9
-    fiber_g: 3.6
+    carbs_g: 12.6
+    fiber_g: 4.3
     sugar_g: 5
     sodium_mg: 287
     availableCarb_g: 7.9
@@ -151,24 +151,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 53.3
-    nr: 67.9
-    lim: 14.6
+    nrf: 52.6
+    nr: 67.3
+    lim: 14.7
     penalties:
       satFat: 11.4
       freeSugar: 0
       sodium: 3.2
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "eggs"
-        pct: 37
+        pct: 36
       - name: "cheddar cheese"
         pct: 21
       - name: "avocado"
@@ -182,10 +182,10 @@ nutrition:
     vitK: 55
     choline: 49
     pantothenicAcid: 47
-    vitA: 39
-    vitE: 39
     copper: 39
+    vitA: 38
     vitB12: 38
+    vitE: 34
     phosphorus: 30
     vitB6: 29
     folate: 29
@@ -199,7 +199,7 @@ nutrition:
     magnesium: 12
     vitD: 10
   processing:
-    minimallyProcessedPct: 79.1
+    minimallyProcessedPct: 79.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -207,11 +207,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.331
+    load: 4.366
     ratios:
       oligos: 3.477
       fructose: 0.54
-      polyols: 1.143
+      polyols: 1.214
       lactose: 0.024
     perServing:
       fructan_g: 0.656
@@ -219,13 +219,12 @@ nutrition:
       excessFructose_g: 0.081
       lactose_g: 0.024
       sorbitol_g: 0.037
-      mannitol_g: 0.42
+      mannitol_g: 0.448
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

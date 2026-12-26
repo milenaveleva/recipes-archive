@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 25 g spring onion greens, chopped
@@ -124,27 +124,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 83
-    energyKj: 346
+    energyKcal: 81
+    energyKj: 339
     protein_g: 0.9
     fat_g: 2.5
     satFat_g: 0.3
-    carbs_g: 15.3
-    fiber_g: 1.3
-    sugar_g: 12.6
+    carbs_g: 14.3
+    fiber_g: 1.1
+    sugar_g: 12.1
     sodium_mg: 4
-    availableCarb_g: 14
+    availableCarb_g: 13.2
   glycemic:
-    gi: 55
-    gl: 8
-    giBand: low
+    gi: 56
+    gl: 7
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -156,21 +156,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.8
-    nr: 30.2
-    lim: 25.4
+    nrf: 3.6
+    nr: 29.7
+    lim: 26.1
     penalties:
-      satFat: 1.8
-      freeSugar: 23.3
+      satFat: 2
+      freeSugar: 23.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 34
+        pct: 38
       - name: "walnuts"
         pct: 16
-      - name: "raisins"
-        pct: 13
+      - name: "garlic-infused olive oil"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -181,19 +181,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.526
+    load: 4.841
     ratios:
       oligos: 0.341
-      fructose: 4.355
+      fructose: 4.669
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.064
       gos_g: 0.008
-      excessFructose_g: 0.653
+      excessFructose_g: 0.7
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -103,19 +103,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1981
-    protein_g: 21.2
-    fat_g: 13.4
+    energyKcal: 464
+    energyKj: 1943
+    protein_g: 21.1
+    fat_g: 13.3
     satFat_g: 4.2
-    carbs_g: 73.3
-    fiber_g: 9.6
-    sugar_g: 4.5
+    carbs_g: 69.7
+    fiber_g: 9.5
+    sugar_g: 4.2
     sodium_mg: 80
-    availableCarb_g: 63.7
+    availableCarb_g: 60.2
   glycemic:
     gi: 51
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
-    nr: 40.6
-    lim: 5.2
+    nrf: 36
+    nr: 41.3
+    lim: 5.3
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -149,7 +149,7 @@ nutrition:
       - name: "eggs"
         pct: 15
       - name: "plain cashews"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -173,7 +173,7 @@ nutrition:
     vitA: 13
     potassium: 11
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -199,10 +199,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

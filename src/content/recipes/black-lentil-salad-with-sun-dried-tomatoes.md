@@ -77,24 +77,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1290
-    protein_g: 19.9
+    energyKcal: 300
+    energyKj: 1254
+    protein_g: 19.6
     fat_g: 1.6
     satFat_g: 0.2
-    carbs_g: 59
+    carbs_g: 57.3
     fiber_g: 11.1
     sugar_g: 13.3
     sodium_mg: 37
-    availableCarb_g: 47.9
+    availableCarb_g: 46.3
   glycemic:
-    gi: 38
+    gi: 39
     gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -6
@@ -109,8 +109,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.3
-    nr: 66.3
+    nrf: 66.9
+    nr: 67.9
     lim: 1
     penalties:
       satFat: 0.4
@@ -119,9 +119,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "beluga lentils"
-        pct: 71
+        pct: 68
       - name: "sun-dried tomatoes"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

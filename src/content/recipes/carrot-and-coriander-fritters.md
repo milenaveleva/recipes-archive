@@ -79,11 +79,11 @@ ingredients:
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 5 g dill, fresh
@@ -97,11 +97,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1032
-    protein_g: 8
-    fat_g: 10.3
-    satFat_g: 1.9
+    energyKcal: 259
+    energyKj: 1085
+    protein_g: 7.9
+    fat_g: 12.7
+    satFat_g: 2.4
     carbs_g: 32.3
     fiber_g: 7.8
     sugar_g: 9.6
@@ -117,43 +117,43 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 110.1
-    nr: 117
-    lim: 6.9
+    nrf: 104.1
+    nr: 111.6
+    lim: 7.5
     penalties:
-      satFat: 3.8
+      satFat: 4.5
       freeSugar: 0
-      sodium: 3.1
+      sodium: 2.9
     coverage: 1
     energySources:
-      - name: "carrots"
-        pct: 32
-      - name: "whole-wheat flour"
-        pct: 26
       - name: "extra virgin olive oil"
+        pct: 32
+      - name: "carrots"
+        pct: 29
+      - name: "whole-wheat flour"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 161
-    vitK: 50
+    vitK: 51
     manganese: 43
     copper: 25
     selenium: 22
     vitB6: 21
+    vitE: 20
     riboflavin: 20
-    vitE: 19
     niacin: 18
     pantothenicAcid: 18
     thiamin: 17
@@ -171,27 +171,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.706
+    load: 7.513
     ratios:
-      oligos: 3.674
+      oligos: 3.697
       fructose: 0.128
-      polyols: 1.935
+      polyols: 5.536
       lactose: 0
     perServing:
-      fructan_g: 0.73
+      fructan_g: 0.734
       gos_g: 0.088
       excessFructose_g: 0.019
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.387
+      sorbitol_g: 0.208
+      mannitol_g: 2.007
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

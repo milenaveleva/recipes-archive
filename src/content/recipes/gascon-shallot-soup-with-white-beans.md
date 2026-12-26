@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp dried thyme
@@ -114,19 +114,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1689
-    protein_g: 13.3
+    energyKcal: 398
+    energyKj: 1665
+    protein_g: 13
     fat_g: 11.2
-    satFat_g: 1.5
-    carbs_g: 66.9
+    satFat_g: 1.7
+    carbs_g: 66.4
     fiber_g: 10
-    sugar_g: 11.8
+    sugar_g: 11.6
     sodium_mg: 907
-    availableCarb_g: 56.9
+    availableCarb_g: 56.3
   glycemic:
     gi: 61
-    gl: 35
+    gl: 34
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -146,20 +146,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.8
+    nrf: 26.5
     nr: 38.8
-    lim: 12
+    lim: 12.3
     penalties:
-      satFat: 1.9
+      satFat: 2.1
       freeSugar: 0.3
-      sodium: 9.8
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 37
-      - name: "shallots"
-        pct: 22
+        pct: 36
       - name: "extra virgin olive oil"
+        pct: 23
+      - name: "shallots"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -179,10 +179,10 @@ nutrition:
     potassium: 17
     vitK: 16
     vitC: 12
-    vitE: 12
     pantothenicAcid: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 60.3
+    minimallyProcessedPct: 60.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,15 +190,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 64.792
+    load: 64.8
     ratios:
-      oligos: 63.521
+      oligos: 63.528
       fructose: 2.542
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 12.346
-      gos_g: 0.604
+      gos_g: 0.606
       excessFructose_g: 0.381
       lactose_g: 0
       sorbitol_g: 0
@@ -208,10 +208,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

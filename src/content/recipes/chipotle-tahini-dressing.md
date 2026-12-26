@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 460
+    energyKcal: 113
+    energyKj: 474
     protein_g: 3.3
     fat_g: 7.4
     satFat_g: 1
@@ -101,25 +101,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 39
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 0.75
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.6
-    nr: 29.4
-    lim: 18.8
+    nrf: 10.3
+    nr: 28.5
+    lim: 18.2
     penalties:
-      satFat: 4.7
-      freeSugar: 7
-      sodium: 7
+      satFat: 4.6
+      freeSugar: 6.8
+      sodium: 6.8
     coverage: 0.75
     energySources:
       - name: "tahini"
@@ -136,7 +136,7 @@ nutrition:
     phosphorus: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 88
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -144,10 +144,10 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.738
+    load: 1.743
     ratios:
       oligos: 0.882
-      fructose: 1.284
+      fructose: 1.289
       polyols: 0.013
       lactose: 0
     perServing:

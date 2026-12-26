@@ -65,7 +65,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -115,14 +115,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 648
+    energyKcal: 163
+    energyKj: 681
     protein_g: 13.7
     fat_g: 9.6
     satFat_g: 1.4
     carbs_g: 6.8
     fiber_g: 2.9
-    sugar_g: 1.6
+    sugar_g: 1.5
     sodium_mg: 190
     availableCarb_g: 3.9
   glycemic:
@@ -140,28 +140,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 69.9
-    nr: 79.9
-    lim: 10
+    nrf: 66.6
+    nr: 76.3
+    lim: 9.7
     penalties:
       satFat: 4.4
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 62
+        pct: 63
       - name: "olive oil"
         pct: 19
-      - name: "white miso"
-        pct: 8
+      - name: "nutritional yeast"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,7 +178,7 @@ nutrition:
     magnesium: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 30.1
+    minimallyProcessedPct: 29.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -186,16 +186,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.362
+    load: 2.373
     ratios:
-      oligos: 2.21
-      fructose: 0.304
+      oligos: 2.217
+      fructose: 0.312
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.365
-      gos_g: 0.124
-      excessFructose_g: 0.046
+      gos_g: 0.126
+      excessFructose_g: 0.047
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -206,7 +206,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

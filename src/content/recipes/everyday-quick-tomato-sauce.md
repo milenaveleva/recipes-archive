@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tsp dried basil
@@ -69,11 +69,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 284
+    energyKcal: 71
+    energyKj: 299
     protein_g: 2.2
     fat_g: 3.2
-    satFat_g: 0.4
+    satFat_g: 0.5
     carbs_g: 9.8
     fiber_g: 2.6
     sugar_g: 5.9
@@ -94,26 +94,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 85.7
-    nr: 105
-    lim: 19.2
+    nrf: 81.5
+    nr: 100.1
+    lim: 18.6
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 0.2
-      sodium: 15.8
+      sodium: 15
     coverage: 1
     energySources:
       - name: "canned crushed tomatoes"
-        pct: 62
+        pct: 64
       - name: "garlic-infused olive oil"
-        pct: 37
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -125,7 +125,7 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 37.6
+    minimallyProcessedPct: 36.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -152,8 +152,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

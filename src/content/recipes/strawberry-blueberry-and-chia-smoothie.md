@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 75
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -71,16 +71,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 746
+    energyKcal: 180
+    energyKj: 752
     protein_g: 4.5
-    fat_g: 7.3
+    fat_g: 7.2
     satFat_g: 0.6
     carbs_g: 25.7
     fiber_g: 8
-    sugar_g: 14.4
-    sodium_mg: 241
-    availableCarb_g: 17.7
+    sugar_g: 14.9
+    sodium_mg: 240
+    availableCarb_g: 17.6
   glycemic:
     gi: 42
     gl: 7
@@ -102,25 +102,25 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.1
-    nr: 85.9
+    nrf: 82.7
+    nr: 93.5
     lim: 10.8
     penalties:
-      satFat: 1.8
-      freeSugar: 3.1
-      sodium: 5.9
+      satFat: 1.7
+      freeSugar: 3.2
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "almond milk"
         pct: 28
       - name: "chia seeds"
-        pct: 28
+        pct: 27
       - name: "blueberries"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 57
+    vitC: 71
     manganese: 52
     copper: 37
     magnesium: 16
@@ -135,19 +135,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 3.197
+    load: 1.468
     ratios:
       oligos: 0.992
-      fructose: 2.701
+      fructose: 0.951
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.152
       gos_g: 0.146
-      excessFructose_g: 0.405
+      excessFructose_g: 0.143
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -155,7 +155,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

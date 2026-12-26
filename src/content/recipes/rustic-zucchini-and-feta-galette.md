@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -116,7 +116,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -131,15 +131,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 655
-    energyKj: 2742
-    protein_g: 20.8
+    energyKcal: 645
+    energyKj: 2698
+    protein_g: 20.4
     fat_g: 42.3
-    satFat_g: 12.3
+    satFat_g: 12.8
     carbs_g: 49.4
     fiber_g: 7.2
     sugar_g: 1.7
-    sodium_mg: 795
+    sodium_mg: 794
     availableCarb_g: 42.1
   glycemic:
     gi: 65
@@ -163,21 +163,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 29.9
-    lim: 14.7
+    nrf: 15.5
+    nr: 30.7
+    lim: 15.3
     penalties:
-      satFat: 9.4
+      satFat: 9.9
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 38
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 34
       - name: "feta"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -186,8 +186,8 @@ nutrition:
     riboflavin: 46
     copper: 38
     phosphorus: 36
+    vitE: 35
     zinc: 33
-    vitE: 31
     thiamin: 27
     vitB12: 26
     magnesium: 26
@@ -195,14 +195,14 @@ nutrition:
     vitB6: 24
     calcium: 21
     pantothenicAcid: 19
-    iron: 19
+    iron: 18
     vitK: 17
     vitA: 13
     folate: 11
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 76
+    minimallyProcessedPct: 75.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,14 +210,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.546
+    load: 4.544
     ratios:
-      oligos: 3.967
+      oligos: 3.965
       fructose: 1.045
       polyols: 0
       lactose: 0.113
     perServing:
-      fructan_g: 0.867
+      fructan_g: 0.866
       gos_g: 0.223
       excessFructose_g: 0.157
       lactose_g: 0.113

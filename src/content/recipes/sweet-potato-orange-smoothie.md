@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1046
+    energyKcal: 255
+    energyKj: 1065
     protein_g: 5.1
     fat_g: 6.5
     satFat_g: 0.6
@@ -131,7 +131,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: D
-    points: 7
+    points: 8
     category: beverage
     version: "2023"
     coverage: 1
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.8
-    nr: 76.7
-    lim: 7.9
+    nrf: 67.6
+    nr: 75.4
+    lim: 7.8
     penalties:
-      satFat: 1.2
-      freeSugar: 4.7
-      sodium: 2.1
+      satFat: 1.1
+      freeSugar: 4.6
+      sodium: 2
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 43
+        pct: 42
       - name: "ripe banana"
-        pct: 21
+        pct: 22
       - name: "almond butter"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,26 +176,26 @@ nutrition:
     niacin: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 94
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.613
+    load: 2.639
     ratios:
-      oligos: 2.188
+      oligos: 2.193
       fructose: 0.85
-      polyols: 0
+      polyols: 0.043
       lactose: 0
     perServing:
       fructan_g: 0.443
-      gos_g: 0.033
+      gos_g: 0.035
       excessFructose_g: 0.127
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.009
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
@@ -209,6 +209,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

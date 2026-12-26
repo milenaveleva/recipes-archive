@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: pinch of black pepper
@@ -51,8 +51,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 57
-    energyKj: 237
+    energyKcal: 58
+    energyKj: 243
     protein_g: 1.9
     fat_g: 2.7
     satFat_g: 0.4
@@ -76,24 +76,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 10
     band: excellent
-    nrf: 145.7
-    nr: 149.7
-    lim: 4
+    nrf: 142.2
+    nr: 146.4
+    lim: 4.3
     penalties:
-      satFat: 3.3
+      satFat: 3.5
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "heirloom tomatoes"
-        pct: 63
+        pct: 64
       - name: "extra virgin olive oil"
         pct: 35
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,6 +134,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

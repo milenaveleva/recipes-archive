@@ -51,16 +51,16 @@ ingredients:
     note: 10 times the weight of the drained garlic
     grams: 330.8
     milliliters: 362.2766
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 255
+    energyKcal: 62
+    energyKj: 259
     protein_g: 0
     fat_g: 6.9
-    satFat_g: 1
+    satFat_g: 1.1
     carbs_g: 0
     fiber_g: 0
     sugar_g: 0
@@ -73,17 +73,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 3.4
-    nr: 11.2
-    lim: 7.8
+    nrf: 3.7
+    nr: 12.3
+    lim: 8.6
     penalties:
-      satFat: 7.8
+      satFat: 8.6
       freeSugar: 0
       sodium: 0
     coverage: 1
@@ -118,6 +118,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

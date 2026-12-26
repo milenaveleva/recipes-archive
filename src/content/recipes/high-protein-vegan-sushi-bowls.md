@@ -227,24 +227,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 814
-    energyKj: 3404
-    protein_g: 37.7
-    fat_g: 37.1
-    satFat_g: 5.6
-    carbs_g: 96.7
-    fiber_g: 21.4
-    sugar_g: 17.2
+    energyKcal: 803
+    energyKj: 3358
+    protein_g: 36.2
+    fat_g: 36.2
+    satFat_g: 5.5
+    carbs_g: 93.9
+    fiber_g: 21.8
+    sugar_g: 16.8
     sodium_mg: 598
-    availableCarb_g: 75.2
+    availableCarb_g: 72.1
   glycemic:
     gi: 43
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -1
@@ -259,9 +259,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.7
-    nr: 63.4
-    lim: 7.6
+    nrf: 56.3
+    nr: 64
+    lim: 7.7
     penalties:
       satFat: 3.4
       freeSugar: 1
@@ -269,11 +269,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 35
+        pct: 33
       - name: "tahini"
-        pct: 21
+        pct: 22
       - name: "frozen shelled edamame"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -292,14 +292,14 @@ nutrition:
     iron: 54
     vitA: 46
     potassium: 43
+    selenium: 43
     vitB12: 41
     niacin: 39
     calcium: 36
-    selenium: 32
     vitE: 31
     choline: 27
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 91.7
     ultraProcessedPct: 0.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -307,19 +307,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.173
+    load: 14.442
     ratios:
-      oligos: 11.411
-      fructose: 4.593
-      polyols: 0.932
+      oligos: 11.422
+      fructose: 4.606
+      polyols: 1.434
       lactose: 0
     perServing:
-      fructan_g: 1.794
-      gos_g: 0.92
-      excessFructose_g: 0.689
+      fructan_g: 1.795
+      gos_g: 0.921
+      excessFructose_g: 0.691
       lactose_g: 0
-      sorbitol_g: 0.076
-      mannitol_g: 0.297
+      sorbitol_g: 0.114
+      mannitol_g: 0.459
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

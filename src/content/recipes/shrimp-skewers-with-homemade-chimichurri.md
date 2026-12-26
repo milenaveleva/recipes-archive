@@ -51,7 +51,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 7 tbsp extra virgin olive oil
@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp red wine vinegar
@@ -107,19 +107,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2724
-    protein_g: 28.4
-    fat_g: 56.2
-    satFat_g: 8.4
-    carbs_g: 10.4
-    fiber_g: 1.5
-    sugar_g: 6.5
-    sodium_mg: 308
-    availableCarb_g: 8.9
+    energyKcal: 588
+    energyKj: 2461
+    protein_g: 27.2
+    fat_g: 48.7
+    satFat_g: 8
+    carbs_g: 11.1
+    fiber_g: 1.6
+    sugar_g: 6.9
+    sodium_mg: 307
+    availableCarb_g: 9.4
   glycemic:
-    gi: 16
-    gl: 1
+    gi: 17
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
@@ -127,45 +127,44 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
-    nr: 41.7
-    lim: 10.4
+    score: 5
+    band: moderate
+    nrf: 38.3
+    nr: 49.5
+    lim: 11.2
     penalties:
-      satFat: 6.5
-      freeSugar: 1.9
-      sodium: 2.1
+      satFat: 6.8
+      freeSugar: 2.1
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 64
+        pct: 72
       - name: "shrimp"
-        pct: 22
-      - name: "red chilli"
-        pct: 10
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 259
-    vitE: 73
-    vitC: 36
-    iron: 30
-    magnesium: 22
+    vitE: 83
+    vitC: 48
+    iron: 29
+    magnesium: 23
     calcium: 20
     potassium: 16
-    manganese: 14
+    manganese: 15
     vitA: 12
+    copper: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -175,31 +174,30 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.237
+    load: 4.18
     ratios:
       oligos: 4.063
-      fructose: 0.183
-      polyols: 0.165
+      fructose: 0.214
+      polyols: 0.021
       lactose: 0
     perServing:
       fructan_g: 0.796
       gos_g: 0.017
-      excessFructose_g: 0.027
+      excessFructose_g: 0.032
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

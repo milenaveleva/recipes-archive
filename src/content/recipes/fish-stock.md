@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: button mushrooms
     grams: 60
-    fdcId: 88680485
+    fdcId: 169251
     matchConfidence: high
     eatenFraction: 0.2
     cooking: boiled
@@ -88,9 +88,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 23
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 ml vegetable broth
@@ -132,19 +132,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 62
-    energyKj: 260
-    protein_g: 4.8
-    fat_g: 4
+    energyKcal: 53
+    energyKj: 223
+    protein_g: 3.6
+    fat_g: 3.6
     satFat_g: 0.6
-    carbs_g: 2.1
+    carbs_g: 1.8
     fiber_g: 0.3
     sugar_g: 0.7
     sodium_mg: 88
-    availableCarb_g: 1.7
+    availableCarb_g: 1.5
   glycemic:
     gi: 33
-    gl: 1
+    gl: 0
     giBand: low
     glBand: low
     glBasis: meal
@@ -152,37 +152,37 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 45.7
-    lim: 11.2
+    nrf: 33.9
+    nr: 46.9
+    lim: 13
     penalties:
-      satFat: 4.6
+      satFat: 5.3
       freeSugar: 0.5
-      sodium: 6.2
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 57
       - name: "white fish heads and trimmings"
-        pct: 31
+        pct: 27
       - name: "leek"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,19 +190,19 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.227
+    load: 2.205
     ratios:
-      oligos: 1.968
-      fructose: 0.184
-      polyols: 0.335
+      oligos: 1.969
+      fructose: 0.161
+      polyols: 0.311
       lactose: 0
     perServing:
       fructan_g: 0.378
-      gos_g: 0.015
-      excessFructose_g: 0.028
+      gos_g: 0.016
+      excessFructose_g: 0.024
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.066
+      sorbitol_g: 0.002
+      mannitol_g: 0.061
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,10 +213,11 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

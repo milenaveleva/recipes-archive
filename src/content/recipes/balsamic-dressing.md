@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp water
@@ -68,12 +68,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1144
+    energyKcal: 279
+    energyKj: 1166
     protein_g: 0.1
     fat_g: 23.7
-    satFat_g: 3.3
-    carbs_g: 16.3
+    satFat_g: 3.7
+    carbs_g: 16.4
     fiber_g: 0.1
     sugar_g: 16.3
     sodium_mg: 19
@@ -88,38 +88,38 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: E
-    points: 19
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -6.3
-    nr: 9.6
-    lim: 15.8
+    nrf: -5.9
+    nr: 10.4
+    lim: 16.2
     penalties:
-      satFat: 6
-      freeSugar: 9.6
+      satFat: 6.6
+      freeSugar: 9.4
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 76
       - name: "honey"
-        pct: 18
+        pct: 19
       - name: "balsamic vinegar"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 23
+    vitE: 26
     vitB6: 16
-    vitK: 12
+    vitK: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -129,11 +129,11 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.448
+    load: 2.449
     ratios:
       oligos: 0
       fructose: 2.447
-      polyols: 0.001
+      polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0
@@ -148,8 +148,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

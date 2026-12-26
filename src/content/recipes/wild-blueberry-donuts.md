@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
@@ -151,7 +151,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp water, as needed
@@ -168,11 +168,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2193
+    energyKcal: 538
+    energyKj: 2252
     protein_g: 7
     fat_g: 23.8
-    satFat_g: 3.6
+    satFat_g: 3.9
     carbs_g: 75.6
     fiber_g: 3.8
     sugar_g: 43.7
@@ -193,39 +193,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -0.9
-    nr: 18.7
-    lim: 19.6
+    nrf: -0.8
+    nr: 18.5
+    lim: 19.3
     penalties:
-      satFat: 3.4
-      freeSugar: 15.3
-      sodium: 0.9
+      satFat: 3.6
+      freeSugar: 14.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 28
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "gluten-free oat flour"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 104
     copper: 47
     phosphorus: 27
+    vitE: 22
     magnesium: 21
     thiamin: 20
     selenium: 20
-    vitE: 19
     zinc: 19
-    iron: 15
+    iron: 14
     vitK: 12
     vitB6: 11
   processing:

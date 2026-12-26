@@ -96,7 +96,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 169
-    energyKj: 705
+    energyKj: 708
     protein_g: 2.9
     fat_g: 15.9
     satFat_g: 3
@@ -127,8 +127,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.6
-    nr: 24.1
+    nrf: 14.5
+    nr: 24
     lim: 9.5
     penalties:
       satFat: 8.9
@@ -137,7 +137,7 @@ nutrition:
     coverage: 0.28
     energySources:
       - name: "ripe avocado flesh"
-        pct: 90
+        pct: 89
       - name: "Greek yogurt"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,17 +154,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.978
+    load: 4.036
     ratios:
       oligos: 3.819
       fructose: 0.101
       polyols: 0
-      lactose: 0.217
+      lactose: 0.333
     perServing:
       fructan_g: 0.736
       gos_g: 0.028
       excessFructose_g: 0.015
-      lactose_g: 0.217
+      lactose_g: 0.333
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -177,6 +177,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

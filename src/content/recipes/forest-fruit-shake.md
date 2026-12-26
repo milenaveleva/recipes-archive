@@ -55,8 +55,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1091
-    energyKj: 4565
+    energyKcal: 1071
+    energyKj: 4483
     protein_g: 36.3
     fat_g: 59.8
     satFat_g: 19.2
@@ -86,19 +86,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 31.1
-    lim: 15.5
+    nrf: 15.9
+    nr: 31.7
+    lim: 15.8
     penalties:
-      satFat: 8.8
-      freeSugar: 5.6
+      satFat: 8.9
+      freeSugar: 5.7
       sodium: 1.1
     coverage: 0.89
     energySources:
       - name: "chocolate-coated quark bars"
-        pct: 40
+        pct: 39
       - name: "plant-based cooking cream"
-        pct: 28
+        pct: 29
       - name: "oat milk"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -121,8 +121,8 @@ nutrition:
     vitB6: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 11.5
-    ultraProcessedPct: 88.5
+    minimallyProcessedPct: 11
+    ultraProcessedPct: 89
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

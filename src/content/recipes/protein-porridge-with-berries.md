@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: boiled
   - raw: 30 g whey protein powder
@@ -52,7 +52,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 50
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 50 g raspberries
@@ -105,19 +105,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1498
-    protein_g: 21.1
-    fat_g: 8.5
-    satFat_g: 1.1
-    carbs_g: 53.3
-    fiber_g: 8.3
+    energyKcal: 341
+    energyKj: 1428
+    protein_g: 20.6
+    fat_g: 7.9
+    satFat_g: 1
+    carbs_g: 50.8
+    fiber_g: 8.1
     sugar_g: 9.5
     sodium_mg: 183
-    availableCarb_g: 45
+    availableCarb_g: 42.8
   glycemic:
     gi: 56
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
@@ -125,59 +125,64 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 51.3
-    lim: 3.8
+    nrf: 49.2
+    nr: 53.1
+    lim: 3.9
     penalties:
       satFat: 1.5
       freeSugar: 0
-      sodium: 2.2
-    coverage: 1
+      sodium: 2.3
+    coverage: 0.99
     energySources:
       - name: "rolled oats"
-        pct: 53
+        pct: 51
       - name: "whey protein powder"
-        pct: 16
+        pct: 17
       - name: "oat milk"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    iron: 37
-    vitC: 27
-    manganese: 25
-    magnesium: 24
-    copper: 17
+    manganese: 83
+    iron: 35
+    copper: 35
+    vitC: 32
+    thiamin: 22
+    magnesium: 22
+    phosphorus: 17
+    zinc: 14
+    pantothenicAcid: 13
+    vitB6: 13
   processing:
-    minimallyProcessedPct: 71.8
-    ultraProcessedPct: 28.2
-    band: minimally-processed
+    minimallyProcessedPct: 69.8
+    ultraProcessedPct: 30.2
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.096
+    load: 2.878
     ratios:
-      oligos: 2.159
-      fructose: 1.743
+      oligos: 2.232
+      fructose: 1.16
       polyols: 0.131
       lactose: 0
     perServing:
-      fructan_g: 0.241
-      gos_g: 0.406
-      excessFructose_g: 0.261
+      fructan_g: 0.267
+      gos_g: 0.403
+      excessFructose_g: 0.174
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.025
@@ -195,7 +200,9 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

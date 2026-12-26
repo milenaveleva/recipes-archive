@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: white mushrooms
     grams: 100
-    fdcId: 88680485
+    fdcId: 169251
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
@@ -136,8 +136,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 44
-    energyKj: 185
+    energyKcal: 45
+    energyKj: 188
     protein_g: 0
     fat_g: 5
     satFat_g: 0.5
@@ -157,13 +157,13 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 25.3
-    nr: 31
-    lim: 5.7
+    score: 2
+    band: poor
+    nrf: 17.2
+    nr: 22.8
+    lim: 5.6
     penalties:
-      satFat: 5.7
+      satFat: 5.6
       freeSugar: 0
       sodium: 0
     coverage: 1
@@ -173,7 +173,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 14
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -200,6 +200,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

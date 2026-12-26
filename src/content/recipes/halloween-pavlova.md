@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 50 ml plant-based cooking cream, for the sauce
@@ -115,11 +115,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1974
+    energyKcal: 493
+    energyKj: 2063
     protein_g: 6.2
-    fat_g: 25.7
-    satFat_g: 3.6
+    fat_g: 25.6
+    satFat_g: 3.7
     carbs_g: 59.5
     fiber_g: 1.7
     sugar_g: 57
@@ -140,23 +140,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -12
-    nr: 15.7
-    lim: 27.7
+    nrf: -11.5
+    nr: 15.2
+    lim: 26.7
     penalties:
-      satFat: 3.8
-      freeSugar: 23.4
+      satFat: 3.7
+      freeSugar: 22.4
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 43
+        pct: 44
       - name: "pecans"
         pct: 18
       - name: "plant-based whipping cream"
@@ -166,13 +166,13 @@ nutrition:
   micronutrients:
     copper: 35
     manganese: 35
-    vitE: 28
+    vitE: 29
     riboflavin: 12
     selenium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 78.1
+    ultraProcessedPct: 21.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -198,6 +198,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

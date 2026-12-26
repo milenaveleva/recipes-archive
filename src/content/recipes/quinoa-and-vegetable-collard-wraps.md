@@ -84,19 +84,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1893
-    protein_g: 16.2
-    fat_g: 16.2
-    satFat_g: 2.4
-    carbs_g: 66.8
-    fiber_g: 11.9
-    sugar_g: 6
+    energyKcal: 435
+    energyKj: 1820
+    protein_g: 15.5
+    fat_g: 15.7
+    satFat_g: 2.3
+    carbs_g: 64.2
+    fiber_g: 12.3
+    sugar_g: 5.9
     sodium_mg: 163
-    availableCarb_g: 54.9
+    availableCarb_g: 51.9
   glycemic:
     gi: 48
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -115,9 +115,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57
-    nr: 61.2
-    lim: 4.2
+    nrf: 59.4
+    nr: 63.6
+    lim: 4.3
     penalties:
       satFat: 2.6
       freeSugar: 0
@@ -125,11 +125,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 63
+        pct: 61
       - name: "hummus"
-        pct: 15
+        pct: 16
       - name: "avocado"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -154,7 +154,7 @@ nutrition:
     choline: 17
     calcium: 13
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 84
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -162,26 +162,25 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.976
+    load: 4.275
     ratios:
-      oligos: 3.214
+      oligos: 3.218
       fructose: 0.917
-      polyols: 0.607
+      polyols: 1.199
       lactose: 0
     perServing:
-      fructan_g: 0.492
+      fructan_g: 0.493
       gos_g: 0.433
       excessFructose_g: 0.138
       lactose_g: 0
-      sorbitol_g: 0.058
-      mannitol_g: 0.185
+      sorbitol_g: 0.09
+      mannitol_g: 0.39
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

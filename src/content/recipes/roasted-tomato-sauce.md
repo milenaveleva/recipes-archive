@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 814
-    energyKj: 3405
+    energyKcal: 817
+    energyKj: 3420
     protein_g: 20.5
     fat_g: 45.1
     satFat_g: 3.5
@@ -130,8 +130,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 128.4
-    nr: 131.6
+    nrf: 127.9
+    nr: 131
     lim: 3.2
     penalties:
       satFat: 2.2
@@ -142,7 +142,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 46
       - name: "tomatoes"
-        pct: 22
+        pct: 23
       - name: "red onions"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,26 +177,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 75.924
+    load: 77.354
     ratios:
-      oligos: 70.604
+      oligos: 70.618
       fructose: 9.159
-      polyols: 1.481
+      polyols: 4.314
       lactose: 0
     perServing:
-      fructan_g: 13.475
+      fructan_g: 13.478
       gos_g: 0.646
       excessFructose_g: 1.374
       lactose_g: 0
-      sorbitol_g: 0.352
-      mannitol_g: 0.24
+      sorbitol_g: 0.481
+      mannitol_g: 1.244
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 41
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 40 g tahini
@@ -139,15 +139,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3012
+    energyKcal: 731
+    energyKj: 3059
     protein_g: 25.2
     fat_g: 56.7
-    satFat_g: 16
+    satFat_g: 16.3
     carbs_g: 35.2
     fiber_g: 10.5
     sugar_g: 15.3
-    sodium_mg: 1422
+    sodium_mg: 1421
     availableCarb_g: 24.7
   glycemic:
     gi: 29
@@ -171,13 +171,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 47.2
-    lim: 19.9
+    nrf: 27
+    nr: 46.8
+    lim: 19.8
     penalties:
-      satFat: 11.1
+      satFat: 11.2
       freeSugar: 0.2
-      sodium: 8.6
+      sodium: 8.5
     coverage: 0.97
     energySources:
       - name: "feta"
@@ -190,10 +190,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 191
-    copper: 85
+    copper: 86
     riboflavin: 82
+    vitE: 56
     manganese: 54
-    vitE: 53
     vitB12: 53
     vitC: 52
     thiamin: 51
@@ -204,13 +204,13 @@ nutrition:
     folate: 36
     pantothenicAcid: 33
     magnesium: 33
+    selenium: 32
     iron: 30
     niacin: 26
-    selenium: 25
     vitA: 22
     potassium: 21
   processing:
-    minimallyProcessedPct: 71.9
+    minimallyProcessedPct: 72.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,16 +218,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.836
+    load: 16.839
     ratios:
       oligos: 14.87
-      fructose: 2.634
+      fructose: 2.641
       polyols: 1.274
       lactose: 0.023
     perServing:
       fructan_g: 2.767
       gos_g: 0.361
-      excessFructose_g: 0.395
+      excessFructose_g: 0.396
       lactose_g: 0.023
       sorbitol_g: 0.306
       mannitol_g: 0.204

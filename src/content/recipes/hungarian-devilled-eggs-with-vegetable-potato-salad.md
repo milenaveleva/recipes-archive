@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 300 g waxy potatoes
@@ -118,24 +118,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 360
-    energyKj: 1506
-    protein_g: 18.8
+    energyKcal: 341
+    energyKj: 1427
+    protein_g: 18.5
     fat_g: 19.5
-    satFat_g: 4.7
-    carbs_g: 27.6
-    fiber_g: 6.2
-    sugar_g: 7.4
-    sodium_mg: 402
-    availableCarb_g: 21.5
+    satFat_g: 4.8
+    carbs_g: 25.4
+    fiber_g: 5.8
+    sugar_g: 6.9
+    sodium_mg: 401
+    availableCarb_g: 19.6
   glycemic:
-    gi: 49
-    gl: 10
+    gi: 48
+    gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 1
@@ -143,27 +143,27 @@ nutrition:
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 54.1
-    nr: 65.9
-    lim: 11.9
+    nrf: 56.5
+    nr: 69.3
+    lim: 12.8
     penalties:
-      satFat: 7
+      satFat: 7.6
       freeSugar: 0
-      sodium: 4.9
+      sodium: 5.1
     coverage: 0.93
     energySources:
       - name: "eggs"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "waxy potatoes"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,49 +178,47 @@ nutrition:
     vitB6: 29
     pantothenicAcid: 28
     phosphorus: 26
+    vitE: 20
     thiamin: 20
     folate: 20
     zinc: 20
     manganese: 20
-    vitE: 18
     iron: 18
     potassium: 17
     magnesium: 15
     niacin: 14
     calcium: 11
   processing:
-    minimallyProcessedPct: 93.4
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 93.3
+    ultraProcessedPct: 4.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.484
+    load: 4.213
     ratios:
-      oligos: 2.368
+      oligos: 2.373
       fructose: 0.675
-      polyols: 0.512
-      lactose: 1.046
+      polyols: 1.437
+      lactose: 1.568
     perServing:
-      fructan_g: 0.384
+      fructan_g: 0.385
       gos_g: 0.124
       excessFructose_g: 0.101
-      lactose_g: 1.046
-      sorbitol_g: 0
-      mannitol_g: 0.102
+      lactose_g: 1.568
+      sorbitol_g: 0.054
+      mannitol_g: 0.521
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

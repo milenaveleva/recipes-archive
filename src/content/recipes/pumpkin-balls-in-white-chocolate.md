@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 250 g white chocolate
@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 g walnuts, to decorate
@@ -105,8 +105,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 651
+    energyKcal: 157
+    energyKj: 658
     protein_g: 2.6
     fat_g: 9.6
     satFat_g: 4.6
@@ -125,7 +125,7 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: E
-    points: 23
+    points: 24
     category: general
     version: "2023"
     coverage: 1
@@ -136,42 +136,42 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.1
-    nr: 18.2
-    lim: 28.2
+    nrf: -9.9
+    nr: 18.1
+    lim: 28
     penalties:
-      satFat: 14.7
-      freeSugar: 11.5
+      satFat: 14.6
+      freeSugar: 11.3
       sodium: 2.1
     coverage: 0.81
     energySources:
       - name: "white chocolate"
-        pct: 43
+        pct: 44
       - name: "cream cheese"
         pct: 20
       - name: "wholemeal biscuits"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 36.6
-    ultraProcessedPct: 43.3
+    minimallyProcessedPct: 36.5
+    ultraProcessedPct: 43.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.292
+    load: 1.372
     ratios:
       oligos: 0.238
-      fructose: 0.774
+      fructose: 0.854
       polyols: 0.239
       lactose: 0.321
     perServing:
       fructan_g: 0.043
       gos_g: 0.025
-      excessFructose_g: 0.116
+      excessFructose_g: 0.128
       lactose_g: 0.321
       sorbitol_g: 0
       mannitol_g: 0.048

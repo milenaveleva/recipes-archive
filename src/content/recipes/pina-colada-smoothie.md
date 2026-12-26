@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1406
+    energyKcal: 349
+    energyKj: 1460
     protein_g: 3.9
     fat_g: 15.6
     satFat_g: 11.3
@@ -104,27 +104,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 20.2
-    nr: 51.5
-    lim: 31.3
+    nrf: 19.4
+    nr: 49.6
+    lim: 30.1
     penalties:
-      satFat: 16.8
-      freeSugar: 12.8
-      sodium: 1.7
+      satFat: 16.2
+      freeSugar: 12.3
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "pineapple"
         pct: 25
       - name: "coconut yogurt"
-        pct: 25
+        pct: 24
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -140,23 +140,23 @@ nutrition:
     pantothenicAcid: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 54.4
-    ultraProcessedPct: 31.3
+    minimallyProcessedPct: 55.1
+    ultraProcessedPct: 30.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.285
+    load: 12.295
     ratios:
-      oligos: 0.612
+      oligos: 0.632
       fructose: 11.625
       polyols: 0
       lactose: 0.708
     perServing:
       fructan_g: 0.121
-      gos_g: 0.063
+      gos_g: 0.069
       excessFructose_g: 1.744
       lactose_g: 0.708
       sorbitol_g: 0

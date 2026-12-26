@@ -63,24 +63,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 54
-    energyKj: 228
+    energyKcal: 56
+    energyKj: 234
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 14.2
-    fiber_g: 0.7
-    sugar_g: 12.8
+    carbs_g: 13.7
+    fiber_g: 0.5
+    sugar_g: 12.5
     sodium_mg: 4
-    availableCarb_g: 13.5
+    availableCarb_g: 13.1
   glycemic:
-    gi: 57
+    gi: 58
     gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: D
     points: 8
@@ -95,20 +95,20 @@ nutrition:
     score: 1
     band: poor
     nrf: -8.5
-    nr: 37.5
-    lim: 46
+    nr: 35.6
+    lim: 44.2
     penalties:
       satFat: 0.2
-      freeSugar: 45.5
-      sodium: 0.4
+      freeSugar: 43.6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 78
+        pct: 83
       - name: "rhubarb"
-        pct: 13
+        pct: 10
       - name: "orange juice"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -120,16 +120,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.946
+    load: 2.028
     ratios:
       oligos: 0.046
-      fructose: 1.923
+      fructose: 2.005
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.009
       gos_g: 0
-      excessFructose_g: 0.769
+      excessFructose_g: 0.802
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -138,7 +138,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

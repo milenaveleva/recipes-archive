@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp balsamic vinegar
@@ -85,19 +85,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2528
+    energyKcal: 598
+    energyKj: 2501
     protein_g: 18.3
     fat_g: 32.6
-    satFat_g: 6.1
-    carbs_g: 65.1
+    satFat_g: 6.3
+    carbs_g: 62.5
     fiber_g: 9.3
-    sugar_g: 3.8
+    sugar_g: 3.7
     sodium_mg: 345
-    availableCarb_g: 55.8
+    availableCarb_g: 53.2
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -110,34 +110,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
-    band: low
-    nrf: 20.5
+    score: 2
+    band: poor
+    nrf: 20.2
     nr: 28
-    lim: 7.5
+    lim: 7.8
     penalties:
-      satFat: 5
+      satFat: 5.3
       freeSugar: 0
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 47
+        pct: 46
       - name: "walnuts"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 138
     selenium: 116
-    vitK: 114
+    vitK: 113
     copper: 95
     magnesium: 31
     niacin: 30
@@ -145,14 +145,14 @@ nutrition:
     phosphorus: 25
     thiamin: 24
     vitB6: 24
-    vitE: 23
+    vitE: 22
     folate: 20
     pantothenicAcid: 18
     iron: 17
     calcium: 15
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

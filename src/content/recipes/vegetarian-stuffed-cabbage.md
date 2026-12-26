@@ -35,7 +35,7 @@ ingredients:
     unit: g
     item: white button mushrooms
     grams: 100
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: boiled
   - raw: 400 g bean-based meat substitute
@@ -260,19 +260,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2103
-    protein_g: 23.4
-    fat_g: 24
-    satFat_g: 4.3
-    carbs_g: 55.8
-    fiber_g: 16.4
-    sugar_g: 10
+    energyKcal: 492
+    energyKj: 2059
+    protein_g: 23
+    fat_g: 23.8
+    satFat_g: 4.2
+    carbs_g: 54.5
+    fiber_g: 16
+    sugar_g: 10.1
     sodium_mg: 2393
-    availableCarb_g: 39.3
+    availableCarb_g: 38.1
   glycemic:
     gi: 54
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
@@ -292,38 +292,38 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
-    nr: 70.3
-    lim: 25
+    nrf: 45.9
+    nr: 71.4
+    lim: 25.5
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0
-      sodium: 20.7
+      sodium: 21.1
     coverage: 1
     energySources:
       - name: "oil"
-        pct: 24
+        pct: 25
       - name: "bean-based meat substitute"
-        pct: 17
+        pct: 18
       - name: "brown rice"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 95
+    copper: 93
     manganese: 92
-    selenium: 73
+    selenium: 69
     vitK: 64
     vitC: 59
     vitB6: 56
     iron: 52
     pantothenicAcid: 42
-    riboflavin: 39
+    riboflavin: 38
     folate: 37
     thiamin: 35
     calcium: 34
     magnesium: 34
-    phosphorus: 33
+    phosphorus: 32
     zinc: 31
     niacin: 29
     choline: 27
@@ -331,31 +331,32 @@ nutrition:
     potassium: 25
     vitA: 19
   processing:
-    minimallyProcessedPct: 55.7
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 55.8
+    ultraProcessedPct: 1.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.218
+    load: 17.228
     ratios:
       oligos: 15.887
       fructose: 1.296
-      polyols: 1.332
+      polyols: 1.352
       lactose: 0.032
     perServing:
       fructan_g: 2.925
       gos_g: 0.344
       excessFructose_g: 0.194
       lactose_g: 0.032
-      sorbitol_g: 0.208
-      mannitol_g: 0.325
+      sorbitol_g: 0.211
+      mannitol_g: 0.33
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -100,7 +100,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1.5 tbsp sweet paprika
@@ -153,12 +153,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1050
-    energyKj: 4392
-    protein_g: 47.2
+    energyKcal: 1021
+    energyKj: 4274
+    protein_g: 46
     fat_g: 51.7
-    satFat_g: 22.4
-    carbs_g: 101.4
+    satFat_g: 22.6
+    carbs_g: 101.3
     fiber_g: 16.4
     sugar_g: 6.2
     sodium_mg: 1258
@@ -178,24 +178,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 3
     band: low
-    nrf: 20.4
-    nr: 36.4
-    lim: 16
+    nrf: 20.7
+    nr: 37.3
+    lim: 16.6
     penalties:
-      satFat: 10.7
-      freeSugar: 0.1
-      sodium: 5.2
+      satFat: 11
+      freeSugar: 0.2
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 43
       - name: "trappista cheese"
         pct: 14
       - name: "sheep's curd cheese"
@@ -213,7 +213,7 @@ nutrition:
     magnesium: 51
     niacin: 50
     calcium: 48
-    vitE: 41
+    vitE: 43
     vitB6: 38
     iron: 38
     vitB12: 33
@@ -224,8 +224,8 @@ nutrition:
     potassium: 18
     choline: 10
   processing:
-    minimallyProcessedPct: 71.5
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 71.1
+    ultraProcessedPct: 1.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

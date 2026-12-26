@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 66 g black beans, dry
@@ -136,16 +136,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1504
-    protein_g: 13.6
+    energyKcal: 353
+    energyKj: 1475
+    protein_g: 13.5
     fat_g: 14.7
-    satFat_g: 4.9
-    carbs_g: 46.4
-    fiber_g: 8.2
-    sugar_g: 6
+    satFat_g: 5
+    carbs_g: 45.7
+    fiber_g: 8.1
+    sugar_g: 5.8
     sodium_mg: 487
-    availableCarb_g: 38.2
+    availableCarb_g: 37.6
   glycemic:
     gi: 42
     gl: 16
@@ -153,7 +153,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: 0
@@ -168,17 +168,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
-    nr: 50
-    lim: 12.8
+    nrf: 37.3
+    nr: 50.5
+    lim: 13.2
     penalties:
-      satFat: 6.8
+      satFat: 7.1
       freeSugar: 0.1
-      sodium: 5.9
+      sodium: 6
     coverage: 0.84
     energySources:
       - name: "corn tortillas"
-        pct: 32
+        pct: 33
       - name: "feta"
         pct: 19
       - name: "extra virgin olive oil"
@@ -201,13 +201,13 @@ nutrition:
     zinc: 18
     iron: 17
     potassium: 15
-    vitE: 13
     niacin: 13
     pantothenicAcid: 13
+    vitE: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 46
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 45.2
+    ultraProcessedPct: 3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -46,8 +46,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 127
+    energyKcal: 31
+    energyKj: 130
     protein_g: 0.8
     fat_g: 0.4
     satFat_g: 0
@@ -71,50 +71,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 49.5
-    nr: 51
-    lim: 1.5
+    nrf: 48.3
+    nr: 49.8
+    lim: 1.4
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 44
+        pct: 45
       - name: "blueberries"
         pct: 38
       - name: "plant-based sour cream"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 81.6
-    ultraProcessedPct: 18.4
+    minimallyProcessedPct: 83.1
+    ultraProcessedPct: 16.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.441
+    load: 0.446
     ratios:
       oligos: 0.369
       fructose: 0.12
-      polyols: 0
+      polyols: 0.011
       lactose: 0.023
     perServing:
       fructan_g: 0.053
       gos_g: 0.033
       excessFructose_g: 0.018
       lactose_g: 0.023
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -122,6 +122,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

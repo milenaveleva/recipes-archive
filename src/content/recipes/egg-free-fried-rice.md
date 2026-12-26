@@ -126,19 +126,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1712
-    protein_g: 9.2
-    fat_g: 2.9
-    satFat_g: 0.6
-    carbs_g: 86.7
-    fiber_g: 7.1
-    sugar_g: 9.5
+    energyKcal: 380
+    energyKj: 1589
+    protein_g: 8.8
+    fat_g: 2.6
+    satFat_g: 0.5
+    carbs_g: 83.7
+    fiber_g: 7
+    sugar_g: 9.4
     sodium_mg: 510
-    availableCarb_g: 79.6
+    availableCarb_g: 76.7
   glycemic:
     gi: 65
-    gl: 52
+    gl: 50
     giBand: medium
     glBand: high
     glBasis: meal
@@ -156,21 +156,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 30.4
-    nr: 37.4
-    lim: 7
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 39.9
+    lim: 7.4
     penalties:
       satFat: 0.7
-      freeSugar: 0.8
-      sodium: 5.4
+      freeSugar: 0.9
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 72
+        pct: 71
       - name: "dehydrated potato flakes"
-        pct: 8
+        pct: 9
       - name: "onion"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -202,27 +202,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.834
+    load: 16.126
     ratios:
-      oligos: 15.401
-      fructose: 0.549
-      polyols: 0.317
+      oligos: 15.405
+      fructose: 0.536
+      polyols: 0.906
       lactose: 0
     perServing:
-      fructan_g: 2.907
+      fructan_g: 2.908
       gos_g: 0.198
-      excessFructose_g: 0.082
+      excessFructose_g: 0.08
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.063
+      sorbitol_g: 0.034
+      mannitol_g: 0.328
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

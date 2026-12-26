@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g parmesan, grated
@@ -108,7 +108,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -122,19 +122,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 908
-    energyKj: 3797
-    protein_g: 19
-    fat_g: 60.4
-    satFat_g: 12
-    carbs_g: 76.9
-    fiber_g: 4.4
-    sugar_g: 5.9
-    sodium_mg: 2068
-    availableCarb_g: 72.6
+    energyKcal: 900
+    energyKj: 3767
+    protein_g: 18.5
+    fat_g: 60.1
+    satFat_g: 12.8
+    carbs_g: 73.4
+    fiber_g: 4.2
+    sugar_g: 5.8
+    sodium_mg: 2067
+    availableCarb_g: 69.3
   glycemic:
     gi: 64
-    gl: 47
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
@@ -147,42 +147,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 32.3
-    lim: 16.8
+    nrf: 14.1
+    nr: 31.5
+    lim: 17.4
     penalties:
-      satFat: 6.6
+      satFat: 7.1
       freeSugar: 0.3
-      sodium: 9.9
+      sodium: 10
     coverage: 0.77
     energySources:
       - name: "extra virgin olive oil"
-        pct: 49
+        pct: 51
       - name: "short-grain brown rice"
-        pct: 32
+        pct: 30
       - name: "parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 281
-    vitE: 58
+    vitK: 280
+    vitE: 51
     vitA: 45
     magnesium: 44
     phosphorus: 39
     calcium: 32
     manganese: 31
     riboflavin: 25
-    iron: 24
     vitC: 22
     folate: 22
+    iron: 22
     copper: 20
     vitB6: 19
     potassium: 16
@@ -192,7 +192,7 @@ nutrition:
     selenium: 13
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,17 +200,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.627
+    load: 19.74
     ratios:
-      oligos: 19.209
+      oligos: 19.228
       fructose: 0.799
       polyols: 0
-      lactose: 0.038
+      lactose: 0.225
     perServing:
       fructan_g: 3.707
-      gos_g: 0.152
+      gos_g: 0.156
       excessFructose_g: 0.12
-      lactose_g: 0.038
+      lactose_g: 0.225
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -220,7 +220,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

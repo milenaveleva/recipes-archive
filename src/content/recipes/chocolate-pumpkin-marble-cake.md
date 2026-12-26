@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 256.5
     milliliters: 280.9492
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 446 g honey
@@ -172,7 +172,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp honey
@@ -187,11 +187,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1642
+    energyKcal: 404
+    energyKj: 1692
     protein_g: 5.1
     fat_g: 21
-    satFat_g: 4.2
+    satFat_g: 4.4
     carbs_g: 49.6
     fiber_g: 2.3
     sugar_g: 25.1
@@ -212,33 +212,33 @@ nutrition:
     version: "2023"
     coverage: 0.95
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 4.7
-    nr: 21.9
-    lim: 17.3
+    nr: 21.7
+    lim: 17.1
     penalties:
-      satFat: 5.3
-      freeSugar: 11.1
+      satFat: 5.5
+      freeSugar: 10.8
       sodium: 0.8
     coverage: 0.95
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
-      - name: "brown rice flour"
-        pct: 21
+        pct: 33
       - name: "honey"
-        pct: 19
+        pct: 21
+      - name: "brown rice flour"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 48
     copper: 25
-    vitE: 20
+    vitE: 22
     phosphorus: 16
     vitA: 14
     magnesium: 13
@@ -247,8 +247,8 @@ nutrition:
     selenium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 84.2
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 11.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

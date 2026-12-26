@@ -23,7 +23,7 @@ ingredients:
     note: divided
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 455 g aubergine, trimmed and cut into 12 mm dice
@@ -79,11 +79,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 536
-    protein_g: 2.4
+    energyKcal: 130
+    energyKj: 543
+    protein_g: 2.3
     fat_g: 9.5
-    satFat_g: 1.3
+    satFat_g: 1.5
     carbs_g: 10.9
     fiber_g: 4.1
     sugar_g: 6.8
@@ -99,45 +99,45 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 53.7
-    nr: 63.4
-    lim: 9.7
+    nrf: 51.2
+    nr: 61.4
+    lim: 10.2
     penalties:
-      satFat: 5.2
+      satFat: 5.7
       freeSugar: 0
-      sodium: 4.5
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 62
       - name: "canned diced tomatoes"
-        pct: 17
+        pct: 18
       - name: "aubergine"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 23
     vitK: 17
     manganese: 17
-    vitE: 16
     vitC: 15
+    vitE: 15
     vitB6: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -145,26 +145,26 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.06
+    load: 2.642
     ratios:
-      oligos: 0.69
+      oligos: 0.689
       fructose: 2.297
-      polyols: 0.417
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.133
       gos_g: 0.005
       excessFructose_g: 0.345
       lactose_g: 0
-      sorbitol_g: 0.083
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

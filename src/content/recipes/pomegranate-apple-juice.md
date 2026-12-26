@@ -35,8 +35,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 566
+    energyKcal: 136
+    energyKj: 570
     protein_g: 2
     fat_g: 1.4
     satFat_g: 0.2
@@ -60,31 +60,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -5.2
-    nr: 34.7
-    lim: 39.9
+    nrf: -9.2
+    nr: 30.4
+    lim: 39.7
     penalties:
       satFat: 0.6
-      freeSugar: 39.2
+      freeSugar: 38.9
       sodium: 0.1
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "pomegranates"
-        pct: 57
+        pct: 58
       - name: "red apples"
-        pct: 43
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 22
     vitC: 18
-    vitK: 16
     folate: 11
   processing:
     minimallyProcessedPct: 100
@@ -95,18 +94,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.935
+    load: 36.753
     ratios:
       oligos: 0.178
       fructose: 34.037
-      polyols: 1.809
+      polyols: 2.627
       lactose: 0
     perServing:
       fructan_g: 0.036
       gos_g: 0
       excessFructose_g: 5.106
       lactose_g: 0
-      sorbitol_g: 0.362
+      sorbitol_g: 0.525
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -114,8 +113,8 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

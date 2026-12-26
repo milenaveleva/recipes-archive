@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 240
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 60 g anchovy fillets in oil
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g grated Parmesan
@@ -111,24 +111,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 686
-    energyKj: 2870
-    protein_g: 39.2
-    fat_g: 30.4
-    satFat_g: 6.6
-    carbs_g: 70.3
-    fiber_g: 10.7
-    sugar_g: 8.1
-    sodium_mg: 1868
-    availableCarb_g: 59.6
+    energyKcal: 692
+    energyKj: 2895
+    protein_g: 39.4
+    fat_g: 30.5
+    satFat_g: 6.9
+    carbs_g: 70.2
+    fiber_g: 10.4
+    sugar_g: 9.3
+    sodium_mg: 1865
+    availableCarb_g: 59.8
   glycemic:
-    gi: 45
-    gl: 27
+    gi: 44
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 3
@@ -143,17 +143,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 45.4
-    lim: 16.7
+    nrf: 30.5
+    nr: 47.3
+    lim: 16.8
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 0
-      sodium: 11.8
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 26
       - name: "anchovy fillets in oil"
@@ -166,22 +166,23 @@ nutrition:
     niacin: 108
     vitB12: 84
     copper: 72
+    vitC: 48
     phosphorus: 45
-    vitC: 40
     zinc: 40
     vitB6: 37
     magnesium: 37
-    iron: 34
-    vitE: 33
+    vitE: 36
+    iron: 32
     riboflavin: 31
     thiamin: 28
     pantothenicAcid: 27
     calcium: 25
     folate: 21
-    vitK: 18
-    potassium: 17
+    potassium: 18
+    vitK: 17
+    vitA: 16
   processing:
-    minimallyProcessedPct: 73.7
+    minimallyProcessedPct: 74.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,17 +190,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.178
+    load: 13.242
     ratios:
-      oligos: 11.597
+      oligos: 11.605
       fructose: 3.138
       polyols: 0.001
-      lactose: 0.023
+      lactose: 0.135
     perServing:
-      fructan_g: 2.302
+      fructan_g: 2.304
       gos_g: 0.073
       excessFructose_g: 0.471
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -214,6 +215,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp tahini
@@ -123,11 +123,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2426
+    energyKcal: 610
+    energyKj: 2551
     protein_g: 7.8
-    fat_g: 20.2
-    satFat_g: 2.7
+    fat_g: 20.1
+    satFat_g: 2.9
     carbs_g: 106.1
     fiber_g: 13.5
     sugar_g: 21
@@ -154,34 +154,35 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.7
-    nr: 80.5
-    lim: 4.8
+    nrf: 72.1
+    nr: 76.8
+    lim: 4.7
     penalties:
-      satFat: 2.3
-      freeSugar: 1.6
+      satFat: 2.4
+      freeSugar: 1.5
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "Japanese sweet potato"
         pct: 55
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
       - name: "baby bok choy"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 164
+    vitB6: 91
     vitK: 88
     vitA: 83
     manganese: 75
     folate: 71
     copper: 68
-    vitE: 40
+    thiamin: 50
+    vitE: 42
     potassium: 40
-    vitB6: 38
-    thiamin: 30
+    riboflavin: 36
     pantothenicAcid: 29
     magnesium: 29
     calcium: 24
@@ -189,7 +190,6 @@ nutrition:
     phosphorus: 22
     niacin: 17
     zinc: 16
-    riboflavin: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -199,16 +199,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.38
+    load: 11.381
     ratios:
       oligos: 10.243
-      fructose: 1.769
-      polyols: 0.504
+      fructose: 1.771
+      polyols: 0.505
       lactose: 0
     perServing:
       fructan_g: 1.982
       gos_g: 0.101
-      excessFructose_g: 0.265
+      excessFructose_g: 0.266
       lactose_g: 0
       sorbitol_g: 0.101
       mannitol_g: 0

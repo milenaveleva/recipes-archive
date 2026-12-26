@@ -86,7 +86,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 10 fresh basil leaves
@@ -125,21 +125,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2816
-    protein_g: 29.1
-    fat_g: 18.2
-    satFat_g: 2.6
-    carbs_g: 110.7
-    fiber_g: 20.7
-    sugar_g: 19.7
+    energyKcal: 665
+    energyKj: 2780
+    protein_g: 28.8
+    fat_g: 18.1
+    satFat_g: 2.9
+    carbs_g: 106.8
+    fiber_g: 20.5
+    sugar_g: 19.1
     sodium_mg: 90
-    availableCarb_g: 89.9
+    availableCarb_g: 86.2
   glycemic:
     gi: 45
-    gl: 41
+    gl: 39
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
@@ -157,19 +157,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.5
-    nr: 60.6
-    lim: 3.1
+    nrf: 57.6
+    nr: 60.9
+    lim: 3.3
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 0.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "red lentils"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,8 +186,8 @@ nutrition:
     zinc: 49
     phosphorus: 48
     magnesium: 44
-    vitE: 43
-    vitK: 41
+    vitE: 41
+    vitK: 40
     iron: 40
     riboflavin: 39
     potassium: 39
@@ -195,7 +195,7 @@ nutrition:
     vitA: 32
     calcium: 10
   processing:
-    minimallyProcessedPct: 92.4
+    minimallyProcessedPct: 91.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,19 +203,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.381
+    load: 17.608
     ratios:
-      oligos: 15.339
-      fructose: 3.862
-      polyols: 0.222
+      oligos: 15.366
+      fructose: 3.899
+      polyols: 0.583
       lactose: 0
     perServing:
       fructan_g: 2.863
-      gos_g: 0.375
-      excessFructose_g: 0.579
+      gos_g: 0.38
+      excessFructose_g: 0.585
       lactose_g: 0
-      sorbitol_g: 0.004
-      mannitol_g: 0.04
+      sorbitol_g: 0.026
+      mannitol_g: 0.207
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -226,6 +226,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -50,7 +50,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 small onion, diced
@@ -149,7 +149,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 60
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 60 g oat flour
@@ -207,24 +207,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1736
-    protein_g: 18.4
-    fat_g: 8.4
+    energyKcal: 397
+    energyKj: 1661
+    protein_g: 18
+    fat_g: 8.2
     satFat_g: 1.2
-    carbs_g: 70.2
-    fiber_g: 11
-    sugar_g: 12.5
+    carbs_g: 68.2
+    fiber_g: 10.9
+    sugar_g: 12.4
     sodium_mg: 505
-    availableCarb_g: 59.1
+    availableCarb_g: 57.1
   glycemic:
     gi: 45
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: 0
@@ -239,44 +239,44 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
-    nr: 45.2
-    lim: 9.4
+    nrf: 36.5
+    nr: 46.4
+    lim: 9.9
     penalties:
-      satFat: 1.4
-      freeSugar: 2.7
-      sodium: 5.3
+      satFat: 1.5
+      freeSugar: 2.8
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "green lentils"
-        pct: 41
-      - name: "rolled oats"
-        pct: 14
+        pct: 40
       - name: "oat flour"
-        pct: 14
+        pct: 15
+      - name: "rolled oats"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 67
-    copper: 53
-    thiamin: 33
-    vitB6: 33
-    iron: 32
+    manganese: 85
+    copper: 58
+    thiamin: 37
+    vitB6: 34
     folate: 31
-    selenium: 26
-    magnesium: 24
-    zinc: 21
-    phosphorus: 19
-    pantothenicAcid: 17
+    iron: 31
+    selenium: 28
+    zinc: 24
+    magnesium: 23
+    phosphorus: 23
+    pantothenicAcid: 20
     vitA: 15
     potassium: 15
     riboflavin: 14
-    niacin: 12
+    niacin: 13
     vitK: 11
     choline: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 95.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -284,19 +284,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.234
+    load: 15.64
     ratios:
-      oligos: 12.866
+      oligos: 12.911
       fructose: 3.781
-      polyols: 0.955
+      polyols: 1.676
       lactose: 0
     perServing:
-      fructan_g: 2.263
-      gos_g: 0.615
+      fructan_g: 2.271
+      gos_g: 0.619
       excessFructose_g: 0.567
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.191
+      sorbitol_g: 0.017
+      mannitol_g: 0.318
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

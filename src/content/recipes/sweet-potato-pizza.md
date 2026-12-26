@@ -119,7 +119,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 50
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: ¼ red bell pepper, diced
@@ -170,18 +170,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2300
-    protein_g: 14.9
+    energyKcal: 547
+    energyKj: 2289
+    protein_g: 15
     fat_g: 7.1
     satFat_g: 3.4
-    carbs_g: 116
-    fiber_g: 22.7
-    sugar_g: 32.8
-    sodium_mg: 296
-    availableCarb_g: 93.1
+    carbs_g: 117
+    fiber_g: 22.5
+    sugar_g: 33.4
+    sodium_mg: 295
+    availableCarb_g: 94.2
   glycemic:
-    gi: 50
+    gi: 49
     gl: 46
     giBand: low
     glBand: high
@@ -202,9 +202,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 96.9
-    nr: 103.3
-    lim: 6.4
+    nrf: 98.8
+    nr: 105.2
+    lim: 6.5
     penalties:
       satFat: 3.1
       freeSugar: 1
@@ -213,24 +213,24 @@ nutrition:
     energySources:
       - name: "sweet potatoes"
         pct: 41
-      - name: "coconut flour"
-        pct: 16
       - name: "arrowroot flour"
+        pct: 14
+      - name: "coconut flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 149
-    vitC: 132
+    vitC: 135
+    vitA: 120
     manganese: 117
-    vitA: 116
     vitK: 74
     vitB6: 55
     iron: 53
     potassium: 53
     pantothenicAcid: 49
-    vitE: 44
-    magnesium: 42
+    vitE: 46
+    magnesium: 41
     niacin: 31
     riboflavin: 30
     phosphorus: 29
@@ -241,7 +241,7 @@ nutrition:
     calcium: 17
     choline: 14
   processing:
-    minimallyProcessedPct: 81.4
+    minimallyProcessedPct: 80
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -249,9 +249,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.254
+    load: 15.256
     ratios:
-      oligos: 14.085
+      oligos: 14.086
       fructose: 2.285
       polyols: 0.054
       lactose: 0
@@ -271,6 +271,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

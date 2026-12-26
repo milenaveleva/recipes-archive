@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 92
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp wine vinegar
@@ -135,11 +135,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2657
-    protein_g: 53.8
+    energyKcal: 630
+    energyKj: 2635
+    protein_g: 51.2
     fat_g: 40.1
-    satFat_g: 6.5
+    satFat_g: 6.9
     carbs_g: 18.7
     fiber_g: 3.3
     sugar_g: 10.9
@@ -160,7 +160,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
@@ -168,18 +168,18 @@ nutrition:
     score: 9
     band: excellent
     nrf: 89.7
-    nr: 103.7
-    lim: 14
+    nr: 104.2
+    lim: 14.4
     penalties:
-      satFat: 5.1
+      satFat: 5.5
       freeSugar: 0.1
-      sodium: 8.8
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "sea bream fillets"
-        pct: 56
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "red kápia peppers"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,7 +190,7 @@ nutrition:
     niacin: 132
     vitB6: 102
     vitK: 86
-    vitE: 62
+    vitE: 66
     phosphorus: 56
     vitA: 45
     riboflavin: 39
@@ -204,7 +204,7 @@ nutrition:
     selenium: 18
     zinc: 15
     copper: 15
-    iron: 14
+    iron: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -234,7 +234,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

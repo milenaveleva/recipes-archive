@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g gluten-free wholegrain breadcrumbs
@@ -88,27 +88,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1794
+    energyKcal: 425
+    energyKj: 1777
     protein_g: 18
     fat_g: 20.3
-    satFat_g: 8.1
-    carbs_g: 45.8
+    satFat_g: 8.3
+    carbs_g: 44.5
     fiber_g: 4
-    sugar_g: 8
+    sugar_g: 7.9
     sodium_mg: 115
-    availableCarb_g: 41.8
+    availableCarb_g: 40.5
   glycemic:
     gi: 54
-    gl: 23
+    gl: 22
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 8
+    measuredGiPct: 9
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.1
-    nr: 24.4
-    lim: 12.3
+    nrf: 11.8
+    nr: 24.3
+    lim: 12.5
     penalties:
-      satFat: 9.5
+      satFat: 9.7
       freeSugar: 1.6
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 35
+        pct: 36
       - name: "whole-grain cornmeal"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,8 +143,8 @@ nutrition:
     selenium: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 95.8
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 3.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -170,6 +170,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

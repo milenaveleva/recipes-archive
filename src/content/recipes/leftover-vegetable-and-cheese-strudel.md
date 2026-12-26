@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 49.2844044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g plant-based sour cream
@@ -131,19 +131,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2037
-    protein_g: 21.1
-    fat_g: 29.1
-    satFat_g: 11
-    carbs_g: 39.5
-    fiber_g: 8.1
-    sugar_g: 8
+    energyKcal: 480
+    energyKj: 2008
+    protein_g: 20.4
+    fat_g: 29
+    satFat_g: 11.2
+    carbs_g: 38.3
+    fiber_g: 6.4
+    sugar_g: 7.4
     sodium_mg: 586
-    availableCarb_g: 29.6
+    availableCarb_g: 30.3
   glycemic:
-    gi: 43
-    gl: 12
+    gi: 42
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
@@ -151,31 +151,31 @@ nutrition:
     measuredGiPct: 19
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 30.6
-    nr: 47.4
-    lim: 16.8
+    nrf: 29.5
+    nr: 46.7
+    lim: 17.2
     penalties:
-      satFat: 11.3
+      satFat: 11.6
       freeSugar: 0.3
-      sodium: 5.2
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "trappista cheese"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "sheets filo pastry"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,38 +186,38 @@ nutrition:
     manganese: 42
     selenium: 36
     phosphorus: 32
+    vitE: 30
     copper: 29
-    vitE: 28
     riboflavin: 28
     calcium: 28
     zinc: 26
     vitB12: 21
     thiamin: 20
     vitC: 17
-    iron: 17
     vitB6: 16
+    iron: 16
     magnesium: 16
     niacin: 14
     pantothenicAcid: 14
     folate: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 58.3
-    ultraProcessedPct: 11.4
+    minimallyProcessedPct: 58.7
+    ultraProcessedPct: 10.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.616
+    load: 11.634
     ratios:
-      oligos: 8.952
+      oligos: 8.97
       fructose: 0.861
       polyols: 4.401
       lactose: 0.068
     perServing:
-      fructan_g: 1.636
+      fructan_g: 1.639
       gos_g: 0.26
       excessFructose_g: 0.129
       lactose_g: 0.068
@@ -227,13 +227,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

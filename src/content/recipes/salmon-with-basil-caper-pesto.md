@@ -23,7 +23,7 @@ ingredients:
     note: divided
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 230 g salmon fillets (2 fillets)
@@ -41,7 +41,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 225
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -71,19 +71,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1869
-    protein_g: 24.8
-    fat_g: 35.8
-    satFat_g: 6.3
-    carbs_g: 6.5
-    fiber_g: 2.3
-    sugar_g: 4
-    sodium_mg: 277
-    availableCarb_g: 4.2
+    energyKcal: 449
+    energyKj: 1880
+    protein_g: 23.8
+    fat_g: 35.9
+    satFat_g: 6.7
+    carbs_g: 8.8
+    fiber_g: 2
+    sugar_g: 5.2
+    sodium_mg: 274
+    availableCarb_g: 6.8
   glycemic:
     gi: 10
-    gl: 0
+    gl: 1
     giBand: low
     glBand: low
     glBasis: meal
@@ -101,23 +101,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
-    nr: 41.5
-    lim: 9.8
+    score: 5
+    band: moderate
+    nrf: 33.7
+    nr: 43.8
+    lim: 10.1
     penalties:
-      satFat: 7.1
+      satFat: 7.5
       freeSugar: 0
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 54
+        pct: 51
       - name: "extra-virgin olive oil"
-        pct: 40
+        pct: 41
       - name: "cherry tomatoes"
-        pct: 6
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -125,9 +125,9 @@ nutrition:
     niacin: 66
     vitD: 51
     selenium: 50
-    vitE: 43
+    vitE: 46
+    vitC: 43
     vitB6: 43
-    vitC: 36
     pantothenicAcid: 33
     phosphorus: 25
     vitK: 23
@@ -135,13 +135,13 @@ nutrition:
     copper: 18
     riboflavin: 17
     choline: 17
-    potassium: 15
+    vitA: 16
+    potassium: 16
     folate: 12
     magnesium: 12
-    vitA: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -149,14 +149,14 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.866
+    load: 0.87
     ratios:
-      oligos: 0.044
+      oligos: 0.051
       fructose: 0.844
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.009
+      fructan_g: 0.01
       gos_g: 0
       excessFructose_g: 0.337
       lactose_g: 0
@@ -166,11 +166,12 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

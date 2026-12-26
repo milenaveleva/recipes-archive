@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp chilli flakes
@@ -35,11 +35,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 508
+    energyKcal: 124
+    energyKj: 518
     protein_g: 0.1
     fat_g: 13.6
-    satFat_g: 1.9
+    satFat_g: 2.1
     carbs_g: 0.4
     fiber_g: 0.2
     sugar_g: 0.1
@@ -60,17 +60,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 7.4
-    nr: 15.2
-    lim: 7.8
+    nrf: 4.6
+    nr: 13.2
+    lim: 8.6
     penalties:
-      satFat: 7.8
+      satFat: 8.5
       freeSugar: 0
       sodium: 0
     coverage: 1
@@ -80,7 +80,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 14
+    vitE: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -107,7 +107,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -50,7 +50,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: steamed
   - raw: 2 tsp coconut aminos
@@ -165,18 +165,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1166
-    protein_g: 28.7
+    energyKcal: 269
+    energyKj: 1126
+    protein_g: 27.4
     fat_g: 6
-    satFat_g: 0.8
-    carbs_g: 28.7
+    satFat_g: 0.9
+    carbs_g: 27.9
     fiber_g: 3
-    sugar_g: 9.8
+    sugar_g: 9.7
     sodium_mg: 424
-    availableCarb_g: 25.7
+    availableCarb_g: 24.9
   glycemic:
-    gi: 40
+    gi: 41
     gl: 10
     giBand: low
     glBand: low
@@ -198,20 +198,20 @@ nutrition:
     score: 4
     band: low
     nrf: 26.4
-    nr: 39.2
-    lim: 12.8
+    nr: 39.8
+    lim: 13.4
     penalties:
-      satFat: 1.5
-      freeSugar: 4.7
-      sodium: 6.6
+      satFat: 1.6
+      freeSugar: 4.9
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "vital wheat gluten"
         pct: 42
       - name: "chickpeas"
-        pct: 24
+        pct: 23
       - name: "olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -223,23 +223,23 @@ nutrition:
     folate: 14
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.006
+    load: 5.013
     ratios:
-      oligos: 3.741
-      fructose: 2.526
+      oligos: 3.746
+      fructose: 2.53
       polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 0.737
-      gos_g: 0.285
+      gos_g: 0.286
       excessFructose_g: 0.379
       lactose_g: 0
       sorbitol_g: 0.001
@@ -251,8 +251,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -72,7 +72,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp tomato paste
@@ -140,24 +140,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 575
-    energyKj: 2408
-    protein_g: 23.5
+    energyKcal: 559
+    energyKj: 2337
+    protein_g: 23.4
     fat_g: 12.8
-    satFat_g: 1.8
-    carbs_g: 98.3
+    satFat_g: 1.9
+    carbs_g: 95.5
     fiber_g: 16.1
-    sugar_g: 14.6
+    sugar_g: 14.5
     sodium_mg: 712
-    availableCarb_g: 82
+    availableCarb_g: 79.1
   glycemic:
     gi: 40
-    gl: 33
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: 0
@@ -172,19 +172,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.1
-    nr: 59.7
-    lim: 7.6
+    nrf: 53.3
+    nr: 61.2
+    lim: 7.9
     penalties:
-      satFat: 1.6
+      satFat: 1.7
       freeSugar: 0.7
-      sodium: 5.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 49
       - name: "tomato passata"
-        pct: 15
+        pct: 14
       - name: "vegan plant-based mince"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,7 +194,7 @@ nutrition:
     selenium: 116
     copper: 112
     niacin: 52
-    vitE: 48
+    vitE: 47
     potassium: 47
     magnesium: 46
     thiamin: 42
@@ -210,7 +210,7 @@ nutrition:
     riboflavin: 24
     calcium: 10
   processing:
-    minimallyProcessedPct: 83.4
+    minimallyProcessedPct: 83.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,19 +218,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.684
+    load: 12.719
     ratios:
-      oligos: 11.08
+      oligos: 11.086
       fructose: 1.908
-      polyols: 1.3
+      polyols: 1.358
       lactose: 0
     perServing:
       fructan_g: 1.831
       gos_g: 0.648
       excessFructose_g: 0.286
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.26
+      sorbitol_g: 0.032
+      mannitol_g: 0.511
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -243,6 +243,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

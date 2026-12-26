@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic, crushed
@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 3.4
     milliliters: 3.69669
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 125 g mozzarella
@@ -140,19 +140,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 935
-    energyKj: 3910
-    protein_g: 52.3
+    energyKcal: 909
+    energyKj: 3802
+    protein_g: 50
     fat_g: 66.9
-    satFat_g: 34.7
+    satFat_g: 35
     carbs_g: 30
     fiber_g: 6.3
-    sugar_g: 3.3
-    sodium_mg: 1789
-    availableCarb_g: 23.7
+    sugar_g: 3.7
+    sodium_mg: 1788
+    availableCarb_g: 23.2
   glycemic:
-    gi: 40
-    gl: 10
+    gi: 41
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
@@ -165,28 +165,28 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 42.3
-    lim: 27.1
+    nrf: 15.3
+    nr: 43.4
+    lim: 28.1
     penalties:
-      satFat: 18.6
-      freeSugar: 0.2
-      sodium: 8.3
+      satFat: 19.2
+      freeSugar: 0.3
+      sodium: 8.6
     coverage: 0.96
     energySources:
       - name: "grated Edam cheese"
         pct: 48
-      - name: "whole-wheat tortillas"
-        pct: 17
       - name: "mozzarella"
         pct: 17
+      - name: "whole-wheat tortillas"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,22 +196,22 @@ nutrition:
     selenium: 80
     vitB12: 69
     zinc: 69
-    vitA: 49
+    vitA: 50
     thiamin: 42
     copper: 38
-    vitC: 34
+    vitC: 36
     folate: 27
     magnesium: 27
     vitE: 26
     vitB6: 26
     niacin: 25
-    vitK: 19
+    vitK: 18
     pantothenicAcid: 18
+    potassium: 14
     iron: 13
-    potassium: 12
     manganese: 11
   processing:
-    minimallyProcessedPct: 17
+    minimallyProcessedPct: 17.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -219,19 +219,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.385
+    load: 7.202
     ratios:
-      oligos: 6.577
-      fructose: 0.36
-      polyols: 1.255
+      oligos: 6.61
+      fructose: 0.112
+      polyols: 1.072
       lactose: 0
     perServing:
-      fructan_g: 1.247
-      gos_g: 0.154
-      excessFructose_g: 0.054
+      fructan_g: 1.249
+      gos_g: 0.158
+      excessFructose_g: 0.017
       lactose_g: 0
-      sorbitol_g: 0.034
-      mannitol_g: 0.468
+      sorbitol_g: 0.033
+      mannitol_g: 0.396
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -239,7 +239,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

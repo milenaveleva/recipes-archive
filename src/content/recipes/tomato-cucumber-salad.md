@@ -76,7 +76,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -87,15 +87,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 80
-    energyKj: 336
+    energyKcal: 84
+    energyKj: 350
     protein_g: 0.9
     fat_g: 7.1
-    satFat_g: 1
+    satFat_g: 1.1
     carbs_g: 4.6
     fiber_g: 1
     sugar_g: 2
-    sodium_mg: 104
+    sodium_mg: 103
     availableCarb_g: 3.5
   glycemic:
     gi: 20
@@ -107,7 +107,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -119,17 +119,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.1
-    nr: 66.4
-    lim: 12.3
+    nrf: 52.2
+    nr: 64.7
+    lim: 12.5
     penalties:
-      satFat: 6.2
+      satFat: 6.6
       freeSugar: 0.5
-      sodium: 5.6
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 74
+        pct: 73
       - name: "Roma tomatoes"
         pct: 11
       - name: "English cucumber"
@@ -137,11 +137,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 78
+    vitK: 77
     vitC: 21
-    vitE: 11
+    vitE: 12
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -149,30 +149,29 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.956
+    load: 1.974
     ratios:
       oligos: 1.371
-      fructose: 0.996
-      polyols: 0.175
+      fructose: 1.193
+      polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 0.269
       gos_g: 0.005
-      excessFructose_g: 0.149
+      excessFructose_g: 0.179
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.035
+      mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

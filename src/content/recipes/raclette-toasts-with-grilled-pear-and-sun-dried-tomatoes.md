@@ -38,9 +38,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp mustard
@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 100 g raclette cheese
@@ -140,18 +140,18 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1982
-    protein_g: 18.2
-    fat_g: 23.4
-    satFat_g: 6.7
+    energyKcal: 465
+    energyKj: 1945
+    protein_g: 17.8
+    fat_g: 23.2
+    satFat_g: 6.8
     carbs_g: 50.1
     fiber_g: 6.9
     sugar_g: 19
     sodium_mg: 516
-    availableCarb_g: 42.3
+    availableCarb_g: 41.8
   glycemic:
-    gi: 63
+    gi: 64
     gl: 27
     giBand: medium
     glBand: medium
@@ -172,17 +172,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.5
-    nr: 38.8
-    lim: 17.2
+    nrf: 21.6
+    nr: 39.3
+    lim: 17.7
     penalties:
-      satFat: 7.1
-      freeSugar: 5.4
-      sodium: 4.7
-    coverage: 1
+      satFat: 7.3
+      freeSugar: 5.5
+      sodium: 4.8
+    coverage: 0.96
     energySources:
       - name: "slices whole-wheat sourdough toast bread"
-        pct: 37
+        pct: 36
       - name: "raclette cheese"
         pct: 20
       - name: "extra virgin olive oil"
@@ -207,26 +207,26 @@ nutrition:
     pantothenicAcid: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 39.1
-    ultraProcessedPct: 39.6
+    minimallyProcessedPct: 40.1
+    ultraProcessedPct: 38.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.534
+    load: 27.58
     ratios:
       oligos: 1.34
-      fructose: 21.685
-      polyols: 5.175
+      fructose: 21.872
+      polyols: 5.035
       lactose: 0.007
     perServing:
       fructan_g: 0.217
       gos_g: 0.168
-      excessFructose_g: 3.253
+      excessFructose_g: 3.281
       lactose_g: 0.007
-      sorbitol_g: 1.035
+      sorbitol_g: 1.007
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -235,7 +235,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

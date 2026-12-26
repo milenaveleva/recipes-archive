@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 332
+    energyKcal: 84
+    energyKj: 350
     protein_g: 1.5
     fat_g: 0.4
     satFat_g: 0
@@ -88,26 +88,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 41.5
-    nr: 61.2
-    lim: 19.7
+    nrf: 39.4
+    nr: 58.1
+    lim: 18.7
     penalties:
       satFat: 0.2
-      freeSugar: 19.4
+      freeSugar: 18.4
       sodium: 0
     coverage: 1
     energySources:
       - name: "frozen sliced peaches"
-        pct: 76
+        pct: 75
       - name: "raw honey"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -122,16 +122,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.95
+    load: 4.934
     ratios:
       oligos: 2.859
-      fructose: 1.879
+      fructose: 1.862
       polyols: 1.642
       lactose: 0
     perServing:
       fructan_g: 0.572
       gos_g: 0
-      excessFructose_g: 0.282
+      excessFructose_g: 0.279
       lactose_g: 0
       sorbitol_g: 0.465
       mannitol_g: 0.192
@@ -142,6 +142,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

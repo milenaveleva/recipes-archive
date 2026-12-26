@@ -30,7 +30,7 @@ ingredients:
     note: for the pastry
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 11 tbsp extra virgin olive oil, for the filling
@@ -40,7 +40,7 @@ ingredients:
     note: for the filling
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 g honey
@@ -95,18 +95,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1483
+    energyKcal: 359
+    energyKj: 1504
     protein_g: 5.4
-    fat_g: 23.4
-    satFat_g: 3.6
-    carbs_g: 33.2
+    fat_g: 23.3
+    satFat_g: 4
+    carbs_g: 33
     fiber_g: 2
-    sugar_g: 19.5
+    sugar_g: 19.4
     sodium_mg: 31
-    availableCarb_g: 31.2
+    availableCarb_g: 30.9
   glycemic:
-    gi: 62
+    gi: 63
     gl: 19
     giBand: medium
     glBand: medium
@@ -115,37 +115,37 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 3.7
-    nr: 20
-    lim: 16.4
+    nrf: 3.9
+    nr: 20.4
+    lim: 16.6
     penalties:
-      satFat: 5.1
-      freeSugar: 10.9
+      satFat: 5.5
+      freeSugar: 10.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 52
       - name: "honey"
-        pct: 20
+        pct: 21
       - name: "whole-wheat flour"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 29
-    vitE: 23
+    vitE: 26
     selenium: 19
     vitK: 13
     copper: 12
@@ -177,7 +177,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

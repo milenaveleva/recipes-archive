@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
+    energyKcal: 306
+    energyKj: 1281
     protein_g: 1.3
     fat_g: 0.1
     satFat_g: 0
@@ -81,8 +81,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: D
-    points: 9
+    grade: E
+    points: 10
     category: beverage
     version: "2023"
     coverage: 1
@@ -93,19 +93,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -30.9
-    nr: 21
-    lim: 51.8
+    nrf: -28.3
+    nr: 19.2
+    lim: 47.5
     penalties:
       satFat: 0
-      freeSugar: 51.3
+      freeSugar: 46.9
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "raw honey"
         pct: 92
       - name: "fresh lemon juice"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 90
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -113,15 +113,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1829
+    energyKcal: 440
+    energyKj: 1840
     protein_g: 7.9
     fat_g: 35.7
-    satFat_g: 14.2
+    satFat_g: 14.3
     carbs_g: 22.7
     fiber_g: 2.6
     sugar_g: 15.2
-    sodium_mg: 203
+    sodium_mg: 202
     availableCarb_g: 20.1
   glycemic:
     gi: 52
@@ -144,11 +144,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.1
-    nr: 23.1
+    nrf: 0
+    nr: 23.2
     lim: 23.2
     penalties:
-      satFat: 16.2
+      satFat: 16.3
       freeSugar: 4.9
       sodium: 2
     coverage: 1
@@ -162,12 +162,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 23
+    vitE: 24
     vitA: 21
     manganese: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 25.5
+    minimallyProcessedPct: 26.1
     ultraProcessedPct: 9.1
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
@@ -130,26 +130,26 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 701
-    energyKj: 2933
+    energyKj: 2934
     protein_g: 21.7
     fat_g: 29.7
-    satFat_g: 8
-    carbs_g: 95
+    satFat_g: 8.2
+    carbs_g: 92.4
     fiber_g: 11.4
-    sugar_g: 14.2
+    sugar_g: 14.1
     sodium_mg: 760
-    availableCarb_g: 83.6
+    availableCarb_g: 81
   glycemic:
     gi: 48
-    gl: 40
+    gl: 39
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -162,16 +162,16 @@ nutrition:
     score: 5
     band: moderate
     nrf: 32.2
-    nr: 43.5
-    lim: 11.3
+    nr: 43.7
+    lim: 11.4
     penalties:
-      satFat: 5.7
+      satFat: 5.8
       freeSugar: 0.9
       sodium: 4.7
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 40
+        pct: 39
       - name: "sweet potatoes"
         pct: 15
       - name: "extra virgin olive oil"
@@ -181,8 +181,8 @@ nutrition:
   micronutrients:
     manganese: 173
     selenium: 126
-    vitK: 117
-    copper: 83
+    vitK: 116
+    copper: 84
     vitA: 65
     vitB6: 49
     riboflavin: 46
@@ -194,13 +194,13 @@ nutrition:
     thiamin: 35
     vitC: 31
     folate: 30
-    vitE: 26
+    vitE: 28
     vitB12: 26
-    iron: 25
+    iron: 24
     calcium: 19
     potassium: 17
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -212,7 +212,7 @@ nutrition:
     ratios:
       oligos: 7.239
       fructose: 2.22
-      polyols: 0
+      polyols: 0.001
       lactose: 0.011
     perServing:
       fructan_g: 1.434
@@ -234,6 +234,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -20,7 +20,7 @@ ingredients:
     quantity: 8
     item: slices whole-wheat sandwich bread
     grams: 240
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: fried
   - raw: 200 g brie
@@ -81,109 +81,111 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 23
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2119
-    protein_g: 16.3
-    fat_g: 21.4
-    satFat_g: 10.4
-    carbs_g: 66.2
-    fiber_g: 5.6
-    sugar_g: 23.6
-    sodium_mg: 494
-    availableCarb_g: 60.1
+    energyKcal: 485
+    energyKj: 2030
+    protein_g: 16.5
+    fat_g: 21.8
+    satFat_g: 10.6
+    carbs_g: 58.7
+    fiber_g: 5.5
+    sugar_g: 24
+    sodium_mg: 557
+    availableCarb_g: 52.7
   glycemic:
-    gi: 53
-    gl: 32
-    giBand: low
+    gi: 59
+    gl: 31
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 54
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 6.1
-    nr: 27.1
-    lim: 21
+    nrf: 7.5
+    nr: 30.3
+    lim: 22.9
     penalties:
-      satFat: 10.3
-      freeSugar: 6.5
-      sodium: 4.2
+      satFat: 10.9
+      freeSugar: 7
+      sodium: 5
     coverage: 1
     energySources:
       - name: "brie"
-        pct: 35
+        pct: 37
       - name: "slices whole-wheat sandwich bread"
-        pct: 31
+        pct: 30
       - name: "cranberry jam"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 62
-    manganese: 48
-    riboflavin: 27
-    copper: 26
-    calcium: 25
-    thiamin: 21
-    zinc: 20
+    manganese: 59
+    selenium: 42
+    riboflavin: 31
+    calcium: 29
+    thiamin: 23
+    copper: 22
+    zinc: 21
     vitB12: 19
-    vitB6: 17
-    phosphorus: 17
-    pantothenicAcid: 16
-    iron: 14
-    folate: 13
-    magnesium: 13
-    niacin: 12
+    phosphorus: 19
+    niacin: 18
+    vitE: 17
+    vitB6: 15
+    folate: 15
+    pantothenicAcid: 14
+    magnesium: 14
+    iron: 11
     vitA: 10
-    vitE: 10
+    vitK: 10
   processing:
-    minimallyProcessedPct: 16.7
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 16.4
+    ultraProcessedPct: 29.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.69
+    load: 20.866
     ratios:
-      oligos: 1.044
-      fructose: 16.226
-      polyols: 0.938
-      lactose: 0.008
+      oligos: 0.911
+      fructose: 19.046
+      polyols: 1.362
+      lactose: 0.006
     perServing:
-      fructan_g: 0.18
-      gos_g: 0.132
-      excessFructose_g: 2.434
-      lactose_g: 0.008
-      sorbitol_g: 0.188
+      fructan_g: 0.157
+      gos_g: 0.115
+      excessFructose_g: 2.857
+      lactose_g: 0.006
+      sorbitol_g: 0.272
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

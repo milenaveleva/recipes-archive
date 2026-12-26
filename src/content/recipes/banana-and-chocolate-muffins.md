@@ -44,7 +44,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 49.2844044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 30 ml lemon juice
@@ -115,14 +115,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 907
-    protein_g: 5.5
+    energyKcal: 218
+    energyKj: 912
+    protein_g: 5.4
     fat_g: 9.2
     satFat_g: 3.4
     carbs_g: 29.7
     fiber_g: 2.8
-    sugar_g: 15.5
+    sugar_g: 15.4
     sodium_mg: 174
     availableCarb_g: 27
   glycemic:
@@ -146,17 +146,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.9
-    nr: 28
+    nrf: 5.8
+    nr: 28.1
     lim: 22.2
     penalties:
-      satFat: 7.8
+      satFat: 7.9
       freeSugar: 10.9
       sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 24
       - name: "white chocolate"
         pct: 21
       - name: "extra virgin olive oil"
@@ -171,34 +171,33 @@ nutrition:
     riboflavin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 79.3
-    ultraProcessedPct: 20.7
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 21
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.808
+    load: 3.822
     ratios:
       oligos: 1.072
       fructose: 2.902
-      polyols: 0
+      polyols: 0.014
       lactose: 0.739
     perServing:
       fructan_g: 0.232
       gos_g: 0.055
       excessFructose_g: 0.435
       lactose_g: 0.739
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

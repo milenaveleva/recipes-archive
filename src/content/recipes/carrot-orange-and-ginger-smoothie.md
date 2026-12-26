@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 566
+    energyKcal: 134
+    energyKj: 560
     protein_g: 3
     fat_g: 2.9
     satFat_g: 0.3
@@ -106,26 +106,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 10
     band: excellent
-    nrf: 149
-    nr: 163.4
-    lim: 14.4
+    nrf: 150.8
+    nr: 165.3
+    lim: 14.6
     penalties:
       satFat: 1.1
-      freeSugar: 5.8
-      sodium: 7.5
+      freeSugar: 5.9
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "orange"
-        pct: 45
+        pct: 46
       - name: "almond milk"
-        pct: 29
+        pct: 30
       - name: "carrot"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,27 +142,27 @@ nutrition:
     potassium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 70.5
-    ultraProcessedPct: 29.5
-    band: minimally-processed
+    minimallyProcessedPct: 70
+    ultraProcessedPct: 30
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.171
+    load: 4.283
     ratios:
-      oligos: 1.484
-      fructose: 1.819
-      polyols: 0.61
+      oligos: 1.491
+      fructose: 1.792
+      polyols: 1.745
       lactose: 0
     perServing:
-      fructan_g: 0.284
+      fructan_g: 0.286
       gos_g: 0.045
-      excessFructose_g: 0.273
+      excessFructose_g: 0.269
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.122
+      sorbitol_g: 0.066
+      mannitol_g: 0.633
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -172,8 +172,11 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

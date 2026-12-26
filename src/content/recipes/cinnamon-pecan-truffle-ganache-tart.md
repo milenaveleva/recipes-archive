@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 539 g semisweet chocolate (50–55 %), very finely chopped
@@ -97,11 +97,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 839
+    energyKcal: 214
+    energyKj: 894
     protein_g: 2.6
     fat_g: 14.1
-    satFat_g: 3.8
+    satFat_g: 3.9
     carbs_g: 20.2
     fiber_g: 2.2
     sugar_g: 0.4
@@ -116,8 +116,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 26
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 0.55
@@ -128,19 +128,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.8
-    nr: 21.9
-    lim: 11.1
+    nrf: 10.2
+    nr: 20.7
+    lim: 10.5
     penalties:
-      satFat: 9.6
+      satFat: 9.1
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.4
     coverage: 0.55
     energySources:
       - name: "semisweet chocolate (50–55 %)"
-        pct: 53
+        pct: 55
       - name: "graham crackers"
-        pct: 17
+        pct: 16
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,8 +148,8 @@ nutrition:
   micronutrients:
     manganese: 13
   processing:
-    minimallyProcessedPct: 18.6
-    ultraProcessedPct: 64.6
+    minimallyProcessedPct: 17.9
+    ultraProcessedPct: 66.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

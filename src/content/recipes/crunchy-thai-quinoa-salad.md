@@ -155,24 +155,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2036
-    protein_g: 18.8
-    fat_g: 17.1
-    satFat_g: 2.8
-    carbs_g: 71.9
-    fiber_g: 10.2
-    sugar_g: 11.8
+    energyKcal: 477
+    energyKj: 1997
+    protein_g: 18.3
+    fat_g: 16.6
+    satFat_g: 2.7
+    carbs_g: 68.8
+    fiber_g: 10
+    sugar_g: 11.7
     sodium_mg: 92
-    availableCarb_g: 61.3
+    availableCarb_g: 58.4
   glycemic:
     gi: 48
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -1
@@ -187,8 +187,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.7
-    nr: 75.5
+    nrf: 72.8
+    nr: 76.6
     lim: 3.8
     penalties:
       satFat: 2.8
@@ -197,9 +197,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 59
+        pct: 56
       - name: "peanut butter"
-        pct: 20
+        pct: 21
       - name: "peanuts, chopped"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -233,32 +233,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.603
+    load: 6.895
     ratios:
-      oligos: 5.858
-      fructose: 0.761
-      polyols: 0.73
+      oligos: 5.861
+      fructose: 0.744
+      polyols: 1.323
       lactose: 0
     perServing:
-      fructan_g: 1.068
+      fructan_g: 1.069
       gos_g: 0.271
-      excessFructose_g: 0.114
+      excessFructose_g: 0.112
       lactose_g: 0
-      sorbitol_g: 0.077
-      mannitol_g: 0.215
+      sorbitol_g: 0.112
+      mannitol_g: 0.417
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -92,16 +92,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 681
-    energyKj: 2847
-    protein_g: 44.6
+    energyKcal: 669
+    energyKj: 2798
+    protein_g: 42.4
     fat_g: 51.5
-    satFat_g: 9.6
-    carbs_g: 10.9
+    satFat_g: 10
+    carbs_g: 10.6
     fiber_g: 3.2
-    sugar_g: 6.9
-    sodium_mg: 343
-    availableCarb_g: 7.6
+    sugar_g: 6.8
+    sodium_mg: 342
+    availableCarb_g: 7.4
   glycemic:
     gi: 14
     gl: 1
@@ -117,46 +117,46 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 38.5
-    nr: 47.9
-    lim: 9.4
+    nrf: 37.7
+    nr: 47.5
+    lim: 9.8
     penalties:
-      satFat: 7.1
+      satFat: 7.5
       freeSugar: 0.1
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 61
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "zucchini"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 202
-    vitK: 126
+    vitK: 125
     niacin: 116
     vitB6: 92
     selenium: 89
     vitD: 88
     vitC: 69
-    vitE: 64
+    vitE: 61
     pantothenicAcid: 60
     phosphorus: 47
     riboflavin: 43
     thiamin: 40
     choline: 33
+    copper: 32
     potassium: 31
-    copper: 31
     folate: 26
     magnesium: 26
     manganese: 24
@@ -164,7 +164,7 @@ nutrition:
     zinc: 15
     iron: 13
   processing:
-    minimallyProcessedPct: 99.7
+    minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,14 +172,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.563
+    load: 7.558
     ratios:
-      oligos: 4.401
+      oligos: 4.391
       fructose: 5.362
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.869
+      fructan_g: 0.867
       gos_g: 0.011
       excessFructose_g: 0.804
       lactose_g: 0
@@ -189,13 +189,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

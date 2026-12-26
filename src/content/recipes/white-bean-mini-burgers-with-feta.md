@@ -143,7 +143,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch freshly ground black pepper
@@ -158,24 +158,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 751
-    energyKj: 3142
-    protein_g: 40.5
+    energyKcal: 741
+    energyKj: 3099
+    protein_g: 40.1
     fat_g: 25
-    satFat_g: 8.6
-    carbs_g: 99.6
+    satFat_g: 8.8
+    carbs_g: 98
     fiber_g: 18.7
-    sugar_g: 15.9
+    sugar_g: 15.1
     sodium_mg: 790
-    availableCarb_g: 81
+    availableCarb_g: 79.3
   glycemic:
-    gi: 43
+    gi: 44
     gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: -2
@@ -190,17 +190,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39
-    nr: 49.9
-    lim: 10.9
+    nrf: 39.2
+    nr: 50.4
+    lim: 11.1
     penalties:
-      satFat: 5.8
+      satFat: 5.9
       freeSugar: 0.6
       sodium: 4.6
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 29
+        pct: 28
       - name: "whole-wheat mini burger buns"
         pct: 24
       - name: "Greek yogurt"
@@ -218,8 +218,8 @@ nutrition:
     phosphorus: 43
     zinc: 42
     iron: 40
-    vitE: 38
     vitB6: 38
+    vitE: 37
     calcium: 36
     potassium: 32
     thiamin: 31
@@ -230,7 +230,7 @@ nutrition:
     vitC: 18
     niacin: 13
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,17 +238,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.905
+    load: 26.601
     ratios:
       oligos: 23.854
       fructose: 1.427
       polyols: 0.059
-      lactose: 2.616
+      lactose: 4.008
     perServing:
       fructan_g: 4.357
       gos_g: 1.107
       excessFructose_g: 0.214
-      lactose_g: 2.616
+      lactose_g: 4.008
       sorbitol_g: 0.012
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

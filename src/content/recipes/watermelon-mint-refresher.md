@@ -45,14 +45,14 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 63
-    energyKj: 264
+    energyKcal: 70
+    energyKj: 294
     protein_g: 1.4
     fat_g: 0.3
     satFat_g: 0
     carbs_g: 15.8
     fiber_g: 0.4
-    sugar_g: 12.5
+    sugar_g: 12.6
     sodium_mg: 3
     availableCarb_g: 15
   glycemic:
@@ -74,21 +74,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 43
-    nr: 83.2
-    lim: 40.2
+    nrf: 37.6
+    nr: 73.8
+    lim: 36.2
     penalties:
       satFat: 0.3
-      freeSugar: 39.7
+      freeSugar: 35.7
       sodium: 0.2
-    coverage: 1
+    coverage: 0.07
     energySources:
       - name: "watermelon"
-        pct: 92
+        pct: 91
       - name: "lime juice"
-        pct: 6
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -103,11 +103,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.403
+    load: 25.027
     ratios:
       oligos: 3.042
       fructose: 23.506
-      polyols: 2.376
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.608
@@ -115,13 +115,13 @@ nutrition:
       excessFructose_g: 3.526
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.475
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

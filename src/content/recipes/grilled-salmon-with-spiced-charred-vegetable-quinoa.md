@@ -26,11 +26,11 @@ ingredients:
     cooking: grilled
   - raw: 1 tbsp olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 40 ml lemon juice
@@ -89,11 +89,11 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 150 g eggplant, diced
@@ -177,32 +177,32 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 872
-    energyKj: 3648
-    protein_g: 44.4
-    fat_g: 47
-    satFat_g: 8.1
-    carbs_g: 74
-    fiber_g: 11.9
-    sugar_g: 9.2
+    energyKcal: 878
+    energyKj: 3672
+    protein_g: 42.4
+    fat_g: 49.6
+    satFat_g: 8.6
+    carbs_g: 71.3
+    fiber_g: 11.6
+    sugar_g: 9.1
     sodium_mg: 451
-    availableCarb_g: 62
+    availableCarb_g: 59.7
   glycemic:
     gi: 42
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 0.89
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
@@ -210,20 +210,20 @@ nutrition:
     score: 7
     band: high
     nrf: 50.4
-    nr: 57.8
-    lim: 7.3
+    nr: 58
+    lim: 7.6
     penalties:
-      satFat: 4.6
+      satFat: 4.9
       freeSugar: 0.5
-      sodium: 2.3
+      sodium: 2.2
     coverage: 0.89
     energySources:
-      - name: "salmon fillets"
-        pct: 36
       - name: "white quinoa"
-        pct: 33
+        pct: 31
+      - name: "salmon fillets"
+        pct: 30
       - name: "olive oil"
-        pct: 21
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -232,13 +232,13 @@ nutrition:
     vitC: 144
     niacin: 97
     vitB6: 87
+    vitE: 80
     copper: 77
-    vitE: 69
     selenium: 69
     vitD: 66
     pantothenicAcid: 65
+    vitK: 64
     phosphorus: 62
-    vitK: 61
     folate: 60
     magnesium: 58
     riboflavin: 57
@@ -257,18 +257,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.72
+    load: 6.508
     ratios:
-      oligos: 5.367
-      fructose: 2.164
-      polyols: 0.543
+      oligos: 5.369
+      fructose: 2.147
+      polyols: 0.132
       lactose: 0
     perServing:
       fructan_g: 1.065
-      gos_g: 0.075
-      excessFructose_g: 0.325
+      gos_g: 0.076
+      excessFructose_g: 0.322
       lactose_g: 0
-      sorbitol_g: 0.109
+      sorbitol_g: 0.026
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -285,6 +285,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

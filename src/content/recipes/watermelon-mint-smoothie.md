@@ -90,24 +90,24 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1178
+    energyKcal: 298
+    energyKj: 1245
     protein_g: 11
     fat_g: 12.9
     satFat_g: 1.3
-    carbs_g: 35.8
+    carbs_g: 37.4
     fiber_g: 5.8
-    sugar_g: 18.6
+    sugar_g: 22.8
     sodium_mg: 23
-    availableCarb_g: 29.8
+    availableCarb_g: 31.5
   glycemic:
     gi: 48
-    gl: 14
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 50
   nutriScore:
     grade: B
     points: 2
@@ -115,25 +115,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 47.2
-    lim: 5
+    nrf: 39.9
+    nr: 44.6
+    lim: 4.7
     penalties:
-      satFat: 2.4
-      freeSugar: 2.3
-      sodium: 0.4
+      satFat: 2.3
+      freeSugar: 2.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "plant-based Greek-style yogurt"
         pct: 30
       - name: "hemp hearts"
-        pct: 29
+        pct: 30
       - name: "Medjool date"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,27 +151,27 @@ nutrition:
     vitB6: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 95.2
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 95.4
+    ultraProcessedPct: 4.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.016
+    load: 10.677
     ratios:
-      oligos: 2.626
+      oligos: 2.636
       fructose: 9.129
-      polyols: 0.569
+      polyols: 0.225
       lactose: 0.011
     perServing:
       fructan_g: 0.439
-      gos_g: 0.223
+      gos_g: 0.226
       excessFructose_g: 1.369
       lactose_g: 0.011
       sorbitol_g: 0.045
-      mannitol_g: 0.182
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

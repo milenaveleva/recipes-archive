@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 25
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
   - raw: 40 g honey
@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp ground cinnamon
@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 918
-    protein_g: 3.5
+    energyKcal: 221
+    energyKj: 923
+    protein_g: 3.4
     fat_g: 9.2
-    satFat_g: 1.1
-    carbs_g: 32.7
+    satFat_g: 1.2
+    carbs_g: 32.2
     fiber_g: 2.6
-    sugar_g: 18.7
+    sugar_g: 18.6
     sodium_mg: 50
-    availableCarb_g: 29.8
+    availableCarb_g: 29.3
   glycemic:
     gi: 62
     gl: 18
@@ -156,44 +156,44 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 29.9
-    lim: 11.1
+    nrf: 18.4
+    nr: 29.5
+    lim: 11.2
     penalties:
-      satFat: 2.6
-      freeSugar: 7.5
+      satFat: 2.7
+      freeSugar: 7.4
       sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "peaches"
         pct: 16
-      - name: "oat milk"
-        pct: 16
+      - name: "honey"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 20
-    copper: 15
-    manganese: 13
+    vitE: 21
+    manganese: 20
+    copper: 18
   processing:
-    minimallyProcessedPct: 84.5
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 84.6
+    ultraProcessedPct: 15.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.447
+    load: 5.451
     ratios:
-      oligos: 2.118
+      oligos: 2.127
       fructose: 3.461
       polyols: 0.927
       lactose: 0
     perServing:
-      fructan_g: 0.42
+      fructan_g: 0.423
       gos_g: 0.054
       excessFructose_g: 0.519
       lactose_g: 0
@@ -214,8 +214,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

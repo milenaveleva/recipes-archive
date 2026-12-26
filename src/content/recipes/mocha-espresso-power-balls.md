@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 135 g smooth peanut butter
@@ -79,19 +79,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 629
+    energyKcal: 155
+    energyKj: 647
     protein_g: 4
     fat_g: 7.9
     satFat_g: 2.2
-    carbs_g: 18
+    carbs_g: 17.8
     fiber_g: 1.8
     sugar_g: 10
     sodium_mg: 3
-    availableCarb_g: 16.1
+    availableCarb_g: 16
   glycemic:
     gi: 59
-    gl: 10
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
@@ -110,46 +110,45 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.4
-    nr: 27.2
-    lim: 18.8
+    nrf: 7.5
+    nr: 25.8
+    lim: 18.3
     penalties:
-      satFat: 7.2
-      freeSugar: 11.6
+      satFat: 7
+      freeSugar: 11.3
       sodium: 0.1
     coverage: 0.89
     energySources:
       - name: "smooth peanut butter"
-        pct: 45
+        pct: 46
       - name: "rolled oats"
-        pct: 21
+        pct: 20
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 13
-    manganese: 12
+    manganese: 21
+    copper: 17
     niacin: 10
-    magnesium: 10
   processing:
-    minimallyProcessedPct: 85.5
-    ultraProcessedPct: 14.5
+    minimallyProcessedPct: 86.3
+    ultraProcessedPct: 13.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.332
+    load: 3.338
     ratios:
-      oligos: 0.454
+      oligos: 0.466
       fructose: 3.1
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 0.099
-      gos_g: 0.037
+      fructan_g: 0.103
+      gos_g: 0.036
       excessFructose_g: 0.465
       lactose_g: 0.011
       sorbitol_g: 0
@@ -159,9 +158,16 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

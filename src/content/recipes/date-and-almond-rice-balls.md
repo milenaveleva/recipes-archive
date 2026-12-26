@@ -65,18 +65,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 542
+    energyKcal: 130
+    energyKj: 545
     protein_g: 3.1
-    fat_g: 4.5
+    fat_g: 4.4
     satFat_g: 0.4
-    carbs_g: 21.3
+    carbs_g: 20.8
     fiber_g: 2.5
     sugar_g: 8.3
     sodium_mg: 1
-    availableCarb_g: 18.8
+    availableCarb_g: 18.3
   glycemic:
-    gi: 61
+    gi: 60
     gl: 11
     giBand: medium
     glBand: medium
@@ -96,8 +96,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 39.6
+    nrf: 33.9
+    nr: 39.1
     lim: 5.3
     penalties:
       satFat: 1.5
@@ -105,12 +105,12 @@ nutrition:
       sodium: 0
     coverage: 1
     energySources:
-      - name: "brown basmati rice"
-        pct: 38
       - name: "sliced almonds"
+        pct: 37
+      - name: "brown basmati rice"
         pct: 36
       - name: "Medjool dates (about 2)"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,7 +131,7 @@ nutrition:
     ratios:
       oligos: 0.291
       fructose: 1.043
-      polyols: 0.15
+      polyols: 0.151
       lactose: 0
     perServing:
       fructan_g: 0.058
@@ -148,7 +148,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

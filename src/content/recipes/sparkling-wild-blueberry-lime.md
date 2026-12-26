@@ -44,8 +44,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 480
+    energyKcal: 111
+    energyKj: 466
     protein_g: 0.7
     fat_g: 0
     satFat_g: 0
@@ -64,7 +64,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: beverage
     version: "2023"
     coverage: 1
@@ -75,17 +75,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -14.6
-    nr: 21.7
-    lim: 36.2
+    nrf: -15
+    nr: 22.3
+    lim: 37.3
     penalties:
       satFat: 0
-      freeSugar: 35.8
+      freeSugar: 36.9
       sodium: 0.4
     coverage: 0.22
     energySources:
       - name: "wild blueberry juice"
-        pct: 98
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -96,19 +96,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.333
+    load: 1.735
     ratios:
       oligos: 0.017
-      fructose: 2.325
+      fructose: 1.727
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0
-      excessFructose_g: 0.93
+      excessFructose_g: 0.691
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

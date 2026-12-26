@@ -136,7 +136,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 3
-    energyKj: 12
+    energyKj: 13
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -154,32 +154,32 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 36
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 6
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 0.9
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 10
     band: excellent
-    nrf: 158
-    nr: 171.1
-    lim: 13
+    nrf: 145.2
+    nr: 157.9
+    lim: 12.7
     penalties:
-      satFat: 5
-      freeSugar: 7.3
+      satFat: 4.6
+      freeSugar: 7.4
       sodium: 0.7
-    coverage: 1
+    coverage: 0.91
     energySources:
       - name: "smoked paprika"
-        pct: 18
+        pct: 19
       - name: "ground cayenne pepper"
-        pct: 16
+        pct: 17
       - name: "honey"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -215,9 +215,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

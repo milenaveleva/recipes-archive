@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 g dark chocolate
@@ -112,14 +112,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3093
+    energyKcal: 757
+    energyKj: 3169
     protein_g: 10.8
     fat_g: 58.4
-    satFat_g: 9.7
+    satFat_g: 10.1
     carbs_g: 48.8
     fiber_g: 7
-    sugar_g: 33.4
+    sugar_g: 33.3
     sodium_mg: 31
     availableCarb_g: 41.8
   glycemic:
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.1
-    nr: 27
+    nrf: 14.9
+    nr: 26.7
     lim: 11.8
     penalties:
-      satFat: 6.5
-      freeSugar: 5.1
+      satFat: 6.7
+      freeSugar: 5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "walnuts"
-        pct: 24
+        pct: 23
       - name: "raw cashews"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,7 +165,7 @@ nutrition:
     vitK: 137
     manganese: 85
     magnesium: 44
-    vitE: 33
+    vitE: 37
     zinc: 28
     iron: 27
     phosphorus: 25
@@ -178,8 +178,8 @@ nutrition:
     riboflavin: 12
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 5.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

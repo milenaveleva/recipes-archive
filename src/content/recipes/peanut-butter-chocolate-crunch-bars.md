@@ -69,16 +69,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1448
+    energyKcal: 357
+    energyKj: 1495
     protein_g: 7.6
     fat_g: 23.3
-    satFat_g: 7.5
+    satFat_g: 7.6
     carbs_g: 33.3
     fiber_g: 3.5
     sugar_g: 22.3
@@ -99,39 +99,39 @@ nutrition:
     version: "2023"
     coverage: 0.87
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 1.6
-    nr: 25.6
-    lim: 24
+    nr: 24.9
+    lim: 23.3
     penalties:
-      satFat: 10.9
-      freeSugar: 13
+      satFat: 10.6
+      freeSugar: 12.6
       sodium: 0.1
     coverage: 0.87
     energySources:
       - name: "smooth peanut butter"
-        pct: 43
+        pct: 44
       - name: "dark chocolate chips"
-        pct: 29
+        pct: 28
       - name: "honey"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     niacin: 21
+    vitE: 19
     magnesium: 19
     manganese: 19
-    vitE: 18
     iron: 16
     copper: 12
   processing:
-    minimallyProcessedPct: 71.3
-    ultraProcessedPct: 28.7
+    minimallyProcessedPct: 72.2
+    ultraProcessedPct: 27.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

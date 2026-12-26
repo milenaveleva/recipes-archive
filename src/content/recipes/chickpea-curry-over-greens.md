@@ -143,29 +143,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 713
-    energyKj: 2981
-    protein_g: 20.3
-    fat_g: 22.5
-    satFat_g: 3
-    carbs_g: 117.2
-    fiber_g: 22.4
-    sugar_g: 24.6
-    sodium_mg: 285
-    availableCarb_g: 93.6
+    energyKcal: 672
+    energyKj: 2810
+    protein_g: 19.7
+    fat_g: 22.4
+    satFat_g: 3.2
+    carbs_g: 109.1
+    fiber_g: 21.8
+    sugar_g: 22.8
+    sodium_mg: 284
+    availableCarb_g: 86.2
   glycemic:
     gi: 53
-    gl: 50
+    gl: 45
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 34
   nutriScore:
     grade: A
     points: -1
@@ -173,38 +173,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 8
     band: high
-    nrf: 77.4
-    nr: 81.5
-    lim: 4.1
+    nrf: 81.2
+    nr: 85.7
+    lim: 4.5
     penalties:
-      satFat: 2.1
+      satFat: 2.4
       freeSugar: 0.3
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 32
-      - name: "white sweet potato"
         pct: 31
+      - name: "white sweet potato"
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 223
     manganese: 204
-    vitK: 155
+    vitK: 154
     folate: 85
     copper: 85
     vitA: 71
-    vitE: 46
+    vitE: 44
     vitB6: 44
     potassium: 37
     pantothenicAcid: 35
@@ -218,24 +218,24 @@ nutrition:
     choline: 16
     calcium: 14
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 93.4
+    ultraProcessedPct: 5.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.977
+    load: 15.958
     ratios:
       oligos: 13.748
-      fructose: 4.217
-      polyols: 0.24
+      fructose: 4.177
+      polyols: 0.242
       lactose: 0
     perServing:
       fructan_g: 2.514
       gos_g: 0.791
-      excessFructose_g: 0.633
+      excessFructose_g: 0.627
       lactose_g: 0
       sorbitol_g: 0.048
       mannitol_g: 0
@@ -243,13 +243,13 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -158,16 +158,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1389
-    protein_g: 18.6
+    energyKcal: 324
+    energyKj: 1356
+    protein_g: 18.4
     fat_g: 15.6
     satFat_g: 5.8
-    carbs_g: 30.5
-    fiber_g: 5.8
-    sugar_g: 7.1
+    carbs_g: 30.4
+    fiber_g: 5.7
+    sugar_g: 7
     sodium_mg: 784
-    availableCarb_g: 24.7
+    availableCarb_g: 24.6
   glycemic:
     gi: 56
     gl: 14
@@ -190,21 +190,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.4
-    nr: 67.4
-    lim: 20
+    nrf: 48.1
+    nr: 68.6
+    lim: 20.4
     penalties:
-      satFat: 8.8
+      satFat: 9
       freeSugar: 0.9
-      sodium: 10.3
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
         pct: 30
       - name: "eggs"
-        pct: 22
+        pct: 21
       - name: "white brined cheese"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -224,32 +224,32 @@ nutrition:
     vitB12: 25
     iron: 23
     zinc: 23
-    vitE: 20
     calcium: 20
     magnesium: 20
+    vitE: 19
     niacin: 17
     potassium: 13
   processing:
-    minimallyProcessedPct: 49.3
-    ultraProcessedPct: 30.4
-    band: highly-processed
+    minimallyProcessedPct: 49.5
+    ultraProcessedPct: 29.6
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.066
+    load: 19.039
     ratios:
-      oligos: 16.311
+      oligos: 16.309
       fructose: 5.337
-      polyols: 0.163
+      polyols: 0.111
       lactose: 0.012
     perServing:
-      fructan_g: 3.136
+      fructan_g: 3.135
       gos_g: 0.186
       excessFructose_g: 0.801
       lactose_g: 0.012
-      sorbitol_g: 0.033
+      sorbitol_g: 0.022
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -262,6 +262,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

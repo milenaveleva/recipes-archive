@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -104,19 +104,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2230
-    protein_g: 22.3
+    energyKcal: 529
+    energyKj: 2215
+    protein_g: 22.2
     fat_g: 22.2
-    satFat_g: 7.7
-    carbs_g: 67.1
+    satFat_g: 7.8
+    carbs_g: 64.5
     fiber_g: 8.9
-    sugar_g: 2.9
+    sugar_g: 2.8
     sodium_mg: 268
-    availableCarb_g: 58.2
+    availableCarb_g: 55.6
   glycemic:
     gi: 46
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -129,24 +129,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 5
     band: moderate
-    nrf: 39.3
+    nrf: 39.1
     nr: 48.7
-    lim: 9.4
+    lim: 9.7
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 0.1
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 53
+        pct: 52
       - name: "ricotta"
         pct: 18
       - name: "extra virgin olive oil"
@@ -170,9 +170,9 @@ nutrition:
     vitB6: 24
     thiamin: 23
     iron: 23
-    vitE: 21
     pantothenicAcid: 21
     vitC: 20
+    vitE: 20
     potassium: 13
   processing:
     minimallyProcessedPct: 73.2
@@ -206,6 +206,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

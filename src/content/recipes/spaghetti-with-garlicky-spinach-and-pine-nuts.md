@@ -70,7 +70,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -107,15 +107,15 @@ nutrition:
     energyKj: 2200
     protein_g: 18.9
     fat_g: 24.9
-    satFat_g: 4.8
-    carbs_g: 63.8
+    satFat_g: 5.1
+    carbs_g: 61.2
     fiber_g: 9.2
-    sugar_g: 3
-    sodium_mg: 265
-    availableCarb_g: 54.6
+    sugar_g: 2.9
+    sodium_mg: 264
+    availableCarb_g: 52
   glycemic:
     gi: 49
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -133,19 +133,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.9
-    nr: 46.7
-    lim: 6.8
+    nrf: 39.2
+    nr: 46.3
+    lim: 7
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 54
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 23
       - name: "pine nuts"
@@ -163,7 +163,7 @@ nutrition:
     niacin: 33
     zinc: 33
     phosphorus: 32
-    vitE: 29
+    vitE: 27
     thiamin: 25
     iron: 25
     riboflavin: 24
@@ -173,7 +173,7 @@ nutrition:
     pantothenicAcid: 16
     potassium: 11
   processing:
-    minimallyProcessedPct: 90.1
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,17 +181,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.88
+    load: 4.927
     ratios:
       oligos: 4.576
       fructose: 0.589
       polyols: 0.001
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.939
       gos_g: 0.051
       excessFructose_g: 0.088
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -205,6 +205,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

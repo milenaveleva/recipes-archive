@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 sprigs thyme, fresh
@@ -136,24 +136,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2893
-    protein_g: 30
-    fat_g: 40.6
-    satFat_g: 18
-    carbs_g: 56.4
-    fiber_g: 13.8
-    sugar_g: 18
-    sodium_mg: 726
-    availableCarb_g: 41.6
+    energyKcal: 690
+    energyKj: 2885
+    protein_g: 30.1
+    fat_g: 40.7
+    satFat_g: 18.3
+    carbs_g: 57.9
+    fiber_g: 13.6
+    sugar_g: 18.8
+    sodium_mg: 725
+    availableCarb_g: 43.4
   glycemic:
-    gi: 46
-    gl: 19
+    gi: 45
+    gl: 20
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 54
   nutriScore:
     grade: B
     points: 1
@@ -168,31 +168,31 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.6
-    nr: 72.9
-    lim: 18.3
+    nrf: 56.8
+    nr: 75.3
+    lim: 18.5
     penalties:
-      satFat: 13
+      satFat: 13.2
       freeSugar: 0.7
       sodium: 4.6
     coverage: 1
     energySources:
       - name: "burrata"
-        pct: 42
+        pct: 43
       - name: "slices whole-wheat bread"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 148
+    vitC: 153
     manganese: 114
-    vitA: 58
+    vitA: 63
     copper: 53
     vitB6: 52
-    magnesium: 46
-    vitE: 41
+    vitE: 47
+    magnesium: 47
     folate: 41
     thiamin: 38
     calcium: 37
@@ -200,32 +200,32 @@ nutrition:
     niacin: 33
     potassium: 33
     selenium: 32
-    iron: 31
     pantothenicAcid: 30
+    iron: 30
     phosphorus: 24
     zinc: 23
     vitK: 22
   processing:
-    minimallyProcessedPct: 34.3
-    ultraProcessedPct: 23.3
+    minimallyProcessedPct: 35.2
+    ultraProcessedPct: 22.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.343
+    load: 11.519
     ratios:
-      oligos: 4.354
+      oligos: 4.355
       fructose: 9.204
-      polyols: 0.959
+      polyols: 0.134
       lactose: 0.006
     perServing:
       fructan_g: 0.833
       gos_g: 0.133
       excessFructose_g: 1.381
       lactose_g: 0.006
-      sorbitol_g: 0.192
+      sorbitol_g: 0.027
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

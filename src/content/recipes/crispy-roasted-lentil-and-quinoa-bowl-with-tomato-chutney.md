@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch paprika
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp brown mustard seeds
@@ -242,24 +242,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 679
-    energyKj: 2841
-    protein_g: 29.1
-    fat_g: 19.6
-    satFat_g: 2.6
-    carbs_g: 104.7
-    fiber_g: 15.2
-    sugar_g: 13.5
+    energyKcal: 656
+    energyKj: 2743
+    protein_g: 28.1
+    fat_g: 19.1
+    satFat_g: 2.7
+    carbs_g: 100.3
+    fiber_g: 14.9
+    sugar_g: 14.2
     sodium_mg: 37
-    availableCarb_g: 89.5
+    availableCarb_g: 85.4
   glycemic:
     gi: 44
-    gl: 39
+    gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -1
@@ -274,19 +274,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.3
-    nr: 54.5
-    lim: 3.2
+    nrf: 52.7
+    nr: 56
+    lim: 3.3
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 42
+        pct: 41
       - name: "green lentils"
-        pct: 25
+        pct: 24
       - name: "tahini"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -308,8 +308,8 @@ nutrition:
     niacin: 26
     pantothenicAcid: 26
     choline: 21
+    selenium: 20
     vitK: 17
-    selenium: 14
     calcium: 12
   processing:
     minimallyProcessedPct: 100
@@ -320,16 +320,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.818
+    load: 9.819
     ratios:
-      oligos: 7.859
-      fructose: 3.625
+      oligos: 7.861
+      fructose: 3.622
       polyols: 0.293
       lactose: 0
     perServing:
       fructan_g: 1.117
-      gos_g: 0.948
-      excessFructose_g: 0.544
+      gos_g: 0.949
+      excessFructose_g: 0.543
       lactose_g: 0
       sorbitol_g: 0.042
       mannitol_g: 0.075

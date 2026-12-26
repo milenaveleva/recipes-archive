@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 80
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 80 g avocado
@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 20 g avocado
@@ -117,15 +117,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1956
+    energyKcal: 476
+    energyKj: 1992
     protein_g: 14
-    fat_g: 34.7
-    satFat_g: 11
-    carbs_g: 29.3
-    fiber_g: 5.1
-    sugar_g: 24
-    sodium_mg: 459
+    fat_g: 34.6
+    satFat_g: 11.1
+    carbs_g: 29.9
+    fiber_g: 5.6
+    sugar_g: 24.2
+    sodium_mg: 458
     availableCarb_g: 24.3
   glycemic:
     gi: 53
@@ -148,13 +148,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.6
-    nr: 56.7
-    lim: 20
+    nrf: 37.2
+    nr: 57
+    lim: 19.8
     penalties:
-      satFat: 11.8
-      freeSugar: 4
-      sodium: 4.3
+      satFat: 11.7
+      freeSugar: 3.9
+      sodium: 4.2
     coverage: 0.87
     energySources:
       - name: "Gorgonzola"
@@ -166,7 +166,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 94
+    vitC: 98
     vitA: 47
     copper: 36
     folate: 29
@@ -178,15 +178,15 @@ nutrition:
     vitB6: 20
     phosphorus: 20
     calcium: 19
+    potassium: 18
     zinc: 18
     thiamin: 17
-    potassium: 17
+    vitE: 16
     vitB12: 15
-    vitE: 14
     magnesium: 14
     iron: 12
   processing:
-    minimallyProcessedPct: 62.3
+    minimallyProcessedPct: 62.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -194,16 +194,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.01
+    load: 8.544
     ratios:
       oligos: 1.868
-      fructose: 8.076
+      fructose: 7.61
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.34
       gos_g: 0.05
-      excessFructose_g: 1.211
+      excessFructose_g: 1.141
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

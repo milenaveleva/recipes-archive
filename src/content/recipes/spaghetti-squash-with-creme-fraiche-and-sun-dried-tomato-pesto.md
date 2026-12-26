@@ -74,7 +74,7 @@ ingredients:
     note: for the squash and the pesto
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 140 g sun-dried tomatoes in oil, drained
@@ -116,11 +116,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2576
+    energyKcal: 636
+    energyKj: 2662
     protein_g: 12.2
     fat_g: 46.9
-    satFat_g: 7.4
+    satFat_g: 7.7
     carbs_g: 46.6
     fiber_g: 10.3
     sugar_g: 22.3
@@ -148,13 +148,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
-    nr: 45
+    nrf: 35.4
+    nr: 43.9
     lim: 8.5
     penalties:
-      satFat: 6
+      satFat: 6.1
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -168,7 +168,7 @@ nutrition:
   micronutrients:
     manganese: 92
     copper: 67
-    vitE: 54
+    vitE: 57
     vitC: 50
     niacin: 40
     pantothenicAcid: 39
@@ -181,29 +181,29 @@ nutrition:
     phosphorus: 23
     zinc: 23
     calcium: 21
-    iron: 21
+    iron: 20
     folate: 18
-    vitA: 11
+    vitA: 12
   processing:
-    minimallyProcessedPct: 51.8
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 52.9
+    ultraProcessedPct: 12.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.836
+    load: 28.182
     ratios:
       oligos: 5.12
-      fructose: 4.374
+      fructose: 5.682
       polyols: 19.895
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 0.796
       gos_g: 0.259
-      excessFructose_g: 0.656
-      lactose_g: 0.015
+      excessFructose_g: 0.852
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 3.979
     method: FODMAP v1 (Varney 2017 cut-offs)

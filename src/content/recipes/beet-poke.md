@@ -111,29 +111,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2231
-    protein_g: 13.4
-    fat_g: 27.1
-    satFat_g: 4.3
-    carbs_g: 69.6
-    fiber_g: 19.9
-    sugar_g: 42.5
+    energyKcal: 522
+    energyKj: 2186
+    protein_g: 12.7
+    fat_g: 27
+    satFat_g: 4.5
+    carbs_g: 67.3
+    fiber_g: 20.3
+    sugar_g: 39.7
     sodium_mg: 685
-    availableCarb_g: 49.7
+    availableCarb_g: 46.9
   glycemic:
-    gi: 53
-    gl: 26
+    gi: 52
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 18
+    measuredGiPct: 19
   nutriScore:
     grade: A
     points: -3
@@ -147,44 +147,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.5
-    nr: 79.1
-    lim: 10.6
+    nrf: 70.2
+    nr: 81.2
+    lim: 11
     penalties:
-      satFat: 4
+      satFat: 4.3
       freeSugar: 1
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "beets"
-        pct: 33
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "avocado"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 178
+    vitK: 177
     folate: 122
     vitC: 98
     manganese: 85
-    copper: 83
+    copper: 84
     potassium: 51
-    magnesium: 49
+    magnesium: 50
     vitB6: 41
+    vitE: 40
     pantothenicAcid: 39
-    vitE: 38
     vitA: 36
-    iron: 35
     riboflavin: 34
+    iron: 34
     zinc: 26
     niacin: 24
     thiamin: 23
     phosphorus: 23
     calcium: 18
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,25 +192,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.521
+    load: 28.434
     ratios:
       oligos: 19.678
       fructose: 17.369
-      polyols: 0.317
+      polyols: 0.143
       lactose: 0
     perServing:
       fructan_g: 3.599
       gos_g: 0.359
       excessFructose_g: 2.605
       lactose_g: 0
-      sorbitol_g: 0.043
-      mannitol_g: 0.02
+      sorbitol_g: 0.029
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -49,7 +49,7 @@ ingredients:
     note: chilled
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 244 g canned pumpkin purée
@@ -70,11 +70,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 503
+    energyKcal: 121
+    energyKj: 507
     protein_g: 1.8
     fat_g: 5.2
-    satFat_g: 0.8
+    satFat_g: 0.9
     carbs_g: 17.2
     fiber_g: 0.8
     sugar_g: 3.6
@@ -102,16 +102,16 @@ nutrition:
     score: 3
     band: low
     nrf: 22.1
-    nr: 29.2
-    lim: 7.1
+    nr: 29.4
+    lim: 7.3
     penalties:
-      satFat: 3.5
+      satFat: 3.8
       freeSugar: 1.3
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 50
+        pct: 49
       - name: "olive oil"
         pct: 31
       - name: "canned pumpkin purée"
@@ -122,7 +122,7 @@ nutrition:
     manganese: 29
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -148,8 +148,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -144,7 +144,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 g mint, fresh, to garnish
@@ -159,24 +159,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1873
-    protein_g: 16.1
+    energyKcal: 444
+    energyKj: 1858
+    protein_g: 16
     fat_g: 18.1
-    satFat_g: 5.9
-    carbs_g: 59.6
-    fiber_g: 4.3
-    sugar_g: 43.3
+    satFat_g: 6
+    carbs_g: 56.2
+    fiber_g: 3.9
+    sugar_g: 41.1
     sodium_mg: 119
-    availableCarb_g: 55.2
+    availableCarb_g: 52.2
   glycemic:
     gi: 59
-    gl: 33
+    gl: 31
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 72
   nutriScore:
     grade: C
     points: 3
@@ -190,21 +190,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 31.2
-    lim: 21.1
+    nrf: 9.5
+    nr: 30.9
+    lim: 21.4
     penalties:
-      satFat: 6.6
+      satFat: 6.8
       freeSugar: 13.4
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 24
+        pct: 26
       - name: "quark"
         pct: 21
       - name: "pitted sour cherries"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -223,26 +223,26 @@ nutrition:
     potassium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 80.5
-    ultraProcessedPct: 19.5
+    minimallyProcessedPct: 80.9
+    ultraProcessedPct: 19.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.026
+    load: 22.359
     ratios:
       oligos: 2.799
       fructose: 12.394
-      polyols: 6.25
+      polyols: 7.583
       lactose: 1.965
     perServing:
       fructan_g: 0.416
       gos_g: 0.23
       excessFructose_g: 1.859
       lactose_g: 1.965
-      sorbitol_g: 1.25
+      sorbitol_g: 1.517
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -251,7 +251,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

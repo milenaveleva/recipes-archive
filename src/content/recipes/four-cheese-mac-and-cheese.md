@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp whole-wheat flour
@@ -110,7 +110,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground white pepper
@@ -135,24 +135,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1257
-    energyKj: 5258
-    protein_g: 54.9
+    energyKcal: 1234
+    energyKj: 5162
+    protein_g: 52.9
     fat_g: 79.3
-    satFat_g: 40.1
-    carbs_g: 82.9
+    satFat_g: 40.4
+    carbs_g: 80.1
     fiber_g: 5.9
-    sugar_g: 9.5
+    sugar_g: 9.4
     sodium_mg: 1391
-    availableCarb_g: 77
+    availableCarb_g: 74.2
   glycemic:
     gi: 46
-    gl: 35
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 7
@@ -166,17 +166,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.2
-    nr: 31
-    lim: 20.8
+    nrf: 10.1
+    nr: 31.4
+    lim: 21.3
     penalties:
-      satFat: 16
+      satFat: 16.4
       freeSugar: 0
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "whole-wheat macaroni"
-        pct: 23
+        pct: 22
       - name: "cheddar"
         pct: 20
       - name: "gouda"
@@ -187,22 +187,22 @@ nutrition:
     calcium: 99
     phosphorus: 74
     selenium: 69
-    vitK: 63
+    vitK: 62
     vitA: 60
     zinc: 55
     riboflavin: 54
     vitB12: 47
-    vitE: 32
+    vitE: 34
     magnesium: 31
     iron: 24
     manganese: 23
     copper: 18
     pantothenicAcid: 15
-    thiamin: 13
+    thiamin: 12
     vitB6: 10
   processing:
-    minimallyProcessedPct: 33.7
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 33.3
+    ultraProcessedPct: 6.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -69,24 +69,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 542
-    protein_g: 5.8
+    energyKcal: 116
+    energyKj: 487
+    protein_g: 5.3
     fat_g: 4
     satFat_g: 0.4
-    carbs_g: 18.6
-    fiber_g: 5.7
-    sugar_g: 7.5
+    carbs_g: 17.5
+    fiber_g: 5.3
+    sugar_g: 7
     sodium_mg: 524
-    availableCarb_g: 12.9
+    availableCarb_g: 12.1
   glycemic:
-    gi: 31
+    gi: 30
     gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 57
   nutriScore:
     grade: B
     points: 2
@@ -94,28 +94,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 61.2
-    nr: 81.2
-    lim: 20
+    nrf: 65.3
+    nr: 87.5
+    lim: 22.2
     penalties:
-      satFat: 1.5
-      freeSugar: 0.9
-      sodium: 17.6
+      satFat: 1.6
+      freeSugar: 1
+      sodium: 19.6
     coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 55
+        pct: 49
       - name: "rapeseed oil"
-        pct: 24
+        pct: 27
       - name: "onion"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -130,7 +130,7 @@ nutrition:
     folate: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 92
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -138,15 +138,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.82
+    load: 13.826
     ratios:
-      oligos: 12.972
+      oligos: 12.978
       fructose: 1.696
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.461
-      gos_g: 0.133
+      gos_g: 0.134
       excessFructose_g: 0.254
       lactose_g: 0
       sorbitol_g: 0

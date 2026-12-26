@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp mustard
@@ -94,11 +94,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1342
+    energyKcal: 328
+    energyKj: 1373
     protein_g: 6.5
     fat_g: 31.4
-    satFat_g: 5
+    satFat_g: 5.3
     carbs_g: 5.8
     fiber_g: 1.6
     sugar_g: 2.4
@@ -126,13 +126,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 40.6
-    lim: 11.8
+    nrf: 28.2
+    nr: 40.1
+    lim: 11.9
     penalties:
-      satFat: 7.9
+      satFat: 8
       freeSugar: 0.1
-      sodium: 3.9
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -140,19 +140,19 @@ nutrition:
       - name: "basil pesto"
         pct: 25
       - name: "pine nuts"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
     vitK: 49
-    vitE: 43
+    vitE: 45
     copper: 29
     vitC: 24
     magnesium: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 61.8
+    minimallyProcessedPct: 62.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -160,15 +160,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.816
+    load: 1.825
     ratios:
-      oligos: 1.047
+      oligos: 1.066
       fructose: 1.172
       polyols: 0
       lactose: 0.24
     perServing:
-      fructan_g: 0.216
-      gos_g: 0.018
+      fructan_g: 0.215
+      gos_g: 0.023
       excessFructose_g: 0.176
       lactose_g: 0.24
       sorbitol_g: 0
@@ -179,6 +179,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

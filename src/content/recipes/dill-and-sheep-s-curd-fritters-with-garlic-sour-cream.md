@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 g plant-based sour cream
@@ -111,14 +111,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1191
-    protein_g: 17
+    energyKcal: 280
+    energyKj: 1171
+    protein_g: 16.4
     fat_g: 19.2
-    satFat_g: 9
+    satFat_g: 9.1
     carbs_g: 11.3
     fiber_g: 1.7
-    sugar_g: 2.7
+    sugar_g: 2.5
     sodium_mg: 520
     availableCarb_g: 9.6
   glycemic:
@@ -130,8 +130,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 64
   nutriScore:
-    grade: C
-    points: 6
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 36.4
-    lim: 23.7
+    nrf: 11.9
+    nr: 36.2
+    lim: 24.3
     penalties:
-      satFat: 15.8
+      satFat: 16.2
       freeSugar: 0
-      sodium: 7.9
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "quark"
@@ -171,15 +171,15 @@ nutrition:
     zinc: 13
     copper: 12
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 5.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.352
+    load: 4.353
     ratios:
       oligos: 3.342
       fructose: 0.071

@@ -129,7 +129,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp honey
@@ -167,11 +167,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1747
+    energyKcal: 428
+    energyKj: 1792
     protein_g: 19.9
     fat_g: 32.9
-    satFat_g: 3.6
+    satFat_g: 3.7
     carbs_g: 15.9
     fiber_g: 5.4
     sugar_g: 7.5
@@ -199,19 +199,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
-    nr: 43
-    lim: 8.4
+    nrf: 33.4
+    nr: 41.7
+    lim: 8.3
     penalties:
       satFat: 4.4
-      freeSugar: 1.8
-      sodium: 2.3
+      freeSugar: 1.7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 51
+        pct: 49
       - name: "extra-firm tofu"
-        pct: 28
+        pct: 29
       - name: "olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -232,24 +232,24 @@ nutrition:
     vitE: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 70.4
+    minimallyProcessedPct: 69.1
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.649
+    load: 9.651
     ratios:
-      oligos: 8.81
-      fructose: 1.662
-      polyols: 0.015
+      oligos: 8.811
+      fructose: 1.664
+      polyols: 0.016
       lactose: 0
     perServing:
       fructan_g: 1.622
       gos_g: 0.254
-      excessFructose_g: 0.249
+      excessFructose_g: 0.25
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0

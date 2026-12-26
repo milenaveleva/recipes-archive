@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 105
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 210 g whole-wheat flour
@@ -139,18 +139,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1626
-    protein_g: 14.2
+    energyKcal: 384
+    energyKj: 1606
+    protein_g: 13.8
     fat_g: 25.6
-    satFat_g: 8.3
+    satFat_g: 8.5
     carbs_g: 26.4
     fiber_g: 3.9
     sugar_g: 2.4
     sodium_mg: 170
     availableCarb_g: 22.5
   glycemic:
-    gi: 52
+    gi: 55
     gl: 12
     giBand: low
     glBand: low
@@ -159,31 +159,31 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 3
     band: low
-    nrf: 25.9
-    nr: 38.5
-    lim: 12.6
+    nrf: 26.1
+    nr: 39.2
+    lim: 13
     penalties:
-      satFat: 10.7
+      satFat: 11.1
       freeSugar: 0
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 24
       - name: "ricotta"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -195,9 +195,9 @@ nutrition:
     riboflavin: 27
     phosphorus: 24
     copper: 23
+    vitE: 21
     vitA: 20
     vitB12: 20
-    vitE: 19
     zinc: 19
     calcium: 18
     magnesium: 15
@@ -210,7 +210,7 @@ nutrition:
     iron: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 67.7
+    minimallyProcessedPct: 67.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -242,6 +242,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -71,14 +71,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 463
+    energyKcal: 113
+    energyKj: 474
     protein_g: 3.9
     fat_g: 8.1
     satFat_g: 1.1
     carbs_g: 8.7
     fiber_g: 5
-    sugar_g: 0.3
+    sugar_g: 0.4
     sodium_mg: 18
     availableCarb_g: 3.7
   glycemic:
@@ -103,21 +103,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 106.6
-    nr: 112.1
-    lim: 5.5
+    nrf: 104
+    nr: 109.4
+    lim: 5.4
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "toasted sesame seeds"
-        pct: 51
+        pct: 52
       - name: "ground cumin"
         pct: 24
       - name: "ground coriander"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -139,18 +139,18 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.792
+    load: 0.794
     ratios:
       oligos: 0.78
       fructose: 0.013
-      polyols: 0.011
+      polyols: 0.015
       lactose: 0
     perServing:
       fructan_g: 0.068
       gos_g: 0.14
       excessFructose_g: 0.002
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
@@ -160,7 +160,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables

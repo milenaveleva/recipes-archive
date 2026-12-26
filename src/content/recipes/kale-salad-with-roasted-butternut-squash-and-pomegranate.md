@@ -32,7 +32,7 @@ ingredients:
     note: divided
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 947
+    energyKcal: 231
+    energyKj: 968
     protein_g: 7.8
     fat_g: 14.6
-    satFat_g: 3.2
-    carbs_g: 20.3
+    satFat_g: 3.4
+    carbs_g: 20.1
     fiber_g: 5.6
     sugar_g: 6.6
     sodium_mg: 212
-    availableCarb_g: 14.7
+    availableCarb_g: 14.4
   glycemic:
     gi: 48
     gl: 7
@@ -122,7 +122,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -3
@@ -130,26 +130,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 105.2
-    nr: 117.8
-    lim: 12.6
+    nrf: 103.1
+    nr: 115.8
+    lim: 12.7
     penalties:
-      satFat: 7.2
+      satFat: 7.3
       freeSugar: 1.4
-      sodium: 4.1
+      sodium: 4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 35
       - name: "butternut squash"
-        pct: 20
+        pct: 21
       - name: "Parmesan cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,7 +159,7 @@ nutrition:
     vitA: 74
     vitC: 68
     manganese: 43
-    vitE: 23
+    vitE: 25
     copper: 22
     calcium: 21
     riboflavin: 20
@@ -174,7 +174,7 @@ nutrition:
     iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 85.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,17 +182,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.31
+    load: 5.341
     ratios:
       oligos: 0.884
       fructose: 1.526
       polyols: 3.336
-      lactose: 0.012
+      lactose: 0.075
     perServing:
       fructan_g: 0.134
       gos_g: 0.07
       excessFructose_g: 0.229
-      lactose_g: 0.012
+      lactose_g: 0.075
       sorbitol_g: 0.047
       mannitol_g: 1.288
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -202,9 +202,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

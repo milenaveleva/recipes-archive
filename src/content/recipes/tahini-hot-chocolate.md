@@ -71,14 +71,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 916
+    energyKcal: 228
+    energyKj: 953
     protein_g: 4.9
     fat_g: 11
     satFat_g: 1.9
     carbs_g: 28
     fiber_g: 3.6
-    sugar_g: 20
+    sugar_g: 19.9
     sodium_mg: 206
     availableCarb_g: 24.3
   glycemic:
@@ -90,8 +90,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
   nutriScore:
-    grade: D
-    points: 9
+    grade: E
+    points: 10
     category: beverage
     version: "2023"
     coverage: 1
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.5
-    nr: 30.8
-    lim: 24.4
+    nrf: 6.2
+    nr: 29.6
+    lim: 23.4
     penalties:
-      satFat: 4.4
-      freeSugar: 15.9
-      sodium: 4.1
+      satFat: 4.2
+      freeSugar: 15.3
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 39
       - name: "honey"
-        pct: 29
+        pct: 31
       - name: "almond milk"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -129,24 +129,24 @@ nutrition:
     riboflavin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 81.8
-    ultraProcessedPct: 18.2
+    minimallyProcessedPct: 82.4
+    ultraProcessedPct: 17.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.953
+    load: 7.959
     ratios:
       oligos: 1.209
-      fructose: 7.348
-      polyols: 0
+      fructose: 7.354
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.173
       gos_g: 0.19
-      excessFructose_g: 1.102
+      excessFructose_g: 1.103
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -161,6 +161,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

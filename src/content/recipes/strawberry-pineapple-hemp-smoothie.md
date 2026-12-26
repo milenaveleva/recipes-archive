@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 75
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -74,15 +74,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1230
-    protein_g: 13.4
+    energyKcal: 307
+    energyKj: 1285
+    protein_g: 13.5
     fat_g: 17.3
     satFat_g: 2
     carbs_g: 28.2
     fiber_g: 7.4
-    sugar_g: 16.4
-    sodium_mg: 47
+    sugar_g: 16.9
+    sodium_mg: 46
     availableCarb_g: 20.8
   glycemic:
     gi: 37
@@ -99,63 +99,63 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 86.5
-    nr: 92.5
-    lim: 6.1
+    nrf: 87.5
+    nr: 93.3
+    lim: 5.8
     penalties:
-      satFat: 3.4
+      satFat: 3.2
       freeSugar: 2
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 56
+        pct: 58
       - name: "fermented soy probiotic drink"
-        pct: 20
+        pct: 19
       - name: "pineapple"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 146
-    vitC: 92
+    vitC: 106
     copper: 72
     magnesium: 60
     phosphorus: 42
     thiamin: 39
     zinc: 29
+    iron: 23
     niacin: 22
-    iron: 22
     vitB6: 18
-    vitE: 16
     folate: 16
+    vitE: 15
     potassium: 15
-    calcium: 13
+    calcium: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.019
+    load: 4.327
     ratios:
       oligos: 2.916
-      fructose: 4.55
+      fructose: 2.8
       polyols: 0
       lactose: 0.021
     perServing:
       fructan_g: 0.243
       gos_g: 0.632
-      excessFructose_g: 0.683
+      excessFructose_g: 0.42
       lactose_g: 0.021
       sorbitol_g: 0
       mannitol_g: 0

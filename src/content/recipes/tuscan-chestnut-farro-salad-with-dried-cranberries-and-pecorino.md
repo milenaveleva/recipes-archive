@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1014
-    energyKj: 4243
-    protein_g: 25.5
-    fat_g: 47.3
-    satFat_g: 10.4
-    carbs_g: 128.2
-    fiber_g: 16.4
-    sugar_g: 33.7
+    energyKcal: 980
+    energyKj: 4102
+    protein_g: 24.9
+    fat_g: 47.1
+    satFat_g: 10.7
+    carbs_g: 124.9
+    fiber_g: 21.1
+    sugar_g: 26.6
     sodium_mg: 702
-    availableCarb_g: 111.8
+    availableCarb_g: 103.7
   glycemic:
-    gi: 50
-    gl: 56
+    gi: 49
+    gl: 51
     giBand: low
     glBand: high
     glBasis: meal
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 3
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -142,47 +142,47 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
-    nr: 34.3
-    lim: 8.7
+    nrf: 28.2
+    nr: 37.3
+    lim: 9.2
     penalties:
-      satFat: 5.1
+      satFat: 5.5
       freeSugar: 0.6
-      sodium: 3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "farro (whole spelt grains)"
-        pct: 27
-      - name: "roasted chestnuts"
-        pct: 18
+        pct: 26
       - name: "extra virgin olive oil"
+        pct: 19
+      - name: "roasted chestnuts"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 212
     vitK: 187
-    copper: 140
+    copper: 141
     vitB6: 54
     magnesium: 50
+    vitE: 47
     niacin: 45
-    vitE: 44
     thiamin: 43
     folate: 43
     phosphorus: 39
     zinc: 37
     pantothenicAcid: 36
     vitC: 34
-    iron: 33
+    iron: 32
     calcium: 30
     riboflavin: 28
     vitA: 24
     potassium: 24
     selenium: 22
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,15 +190,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.017
+    load: 9.151
     ratios:
-      oligos: 8.093
+      oligos: 8.227
       fructose: 1.847
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.824
-      gos_g: 0.588
+      gos_g: 0.628
       excessFructose_g: 0.277
       lactose_g: 0
       sorbitol_g: 0
@@ -216,7 +216,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

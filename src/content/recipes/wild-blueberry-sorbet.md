@@ -40,7 +40,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     prep: blended
@@ -66,14 +66,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1502
+    energyKcal: 362
+    energyKj: 1513
     protein_g: 0.3
     fat_g: 0.4
     satFat_g: 0.1
     carbs_g: 94.1
     fiber_g: 9.5
-    sugar_g: 78.9
+    sugar_g: 78.8
     sodium_mg: 10
     availableCarb_g: 84.6
   glycemic:
@@ -97,19 +97,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -18.2
-    nr: 19.7
-    lim: 37.9
+    nrf: -18.1
+    nr: 19.6
+    lim: 37.7
     penalties:
       satFat: 0.1
-      freeSugar: 37.7
+      freeSugar: 37.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 66
+        pct: 71
       - name: "frozen wild blueberries"
-        pct: 33
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -125,16 +125,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.109
+    load: 12.108
     ratios:
-      oligos: 0.029
+      oligos: 0.028
       fructose: 12.094
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0
-      excessFructose_g: 4.838
+      excessFructose_g: 4.837
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -145,7 +145,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

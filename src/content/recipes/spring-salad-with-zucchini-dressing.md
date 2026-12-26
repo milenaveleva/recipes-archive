@@ -85,7 +85,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 68
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 25 g red cabbage, thinly sliced
@@ -200,24 +200,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 921
+    energyKcal: 233
+    energyKj: 977
     protein_g: 6.2
     fat_g: 8
     satFat_g: 1.4
-    carbs_g: 36.7
-    fiber_g: 7.3
-    sugar_g: 24.8
-    sodium_mg: 49
-    availableCarb_g: 29.3
+    carbs_g: 38.1
+    fiber_g: 7.9
+    sugar_g: 25.1
+    sodium_mg: 48
+    availableCarb_g: 30.1
   glycemic:
-    gi: 45
+    gi: 44
     gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: -4
@@ -225,36 +225,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 88.6
-    nr: 109
-    lim: 20.4
+    nrf: 86.9
+    nr: 106.1
+    lim: 19.3
     penalties:
-      satFat: 3.3
-      freeSugar: 16.2
-      sodium: 1
+      satFat: 3.1
+      freeSugar: 15.3
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 29
+        pct: 30
       - name: "avocado, thinly sliced"
-        pct: 27
-      - name: "green peas"
+        pct: 26
+      - name: "tahini"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 200
-    vitC: 75
+    vitC: 77
     manganese: 53
     folate: 51
-    vitA: 42
+    vitA: 44
     copper: 38
     vitB6: 27
     riboflavin: 24
@@ -263,9 +263,9 @@ nutrition:
     potassium: 22
     magnesium: 21
     iron: 20
+    vitE: 15
     niacin: 14
     zinc: 14
-    vitE: 13
     phosphorus: 13
   processing:
     minimallyProcessedPct: 100
@@ -276,19 +276,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.403
+    load: 13.237
     ratios:
-      oligos: 2.977
-      fructose: 11.645
-      polyols: 0.269
+      oligos: 2.976
+      fructose: 11.646
+      polyols: 0.104
       lactose: 0
     perServing:
       fructan_g: 0.542
       gos_g: 0.068
       excessFructose_g: 1.747
       lactose_g: 0
-      sorbitol_g: 0.023
-      mannitol_g: 0.085
+      sorbitol_g: 0.015
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

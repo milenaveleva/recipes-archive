@@ -53,27 +53,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 633
-    protein_g: 1.6
+    energyKcal: 140
+    energyKj: 584
+    protein_g: 1.5
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 38.7
-    fiber_g: 3
-    sugar_g: 36
+    carbs_g: 33
+    fiber_g: 2.4
+    sugar_g: 30.8
     sodium_mg: 2
-    availableCarb_g: 35.6
+    availableCarb_g: 30.5
   glycemic:
     gi: 52
-    gl: 18
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -84,21 +84,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.6
-    nr: 68
-    lim: 14.3
+    nrf: 56.5
+    nr: 72
+    lim: 15.5
     penalties:
       satFat: 0.6
-      freeSugar: 13.7
+      freeSugar: 14.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "ripe mango flesh"
-        pct: 50
-      - name: "frozen mango"
-        pct: 25
+        pct: 46
       - name: "honey"
-        pct: 25
+        pct: 30
+      - name: "frozen mango"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

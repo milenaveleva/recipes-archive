@@ -61,16 +61,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 212
-    energyKj: 886
+    energyKcal: 238
+    energyKj: 998
     protein_g: 9.8
     fat_g: 1.7
     satFat_g: 0.5
     carbs_g: 49.6
     fiber_g: 7.3
-    sugar_g: 21.7
+    sugar_g: 20.6
     sodium_mg: 13968
-    availableCarb_g: 41.8
+    availableCarb_g: 42.3
   glycemic:
     gi: 19
     gl: 8
@@ -93,19 +93,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -156.7
-    nr: 131.2
-    lim: 287.9
+    nrf: -139.2
+    nr: 116.6
+    lim: 255.7
     penalties:
-      satFat: 1.1
+      satFat: 1
       freeSugar: 0
-      sodium: 286.8
+      sodium: 254.7
     coverage: 1
     energySources:
       - name: "pickling cucumbers"
-        pct: 85
+        pct: 86
       - name: "garlic"
-        pct: 9
+        pct: 8
       - name: "dill"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,11 +139,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.763
+    load: 18.173
     ratios:
       oligos: 13.438
       fructose: 9.043
-      polyols: 6.001
+      polyols: 0.428
       lactose: 0
     perServing:
       fructan_g: 2.636
@@ -151,14 +151,13 @@ nutrition:
       excessFructose_g: 1.356
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 1.2
+      mannitol_g: 0.085
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

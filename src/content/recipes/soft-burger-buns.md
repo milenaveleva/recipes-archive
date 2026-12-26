@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 ml water
@@ -80,15 +80,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1412
-    protein_g: 10.8
+    energyKcal: 327
+    energyKj: 1368
+    protein_g: 10.7
     fat_g: 10.1
-    satFat_g: 1.5
+    satFat_g: 1.7
     carbs_g: 51.6
     fiber_g: 6.9
     sugar_g: 6.2
-    sodium_mg: 21
+    sodium_mg: 20
     availableCarb_g: 44.8
   glycemic:
     gi: 69
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 30
-    lim: 5.5
+    nrf: 25.4
+    nr: 31.2
+    lim: 5.8
     penalties:
-      satFat: 2.3
-      freeSugar: 2.9
+      satFat: 2.6
+      freeSugar: 3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat bread flour"
-        pct: 68
+        pct: 66
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "honey"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -138,14 +138,14 @@ nutrition:
     zinc: 20
     phosphorus: 19
     iron: 14
-    vitE: 11
+    vitE: 12
     riboflavin: 11
     vitB6: 11
     folate: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.4
+    ultraProcessedPct: 3.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -171,6 +171,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

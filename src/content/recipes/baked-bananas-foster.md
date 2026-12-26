@@ -44,8 +44,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 714
+    energyKcal: 181
+    energyKj: 759
     protein_g: 1.4
     fat_g: 0.4
     satFat_g: 0.1
@@ -75,19 +75,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.3
-    nr: 26.1
-    lim: 20.9
+    nrf: 4.9
+    nr: 24.6
+    lim: 19.6
     penalties:
       satFat: 0.4
-      freeSugar: 20.4
+      freeSugar: 19.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 62
+        pct: 61
       - name: "raw honey"
-        pct: 38
+        pct: 39
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -103,18 +103,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.337
+    load: 8.422
     ratios:
       oligos: 2
       fructose: 7.337
-      polyols: 0
+      polyols: 0.084
       lactose: 0
     perServing:
       fructan_g: 0.4
       gos_g: 0
       excessFructose_g: 1.101
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -124,6 +124,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

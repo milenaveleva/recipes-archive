@@ -79,7 +79,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp hemp hearts
@@ -142,16 +142,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1545
+    energyKcal: 362
+    energyKj: 1513
     protein_g: 15
     fat_g: 15.3
-    satFat_g: 2.1
-    carbs_g: 46
+    satFat_g: 2.2
+    carbs_g: 45.6
     fiber_g: 8.9
-    sugar_g: 7.4
+    sugar_g: 7.3
     sodium_mg: 627
-    availableCarb_g: 37.1
+    availableCarb_g: 36.7
   glycemic:
     gi: 58
     gl: 21
@@ -167,28 +167,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 48.6
-    lim: 11.8
+    nrf: 37.6
+    nr: 49.7
+    lim: 12.1
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 1.5
-      sodium: 7.4
+      sodium: 7.5
     coverage: 0.94
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 44
+        pct: 42
       - name: "hummus"
         pct: 17
       - name: "chickpeas"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -211,24 +211,24 @@ nutrition:
     calcium: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 34
-    ultraProcessedPct: 44.2
+    minimallyProcessedPct: 34.6
+    ultraProcessedPct: 43
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.637
+    load: 9.887
     ratios:
-      oligos: 5.91
-      fructose: 6.678
+      oligos: 5.911
+      fructose: 6.927
       polyols: 0
       lactose: 0.009
     perServing:
       fructan_g: 1.043
       gos_g: 0.521
-      excessFructose_g: 1.002
+      excessFructose_g: 1.039
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
@@ -238,9 +238,9 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

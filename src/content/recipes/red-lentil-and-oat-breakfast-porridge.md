@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 27
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: boiled
   - raw: 80 ml water
@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2659
-    protein_g: 27.3
-    fat_g: 10.7
+    energyKcal: 595
+    energyKj: 2489
+    protein_g: 26.7
+    fat_g: 10.4
     satFat_g: 3.3
-    carbs_g: 114.4
-    fiber_g: 16.9
-    sugar_g: 45.2
+    carbs_g: 105.2
+    fiber_g: 15.7
+    sugar_g: 40.4
     sodium_mg: 32
-    availableCarb_g: 95.7
+    availableCarb_g: 88.1
   glycemic:
     gi: 43
-    gl: 41
+    gl: 38
     giBand: low
     glBand: high
     glBasis: portion
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -143,39 +143,39 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 35.3
-    lim: 8.3
+    nrf: 27.4
+    nr: 36.3
+    lim: 8.9
     penalties:
-      satFat: 2.6
-      freeSugar: 5.5
+      satFat: 2.8
+      freeSugar: 5.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "split red lentils"
         pct: 36
-      - name: "apple"
-        pct: 18
       - name: "rolled oats"
+        pct: 16
+      - name: "apple"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 95
-    manganese: 71
-    iron: 34
-    magnesium: 29
-    zinc: 27
-    phosphorus: 26
+    copper: 105
+    manganese: 103
+    iron: 33
+    phosphorus: 32
+    zinc: 32
+    thiamin: 28
+    magnesium: 28
     riboflavin: 24
-    thiamin: 21
-    vitB6: 19
+    vitB6: 22
+    folate: 19
     vitB12: 19
-    folate: 18
     potassium: 18
-    selenium: 13
-    niacin: 11
-    pantothenicAcid: 10
+    selenium: 16
+    pantothenicAcid: 15
+    niacin: 13
     calcium: 10
   processing:
     minimallyProcessedPct: 100
@@ -186,18 +186,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 65.216
+    load: 67.167
     ratios:
-      oligos: 3.645
+      oligos: 3.685
       fructose: 59.265
-      polyols: 3.346
-      lactose: 1.565
+      polyols: 4.859
+      lactose: 2.4
     perServing:
-      fructan_g: 0.444
-      gos_g: 0.649
+      fructan_g: 0.458
+      gos_g: 0.647
       excessFructose_g: 8.89
-      lactose_g: 1.565
-      sorbitol_g: 0.669
+      lactose_g: 2.4
+      sorbitol_g: 0.972
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -206,13 +206,14 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

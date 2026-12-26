@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 200 g honey
@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 100 g desiccated coconut
@@ -85,10 +85,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 178
-    energyKj: 744
+    energyKj: 746
     protein_g: 1.9
     fat_g: 12.8
-    satFat_g: 4.3
+    satFat_g: 4.5
     carbs_g: 14.8
     fiber_g: 2
     sugar_g: 7.2
@@ -115,29 +115,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.4
-    nr: 20.4
-    lim: 20
+    nrf: -0.4
+    nr: 19.9
+    lim: 20.3
     penalties:
-      satFat: 12.1
-      freeSugar: 7.8
+      satFat: 12.5
+      freeSugar: 7.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 42
       - name: "whole-wheat semolina"
-        pct: 17
+        pct: 16
       - name: "dark chocolate"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
     copper: 17
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 16.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -162,6 +162,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

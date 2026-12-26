@@ -68,8 +68,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1092
+    energyKcal: 256
+    energyKj: 1070
     protein_g: 11.2
     fat_g: 11.2
     satFat_g: 2.5
@@ -101,12 +101,12 @@ nutrition:
     score: 6
     band: moderate
     nrf: 46.1
-    nr: 52.6
-    lim: 6.5
+    nr: 52.7
+    lim: 6.6
     penalties:
-      satFat: 4.8
+      satFat: 4.9
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -114,7 +114,7 @@ nutrition:
       - name: "eggs"
         pct: 34
       - name: "sunflower oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -126,8 +126,8 @@ nutrition:
     pantothenicAcid: 24
     copper: 24
     vitB12: 20
-    vitE: 18
     phosphorus: 17
+    vitE: 16
     potassium: 16
     iron: 13
     folate: 12
@@ -165,7 +165,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

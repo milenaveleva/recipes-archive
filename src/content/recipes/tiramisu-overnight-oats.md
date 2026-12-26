@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 150
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: raw
   - raw: 10 g Dutch-process cocoa powder
@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1274
-    protein_g: 9.5
-    fat_g: 8.2
+    energyKcal: 301
+    energyKj: 1261
+    protein_g: 9.4
+    fat_g: 8
     satFat_g: 3.4
-    carbs_g: 50.9
+    carbs_g: 50.1
     fiber_g: 5.9
-    sugar_g: 14.7
-    sodium_mg: 58
-    availableCarb_g: 44.9
+    sugar_g: 14.6
+    sodium_mg: 59
+    availableCarb_g: 44.2
   glycemic:
     gi: 58
     gl: 26
@@ -127,45 +127,50 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.8
-    nr: 33.8
-    lim: 14
+    nrf: 18.1
+    nr: 32.2
+    lim: 14.2
     penalties:
       satFat: 5.6
-      freeSugar: 7.6
-      sodium: 0.8
+      freeSugar: 7.7
+      sodium: 0.9
     coverage: 0.98
     energySources:
       - name: "quick-cooking rolled oats"
-        pct: 63
+        pct: 61
       - name: "honey"
-        pct: 14
+        pct: 15
       - name: "mascarpone"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 23
-    iron: 16
-    copper: 16
+    manganese: 65
+    copper: 35
+    magnesium: 20
+    thiamin: 17
+    phosphorus: 15
+    iron: 14
+    zinc: 14
+    pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 89.1
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.574
+    load: 5.611
     ratios:
-      oligos: 1.168
+      oligos: 1.242
       fructose: 4.89
       polyols: 0
       lactose: 0.199
     perServing:
-      fructan_g: 0.187
-      gos_g: 0.163
+      fructan_g: 0.212
+      gos_g: 0.16
       excessFructose_g: 0.734
       lactose_g: 0.199
       sorbitol_g: 0
@@ -176,9 +181,15 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -143,24 +143,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1619
-    protein_g: 17.3
+    energyKcal: 389
+    energyKj: 1629
+    protein_g: 17.2
     fat_g: 16.1
     satFat_g: 1.8
     carbs_g: 48.2
     fiber_g: 8.4
     sugar_g: 2.5
     sodium_mg: 267
-    availableCarb_g: 38.6
+    availableCarb_g: 39.8
   glycemic:
     gi: 68
-    gl: 26
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -3
@@ -175,8 +175,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 47.6
+    nrf: 41.3
+    nr: 46.7
     lim: 5.4
     penalties:
       satFat: 2.4
@@ -185,11 +185,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "plain firm tofu"
-        pct: 19
-      - name: "rapeseed oil"
-        pct: 16
+        pct: 20
+      - name: "dried shiitake mushrooms"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -210,10 +210,9 @@ nutrition:
     folate: 15
     potassium: 14
     vitA: 12
-    vitE: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 80.4
+    minimallyProcessedPct: 79.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -221,24 +220,23 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.433
+    load: 5.487
     ratios:
-      oligos: 4.706
+      oligos: 4.707
       fructose: 0.054
-      polyols: 1.4
+      polyols: 1.506
       lactose: 0
     perServing:
-      fructan_g: 0.929
+      fructan_g: 0.93
       gos_g: 0.237
       excessFructose_g: 0.008
       lactose_g: 0
-      sorbitol_g: 0.076
-      mannitol_g: 0.485
+      sorbitol_g: 0.092
+      mannitol_g: 0.51
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

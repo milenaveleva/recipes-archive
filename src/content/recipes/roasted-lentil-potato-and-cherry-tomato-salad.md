@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp garlic powder
@@ -84,7 +84,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 454
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic, minced
@@ -146,27 +146,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1577
-    protein_g: 15.6
-    fat_g: 14.7
-    satFat_g: 2
-    carbs_g: 51.3
-    fiber_g: 11.2
-    sugar_g: 10.5
-    sodium_mg: 58
-    availableCarb_g: 40.1
+    energyKcal: 389
+    energyKj: 1627
+    protein_g: 15.7
+    fat_g: 14.8
+    satFat_g: 2.3
+    carbs_g: 53.5
+    fiber_g: 10.7
+    sugar_g: 12.1
+    sodium_mg: 55
+    availableCarb_g: 42.8
   glycemic:
-    gi: 49
+    gi: 47
     gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 34
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -178,34 +178,35 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.6
-    nr: 60.5
-    lim: 4.9
+    nrf: 59.9
+    nr: 64.9
+    lim: 5
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 1.5
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "French lentils"
-        pct: 36
+        pct: 35
       - name: "olive oil"
-        pct: 32
+        pct: 31
       - name: "yellow potatoes"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 77
-    vitC: 64
+    vitK: 76
+    vitC: 73
     vitB6: 32
-    iron: 24
+    vitE: 28
     thiamin: 22
-    potassium: 21
+    potassium: 22
+    iron: 21
     copper: 21
-    vitE: 18
     magnesium: 18
     manganese: 17
+    vitA: 16
     phosphorus: 16
     zinc: 14
     selenium: 13
@@ -221,18 +222,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.331
+    load: 12.341
     ratios:
-      oligos: 9.878
+      oligos: 9.887
       fructose: 4.905
-      polyols: 0.002
+      polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 2.032
+      fructan_g: 2.033
       gos_g: 0.503
       excessFructose_g: 0.736
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -244,6 +245,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

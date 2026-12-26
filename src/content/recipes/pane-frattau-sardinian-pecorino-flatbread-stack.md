@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp black pepper
@@ -102,11 +102,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 738
-    energyKj: 3088
+    energyKcal: 720
+    energyKj: 3014
     protein_g: 30.4
     fat_g: 43.7
-    satFat_g: 17.4
+    satFat_g: 17.6
     carbs_g: 57.9
     fiber_g: 13.1
     sugar_g: 11.2
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.5
-    nr: 46.1
-    lim: 24.6
+    nrf: 21.6
+    nr: 46.9
+    lim: 25.3
     penalties:
-      satFat: 11.8
+      satFat: 12.2
       freeSugar: 0.4
-      sodium: 12.4
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 38
+        pct: 36
       - name: "aged pecorino"
-        pct: 27
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,11 +160,11 @@ nutrition:
     niacin: 43
     folate: 43
     vitB6: 42
-    vitE: 40
     phosphorus: 39
+    vitE: 38
     vitK: 38
-    iron: 35
     magnesium: 35
+    iron: 34
     choline: 30
     zinc: 27
     manganese: 27
@@ -174,7 +174,7 @@ nutrition:
     vitA: 18
     vitB12: 16
   processing:
-    minimallyProcessedPct: 26.9
+    minimallyProcessedPct: 27.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

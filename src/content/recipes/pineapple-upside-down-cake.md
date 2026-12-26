@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ cup raw honey
@@ -123,7 +123,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp ground flaxseeds
@@ -138,11 +138,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 976
-    energyKj: 4083
+    energyKcal: 1004
+    energyKj: 4200
     protein_g: 12.6
-    fat_g: 27.7
-    satFat_g: 8.1
+    fat_g: 27.6
+    satFat_g: 8.4
     carbs_g: 182.3
     fiber_g: 12.2
     sugar_g: 125.1
@@ -169,19 +169,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.5
-    nr: 24.2
-    lim: 26.8
+    nrf: -2.4
+    nr: 23.8
+    lim: 26.2
     penalties:
       satFat: 4.2
-      freeSugar: 21.8
+      freeSugar: 21.1
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 40
+        pct: 42
       - name: "gluten-free oat flour"
-        pct: 19
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,18 +194,18 @@ nutrition:
     selenium: 41
     magnesium: 37
     thiamin: 35
-    iron: 30
+    iron: 29
     zinc: 28
-    vitE: 21
+    vitE: 24
     vitB6: 21
     niacin: 16
     calcium: 16
     pantothenicAcid: 14
     potassium: 14
     riboflavin: 13
-    vitK: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 94.1
+    minimallyProcessedPct: 93.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,15 +213,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 62.48
+    load: 62.483
     ratios:
-      oligos: 1.644
+      oligos: 1.649
       fructose: 61.658
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.299
-      gos_g: 0.189
+      gos_g: 0.19
       excessFructose_g: 9.249
       lactose_g: 0
       sorbitol_g: 0
@@ -231,6 +231,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

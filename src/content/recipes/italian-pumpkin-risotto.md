@@ -80,9 +80,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice (1 small lemon)
@@ -97,24 +97,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2275
-    protein_g: 17.3
-    fat_g: 21.3
+    energyKcal: 522
+    energyKj: 2185
+    protein_g: 16.9
+    fat_g: 20.9
     satFat_g: 6.3
-    carbs_g: 71.8
-    fiber_g: 3.5
-    sugar_g: 5.3
+    carbs_g: 68.2
+    fiber_g: 3.3
+    sugar_g: 4.9
     sodium_mg: 1258
-    availableCarb_g: 68.3
+    availableCarb_g: 64.9
   glycemic:
     gi: 65
-    gl: 45
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 3
@@ -130,30 +130,30 @@ nutrition:
     score: 3
     band: low
     nrf: 24.8
-    nr: 41
-    lim: 16.2
+    nr: 41.6
+    lim: 16.8
     penalties:
-      satFat: 5.8
+      satFat: 6.1
       freeSugar: 0.3
-      sodium: 10.1
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 53
+        pct: 51
       - name: "Parmesan cheese"
-        pct: 19
+        pct: 20
       - name: "sunflower oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 138
     vitA: 42
     copper: 40
-    vitE: 35
     phosphorus: 35
     magnesium: 34
     vitB6: 32
+    vitE: 31
     thiamin: 31
     pantothenicAcid: 28
     calcium: 28
@@ -166,7 +166,7 @@ nutrition:
     potassium: 12
     selenium: 12
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 77.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -174,24 +174,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.23
+    load: 9.834
     ratios:
-      oligos: 7.666
-      fructose: 0.105
+      oligos: 7.676
+      fructose: 1.105
       polyols: 2.984
-      lactose: 0.038
+      lactose: 0.225
     perServing:
       fructan_g: 1.433
-      gos_g: 0.117
-      excessFructose_g: 0.016
-      lactose_g: 0.038
+      gos_g: 0.119
+      excessFructose_g: 0.166
+      lactose_g: 0.225
       sorbitol_g: 0
       mannitol_g: 0.597
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

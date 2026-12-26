@@ -109,7 +109,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp poppy seeds
@@ -124,24 +124,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1029
-    energyKj: 4306
-    protein_g: 25.8
-    fat_g: 54.2
-    satFat_g: 8.2
-    carbs_g: 125.2
-    fiber_g: 25.1
-    sugar_g: 45.6
+    energyKcal: 1028
+    energyKj: 4301
+    protein_g: 25.3
+    fat_g: 53.7
+    satFat_g: 8.3
+    carbs_g: 124.8
+    fiber_g: 27.6
+    sugar_g: 45.5
     sodium_mg: 249
-    availableCarb_g: 100.1
+    availableCarb_g: 97.2
   glycemic:
     gi: 53
-    gl: 53
+    gl: 51
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 51
   nutriScore:
     grade: A
     points: -1
@@ -156,8 +156,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 50.3
+    nrf: 44.5
+    nr: 51.2
     lim: 6.6
     penalties:
       satFat: 4
@@ -166,9 +166,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 28
+        pct: 26
       - name: "avocado"
-        pct: 23
+        pct: 24
       - name: "roasted pistachios"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -185,7 +185,7 @@ nutrition:
     thiamin: 67
     phosphorus: 61
     potassium: 58
-    vitE: 53
+    vitE: 55
     riboflavin: 49
     zinc: 46
     niacin: 40
@@ -195,7 +195,7 @@ nutrition:
     selenium: 22
     vitA: 10
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

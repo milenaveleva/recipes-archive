@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ⅛ tsp dried sage
@@ -68,16 +68,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1106
-    protein_g: 13.7
-    fat_g: 13.8
+    energyKcal: 270
+    energyKj: 1128
+    protein_g: 13.2
+    fat_g: 13.7
     satFat_g: 1.7
-    carbs_g: 29.6
-    fiber_g: 10.4
-    sugar_g: 20.8
-    sodium_mg: 65
-    availableCarb_g: 19.2
+    carbs_g: 28.3
+    fiber_g: 10
+    sugar_g: 19.8
+    sodium_mg: 64
+    availableCarb_g: 18.3
   glycemic:
     gi: 17
     gl: 3
@@ -100,19 +100,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 138.2
-    nr: 142.5
+    nrf: 134.6
+    nr: 138.8
     lim: 4.2
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "zucchini"
         pct: 51
       - name: "almonds"
-        pct: 39
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -126,7 +126,7 @@ nutrition:
     potassium: 48
     magnesium: 46
     folate: 43
-    vitE: 39
+    vitE: 40
     thiamin: 34
     phosphorus: 32
     vitK: 29
@@ -145,14 +145,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.823
+    load: 20.808
     ratios:
-      oligos: 8.483
+      oligos: 8.451
       fructose: 16.582
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.708
+      fructan_g: 1.701
       gos_g: 0.032
       excessFructose_g: 2.487
       lactose_g: 0

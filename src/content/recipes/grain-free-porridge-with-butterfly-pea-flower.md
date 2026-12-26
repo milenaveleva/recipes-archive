@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 405
-    energyKj: 1692
+    energyKcal: 407
+    energyKj: 1702
     protein_g: 14.9
     fat_g: 31.3
     satFat_g: 2.9
@@ -121,14 +121,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 54
-    nr: 58.8
+    nrf: 53.7
+    nr: 58.4
     lim: 4.7
     penalties:
       satFat: 3.5
@@ -139,7 +139,7 @@ nutrition:
       - name: "almond flour"
         pct: 45
       - name: "hemp seeds"
-        pct: 14
+        pct: 15
       - name: "chia seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,23 +161,23 @@ nutrition:
     potassium: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 89.9
+    ultraProcessedPct: 10.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.599
+    load: 3.619
     ratios:
-      oligos: 3.059
+      oligos: 3.078
       fructose: 1.073
-      polyols: 0
+      polyols: 0.001
       lactose: 0.007
     perServing:
       fructan_g: 0.603
-      gos_g: 0.31
+      gos_g: 0.316
       excessFructose_g: 0.161
       lactose_g: 0.007
       sorbitol_g: 0

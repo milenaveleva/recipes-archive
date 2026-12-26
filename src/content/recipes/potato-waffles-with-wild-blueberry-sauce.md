@@ -66,24 +66,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 578
-    energyKj: 2418
+    energyKcal: 551
+    energyKj: 2303
     protein_g: 9.4
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 137.5
-    fiber_g: 16.4
-    sugar_g: 49.8
+    carbs_g: 133.1
+    fiber_g: 15.1
+    sugar_g: 47.6
     sodium_mg: 34
-    availableCarb_g: 121.1
+    availableCarb_g: 118
   glycemic:
     gi: 71
-    gl: 86
+    gl: 84
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 3
@@ -97,21 +97,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 45.9
-    lim: 12.5
+    nrf: 34.2
+    nr: 47.3
+    lim: 13.1
     penalties:
       satFat: 0.1
-      freeSugar: 12.1
+      freeSugar: 12.7
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 60
+        pct: 61
       - name: "raw honey"
-        pct: 22
+        pct: 26
       - name: "wild blueberries"
-        pct: 15
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,7 +161,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

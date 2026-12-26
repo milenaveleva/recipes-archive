@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 cup gluten-free oat flour
@@ -159,11 +159,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 826
+    energyKcal: 203
+    energyKj: 849
     protein_g: 2.6
     fat_g: 8.7
-    satFat_g: 1
+    satFat_g: 1.1
     carbs_g: 29.2
     fiber_g: 1.7
     sugar_g: 18.5
@@ -190,17 +190,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.5
-    nr: 15.8
-    lim: 18.3
+    nrf: -2.4
+    nr: 15.6
+    lim: 18
     penalties:
-      satFat: 2.6
-      freeSugar: 15.6
+      satFat: 2.7
+      freeSugar: 15.2
       sodium: 0.1
     coverage: 0.97
     energySources:
       - name: "raw honey"
-        pct: 27
+        pct: 29
       - name: "raw walnuts"
         pct: 22
       - name: "extra virgin olive oil"
@@ -219,15 +219,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.605
+    load: 8.606
     ratios:
-      oligos: 0.375
+      oligos: 0.377
       fructose: 8.417
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.065
-      gos_g: 0.042
+      gos_g: 0.043
       excessFructose_g: 1.263
       lactose_g: 0
       sorbitol_g: 0

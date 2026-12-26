@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 15 g tomato paste
@@ -149,27 +149,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 940
-    protein_g: 6.2
+    energyKcal: 218
+    energyKj: 912
+    protein_g: 6
     fat_g: 5.8
-    satFat_g: 0.9
-    carbs_g: 43.1
-    fiber_g: 9
-    sugar_g: 16
+    satFat_g: 1
+    carbs_g: 40.3
+    fiber_g: 8.7
+    sugar_g: 15.1
     sodium_mg: 335
-    availableCarb_g: 33.1
+    availableCarb_g: 30.7
   glycemic:
     gi: 30
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 37
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 0.82
@@ -181,30 +181,30 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 181.1
-    nr: 189.8
-    lim: 8.7
+    nrf: 185.4
+    nr: 194.5
+    lim: 9.1
     penalties:
-      satFat: 2.1
+      satFat: 2.3
       freeSugar: 0.2
-      sodium: 6.5
+      sodium: 6.7
     coverage: 0.82
     energySources:
       - name: "sweet potato"
-        pct: 26
+        pct: 24
       - name: "canned chopped tomatoes"
-        pct: 19
+        pct: 21
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 218
-    vitK: 74
+    vitK: 73
     copper: 57
     vitB6: 56
     vitA: 48
-    vitE: 41
+    vitE: 40
     manganese: 36
     riboflavin: 28
     niacin: 25
@@ -218,7 +218,7 @@ nutrition:
     zinc: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 79.2
+    minimallyProcessedPct: 76.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -230,7 +230,7 @@ nutrition:
     ratios:
       oligos: 11.027
       fructose: 4.275
-      polyols: 0.581
+      polyols: 0.582
       lactose: 0
     perServing:
       fructan_g: 2.098
@@ -251,6 +251,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

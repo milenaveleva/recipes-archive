@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
   - raw: 100 g plain cream cheese
@@ -119,16 +119,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1108
-    protein_g: 9.9
-    fat_g: 12.7
+    energyKcal: 259
+    energyKj: 1083
+    protein_g: 9.6
+    fat_g: 12.5
     satFat_g: 5
-    carbs_g: 29.2
-    fiber_g: 3.6
-    sugar_g: 3
+    carbs_g: 28.7
+    fiber_g: 3.5
+    sugar_g: 2.9
     sodium_mg: 166
-    availableCarb_g: 25.6
+    availableCarb_g: 25.2
   glycemic:
     gi: 60
     gl: 15
@@ -136,7 +136,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 33
   nutriScore:
     grade: C
     points: 4
@@ -151,50 +151,51 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 37.8
-    lim: 12.1
+    nrf: 25.2
+    nr: 37.6
+    lim: 12.4
     penalties:
-      satFat: 9.4
+      satFat: 9.6
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 25
+        pct: 26
       - name: "quick-cooking rolled oats"
-        pct: 16
+        pct: 15
       - name: "plain cream cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 23
     vitK: 20
     iron: 14
-    magnesium: 13
-    selenium: 12
+    selenium: 13
+    magnesium: 12
+    phosphorus: 12
     vitA: 11
     calcium: 11
-    vitE: 10
+    copper: 11
     riboflavin: 10
-    manganese: 10
   processing:
-    minimallyProcessedPct: 66
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 65.7
+    ultraProcessedPct: 4.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.628
+    load: 11.644
     ratios:
-      oligos: 10.979
+      oligos: 10.995
       fructose: 0.903
       polyols: 0
       lactose: 0.396
     perServing:
-      fructan_g: 2.133
+      fructan_g: 2.139
       gos_g: 0.178
       excessFructose_g: 0.135
       lactose_g: 0.396

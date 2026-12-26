@@ -224,19 +224,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 761
-    energyKj: 3183
-    protein_g: 47.6
+    energyKcal: 745
+    energyKj: 3119
+    protein_g: 47.4
     fat_g: 25.3
     satFat_g: 8.5
-    carbs_g: 93.3
+    carbs_g: 92.6
     fiber_g: 20.7
-    sugar_g: 13.9
+    sugar_g: 14.1
     sodium_mg: 1361
-    availableCarb_g: 72.7
+    availableCarb_g: 71.6
   glycemic:
-    gi: 48
-    gl: 35
+    gi: 49
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -256,19 +256,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 56.6
-    lim: 14.8
+    nrf: 42.7
+    nr: 57.7
+    lim: 15.1
     penalties:
-      satFat: 5.6
+      satFat: 5.7
       freeSugar: 1.4
-      sodium: 7.8
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 46
+        pct: 44
       - name: "extra-firm tofu"
-        pct: 21
+        pct: 23
       - name: "green lentils"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -282,7 +282,7 @@ nutrition:
     folate: 70
     phosphorus: 68
     riboflavin: 64
-    iron: 56
+    iron: 57
     zinc: 53
     niacin: 51
     magnesium: 51
@@ -295,7 +295,7 @@ nutrition:
     vitK: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 30.5
+    minimallyProcessedPct: 30.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -303,19 +303,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.368
+    load: 20.636
     ratios:
       oligos: 17.909
-      fructose: 2.688
-      polyols: 0.756
-      lactose: 1.474
+      fructose: 2.544
+      polyols: 0.65
+      lactose: 2.26
     perServing:
       fructan_g: 3.169
       gos_g: 0.849
-      excessFructose_g: 0.403
-      lactose_g: 1.474
+      excessFructose_g: 0.382
+      lactose_g: 2.26
       sorbitol_g: 0.029
-      mannitol_g: 0.273
+      mannitol_g: 0.231
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -326,8 +326,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

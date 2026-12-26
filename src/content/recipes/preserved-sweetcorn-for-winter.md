@@ -36,18 +36,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 58
-    energyKj: 243
-    protein_g: 2.2
-    fat_g: 0.9
+    energyKj: 244
+    protein_g: 2
+    fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 12.6
+    carbs_g: 11.4
     fiber_g: 1.3
-    sugar_g: 4.2
+    sugar_g: 3.8
     sodium_mg: 296
-    availableCarb_g: 11.3
+    availableCarb_g: 10.1
   glycemic:
     gi: 53
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
@@ -66,13 +66,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.7
-    nr: 43.8
-    lim: 24
+    nrf: 18.5
+    nr: 42.2
+    lim: 23.7
     penalties:
-      satFat: 1.9
+      satFat: 1.7
       freeSugar: 0
-      sodium: 22.2
+      sodium: 22
     coverage: 1
     energySources:
       - name: "sweet corn"

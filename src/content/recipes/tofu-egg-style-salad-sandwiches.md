@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1166
+    energyKcal: 280
+    energyKj: 1170
     protein_g: 22.3
     fat_g: 9.9
     satFat_g: 1.8
-    carbs_g: 28.1
+    carbs_g: 28.3
     fiber_g: 5.8
-    sugar_g: 4.4
+    sugar_g: 4.3
     sodium_mg: 388
-    availableCarb_g: 22.3
+    availableCarb_g: 22.5
   glycemic:
     gi: 58
     gl: 13
@@ -131,7 +131,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -2
@@ -146,19 +146,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54
-    nr: 64.7
+    nrf: 53.8
+    nr: 64.5
     lim: 10.7
     penalties:
       satFat: 3.1
       freeSugar: 1.5
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 51
+        pct: 48
       - name: "firm tofu"
-        pct: 39
+        pct: 42
       - name: "Greek yogurt"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,32 +182,31 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 10.2
-    ultraProcessedPct: 50.6
+    ultraProcessedPct: 48.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.73
+    load: 5.789
     ratios:
-      oligos: 1.887
-      fructose: 4.568
-      polyols: 0.042
-      lactose: 0.353
+      oligos: 1.89
+      fructose: 4.571
+      polyols: 0.004
+      lactose: 0.539
     perServing:
       fructan_g: 0.274
       gos_g: 0.241
-      excessFructose_g: 0.685
-      lactose_g: 0.353
+      excessFructose_g: 0.686
+      lactose_g: 0.539
       sorbitol_g: 0
-      mannitol_g: 0.008
+      mannitol_g: 0.001
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables

@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 728
+    energyKcal: 176
+    energyKj: 736
     protein_g: 3.2
     fat_g: 7.1
     satFat_g: 2.4
@@ -130,20 +130,20 @@ nutrition:
     score: 1
     band: poor
     nrf: 1.6
-    nr: 24.9
-    lim: 23.3
+    nr: 24.7
+    lim: 23.1
     penalties:
       satFat: 6.8
-      freeSugar: 16.3
+      freeSugar: 16.2
       sodium: 0.1
     coverage: 0.62
     energySources:
       - name: "cocoa puffed crispbreads"
-        pct: 35
+        pct: 34
       - name: "dark chocolate"
-        pct: 23
+        pct: 22
       - name: "honey"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,8 +151,8 @@ nutrition:
     manganese: 20
     magnesium: 12
   processing:
-    minimallyProcessedPct: 76.9
-    ultraProcessedPct: 23.1
+    minimallyProcessedPct: 77.9
+    ultraProcessedPct: 22.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 20 g coriander, fresh
@@ -132,24 +132,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 987
-    protein_g: 5.7
-    fat_g: 12.2
-    satFat_g: 1.9
-    carbs_g: 31.7
-    fiber_g: 4.1
-    sugar_g: 11.1
+    energyKcal: 239
+    energyKj: 1002
+    protein_g: 5.3
+    fat_g: 12.1
+    satFat_g: 2.1
+    carbs_g: 29.4
+    fiber_g: 3.9
+    sugar_g: 10.4
     sodium_mg: 715
-    availableCarb_g: 27.6
+    availableCarb_g: 25.5
   glycemic:
-    gi: 46
-    gl: 12
+    gi: 45
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 1
@@ -157,24 +157,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 3
     band: low
-    nrf: 24.3
-    nr: 42
-    lim: 17.7
+    nrf: 22.4
+    nr: 40.1
+    lim: 17.8
     penalties:
-      satFat: 4.1
+      satFat: 4.3
       freeSugar: 0.5
-      sodium: 13.2
+      sodium: 13
     coverage: 1
     energySources:
       - name: "sweet corn"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 38
       - name: "onion"
@@ -189,15 +189,15 @@ nutrition:
     vitC: 16
     niacin: 16
     copper: 15
-    vitE: 14
     vitB6: 14
+    vitE: 13
     folate: 13
     magnesium: 13
     riboflavin: 12
     phosphorus: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 95.1
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -205,15 +205,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.581
+    load: 14.589
     ratios:
-      oligos: 12.991
+      oligos: 12.999
       fructose: 0.281
       polyols: 2.899
       lactose: 0
     perServing:
       fructan_g: 2.452
-      gos_g: 0.146
+      gos_g: 0.148
       excessFructose_g: 0.042
       lactose_g: 0
       sorbitol_g: 0.58

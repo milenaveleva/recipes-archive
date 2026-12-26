@@ -117,7 +117,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
   - raw: 50 g green peas
@@ -181,19 +181,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 835
-    protein_g: 11.7
-    fat_g: 9.7
+    energyKcal: 201
+    energyKj: 843
+    protein_g: 11.4
+    fat_g: 9.6
     satFat_g: 5.9
-    carbs_g: 20.6
-    fiber_g: 4.4
-    sugar_g: 9.4
-    sodium_mg: 1102
-    availableCarb_g: 15.4
+    carbs_g: 19.6
+    fiber_g: 4.1
+    sugar_g: 9
+    sodium_mg: 1101
+    availableCarb_g: 14.8
   glycemic:
-    gi: 36
-    gl: 6
+    gi: 35
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
@@ -213,31 +213,31 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.1
-    nr: 112.5
-    lim: 40.4
+    nrf: 72
+    nr: 112.1
+    lim: 40
     penalties:
-      satFat: 14.9
+      satFat: 14.7
       freeSugar: 1.6
-      sodium: 24
+      sodium: 23.8
     coverage: 1
     energySources:
       - name: "marinated tofu"
-        pct: 31
+        pct: 33
       - name: "reduced-fat coconut milk"
-        pct: 27
+        pct: 28
       - name: "parsley roots"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 94
+    vitC: 95
     manganese: 41
     copper: 38
     vitK: 23
-    iron: 20
     magnesium: 20
     vitB6: 19
+    iron: 19
     calcium: 17
     selenium: 17
     potassium: 16
@@ -247,31 +247,31 @@ nutrition:
     thiamin: 12
     pantothenicAcid: 12
     zinc: 12
+    vitA: 11
+    vitE: 11
     niacin: 11
-    vitA: 10
-    vitE: 10
   processing:
-    minimallyProcessedPct: 36.3
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 33.7
+    ultraProcessedPct: 2.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.491
+    load: 10.019
     ratios:
-      oligos: 9.252
-      fructose: 1.477
-      polyols: 0.966
+      oligos: 9.256
+      fructose: 1.235
+      polyols: 0.255
       lactose: 0.035
     perServing:
       fructan_g: 1.688
-      gos_g: 0.211
-      excessFructose_g: 0.222
+      gos_g: 0.212
+      excessFructose_g: 0.185
       lactose_g: 0.035
-      sorbitol_g: 0.086
-      mannitol_g: 0.3
+      sorbitol_g: 0.081
+      mannitol_g: 0.021
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -281,9 +281,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

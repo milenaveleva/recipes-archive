@@ -61,16 +61,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 446
+    energyKcal: 108
+    energyKj: 453
     protein_g: 4
     fat_g: 6.6
     satFat_g: 0.8
-    carbs_g: 9.3
+    carbs_g: 9
     fiber_g: 1.5
-    sugar_g: 7.2
+    sugar_g: 6.9
     sodium_mg: 33
-    availableCarb_g: 7.8
+    availableCarb_g: 7.5
   glycemic:
     gi: 51
     gl: 4
@@ -78,7 +78,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 72
   nutriScore:
     grade: C
     points: 4
@@ -86,27 +86,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.1
-    nr: 56
-    lim: 15.9
+    nrf: 39.4
+    nr: 54.9
+    lim: 15.5
     penalties:
-      satFat: 3.8
-      freeSugar: 10.7
-      sodium: 1.4
+      satFat: 3.7
+      freeSugar: 10.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "sliced almonds"
-        pct: 58
+        pct: 59
       - name: "honey"
-        pct: 19
+        pct: 20
       - name: "eggs"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,10 +141,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

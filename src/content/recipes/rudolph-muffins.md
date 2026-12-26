@@ -110,7 +110,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 124
-    energyKj: 519
+    energyKj: 521
     protein_g: 2.5
     fat_g: 6
     satFat_g: 1
@@ -140,11 +140,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 35.4
-    lim: 11.4
+    nrf: 23.9
+    nr: 35.3
+    lim: 11.3
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 5.9
       sodium: 1.3
     coverage: 0.98
@@ -152,9 +152,9 @@ nutrition:
       - name: "sunflower oil"
         pct: 33
       - name: "whole-wheat flour"
-        pct: 27
+        pct: 26
       - name: "ripe bananas"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,26 +162,26 @@ nutrition:
     vitE: 14
     copper: 14
   processing:
-    minimallyProcessedPct: 93.8
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 3.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.849
+    load: 1.863
     ratios:
       oligos: 0.795
       fructose: 1.45
-      polyols: 0
+      polyols: 0.014
       lactose: 0.003
     perServing:
       fructan_g: 0.17
       gos_g: 0.035
       excessFructose_g: 0.217
       lactose_g: 0.003
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

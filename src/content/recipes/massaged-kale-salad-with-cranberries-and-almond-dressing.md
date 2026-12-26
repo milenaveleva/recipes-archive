@@ -121,24 +121,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1167
+    energyKcal: 281
+    energyKj: 1176
     protein_g: 12
     fat_g: 14.5
     satFat_g: 1.3
-    carbs_g: 33.7
-    fiber_g: 14.1
+    carbs_g: 32.8
+    fiber_g: 14.3
     sugar_g: 14.9
     sodium_mg: 77
-    availableCarb_g: 19.5
+    availableCarb_g: 18.5
   glycemic:
-    gi: 38
+    gi: 39
     gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -6
@@ -153,8 +153,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 154.4
-    nr: 158.1
+    nrf: 153.3
+    nr: 157
     lim: 3.7
     penalties:
       satFat: 2.3
@@ -163,11 +163,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "almond butter"
-        pct: 35
+        pct: 36
       - name: "sunflower seeds"
         pct: 18
       - name: "kale"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -198,16 +198,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.303
+    load: 10.298
     ratios:
       oligos: 9.653
-      fructose: 0.362
+      fructose: 0.352
       polyols: 0.94
       lactose: 0
     perServing:
       fructan_g: 1.9
       gos_g: 0.096
-      excessFructose_g: 0.054
+      excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0.188
       mannitol_g: 0
@@ -215,12 +215,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

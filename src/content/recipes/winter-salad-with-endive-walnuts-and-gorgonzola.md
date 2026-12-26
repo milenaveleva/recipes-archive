@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 50 ml sunflower or grapeseed oil
@@ -116,24 +116,24 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 575
-    energyKj: 2407
+    energyKcal: 579
+    energyKj: 2421
     protein_g: 12.3
     fat_g: 51
-    satFat_g: 10.5
+    satFat_g: 10.7
     carbs_g: 21
     fiber_g: 4.7
     sugar_g: 12.9
     sodium_mg: 346
-    availableCarb_g: 14.8
+    availableCarb_g: 14
   glycemic:
-    gi: 36
+    gi: 35
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: C
     points: 6
@@ -148,16 +148,16 @@ nutrition:
     score: 2
     band: poor
     nrf: 15.5
-    nr: 28.9
-    lim: 13.4
+    nr: 29
+    lim: 13.5
     penalties:
-      satFat: 9.1
+      satFat: 9.3
       freeSugar: 1.6
       sodium: 2.6
     coverage: 0.83
     energySources:
       - name: "walnuts"
-        pct: 31
+        pct: 30
       - name: "gorgonzola or another blue cheese"
         pct: 21
       - name: "extra virgin olive oil"
@@ -166,7 +166,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 55
-    vitE: 50
+    vitE: 52
     manganese: 43
     phosphorus: 18
     riboflavin: 17
@@ -191,18 +191,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.841
+    load: 29.61
     ratios:
       oligos: 0.719
       fructose: 20.971
-      polyols: 8.51
+      polyols: 8.279
       lactose: 0
     perServing:
       fructan_g: 0.127
       gos_g: 0.058
       excessFructose_g: 3.146
       lactose_g: 0
-      sorbitol_g: 1.702
+      sorbitol_g: 1.656
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -211,11 +211,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Taiwan FDA Food Nutrition Database

@@ -33,7 +33,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -78,7 +78,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g Kalamata olives, pitted and chopped
@@ -122,24 +122,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2040
-    protein_g: 13.3
-    fat_g: 22.6
-    satFat_g: 2.9
-    carbs_g: 63.7
-    fiber_g: 10.2
-    sugar_g: 6.5
-    sodium_mg: 691
-    availableCarb_g: 53.5
+    energyKcal: 478
+    energyKj: 2000
+    protein_g: 12.9
+    fat_g: 22.2
+    satFat_g: 3.1
+    carbs_g: 61.7
+    fiber_g: 9.8
+    sugar_g: 7
+    sodium_mg: 690
+    availableCarb_g: 51.9
   glycemic:
-    gi: 48
-    gl: 26
+    gi: 47
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 1
@@ -154,44 +154,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 50.7
-    lim: 9.3
+    nrf: 44
+    nr: 53.6
+    lim: 9.6
     penalties:
-      satFat: 3
+      satFat: 3.2
       freeSugar: 0.1
-      sodium: 6.2
-    coverage: 1
+      sodium: 6.3
+    coverage: 0.99
     energySources:
       - name: "quinoa"
-        pct: 58
+        pct: 56
       - name: "extra-virgin olive oil"
         pct: 20
       - name: "Kalamata olives"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 191
     manganese: 84
     copper: 67
-    vitC: 44
+    vitC: 48
     magnesium: 44
     folate: 38
+    vitE: 33
     phosphorus: 33
-    iron: 30
-    vitE: 29
     vitB6: 29
+    iron: 29
     zinc: 28
     thiamin: 26
     riboflavin: 23
-    potassium: 20
+    potassium: 21
     pantothenicAcid: 18
+    vitA: 13
     selenium: 13
     choline: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 85.7
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -199,19 +200,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.993
+    load: 4.904
     ratios:
-      oligos: 3.803
+      oligos: 3.806
       fructose: 1.921
-      polyols: 0.459
+      polyols: 0.274
       lactose: 0
     perServing:
-      fructan_g: 0.637
+      fructan_g: 0.638
       gos_g: 0.235
       excessFructose_g: 0.288
       lactose_g: 0
       sorbitol_g: 0.029
-      mannitol_g: 0.155
+      mannitol_g: 0.081
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -219,11 +220,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

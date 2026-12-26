@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 541
-    energyKj: 2265
+    energyKcal: 568
+    energyKj: 2377
     protein_g: 39
     fat_g: 39.4
     satFat_g: 5.1
@@ -136,24 +136,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 7
     band: high
-    nrf: 53.8
-    nr: 69.3
-    lim: 15.5
+    nrf: 49.6
+    nr: 64.4
+    lim: 14.8
     penalties:
-      satFat: 4.7
-      freeSugar: 1.6
-      sodium: 9.2
+      satFat: 4.5
+      freeSugar: 1.5
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 53
+        pct: 54
       - name: "sunflower oil"
         pct: 22
       - name: "toasted sesame oil"
@@ -167,7 +167,6 @@ nutrition:
     vitK: 85
     selenium: 69
     iron: 52
-    vitE: 41
     magnesium: 40
     riboflavin: 39
     phosphorus: 39
@@ -175,10 +174,11 @@ nutrition:
     folate: 34
     thiamin: 33
     vitB6: 32
+    vitE: 31
     potassium: 18
     niacin: 17
   processing:
-    minimallyProcessedPct: 41.9
+    minimallyProcessedPct: 41
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -186,16 +186,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.72
+    load: 12.695
     ratios:
       oligos: 11.529
-      fructose: 2.134
+      fructose: 2.084
       polyols: 0.249
       lactose: 0
     perServing:
       fructan_g: 2.043
       gos_g: 0.452
-      excessFructose_g: 0.32
+      excessFructose_g: 0.313
       lactose_g: 0
       sorbitol_g: 0.05
       mannitol_g: 0

@@ -128,7 +128,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.25
+    eatenFraction: 0.261
     cooking: fried
   - raw: 200 g plant-based sour cream
     group: To serve
@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 396
-    energyKj: 1659
-    protein_g: 18.3
-    fat_g: 19.2
+    energyKcal: 381
+    energyKj: 1595
+    protein_g: 17.7
+    fat_g: 19.4
     satFat_g: 7.3
-    carbs_g: 39.2
-    fiber_g: 7.6
-    sugar_g: 9.5
+    carbs_g: 37.7
+    fiber_g: 7.4
+    sugar_g: 8.8
     sodium_mg: 438
-    availableCarb_g: 31.2
+    availableCarb_g: 30
   glycemic:
     gi: 55
     gl: 17
@@ -158,7 +158,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 72
   nutriScore:
     grade: B
     points: 1
@@ -173,21 +173,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.3
-    nr: 78.7
-    lim: 14.4
+    nrf: 65.4
+    nr: 80.5
+    lim: 15
     penalties:
-      satFat: 9.2
+      satFat: 9.5
       freeSugar: 0.5
-      sodium: 4.8
+      sodium: 5
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 25
+        pct: 26
       - name: "whole-wheat breadcrumbs"
         pct: 16
       - name: "sunflower oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,7 +196,7 @@ nutrition:
     manganese: 56
     selenium: 38
     vitC: 35
-    vitE: 35
+    vitE: 32
     copper: 29
     phosphorus: 28
     riboflavin: 25
@@ -213,39 +213,38 @@ nutrition:
     choline: 16
     folate: 15
   processing:
-    minimallyProcessedPct: 53.7
-    ultraProcessedPct: 21.5
+    minimallyProcessedPct: 53.3
+    ultraProcessedPct: 21.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.369
+    load: 11.117
     ratios:
-      oligos: 8.585
-      fructose: 2.414
-      polyols: 3.061
+      oligos: 8.597
+      fructose: 2.081
+      polyols: 2.867
       lactose: 0.093
     perServing:
-      fructan_g: 1.563
+      fructan_g: 1.565
       gos_g: 0.285
-      excessFructose_g: 0.362
+      excessFructose_g: 0.312
       lactose_g: 0.093
-      sorbitol_g: 0.002
-      mannitol_g: 0.61
+      sorbitol_g: 0.11
+      mannitol_g: 1.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp balsamic vinegar
@@ -132,27 +132,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2775
-    protein_g: 24
-    fat_g: 27.8
-    satFat_g: 4.9
-    carbs_g: 88.5
-    fiber_g: 15.3
+    energyKcal: 654
+    energyKj: 2738
+    protein_g: 23.3
+    fat_g: 27.7
+    satFat_g: 5.1
+    carbs_g: 85.5
+    fiber_g: 15
     sugar_g: 17.3
-    sodium_mg: 195
-    availableCarb_g: 73.1
+    sodium_mg: 194
+    availableCarb_g: 70.4
   glycemic:
     gi: 57
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 2
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -164,19 +164,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.9
-    nr: 59.3
-    lim: 5.4
+    nrf: 53.7
+    nr: 59.4
+    lim: 5.6
     penalties:
-      satFat: 3.7
+      satFat: 3.9
       freeSugar: 0.4
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 42
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "walnuts"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,13 +197,13 @@ nutrition:
     folate: 26
     pantothenicAcid: 25
     riboflavin: 22
-    vitE: 21
     calcium: 21
+    vitE: 19
     selenium: 19
     choline: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 92.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,7 +215,7 @@ nutrition:
     ratios:
       oligos: 6.513
       fructose: 13.65
-      polyols: 0.795
+      polyols: 0.796
       lactose: 0.014
     perServing:
       fructan_g: 1.38

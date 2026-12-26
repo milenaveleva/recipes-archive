@@ -148,7 +148,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground nutmeg
@@ -176,7 +176,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp ground black pepper
@@ -191,24 +191,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2897
-    protein_g: 27.5
+    energyKcal: 682
+    energyKj: 2854
+    protein_g: 27
     fat_g: 27.1
-    satFat_g: 8.4
-    carbs_g: 93.7
+    satFat_g: 8.6
+    carbs_g: 91
     fiber_g: 16.6
-    sugar_g: 18.2
-    sodium_mg: 720
-    availableCarb_g: 77
+    sugar_g: 18.1
+    sodium_mg: 719
+    availableCarb_g: 74.2
   glycemic:
     gi: 46
-    gl: 36
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 1
@@ -223,19 +223,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 44.3
-    lim: 10.6
+    nrf: 34.2
+    nr: 45.1
+    lim: 10.9
     penalties:
-      satFat: 6
+      satFat: 6.3
       freeSugar: 0
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "grated parmesan"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -249,9 +249,9 @@ nutrition:
     vitK: 42
     magnesium: 41
     zinc: 41
-    thiamin: 37
+    vitE: 37
+    thiamin: 36
     vitB6: 36
-    vitE: 35
     riboflavin: 34
     pantothenicAcid: 33
     calcium: 31
@@ -262,26 +262,26 @@ nutrition:
     vitA: 14
     vitB12: 13
   processing:
-    minimallyProcessedPct: 70.5
+    minimallyProcessedPct: 69.9
     ultraProcessedPct: 5.5
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.286
+    load: 8.891
     ratios:
-      oligos: 7.257
+      oligos: 7.258
       fructose: 3.116
-      polyols: 0.917
-      lactose: 0.025
+      polyols: 0.001
+      lactose: 0.15
     perServing:
       fructan_g: 1.462
       gos_g: 0.152
       excessFructose_g: 0.467
-      lactose_g: 0.025
-      sorbitol_g: 0.183
+      lactose_g: 0.15
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

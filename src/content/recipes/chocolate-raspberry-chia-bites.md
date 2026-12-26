@@ -57,13 +57,13 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 363
+    energyKcal: 84
+    energyKj: 353
     protein_g: 1.4
     fat_g: 5.5
     satFat_g: 2.6
@@ -93,29 +93,29 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.4
-    nr: 44.7
-    lim: 24.3
+    nrf: 21
+    nr: 46.1
+    lim: 25
     penalties:
-      satFat: 14.8
-      freeSugar: 9.3
+      satFat: 15.3
+      freeSugar: 9.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 69
+        pct: 68
       - name: "chia seeds"
         pct: 11
       - name: "frozen raspberries"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 25
     manganese: 17
   processing:
-    minimallyProcessedPct: 31.1
-    ultraProcessedPct: 68.9
+    minimallyProcessedPct: 31.6
+    ultraProcessedPct: 68.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

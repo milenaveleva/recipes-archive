@@ -174,19 +174,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2885
-    protein_g: 25.9
-    fat_g: 16.8
+    energyKcal: 666
+    energyKj: 2787
+    protein_g: 25.2
+    fat_g: 16.6
     satFat_g: 6.3
-    carbs_g: 115.4
-    fiber_g: 13.3
-    sugar_g: 9.9
+    carbs_g: 110.6
+    fiber_g: 13.1
+    sugar_g: 9.7
     sodium_mg: 204
-    availableCarb_g: 102.1
+    availableCarb_g: 97.5
   glycemic:
     gi: 52
-    gl: 53
+    gl: 50
     giBand: low
     glBand: high
     glBasis: meal
@@ -206,19 +206,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 42
-    lim: 5.9
+    nrf: 36.4
+    nr: 42.5
+    lim: 6.1
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 41
+        pct: 40
       - name: "red lentils"
-        pct: 32
+        pct: 31
       - name: "sunflower oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -233,7 +233,7 @@ nutrition:
     phosphorus: 39
     zinc: 38
     vitB6: 35
-    vitE: 33
+    vitE: 28
     vitC: 27
     folate: 27
     selenium: 27
@@ -242,7 +242,7 @@ nutrition:
     vitK: 19
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 88.1
+    minimallyProcessedPct: 86.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -250,16 +250,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.022
+    load: 14.003
     ratios:
-      oligos: 12.138
-      fructose: 3.768
-      polyols: 0
+      oligos: 12.135
+      fructose: 3.735
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 2.056
+      fructan_g: 2.055
       gos_g: 0.692
-      excessFructose_g: 0.565
+      excessFructose_g: 0.56
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 113 g honey
@@ -112,15 +112,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 605
-    energyKj: 2531
+    energyKcal: 601
+    energyKj: 2513
     protein_g: 12.7
-    fat_g: 27.1
-    satFat_g: 4
+    fat_g: 27
+    satFat_g: 4.4
     carbs_g: 81.9
     fiber_g: 9.2
     sugar_g: 32.1
-    sodium_mg: 141
+    sodium_mg: 140
     availableCarb_g: 71.1
   glycemic:
     gi: 67
@@ -143,35 +143,35 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 27.8
-    lim: 10.7
+    nrf: 17.4
+    nr: 28.5
+    lim: 11.1
     penalties:
-      satFat: 3.3
+      satFat: 3.6
       freeSugar: 6.4
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 35
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 112
-    copper: 43
+    copper: 44
     selenium: 36
     phosphorus: 34
-    vitE: 29
+    vitE: 32
     thiamin: 25
     niacin: 24
     magnesium: 24
     zinc: 23
-    vitK: 20
-    iron: 19
+    vitK: 19
+    iron: 18
     riboflavin: 14
     pantothenicAcid: 13
     vitB6: 13
@@ -207,6 +207,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

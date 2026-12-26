@@ -47,13 +47,13 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 344
+    energyKcal: 80
+    energyKj: 336
     protein_g: 1.2
     fat_g: 5.5
     satFat_g: 2.8
@@ -83,17 +83,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.2
-    nr: 33.1
-    lim: 22.9
+    nrf: 10.4
+    nr: 34
+    lim: 23.6
     penalties:
-      satFat: 16.8
-      freeSugar: 5.8
+      satFat: 17.3
+      freeSugar: 6
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 73
+        pct: 72
       - name: "sweet cherries"
         pct: 11
       - name: "extra virgin olive oil"
@@ -103,33 +103,33 @@ nutrition:
   micronutrients:
     copper: 21
   processing:
-    minimallyProcessedPct: 27.3
-    ultraProcessedPct: 72.7
+    minimallyProcessedPct: 28.1
+    ultraProcessedPct: 71.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.688
+    load: 1.305
     ratios:
       oligos: 0.2
       fructose: 0
-      polyols: 1.47
+      polyols: 1.087
       lactose: 0.236
     perServing:
       fructan_g: 0.04
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0.236
-      sorbitol_g: 0.294
+      sorbitol_g: 0.217
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

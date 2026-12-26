@@ -23,7 +23,7 @@ ingredients:
     note: divided
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 910 g aubergine, trimmed and cut into 6 mm rounds
@@ -79,18 +79,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1143
-    protein_g: 14
+    energyKcal: 266
+    energyKj: 1113
+    protein_g: 13.4
     fat_g: 17.4
-    satFat_g: 6.5
+    satFat_g: 6.6
     carbs_g: 16.6
     fiber_g: 5.2
     sugar_g: 10
     sodium_mg: 431
     availableCarb_g: 11.3
   glycemic:
-    gi: 30
+    gi: 31
     gl: 3
     giBand: low
     glBand: low
@@ -111,19 +111,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 56.2
-    lim: 21.4
+    nrf: 35.4
+    nr: 57.7
+    lim: 22.2
     penalties:
-      satFat: 11.9
-      freeSugar: 2.7
-      sodium: 6.9
+      satFat: 12.4
+      freeSugar: 2.8
+      sodium: 7
     coverage: 1
     energySources:
       - name: "part-skim mozzarella"
-        pct: 30
+        pct: 31
       - name: "garlic-infused olive oil"
-        pct: 22
+        pct: 23
       - name: "grated Parmesan"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -131,7 +131,7 @@ nutrition:
   micronutrients:
     calcium: 30
     niacin: 29
-    vitE: 26
+    vitE: 27
     phosphorus: 25
     vitK: 23
     selenium: 22
@@ -146,7 +146,7 @@ nutrition:
     magnesium: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 32.4
+    minimallyProcessedPct: 32.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -154,24 +154,25 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.811
+    load: 1.545
     ratios:
       oligos: 1.331
       fructose: 0
-      polyols: 0.626
-      lactose: 0.334
+      polyols: 0
+      lactose: 0.428
     perServing:
       fructan_g: 0.377
       gos_g: 0.022
       excessFructose_g: 0
-      lactose_g: 0.334
-      sorbitol_g: 0.125
+      lactose_g: 0.428
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

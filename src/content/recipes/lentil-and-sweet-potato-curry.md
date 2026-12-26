@@ -231,24 +231,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1268
-    protein_g: 14.8
-    fat_g: 6.2
+    energyKcal: 291
+    energyKj: 1219
+    protein_g: 14.5
+    fat_g: 6.1
     satFat_g: 0.7
-    carbs_g: 51.5
-    fiber_g: 8.9
-    sugar_g: 8.2
+    carbs_g: 48.9
+    fiber_g: 8.7
+    sugar_g: 7.8
     sodium_mg: 337
-    availableCarb_g: 42.6
+    availableCarb_g: 40.1
   glycemic:
     gi: 39
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -263,21 +263,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.1
-    nr: 76.3
-    lim: 6.3
+    nrf: 72.5
+    nr: 79
+    lim: 6.5
     penalties:
       satFat: 1.1
-      freeSugar: 0.3
-      sodium: 4.8
+      freeSugar: 0.4
+      sodium: 5
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 37
+        pct: 36
       - name: "sweet potato"
-        pct: 24
+        pct: 23
       - name: "hemp seeds"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -300,7 +300,7 @@ nutrition:
     vitE: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -308,16 +308,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.02
+    load: 13.018
     ratios:
-      oligos: 12.585
-      fructose: 0.858
-      polyols: 0.006
+      oligos: 12.587
+      fructose: 0.848
+      polyols: 0.007
       lactose: 0.007
     perServing:
       fructan_g: 2.256
-      gos_g: 0.461
-      excessFructose_g: 0.129
+      gos_g: 0.462
+      excessFructose_g: 0.127
       lactose_g: 0.007
       sorbitol_g: 0.001
       mannitol_g: 0

@@ -161,19 +161,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2183
-    protein_g: 21.4
-    fat_g: 7.9
+    energyKcal: 498
+    energyKj: 2084
+    protein_g: 20.8
+    fat_g: 7.8
     satFat_g: 1.1
-    carbs_g: 98.8
-    fiber_g: 15.8
-    sugar_g: 11.7
+    carbs_g: 94.5
+    fiber_g: 15.6
+    sugar_g: 11.2
     sodium_mg: 265
-    availableCarb_g: 80.8
+    availableCarb_g: 77.4
   glycemic:
     gi: 45
-    gl: 37
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
@@ -181,7 +181,7 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: A
-    points: -6
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -193,17 +193,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.6
-    nr: 57.2
-    lim: 3.6
+    nrf: 55.2
+    nr: 58.9
+    lim: 3.7
     penalties:
       satFat: 1.1
       freeSugar: 0.3
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 34
+        pct: 33
       - name: "whole-grain cornmeal"
         pct: 33
       - name: "sunflower oil"
@@ -227,11 +227,11 @@ nutrition:
     vitC: 32
     magnesium: 31
     potassium: 29
-    vitE: 26
     selenium: 26
+    vitE: 23
     choline: 19
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 93.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -239,19 +239,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.762
+    load: 16.308
     ratios:
-      oligos: 11.94
-      fructose: 2.648
-      polyols: 4.997
+      oligos: 11.946
+      fructose: 3.092
+      polyols: 5.631
       lactose: 0
     perServing:
-      fructan_g: 2.08
+      fructan_g: 2.081
       gos_g: 0.54
-      excessFructose_g: 0.397
+      excessFructose_g: 0.464
       lactose_g: 0
-      sorbitol_g: 0.187
-      mannitol_g: 1.812
+      sorbitol_g: 0.164
+      mannitol_g: 2.088
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -259,7 +259,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

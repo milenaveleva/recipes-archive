@@ -32,7 +32,7 @@ ingredients:
     note: for the dough
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 15 tbsp extra virgin olive oil, for laminating
@@ -43,7 +43,7 @@ ingredients:
     note: for laminating
     grams: 202.5
     milliliters: 221.802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 300 ml oat milk, unsweetened
@@ -142,15 +142,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1744
+    energyKcal: 413
+    energyKj: 1730
     protein_g: 10.3
     fat_g: 24.7
-    satFat_g: 5.2
+    satFat_g: 5.5
     carbs_g: 40
     fiber_g: 5
     sugar_g: 10.4
-    sodium_mg: 43
+    sodium_mg: 42
     availableCarb_g: 35
   glycemic:
     gi: 65
@@ -173,26 +173,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 25.3
-    lim: 10.1
+    nrf: 15.4
+    nr: 26
+    lim: 10.6
     penalties:
-      satFat: 6.2
+      satFat: 6.6
       freeSugar: 3.5
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 34
-      - name: "quark"
+        pct: 32
+      - name: "honey"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 66
-    vitE: 26
+    vitE: 28
     copper: 24
     thiamin: 20
     selenium: 20
@@ -202,10 +202,10 @@ nutrition:
     zinc: 14
     vitK: 12
     folate: 12
-    iron: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 87.8
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 8.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -214,7 +214,7 @@ nutrition:
     lowFodmap: false
     load: 4.874
     ratios:
-      oligos: 2.204
+      oligos: 2.205
       fructose: 3.358
       polyols: 0.038
       lactose: 0.75

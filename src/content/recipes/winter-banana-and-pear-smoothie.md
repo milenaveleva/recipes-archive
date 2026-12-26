@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 g almond butter
@@ -95,19 +95,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 521
-    energyKj: 2180
+    energyKcal: 528
+    energyKj: 2210
     protein_g: 5.9
     fat_g: 36.3
-    satFat_g: 8.8
+    satFat_g: 9.2
     carbs_g: 52.4
     fiber_g: 12.4
     sugar_g: 26.8
     sodium_mg: 101
-    availableCarb_g: 37
+    availableCarb_g: 35.4
   glycemic:
-    gi: 42
-    gl: 16
+    gi: 43
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
@@ -126,31 +126,31 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
+    nrf: 24.8
     nr: 36.6
-    lim: 11.6
+    lim: 11.8
     penalties:
-      satFat: 8.5
+      satFat: 8.7
       freeSugar: 2.3
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "almond butter"
         pct: 18
       - name: "pear"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 92
-    vitE: 51
+    vitE: 54
     copper: 49
     magnesium: 24
     vitB6: 22
     riboflavin: 20
-    vitK: 18
+    vitK: 17
     vitC: 16
     iron: 16
     potassium: 15
@@ -160,7 +160,7 @@ nutrition:
     folate: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 86.6
+    minimallyProcessedPct: 86.1
     ultraProcessedPct: 3.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -168,28 +168,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 55.783
+    load: 55.38
     ratios:
       oligos: 2.076
       fructose: 37.723
-      polyols: 17.022
+      polyols: 16.619
       lactose: 0
     perServing:
       fructan_g: 0.439
       gos_g: 0.047
       excessFructose_g: 5.659
       lactose_g: 0
-      sorbitol_g: 3.404
+      sorbitol_g: 3.324
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

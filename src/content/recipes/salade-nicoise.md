@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 162
     milliliters: 177.4416
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 60 ml white wine vinegar
@@ -121,7 +121,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 142
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 280 g tuna canned in oil, drained
@@ -164,24 +164,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2275
-    protein_g: 22.8
+    energyKcal: 534
+    energyKj: 2235
+    protein_g: 22.6
     fat_g: 38.4
-    satFat_g: 6.1
-    carbs_g: 28.8
-    fiber_g: 5.2
+    satFat_g: 6.6
+    carbs_g: 27
+    fiber_g: 4.9
     sugar_g: 4.2
-    sodium_mg: 878
-    availableCarb_g: 23.6
+    sodium_mg: 877
+    availableCarb_g: 22.1
   glycemic:
-    gi: 52
-    gl: 12
+    gi: 50
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 72
   nutriScore:
     grade: B
     points: 2
@@ -196,32 +196,32 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 42.8
-    lim: 12.7
+    nrf: 31.3
+    nr: 44.6
+    lim: 13.3
     penalties:
-      satFat: 5.6
+      satFat: 6.2
       freeSugar: 0
-      sodium: 7
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 44
+        pct: 45
       - name: "tuna canned in oil"
-        pct: 17
+        pct: 18
       - name: "small waxy potatoes"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 90
-    vitK: 88
+    vitK: 87
     vitB12: 57
+    vitE: 44
     vitB6: 42
-    vitE: 39
-    vitC: 36
+    vitC: 37
     copper: 35
-    iron: 29
+    iron: 28
     riboflavin: 27
     phosphorus: 24
     niacin: 23
@@ -229,13 +229,13 @@ nutrition:
     folate: 21
     choline: 21
     potassium: 20
-    vitA: 18
+    vitA: 19
     magnesium: 18
     manganese: 18
     zinc: 17
     thiamin: 15
   processing:
-    minimallyProcessedPct: 74.9
+    minimallyProcessedPct: 74.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -243,9 +243,9 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.185
+    load: 1.186
     ratios:
-      oligos: 0.257
+      oligos: 0.258
       fructose: 0.696
       polyols: 0.361
       lactose: 0
@@ -260,11 +260,10 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

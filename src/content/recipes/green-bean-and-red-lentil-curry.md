@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -153,24 +153,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 677
-    energyKj: 2835
-    protein_g: 23.5
-    fat_g: 19.7
+    energyKcal: 658
+    energyKj: 2754
+    protein_g: 22.8
+    fat_g: 19.4
     satFat_g: 9.4
-    carbs_g: 109.1
-    fiber_g: 12.7
-    sugar_g: 10.1
-    sodium_mg: 204
-    availableCarb_g: 96.3
+    carbs_g: 104.4
+    fiber_g: 12.5
+    sugar_g: 9.8
+    sodium_mg: 203
+    availableCarb_g: 91.9
   glycemic:
     gi: 53
-    gl: 51
+    gl: 48
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: 0
@@ -185,31 +185,31 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.6
-    nr: 39.8
-    lim: 8.3
+    nrf: 31.9
+    nr: 40.5
+    lim: 8.6
     penalties:
-      satFat: 6.9
+      satFat: 7.2
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 42
+        pct: 41
       - name: "red lentils"
-        pct: 26
+        pct: 25
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 132
     copper: 120
-    iron: 54
+    iron: 53
     niacin: 50
     thiamin: 46
     magnesium: 43
-    vitK: 39
+    vitK: 38
     phosphorus: 38
     zinc: 35
     vitB6: 32
@@ -217,11 +217,11 @@ nutrition:
     pantothenicAcid: 26
     folate: 25
     vitC: 24
-    vitE: 22
     potassium: 22
+    vitE: 21
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 83.5
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -229,16 +229,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.008
+    load: 10.995
     ratios:
       oligos: 9.608
-      fructose: 2.402
-      polyols: 0.398
+      fructose: 2.377
+      polyols: 0.399
       lactose: 0
     perServing:
       fructan_g: 1.625
       gos_g: 0.57
-      excessFructose_g: 0.36
+      excessFructose_g: 0.357
       lactose_g: 0
       sorbitol_g: 0.096
       mannitol_g: 0.064

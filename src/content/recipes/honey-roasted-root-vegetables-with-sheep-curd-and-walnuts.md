@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey
@@ -122,11 +122,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1855
-    protein_g: 13.1
+    energyKcal: 439
+    energyKj: 1838
+    protein_g: 12.8
     fat_g: 27.8
-    satFat_g: 7.8
+    satFat_g: 8
     carbs_g: 39
     fiber_g: 8.7
     sugar_g: 21.2
@@ -154,20 +154,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 61.1
-    lim: 19.1
+    nrf: 42.3
+    nr: 61.8
+    lim: 19.5
     penalties:
-      satFat: 8.8
+      satFat: 9.1
       freeSugar: 2
       sodium: 8.4
     coverage: 1
     energySources:
       - name: "sheep curd cheese"
         pct: 23
-      - name: "walnuts"
-        pct: 20
       - name: "extra virgin olive oil"
+        pct: 21
+      - name: "walnuts"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -180,7 +180,7 @@ nutrition:
     riboflavin: 34
     vitB6: 27
     potassium: 25
-    vitE: 22
+    vitE: 24
     magnesium: 21
     phosphorus: 21
     calcium: 20
@@ -201,19 +201,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.665
+    load: 18.882
     ratios:
-      oligos: 16.012
-      fructose: 3.982
-      polyols: 3.313
+      oligos: 16.02
+      fructose: 3.566
+      polyols: 2.146
       lactose: 0.011
     perServing:
-      fructan_g: 2.998
+      fructan_g: 3
       gos_g: 0.225
-      excessFructose_g: 0.597
+      excessFructose_g: 0.535
       lactose_g: 0.011
-      sorbitol_g: 0
-      mannitol_g: 0.663
+      sorbitol_g: 0.081
+      mannitol_g: 0.778
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -225,7 +225,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

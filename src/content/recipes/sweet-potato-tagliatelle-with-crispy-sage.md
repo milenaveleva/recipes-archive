@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -104,19 +104,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2771
+    energyKcal: 658
+    energyKj: 2754
     protein_g: 19.9
     fat_g: 22.8
-    satFat_g: 5.2
-    carbs_g: 101.6
+    satFat_g: 5.5
+    carbs_g: 99
     fiber_g: 11.5
-    sugar_g: 11.5
-    sodium_mg: 327
-    availableCarb_g: 90.1
+    sugar_g: 11.3
+    sodium_mg: 326
+    availableCarb_g: 87.5
   glycemic:
     gi: 48
-    gl: 43
+    gl: 42
     giBand: low
     glBand: high
     glBasis: meal
@@ -137,16 +137,16 @@ nutrition:
     score: 5
     band: moderate
     nrf: 39.4
-    nr: 45.5
-    lim: 6.1
+    nr: 45.7
+    lim: 6.4
     penalties:
-      satFat: 4
+      satFat: 4.2
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 43
+        pct: 42
       - name: "sweet potatoes"
         pct: 26
       - name: "extra virgin olive oil"
@@ -182,17 +182,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.904
+    load: 3.96
     ratios:
       oligos: 3.714
       fructose: 0.356
       polyols: 0
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 0.764
       gos_g: 0.035
       excessFructose_g: 0.053
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -208,6 +208,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -23,9 +23,9 @@ ingredients:
     quantity2: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 20.3
+    grams: 13.5
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 large onion, chopped
@@ -131,21 +131,21 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1414
-    protein_g: 16
-    fat_g: 7.2
-    satFat_g: 1.4
-    carbs_g: 55.5
-    fiber_g: 8.6
-    sugar_g: 7
+    energyKcal: 305
+    energyKj: 1275
+    protein_g: 15.7
+    fat_g: 5.4
+    satFat_g: 1.2
+    carbs_g: 52.5
+    fiber_g: 8.4
+    sugar_g: 6.8
     sodium_mg: 719
-    availableCarb_g: 46.9
+    availableCarb_g: 44.1
   glycemic:
-    gi: 44
-    gl: 20
+    gi: 43
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
@@ -161,32 +161,32 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37
-    nr: 48.9
-    lim: 11.9
+    nrf: 40.4
+    nr: 53.3
+    lim: 12.9
     penalties:
-      satFat: 2
-      freeSugar: 0.6
-      sodium: 9.2
+      satFat: 1.9
+      freeSugar: 0.7
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "red lentils (rinsed)"
-        pct: 53
+        pct: 55
       - name: "potatoes"
         pct: 17
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 68
     manganese: 49
     vitB6: 29
-    vitK: 25
-    iron: 25
+    vitK: 24
     thiamin: 24
+    iron: 24
     vitC: 23
     zinc: 19
     potassium: 18
@@ -195,10 +195,10 @@ nutrition:
     riboflavin: 13
     niacin: 13
     magnesium: 13
-    vitE: 11
+    vitE: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 90.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -206,15 +206,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.034
+    load: 13.043
     ratios:
-      oligos: 12.588
+      oligos: 12.596
       fructose: 0.445
       polyols: 0.005
       lactose: 0.443
     perServing:
       fructan_g: 2.209
-      gos_g: 0.537
+      gos_g: 0.539
       excessFructose_g: 0.067
       lactose_g: 0.443
       sorbitol_g: 0.001

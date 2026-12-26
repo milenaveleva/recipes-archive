@@ -157,12 +157,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 311
+    energyKcal: 75
+    energyKj: 313
     protein_g: 0.6
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 18.1
+    carbs_g: 18.2
     fiber_g: 0.5
     sugar_g: 13
     sodium_mg: 199
@@ -188,25 +188,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -39.5
-    nr: 19.1
-    lim: 58.6
+    nrf: -41.1
+    nr: 17.1
+    lim: 58.2
     penalties:
       satFat: 0.1
-      freeSugar: 47
-      sodium: 11.6
-    coverage: 1
+      freeSugar: 46.6
+      sodium: 11.5
+    coverage: 0.74
     energySources:
       - name: "orange marmalade"
-        pct: 71
+        pct: 70
       - name: "honey"
-        pct: 18
+        pct: 20
       - name: "canned tomato sauce"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 19.7
+    minimallyProcessedPct: 20.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -214,16 +214,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.095
+    load: 2.212
     ratios:
       oligos: 0.245
-      fructose: 1.972
+      fructose: 2.088
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.048
       gos_g: 0.005
-      excessFructose_g: 0.296
+      excessFructose_g: 0.313
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -237,7 +237,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -70,8 +70,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -95,43 +95,43 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1030
-    energyKj: 4309
+    energyKcal: 1035
+    energyKj: 4329
     protein_g: 39.2
-    fat_g: 68.9
-    satFat_g: 20.9
-    carbs_g: 70.8
+    fat_g: 69.8
+    satFat_g: 21.5
+    carbs_g: 68.2
     fiber_g: 11.4
-    sugar_g: 5.3
+    sugar_g: 5.2
     sodium_mg: 530
-    availableCarb_g: 59.4
+    availableCarb_g: 56.8
   glycemic:
-    gi: 45
-    gl: 27
+    gi: 44
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 2
     band: poor
-    nrf: 16.3
-    nr: 28.7
-    lim: 12.4
+    nrf: 16.4
+    nr: 29
+    lim: 12.6
     penalties:
-      satFat: 10.2
+      satFat: 10.4
       freeSugar: 0
       sodium: 2.2
     coverage: 1
@@ -153,19 +153,19 @@ nutrition:
     thiamin: 44
     phosphorus: 44
     calcium: 39
-    magnesium: 37
+    magnesium: 39
     zinc: 36
+    vitE: 35
     niacin: 32
-    vitE: 31
     vitA: 27
-    iron: 26
+    iron: 25
     riboflavin: 21
     pantothenicAcid: 20
     folate: 16
     vitB12: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 70.6
+    minimallyProcessedPct: 70.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -173,17 +173,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.291
+    load: 9.366
     ratios:
       oligos: 8.971
       fructose: 0.566
       polyols: 0.044
-      lactose: 0.03
+      lactose: 0.18
     perServing:
       fructan_g: 0.732
       gos_g: 1.78
       excessFructose_g: 0.085
-      lactose_g: 0.03
+      lactose_g: 0.18
       sorbitol_g: 0.009
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

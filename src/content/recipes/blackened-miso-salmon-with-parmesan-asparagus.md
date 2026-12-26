@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 clove garlic, minced
@@ -102,7 +102,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 35 g Parmesan, grated
@@ -182,58 +182,58 @@ ingredients:
     note: to drizzle
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1509
-    energyKj: 6312
-    protein_g: 72
-    fat_g: 92.4
-    satFat_g: 18.9
-    carbs_g: 107
-    fiber_g: 16.8
-    sugar_g: 24.5
+    energyKcal: 1439
+    energyKj: 6021
+    protein_g: 69.1
+    fat_g: 86.1
+    satFat_g: 17.9
+    carbs_g: 106.6
+    fiber_g: 19.3
+    sugar_g: 24.4
     sodium_mg: 1555
-    availableCarb_g: 90
+    availableCarb_g: 87.1
   glycemic:
     gi: 45
-    gl: 40
+    gl: 39
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 40.2
-    lim: 13.1
+    nrf: 29.2
+    nr: 42.6
+    lim: 13.4
     penalties:
-      satFat: 6.3
-      freeSugar: 2.4
-      sodium: 4.5
+      satFat: 6.2
+      freeSugar: 2.5
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 31
+        pct: 27
       - name: "black rice"
         pct: 19
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -244,8 +244,8 @@ nutrition:
     copper: 131
     vitB6: 128
     selenium: 121
+    vitE: 117
     pantothenicAcid: 114
-    vitE: 113
     vitD: 99
     phosphorus: 99
     thiamin: 94
@@ -254,13 +254,13 @@ nutrition:
     magnesium: 73
     potassium: 54
     zinc: 54
-    iron: 52
+    iron: 51
     vitC: 50
     choline: 46
     vitA: 34
     calcium: 27
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 93.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -268,19 +268,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.354
+    load: 30.226
     ratios:
-      oligos: 23.501
+      oligos: 23.357
       fructose: 12.675
-      polyols: 1.013
+      polyols: 1.045
       lactose: 0.019
     perServing:
-      fructan_g: 4.638
+      fructan_g: 4.61
       gos_g: 0.161
       excessFructose_g: 1.901
       lactose_g: 0.019
       sorbitol_g: 0
-      mannitol_g: 0.202
+      mannitol_g: 0.209
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

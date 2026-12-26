@@ -135,8 +135,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1033
+    energyKcal: 250
+    energyKj: 1046
     protein_g: 7.3
     fat_g: 8.2
     satFat_g: 1.5
@@ -167,9 +167,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 66.5
-    nr: 70.2
-    lim: 3.7
+    nrf: 65.7
+    nr: 69.3
+    lim: 3.6
     penalties:
       satFat: 3.1
       freeSugar: 0.3
@@ -177,9 +177,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "medium potatoes"
-        pct: 53
+        pct: 51
       - name: "raw cashews"
-        pct: 39
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -206,11 +206,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.437
+    load: 3.438
     ratios:
       oligos: 3.335
       fructose: 0.194
-      polyols: 0.01
+      polyols: 0.011
       lactose: 0
     perServing:
       fructan_g: 0.37

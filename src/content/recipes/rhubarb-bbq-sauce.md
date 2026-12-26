@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 72 g leek greens, chopped
@@ -122,24 +122,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 91
-    energyKj: 381
+    energyKcal: 92
+    energyKj: 386
     protein_g: 0.7
-    fat_g: 2.3
+    fat_g: 2.2
     satFat_g: 0.3
-    carbs_g: 18
-    fiber_g: 1.1
-    sugar_g: 14.9
-    sodium_mg: 186
+    carbs_g: 17.9
+    fiber_g: 0.9
+    sugar_g: 15
+    sodium_mg: 205
     availableCarb_g: 17
   glycemic:
-    gi: 58
+    gi: 59
     gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 42
   nutriScore:
     grade: C
     points: 9
@@ -153,44 +153,42 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.7
-    nr: 28
-    lim: 40.7
+    nrf: -15.1
+    nr: 26.5
+    lim: 41.6
     penalties:
-      satFat: 1.7
-      freeSugar: 30.2
-      sodium: 8.9
+      satFat: 1.8
+      freeSugar: 30
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "barbecue sauce"
         pct: 39
       - name: "honey"
-        pct: 29
+        pct: 31
       - name: "garlic-infused olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
-  micronutrients:
-    vitK: 10
   processing:
-    minimallyProcessedPct: 60.6
-    ultraProcessedPct: 39.4
+    minimallyProcessedPct: 60.8
+    ultraProcessedPct: 39.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.672
+    load: 4.045
     ratios:
-      oligos: 1.239
-      fructose: 4.049
-      polyols: 0.003
+      oligos: 1.258
+      fructose: 3.413
+      polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.235
-      gos_g: 0.013
-      excessFructose_g: 0.607
+      gos_g: 0.017
+      excessFructose_g: 0.512
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -203,7 +201,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

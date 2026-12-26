@@ -26,7 +26,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -92,11 +92,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 396
-    energyKj: 1656
+    energyKcal: 401
+    energyKj: 1677
     protein_g: 14.4
     fat_g: 11
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 65.8
     fiber_g: 9.3
     sugar_g: 5.1
@@ -124,13 +124,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.4
-    nr: 42.4
+    nrf: 37.7
+    nr: 41.7
     lim: 4
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "hulled buckwheat"
@@ -154,13 +154,13 @@ nutrition:
     vitB6: 24
     choline: 21
     thiamin: 20
-    vitE: 16
     iron: 16
+    vitE: 15
     folate: 15
     potassium: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -168,24 +168,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.674
+    load: 6.753
     ratios:
-      oligos: 5.36
+      oligos: 5.368
       fructose: 0.05
-      polyols: 2.488
+      polyols: 2.63
       lactose: 0.09
     perServing:
       fructan_g: 1.058
-      gos_g: 0.062
+      gos_g: 0.063
       excessFructose_g: 0.007
       lactose_g: 0.09
       sorbitol_g: 0.076
-      mannitol_g: 0.919
+      mannitol_g: 0.976
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice, plus the zest of 1 lemon
@@ -150,53 +150,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1205
+    energyKcal: 289
+    energyKj: 1209
     protein_g: 9.7
     fat_g: 16.8
     satFat_g: 1.9
-    carbs_g: 28.7
-    fiber_g: 5.5
-    sugar_g: 14.2
+    carbs_g: 28.4
+    fiber_g: 7.2
+    sugar_g: 11.9
     sodium_mg: 362
-    availableCarb_g: 23.2
+    availableCarb_g: 21.1
   glycemic:
     gi: 49
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 31
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.1
-    nr: 59.6
+    score: 7
+    band: high
+    nrf: 48.1
+    nr: 61.6
     lim: 13.5
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 4.7
-      sodium: 5.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "sunflower seeds"
         pct: 23
       - name: "tahini"
-        pct: 22
+        pct: 23
       - name: "hemp seeds"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -225,16 +225,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.111
+    load: 10.109
     ratios:
       oligos: 8.465
-      fructose: 3.184
+      fructose: 3.179
       polyols: 0.103
       lactose: 0.005
     perServing:
       fructan_g: 1.61
       gos_g: 0.23
-      excessFructose_g: 0.478
+      excessFructose_g: 0.477
       lactose_g: 0.005
       sorbitol_g: 0.021
       mannitol_g: 0
@@ -247,7 +247,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

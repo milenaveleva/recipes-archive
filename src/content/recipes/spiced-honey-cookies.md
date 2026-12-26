@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 135
     milliliters: 147.868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 220 g honey
@@ -94,11 +94,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 460
+    energyKcal: 113
+    energyKj: 474
     protein_g: 1
     fat_g: 5
-    satFat_g: 0.7
+    satFat_g: 0.8
     carbs_g: 16.5
     fiber_g: 0.5
     sugar_g: 8.2
@@ -114,7 +114,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.4
+    nrf: -4.1
     nr: 15.1
-    lim: 19.4
+    lim: 19.2
     penalties:
-      satFat: 3.4
-      freeSugar: 14.9
+      satFat: 3.6
+      freeSugar: 14.5
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 36
       - name: "brown rice flour"
-        pct: 33
+        pct: 32
       - name: "honey"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,9 +172,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

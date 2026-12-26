@@ -85,7 +85,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -120,16 +120,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1307
-    protein_g: 29.9
-    fat_g: 14.8
-    satFat_g: 2.1
-    carbs_g: 18.3
+    energyKcal: 289
+    energyKj: 1210
+    protein_g: 23.2
+    fat_g: 14.7
+    satFat_g: 2.4
+    carbs_g: 18.2
     fiber_g: 4
     sugar_g: 9.6
     sodium_mg: 353
-    availableCarb_g: 13.7
+    availableCarb_g: 13.6
   glycemic:
     gi: 12
     gl: 2
@@ -140,39 +140,39 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 8
     band: high
-    nrf: 82.6
-    nr: 91
-    lim: 8.4
+    nrf: 83.5
+    nr: 93
+    lim: 9.5
     penalties:
-      satFat: 3.4
+      satFat: 4.1
       freeSugar: 0.1
-      sodium: 4.9
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 42
       - name: "cod fillet"
-        pct: 36
+        pct: 30
       - name: "canned chopped tomatoes"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 101
-    vitK: 66
-    vitE: 35
+    vitK: 65
+    vitE: 33
     copper: 28
     vitB6: 25
     potassium: 22
@@ -186,7 +186,7 @@ nutrition:
     pantothenicAcid: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 89.4
+    minimallyProcessedPct: 87.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -194,9 +194,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.587
+    load: 13.588
     ratios:
-      oligos: 12.363
+      oligos: 12.364
       fructose: 2.332
       polyols: 0.118
       lactose: 0
@@ -211,12 +211,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

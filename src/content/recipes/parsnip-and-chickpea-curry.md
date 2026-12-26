@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -152,19 +152,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 633
-    energyKj: 2647
-    protein_g: 18.8
-    fat_g: 17.7
-    satFat_g: 6.5
-    carbs_g: 106.6
-    fiber_g: 13.3
-    sugar_g: 15.2
+    energyKcal: 610
+    energyKj: 2553
+    protein_g: 18.1
+    fat_g: 17.4
+    satFat_g: 6.6
+    carbs_g: 101.7
+    fiber_g: 12.9
+    sugar_g: 14.5
     sodium_mg: 216
-    availableCarb_g: 92.7
+    availableCarb_g: 88.8
   glycemic:
     gi: 57
-    gl: 53
+    gl: 50
     giBand: medium
     glBand: high
     glBasis: meal
@@ -184,21 +184,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
-    nr: 39.4
-    lim: 6.7
+    nrf: 33.3
+    nr: 40.3
+    lim: 7
     penalties:
-      satFat: 5.1
+      satFat: 5.4
       freeSugar: 0
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 45
+        pct: 44
       - name: "chickpeas"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -217,11 +217,11 @@ nutrition:
     selenium: 27
     potassium: 25
     vitC: 24
-    vitE: 22
+    vitE: 21
     riboflavin: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 85.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -229,16 +229,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.106
+    load: 12.09
     ratios:
       oligos: 11.033
-      fructose: 2.145
-      polyols: 0
+      fructose: 2.112
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.993
       gos_g: 0.534
-      excessFructose_g: 0.322
+      excessFructose_g: 0.317
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

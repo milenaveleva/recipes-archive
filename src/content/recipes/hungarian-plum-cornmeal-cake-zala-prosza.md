@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -121,10 +121,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 443
-    energyKj: 1852
-    protein_g: 12.2
+    energyKj: 1856
+    protein_g: 12.1
     fat_g: 13.1
-    satFat_g: 3.2
+    satFat_g: 3.3
     carbs_g: 72.8
     fiber_g: 6.8
     sugar_g: 28.5
@@ -152,20 +152,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 17.9
-    nr: 29.7
-    lim: 11.8
+    nr: 29.8
+    lim: 11.9
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 7.5
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
         pct: 32
-      - name: "whole-wheat flour"
-        pct: 14
       - name: "honey"
-        pct: 14
+        pct: 15
+      - name: "whole-wheat flour"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -181,15 +181,14 @@ nutrition:
     pantothenicAcid: 15
     iron: 15
     vitB6: 13
+    vitE: 12
     vitB12: 12
     vitC: 11
-    vitE: 11
     choline: 11
-    vitK: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 96.9
+    ultraProcessedPct: 3.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -216,6 +215,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

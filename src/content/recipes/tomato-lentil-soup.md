@@ -172,24 +172,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 861
-    protein_g: 7.7
+    energyKcal: 199
+    energyKj: 833
+    protein_g: 7.5
     fat_g: 7.8
-    satFat_g: 0.7
-    carbs_g: 28.6
-    fiber_g: 5.8
-    sugar_g: 9.2
+    satFat_g: 0.6
+    carbs_g: 27.6
+    fiber_g: 5.7
+    sugar_g: 8.9
     sodium_mg: 215
-    availableCarb_g: 22.7
+    availableCarb_g: 21.7
   glycemic:
-    gi: 36
+    gi: 35
     gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: -3
@@ -204,21 +204,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.4
-    nr: 74.6
-    lim: 6.2
+    nrf: 69.3
+    nr: 75.8
+    lim: 6.4
     penalties:
       satFat: 1.6
       freeSugar: 0.1
-      sodium: 4.5
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 34
+        pct: 33
       - name: "rapeseed oil"
-        pct: 31
+        pct: 32
       - name: "canned diced tomatoes"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -226,8 +226,8 @@ nutrition:
     vitA: 27
     vitB6: 25
     manganese: 25
-    vitE: 23
     vitC: 21
+    vitE: 21
     thiamin: 18
     iron: 17
     vitK: 16
@@ -237,7 +237,7 @@ nutrition:
     pantothenicAcid: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 80.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -245,19 +245,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.667
+    load: 5.271
     ratios:
-      oligos: 2.687
-      fructose: 3.198
-      polyols: 1.126
+      oligos: 2.69
+      fructose: 3.064
+      polyols: 0.862
       lactose: 0
     perServing:
       fructan_g: 0.444
       gos_g: 0.184
-      excessFructose_g: 0.48
+      excessFructose_g: 0.46
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.224
+      sorbitol_g: 0.034
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -267,9 +267,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -132,7 +132,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -147,24 +147,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1044
-    energyKj: 4367
-    protein_g: 34.8
-    fat_g: 73.4
-    satFat_g: 18
-    carbs_g: 70.7
-    fiber_g: 17.9
-    sugar_g: 21.8
-    sodium_mg: 1430
-    availableCarb_g: 52.7
+    energyKcal: 1055
+    energyKj: 4413
+    protein_g: 34.9
+    fat_g: 73.5
+    satFat_g: 18.5
+    carbs_g: 72.1
+    fiber_g: 17.6
+    sugar_g: 23.1
+    sodium_mg: 1427
+    availableCarb_g: 54.6
   glycemic:
-    gi: 34
+    gi: 33
     gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 35
   nutriScore:
     grade: B
     points: 1
@@ -179,13 +179,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 41.8
-    lim: 14.7
+    nrf: 28.8
+    nr: 43.5
+    lim: 14.8
     penalties:
-      satFat: 8.6
+      satFat: 8.8
       freeSugar: 0.1
-      sodium: 6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -198,9 +198,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 253
-    copper: 143
+    copper: 144
     manganese: 97
-    vitC: 87
+    vitC: 96
     riboflavin: 77
     thiamin: 71
     folate: 62
@@ -208,18 +208,18 @@ nutrition:
     zinc: 56
     vitB6: 54
     vitB12: 53
+    vitE: 46
     pantothenicAcid: 46
-    calcium: 42
-    magnesium: 42
-    iron: 41
-    vitE: 36
-    potassium: 34
-    selenium: 28
+    calcium: 41
+    magnesium: 41
+    iron: 38
+    selenium: 37
+    potassium: 35
+    vitA: 30
     niacin: 26
-    vitA: 21
     choline: 13
   processing:
-    minimallyProcessedPct: 80.6
+    minimallyProcessedPct: 80.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,19 +227,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.151
+    load: 20.815
     ratios:
-      oligos: 16.601
-      fructose: 8.328
-      polyols: 0.75
+      oligos: 16.608
+      fructose: 8.336
+      polyols: 0.054
       lactose: 0.023
     perServing:
-      fructan_g: 2.979
+      fructan_g: 2.981
       gos_g: 0.851
-      excessFructose_g: 1.249
+      excessFructose_g: 1.25
       lactose_g: 0.023
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

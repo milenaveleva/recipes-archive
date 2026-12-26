@@ -57,14 +57,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 430
+    energyKcal: 105
+    energyKj: 439
     protein_g: 2.9
     fat_g: 5.2
     satFat_g: 1.6
     carbs_g: 12.8
     fiber_g: 2.4
-    sugar_g: 8.6
+    sugar_g: 8.5
     sodium_mg: 14
     availableCarb_g: 10.4
   glycemic:
@@ -77,32 +77,32 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 51.5
-    lim: 24.5
+    nrf: 26.4
+    nr: 50.4
+    lim: 24
     penalties:
-      satFat: 7.9
-      freeSugar: 16
+      satFat: 7.7
+      freeSugar: 15.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "organic cocoa powder"
         pct: 38
       - name: "honey"
-        pct: 30
+        pct: 31
       - name: "plant-based whipping cream"
-        pct: 30
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -112,8 +112,8 @@ nutrition:
     magnesium: 15
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 29.6
+    minimallyProcessedPct: 70.8
+    ultraProcessedPct: 29.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

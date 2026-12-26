@@ -105,7 +105,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 75
-    energyKj: 312
+    energyKj: 313
     protein_g: 6
     fat_g: 3.2
     satFat_g: 1.5
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 47.3
+    nrf: 33.3
+    nr: 47.1
     lim: 13.8
     penalties:
       satFat: 10
       freeSugar: 2.4
       sodium: 1.4
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "Greek yogurt"
-        pct: 80
+        pct: 79
       - name: "cucumber"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -164,19 +164,19 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.582
+    load: 3.348
     ratios:
       oligos: 1.048
       fructose: 0.734
-      polyols: 0.188
-      lactose: 1.597
+      polyols: 0.014
+      lactose: 2.45
     perServing:
       fructan_g: 0.196
       gos_g: 0.013
       excessFructose_g: 0.11
-      lactose_g: 1.597
+      lactose_g: 2.45
       sorbitol_g: 0
-      mannitol_g: 0.038
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -185,7 +185,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -94,27 +94,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1960
-    protein_g: 17.9
+    energyKcal: 465
+    energyKj: 1947
+    protein_g: 17.7
     fat_g: 15.6
-    satFat_g: 3.3
-    carbs_g: 71.7
+    satFat_g: 3.5
+    carbs_g: 69.1
     fiber_g: 10.9
-    sugar_g: 9.3
-    sodium_mg: 155
-    availableCarb_g: 60.7
+    sugar_g: 9.2
+    sodium_mg: 154
+    availableCarb_g: 58.2
   glycemic:
     gi: 51
-    gl: 31
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
-    nr: 41.5
-    lim: 5
+    nrf: 36
+    nr: 41.2
+    lim: 5.2
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 0
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "sun-dried tomatoes"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -153,17 +153,17 @@ nutrition:
     phosphorus: 31
     zinc: 29
     thiamin: 25
-    iron: 23
     pantothenicAcid: 22
+    iron: 22
     riboflavin: 20
     vitB6: 18
     potassium: 18
     folate: 16
-    vitC: 15
-    vitE: 14
+    vitC: 14
     calcium: 14
+    vitE: 13
   processing:
-    minimallyProcessedPct: 91.6
+    minimallyProcessedPct: 91.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,7 +188,6 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

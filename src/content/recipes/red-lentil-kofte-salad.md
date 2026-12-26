@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 45 ml lemon juice (from 1 lemon)
@@ -125,7 +125,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -159,24 +159,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1817
-    protein_g: 18.2
+    energyKcal: 427
+    energyKj: 1785
+    protein_g: 17.9
     fat_g: 13.7
-    satFat_g: 2
-    carbs_g: 65
-    fiber_g: 11.7
-    sugar_g: 7.8
-    sodium_mg: 30
-    availableCarb_g: 53.3
+    satFat_g: 2.2
+    carbs_g: 63.8
+    fiber_g: 11.5
+    sugar_g: 8.3
+    sodium_mg: 29
+    availableCarb_g: 52.3
   glycemic:
-    gi: 39
-    gl: 21
+    gi: 38
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 48
   nutriScore:
     grade: A
     points: -2
@@ -184,50 +184,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 58.5
-    nr: 61.3
-    lim: 2.8
+    nrf: 60.5
+    nr: 63.6
+    lim: 3.1
     penalties:
-      satFat: 2.3
+      satFat: 2.5
       freeSugar: 0.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 41
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "bulgur"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 207
+    vitK: 206
     copper: 75
     manganese: 70
     folate: 49
-    vitA: 43
-    vitC: 43
-    iron: 35
+    vitC: 47
+    vitA: 46
+    iron: 34
     thiamin: 28
     zinc: 27
     phosphorus: 22
     potassium: 21
     vitB6: 20
     magnesium: 20
+    vitE: 18
     niacin: 18
-    vitE: 17
     riboflavin: 13
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,11 +235,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.842
+    load: 14.671
     ratios:
-      oligos: 12.589
+      oligos: 12.592
       fructose: 4.13
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0
     perServing:
       fructan_g: 2.22
@@ -247,12 +247,11 @@ nutrition:
       excessFructose_g: 0.619
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

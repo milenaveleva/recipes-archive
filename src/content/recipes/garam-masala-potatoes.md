@@ -169,19 +169,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1745
-    protein_g: 11.8
-    fat_g: 1.4
-    satFat_g: 0.4
-    carbs_g: 94
-    fiber_g: 13
-    sugar_g: 10.6
+    energyKcal: 372
+    energyKj: 1557
+    protein_g: 11.1
+    fat_g: 1.3
+    satFat_g: 0.3
+    carbs_g: 85.3
+    fiber_g: 12.2
+    sugar_g: 9.6
     sodium_mg: 398
-    availableCarb_g: 80.2
+    availableCarb_g: 72.4
   glycemic:
     gi: 71
-    gl: 56
+    gl: 50
     giBand: high
     glBand: high
     glBasis: meal
@@ -201,17 +201,17 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 89
-    nr: 93.8
-    lim: 4.7
+    nrf: 98.7
+    nr: 104
+    lim: 5.3
     penalties:
       satFat: 0.4
       freeSugar: 0.2
-      sodium: 4.1
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 83
+        pct: 82
       - name: "red bell pepper"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -236,7 +236,7 @@ nutrition:
     vitE: 12
     choline: 12
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -244,16 +244,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11
+    load: 11.001
     ratios:
-      oligos: 10.588
-      fructose: 0.684
-      polyols: 0.141
+      oligos: 10.592
+      fructose: 0.677
+      polyols: 0.142
       lactose: 0
     perServing:
       fructan_g: 2.01
-      gos_g: 0.107
-      excessFructose_g: 0.103
+      gos_g: 0.108
+      excessFructose_g: 0.102
       lactose_g: 0
       sorbitol_g: 0.028
       mannitol_g: 0
@@ -261,7 +261,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

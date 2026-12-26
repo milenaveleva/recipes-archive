@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp canola oil
@@ -104,11 +104,11 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1150
+    energyKcal: 284
+    energyKj: 1188
     protein_g: 3.1
     fat_g: 17
-    satFat_g: 3.9
+    satFat_g: 4
     carbs_g: 30.2
     fiber_g: 1.8
     sugar_g: 13.3
@@ -135,30 +135,30 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.8
-    nr: 16.5
-    lim: 19.3
+    nrf: -2.6
+    nr: 16.3
+    lim: 18.9
     penalties:
       satFat: 7.1
-      freeSugar: 11.1
+      freeSugar: 10.7
       sodium: 1.1
     coverage: 0.69
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "chocolate sandwich cookies"
         pct: 17
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 17
     copper: 14
-    vitE: 12
+    vitE: 13
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 14.7
+    minimallyProcessedPct: 84.2
+    ultraProcessedPct: 15.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

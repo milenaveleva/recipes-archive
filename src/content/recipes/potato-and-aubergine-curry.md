@@ -42,7 +42,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp mustard seeds
@@ -60,7 +60,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 6 g fresh ginger, grated
@@ -146,19 +146,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 440
-    protein_g: 2.5
+    energyKcal: 95
+    energyKj: 399
+    protein_g: 2.3
     fat_g: 3.1
     satFat_g: 0.4
-    carbs_g: 18.5
-    fiber_g: 13.1
-    sugar_g: 3
+    carbs_g: 16.8
+    fiber_g: 4.3
+    sugar_g: 2.7
     sodium_mg: 75
-    availableCarb_g: 5.2
+    availableCarb_g: 12.4
   glycemic:
-    gi: 16
-    gl: 1
+    gi: 15
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
@@ -166,33 +166,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 0.67
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 9
-    band: excellent
-    nrf: 92.4
-    nr: 98.5
-    lim: 6.1
+    score: 8
+    band: high
+    nrf: 67.7
+    nr: 74.8
+    lim: 7
     penalties:
-      satFat: 2.9
+      satFat: 3.5
       freeSugar: 0.1
-      sodium: 3.1
+      sodium: 3.4
     coverage: 0.41
     energySources:
       - name: "Yukon Gold potatoes"
-        pct: 48
-      - name: "aubergines"
-        pct: 17
+        pct: 47
       - name: "olive oil"
-        pct: 17
+        pct: 19
+      - name: "aubergines"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -206,34 +206,36 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.786
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.639
     ratios:
       oligos: 0.03
-      fructose: 1.385
-      polyols: 0.386
+      fructose: 0.623
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.004
       gos_g: 0.002
-      excessFructose_g: 0.208
+      excessFructose_g: 0.249
       lactose_g: 0
-      sorbitol_g: 0.077
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

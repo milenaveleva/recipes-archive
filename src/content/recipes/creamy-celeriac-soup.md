@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1.5 l vegetable stock
@@ -117,19 +117,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1851
-    protein_g: 10.9
-    fat_g: 22
-    satFat_g: 3.5
-    carbs_g: 54.1
-    fiber_g: 7.6
-    sugar_g: 10.7
+    energyKcal: 415
+    energyKj: 1735
+    protein_g: 10.3
+    fat_g: 21.9
+    satFat_g: 3.6
+    carbs_g: 49.9
+    fiber_g: 7.1
+    sugar_g: 10.2
     sodium_mg: 1303
-    availableCarb_g: 41
+    availableCarb_g: 37.8
   glycemic:
     gi: 46
-    gl: 19
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 50.7
-    lim: 17.8
+    nrf: 33.9
+    nr: 53
+    lim: 19.1
     penalties:
-      satFat: 3.9
-      freeSugar: 1
-      sodium: 12.8
+      satFat: 4.4
+      freeSugar: 1.1
+      sodium: 13.7
     coverage: 1
     energySources:
-      - name: "celeriac"
-        pct: 24
-      - name: "potatoes"
-        pct: 22
       - name: "plant-based cooking cream"
+        pct: 23
+      - name: "celeriac"
         pct: 21
+      - name: "potatoes"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,7 +171,7 @@ nutrition:
     vitB6: 52
     copper: 47
     vitC: 42
-    vitE: 39
+    vitE: 38
     phosphorus: 33
     manganese: 32
     potassium: 29
@@ -188,26 +188,26 @@ nutrition:
     vitA: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 21.5
+    minimallyProcessedPct: 72.4
+    ultraProcessedPct: 23.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.005
+    load: 23.059
     ratios:
-      oligos: 9.035
-      fructose: 2.36
-      polyols: 15.125
+      oligos: 9.047
+      fructose: 4.027
+      polyols: 14.506
       lactose: 0.006
     perServing:
       fructan_g: 1.466
-      gos_g: 0.341
-      excessFructose_g: 0.354
+      gos_g: 0.344
+      excessFructose_g: 0.604
       lactose_g: 0.006
-      sorbitol_g: 0.55
+      sorbitol_g: 0.302
       mannitol_g: 5.5
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -216,10 +216,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

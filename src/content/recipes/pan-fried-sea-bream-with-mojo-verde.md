@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 g coriander, fresh
@@ -112,24 +112,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3013
-    protein_g: 48.4
+    energyKcal: 697
+    energyKj: 2918
+    protein_g: 46.1
     fat_g: 41.1
-    satFat_g: 6.3
-    carbs_g: 41.5
-    fiber_g: 4.7
-    sugar_g: 1.8
+    satFat_g: 6.8
+    carbs_g: 38.1
+    fiber_g: 4.5
+    sugar_g: 1.7
     sodium_mg: 135
-    availableCarb_g: 36.8
+    availableCarb_g: 33.6
   glycemic:
-    gi: 51
-    gl: 19
+    gi: 49
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -144,11 +144,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.2
-    nr: 59.4
-    lim: 5.2
+    nrf: 55.3
+    nr: 61
+    lim: 5.7
     penalties:
-      satFat: 4.4
+      satFat: 4.9
       freeSugar: 0
       sodium: 0.8
     coverage: 0.87
@@ -156,9 +156,9 @@ nutrition:
       - name: "gilthead sea bream fillets"
         pct: 39
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 35
       - name: "new potatoes"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,13 +169,13 @@ nutrition:
     niacin: 117
     phosphorus: 53
     potassium: 52
-    vitE: 43
+    vitE: 47
     magnesium: 33
     thiamin: 32
     folate: 26
     vitD: 25
-    iron: 25
     riboflavin: 24
+    iron: 24
     zinc: 19
     pantothenicAcid: 16
     selenium: 15
@@ -191,7 +191,7 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.223
+    load: 4.224
     ratios:
       oligos: 4.061
       fructose: 0.228
@@ -208,7 +208,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

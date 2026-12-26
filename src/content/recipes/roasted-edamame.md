@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp coconut aminos
@@ -72,8 +72,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 393
+    energyKcal: 93
+    energyKj: 391
     protein_g: 6.8
     fat_g: 4.4
     satFat_g: 0.6
@@ -104,21 +104,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.9
-    nr: 71.1
-    lim: 14.2
+    nrf: 57.2
+    nr: 71.6
+    lim: 14.4
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 2.1
-      sodium: 8.8
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "frozen shelled edamame"
-        pct: 67
+        pct: 68
       - name: "olive oil"
         pct: 14
       - name: "coconut aminos"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,7 +128,7 @@ nutrition:
     vitK: 15
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -153,6 +153,7 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

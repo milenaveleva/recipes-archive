@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 48
-    energyKj: 201
+    energyKcal: 55
+    energyKj: 231
     protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
@@ -81,7 +81,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
     grade: C
     points: 4
@@ -89,27 +89,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.3
-    nr: 52.4
-    lim: 43.1
+    nrf: 7.8
+    nr: 45.4
+    lim: 37.5
     penalties:
-      satFat: 0.3
-      freeSugar: 42.3
+      satFat: 0.2
+      freeSugar: 36.9
       sodium: 0.5
-    coverage: 1
+    coverage: 0.8
     energySources:
       - name: "honey"
-        pct: 67
-      - name: "cucumbers"
-        pct: 16
+        pct: 64
       - name: "lime juice"
-        pct: 16
+        pct: 20
+      - name: "cucumbers"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -120,14 +120,14 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 4.412
+    load: 1.589
     ratios:
       oligos: 0.064
-      fructose: 4.099
-      polyols: 0.281
+      fructose: 1.537
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 0.013
@@ -135,14 +135,12 @@ nutrition:
       excessFructose_g: 0.615
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.056
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

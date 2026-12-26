@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -69,11 +69,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1186
+    energyKcal: 287
+    energyKj: 1200
     protein_g: 4.3
     fat_g: 29.1
-    satFat_g: 4.8
+    satFat_g: 5.2
     carbs_g: 2.4
     fiber_g: 0.9
     sugar_g: 0.5
@@ -88,44 +88,44 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 27.7
-    lim: 10.6
+    nrf: 17.2
+    nr: 28.3
+    lim: 11.1
     penalties:
-      satFat: 8.5
+      satFat: 9
       freeSugar: 0.1
       sodium: 2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 68
+        pct: 69
       - name: "shelled walnuts"
-        pct: 19
+        pct: 18
       - name: "Parmesan cheese"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 148
-    vitE: 22
+    vitK: 147
+    vitE: 26
     vitC: 17
     copper: 16
     manganese: 12
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 89.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -133,17 +133,17 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.832
+    load: 0.86
     ratios:
       oligos: 0.806
       fructose: 0.04
       polyols: 0
-      lactose: 0.011
+      lactose: 0.068
     perServing:
       fructan_g: 0.161
       gos_g: 0.013
       excessFructose_g: 0.006
-      lactose_g: 0.011
+      lactose_g: 0.068
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -153,7 +153,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

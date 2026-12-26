@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1147
+    energyKcal: 279
+    energyKj: 1168
     protein_g: 5
     fat_g: 16.4
     satFat_g: 1.5
@@ -117,19 +117,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.6
-    nr: 24.2
-    lim: 4.6
+    nrf: 19.2
+    nr: 23.7
+    lim: 4.5
     penalties:
       satFat: 2.8
-      freeSugar: 1.6
+      freeSugar: 1.5
       sodium: 0.2
     coverage: 0.97
     energySources:
       - name: "toasted walnut halves"
-        pct: 62
+        pct: 61
       - name: "raisins"
-        pct: 23
+        pct: 24
       - name: "jicama"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -167,6 +167,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

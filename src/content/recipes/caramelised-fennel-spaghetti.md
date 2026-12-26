@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -68,8 +68,8 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
-    fdcId: 171413
+    grams: 20.3
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
   - raw: 1 pinch chilli flakes
@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 587
-    energyKj: 2456
-    protein_g: 17.5
-    fat_g: 30.8
-    satFat_g: 6.1
-    carbs_g: 67.6
+    energyKcal: 588
+    energyKj: 2460
+    protein_g: 17.4
+    fat_g: 31.1
+    satFat_g: 6.5
+    carbs_g: 65
     fiber_g: 10.8
-    sugar_g: 5.5
+    sugar_g: 5.4
     sodium_mg: 367
-    availableCarb_g: 56.8
+    availableCarb_g: 54.2
   glycemic:
-    gi: 48
-    gl: 27
+    gi: 47
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
-    nr: 33
-    lim: 8
+    nrf: 24.4
+    nr: 32.7
+    lim: 8.3
     penalties:
-      satFat: 5.2
+      satFat: 5.5
       freeSugar: 0.1
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "aged pecorino"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,8 +168,8 @@ nutrition:
     copper: 62
     niacin: 35
     magnesium: 30
-    vitE: 29
     zinc: 29
+    vitE: 28
     phosphorus: 27
     thiamin: 21
     pantothenicAcid: 19
@@ -181,7 +181,7 @@ nutrition:
     vitC: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 90
+    minimallyProcessedPct: 90.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -25,8 +25,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 234
+    energyKcal: 64
+    energyKj: 269
     protein_g: 2.6
     fat_g: 0.4
     satFat_g: 0.1
@@ -34,7 +34,7 @@ nutrition:
     fiber_g: 0.2
     sugar_g: 6.6
     sodium_mg: 8
-    availableCarb_g: 12.2
+    availableCarb_g: 12.4
   glycemic:
     gi: 15
     gl: 2
@@ -50,27 +50,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 76.4
-    nr: 101.9
-    lim: 25.6
+    nrf: 65.3
+    nr: 87.5
+    lim: 22.3
     penalties:
-      satFat: 1.3
-      freeSugar: 23.6
-      sodium: 0.6
-    coverage: 1
+      satFat: 1.1
+      freeSugar: 20.6
+      sodium: 0.5
+    coverage: 0
     energySources:
       - name: "cucumbers"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 54
     pantothenicAcid: 21
     copper: 18
     manganese: 14
@@ -84,14 +83,14 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.884
+    load: 3.045
     ratios:
       oligos: 0
       fructose: 2.904
-      polyols: 1.98
+      polyols: 0.141
       lactose: 0
     perServing:
       fructan_g: 0
@@ -99,13 +98,11 @@ nutrition:
       excessFructose_g: 0.436
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.396
+      mannitol_g: 0.028
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

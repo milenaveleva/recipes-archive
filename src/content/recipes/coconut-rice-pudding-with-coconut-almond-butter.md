@@ -56,7 +56,7 @@ ingredients:
     item: fruit
     note: for decoration, to taste
     grams: 50
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     proxyOk: true
@@ -80,24 +80,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 713
-    energyKj: 2985
-    protein_g: 15.1
-    fat_g: 42.1
+    energyKcal: 712
+    energyKj: 2979
+    protein_g: 14.8
+    fat_g: 41.9
     satFat_g: 21.2
-    carbs_g: 75.8
-    fiber_g: 8.3
+    carbs_g: 72.9
+    fiber_g: 8.2
     sugar_g: 9.8
     sodium_mg: 29
-    availableCarb_g: 67.5
+    availableCarb_g: 64.7
   glycemic:
     gi: 64
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 4
@@ -111,8 +111,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 36.2
+    nrf: 21.8
+    nr: 36.8
     lim: 15
     penalties:
       satFat: 14.9
@@ -121,11 +121,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 38
+        pct: 35
       - name: "coconut almond butter"
-        pct: 28
+        pct: 29
       - name: "reduced-fat coconut milk"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -140,13 +140,13 @@ nutrition:
     vitB6: 28
     riboflavin: 27
     thiamin: 26
+    vitC: 25
     pantothenicAcid: 24
-    vitC: 21
     potassium: 15
     folate: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 76.1
+    minimallyProcessedPct: 74.4
     ultraProcessedPct: 1.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -154,16 +154,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.212
+    load: 1.92
     ratios:
       oligos: 1.747
-      fructose: 0.93
+      fructose: 0.347
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.39
       gos_g: 0.134
-      excessFructose_g: 0.139
+      excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

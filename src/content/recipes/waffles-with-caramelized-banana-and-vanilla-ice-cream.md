@@ -85,7 +85,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: zest of 1 lemon
@@ -93,7 +93,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 3 bananas
@@ -151,7 +151,7 @@ ingredients:
     note: for the bananas
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp honey, for the bananas
@@ -167,15 +167,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1024
-    energyKj: 4286
+    energyKcal: 1020
+    energyKj: 4266
     protein_g: 26.7
     fat_g: 51.3
-    satFat_g: 14.6
+    satFat_g: 15
     carbs_g: 118.5
-    fiber_g: 13.1
-    sugar_g: 41.6
-    sodium_mg: 139
+    fiber_g: 13.2
+    sugar_g: 41.7
+    sodium_mg: 138
     availableCarb_g: 105.4
   glycemic:
     gi: 61
@@ -192,23 +192,23 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 17.4
-    nr: 28.9
-    lim: 11.6
+    nrf: 17.6
+    nr: 29.4
+    lim: 11.8
     penalties:
-      satFat: 7.1
+      satFat: 7.3
       freeSugar: 3.9
       sodium: 0.6
     coverage: 0.98
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 21
       - name: "scoops vanilla ice cream"
@@ -221,7 +221,7 @@ nutrition:
     selenium: 67
     thiamin: 59
     riboflavin: 58
-    vitE: 51
+    vitE: 54
     vitB6: 47
     magnesium: 46
     phosphorus: 46
@@ -230,8 +230,8 @@ nutrition:
     pantothenicAcid: 36
     folate: 32
     vitB12: 30
-    iron: 29
     choline: 28
+    iron: 28
     vitA: 23
     potassium: 22
     calcium: 16
@@ -246,18 +246,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.501
+    load: 13.594
     ratios:
-      oligos: 6.413
-      fructose: 8.32
-      polyols: 0
+      oligos: 6.414
+      fructose: 8.326
+      polyols: 0.086
       lactose: 3.95
     perServing:
       fructan_g: 1.389
       gos_g: 0.332
-      excessFructose_g: 1.248
+      excessFructose_g: 1.249
       lactose_g: 3.95
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

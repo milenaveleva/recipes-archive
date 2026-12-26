@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 60
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 40 g lamb's lettuce
@@ -90,19 +90,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3092
-    protein_g: 23.5
-    fat_g: 38.5
+    energyKcal: 730
+    energyKj: 3056
+    protein_g: 23
+    fat_g: 38.4
     satFat_g: 8.8
-    carbs_g: 83
-    fiber_g: 15.9
-    sugar_g: 7.7
+    carbs_g: 81.5
+    fiber_g: 16.7
+    sugar_g: 7.6
     sodium_mg: 827
-    availableCarb_g: 67.1
+    availableCarb_g: 64.9
   glycemic:
-    gi: 53
-    gl: 35
+    gi: 52
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -119,11 +119,11 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.9
-    nr: 36.7
-    lim: 10.8
+    nrf: 27.2
+    nr: 38.1
+    lim: 10.9
     penalties:
       satFat: 6
       freeSugar: 0
@@ -131,11 +131,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 37
+        pct: 36
       - name: "avocado"
-        pct: 16
+        pct: 17
       - name: "hummus"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -147,21 +147,21 @@ nutrition:
     niacin: 44
     phosphorus: 43
     pantothenicAcid: 42
-    magnesium: 42
+    magnesium: 41
     riboflavin: 38
     thiamin: 34
     vitB6: 34
     selenium: 32
-    iron: 28
+    iron: 27
     potassium: 27
-    vitC: 23
+    vitC: 25
     vitB12: 21
-    vitE: 18
+    vitE: 20
     calcium: 17
-    vitA: 14
+    vitA: 16
     choline: 14
   processing:
-    minimallyProcessedPct: 73.5
+    minimallyProcessedPct: 73
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -169,11 +169,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.791
+    load: 9.619
     ratios:
-      oligos: 8.391
+      oligos: 8.393
       fructose: 2.417
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0.009
     perServing:
       fructan_g: 1.683
@@ -181,7 +181,7 @@ nutrition:
       excessFructose_g: 0.363
       lactose_g: 0.009
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

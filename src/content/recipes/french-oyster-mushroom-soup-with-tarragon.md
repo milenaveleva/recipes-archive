@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 ml vegetable stock
@@ -135,16 +135,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 263
-    energyKj: 1099
-    protein_g: 6.8
-    fat_g: 21.6
-    satFat_g: 2.8
+    energyKcal: 270
+    energyKj: 1128
+    protein_g: 6.6
+    fat_g: 21.5
+    satFat_g: 3.1
     carbs_g: 14.2
     fiber_g: 3.5
-    sugar_g: 4.8
-    sodium_mg: 660
-    availableCarb_g: 10.2
+    sugar_g: 4.7
+    sodium_mg: 659
+    availableCarb_g: 10.5
   glycemic:
     gi: 28
     gl: 3
@@ -160,28 +160,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 24.6
-    nr: 41.4
+    nrf: 22
+    nr: 38.8
     lim: 16.8
     penalties:
-      satFat: 5.4
-      freeSugar: 0.5
-      sodium: 10.9
+      satFat: 5.7
+      freeSugar: 0.4
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 45
       - name: "plant-based cooking cream"
-        pct: 29
+        pct: 28
       - name: "oyster mushrooms"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -189,39 +189,39 @@ nutrition:
     niacin: 37
     riboflavin: 36
     pantothenicAcid: 34
-    vitE: 31
+    vitE: 29
     thiamin: 17
     phosphorus: 16
     vitB6: 15
     potassium: 15
-    iron: 14
     manganese: 14
+    iron: 13
     folate: 12
     zinc: 12
-    vitK: 11
     choline: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 67.1
-    ultraProcessedPct: 28.9
+    minimallyProcessedPct: 67.4
+    ultraProcessedPct: 28.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.357
+    load: 12.426
     ratios:
-      oligos: 11.851
+      oligos: 11.858
       fructose: 0.383
-      polyols: 0.629
+      polyols: 0.754
       lactose: 0
     perServing:
       fructan_g: 2.146
-      gos_g: 0.224
+      gos_g: 0.225
       excessFructose_g: 0.058
       lactose_g: 0
       sorbitol_g: 0.052
-      mannitol_g: 0.2
+      mannitol_g: 0.25
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -232,7 +232,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

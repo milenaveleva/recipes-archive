@@ -53,8 +53,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1195
+    energyKcal: 279
+    energyKj: 1166
     protein_g: 4.3
     fat_g: 17.7
     satFat_g: 9.9
@@ -73,7 +73,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -85,18 +85,18 @@ nutrition:
     score: 1
     band: poor
     nrf: 2.1
-    nr: 33.5
-    lim: 31.5
+    nr: 34.4
+    lim: 32.2
     penalties:
-      satFat: 17.3
-      freeSugar: 11.8
-      sodium: 2.4
+      satFat: 17.7
+      freeSugar: 12
+      sodium: 2.5
     coverage: 0.61
     energySources:
       - name: "vegan dark chocolate"
-        pct: 84
+        pct: 83
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -107,24 +107,24 @@ nutrition:
     zinc: 16
     phosphorus: 13
   processing:
-    minimallyProcessedPct: 9.3
-    ultraProcessedPct: 87.2
+    minimallyProcessedPct: 10.4
+    ultraProcessedPct: 86.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.157
+    load: 3.131
     ratios:
       oligos: 0.207
-      fructose: 3.053
+      fructose: 3.027
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.012
       gos_g: 0.05
-      excessFructose_g: 0.458
+      excessFructose_g: 0.454
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -140,6 +140,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

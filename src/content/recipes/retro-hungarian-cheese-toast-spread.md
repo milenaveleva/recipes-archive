@@ -40,9 +40,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg yolk
@@ -111,15 +111,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 510
-    energyKj: 2132
-    protein_g: 21.7
-    fat_g: 32.6
-    satFat_g: 15.4
+    energyKcal: 508
+    energyKj: 2127
+    protein_g: 21
+    fat_g: 33.3
+    satFat_g: 15.7
     carbs_g: 32.9
     fiber_g: 3.3
     sugar_g: 0.5
-    sodium_mg: 744
+    sodium_mg: 743
     availableCarb_g: 29.6
   glycemic:
     gi: 62
@@ -131,7 +131,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 16
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.9
-    nr: 30.4
-    lim: 21.4
+    nrf: 8.8
+    nr: 30.5
+    lim: 21.8
     penalties:
-      satFat: 15.1
+      satFat: 15.4
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "trappista cheese"
         pct: 48
       - name: "whole-wheat baguette"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,14 +171,14 @@ nutrition:
     vitB12: 25
     vitK: 21
     copper: 20
+    vitE: 16
     niacin: 16
     vitA: 15
-    vitE: 14
     magnesium: 14
     vitB6: 10
   processing:
-    minimallyProcessedPct: 20.2
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 21.6
+    ultraProcessedPct: 2.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

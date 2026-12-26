@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 garlic cloves, minced
@@ -114,24 +114,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 69
-    energyKj: 290
+    energyKcal: 63
+    energyKj: 265
     protein_g: 0.7
     fat_g: 3.8
-    satFat_g: 0.5
-    carbs_g: 8.6
-    fiber_g: 1
-    sugar_g: 7.1
+    satFat_g: 0.6
+    carbs_g: 7.1
+    fiber_g: 0.9
+    sugar_g: 5.7
     sodium_mg: 30
-    availableCarb_g: 7.5
+    availableCarb_g: 6.2
   glycemic:
-    gi: 47
-    gl: 4
+    gi: 48
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 1
@@ -146,19 +146,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.1
-    nr: 54.3
-    lim: 6.2
+    nrf: 50.4
+    nr: 57.6
+    lim: 7.1
     penalties:
-      satFat: 3.9
+      satFat: 4.7
       freeSugar: 0.4
-      sodium: 1.9
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 48
       - name: "ripe mango"
-        pct: 43
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,14 +176,14 @@ nutrition:
     ratios:
       oligos: 1.373
       fructose: 8.969
-      polyols: 0.002
+      polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.267
       gos_g: 0.009
       excessFructose_g: 1.345
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

@@ -38,7 +38,7 @@ ingredients:
     item: olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp honey
@@ -69,19 +69,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 267
-    protein_g: 1
+    energyKcal: 60
+    energyKj: 252
+    protein_g: 0.9
     fat_g: 1.9
-    satFat_g: 0.2
-    carbs_g: 11.9
-    fiber_g: 2.6
-    sugar_g: 6.8
+    satFat_g: 0.3
+    carbs_g: 11.1
+    fiber_g: 2.4
+    sugar_g: 6.4
     sodium_mg: 31
-    availableCarb_g: 9
+    availableCarb_g: 8.7
   glycemic:
-    gi: 51
-    gl: 5
+    gi: 52
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -99,23 +99,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 8
-    band: high
-    nrf: 85.6
-    nr: 98.7
-    lim: 13.1
+    score: 9
+    band: excellent
+    nrf: 89.5
+    nr: 103.6
+    lim: 14.1
     penalties:
-      satFat: 1.9
-      freeSugar: 9.1
-      sodium: 2.1
+      satFat: 2.3
+      freeSugar: 9.7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "parsnips"
-        pct: 35
-      - name: "carrots"
-        pct: 24
+        pct: 33
       - name: "olive oil"
-        pct: 23
+        pct: 25
+      - name: "carrots"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -127,32 +127,30 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.079
+    load: 2.779
     ratios:
-      oligos: 0.962
+      oligos: 0.966
       fructose: 1.223
-      polyols: 0.375
+      polyols: 1.073
       lactose: 0
     perServing:
       fructan_g: 0.185
       gos_g: 0.008
       excessFructose_g: 0.183
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.075
+      sorbitol_g: 0.04
+      mannitol_g: 0.389
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

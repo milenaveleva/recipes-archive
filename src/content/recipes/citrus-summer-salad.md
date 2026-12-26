@@ -63,7 +63,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
@@ -77,11 +77,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 125
-    energyKj: 523
+    energyKcal: 126
+    energyKj: 526
     protein_g: 2.4
     fat_g: 7.2
-    satFat_g: 1
+    satFat_g: 1.1
     carbs_g: 14.7
     fiber_g: 3.7
     sugar_g: 10
@@ -102,27 +102,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 124.7
-    nr: 129.9
-    lim: 5.1
+    nrf: 124.2
+    nr: 129.7
+    lim: 5.6
     penalties:
-      satFat: 4
+      satFat: 4.4
       freeSugar: 0
       sodium: 1.2
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
         pct: 48
       - name: "orange"
         pct: 24
       - name: "lettuce"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,7 +135,6 @@ nutrition:
     thiamin: 12
     copper: 11
     vitE: 10
-    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -145,11 +144,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.725
+    load: 2.726
     ratios:
       oligos: 0.486
       fructose: 2.482
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.043
@@ -165,9 +164,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: freshly ground black pepper, to taste
@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: pinch of ground black pepper
@@ -140,7 +140,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 garlic clove, thinly sliced
@@ -154,16 +154,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1563
-    protein_g: 7.1
+    energyKcal: 381
+    energyKj: 1593
+    protein_g: 7
     fat_g: 26.4
-    satFat_g: 3.7
-    carbs_g: 32.4
+    satFat_g: 4
+    carbs_g: 32.1
     fiber_g: 6.8
     sugar_g: 4.9
     sodium_mg: 49
-    availableCarb_g: 25.6
+    availableCarb_g: 25.3
   glycemic:
     gi: 42
     gl: 11
@@ -186,11 +186,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 49.2
-    lim: 5.6
+    nrf: 42.8
+    nr: 48.7
+    lim: 5.9
     penalties:
-      satFat: 4.9
+      satFat: 5.3
       freeSugar: 0.1
       sodium: 0.6
     coverage: 1
@@ -200,16 +200,16 @@ nutrition:
       - name: "tahini"
         pct: 23
       - name: "sweet potatoes"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 54
     vitA: 46
-    vitK: 46
+    vitK: 45
     manganese: 36
+    vitE: 29
     vitC: 27
-    vitE: 27
     thiamin: 26
     pantothenicAcid: 20
     vitB6: 20
@@ -218,7 +218,7 @@ nutrition:
     folate: 15
     zinc: 15
     niacin: 13
-    iron: 13
+    iron: 12
     magnesium: 12
     potassium: 12
   processing:
@@ -230,16 +230,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.73
+    load: 4.733
     ratios:
       oligos: 4.162
-      fructose: 1.028
+      fructose: 1.033
       polyols: 0.108
       lactose: 0
     perServing:
       fructan_g: 0.625
       gos_g: 0.369
-      excessFructose_g: 0.154
+      excessFructose_g: 0.155
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0

@@ -37,19 +37,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 845
-    protein_g: 7.8
-    fat_g: 3.5
+    energyKcal: 188
+    energyKj: 788
+    protein_g: 7.5
+    fat_g: 3.1
     satFat_g: 0.4
-    carbs_g: 36.8
-    fiber_g: 3.9
-    sugar_g: 1.8
+    carbs_g: 34.5
+    fiber_g: 3.8
+    sugar_g: 1.7
     sodium_mg: 1
-    availableCarb_g: 32.9
+    availableCarb_g: 30.8
   glycemic:
     gi: 53
-    gl: 17
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
@@ -62,14 +62,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 42.5
+    nrf: 43.9
+    nr: 44.8
     lim: 1
     penalties:
       satFat: 1
@@ -120,7 +120,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

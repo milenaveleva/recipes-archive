@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -92,11 +92,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
+    energyKcal: 341
     energyKj: 1429
-    protein_g: 12.2
+    protein_g: 11.7
     fat_g: 25.4
-    satFat_g: 9.3
+    satFat_g: 9.5
     carbs_g: 20.3
     fiber_g: 7.4
     sugar_g: 11
@@ -117,28 +117,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 50.6
-    lim: 27.8
+    nrf: 22.8
+    nr: 50.9
+    lim: 28.1
     penalties:
-      satFat: 13.6
+      satFat: 13.9
       freeSugar: 0
       sodium: 14.2
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 40
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "aubergines"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -147,7 +147,7 @@ nutrition:
     copper: 39
     manganese: 31
     vitB6: 29
-    vitE: 25
+    vitE: 28
     vitC: 23
     pantothenicAcid: 22
     calcium: 21
@@ -163,7 +163,7 @@ nutrition:
     magnesium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 51.1
+    minimallyProcessedPct: 50.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -171,30 +171,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.25
+    load: 7.838
     ratios:
       oligos: 6.779
       fructose: 2.103
-      polyols: 0.825
+      polyols: 0
       lactose: 0.015
     perServing:
       fructan_g: 1.294
       gos_g: 0.062
       excessFructose_g: 0.315
       lactose_g: 0.015
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -97,16 +97,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 518
+    energyKcal: 122
+    energyKj: 510
     protein_g: 5.2
     fat_g: 5
     satFat_g: 2.5
-    carbs_g: 15.6
+    carbs_g: 15.4
     fiber_g: 2.7
     sugar_g: 5.3
     sodium_mg: 62
-    availableCarb_g: 12.9
+    availableCarb_g: 12.6
   glycemic:
     gi: 55
     gl: 7
@@ -114,10 +114,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 58
   nutriScore:
     grade: C
-    points: 8
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21
-    nr: 40.2
-    lim: 19.1
+    nrf: 21.4
+    nr: 40.8
+    lim: 19.4
     penalties:
-      satFat: 10.2
-      freeSugar: 6.7
+      satFat: 10.4
+      freeSugar: 6.8
       sodium: 2.2
     coverage: 0.99
     energySources:
       - name: "dark chocolate"
-        pct: 48
+        pct: 47
       - name: "gluten-free flour"
-        pct: 17
+        pct: 16
       - name: "vegan protein powder"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,24 +150,24 @@ nutrition:
     iron: 16
     manganese: 16
   processing:
-    minimallyProcessedPct: 10.6
-    ultraProcessedPct: 89.4
+    minimallyProcessedPct: 11.2
+    ultraProcessedPct: 88.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.96
+    load: 0.942
     ratios:
       oligos: 0.292
-      fructose: 0.814
+      fructose: 0.796
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.065
       gos_g: 0.023
-      excessFructose_g: 0.122
+      excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

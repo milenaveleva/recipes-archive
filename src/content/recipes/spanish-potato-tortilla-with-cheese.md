@@ -72,9 +72,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2103
-    protein_g: 16.8
+    energyKcal: 498
+    energyKj: 2082
+    protein_g: 16.4
     fat_g: 34.8
     satFat_g: 8.3
     carbs_g: 31.7
@@ -83,8 +83,8 @@ nutrition:
     sodium_mg: 307
     availableCarb_g: 27.7
   glycemic:
-    gi: 63
-    gl: 17
+    gi: 64
+    gl: 18
     giBand: medium
     glBand: low
     glBasis: meal
@@ -97,24 +97,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.4
-    nr: 44.3
-    lim: 10.9
+    score: 4
+    band: low
+    nrf: 30.5
+    nr: 41.4
+    lim: 11
     penalties:
-      satFat: 8.2
+      satFat: 8.3
       freeSugar: 0
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 41
+        pct: 42
       - name: "potatoes"
         pct: 23
       - name: "sliced Edam cheese"
@@ -122,7 +122,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 67
+    vitE: 51
     selenium: 36
     vitB6: 34
     vitC: 30
@@ -143,7 +143,7 @@ nutrition:
     folate: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 82.1
+    minimallyProcessedPct: 82.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -168,10 +168,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

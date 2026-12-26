@@ -63,16 +63,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1066
+    energyKcal: 259
+    energyKj: 1084
     protein_g: 1.8
     fat_g: 18.6
-    satFat_g: 2.6
+    satFat_g: 2.9
     carbs_g: 22.1
     fiber_g: 2.1
     sugar_g: 10.7
@@ -100,13 +100,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.7
-    nr: 37.4
-    lim: 51
+    nrf: -13.2
+    nr: 37.6
+    lim: 50.8
     penalties:
-      satFat: 5
-      freeSugar: 42.4
-      sodium: 3.6
+      satFat: 5.6
+      freeSugar: 41.8
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -114,12 +114,12 @@ nutrition:
       - name: "mixed tomatoes"
         pct: 18
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 43
-    vitE: 31
+    vitE: 34
     vitC: 13
     potassium: 12
     vitA: 10
@@ -132,16 +132,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.562
+    load: 10.735
     ratios:
       oligos: 2.643
-      fructose: 8.24
-      polyols: 0
+      fructose: 9.413
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.499
       gos_g: 0.03
-      excessFructose_g: 1.236
+      excessFructose_g: 1.412
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -151,8 +151,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp balsamic vinegar
@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 631
-    energyKj: 2640
+    energyKcal: 630
+    energyKj: 2635
     protein_g: 17.2
-    fat_g: 31
-    satFat_g: 6.1
-    carbs_g: 77.8
+    fat_g: 30.9
+    satFat_g: 6.4
+    carbs_g: 75.2
     fiber_g: 9.2
-    sugar_g: 16.9
+    sugar_g: 16.8
     sodium_mg: 336
-    availableCarb_g: 68.6
+    availableCarb_g: 66
   glycemic:
     gi: 51
-    gl: 35
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.8
-    nr: 25
-    lim: 7.2
+    nrf: 17.3
+    nr: 24.7
+    lim: 7.4
     penalties:
-      satFat: 4.8
+      satFat: 5.1
       freeSugar: 0
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "walnuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,15 +163,15 @@ nutrition:
     zinc: 26
     vitB6: 24
     phosphorus: 24
-    vitK: 20
-    vitE: 19
-    iron: 17
+    vitK: 19
+    vitE: 17
     riboflavin: 16
+    iron: 16
     pantothenicAcid: 15
     calcium: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 90.7
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,7 +183,7 @@ nutrition:
     ratios:
       oligos: 2.916
       fructose: 6.037
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.608

@@ -53,7 +53,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -149,16 +149,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 927
-    energyKj: 3878
-    protein_g: 38
+    energyKcal: 925
+    energyKj: 3872
+    protein_g: 37.7
     fat_g: 58.4
-    satFat_g: 16.7
-    carbs_g: 71.7
+    satFat_g: 17.2
+    carbs_g: 70
     fiber_g: 15.5
     sugar_g: 13
-    sodium_mg: 1456
-    availableCarb_g: 56.2
+    sodium_mg: 1455
+    availableCarb_g: 54.5
   glycemic:
     gi: 34
     gl: 19
@@ -166,7 +166,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 61
   nutriScore:
     grade: B
     points: 2
@@ -181,25 +181,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 44.1
-    lim: 16
+    nrf: 28.2
+    nr: 44.4
+    lim: 16.2
     penalties:
-      satFat: 9
+      satFat: 9.3
       freeSugar: 0.1
       sodium: 6.8
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "brown lentils"
-        pct: 25
+        pct: 24
       - name: "feta cheese"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 240
+    vitK: 239
     copper: 116
     manganese: 94
     folate: 84
@@ -209,19 +209,19 @@ nutrition:
     zinc: 57
     vitB12: 53
     vitB6: 51
-    iron: 51
+    iron: 50
     pantothenicAcid: 47
+    vitE: 45
     vitA: 43
-    vitE: 42
     calcium: 42
     vitC: 41
+    selenium: 33
     magnesium: 32
     niacin: 27
     potassium: 27
-    selenium: 24
     choline: 18
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 78.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -229,19 +229,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.423
+    load: 21.196
     ratios:
       oligos: 18.498
-      fructose: 5.305
-      polyols: 0.523
+      fructose: 5.314
+      polyols: 0.059
       lactose: 0.023
     perServing:
       fructan_g: 3.087
       gos_g: 1.163
-      excessFructose_g: 0.796
+      excessFructose_g: 0.797
       lactose_g: 0.023
       sorbitol_g: 0.005
-      mannitol_g: 0.1
+      mannitol_g: 0.007
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

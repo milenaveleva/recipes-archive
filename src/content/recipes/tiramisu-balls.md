@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 508
+    energyKcal: 122
+    energyKj: 510
     protein_g: 2.5
     fat_g: 8.5
     satFat_g: 5.6
@@ -102,11 +102,11 @@ nutrition:
     score: 1
     band: poor
     nrf: -5.8
-    nr: 21.8
-    lim: 27.6
+    nr: 21.7
+    lim: 27.5
     penalties:
-      satFat: 23
-      freeSugar: 3.9
+      satFat: 22.9
+      freeSugar: 3.8
       sodium: 0.8
     coverage: 0.7
     energySources:
@@ -121,8 +121,8 @@ nutrition:
   micronutrients:
     vitA: 10
   processing:
-    minimallyProcessedPct: 7.6
-    ultraProcessedPct: 31.6
+    minimallyProcessedPct: 8
+    ultraProcessedPct: 31.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

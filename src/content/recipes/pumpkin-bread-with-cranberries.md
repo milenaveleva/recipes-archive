@@ -108,50 +108,50 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 361
-    energyKj: 1511
+    energyKcal: 368
+    energyKj: 1542
     protein_g: 6.2
     fat_g: 3.3
     satFat_g: 0.7
-    carbs_g: 81
-    fiber_g: 4.6
-    sugar_g: 45.4
+    carbs_g: 80.9
+    fiber_g: 5.8
+    sugar_g: 43.9
     sodium_mg: 131
-    availableCarb_g: 76.4
+    availableCarb_g: 75.1
   glycemic:
     gi: 60
-    gl: 46
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 12.8
-    nr: 34.6
-    lim: 21.9
+    nrf: 13.6
+    nr: 35
+    lim: 21.4
     penalties:
       satFat: 0.9
-      freeSugar: 19.3
-      sodium: 1.6
+      freeSugar: 18.9
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 36
+        pct: 38
       - name: "gluten-free oat flour"
-        pct: 33
+        pct: 31
       - name: "brown rice flour"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,7 +170,7 @@ nutrition:
     pantothenicAcid: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 96.2
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -178,11 +178,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.491
+    load: 19.492
     ratios:
       oligos: 1.07
       fructose: 17.016
-      polyols: 1.94
+      polyols: 1.941
       lactose: 0
     perServing:
       fructan_g: 0.17

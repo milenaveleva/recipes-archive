@@ -75,16 +75,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 695
+    energyKcal: 186
+    energyKj: 777
     protein_g: 8
     fat_g: 7.8
     satFat_g: 1.1
     carbs_g: 21.7
-    fiber_g: 2.4
+    fiber_g: 1.6
     sugar_g: 0.7
     sodium_mg: 24
-    availableCarb_g: 19.3
+    availableCarb_g: 20.2
   glycemic:
     gi: 61
     gl: 12
@@ -105,23 +105,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 42.4
-    nr: 48.1
-    lim: 5.6
+    nrf: 36.3
+    nr: 41.4
+    lim: 5
     penalties:
-      satFat: 3.3
-      freeSugar: 1.7
+      satFat: 3
+      freeSugar: 1.5
       sodium: 0.6
     coverage: 0.41
     energySources:
       - name: "tahini"
-        pct: 51
+        pct: 48
       - name: "sprouted chickpeas"
-        pct: 22
+        pct: 24
       - name: "sprouted green peas"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -147,16 +147,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.755
+    load: 3.758
     ratios:
       oligos: 3.572
-      fructose: 0.366
+      fructose: 0.372
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.564
       gos_g: 0.368
-      excessFructose_g: 0.055
+      excessFructose_g: 0.056
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

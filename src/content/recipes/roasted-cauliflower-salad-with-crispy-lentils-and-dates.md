@@ -287,16 +287,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
-    protein_g: 13.9
+    energyKcal: 281
+    energyKj: 1174
+    protein_g: 13.8
     fat_g: 7.1
     satFat_g: 1
-    carbs_g: 47.4
+    carbs_g: 46.7
     fiber_g: 11
     sugar_g: 17.3
     sodium_mg: 177
-    availableCarb_g: 34.8
+    availableCarb_g: 34
   glycemic:
     gi: 39
     gl: 13
@@ -307,20 +307,20 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 8
     band: high
-    nrf: 74.8
-    nr: 79.6
+    nrf: 74.6
+    nr: 79.5
     lim: 4.8
     penalties:
       satFat: 1.8
@@ -329,11 +329,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "green lentils"
-        pct: 33
+        pct: 31
       - name: "tahini"
-        pct: 24
+        pct: 25
       - name: "Medjool dates"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -363,16 +363,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.967
+    load: 21.952
     ratios:
-      oligos: 17.086
-      fructose: 1.423
+      oligos: 17.068
+      fructose: 1.429
       polyols: 8.338
       lactose: 0
     perServing:
-      fructan_g: 2.888
+      fructan_g: 2.884
       gos_g: 0.721
-      excessFructose_g: 0.213
+      excessFructose_g: 0.214
       lactose_g: 0
       sorbitol_g: 0.096
       mannitol_g: 3.24
@@ -385,7 +385,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -42,7 +42,7 @@ ingredients:
     note: for roasting
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 7.5 tbsp extra virgin olive oil, for the dressing
@@ -53,7 +53,7 @@ ingredients:
     note: for the dressing
     grams: 101.3
     milliliters: 110.901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -105,11 +105,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2225
+    energyKcal: 535
+    energyKj: 2237
     protein_g: 8.8
     fat_g: 41.4
-    satFat_g: 11.1
+    satFat_g: 11.6
     carbs_g: 35
     fiber_g: 5.4
     sugar_g: 13.1
@@ -137,26 +137,26 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.9
-    nr: 97.4
-    lim: 12.5
+    nrf: 84.6
+    nr: 97.6
+    lim: 13
     penalties:
-      satFat: 10.4
+      satFat: 10.9
       freeSugar: 0.6
       sodium: 1.6
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 43
       - name: "slices whole-wheat ciabatta"
-        pct: 19
+        pct: 18
       - name: "mascarpone"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 332
-    vitE: 66
+    vitE: 70
     manganese: 55
     vitB6: 48
     vitA: 33
@@ -171,11 +171,11 @@ nutrition:
     magnesium: 15
     phosphorus: 14
     potassium: 14
-    iron: 13
+    iron: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 63.7
-    ultraProcessedPct: 19
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 18
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -201,7 +201,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

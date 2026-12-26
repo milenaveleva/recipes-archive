@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 g brown rice, dry
@@ -97,16 +97,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1201
-    protein_g: 5.1
+    energyKcal: 276
+    energyKj: 1156
+    protein_g: 4.9
     fat_g: 15.7
-    satFat_g: 2.2
-    carbs_g: 33.1
-    fiber_g: 4
-    sugar_g: 10.5
+    satFat_g: 2.3
+    carbs_g: 30.8
+    fiber_g: 3.7
+    sugar_g: 9.6
     sodium_mg: 709
-    availableCarb_g: 29.1
+    availableCarb_g: 27.1
   glycemic:
     gi: 36
     gl: 10
@@ -114,7 +114,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 38
   nutriScore:
     grade: B
     points: 1
@@ -122,33 +122,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 33.2
-    lim: 14.9
+    nrf: 17.8
+    nr: 33.5
+    lim: 15.7
     penalties:
-      satFat: 3.8
-      freeSugar: 0.3
-      sodium: 10.7
+      satFat: 4.2
+      freeSugar: 0.4
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 31
       - name: "onions"
-        pct: 28
+        pct: 26
       - name: "plant-based cooking cream"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 33
-    vitE: 23
+    vitE: 22
     copper: 21
     vitB6: 20
     thiamin: 17
@@ -157,23 +157,23 @@ nutrition:
     vitK: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 76.1
-    ultraProcessedPct: 19.9
+    minimallyProcessedPct: 74.7
+    ultraProcessedPct: 20.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.13
+    load: 37.139
     ratios:
-      oligos: 37.122
+      oligos: 37.13
       fructose: 0.018
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 6.879
-      gos_g: 0.549
+      gos_g: 0.55
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0

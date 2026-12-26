@@ -59,9 +59,9 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 250 g mozzarella
@@ -104,11 +104,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 840
-    energyKj: 3513
-    protein_g: 38.6
-    fat_g: 34.4
-    satFat_g: 15
+    energyKcal: 816
+    energyKj: 3412
+    protein_g: 37.6
+    fat_g: 35
+    satFat_g: 15.2
     carbs_g: 94.4
     fiber_g: 13.9
     sugar_g: 2.1
@@ -123,8 +123,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 8
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -135,21 +135,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.6
-    nr: 36.1
-    lim: 11.5
+    nrf: 25.1
+    nr: 37.2
+    lim: 12.1
     penalties:
-      satFat: 8.9
-      freeSugar: 0.3
-      sodium: 2.3
+      satFat: 9.3
+      freeSugar: 0.4
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 53
       - name: "mozzarella"
         pct: 19
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -168,12 +168,12 @@ nutrition:
     iron: 30
     vitA: 28
     vitB6: 24
+    vitE: 21
     vitK: 21
-    vitE: 19
     pantothenicAcid: 19
     potassium: 14
   processing:
-    minimallyProcessedPct: 68.3
+    minimallyProcessedPct: 68
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -181,9 +181,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.295
+    load: 6.298
     ratios:
-      oligos: 5.931
+      oligos: 5.934
       fructose: 0.614
       polyols: 0
       lactose: 0.115
@@ -200,7 +200,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

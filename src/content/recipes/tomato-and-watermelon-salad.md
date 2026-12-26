@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 930
+    energyKcal: 229
+    energyKj: 958
     protein_g: 2
     fat_g: 16.6
     satFat_g: 1.7
@@ -101,31 +101,31 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 57
-    lim: 7.9
+    nrf: 47.7
+    nr: 55.3
+    lim: 7.6
     penalties:
-      satFat: 3.8
-      freeSugar: 3.9
+      satFat: 3.7
+      freeSugar: 3.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 64
+        pct: 63
       - name: "watermelon"
-        pct: 17
+        pct: 18
       - name: "tomatoes"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,28 +148,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.145
+    load: 18.635
     ratios:
       oligos: 1.935
-      fructose: 17.677
-      polyols: 1.5
+      fructose: 17.667
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.387
       gos_g: 0
-      excessFructose_g: 2.652
+      excessFructose_g: 2.65
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.3
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -55,9 +55,9 @@ ingredients:
     unit: tbsp
     item: olive oil
     note: for the mushrooms, frying and the sauce
-    grams: 86
+    grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 sprigs thyme, fresh
@@ -160,16 +160,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1422
-    protein_g: 5.7
-    fat_g: 31.5
-    satFat_g: 4.3
-    carbs_g: 11.2
-    fiber_g: 2.4
-    sugar_g: 7.4
+    energyKcal: 364
+    energyKj: 1523
+    protein_g: 5.6
+    fat_g: 33.6
+    satFat_g: 5
+    carbs_g: 11
+    fiber_g: 2.3
+    sugar_g: 7.3
     sodium_mg: 79
-    availableCarb_g: 8.8
+    availableCarb_g: 8.7
   glycemic:
     gi: 36
     gl: 3
@@ -179,64 +179,64 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 3
     band: low
-    nrf: 24.4
-    nr: 31.8
-    lim: 7.4
+    nrf: 21.3
+    nr: 29.1
+    lim: 7.8
     penalties:
-      satFat: 6.3
+      satFat: 6.9
       freeSugar: 0
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 56
+        pct: 58
       - name: "plant-based cooking cream"
-        pct: 22
+        pct: 21
       - name: "portobello mushrooms"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 47
-    vitE: 41
+    vitE: 40
     selenium: 35
     niacin: 29
     pantothenicAcid: 24
     vitB6: 24
+    vitK: 21
     manganese: 21
-    vitK: 20
     phosphorus: 15
     potassium: 13
     riboflavin: 12
     folate: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 22.4
+    minimallyProcessedPct: 76.2
+    ultraProcessedPct: 21.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.942
+    load: 10.072
     ratios:
       oligos: 7.326
       fructose: 1.194
-      polyols: 4.035
+      polyols: 4.295
       lactose: 0.003
     perServing:
       fructan_g: 1.272
@@ -244,7 +244,7 @@ nutrition:
       excessFructose_g: 0.179
       lactose_g: 0.003
       sorbitol_g: 0.084
-      mannitol_g: 1.53
+      mannitol_g: 1.634
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -252,7 +252,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

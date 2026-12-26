@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 234
+    energyKcal: 53
+    energyKj: 222
     protein_g: 1.6
     fat_g: 3.7
     satFat_g: 0.5
@@ -106,34 +106,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
-    nr: 40.5
-    lim: 8.4
+    nrf: 33.9
+    nr: 42.8
+    lim: 8.8
     penalties:
-      satFat: 4.7
-      freeSugar: 1
-      sodium: 2.7
+      satFat: 4.9
+      freeSugar: 1.1
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 76
-      - name: "dill pickle brine"
-        pct: 10
+        pct: 83
       - name: "lemon juice"
-        pct: 5
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 15
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 97.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -141,11 +139,11 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.28
+    load: 2.282
     ratios:
       oligos: 2.214
-      fructose: 0.132
-      polyols: 0
+      fructose: 0.134
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.402

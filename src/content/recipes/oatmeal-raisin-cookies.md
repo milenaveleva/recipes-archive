@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ⅓ cup raw honey
@@ -123,16 +123,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 462
+    energyKcal: 111
+    energyKj: 465
     protein_g: 1.8
-    fat_g: 3.8
+    fat_g: 3.7
     satFat_g: 0.6
-    carbs_g: 18.4
+    carbs_g: 18.2
     fiber_g: 1.4
     sugar_g: 10.1
     sodium_mg: 45
-    availableCarb_g: 17
+    availableCarb_g: 16.8
   glycemic:
     gi: 58
     gl: 10
@@ -140,10 +140,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -154,21 +154,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.5
+    nrf: 5.4
     nr: 21.3
-    lim: 15.8
+    lim: 15.9
     penalties:
-      satFat: 2.5
+      satFat: 2.7
       freeSugar: 11.5
       sodium: 1.8
     coverage: 1
     energySources:
+      - name: "raw honey"
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 22
       - name: "gluten-free rolled oats"
-        pct: 21
-      - name: "raw honey"
-        pct: 21
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -182,9 +182,9 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.371
+    load: 4.372
     ratios:
-      oligos: 0.317
+      oligos: 0.319
       fructose: 4.213
       polyols: 0
       lactose: 0
@@ -202,6 +202,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

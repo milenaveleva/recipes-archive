@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 100 ml water
@@ -61,11 +61,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 952
+    energyKcal: 230
+    energyKj: 961
     protein_g: 0.6
-    fat_g: 20.3
-    satFat_g: 2.8
+    fat_g: 20.2
+    satFat_g: 3.1
     carbs_g: 11.6
     fiber_g: 0.7
     sugar_g: 9.8
@@ -86,18 +86,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 1
     band: poor
-    nrf: 0.3
-    nr: 13.8
-    lim: 13.5
+    nrf: 0.6
+    nr: 14.7
+    lim: 14.1
     penalties:
-      satFat: 6.2
+      satFat: 6.9
       freeSugar: 7.2
       sodium: 0.1
     coverage: 1
@@ -105,13 +105,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 79
       - name: "honey"
-        pct: 13
+        pct: 14
       - name: "shallots"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 19
+    vitE: 22
     vitK: 10
   processing:
     minimallyProcessedPct: 100
@@ -126,7 +126,7 @@ nutrition:
     ratios:
       oligos: 9.488
       fructose: 3.86
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.857
@@ -141,7 +141,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

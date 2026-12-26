@@ -116,16 +116,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 562
+    energyKcal: 137
+    energyKj: 574
     protein_g: 2.3
     fat_g: 1.3
     satFat_g: 0.2
-    carbs_g: 29.9
+    carbs_g: 29.8
     fiber_g: 1.3
     sugar_g: 16.2
     sodium_mg: 3
-    availableCarb_g: 28.6
+    availableCarb_g: 28.5
   glycemic:
     gi: 61
     gl: 17
@@ -133,7 +133,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: D
     points: 14
@@ -141,34 +141,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 1
     band: poor
-    nrf: -7.5
-    nr: 17
-    lim: 24.5
+    nrf: -7.4
+    nr: 16.6
+    lim: 24
     penalties:
       satFat: 0.9
-      freeSugar: 23.5
+      freeSugar: 23
       sodium: 0.1
     coverage: 0.95
     energySources:
       - name: "raw honey"
-        pct: 43
+        pct: 46
       - name: "gluten-free oat flour"
-        pct: 33
-      - name: "gluten-free porridge oats"
+        pct: 32
+      - name: "brown rice flour"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 35
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

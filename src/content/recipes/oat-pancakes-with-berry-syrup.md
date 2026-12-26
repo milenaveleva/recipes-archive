@@ -129,19 +129,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 759
-    energyKj: 3175
+    energyKcal: 756
+    energyKj: 3164
     protein_g: 15.3
     fat_g: 9.3
     satFat_g: 1.5
-    carbs_g: 159.7
-    fiber_g: 12.8
-    sugar_g: 87.7
+    carbs_g: 156.3
+    fiber_g: 11.8
+    sugar_g: 85.5
     sodium_mg: 339
-    availableCarb_g: 146.9
+    availableCarb_g: 144.5
   glycemic:
     gi: 60
-    gl: 88
+    gl: 87
     giBand: medium
     glBand: high
     glBasis: portion
@@ -160,21 +160,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8
-    nr: 29.7
-    lim: 21.7
+    nrf: 7.6
+    nr: 29.3
+    lim: 21.8
     penalties:
       satFat: 1
-      freeSugar: 18.7
+      freeSugar: 18.8
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 51
+        pct: 49
       - name: "raw honey"
-        pct: 34
+        pct: 37
       - name: "mixed frozen berries"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,7 +196,7 @@ nutrition:
     folate: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -204,11 +204,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.896
+    load: 47.898
     ratios:
-      oligos: 2.38
+      oligos: 2.381
       fructose: 46.706
-      polyols: 0.001
+      polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0.389

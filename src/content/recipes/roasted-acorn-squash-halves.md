@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -41,14 +41,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 452
+    energyKcal: 114
+    energyKj: 478
     protein_g: 1.6
     fat_g: 3.6
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 20.4
     fiber_g: 3
-    sugar_g: 1.9
+    sugar_g: 5.1
     sodium_mg: 6
     availableCarb_g: 17.4
   glycemic:
@@ -66,26 +66,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 75.6
-    nr: 78.2
-    lim: 2.6
+    nrf: 71.4
+    nr: 74.1
+    lim: 2.7
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "acorn squash (about 450 g each)"
-        pct: 72
+        pct: 73
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -106,16 +106,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.041
+    load: 12.141
     ratios:
       oligos: 1.706
-      fructose: 3.9
+      fructose: 0
       polyols: 11.288
       lactose: 0
     perServing:
       fructan_g: 0.301
       gos_g: 0.04
-      excessFructose_g: 0.585
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 2.258
@@ -123,8 +123,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

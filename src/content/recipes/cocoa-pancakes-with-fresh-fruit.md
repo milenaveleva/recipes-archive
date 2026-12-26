@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 250 g whole-wheat flour
@@ -108,11 +108,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1944
+    energyKcal: 453
+    energyKj: 1896
     protein_g: 17.6
     fat_g: 13.2
-    satFat_g: 3
+    satFat_g: 3.1
     carbs_g: 70.7
     fiber_g: 9.1
     sugar_g: 16.5
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35
-    nr: 41.4
-    lim: 6.4
+    nrf: 35.6
+    nr: 42.3
+    lim: 6.7
     penalties:
-      satFat: 3.2
-      freeSugar: 2.2
+      satFat: 3.4
+      freeSugar: 2.3
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 48
       - name: "eggs"
         pct: 15
       - name: "extra virgin olive oil"
@@ -171,32 +171,32 @@ nutrition:
     pantothenicAcid: 23
     vitB6: 23
     iron: 21
-    vitE: 16
     vitB12: 16
+    vitE: 15
     folate: 13
     vitK: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 7.3
+    minimallyProcessedPct: 92.5
+    ultraProcessedPct: 7.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.15
+    load: 5.161
     ratios:
       oligos: 3.699
       fructose: 2.903
-      polyols: 0
+      polyols: 0.021
       lactose: 0
     perServing:
       fructan_g: 0.808
       gos_g: 0.245
       excessFructose_g: 0.435
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -204,6 +204,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

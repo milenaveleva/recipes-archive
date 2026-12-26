@@ -107,8 +107,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 413
+    energyKcal: 103
+    energyKj: 429
     protein_g: 5.1
     fat_g: 6.1
     satFat_g: 0.6
@@ -132,26 +132,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 51.1
-    nr: 65.3
-    lim: 14.2
+    nrf: 49
+    nr: 62.7
+    lim: 13.7
     penalties:
-      satFat: 3
-      freeSugar: 7.4
-      sodium: 3.8
+      satFat: 2.9
+      freeSugar: 7.1
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 67
+        pct: 69
       - name: "honey"
-        pct: 13
+        pct: 14
       - name: "white miso"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,7 +166,7 @@ nutrition:
     zinc: 13
     niacin: 10
   processing:
-    minimallyProcessedPct: 92.9
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -174,15 +174,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.516
+    load: 3.521
     ratios:
-      oligos: 2.599
-      fructose: 1.824
-      polyols: 0
+      oligos: 2.602
+      fructose: 1.828
+      polyols: 0.001
       lactose: 0.008
     perServing:
       fructan_g: 0.475
-      gos_g: 0.111
+      gos_g: 0.112
       excessFructose_g: 0.274
       lactose_g: 0.008
       sorbitol_g: 0
@@ -194,7 +194,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

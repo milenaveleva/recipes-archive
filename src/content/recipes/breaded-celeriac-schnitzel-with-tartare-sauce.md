@@ -64,7 +64,7 @@ ingredients:
     milliliters: 250
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.2
+    eatenFraction: 0.272
     cooking: fried
   - raw: 1 tsp ground black pepper
     group: Breaded celeriac
@@ -116,11 +116,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1834
-    protein_g: 18
-    fat_g: 18.6
-    satFat_g: 3.2
+    energyKcal: 459
+    energyKj: 1922
+    protein_g: 17.8
+    fat_g: 22.8
+    satFat_g: 3.6
     carbs_g: 51.8
     fiber_g: 8.6
     sugar_g: 6.7
@@ -146,30 +146,30 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.7
-    nr: 50.2
-    lim: 9.5
+    nrf: 38.4
+    nr: 48
+    lim: 9.6
     penalties:
-      satFat: 3.6
+      satFat: 3.9
       freeSugar: 0.8
-      sodium: 5.1
+      sodium: 4.8
     coverage: 1
     energySources:
-      - name: "whole-wheat breadcrumbs"
-        pct: 26
       - name: "sunflower oil"
-        pct: 23
+        pct: 31
+      - name: "whole-wheat breadcrumbs"
+        pct: 24
       - name: "celeriac"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 88
     vitK: 75
     selenium: 52
-    vitE: 47
+    vitE: 48
     copper: 42
     phosphorus: 39
     vitB6: 31
@@ -187,32 +187,31 @@ nutrition:
     calcium: 16
     folate: 13
   processing:
-    minimallyProcessedPct: 69.2
-    ultraProcessedPct: 30.3
-    band: highly-processed
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 27.4
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.793
+    load: 15.805
     ratios:
       oligos: 1.942
-      fructose: 1.362
-      polyols: 12.1
-      lactose: 0.72
+      fructose: 2.695
+      polyols: 11.605
+      lactose: 1.068
     perServing:
       fructan_g: 0.286
       gos_g: 0.277
-      excessFructose_g: 0.204
-      lactose_g: 0.72
-      sorbitol_g: 0.44
+      excessFructose_g: 0.404
+      lactose_g: 1.068
+      sorbitol_g: 0.242
       mannitol_g: 4.4
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

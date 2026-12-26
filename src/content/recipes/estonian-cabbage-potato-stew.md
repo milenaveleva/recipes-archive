@@ -89,19 +89,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1580
-    protein_g: 11.9
-    fat_g: 1
+    energyKcal: 334
+    energyKj: 1398
+    protein_g: 11.1
+    fat_g: 0.9
     satFat_g: 0.3
-    carbs_g: 84.9
-    fiber_g: 14.1
-    sugar_g: 15.5
+    carbs_g: 77.1
+    fiber_g: 13.2
+    sugar_g: 14.5
     sodium_mg: 981
-    availableCarb_g: 70.7
+    availableCarb_g: 63.4
   glycemic:
     gi: 63
-    gl: 44
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
@@ -114,20 +114,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 8
-    band: high
-    nrf: 80.8
-    nr: 92.8
-    lim: 12
+    score: 9
+    band: excellent
+    nrf: 89.9
+    nr: 103.5
+    lim: 13.5
     penalties:
       satFat: 0.4
-      freeSugar: 0.3
-      sodium: 11.3
+      freeSugar: 0.4
+      sodium: 12.8
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -158,7 +158,7 @@ nutrition:
     choline: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 95.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -166,27 +166,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.034
+    load: 18.568
     ratios:
-      oligos: 16.914
-      fructose: 0.289
-      polyols: 1.95
+      oligos: 16.932
+      fructose: 0
+      polyols: 3.272
       lactose: 0
     perServing:
-      fructan_g: 3.184
-      gos_g: 0.199
-      excessFructose_g: 0.043
+      fructan_g: 3.185
+      gos_g: 0.201
+      excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.104
-      mannitol_g: 0.676
+      sorbitol_g: 0.173
+      mannitol_g: 1.136
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

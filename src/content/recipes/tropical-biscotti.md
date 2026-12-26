@@ -56,7 +56,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -114,16 +114,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 598
+    energyKcal: 144
+    energyKj: 602
     protein_g: 1.8
     fat_g: 6.6
     satFat_g: 1.4
     carbs_g: 20
-    fiber_g: 1.5
+    fiber_g: 1.6
     sugar_g: 9.7
     sodium_mg: 31
-    availableCarb_g: 18.6
+    availableCarb_g: 18.5
   glycemic:
     gi: 64
     gl: 12
@@ -139,19 +139,19 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 11.1
-    nr: 24.2
-    lim: 13.2
+    nrf: 11.3
+    nr: 24.6
+    lim: 13.3
     penalties:
-      satFat: 4.7
-      freeSugar: 7.5
-      sodium: 1
+      satFat: 4.9
+      freeSugar: 7.4
+      sodium: 0.9
     coverage: 0.98
     energySources:
       - name: "brown rice flour"
@@ -165,8 +165,8 @@ nutrition:
   micronutrients:
     manganese: 24
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -191,12 +191,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

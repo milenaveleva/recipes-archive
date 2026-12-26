@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp black pepper
@@ -93,19 +93,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2228
-    protein_g: 20.2
+    energyKcal: 526
+    energyKj: 2203
+    protein_g: 20.1
     fat_g: 22.8
-    satFat_g: 4.6
-    carbs_g: 68.2
+    satFat_g: 4.8
+    carbs_g: 65.7
     fiber_g: 10.8
-    sugar_g: 6
+    sugar_g: 5.8
     sodium_mg: 218
-    availableCarb_g: 57.5
+    availableCarb_g: 54.9
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -125,17 +125,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 46.7
-    lim: 6.1
+    nrf: 40.4
+    nr: 46.8
+    lim: 6.4
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 0.1
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 53
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 20
       - name: "flaked almonds"
@@ -147,10 +147,10 @@ nutrition:
     selenium: 121
     copper: 60
     vitC: 46
-    vitE: 33
     niacin: 33
     magnesium: 33
     phosphorus: 33
+    vitE: 32
     zinc: 30
     thiamin: 28
     riboflavin: 27
@@ -161,7 +161,7 @@ nutrition:
     calcium: 18
     folate: 17
   processing:
-    minimallyProcessedPct: 90.3
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -169,17 +169,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.182
+    load: 4.229
     ratios:
       oligos: 3.659
       fructose: 1.029
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.743
       gos_g: 0.069
       excessFructose_g: 0.154
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -192,6 +192,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

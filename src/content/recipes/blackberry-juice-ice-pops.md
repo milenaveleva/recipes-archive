@@ -34,8 +34,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 35
-    energyKj: 148
+    energyKcal: 32
+    energyKj: 135
     protein_g: 1
     fat_g: 0.2
     satFat_g: 0
@@ -65,19 +65,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.9
-    nr: 98.1
-    lim: 22.2
+    nrf: 83.6
+    nr: 108.1
+    lim: 24.5
     penalties:
       satFat: 0
-      freeSugar: 22.1
+      freeSugar: 24.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pure blackberry juice"
-        pct: 90
+        pct: 92
       - name: "blackberries"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -91,18 +91,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.072
+    load: 18.617
     ratios:
       oligos: 0
       fructose: 0.048
-      polyols: 19.024
+      polyols: 18.569
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 0.007
       lactose_g: 0
-      sorbitol_g: 3.805
+      sorbitol_g: 3.714
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

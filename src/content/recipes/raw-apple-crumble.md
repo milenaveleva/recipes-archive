@@ -98,8 +98,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1048
+    energyKcal: 258
+    energyKj: 1080
     protein_g: 3.4
     fat_g: 10.7
     satFat_g: 0.8
@@ -123,26 +123,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 4
     band: low
-    nrf: 31.8
-    nr: 38.9
-    lim: 7.1
+    nrf: 30.8
+    nr: 37.7
+    lim: 6.8
     penalties:
-      satFat: 1.7
-      freeSugar: 5.3
+      satFat: 1.6
+      freeSugar: 5.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw hazelnuts"
         pct: 43
       - name: "red apples"
-        pct: 37
+        pct: 36
       - name: "raisins"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,18 +164,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 49.243
+    load: 50.464
     ratios:
       oligos: 0.598
       fructose: 46.243
-      polyols: 2.7
+      polyols: 3.922
       lactose: 0
     perServing:
       fructan_g: 0.142
       gos_g: 0.026
       excessFructose_g: 6.936
       lactose_g: 0
-      sorbitol_g: 0.54
+      sorbitol_g: 0.784
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -186,6 +186,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

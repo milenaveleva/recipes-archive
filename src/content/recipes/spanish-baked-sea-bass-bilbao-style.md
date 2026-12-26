@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -75,7 +75,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 30 ml white wine vinegar
@@ -100,24 +100,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2886
-    protein_g: 42.2
-    fat_g: 38.8
-    satFat_g: 6
-    carbs_g: 42.3
-    fiber_g: 5.7
-    sugar_g: 4.2
+    energyKcal: 602
+    energyKj: 2521
+    protein_g: 40.5
+    fat_g: 31.1
+    satFat_g: 5.3
+    carbs_g: 43
+    fiber_g: 5.8
+    sugar_g: 4.6
     sodium_mg: 156
-    availableCarb_g: 36.7
+    availableCarb_g: 37.2
   glycemic:
-    gi: 55
-    gl: 20
-    giBand: low
+    gi: 56
+    gl: 21
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -1
@@ -130,44 +130,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.8
-    nr: 43.2
-    lim: 5.4
+    nrf: 45.2
+    nr: 50.7
+    lim: 5.5
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 40
       - name: "sea bass fillets"
-        pct: 28
+        pct: 29
       - name: "potatoes"
-        pct: 22
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 136
     vitK: 120
-    vitB6: 84
-    vitC: 50
+    vitB6: 86
+    vitC: 60
     vitD: 50
     phosphorus: 43
     vitE: 42
-    pantothenicAcid: 37
-    copper: 35
+    pantothenicAcid: 38
+    copper: 36
+    magnesium: 34
     niacin: 33
-    magnesium: 33
-    potassium: 32
-    thiamin: 31
+    potassium: 33
+    thiamin: 32
     choline: 28
+    riboflavin: 25
     manganese: 25
-    riboflavin: 24
     vitB12: 23
-    iron: 17
+    iron: 16
     zinc: 15
     folate: 14
     vitA: 13
@@ -180,30 +180,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.027
+    load: 14.97
     ratios:
       oligos: 14.794
-      fructose: 0.3
-      polyols: 0.165
+      fructose: 0.331
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 2.829
       gos_g: 0.129
-      excessFructose_g: 0.045
+      excessFructose_g: 0.05
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

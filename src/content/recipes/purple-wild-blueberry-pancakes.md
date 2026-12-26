@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 825
-    energyKj: 3452
-    protein_g: 17.2
-    fat_g: 9.7
-    satFat_g: 1.6
-    carbs_g: 175.4
-    fiber_g: 19.9
-    sugar_g: 87.1
+    energyKcal: 795
+    energyKj: 3326
+    protein_g: 16.4
+    fat_g: 9
+    satFat_g: 1.5
+    carbs_g: 171.6
+    fiber_g: 19.4
+    sugar_g: 87
     sodium_mg: 782
-    availableCarb_g: 155.5
+    availableCarb_g: 152.3
   glycemic:
     gi: 59
-    gl: 91
+    gl: 89
     giBand: medium
     glBand: high
     glBasis: portion
@@ -137,26 +137,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 11.8
-    nr: 34
-    lim: 22.2
+    nrf: 11.9
+    nr: 34.8
+    lim: 22.9
     penalties:
-      satFat: 1
-      freeSugar: 17.1
-      sodium: 4.1
+      satFat: 0.9
+      freeSugar: 17.7
+      sodium: 4.3
     coverage: 0.98
     energySources:
       - name: "gluten-free rolled oats"
-        pct: 51
+        pct: 47
       - name: "raw honey"
-        pct: 31
-      - name: "wild blueberry powder"
+        pct: 35
+      - name: "almond milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -179,24 +179,24 @@ nutrition:
     vitB6: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 91.1
-    ultraProcessedPct: 5.8
+    minimallyProcessedPct: 90.5
+    ultraProcessedPct: 6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.958
+    load: 47.451
     ratios:
-      oligos: 2.963
-      fructose: 46.476
-      polyols: 0
+      oligos: 2.964
+      fructose: 45.969
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.483
       gos_g: 0.401
-      excessFructose_g: 6.971
+      excessFructose_g: 6.895
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

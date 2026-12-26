@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g fresh yeast
@@ -118,8 +118,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 195
-    energyKj: 814
+    energyKcal: 192
+    energyKj: 805
     protein_g: 5.8
     fat_g: 9
     satFat_g: 1.1
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 46.8
-    lim: 9.9
+    nrf: 37.4
+    nr: 47.5
+    lim: 10.1
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 6.8
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "ground poppy seeds"
-        pct: 40
+        pct: 41
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 32
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -177,8 +177,8 @@ nutrition:
     iron: 13
     selenium: 13
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 2.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

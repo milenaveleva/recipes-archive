@@ -59,13 +59,13 @@ ingredients:
     note: for brushing
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 413
+    energyKcal: 105
+    energyKj: 441
     protein_g: 0.8
     fat_g: 1.7
     satFat_g: 0.2
@@ -89,16 +89,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.4
-    nr: 34.7
-    lim: 1.3
+    score: 4
+    band: low
+    nrf: 31.4
+    nr: 32.8
+    lim: 1.4
     penalties:
       satFat: 1.1
       freeSugar: 0
@@ -106,11 +106,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "ripe plantains"
-        pct: 74
+        pct: 75
       - name: "olive oil"
         pct: 13
       - name: "arrowroot powder"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

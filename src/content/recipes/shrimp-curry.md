@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 879
-    energyKj: 3677
-    protein_g: 31.7
-    fat_g: 52.1
-    satFat_g: 33.3
-    carbs_g: 78
-    fiber_g: 7.3
+    energyKcal: 873
+    energyKj: 3651
+    protein_g: 30.3
+    fat_g: 51.8
+    satFat_g: 33.5
+    carbs_g: 74.9
+    fiber_g: 7.2
     sugar_g: 8.7
     sodium_mg: 277
-    availableCarb_g: 70.6
+    availableCarb_g: 67.7
   glycemic:
-    gi: 64
-    gl: 45
+    gi: 63
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.3
-    nr: 26.7
-    lim: 20.4
+    nrf: 5.2
+    nr: 25.9
+    lim: 20.6
     penalties:
-      satFat: 19
+      satFat: 19.2
       freeSugar: 0.1
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "coconut cream"
-        pct: 38
+        pct: 40
       - name: "brown rice"
-        pct: 33
+        pct: 31
       - name: "olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,16 +162,16 @@ nutrition:
     zinc: 39
     thiamin: 34
     vitB6: 32
-    vitE: 31
     iron: 27
     selenium: 27
+    vitE: 26
     potassium: 22
     pantothenicAcid: 21
-    vitK: 14
     vitC: 13
+    vitK: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 61.4
+    minimallyProcessedPct: 59
     ultraProcessedPct: 1
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,16 +179,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.626
+    load: 23.61
     ratios:
-      oligos: 23.232
-      fructose: 0.787
+      oligos: 23.237
+      fructose: 0.747
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 4.465
-      gos_g: 0.315
-      excessFructose_g: 0.118
+      gos_g: 0.316
+      excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,7 +196,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

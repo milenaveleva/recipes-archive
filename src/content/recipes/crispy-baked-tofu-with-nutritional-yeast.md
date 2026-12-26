@@ -59,16 +59,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 688
+    energyKcal: 173
+    energyKj: 723
     protein_g: 15.2
     fat_g: 10.8
     satFat_g: 1.5
-    carbs_g: 4.8
+    carbs_g: 4.7
     fiber_g: 2.3
     sugar_g: 1.1
     sodium_mg: 14
-    availableCarb_g: 2.5
+    availableCarb_g: 2.4
   glycemic:
     gi: 35
     gl: 1
@@ -84,28 +84,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 70.5
-    nr: 75.4
-    lim: 4.8
+    nrf: 67.1
+    nr: 71.7
+    lim: 4.6
     penalties:
-      satFat: 4.5
+      satFat: 4.3
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 74
+        pct: 76
       - name: "avocado oil"
         pct: 18
-      - name: "cornstarch"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -120,7 +118,7 @@ nutrition:
     magnesium: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 25.5
+    minimallyProcessedPct: 24.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -128,10 +126,10 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.682
+    load: 0.686
     ratios:
-      oligos: 0.643
-      fructose: 0.078
+      oligos: 0.645
+      fructose: 0.081
       polyols: 0
       lactose: 0
     perServing:
@@ -146,9 +144,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

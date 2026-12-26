@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan cheese
@@ -79,8 +79,8 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
-    fdcId: 171413
+    grams: 13.5
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 organic lemon (zest and a little juice)
@@ -102,19 +102,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2390
-    protein_g: 19.7
-    fat_g: 28.4
-    satFat_g: 5.3
-    carbs_g: 67.5
-    fiber_g: 10.5
-    sugar_g: 5.3
+    energyKcal: 564
+    energyKj: 2360
+    protein_g: 19.4
+    fat_g: 28
+    satFat_g: 5.6
+    carbs_g: 64.4
+    fiber_g: 10.3
+    sugar_g: 5
     sodium_mg: 223
-    availableCarb_g: 55.3
+    availableCarb_g: 52.6
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -127,18 +127,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
-    nr: 41.7
-    lim: 6.4
+    nrf: 34.8
+    nr: 41.5
+    lim: 6.7
     penalties:
-      satFat: 4.7
+      satFat: 4.9
       freeSugar: 0.1
       sodium: 1.7
     coverage: 1
@@ -147,8 +147,8 @@ nutrition:
         pct: 49
       - name: "extra virgin olive oil"
         pct: 27
-      - name: "Parmesan cheese"
-        pct: 9
+      - name: "pine nuts"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,12 +160,12 @@ nutrition:
     phosphorus: 33
     zinc: 33
     magnesium: 31
-    vitK: 28
+    vitK: 27
     pantothenicAcid: 26
     vitB6: 26
-    vitE: 25
     thiamin: 25
     folate: 23
+    vitE: 22
     riboflavin: 21
     iron: 18
     calcium: 16
@@ -180,17 +180,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.791
+    load: 20.842
     ratios:
-      oligos: 4.035
+      oligos: 4.044
       fructose: 1.157
       polyols: 17.607
-      lactose: 0.019
+      lactose: 0.113
     perServing:
-      fructan_g: 0.818
+      fructan_g: 0.82
       gos_g: 0.063
       excessFructose_g: 0.174
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 3.521
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -204,6 +204,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

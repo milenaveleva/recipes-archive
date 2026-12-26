@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 ml almond milk, unsweetened
@@ -113,20 +113,20 @@ ingredients:
     item: strawberries
     note: halved
     grams: 450
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 723
-    energyKj: 3027
+    energyKcal: 747
+    energyKj: 3126
     protein_g: 13.5
     fat_g: 57.3
-    satFat_g: 23.7
-    carbs_g: 47.8
-    fiber_g: 7.6
-    sugar_g: 20.5
-    sodium_mg: 145
+    satFat_g: 23.9
+    carbs_g: 47.9
+    fiber_g: 7.7
+    sugar_g: 20.9
+    sodium_mg: 144
     availableCarb_g: 40.2
   glycemic:
     gi: 50
@@ -138,39 +138,39 @@ nutrition:
     measuredGiPct: 39
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20
-    nr: 40.4
-    lim: 20.5
+    score: 3
+    band: low
+    nrf: 21.1
+    nr: 41
+    lim: 19.9
     penalties:
-      satFat: 16.4
-      freeSugar: 3.2
-      sodium: 0.9
+      satFat: 16
+      freeSugar: 3.1
+      sodium: 0.8
     coverage: 0.92
     energySources:
       - name: "almond flour"
         pct: 39
       - name: "coconut cream"
-        pct: 30
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 93
+    vitE: 92
     manganese: 88
     copper: 84
-    vitC: 51
+    vitC: 65
     magnesium: 38
     phosphorus: 36
     riboflavin: 27
@@ -181,24 +181,24 @@ nutrition:
     potassium: 14
     folate: 12
   processing:
-    minimallyProcessedPct: 69.1
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 68.4
+    ultraProcessedPct: 0.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.075
+    load: 6.325
     ratios:
       oligos: 1.961
-      fructose: 7.094
+      fructose: 5.344
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.484
       gos_g: 0.105
-      excessFructose_g: 1.064
+      excessFructose_g: 0.802
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -209,6 +209,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

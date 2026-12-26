@@ -95,7 +95,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 5 g thyme leaves, fresh
@@ -130,19 +130,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
-    protein_g: 8
-    fat_g: 12.9
-    satFat_g: 1.9
-    carbs_g: 42
-    fiber_g: 5.4
-    sugar_g: 6.6
+    energyKcal: 296
+    energyKj: 1240
+    protein_g: 7.7
+    fat_g: 12.8
+    satFat_g: 2.1
+    carbs_g: 41.2
+    fiber_g: 7.2
+    sugar_g: 6.4
     sodium_mg: 938
-    availableCarb_g: 36.5
+    availableCarb_g: 34
   glycemic:
-    gi: 50
-    gl: 18
+    gi: 49
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -162,21 +162,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 49.7
-    lim: 17.4
+    nrf: 33.4
+    nr: 51.2
+    lim: 17.8
     penalties:
-      satFat: 3.2
+      satFat: 3.5
       freeSugar: 0.5
-      sodium: 13.7
+      sodium: 13.8
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 42
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "chestnut (cremini) mushrooms"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -194,11 +194,11 @@ nutrition:
     potassium: 18
     zinc: 17
     vitC: 15
-    vitE: 14
-    iron: 13
+    vitE: 13
+    iron: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 94.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -206,19 +206,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.201
+    load: 16.771
     ratios:
-      oligos: 13.742
+      oligos: 13.756
       fructose: 0.315
-      polyols: 4.603
+      polyols: 5.714
       lactose: 0
     perServing:
       fructan_g: 2.96
-      gos_g: 0.085
+      gos_g: 0.087
       excessFructose_g: 0.047
       lactose_g: 0
-      sorbitol_g: 0.092
-      mannitol_g: 1.749
+      sorbitol_g: 0.129
+      mannitol_g: 2.156
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -226,12 +226,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

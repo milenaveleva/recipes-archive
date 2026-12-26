@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 72 g leek greens, chopped, divided
@@ -141,16 +141,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 41
-    energyKj: 169
+    energyKcal: 40
+    energyKj: 166
     protein_g: 0.3
     fat_g: 3.4
     satFat_g: 0.5
-    carbs_g: 2.5
-    fiber_g: 0.6
-    sugar_g: 0.7
+    carbs_g: 2.2
+    fiber_g: 0.5
+    sugar_g: 0.6
     sodium_mg: 5
-    availableCarb_g: 1.8
+    availableCarb_g: 1.7
   glycemic:
     gi: 62
     gl: 1
@@ -160,31 +160,31 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30.5
-    nr: 36.9
-    lim: 6.4
+    nrf: 28.6
+    nr: 35.8
+    lim: 7.2
     penalties:
-      satFat: 5.8
+      satFat: 6.7
       freeSugar: 0
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 74
+        pct: 76
       - name: "yellow potatoes"
-        pct: 12
+        pct: 11
       - name: "parsnips"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -198,29 +198,29 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.541
+    load: 0.621
     ratios:
       oligos: 0.463
       fructose: 0.074
-      polyols: 0.082
+      polyols: 0.242
       lactose: 0
     perServing:
       fructan_g: 0.087
       gos_g: 0.006
       excessFructose_g: 0.011
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.016
+      sorbitol_g: 0.004
+      mannitol_g: 0.045
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

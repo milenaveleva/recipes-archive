@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tbsp extra virgin olive oil
@@ -107,9 +107,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground black pepper
@@ -132,19 +132,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1722
-    protein_g: 13
-    fat_g: 13.8
-    satFat_g: 1.9
-    carbs_g: 63.3
-    fiber_g: 8.7
-    sugar_g: 5.5
+    energyKcal: 394
+    energyKj: 1650
+    protein_g: 12.4
+    fat_g: 13.3
+    satFat_g: 2
+    carbs_g: 60.7
+    fiber_g: 8.5
+    sugar_g: 5.1
     sodium_mg: 1028
-    availableCarb_g: 54
+    availableCarb_g: 52
   glycemic:
     gi: 65
-    gl: 35
+    gl: 34
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -157,28 +157,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 4
     band: low
-    nrf: 29.8
-    nr: 43.2
-    lim: 13.4
+    nrf: 30.7
+    nr: 44.8
+    lim: 14.2
     penalties:
-      satFat: 2.3
+      satFat: 2.6
       freeSugar: 0.3
-      sodium: 10.9
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 36
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "potatoes"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -198,10 +198,10 @@ nutrition:
     magnesium: 21
     zinc: 20
     manganese: 18
+    vitE: 15
     choline: 15
-    vitE: 14
   processing:
-    minimallyProcessedPct: 60.6
+    minimallyProcessedPct: 60
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -209,19 +209,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.869
+    load: 16.941
     ratios:
-      oligos: 16.305
+      oligos: 16.314
       fructose: 0.499
-      polyols: 0.629
+      polyols: 0.754
       lactose: 0
     perServing:
       fructan_g: 3.162
-      gos_g: 0.191
+      gos_g: 0.193
       excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0.052
-      mannitol_g: 0.2
+      mannitol_g: 0.25
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -233,6 +233,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

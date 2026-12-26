@@ -112,7 +112,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp smoked paprika
@@ -147,53 +147,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1897
-    protein_g: 35
-    fat_g: 16.9
+    energyKcal: 398
+    energyKj: 1664
+    protein_g: 27.5
+    fat_g: 16.3
     satFat_g: 3.2
-    carbs_g: 41.8
-    fiber_g: 6.5
-    sugar_g: 9.4
-    sodium_mg: 566
-    availableCarb_g: 34.7
+    carbs_g: 38.7
+    fiber_g: 6.2
+    sugar_g: 8.9
+    sodium_mg: 565
+    availableCarb_g: 32
   glycemic:
-    gi: 48
-    gl: 17
+    gi: 50
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 65
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 9
     band: excellent
-    nrf: 87.6
-    nr: 96.7
-    lim: 9.1
+    nrf: 95.4
+    nr: 105.7
+    lim: 10.4
     penalties:
-      satFat: 3.5
+      satFat: 4
       freeSugar: 0.2
-      sodium: 5.4
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "fresh bluefin tuna"
-        pct: 40
+        pct: 34
       - name: "potatoes"
-        pct: 25
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -203,14 +203,14 @@ nutrition:
     niacin: 77
     selenium: 77
     vitB6: 76
-    vitK: 67
-    copper: 50
+    vitK: 66
+    copper: 51
     thiamin: 40
     riboflavin: 38
     pantothenicAcid: 34
     phosphorus: 34
     vitD: 32
-    vitE: 31
+    vitE: 30
     magnesium: 28
     potassium: 27
     manganese: 24
@@ -219,7 +219,7 @@ nutrition:
     folate: 15
     zinc: 15
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 93.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,15 +227,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.302
+    load: 10.306
     ratios:
-      oligos: 9.574
+      oligos: 9.579
       fructose: 1.286
       polyols: 0.168
       lactose: 0
     perServing:
       fructan_g: 1.823
-      gos_g: 0.092
+      gos_g: 0.093
       excessFructose_g: 0.193
       lactose_g: 0
       sorbitol_g: 0.034
@@ -244,13 +244,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

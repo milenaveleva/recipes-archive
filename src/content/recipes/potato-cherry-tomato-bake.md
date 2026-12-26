@@ -86,29 +86,29 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1053
-    protein_g: 6.9
-    fat_g: 0.3
+    energyKcal: 253
+    energyKj: 1058
+    protein_g: 7.1
+    fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 57.5
-    fiber_g: 7.7
-    sugar_g: 6.6
-    sodium_mg: 24
-    availableCarb_g: 49.8
+    carbs_g: 59
+    fiber_g: 7.5
+    sugar_g: 7.4
+    sodium_mg: 22
+    availableCarb_g: 51.6
   glycemic:
-    gi: 73
-    gl: 36
+    gi: 71
+    gl: 37
     giBand: high
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -116,15 +116,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 8
     band: high
-    nrf: 72.3
-    nr: 74.1
+    nrf: 76.6
+    nr: 78.4
     lim: 1.7
     penalties:
       satFat: 0.2
@@ -133,13 +133,13 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 86
+        pct: 84
       - name: "cherry tomatoes"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 72
+    vitC: 77
     vitB6: 52
     copper: 41
     potassium: 31
@@ -148,7 +148,7 @@ nutrition:
     niacin: 20
     magnesium: 19
     pantothenicAcid: 18
-    iron: 17
+    iron: 16
     phosphorus: 16
     folate: 13
     zinc: 10
@@ -161,14 +161,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.567
+    load: 7.571
     ratios:
-      oligos: 6.441
+      oligos: 6.445
       fructose: 2.253
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.243
+      fructan_g: 1.244
       gos_g: 0.045
       excessFructose_g: 0.338
       lactose_g: 0
@@ -182,6 +182,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

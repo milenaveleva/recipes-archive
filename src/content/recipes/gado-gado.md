@@ -51,7 +51,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: black pepper, to taste
@@ -201,27 +201,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2432
-    protein_g: 27.7
+    energyKcal: 600
+    energyKj: 2512
+    protein_g: 27.6
     fat_g: 37.4
-    satFat_g: 7.3
-    carbs_g: 42.9
-    fiber_g: 11.9
-    sugar_g: 9.6
+    satFat_g: 7.4
+    carbs_g: 44.2
+    fiber_g: 11.7
+    sugar_g: 9.2
     sodium_mg: 248
-    availableCarb_g: 31
+    availableCarb_g: 32.5
   glycemic:
-    gi: 46
+    gi: 44
     gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 53
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -233,21 +233,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 50.9
-    lim: 8.5
+    nrf: 40.7
+    nr: 49
+    lim: 8.3
     penalties:
-      satFat: 6.3
+      satFat: 6.2
       freeSugar: 0.3
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "unsalted roasted peanuts"
         pct: 46
       - name: "tempeh"
-        pct: 11
+        pct: 13
       - name: "small waxy potatoes"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -256,8 +256,8 @@ nutrition:
     niacin: 53
     vitC: 42
     magnesium: 41
-    vitE: 40
     folate: 40
+    vitE: 39
     vitK: 39
     pantothenicAcid: 37
     vitB6: 37
@@ -271,7 +271,7 @@ nutrition:
     choline: 20
     calcium: 11
   processing:
-    minimallyProcessedPct: 75.3
+    minimallyProcessedPct: 74.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -279,26 +279,26 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.044
+    load: 1.993
     ratios:
-      oligos: 1.327
+      oligos: 1.332
       fructose: 1.051
-      polyols: 0.329
+      polyols: 0.271
       lactose: 0
     perServing:
       fructan_g: 0.305
-      gos_g: 0.083
+      gos_g: 0.084
       excessFructose_g: 0.158
       lactose_g: 0
       sorbitol_g: 0.068
-      mannitol_g: 0.063
+      mannitol_g: 0.04
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

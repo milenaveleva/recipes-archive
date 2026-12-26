@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1193
-    energyKj: 4990
-    protein_g: 49.9
-    fat_g: 60.6
-    satFat_g: 27
-    carbs_g: 114.1
-    fiber_g: 4.5
-    sugar_g: 6.8
+    energyKcal: 1153
+    energyKj: 4823
+    protein_g: 47.4
+    fat_g: 59.7
+    satFat_g: 27.1
+    carbs_g: 108.7
+    fiber_g: 4.3
+    sugar_g: 6.5
     sodium_mg: 1491
-    availableCarb_g: 109.6
+    availableCarb_g: 104.4
   glycemic:
-    gi: 56
-    gl: 61
+    gi: 57
+    gl: 59
     giBand: medium
     glBand: high
     glBasis: meal
@@ -129,7 +129,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.06
@@ -137,20 +137,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 10.2
-    nr: 27
-    lim: 16.8
+    nr: 27.5
+    lim: 17.4
     penalties:
-      satFat: 11.3
+      satFat: 11.7
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.6
     coverage: 0.94
     energySources:
       - name: "whole-wheat pizza dough"
-        pct: 48
+        pct: 47
       - name: "mozzarella"
-        pct: 13
+        pct: 14
       - name: "gorgonzola or other blue cheese"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,7 +160,7 @@ nutrition:
     vitB12: 49
     phosphorus: 46
     zinc: 34
-    vitE: 28
+    vitE: 30
     vitK: 28
     selenium: 22
     iron: 21
@@ -170,7 +170,7 @@ nutrition:
     vitB6: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 58.7
+    minimallyProcessedPct: 58
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -197,7 +197,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

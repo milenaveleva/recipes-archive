@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 125 ml unsweetened almond milk
@@ -103,19 +103,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1704
-    protein_g: 16.2
-    fat_g: 10
-    satFat_g: 1.4
-    carbs_g: 71
-    fiber_g: 11.7
-    sugar_g: 6.3
+    energyKcal: 399
+    energyKj: 1669
+    protein_g: 16.1
+    fat_g: 9.9
+    satFat_g: 1.5
+    carbs_g: 67.7
+    fiber_g: 11.5
+    sugar_g: 5.9
     sodium_mg: 44
-    availableCarb_g: 57.7
+    availableCarb_g: 54.7
   glycemic:
     gi: 48
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -123,7 +123,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -135,11 +135,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.4
-    nr: 50.6
-    lim: 2.3
+    nrf: 48.7
+    nr: 51.2
+    lim: 2.4
     penalties:
-      satFat: 1.7
+      satFat: 1.9
       freeSugar: 0
       sodium: 0.5
     coverage: 1
@@ -149,7 +149,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
       - name: "cauliflower"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,7 +169,7 @@ nutrition:
     riboflavin: 20
     iron: 17
     potassium: 13
-    vitE: 11
+    vitE: 10
     choline: 10
   processing:
     minimallyProcessedPct: 98.7
@@ -180,16 +180,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.228
+    load: 22.249
     ratios:
-      oligos: 9.254
-      fructose: 1.403
+      oligos: 9.27
+      fructose: 1.416
       polyols: 16.198
       lactose: 0
     perServing:
-      fructan_g: 1.795
-      gos_g: 0.116
-      excessFructose_g: 0.211
+      fructan_g: 1.796
+      gos_g: 0.118
+      excessFructose_g: 0.212
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.24
@@ -204,6 +204,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

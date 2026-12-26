@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp nutritional yeast
@@ -85,7 +85,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp red wine vinegar
@@ -187,16 +187,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2326
-    protein_g: 19.9
-    fat_g: 28.5
-    satFat_g: 3.6
-    carbs_g: 63.9
+    energyKcal: 557
+    energyKj: 2329
+    protein_g: 19.7
+    fat_g: 28.4
+    satFat_g: 3.9
+    carbs_g: 63.3
     fiber_g: 15.6
     sugar_g: 10.2
     sodium_mg: 81
-    availableCarb_g: 48.3
+    availableCarb_g: 47.6
   glycemic:
     gi: 56
     gl: 27
@@ -204,10 +204,10 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 55
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -220,20 +220,20 @@ nutrition:
     score: 7
     band: high
     nrf: 64.9
-    nr: 70.3
-    lim: 5.4
+    nr: 70.6
+    lim: 5.7
     penalties:
-      satFat: 3.2
+      satFat: 3.5
       freeSugar: 1.6
       sodium: 0.6
     coverage: 1
     energySources:
+      - name: "extra-virgin olive oil"
+        pct: 22
       - name: "French lentils"
         pct: 21
-      - name: "extra-virgin olive oil"
-        pct: 21
       - name: "Yukon Gold potatoes"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -242,10 +242,10 @@ nutrition:
     vitB6: 48
     manganese: 48
     thiamin: 45
-    copper: 42
+    copper: 43
+    vitE: 33
     potassium: 31
-    vitE: 30
-    iron: 27
+    iron: 26
     magnesium: 26
     folate: 25
     phosphorus: 24
@@ -263,15 +263,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.555
+    load: 12.559
     ratios:
-      oligos: 11.04
-      fructose: 2.125
+      oligos: 11.042
+      fructose: 2.128
       polyols: 0.905
       lactose: 0
     perServing:
       fructan_g: 2.263
-      gos_g: 0.438
+      gos_g: 0.439
       excessFructose_g: 0.319
       lactose_g: 0
       sorbitol_g: 0.181

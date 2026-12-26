@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -131,18 +131,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1454
-    protein_g: 25.2
+    energyKcal: 342
+    energyKj: 1433
+    protein_g: 24.3
     fat_g: 8.7
-    satFat_g: 1.5
+    satFat_g: 1.6
     carbs_g: 44.3
     fiber_g: 5.1
     sugar_g: 2
     sodium_mg: 96
     availableCarb_g: 39.2
   glycemic:
-    gi: 58
+    gi: 59
     gl: 23
     giBand: medium
     glBand: medium
@@ -156,26 +156,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
-    nr: 43.7
-    lim: 3.4
+    nrf: 40.4
+    nr: 44
+    lim: 3.6
     penalties:
-      satFat: 2.2
+      satFat: 2.4
       freeSugar: 0
       sodium: 1.2
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "corn crumbs"
         pct: 25
       - name: "cod fillet"
-        pct: 22
+        pct: 21
       - name: "whole-grain spelt flour"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,10 +201,10 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.987
+    load: 0.989
     ratios:
       oligos: 0.975
-      fructose: 0.02
+      fructose: 0.022
       polyols: 0.005
       lactose: 0
     perServing:
@@ -219,6 +219,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

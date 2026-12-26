@@ -54,7 +54,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ½ tbsp red wine vinegar
@@ -93,15 +93,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1974
+    energyKcal: 470
+    energyKj: 1966
     protein_g: 13.9
-    fat_g: 33.7
-    satFat_g: 6.8
+    fat_g: 33.6
+    satFat_g: 7.3
     carbs_g: 30.6
     fiber_g: 5.6
     sugar_g: 7.8
-    sodium_mg: 493
+    sodium_mg: 492
     availableCarb_g: 25
   glycemic:
     gi: 57
@@ -125,27 +125,27 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.9
-    nr: 42.5
-    lim: 12.5
+    nrf: 30.3
+    nr: 43.4
+    lim: 13.1
     penalties:
-      satFat: 7.2
+      satFat: 7.7
       freeSugar: 0.8
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 52
       - name: "slices whole-wheat bread"
-        pct: 27
+        pct: 26
       - name: "parmesan cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 60
-    vitE: 43
-    vitK: 36
+    vitE: 47
+    vitK: 35
     vitC: 31
     selenium: 30
     copper: 29
@@ -161,27 +161,27 @@ nutrition:
     potassium: 14
     folate: 13
     pantothenicAcid: 12
-    iron: 12
+    iron: 11
   processing:
-    minimallyProcessedPct: 60.1
-    ultraProcessedPct: 26.7
+    minimallyProcessedPct: 61.3
+    ultraProcessedPct: 25.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.256
+    load: 7.313
     ratios:
       oligos: 3.62
       fructose: 5.432
       polyols: 0
-      lactose: 0.028
+      lactose: 0.14
     perServing:
       fructan_g: 0.686
       gos_g: 0.113
       excessFructose_g: 0.815
-      lactose_g: 0.028
+      lactose_g: 0.14
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -190,7 +190,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp finely chopped fresh parsley
@@ -86,11 +86,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1193
+    energyKcal: 283
+    energyKj: 1183
     protein_g: 9.3
     fat_g: 21.7
-    satFat_g: 3.7
+    satFat_g: 3.9
     carbs_g: 16.1
     fiber_g: 6.9
     sugar_g: 10
@@ -111,32 +111,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 51.9
-    nr: 59.7
-    lim: 7.8
+    nrf: 51.3
+    nr: 59.5
+    lim: 8.3
     penalties:
-      satFat: 6.6
+      satFat: 7
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "eggs"
         pct: 25
-      - name: "aubergines"
+      - name: "sunflower oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 51
-    vitE: 36
+    vitE: 35
     vitC: 30
     selenium: 29
     copper: 29
@@ -161,21 +161,21 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.379
+    load: 1.472
     ratios:
       oligos: 0.472
       fructose: 1.236
-      polyols: 0.908
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.094
       gos_g: 0
       excessFructose_g: 0.185
       lactose_g: 0
-      sorbitol_g: 0.182
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

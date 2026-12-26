@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 471
+    energyKcal: 115
+    energyKj: 481
     protein_g: 2.7
     fat_g: 2.2
     satFat_g: 0.3
@@ -92,21 +92,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.8
-    nr: 46.3
-    lim: 14.5
+    nrf: 31.2
+    nr: 45.4
+    lim: 14.2
     penalties:
       satFat: 1.4
-      freeSugar: 10.5
+      freeSugar: 10.3
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 72
+        pct: 71
       - name: "honey"
-        pct: 19
+        pct: 20
       - name: "matcha powder"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -117,8 +117,8 @@ nutrition:
     copper: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 27.6
-    ultraProcessedPct: 72.4
+    minimallyProcessedPct: 29
+    ultraProcessedPct: 71
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

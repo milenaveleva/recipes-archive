@@ -86,19 +86,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1551
-    protein_g: 17.7
+    energyKcal: 366
+    energyKj: 1531
+    protein_g: 17.5
     fat_g: 7.8
     satFat_g: 0.9
-    carbs_g: 65.2
-    fiber_g: 11.4
-    sugar_g: 3.3
+    carbs_g: 62.1
+    fiber_g: 11.3
+    sugar_g: 3.1
     sodium_mg: 31
-    availableCarb_g: 53.8
+    availableCarb_g: 50.8
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -106,32 +106,30 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 56.4
-    nr: 58.1
+    nrf: 56.9
+    nr: 58.6
     lim: 1.7
     penalties:
       satFat: 1.2
       freeSugar: 0.1
       sodium: 0.4
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "whole-wheat pasta"
-        pct: 76
+        pct: 75
       - name: "hemp hearts"
-        pct: 15
-      - name: "curly kale"
-        pct: 5
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,16 +160,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.652
+    load: 1.663
     ratios:
-      oligos: 1.189
-      fructose: 0.684
+      oligos: 1.196
+      fructose: 0.693
       polyols: 0.234
       lactose: 0.007
     perServing:
       fructan_g: 0.221
-      gos_g: 0.128
-      excessFructose_g: 0.103
+      gos_g: 0.129
+      excessFructose_g: 0.104
       lactose_g: 0.007
       sorbitol_g: 0.047
       mannitol_g: 0
@@ -183,7 +181,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

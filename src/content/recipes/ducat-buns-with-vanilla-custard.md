@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 330 g whole-wheat flour
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 6 egg yolks
@@ -108,15 +108,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1915
-    energyKj: 8011
+    energyKcal: 1901
+    energyKj: 7953
     protein_g: 46.3
-    fat_g: 117.1
-    satFat_g: 19
+    fat_g: 117
+    satFat_g: 20
     carbs_g: 174.1
     fiber_g: 18.2
     sugar_g: 49.4
-    sodium_mg: 165
+    sodium_mg: 164
     availableCarb_g: 156
   glycemic:
     gi: 65
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.1
-    nr: 27.7
-    lim: 9.6
+    nrf: 18.3
+    nr: 28.3
+    lim: 10
     penalties:
-      satFat: 5
+      satFat: 5.3
       freeSugar: 4.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 27
       - name: "plant-based cooking cream"
@@ -158,29 +158,29 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 284
-    vitE: 165
+    vitE: 173
     selenium: 143
-    copper: 126
+    copper: 127
     choline: 86
     phosphorus: 84
-    thiamin: 81
+    thiamin: 80
     zinc: 80
     magnesium: 68
     pantothenicAcid: 63
     niacin: 58
-    iron: 57
+    iron: 55
     folate: 54
     riboflavin: 53
     vitB6: 47
-    vitK: 45
     vitB12: 45
     vitA: 44
+    vitK: 44
     potassium: 24
     vitD: 16
     calcium: 15
   processing:
-    minimallyProcessedPct: 78.1
-    ultraProcessedPct: 21.9
+    minimallyProcessedPct: 77.8
+    ultraProcessedPct: 22.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -206,6 +206,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

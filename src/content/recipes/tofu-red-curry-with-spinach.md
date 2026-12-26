@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch onion powder
@@ -163,13 +163,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1683
-    protein_g: 28.3
+    energyKcal: 427
+    energyKj: 1785
+    protein_g: 28.2
     fat_g: 23.7
     satFat_g: 10.2
-    carbs_g: 29.1
-    fiber_g: 7.7
+    carbs_g: 29
+    fiber_g: 7.6
     sugar_g: 14.1
     sodium_mg: 939
     availableCarb_g: 21.4
@@ -195,13 +195,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.3
-    nr: 80.7
-    lim: 24.4
+    nrf: 53
+    nr: 76
+    lim: 23.1
     penalties:
-      satFat: 12.7
-      freeSugar: 1.6
-      sodium: 10.2
+      satFat: 12
+      freeSugar: 1.5
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -217,7 +217,7 @@ nutrition:
     copper: 104
     vitK: 88
     calcium: 77
-    iron: 47
+    iron: 46
     selenium: 46
     magnesium: 37
     thiamin: 31
@@ -233,24 +233,24 @@ nutrition:
     pantothenicAcid: 15
     vitA: 13
   processing:
-    minimallyProcessedPct: 14.1
-    ultraProcessedPct: 5.2
+    minimallyProcessedPct: 13.7
+    ultraProcessedPct: 4.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.846
+    load: 15.844
     ratios:
-      oligos: 13.689
-      fructose: 4.314
+      oligos: 13.704
+      fructose: 4.281
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.522
-      gos_g: 0.345
-      excessFructose_g: 0.647
+      gos_g: 0.348
+      excessFructose_g: 0.642
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

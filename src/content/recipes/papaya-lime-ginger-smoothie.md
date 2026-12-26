@@ -102,8 +102,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1030
+    energyKcal: 259
+    energyKj: 1085
     protein_g: 5.3
     fat_g: 8.9
     satFat_g: 1.1
@@ -127,28 +127,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 7
     band: high
-    nrf: 64.3
-    nr: 85.7
-    lim: 21.3
+    nrf: 61.1
+    nr: 81.4
+    lim: 20.3
     penalties:
-      satFat: 2.3
-      freeSugar: 16.9
-      sodium: 2.1
+      satFat: 2.2
+      freeSugar: 16.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 26
+        pct: 27
       - name: "papaya flesh"
         pct: 25
       - name: "hemp hearts"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -164,24 +164,24 @@ nutrition:
     zinc: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 84.5
+    ultraProcessedPct: 15.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.284
+    load: 8.217
     ratios:
       oligos: 1.542
-      fructose: 7.51
+      fructose: 7.443
       polyols: 0
       lactose: 0.007
     perServing:
       fructan_g: 0.309
       gos_g: 0.132
-      excessFructose_g: 1.126
+      excessFructose_g: 1.116
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
@@ -194,7 +194,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 500 g apples
@@ -117,15 +117,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1133
-    energyKj: 4739
-    protein_g: 25.5
+    energyKcal: 1154
+    energyKj: 4826
+    protein_g: 25
     fat_g: 42
-    satFat_g: 10.2
+    satFat_g: 10.6
     carbs_g: 173.5
     fiber_g: 9.9
     sugar_g: 105.7
-    sodium_mg: 613
+    sodium_mg: 612
     availableCarb_g: 162.6
   glycemic:
     gi: 59
@@ -148,61 +148,61 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.2
-    nr: 22.7
-    lim: 19.5
+    nrf: 3.1
+    nr: 22.4
+    lim: 19.3
     penalties:
-      satFat: 4.5
-      freeSugar: 12.6
-      sodium: 2.4
+      satFat: 4.6
+      freeSugar: 12.4
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat bread rolls"
         pct: 29
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 65
+    vitE: 68
     magnesium: 28
     selenium: 28
     calcium: 24
-    iron: 24
+    iron: 23
     manganese: 23
     riboflavin: 22
     choline: 22
     copper: 20
     potassium: 16
-    vitK: 15
-    pantothenicAcid: 14
+    vitK: 14
+    pantothenicAcid: 13
     vitB12: 12
     phosphorus: 12
-    thiamin: 11
+    thiamin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 92.5
-    ultraProcessedPct: 7.5
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 7.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 64.928
+    load: 65.776
     ratios:
       oligos: 2.338
       fructose: 60.931
-      polyols: 1.875
+      polyols: 2.724
       lactose: 1.904
     perServing:
       fructan_g: 0.396
       gos_g: 0.294
       excessFructose_g: 9.14
       lactose_g: 1.904
-      sorbitol_g: 0.375
+      sorbitol_g: 0.545
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -211,7 +211,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

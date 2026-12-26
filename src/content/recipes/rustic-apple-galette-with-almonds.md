@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g honey
@@ -68,7 +68,7 @@ ingredients:
   - raw: zest of ½ lemon
     item: zest of ½ lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 20 g sliced almonds
@@ -100,12 +100,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2171
+    energyKcal: 524
+    energyKj: 2194
     protein_g: 9
     fat_g: 24.3
-    satFat_g: 3.4
-    carbs_g: 71.5
+    satFat_g: 3.7
+    carbs_g: 71.6
     fiber_g: 8.8
     sugar_g: 29.5
     sodium_mg: 21
@@ -131,17 +131,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.5
-    nr: 26.1
-    lim: 8.5
+    nrf: 17.6
+    nr: 26.3
+    lim: 8.8
     penalties:
-      satFat: 3.3
-      freeSugar: 5.1
+      satFat: 3.6
+      freeSugar: 5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 32
       - name: "ripe apples"
@@ -149,7 +149,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 32
+    vitE: 35
     magnesium: 19
     iron: 14
     vitK: 12
@@ -164,29 +164,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.71
+    load: 44.729
     ratios:
-      oligos: 2.385
-      fructose: 40.267
-      polyols: 2.25
+      oligos: 2.383
+      fructose: 40.269
+      polyols: 3.268
       lactose: 0
     perServing:
       fructan_g: 0.503
       gos_g: 0.212
       excessFructose_g: 6.04
       lactose_g: 0
-      sorbitol_g: 0.45
+      sorbitol_g: 0.654
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -109,8 +109,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2274
+    energyKcal: 565
+    energyKj: 2364
     protein_g: 10.6
     fat_g: 1.8
     satFat_g: 0.3
@@ -134,26 +134,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.48
   balance:
     score: 2
     band: poor
-    nrf: 17.6
-    nr: 37.5
-    lim: 19.8
+    nrf: 17
+    nr: 36
+    lim: 19.1
     penalties:
-      satFat: 0.3
-      freeSugar: 19.3
+      satFat: 0.2
+      freeSugar: 18.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "russet potato"
-        pct: 54
+        pct: 52
       - name: "raw honey"
-        pct: 35
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -184,11 +184,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.786
+    load: 31.787
     ratios:
       oligos: 16.846
       fructose: 23.278
-      polyols: 0.085
+      polyols: 0.086
       lactose: 0
     perServing:
       fructan_g: 3.264

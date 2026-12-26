@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 400 g canned chopped tomatoes
@@ -119,11 +119,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1885
-    protein_g: 22.4
+    energyKcal: 440
+    energyKj: 1843
+    protein_g: 21.9
     fat_g: 23.7
-    satFat_g: 8.8
+    satFat_g: 8.9
     carbs_g: 40.5
     fiber_g: 11.1
     sugar_g: 13.6
@@ -151,19 +151,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.8
-    nr: 55.2
-    lim: 17.4
+    nrf: 38.5
+    nr: 56.5
+    lim: 18
     penalties:
-      satFat: 9.7
+      satFat: 10.2
       freeSugar: 0.8
-      sodium: 6.9
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "mozzarella"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,9 +173,9 @@ nutrition:
     copper: 55
     selenium: 41
     vitK: 38
+    vitE: 34
     riboflavin: 34
     calcium: 34
-    vitE: 32
     phosphorus: 32
     thiamin: 29
     niacin: 29
@@ -191,26 +191,26 @@ nutrition:
     vitC: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 36.3
-    ultraProcessedPct: 25.7
+    minimallyProcessedPct: 36.4
+    ultraProcessedPct: 25
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.589
+    load: 3.814
     ratios:
       oligos: 2.754
       fructose: 2.103
-      polyols: 1.1
+      polyols: 0
       lactose: 0.017
     perServing:
       fructan_g: 0.525
       gos_g: 0.094
       excessFructose_g: 0.315
       lactose_g: 0.017
-      sorbitol_g: 0.22
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -219,7 +219,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

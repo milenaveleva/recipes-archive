@@ -89,19 +89,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1436
-    protein_g: 8.8
+    energyKcal: 332
+    energyKj: 1390
+    protein_g: 8.7
     fat_g: 3.7
     satFat_g: 0.1
-    carbs_g: 72.2
-    fiber_g: 4.5
-    sugar_g: 3.8
+    carbs_g: 68.8
+    fiber_g: 4.4
+    sugar_g: 3.7
     sodium_mg: 61
-    availableCarb_g: 66.1
+    availableCarb_g: 62.9
   glycemic:
     gi: 49
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -121,9 +121,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
-    nr: 36.9
-    lim: 1
+    nrf: 36.8
+    nr: 37.8
+    lim: 1.1
     penalties:
       satFat: 0.2
       freeSugar: 0.1
@@ -146,22 +146,22 @@ nutrition:
     choline: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 97.1
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 97
+    ultraProcessedPct: 3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.57
+    load: 19.574
     ratios:
-      oligos: 5.728
+      oligos: 5.736
       fructose: 0.743
       polyols: 15.963
       lactose: 0
     perServing:
-      fructan_g: 1.053
+      fructan_g: 1.054
       gos_g: 0.118
       excessFructose_g: 0.111
       lactose_g: 0
@@ -177,6 +177,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 861
+    energyKcal: 209
+    energyKj: 876
     protein_g: 3.5
     fat_g: 0.9
     satFat_g: 0.3
@@ -93,21 +93,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 110.1
-    nr: 118.9
-    lim: 8.8
+    nrf: 108.2
+    nr: 116.9
+    lim: 8.6
     penalties:
-      satFat: 0.7
-      freeSugar: 7.2
+      satFat: 0.6
+      freeSugar: 7.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 52
+        pct: 54
       - name: "organic orange"
-        pct: 30
+        pct: 29
       - name: "carrot"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -130,29 +130,29 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.372
+    load: 5.178
     ratios:
-      oligos: 3.153
+      oligos: 3.16
       fructose: 1.837
-      polyols: 0.601
+      polyols: 1.76
       lactose: 0
     perServing:
-      fructan_g: 0.625
+      fructan_g: 0.627
       gos_g: 0.005
       excessFructose_g: 0.276
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.12
+      sorbitol_g: 0.082
+      mannitol_g: 0.622
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

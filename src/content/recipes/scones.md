@@ -76,16 +76,16 @@ ingredients:
     item: olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 970
-    protein_g: 3.1
+    energyKcal: 235
+    energyKj: 983
+    protein_g: 3
     fat_g: 9.7
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 34.9
     fiber_g: 2
     sugar_g: 5.7
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.3
+    nrf: 13.2
     nr: 23.3
-    lim: 10
+    lim: 10.1
     penalties:
-      satFat: 2.9
+      satFat: 3.2
       freeSugar: 4.3
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 54
+        pct: 53
       - name: "olive oil"
         pct: 29
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -136,9 +136,9 @@ nutrition:
     niacin: 13
     copper: 13
     magnesium: 12
+    vitE: 11
     thiamin: 11
     calcium: 11
-    vitE: 10
   processing:
     minimallyProcessedPct: 97.1
     ultraProcessedPct: 2.9
@@ -148,15 +148,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.246
+    load: 2.249
     ratios:
-      oligos: 0.253
+      oligos: 0.26
       fructose: 2.119
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.031
-      gos_g: 0.044
+      gos_g: 0.047
       excessFructose_g: 0.318
       lactose_g: 0
       sorbitol_g: 0
@@ -167,6 +167,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

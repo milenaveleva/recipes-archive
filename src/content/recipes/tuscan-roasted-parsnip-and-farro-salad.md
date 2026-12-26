@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
@@ -105,19 +105,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 631
-    energyKj: 2641
-    protein_g: 18.7
-    fat_g: 29.9
-    satFat_g: 6.6
-    carbs_g: 80
-    fiber_g: 11.8
-    sugar_g: 14.8
+    energyKcal: 625
+    energyKj: 2614
+    protein_g: 18.2
+    fat_g: 29.6
+    satFat_g: 6.8
+    carbs_g: 77.1
+    fiber_g: 11.5
+    sugar_g: 14.5
     sodium_mg: 468
-    availableCarb_g: 67.2
+    availableCarb_g: 65.6
   glycemic:
     gi: 60
-    gl: 41
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
@@ -137,17 +137,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 36.1
-    lim: 8.4
+    nrf: 27.8
+    nr: 36.5
+    lim: 8.7
     penalties:
-      satFat: 5.2
+      satFat: 5.4
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 19
       - name: "parsnips"
@@ -157,24 +157,24 @@ nutrition:
   micronutrients:
     manganese: 144
     copper: 68
-    vitK: 52
+    vitK: 51
     niacin: 43
     magnesium: 40
     zinc: 39
     phosphorus: 33
     thiamin: 30
     vitB6: 29
+    vitE: 28
     folate: 28
-    vitE: 26
     pantothenicAcid: 22
     calcium: 22
     potassium: 22
-    iron: 21
+    iron: 20
     selenium: 18
     riboflavin: 16
     vitC: 13
   processing:
-    minimallyProcessedPct: 87.5
+    minimallyProcessedPct: 87.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -186,7 +186,7 @@ nutrition:
     ratios:
       oligos: 7.65
       fructose: 0.584
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.537

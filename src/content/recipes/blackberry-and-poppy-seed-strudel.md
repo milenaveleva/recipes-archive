@@ -89,7 +89,7 @@ ingredients:
     note: for brushing
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.95
     cooking: baked
@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2128
-    protein_g: 10.3
-    fat_g: 33.5
-    satFat_g: 7.2
-    carbs_g: 46.6
-    fiber_g: 10.7
+    energyKcal: 490
+    energyKj: 2051
+    protein_g: 10.2
+    fat_g: 32.2
+    satFat_g: 6.8
+    carbs_g: 45.9
+    fiber_g: 10.6
     sugar_g: 16.4
     sodium_mg: 58
-    availableCarb_g: 33.8
+    availableCarb_g: 33.1
   glycemic:
     gi: 60
     gl: 20
@@ -121,10 +121,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 49
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -133,23 +133,23 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.5
-    nr: 43.1
-    lim: 12.6
+    score: 5
+    band: moderate
+    nrf: 32.1
+    nr: 44.8
+    lim: 12.7
     penalties:
-      satFat: 7.1
-      freeSugar: 5
+      satFat: 7
+      freeSugar: 5.2
       sodium: 0.5
     coverage: 1
     energySources:
-      - name: "sheet whole-wheat puff pastry"
-        pct: 36
       - name: "ground poppy seeds"
+        pct: 35
+      - name: "sheet whole-wheat puff pastry"
         pct: 34
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,33 +161,33 @@ nutrition:
     thiamin: 28
     zinc: 28
     phosphorus: 26
-    vitE: 24
+    vitE: 25
     vitA: 15
     selenium: 14
     vitK: 12
     vitC: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 59.1
-    ultraProcessedPct: 40.9
+    minimallyProcessedPct: 60.8
+    ultraProcessedPct: 39.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.603
+    load: 15.759
     ratios:
       oligos: 2.231
       fructose: 5.511
-      polyols: 11.977
+      polyols: 9.133
       lactose: 0
     perServing:
       fructan_g: 0.405
       gos_g: 0.264
       excessFructose_g: 0.827
       lactose_g: 0
-      sorbitol_g: 2.395
+      sorbitol_g: 1.827
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

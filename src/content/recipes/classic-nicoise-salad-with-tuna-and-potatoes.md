@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -130,27 +130,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1406
-    protein_g: 18.7
-    fat_g: 20.6
-    satFat_g: 3.5
-    carbs_g: 20.7
-    fiber_g: 5.2
-    sugar_g: 4.2
+    energyKcal: 327
+    energyKj: 1370
+    protein_g: 18.5
+    fat_g: 20.5
+    satFat_g: 3.7
+    carbs_g: 19.6
+    fiber_g: 5
+    sugar_g: 4.1
     sodium_mg: 372
-    availableCarb_g: 15.7
+    availableCarb_g: 14.6
   glycemic:
-    gi: 48
-    gl: 8
+    gi: 46
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -162,19 +162,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.8
-    nr: 60.9
-    lim: 10.1
+    nrf: 52.1
+    nr: 62.7
+    lim: 10.7
     penalties:
-      satFat: 5.2
+      satFat: 5.7
       freeSugar: 0
-      sodium: 4.8
+      sodium: 4.9
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "baby potatoes"
-        pct: 17
+        pct: 16
       - name: "eggs"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,7 +182,7 @@ nutrition:
   micronutrients:
     selenium: 90
     vitB12: 68
-    vitK: 64
+    vitK: 63
     niacin: 43
     vitA: 36
     vitB6: 34
@@ -190,9 +190,9 @@ nutrition:
     folate: 27
     copper: 25
     iron: 24
+    vitE: 23
     riboflavin: 23
     choline: 23
-    vitE: 21
     phosphorus: 19
     pantothenicAcid: 18
     potassium: 17
@@ -201,7 +201,7 @@ nutrition:
     magnesium: 14
     zinc: 13
   processing:
-    minimallyProcessedPct: 80.2
+    minimallyProcessedPct: 79.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -209,7 +209,7 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.586
+    load: 2.587
     ratios:
       oligos: 0.896
       fructose: 1.979
@@ -228,7 +228,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

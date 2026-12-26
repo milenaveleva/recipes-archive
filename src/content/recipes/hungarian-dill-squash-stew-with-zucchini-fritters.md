@@ -126,7 +126,7 @@ ingredients:
     milliliters: 50
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.905
     cooking: fried
   - raw: 1 tsp salt
     group: Seasoning and frying
@@ -181,16 +181,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1744
-    protein_g: 18.4
-    fat_g: 23.7
-    satFat_g: 6.6
-    carbs_g: 36.7
-    fiber_g: 8.1
-    sugar_g: 11.9
+    energyKcal: 453
+    energyKj: 1894
+    protein_g: 17.8
+    fat_g: 28.3
+    satFat_g: 7.1
+    carbs_g: 35.7
+    fiber_g: 7.9
+    sugar_g: 11.2
     sodium_mg: 921
-    availableCarb_g: 28.6
+    availableCarb_g: 27.8
   glycemic:
     gi: 47
     gl: 13
@@ -198,7 +198,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 57
   nutriScore:
     grade: B
     points: 1
@@ -213,21 +213,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.1
-    nr: 70.2
-    lim: 18.1
+    nrf: 47.3
+    nr: 64.5
+    lim: 17.2
     penalties:
-      satFat: 7.9
+      satFat: 7.8
       freeSugar: 0.5
-      sodium: 9.6
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 27
-      - name: "whole-wheat breadcrumbs"
-        pct: 19
+        pct: 34
       - name: "trappista cheese"
-        pct: 19
+        pct: 17
+      - name: "whole-wheat breadcrumbs"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -235,7 +235,7 @@ nutrition:
     vitC: 70
     vitB6: 52
     riboflavin: 50
-    vitE: 47
+    vitE: 48
     copper: 43
     selenium: 33
     phosphorus: 32
@@ -253,22 +253,22 @@ nutrition:
     vitA: 13
     vitB12: 11
   processing:
-    minimallyProcessedPct: 57.3
-    ultraProcessedPct: 23.9
+    minimallyProcessedPct: 61.9
+    ultraProcessedPct: 20.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.229
+    load: 14.212
     ratios:
-      oligos: 11.117
+      oligos: 11.101
       fructose: 6.122
-      polyols: 0.011
+      polyols: 0.012
       lactose: 0.09
     perServing:
-      fructan_g: 2.092
+      fructan_g: 2.089
       gos_g: 0.247
       excessFructose_g: 0.918
       lactose_g: 0.09

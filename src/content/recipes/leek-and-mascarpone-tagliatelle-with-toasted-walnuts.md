@@ -66,9 +66,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -76,9 +76,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 18
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -112,27 +112,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 980
-    energyKj: 4101
-    protein_g: 27.6
-    fat_g: 60.1
-    satFat_g: 22.4
-    carbs_g: 89.8
+    energyKcal: 979
+    energyKj: 4094
+    protein_g: 27.5
+    fat_g: 60.5
+    satFat_g: 22.8
+    carbs_g: 87.2
     fiber_g: 12.2
-    sugar_g: 11.4
-    sodium_mg: 293
-    availableCarb_g: 77.5
+    sugar_g: 11.3
+    sodium_mg: 292
+    availableCarb_g: 75.1
   glycemic:
     gi: 54
-    gl: 42
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -142,23 +142,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 3
-    band: low
-    nrf: 20.7
-    nr: 33.5
-    lim: 12.7
+    score: 2
+    band: poor
+    nrf: 20.3
+    nr: 33.3
+    lim: 12.9
     penalties:
-      satFat: 11.4
+      satFat: 11.6
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 29
+        pct: 28
       - name: "mascarpone"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,12 +170,12 @@ nutrition:
     magnesium: 44
     vitA: 43
     vitB6: 43
-    iron: 41
+    iron: 40
     zinc: 38
     calcium: 36
-    vitE: 35
     niacin: 35
     folate: 34
+    vitE: 33
     thiamin: 32
     riboflavin: 29
     pantothenicAcid: 25
@@ -183,7 +183,7 @@ nutrition:
     vitB12: 17
     potassium: 13
   processing:
-    minimallyProcessedPct: 69.4
+    minimallyProcessedPct: 69.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

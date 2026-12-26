@@ -31,17 +31,17 @@ ingredients:
     note: to cover
     grams: 228
     milliliters: 251.3756
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.2
     cooking: fried
 nutrition:
   perServing:
     energyKcal: 99
-    energyKj: 413
-    protein_g: 1.7
+    energyKj: 416
+    protein_g: 1.6
     fat_g: 7.7
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 6.6
     fiber_g: 1.2
     sugar_g: 0.3
@@ -56,32 +56,32 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 2
     band: poor
-    nrf: 17.3
-    nr: 22.8
-    lim: 5.5
+    nrf: 15.1
+    nr: 21.3
+    lim: 6.1
     penalties:
-      satFat: 5.5
+      satFat: 6.1
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 68
+        pct: 69
       - name: "garlic"
-        pct: 32
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

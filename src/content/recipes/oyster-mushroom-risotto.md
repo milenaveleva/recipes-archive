@@ -41,7 +41,7 @@ ingredients:
     note: divided
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 48 g spring onion greens, chopped
@@ -106,24 +106,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1078
-    protein_g: 6.8
-    fat_g: 12.7
-    satFat_g: 2.3
-    carbs_g: 31.2
-    fiber_g: 3.4
+    energyKcal: 252
+    energyKj: 1054
+    protein_g: 6.5
+    fat_g: 12.6
+    satFat_g: 2.5
+    carbs_g: 29.9
+    fiber_g: 3.2
     sugar_g: 2.6
     sodium_mg: 799
-    availableCarb_g: 27.2
+    availableCarb_g: 26.2
   glycemic:
-    gi: 61
+    gi: 60
     gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: B
     points: 2
@@ -138,26 +138,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.2
-    nr: 32.6
-    lim: 18.4
+    nrf: 13.2
+    nr: 32.3
+    lim: 19.1
     penalties:
-      satFat: 4.4
-      freeSugar: 0.4
-      sodium: 13.5
+      satFat: 4.9
+      freeSugar: 0.5
+      sodium: 13.8
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 43
+        pct: 41
       - name: "olive oil"
-        pct: 36
+        pct: 38
       - name: "oyster mushrooms"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 55
-    copper: 27
+    copper: 28
     niacin: 26
     pantothenicAcid: 24
     riboflavin: 20
@@ -166,10 +166,10 @@ nutrition:
     magnesium: 15
     vitB6: 14
     phosphorus: 14
-    vitE: 13
+    vitE: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -177,26 +177,27 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.489
+    load: 3.538
     ratios:
-      oligos: 2.742
+      oligos: 2.75
       fructose: 0.206
-      polyols: 1.284
-      lactose: 0.005
+      polyols: 1.341
+      lactose: 0.028
     perServing:
       fructan_g: 0.509
-      gos_g: 0.046
+      gos_g: 0.048
       excessFructose_g: 0.031
-      lactose_g: 0.005
+      lactose_g: 0.028
       sorbitol_g: 0.039
-      mannitol_g: 0.474
+      mannitol_g: 0.497
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

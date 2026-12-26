@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey
@@ -53,23 +53,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 71
-    energyKj: 296
+    energyKj: 298
     protein_g: 0.6
     fat_g: 4.9
-    satFat_g: 0.6
-    carbs_g: 6.7
+    satFat_g: 0.7
+    carbs_g: 6.4
     fiber_g: 0.5
     sugar_g: 1.6
     sodium_mg: 43
-    availableCarb_g: 6.2
+    availableCarb_g: 5.9
   glycemic:
     gi: 59
-    gl: 4
+    gl: 3
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 22
   nutriScore:
     grade: C
     points: 8
@@ -83,21 +83,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.5
-    nr: 14.1
-    lim: 10.6
+    nrf: 3.6
+    nr: 14.5
+    lim: 10.9
     penalties:
-      satFat: 4.3
-      freeSugar: 3.7
+      satFat: 4.7
+      freeSugar: 3.6
       sodium: 2.6
     coverage: 0.3
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 43
       - name: "corn flakes"
-        pct: 31
+        pct: 29
       - name: "toasted pecan halves"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -128,6 +128,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

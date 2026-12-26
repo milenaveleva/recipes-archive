@@ -140,9 +140,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -156,16 +156,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 432
-    protein_g: 7
+    energyKcal: 102
+    energyKj: 427
+    protein_g: 6.8
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 19.4
-    fiber_g: 6.1
-    sugar_g: 5.5
+    carbs_g: 18.9
+    fiber_g: 5.9
+    sugar_g: 5.3
     sodium_mg: 441
-    availableCarb_g: 11.8
+    availableCarb_g: 11.6
   glycemic:
     gi: 46
     gl: 5
@@ -173,7 +173,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 29
   nutriScore:
     grade: A
     points: -1
@@ -181,7 +181,7 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
@@ -189,16 +189,16 @@ nutrition:
     score: 9
     band: excellent
     nrf: 126.3
-    nr: 146.5
-    lim: 20.2
+    nr: 146.7
+    lim: 20.4
     penalties:
       satFat: 1.1
       freeSugar: 0.5
-      sodium: 18.6
+      sodium: 18.8
     coverage: 0.99
     energySources:
       - name: "cauliflower florets"
-        pct: 23
+        pct: 22
       - name: "oat milk"
         pct: 18
       - name: "white miso"
@@ -207,7 +207,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 88
-    vitC: 69
+    vitC: 68
     thiamin: 56
     folate: 32
     pantothenicAcid: 20
@@ -221,23 +221,23 @@ nutrition:
     magnesium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 52
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 51.7
+    ultraProcessedPct: 17.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.241
+    load: 33.168
     ratios:
-      oligos: 25.643
-      fructose: 1.11
+      oligos: 25.567
+      fructose: 1.116
       polyols: 14.085
       lactose: 0
     perServing:
-      fructan_g: 4.175
-      gos_g: 0.963
+      fructan_g: 4.158
+      gos_g: 0.964
       excessFructose_g: 0.167
       lactose_g: 0
       sorbitol_g: 0
@@ -249,7 +249,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

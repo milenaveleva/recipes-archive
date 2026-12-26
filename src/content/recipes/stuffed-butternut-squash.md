@@ -114,24 +114,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1291
-    protein_g: 9.4
+    energyKcal: 321
+    energyKj: 1341
+    protein_g: 9.2
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 77
+    carbs_g: 76.9
     fiber_g: 14.6
-    sugar_g: 20.8
+    sugar_g: 21.3
     sodium_mg: 60
-    availableCarb_g: 60.5
+    availableCarb_g: 59.9
   glycemic:
-    gi: 48
+    gi: 49
     gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -5
@@ -146,17 +146,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 231.9
-    nr: 236
-    lim: 4.1
+    nrf: 223.2
+    nr: 227.1
+    lim: 3.9
     penalties:
-      satFat: 0.4
-      freeSugar: 2.9
+      satFat: 0.3
+      freeSugar: 2.7
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 73
+        pct: 74
       - name: "cauliflower florets"
         pct: 9
       - name: "onion"
@@ -193,19 +193,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.957
+    load: 35.838
     ratios:
-      oligos: 12.997
-      fructose: 2.893
-      polyols: 26.566
+      oligos: 13.008
+      fructose: 2.603
+      polyols: 26.73
       lactose: 0
     perServing:
-      fructan_g: 2.409
+      fructan_g: 2.411
       gos_g: 0.191
-      excessFructose_g: 0.434
+      excessFructose_g: 0.391
       lactose_g: 0
-      sorbitol_g: 0.03
-      mannitol_g: 10.596
+      sorbitol_g: 0.047
+      mannitol_g: 10.645
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,7 +213,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

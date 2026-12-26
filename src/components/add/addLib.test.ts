@@ -690,7 +690,7 @@ describe('normalizeRows (house-rule auto-fixes on /add import, paste and manual 
       '320 g whole-wheat penne, dry',
       '82 g chickpeas, dry',
     ]);
-    expect(fixed.rows[0].selectedFdcId).toBe(171413);
+    expect(fixed.rows[0].selectedFdcId).toBe(84006177);
     expect(fixed.rows[0].grams).toBe(27);
     expect(fixed.rows[1].selectedFdcId).toBe(9000103); // the unfortified house oat milk
     expect(fixed.rows[6]).toMatchObject({ selectedFdcId: 173756, grams: 82, cooking: 'boiled' });

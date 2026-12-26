@@ -74,24 +74,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1601
+    energyKcal: 377
+    energyKj: 1576
     protein_g: 24.4
     fat_g: 9.3
     satFat_g: 0.9
-    carbs_g: 56.9
+    carbs_g: 55.4
     fiber_g: 13.1
     sugar_g: 4.2
     sodium_mg: 515
-    availableCarb_g: 43.7
+    availableCarb_g: 42.2
   glycemic:
-    gi: 46
-    gl: 20
+    gi: 45
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: -2
@@ -106,9 +106,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.8
-    nr: 61.8
-    lim: 7
+    nrf: 55.7
+    nr: 62.9
+    lim: 7.1
     penalties:
       satFat: 1.2
       freeSugar: 0
@@ -144,28 +144,26 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.217
+    load: 4.231
     ratios:
       oligos: 3.589
       fructose: 0.41
-      polyols: 0.584
-      lactose: 0.261
+      polyols: 0.473
+      lactose: 0.4
     perServing:
       fructan_g: 0.383
       gos_g: 0.688
       excessFructose_g: 0.062
-      lactose_g: 0.261
-      sorbitol_g: 0.154
-      mannitol_g: 0.08
+      lactose_g: 0.4
+      sorbitol_g: 0.095
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

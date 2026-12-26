@@ -166,19 +166,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2760
-    protein_g: 26.1
-    fat_g: 24.4
+    energyKcal: 649
+    energyKj: 2715
+    protein_g: 25.8
+    fat_g: 24.1
     satFat_g: 3.2
-    carbs_g: 89.3
-    fiber_g: 7.5
-    sugar_g: 14.4
+    carbs_g: 85.9
+    fiber_g: 7.4
+    sugar_g: 14.3
     sodium_mg: 393
-    availableCarb_g: 81.4
+    availableCarb_g: 78.2
   glycemic:
     gi: 65
-    gl: 53
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
@@ -191,16 +191,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 51.4
-    lim: 6.5
+    nrf: 44.4
+    nr: 51
+    lim: 6.6
     penalties:
       satFat: 2.4
       freeSugar: 1.5
@@ -208,9 +208,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 45
+        pct: 42
       - name: "firm tofu"
-        pct: 22
+        pct: 24
       - name: "sunflower oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -225,9 +225,9 @@ nutrition:
     magnesium: 44
     niacin: 42
     vitB6: 41
-    vitE: 39
     phosphorus: 39
     zinc: 35
+    vitE: 32
     iron: 26
     vitK: 23
     riboflavin: 22
@@ -235,7 +235,7 @@ nutrition:
     folate: 19
     potassium: 16
   processing:
-    minimallyProcessedPct: 76.4
+    minimallyProcessedPct: 74.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -243,16 +243,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.902
+    load: 7.89
     ratios:
       oligos: 6.071
-      fructose: 3.596
+      fructose: 3.571
       polyols: 0.067
       lactose: 0
     perServing:
       fructan_g: 1.06
       gos_g: 0.281
-      excessFructose_g: 0.539
+      excessFructose_g: 0.536
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0

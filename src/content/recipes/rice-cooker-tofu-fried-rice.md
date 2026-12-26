@@ -172,19 +172,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2040
-    protein_g: 20.9
-    fat_g: 12
+    energyKcal: 467
+    energyKj: 1956
+    protein_g: 20.4
+    fat_g: 11.7
     satFat_g: 1.8
-    carbs_g: 77.5
-    fiber_g: 8.4
-    sugar_g: 7.9
+    carbs_g: 74.1
+    fiber_g: 8.2
+    sugar_g: 7.7
     sodium_mg: 589
-    availableCarb_g: 69.1
+    availableCarb_g: 65.9
   glycemic:
     gi: 66
-    gl: 46
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
@@ -204,19 +204,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 44.1
-    lim: 9.3
+    nrf: 35.8
+    nr: 45.4
+    lim: 9.6
     penalties:
       satFat: 1.9
-      freeSugar: 2.2
-      sodium: 5.3
-    coverage: 1
+      freeSugar: 2.3
+      sodium: 5.5
+    coverage: 0.89
     energySources:
       - name: "brown rice"
-        pct: 60
+        pct: 58
       - name: "extra-firm tofu"
-        pct: 19
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -238,7 +238,7 @@ nutrition:
     vitA: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 74.6
+    minimallyProcessedPct: 72.9
     ultraProcessedPct: 0.8
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -246,19 +246,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.602
+    load: 12.573
     ratios:
-      oligos: 11.31
-      fructose: 2.363
-      polyols: 0.222
+      oligos: 11.312
+      fructose: 2.343
+      polyols: 0.18
       lactose: 0
     perServing:
       fructan_g: 2.122
-      gos_g: 0.223
-      excessFructose_g: 0.354
+      gos_g: 0.224
+      excessFructose_g: 0.351
       lactose_g: 0
       sorbitol_g: 0.006
-      mannitol_g: 0.039
+      mannitol_g: 0.03
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -270,7 +270,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

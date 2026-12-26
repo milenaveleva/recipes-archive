@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 617
+    energyKcal: 152
+    energyKj: 635
     protein_g: 3.5
     fat_g: 11.5
     satFat_g: 1.1
@@ -83,12 +83,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 42.8
-    lim: 12.4
+    nrf: 29.5
+    nr: 41.6
+    lim: 12.1
     penalties:
-      satFat: 3.8
-      freeSugar: 8.2
+      satFat: 3.7
+      freeSugar: 8
       sodium: 0.4
     coverage: 1
     energySources:
@@ -97,7 +97,7 @@ nutrition:
       - name: "dark chocolate-covered almonds"
         pct: 35
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -105,8 +105,8 @@ nutrition:
     copper: 16
     manganese: 13
   processing:
-    minimallyProcessedPct: 50.6
-    ultraProcessedPct: 49.4
+    minimallyProcessedPct: 51.4
+    ultraProcessedPct: 48.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -132,7 +132,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

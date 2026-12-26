@@ -28,9 +28,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 30 g fresh yeast
@@ -64,11 +64,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 827
+    energyKcal: 189
+    energyKj: 793
     protein_g: 7.2
-    fat_g: 3.8
-    satFat_g: 0.5
+    fat_g: 4
+    satFat_g: 0.6
     carbs_g: 33.7
     fiber_g: 5.1
     sugar_g: 0.2
@@ -95,19 +95,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 34.8
-    lim: 1.4
+    nrf: 34.9
+    nr: 36.6
+    lim: 1.7
     penalties:
-      satFat: 1.4
+      satFat: 1.6
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 88
+        pct: 86
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -146,7 +146,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

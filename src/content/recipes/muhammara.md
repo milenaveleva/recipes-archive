@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 50 g walnuts
@@ -148,15 +148,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1398
+    energyKcal: 336
+    energyKj: 1405
     protein_g: 4.1
     fat_g: 26.3
-    satFat_g: 3.3
+    satFat_g: 3.6
     carbs_g: 22.8
     fiber_g: 3.8
     sugar_g: 13.3
-    sodium_mg: 66
+    sodium_mg: 65
     availableCarb_g: 18.3
   glycemic:
     gi: 49
@@ -180,13 +180,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 66.8
-    lim: 10.1
+    nrf: 56.6
+    nr: 67.1
+    lim: 10.5
     penalties:
-      satFat: 4.9
+      satFat: 5.3
       freeSugar: 4.3
-      sodium: 0.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -200,37 +200,37 @@ nutrition:
   micronutrients:
     vitC: 111
     vitK: 49
+    vitE: 35
     copper: 34
     manganese: 33
-    vitE: 32
     vitB6: 23
     vitA: 19
-    iron: 15
     riboflavin: 14
+    iron: 14
     folate: 13
     magnesium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 85.7
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 86.5
+    ultraProcessedPct: 1.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.536
+    load: 6.537
     ratios:
-      oligos: 4.913
+      oligos: 4.915
       fructose: 3.077
-      polyols: 0.167
+      polyols: 0.168
       lactose: 0
     perServing:
       fructan_g: 0.938
-      gos_g: 0.069
+      gos_g: 0.07
       excessFructose_g: 0.462
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.034
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

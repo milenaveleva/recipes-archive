@@ -174,19 +174,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1751
-    protein_g: 15.8
-    fat_g: 16.4
+    energyKcal: 412
+    energyKj: 1723
+    protein_g: 15.6
+    fat_g: 16.3
     satFat_g: 2.4
-    carbs_g: 59.3
-    fiber_g: 15.1
-    sugar_g: 16.9
+    carbs_g: 58.6
+    fiber_g: 15.7
+    sugar_g: 16.7
     sodium_mg: 140
-    availableCarb_g: 43.9
+    availableCarb_g: 42.5
   glycemic:
     gi: 48
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
@@ -199,16 +199,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 8
     band: high
-    nrf: 80.1
-    nr: 86.2
-    lim: 6.1
+    nrf: 81.8
+    nr: 87.9
+    lim: 6.2
     penalties:
       satFat: 2.9
       freeSugar: 1.8
@@ -216,11 +216,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 27
+        pct: 26
       - name: "tahini"
-        pct: 15
+        pct: 16
       - name: "avocado, diced"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -244,7 +244,7 @@ nutrition:
     choline: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -252,19 +252,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.151
+    load: 24.416
     ratios:
       oligos: 9.581
-      fructose: 18.623
-      polyols: 0.735
+      fructose: 18.627
+      polyols: 0.997
       lactose: 0.004
     perServing:
       fructan_g: 1.554
       gos_g: 0.697
-      excessFructose_g: 2.793
+      excessFructose_g: 2.794
       lactose_g: 0.004
-      sorbitol_g: 0.142
-      mannitol_g: 0.005
+      sorbitol_g: 0.199
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

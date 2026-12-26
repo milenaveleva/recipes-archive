@@ -119,24 +119,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 729
-    energyKj: 3049
-    protein_g: 50.6
-    fat_g: 17.5
-    satFat_g: 2.3
-    carbs_g: 95.8
-    fiber_g: 6.4
+    energyKcal: 706
+    energyKj: 2954
+    protein_g: 48.2
+    fat_g: 17.3
+    satFat_g: 2.2
+    carbs_g: 92.7
+    fiber_g: 6.2
     sugar_g: 26.2
     sodium_mg: 2452
-    availableCarb_g: 88.8
+    availableCarb_g: 86
   glycemic:
     gi: 59
-    gl: 53
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 4
@@ -151,21 +151,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.6
-    nr: 44.1
-    lim: 21.5
+    nrf: 21.3
+    nr: 43.4
+    lim: 22.2
     penalties:
       satFat: 1.6
-      freeSugar: 5.3
-      sodium: 14.6
+      freeSugar: 5.5
+      sodium: 15.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 40
+        pct: 38
       - name: "peeled shrimp"
         pct: 23
       - name: "sunflower oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -173,8 +173,8 @@ nutrition:
     manganese: 130
     magnesium: 62
     phosphorus: 60
-    vitE: 55
     vitK: 49
+    vitE: 46
     zinc: 46
     vitB6: 43
     niacin: 39
@@ -196,19 +196,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.83
+    load: 27.496
     ratios:
-      oligos: 22.283
+      oligos: 22.298
       fructose: 10.342
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0
     perServing:
       fructan_g: 4.334
-      gos_g: 0.15
+      gos_g: 0.153
       excessFructose_g: 1.551
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

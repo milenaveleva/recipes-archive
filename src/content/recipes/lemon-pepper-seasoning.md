@@ -20,9 +20,9 @@ ingredients:
     unit: tbsp
     item: dried lemon peel
     note: ground
-    grams: 39.8
+    grams: 18
     milliliters: 44.3604
-    fdcId: 167746
+    fdcId: 9000186
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp black pepper, freshly ground
@@ -65,53 +65,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1
-    energyKj: 4
+    energyKcal: 2
+    energyKj: 6
     protein_g: 0
     fat_g: 0
     satFat_g: 0
-    carbs_g: 0.3
-    fiber_g: 0.1
+    carbs_g: 0.4
+    fiber_g: 0.2
     sugar_g: 0.1
     sodium_mg: 0
     availableCarb_g: 0.2
   glycemic:
-    gi: 45
+    gi: 58
     gl: 0
-    giBand: low
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 20
   nutriScore:
     grade: A
-    points: -6
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 9
     band: excellent
-    nrf: 117
-    nr: 128.3
-    lim: 11.3
+    nrf: 94.4
+    nr: 101.5
+    lim: 7.1
     penalties:
-      satFat: 1.9
-      freeSugar: 9.2
-      sodium: 0.3
-    coverage: 1
+      satFat: 1.2
+      freeSugar: 5.5
+      sodium: 0.4
+    coverage: 0.48
     energySources:
-      - name: "black pepper"
-        pct: 62
       - name: "dried lemon peel"
-        pct: 21
+        pct: 48
+      - name: "black pepper"
+        pct: 41
       - name: "honey"
-        pct: 17
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -123,16 +123,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.008
+    load: 0.015
     ratios:
-      oligos: 0.002
-      fructose: 0.007
+      oligos: 0.006
+      fructose: 0.012
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0
+      fructan_g: 0.001
       gos_g: 0
-      excessFructose_g: 0.003
+      excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -141,7 +141,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

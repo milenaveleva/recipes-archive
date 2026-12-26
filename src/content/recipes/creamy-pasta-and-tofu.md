@@ -104,7 +104,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp whole-wheat pastry flour
@@ -187,24 +187,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2762
-    protein_g: 30.1
+    energyKcal: 664
+    energyKj: 2778
+    protein_g: 29.9
     fat_g: 25.2
-    satFat_g: 3.6
-    carbs_g: 89.5
-    fiber_g: 14.2
-    sugar_g: 10.7
-    sodium_mg: 297
-    availableCarb_g: 75.2
+    satFat_g: 3.8
+    carbs_g: 86.5
+    fiber_g: 14.1
+    sugar_g: 10.6
+    sodium_mg: 296
+    availableCarb_g: 72.4
   glycemic:
     gi: 54
-    gl: 40
+    gl: 39
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -212,24 +212,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 7
     band: high
-    nrf: 50.8
-    nr: 55.4
-    lim: 4.7
+    nrf: 49.9
+    nr: 54.7
+    lim: 4.8
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 0
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 43
+        pct: 41
       - name: "olive oil"
         pct: 18
       - name: "extra-firm tofu"
@@ -239,15 +239,15 @@ nutrition:
   micronutrients:
     manganese: 161
     selenium: 138
-    copper: 82
+    copper: 83
     vitC: 80
-    thiamin: 49
+    thiamin: 48
     calcium: 41
     magnesium: 40
     zinc: 38
     phosphorus: 37
     niacin: 36
-    vitE: 35
+    vitE: 34
     iron: 33
     vitB6: 22
     riboflavin: 20
@@ -256,23 +256,23 @@ nutrition:
     potassium: 16
     vitK: 10
   processing:
-    minimallyProcessedPct: 72.5
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 71.6
+    ultraProcessedPct: 10.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.754
+    load: 12.758
     ratios:
-      oligos: 10.519
-      fructose: 3.011
+      oligos: 10.521
+      fructose: 3.014
       polyols: 1.461
       lactose: 0
     perServing:
       fructan_g: 1.891
-      gos_g: 0.382
+      gos_g: 0.383
       excessFructose_g: 0.452
       lactose_g: 0
       sorbitol_g: 0.292
@@ -282,6 +282,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

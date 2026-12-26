@@ -80,9 +80,9 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 49
+    grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -118,7 +118,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 150 g honey
@@ -162,15 +162,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 697
-    energyKj: 2915
+    energyKcal: 708
+    energyKj: 2961
     protein_g: 10.5
-    fat_g: 39.8
-    satFat_g: 11.9
+    fat_g: 39.5
+    satFat_g: 12.1
     carbs_g: 78.8
     fiber_g: 3.9
     sugar_g: 53.8
-    sodium_mg: 118
+    sodium_mg: 117
     availableCarb_g: 74.9
   glycemic:
     gi: 62
@@ -187,47 +187,47 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -3.3
-    nr: 20.7
-    lim: 24
+    nrf: -3.2
+    nr: 20.6
+    lim: 23.8
     penalties:
-      satFat: 8.5
-      freeSugar: 14.7
+      satFat: 8.6
+      freeSugar: 14.5
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 64
-    vitE: 46
+    vitE: 48
     copper: 32
     phosphorus: 21
     vitA: 19
     selenium: 19
     magnesium: 17
     zinc: 16
-    vitK: 13
     thiamin: 13
-    iron: 13
+    vitK: 12
+    iron: 12
     riboflavin: 11
     niacin: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 67.1
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 67.4
+    ultraProcessedPct: 16.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -253,7 +253,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

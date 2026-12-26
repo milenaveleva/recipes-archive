@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -111,15 +111,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2042
-    protein_g: 29.6
+    energyKcal: 484
+    energyKj: 2024
+    protein_g: 28.3
     fat_g: 25.2
-    satFat_g: 3.7
+    satFat_g: 4
     carbs_g: 39.5
     fiber_g: 5.2
     sugar_g: 16.1
-    sodium_mg: 133
+    sodium_mg: 132
     availableCarb_g: 31.9
   glycemic:
     gi: 40
@@ -143,27 +143,27 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 111.5
-    nr: 116.4
-    lim: 4.9
+    nrf: 110.9
+    nr: 116.2
+    lim: 5.4
     penalties:
-      satFat: 3.8
+      satFat: 4.2
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 42
       - name: "cod fillet"
-        pct: 21
+        pct: 20
       - name: "red pointed peppers"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 329
-    vitK: 68
-    vitE: 56
+    vitK: 67
+    vitE: 53
     vitB6: 48
     manganese: 48
     vitA: 42
@@ -175,8 +175,8 @@ nutrition:
     thiamin: 21
     niacin: 20
     pantothenicAcid: 17
-    iron: 13
     phosphorus: 13
+    iron: 12
     zinc: 11
   processing:
     minimallyProcessedPct: 89.1
@@ -204,9 +204,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

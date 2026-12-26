@@ -60,8 +60,8 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
-    fdcId: 171413
+    grams: 27
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp olive oil
@@ -70,7 +70,7 @@ ingredients:
     unit: tbsp
     item: olive oil
     grams: 13.7
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: ground black pepper, 1 pinch
@@ -103,16 +103,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 367
-    energyKj: 1536
-    protein_g: 7.3
-    fat_g: 17.9
+    energyKcal: 355
+    energyKj: 1484
+    protein_g: 7.1
+    fat_g: 17.1
     satFat_g: 2.5
-    carbs_g: 47
-    fiber_g: 6.3
-    sugar_g: 8.5
-    sodium_mg: 678
-    availableCarb_g: 40.7
+    carbs_g: 46.1
+    fiber_g: 6.1
+    sugar_g: 8
+    sodium_mg: 677
+    availableCarb_g: 40
   glycemic:
     gi: 45
     gl: 18
@@ -120,7 +120,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 34
   nutriScore:
     grade: B
     points: 2
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 30.2
-    lim: 11.6
+    nrf: 19
+    nr: 31.1
+    lim: 12.1
     penalties:
-      satFat: 3.3
+      satFat: 3.6
       freeSugar: 0.2
-      sodium: 8
+      sodium: 8.3
     coverage: 0.86
     energySources:
       - name: "chestnuts"
@@ -149,11 +149,11 @@ nutrition:
       - name: "whole-wheat baguette"
         pct: 20
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 25
+    vitE: 26
     folate: 23
     copper: 21
     thiamin: 19
@@ -167,23 +167,23 @@ nutrition:
     pantothenicAcid: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 37.9
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 36.3
+    ultraProcessedPct: 16.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.206
+    load: 29.282
     ratios:
-      oligos: 29.206
+      oligos: 29.282
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 5.361
-      gos_g: 0.614
+      gos_g: 0.636
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0

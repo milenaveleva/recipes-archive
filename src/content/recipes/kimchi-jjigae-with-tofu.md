@@ -111,14 +111,14 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 347
-    energyKj: 1451
-    protein_g: 30.7
-    fat_g: 21
+    energyKcal: 366
+    energyKj: 1530
+    protein_g: 30.6
+    fat_g: 20.9
     satFat_g: 3
-    carbs_g: 17.6
+    carbs_g: 17.5
     fiber_g: 7.6
-    sugar_g: 9.1
+    sugar_g: 9
     sodium_mg: 1928
     availableCarb_g: 9.9
   glycemic:
@@ -141,19 +141,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
-    band: high
-    nrf: 49.2
-    nr: 79.7
-    lim: 30.6
+    score: 6
+    band: moderate
+    nrf: 46.5
+    nr: 75.5
+    lim: 29
     penalties:
-      satFat: 4.4
-      freeSugar: 2
-      sodium: 24.2
+      satFat: 4.2
+      freeSugar: 1.9
+      sodium: 22.9
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 62
+        pct: 63
       - name: "sesame oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,7 +176,7 @@ nutrition:
     pantothenicAcid: 20
     potassium: 17
   processing:
-    minimallyProcessedPct: 26.7
+    minimallyProcessedPct: 25.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -184,19 +184,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.871
+    load: 11.858
     ratios:
-      oligos: 10.988
+      oligos: 10.998
       fructose: 1.426
-      polyols: 0.338
+      polyols: 0.294
       lactose: 0
     perServing:
       fructan_g: 2.032
-      gos_g: 0.266
+      gos_g: 0.268
       excessFructose_g: 0.214
       lactose_g: 0
       sorbitol_g: 0.055
-      mannitol_g: 0.08
+      mannitol_g: 0.063
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 50
     milliliters: 55.4505
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g honey
@@ -147,9 +147,9 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 g agar powder
@@ -173,16 +173,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1461
-    protein_g: 6.8
-    fat_g: 20.4
-    satFat_g: 4.2
-    carbs_g: 35.5
-    fiber_g: 3.1
-    sugar_g: 10.6
+    energyKcal: 343
+    energyKj: 1434
+    protein_g: 6.7
+    fat_g: 20.3
+    satFat_g: 4.3
+    carbs_g: 34.4
+    fiber_g: 2.8
+    sugar_g: 10
     sodium_mg: 90
-    availableCarb_g: 32.4
+    availableCarb_g: 31.6
   glycemic:
     gi: 60
     gl: 19
@@ -190,7 +190,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 46
   nutriScore:
     grade: C
     points: 6
@@ -205,20 +205,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 10.5
-    nr: 21.9
-    lim: 11.4
+    nr: 22.2
+    lim: 11.7
     penalties:
-      satFat: 6
+      satFat: 6.2
       freeSugar: 4.3
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
-        pct: 39
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 13
       - name: "whole-wheat flour"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -233,8 +233,8 @@ nutrition:
     choline: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 49.9
-    ultraProcessedPct: 50.1
+    minimallyProcessedPct: 49
+    ultraProcessedPct: 51
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -260,6 +260,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

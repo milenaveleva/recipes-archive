@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp oat milk, unsweetened
@@ -87,54 +87,56 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 701
+    energyKcal: 163
+    energyKj: 683
     protein_g: 1.8
     fat_g: 8.9
-    satFat_g: 1.2
-    carbs_g: 22.2
-    fiber_g: 2.1
-    sugar_g: 11.6
+    satFat_g: 1.4
+    carbs_g: 20
+    fiber_g: 1.9
+    sugar_g: 9.6
     sodium_mg: 47
-    availableCarb_g: 20.1
+    availableCarb_g: 18
   glycemic:
     gi: 55
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 55
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 22
-    lim: 6.6
+    nrf: 15.5
+    nr: 22.7
+    lim: 7.2
     penalties:
-      satFat: 3.6
-      freeSugar: 1.7
-      sodium: 1.2
+      satFat: 4.2
+      freeSugar: 1.8
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "whole spelt flour"
-        pct: 26
+        pct: 27
       - name: "pitted dates"
-        pct: 25
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 10
   processing:
     minimallyProcessedPct: 99
     ultraProcessedPct: 1
@@ -163,6 +165,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

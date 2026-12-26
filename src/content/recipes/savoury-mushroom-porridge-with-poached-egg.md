@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 400 ml water
@@ -132,84 +132,84 @@ ingredients:
     quantity: 0.5
     item: red chilli
     grams: 8
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1856
-    protein_g: 20.1
-    fat_g: 22.7
-    satFat_g: 5.5
-    carbs_g: 43.9
-    fiber_g: 6.8
-    sugar_g: 6
-    sodium_mg: 223
-    availableCarb_g: 37.1
+    energyKcal: 401
+    energyKj: 1677
+    protein_g: 19.6
+    fat_g: 18.3
+    satFat_g: 4.9
+    carbs_g: 42.7
+    fiber_g: 6.6
+    sugar_g: 6.2
+    sodium_mg: 224
+    availableCarb_g: 36.1
   glycemic:
     gi: 43
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.5
-    nr: 46.9
-    lim: 8.4
+    nrf: 43.9
+    nr: 52.5
+    lim: 8.5
     penalties:
-      satFat: 6.2
+      satFat: 6.1
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "quick rolled oats"
-        pct: 38
+        pct: 40
       - name: "eggs"
-        pct: 16
+        pct: 17
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 138
+    vitK: 139
     manganese: 122
-    copper: 99
+    copper: 100
     selenium: 96
     riboflavin: 62
     pantothenicAcid: 52
     phosphorus: 37
     zinc: 31
+    vitB6: 29
+    choline: 28
     vitA: 27
     niacin: 27
-    vitB6: 27
     folate: 27
-    choline: 27
     vitB12: 25
     magnesium: 25
     thiamin: 24
     iron: 23
-    potassium: 20
-    vitE: 18
+    potassium: 21
+    vitC: 19
     calcium: 18
-    vitC: 12
+    vitE: 15
   processing:
-    minimallyProcessedPct: 91.2
+    minimallyProcessedPct: 90.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,26 +217,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.402
+    load: 22.534
     ratios:
       oligos: 20.055
-      fructose: 0.212
-      polyols: 4.472
+      fructose: 0.229
+      polyols: 4.718
       lactose: 0.011
     perServing:
       fructan_g: 3.822
       gos_g: 0.31
-      excessFructose_g: 0.032
+      excessFructose_g: 0.034
       lactose_g: 0.011
-      sorbitol_g: 0.11
-      mannitol_g: 1.679
+      sorbitol_g: 0.094
+      mannitol_g: 1.793
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

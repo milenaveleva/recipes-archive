@@ -59,21 +59,22 @@ ingredients:
     note: for frying
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
+    eatenFraction: 0.963
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1826
-    protein_g: 15
-    fat_g: 22.4
-    satFat_g: 10.3
-    carbs_g: 48.6
+    energyKcal: 431
+    energyKj: 1802
+    protein_g: 14.5
+    fat_g: 22.1
+    satFat_g: 10.4
+    carbs_g: 48.8
     fiber_g: 10.9
     sugar_g: 6.3
     sodium_mg: 1468
-    availableCarb_g: 37.6
+    availableCarb_g: 37.8
   glycemic:
     gi: 53
     gl: 20
@@ -95,19 +96,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 50.4
-    lim: 27.3
+    nrf: 22.9
+    nr: 50.6
+    lim: 27.7
     penalties:
-      satFat: 11.8
+      satFat: 12
       freeSugar: 0.8
-      sodium: 14.6
+      sodium: 14.8
     coverage: 1
     energySources:
       - name: "slices whole-grain rye bread"
         pct: 38
       - name: "Camembert"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -127,9 +128,9 @@ nutrition:
     magnesium: 14
     thiamin: 13
     copper: 13
-    vitE: 12
     folate: 12
     vitB6: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 15.4
     ultraProcessedPct: 0
@@ -143,7 +144,7 @@ nutrition:
     ratios:
       oligos: 3.907
       fructose: 0
-      polyols: 0.503
+      polyols: 0.504
       lactose: 0
     perServing:
       fructan_g: 0.939
@@ -158,6 +159,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

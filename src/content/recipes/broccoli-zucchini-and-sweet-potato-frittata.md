@@ -27,11 +27,11 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp paprika
@@ -79,11 +79,11 @@ ingredients:
     cooking: fried
   - raw: 2 tbsp oat milk, unsweetened
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: oat milk
     note: unsweetened
-    grams: 30.5
-    milliliters: 29.5736
+    grams: 41.2
+    milliliters: 40
     fdcId: 9000103
     matchConfidence: high
     cooking: fried
@@ -132,18 +132,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1115
-    protein_g: 16
-    fat_g: 16.7
-    satFat_g: 5.1
-    carbs_g: 17
+    energyKcal: 292
+    energyKj: 1221
+    protein_g: 15.6
+    fat_g: 19.1
+    satFat_g: 5.5
+    carbs_g: 17.2
     fiber_g: 5.7
-    sugar_g: 5.7
-    sodium_mg: 371
-    availableCarb_g: 11.3
+    sugar_g: 5.8
+    sodium_mg: 372
+    availableCarb_g: 11.5
   glycemic:
-    gi: 27
+    gi: 28
     gl: 3
     giBand: low
     glBand: low
@@ -157,28 +157,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 9
     band: excellent
-    nrf: 95.4
-    nr: 111
-    lim: 15.5
+    nrf: 86.4
+    nr: 101.4
+    lim: 15
     penalties:
       satFat: 9.5
       freeSugar: 0
-      sodium: 6.1
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 34
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 28
       - name: "Danish feta"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -186,9 +186,9 @@ nutrition:
     selenium: 39
     riboflavin: 37
     vitA: 36
-    vitK: 33
+    vitK: 34
     choline: 31
-    vitE: 28
+    vitE: 29
     pantothenicAcid: 26
     vitB12: 25
     vitB6: 21
@@ -202,23 +202,23 @@ nutrition:
     folate: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 84.8
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 85.8
+    ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.434
+    load: 7.435
     ratios:
-      oligos: 2.524
+      oligos: 2.527
       fructose: 4.374
       polyols: 1.796
       lactose: 0.004
     perServing:
-      fructan_g: 0.354
-      gos_g: 0.152
+      fructan_g: 0.355
+      gos_g: 0.153
       excessFructose_g: 0.656
       lactose_g: 0.004
       sorbitol_g: 0.359

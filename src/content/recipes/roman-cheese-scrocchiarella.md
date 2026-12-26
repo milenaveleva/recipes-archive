@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 7 g dried yeast
@@ -93,11 +93,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2782
-    protein_g: 32.4
+    energyKcal: 639
+    energyKj: 2675
+    protein_g: 31.6
     fat_g: 27.3
-    satFat_g: 12.8
+    satFat_g: 13
     carbs_g: 72.4
     fiber_g: 11.1
     sugar_g: 0.5
@@ -113,7 +113,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -124,19 +124,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 36.6
-    lim: 14.2
+    nrf: 23
+    nr: 37.9
+    lim: 14.9
     penalties:
-      satFat: 9.7
+      satFat: 10.1
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 55
       - name: "mozzarella"
-        pct: 19
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -144,8 +144,8 @@ nutrition:
   micronutrients:
     manganese: 156
     selenium: 53
+    copper: 52
     thiamin: 51
-    copper: 51
     phosphorus: 46
     zinc: 46
     calcium: 38
@@ -153,14 +153,14 @@ nutrition:
     niacin: 36
     riboflavin: 33
     vitB12: 23
-    iron: 23
+    iron: 22
     folate: 20
     vitA: 19
     vitB6: 19
     pantothenicAcid: 17
-    vitE: 13
+    vitE: 14
   processing:
-    minimallyProcessedPct: 65.6
+    minimallyProcessedPct: 65
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -168,17 +168,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.784
+    load: 4.822
     ratios:
       oligos: 4.777
       fructose: 0
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 1.076
       gos_g: 0.357
       excessFructose_g: 0
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -189,6 +189,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -64,24 +64,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2130
-    protein_g: 3.6
+    energyKcal: 523
+    energyKj: 2189
+    protein_g: 3.5
     fat_g: 12.8
     satFat_g: 1.2
-    carbs_g: 108.8
-    fiber_g: 11.2
-    sugar_g: 95.3
+    carbs_g: 103
+    fiber_g: 9.3
+    sugar_g: 91.7
     sodium_mg: 6
-    availableCarb_g: 97.6
+    availableCarb_g: 93.7
   glycemic:
     gi: 60
-    gl: 58
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 8
@@ -95,21 +95,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.8
-    nr: 23.5
-    lim: 33.2
+    nrf: -10.5
+    nr: 21.5
+    lim: 32
     penalties:
-      satFat: 1.2
-      freeSugar: 32
-      sodium: 0.1
+      satFat: 1.1
+      freeSugar: 30.8
+      sodium: 0
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 56
+        pct: 59
       - name: "walnuts"
-        pct: 26
+        pct: 25
       - name: "quinces"
-        pct: 18
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

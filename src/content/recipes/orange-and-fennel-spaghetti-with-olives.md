@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -102,19 +102,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2110
-    protein_g: 16.8
+    energyKcal: 497
+    energyKj: 2077
+    protein_g: 16.7
     fat_g: 20.6
-    satFat_g: 4.1
-    carbs_g: 69.7
+    satFat_g: 4.3
+    carbs_g: 66.6
     fiber_g: 10.8
-    sugar_g: 6.9
-    sodium_mg: 304
-    availableCarb_g: 58.9
+    sugar_g: 6.4
+    sodium_mg: 303
+    availableCarb_g: 55.8
   glycemic:
     gi: 47
-    gl: 28
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -122,7 +122,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -135,16 +135,16 @@ nutrition:
     score: 4
     band: low
     nrf: 31.2
-    nr: 38.6
-    lim: 7.4
+    nr: 38.7
+    lim: 7.6
     penalties:
-      satFat: 4
-      freeSugar: 0.7
-      sodium: 2.6
+      satFat: 4.3
+      freeSugar: 0.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 56
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 24
       - name: "Parmesan"
@@ -154,16 +154,16 @@ nutrition:
   micronutrients:
     selenium: 120
     manganese: 116
-    vitK: 74
-    copper: 57
+    vitK: 73
+    copper: 58
     niacin: 34
     phosphorus: 30
     zinc: 27
     magnesium: 26
-    vitE: 22
-    iron: 22
     vitC: 21
     thiamin: 21
+    iron: 21
+    vitE: 20
     pantothenicAcid: 20
     vitB6: 17
     folate: 17
@@ -171,7 +171,7 @@ nutrition:
     calcium: 16
     potassium: 12
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

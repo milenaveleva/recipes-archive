@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 50 g white mushrooms
@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: white mushrooms
     grams: 50
-    fdcId: 88680485
+    fdcId: 169251
     matchConfidence: medium
     cooking: raw
   - raw: 100 g rocket
@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -120,23 +120,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 424
-    energyKj: 1774
-    protein_g: 13.7
+    energyKj: 1775
+    protein_g: 13.8
     fat_g: 28.6
-    satFat_g: 8.5
-    carbs_g: 31.2
-    fiber_g: 4.8
-    sugar_g: 4.8
+    satFat_g: 8.8
+    carbs_g: 30.3
+    fiber_g: 4.6
+    sugar_g: 5.2
     sodium_mg: 306
-    availableCarb_g: 26.4
+    availableCarb_g: 25.6
   glycemic:
-    gi: 47
+    gi: 46
     gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: C
     points: 4
@@ -151,11 +151,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 37.9
-    lim: 13.2
+    nrf: 25.7
+    nr: 39.2
+    lim: 13.6
     penalties:
-      satFat: 10.1
+      satFat: 10.4
       freeSugar: 0
       sodium: 3.1
     coverage: 1
@@ -163,33 +163,33 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 38
       - name: "whole-wheat penne"
-        pct: 28
+        pct: 27
       - name: "basil mozzarella"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 52
+    selenium: 53
     manganese: 50
+    vitC: 30
     vitB12: 30
-    vitC: 28
+    copper: 28
+    vitE: 27
     vitK: 26
-    copper: 25
-    vitE: 23
-    vitB6: 21
-    zinc: 21
-    riboflavin: 19
+    riboflavin: 22
+    vitB6: 22
+    zinc: 22
     phosphorus: 19
-    vitA: 17
+    vitA: 18
+    niacin: 16
     calcium: 16
     folate: 15
-    niacin: 14
     magnesium: 14
-    iron: 12
+    pantothenicAcid: 13
     thiamin: 11
-    pantothenicAcid: 11
+    iron: 11
   processing:
-    minimallyProcessedPct: 70.6
+    minimallyProcessedPct: 70.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -197,19 +197,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.834
+    load: 8.046
     ratios:
-      oligos: 7.02
+      oligos: 6.995
       fructose: 1.5
-      polyols: 0.129
+      polyols: 0.601
       lactose: 0
     perServing:
-      fructan_g: 1.129
+      fructan_g: 1.124
       gos_g: 0.299
       excessFructose_g: 0.225
       lactose_g: 0
-      sorbitol_g: 0.006
-      mannitol_g: 0.02
+      sorbitol_g: 0.01
+      mannitol_g: 0.11
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -221,6 +221,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

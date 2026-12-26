@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 30
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 50 ml rapeseed oil
@@ -87,16 +87,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1395
-    protein_g: 14.2
-    fat_g: 17.4
-    satFat_g: 2.7
-    carbs_g: 31.5
-    fiber_g: 5.4
-    sugar_g: 6.8
+    energyKcal: 322
+    energyKj: 1347
+    protein_g: 14
+    fat_g: 17.3
+    satFat_g: 2.6
+    carbs_g: 30.2
+    fiber_g: 5.3
+    sugar_g: 6.6
     sodium_mg: 31
-    availableCarb_g: 26.1
+    availableCarb_g: 24.9
   glycemic:
     gi: 40
     gl: 10
@@ -107,7 +107,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -119,39 +119,38 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.8
-    nr: 34.2
-    lim: 4.4
+    nrf: 30.4
+    nr: 35
+    lim: 4.6
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 41
+        pct: 39
       - name: "rapeseed oil"
-        pct: 31
+        pct: 32
       - name: "plain yogurt"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 67
+    manganese: 76
     folate: 24
+    copper: 23
     vitB12: 20
-    copper: 20
     riboflavin: 18
     vitE: 16
     vitC: 15
-    phosphorus: 13
+    phosphorus: 15
+    thiamin: 13
+    zinc: 13
+    pantothenicAcid: 12
     vitB6: 12
-    thiamin: 11
-    pantothenicAcid: 11
-    zinc: 11
-    selenium: 11
+    selenium: 12
     vitK: 10
-    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -161,17 +160,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.238
+    load: 5.684
     ratios:
-      oligos: 4.38
+      oligos: 4.391
       fructose: 0.073
       polyols: 0.013
-      lactose: 1.63
+      lactose: 2.5
     perServing:
-      fructan_g: 0.75
-      gos_g: 0.429
+      fructan_g: 0.754
+      gos_g: 0.428
       excessFructose_g: 0.011
-      lactose_g: 1.63
+      lactose_g: 2.5
       sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -182,7 +181,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -69,8 +69,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 623
+    energyKcal: 163
+    energyKj: 683
     protein_g: 0.9
     fat_g: 0.2
     satFat_g: 0.1
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: E
-    points: 16
+    points: 18
     category: beverage
     version: "2023"
     coverage: 1
@@ -100,21 +100,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -31.6
-    nr: 18.7
-    lim: 50.3
+    nrf: -28.9
+    nr: 17
+    lim: 45.9
     penalties:
       satFat: 0.2
-      freeSugar: 49.4
+      freeSugar: 45.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 88
-      - name: "cucumber juice"
-        pct: 5
+        pct: 87
       - name: "lime juice"
-        pct: 5
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,11 +126,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.698
+    load: 5.652
     ratios:
-      oligos: 0.067
+      oligos: 0.068
       fructose: 5.614
-      polyols: 0.05
+      polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.013
@@ -140,14 +138,12 @@ nutrition:
       excessFructose_g: 2.246
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.01
+      mannitol_g: 0.001
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 30
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 10 g baby spinach
@@ -92,9 +92,9 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 9
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp black sesame seeds
@@ -163,24 +163,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 796
-    energyKj: 3328
-    protein_g: 33.3
-    fat_g: 58.4
-    satFat_g: 20.3
-    carbs_g: 37.3
-    fiber_g: 9.3
-    sugar_g: 9
-    sodium_mg: 1306
-    availableCarb_g: 28
+    energyKcal: 805
+    energyKj: 3369
+    protein_g: 33.4
+    fat_g: 59.5
+    satFat_g: 20.6
+    carbs_g: 39.3
+    fiber_g: 10.5
+    sugar_g: 9.4
+    sodium_mg: 1305
+    availableCarb_g: 28.7
   glycemic:
     gi: 46
-    gl: 12
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 67
   nutriScore:
     grade: C
     points: 10
@@ -193,20 +193,20 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 19.9
-    nr: 40.2
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 40.9
     lim: 20.3
     penalties:
-      satFat: 12.7
+      satFat: 12.8
       freeSugar: 0.5
-      sodium: 7.1
+      sodium: 7
     coverage: 1
     energySources:
-      - name: "slice whole-grain sourdough bread"
-        pct: 16
       - name: "avocado"
+        pct: 15
+      - name: "slice whole-grain sourdough bread"
         pct: 15
       - name: "plain cream cheese"
         pct: 13
@@ -225,35 +225,35 @@ nutrition:
     calcium: 45
     vitB6: 41
     zinc: 41
-    vitA: 37
-    vitE: 37
+    vitA: 39
+    vitE: 38
     thiamin: 36
     choline: 32
     magnesium: 31
     niacin: 29
-    vitC: 26
+    vitC: 28
     iron: 23
     potassium: 21
   processing:
-    minimallyProcessedPct: 50.4
-    ultraProcessedPct: 15.8
+    minimallyProcessedPct: 51.9
+    ultraProcessedPct: 14.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.114
+    load: 7.26
     ratios:
-      oligos: 1.553
+      oligos: 1.555
       fructose: 5.65
       polyols: 0
-      lactose: 1.374
+      lactose: 1.663
     perServing:
       fructan_g: 0.264
       gos_g: 0.156
       excessFructose_g: 0.848
-      lactose_g: 1.374
+      lactose_g: 1.663
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

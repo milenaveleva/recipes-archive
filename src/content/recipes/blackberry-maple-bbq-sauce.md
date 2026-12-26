@@ -112,8 +112,8 @@ nutrition:
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 10.6
-    fiber_g: 0.4
+    carbs_g: 10.5
+    fiber_g: 0.3
     sugar_g: 9.2
     sodium_mg: 100
     availableCarb_g: 10
@@ -132,32 +132,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: -20.4
-    nr: 27.7
-    lim: 48.1
+    nrf: -16.9
+    nr: 32.8
+    lim: 49.7
     penalties:
       satFat: 0.1
-      freeSugar: 37.9
+      freeSugar: 39.5
       sodium: 10.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 68
+        pct: 74
       - name: "ketchup"
-        pct: 20
-      - name: "fresh blackberries"
-        pct: 5
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 78
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -165,18 +163,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.657
+    load: 4.392
     ratios:
-      oligos: 0.148
+      oligos: 0.177
       fructose: 3.412
-      polyols: 1.171
+      polyols: 0.892
       lactose: 0
     perServing:
-      fructan_g: 0.027
-      gos_g: 0.003
+      fructan_g: 0.029
+      gos_g: 0.006
       excessFructose_g: 0.512
       lactose_g: 0
-      sorbitol_g: 0.234
+      sorbitol_g: 0.178
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

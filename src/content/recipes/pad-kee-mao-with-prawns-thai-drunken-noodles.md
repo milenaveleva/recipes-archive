@@ -143,19 +143,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2719
-    protein_g: 31.9
+    energyKcal: 642
+    energyKj: 2685
+    protein_g: 30.8
     fat_g: 23.3
     satFat_g: 2.6
-    carbs_g: 83.2
+    carbs_g: 80.2
     fiber_g: 5.2
     sugar_g: 12.2
     sodium_mg: 2003
-    availableCarb_g: 77.2
+    availableCarb_g: 74.2
   glycemic:
     gi: 46
-    gl: 36
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -168,26 +168,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 47.9
-    nr: 65.5
-    lim: 17.6
+    nrf: 46.8
+    nr: 64.7
+    lim: 17.9
     penalties:
-      satFat: 2
-      freeSugar: 2.2
-      sodium: 13.4
+      satFat: 2.1
+      freeSugar: 2.3
+      sodium: 13.6
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 44
+        pct: 43
       - name: "sunflower oil"
-        pct: 28
+        pct: 29
       - name: "prawns"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -195,7 +195,7 @@ nutrition:
   micronutrients:
     vitC: 130
     vitK: 97
-    vitE: 83
+    vitE: 75
     magnesium: 46
     iron: 30
     manganese: 27
@@ -208,7 +208,7 @@ nutrition:
     folate: 15
     niacin: 11
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 96.6
     ultraProcessedPct: 1.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,15 +216,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.314
+    load: 12.326
     ratios:
-      oligos: 11.347
+      oligos: 11.358
       fructose: 1.762
       polyols: 0.173
       lactose: 0
     perServing:
       fructan_g: 2.195
-      gos_g: 0.112
+      gos_g: 0.114
       excessFructose_g: 0.264
       lactose_g: 0
       sorbitol_g: 0.035
@@ -237,9 +237,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

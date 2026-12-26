@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 5 eggs
@@ -89,9 +89,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 250 ml plant-based whipping cream
@@ -154,16 +154,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 934
-    energyKj: 3910
+    energyKcal: 940
+    energyKj: 3933
     protein_g: 19.5
-    fat_g: 49.6
-    satFat_g: 7.7
-    carbs_g: 104.6
+    fat_g: 50.4
+    satFat_g: 8.3
+    carbs_g: 103.7
     fiber_g: 5.6
     sugar_g: 44.5
     sodium_mg: 161
-    availableCarb_g: 99
+    availableCarb_g: 98.1
   glycemic:
     gi: 63
     gl: 62
@@ -171,7 +171,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 80
   nutriScore:
     grade: C
     points: 4
@@ -186,27 +186,27 @@ nutrition:
     score: 2
     band: poor
     nrf: 9.1
-    nr: 22
-    lim: 13
+    nr: 22.3
+    lim: 13.2
     penalties:
-      satFat: 4.1
+      satFat: 4.4
       freeSugar: 8.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 28
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 95
-    vitE: 67
+    vitE: 72
     selenium: 58
-    copper: 48
+    copper: 49
     phosphorus: 31
     choline: 30
     riboflavin: 28
@@ -214,7 +214,7 @@ nutrition:
     thiamin: 24
     pantothenicAcid: 24
     magnesium: 24
-    iron: 22
+    iron: 21
     vitK: 20
     vitB12: 19
     vitA: 17
@@ -250,6 +250,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

@@ -168,19 +168,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2124
-    protein_g: 21.9
-    fat_g: 11.8
+    energyKcal: 490
+    energyKj: 2051
+    protein_g: 21.2
+    fat_g: 11.5
     satFat_g: 1.9
-    carbs_g: 88.8
-    fiber_g: 18.2
-    sugar_g: 10.7
+    carbs_g: 85.6
+    fiber_g: 18.4
+    sugar_g: 10.3
     sodium_mg: 157
-    availableCarb_g: 68.5
+    availableCarb_g: 65
   glycemic:
     gi: 56
-    gl: 38
+    gl: 36
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -188,7 +188,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -200,21 +200,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.4
-    nr: 74.7
-    lim: 3.3
+    nrf: 73.9
+    nr: 77.2
+    lim: 3.4
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "farro"
         pct: 54
       - name: "black beans"
-        pct: 16
+        pct: 14
       - name: "avocado"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -239,7 +239,7 @@ nutrition:
     calcium: 16
     choline: 14
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -247,14 +247,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.702
+    load: 17.707
     ratios:
-      oligos: 11.514
+      oligos: 11.524
       fructose: 1.25
       polyols: 10.695
       lactose: 0
     perServing:
-      fructan_g: 2.208
+      fructan_g: 2.21
       gos_g: 0.645
       excessFructose_g: 0.187
       lactose_g: 0

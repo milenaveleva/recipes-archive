@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp low-sodium soy sauce
@@ -73,11 +73,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 775
+    energyKcal: 196
+    energyKj: 820
     protein_g: 18.4
     fat_g: 12.2
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 4.5
     fiber_g: 2.8
     sugar_g: 1.5
@@ -98,26 +98,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 67.4
-    nr: 76.8
-    lim: 9.4
+    nrf: 63.7
+    nr: 72.7
+    lim: 9
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 78
+        pct: 79
       - name: "olive oil"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,7 +133,7 @@ nutrition:
     riboflavin: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 20.7
+    minimallyProcessedPct: 19.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -141,15 +141,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.725
+    load: 2.729
     ratios:
-      oligos: 2.68
-      fructose: 0.091
+      oligos: 2.682
+      fructose: 0.094
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.431
-      gos_g: 0.183
+      gos_g: 0.184
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
@@ -159,6 +159,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

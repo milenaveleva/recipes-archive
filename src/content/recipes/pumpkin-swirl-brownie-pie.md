@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 340 g semisweet chocolate, finely chopped
@@ -193,11 +193,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 341
-    energyKj: 1426
+    energyKcal: 360
+    energyKj: 1506
     protein_g: 4.5
     fat_g: 20.1
-    satFat_g: 5.6
+    satFat_g: 5.7
     carbs_g: 41.1
     fiber_g: 2.3
     sugar_g: 14.9
@@ -213,28 +213,28 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 0.74
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 7.6
-    nr: 24.1
-    lim: 16.5
+    nrf: 7.3
+    nr: 23
+    lim: 15.8
     penalties:
-      satFat: 8.2
-      freeSugar: 7.8
+      satFat: 7.9
+      freeSugar: 7.3
       sodium: 0.5
     coverage: 0.74
     energySources:
       - name: "semisweet chocolate"
-        pct: 39
+        pct: 42
       - name: "olive oil"
         pct: 18
       - name: "honey"
@@ -244,13 +244,13 @@ nutrition:
   micronutrients:
     manganese: 21
     vitA: 17
-    vitE: 15
+    vitE: 17
     magnesium: 12
     copper: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 45.5
-    ultraProcessedPct: 48.4
+    minimallyProcessedPct: 44.1
+    ultraProcessedPct: 50.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -278,6 +278,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 679
-    energyKj: 2841
+    energyKcal: 705
+    energyKj: 2949
     protein_g: 16.2
     fat_g: 42.1
     satFat_g: 5
@@ -113,12 +113,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.8
-    nr: 50.8
-    lim: 19
+    nrf: 30.7
+    nr: 48.9
+    lim: 18.3
     penalties:
-      satFat: 3.7
-      freeSugar: 15.1
+      satFat: 3.5
+      freeSugar: 14.5
       sodium: 0.2
     coverage: 0.75
     energySources:
@@ -127,7 +127,7 @@ nutrition:
       - name: "tahini"
         pct: 25
       - name: "raw honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,10 +141,10 @@ nutrition:
     zinc: 33
     riboflavin: 31
     niacin: 25
+    selenium: 24
     iron: 18
     calcium: 17
     folate: 13
-    selenium: 12
   processing:
     minimallyProcessedPct: 89.5
     ultraProcessedPct: 0
@@ -154,16 +154,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.51
+    load: 16.521
     ratios:
       oligos: 3.572
-      fructose: 14.725
+      fructose: 14.735
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.555
       gos_g: 0.516
-      excessFructose_g: 2.209
+      excessFructose_g: 2.21
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

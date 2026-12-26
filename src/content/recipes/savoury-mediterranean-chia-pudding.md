@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1950
-    protein_g: 29.8
+    energyKcal: 465
+    energyKj: 1947
+    protein_g: 29.7
     fat_g: 23.2
     satFat_g: 5
-    carbs_g: 42.2
+    carbs_g: 41.5
     fiber_g: 14.2
-    sugar_g: 11.7
+    sugar_g: 11.5
     sodium_mg: 120
-    availableCarb_g: 28
+    availableCarb_g: 27.3
   glycemic:
     gi: 24
     gl: 6
@@ -131,7 +131,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -2
@@ -146,7 +146,7 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 67.1
+    nrf: 67.2
     nr: 74
     lim: 6.8
     penalties:
@@ -160,7 +160,7 @@ nutrition:
       - name: "chia seeds"
         pct: 24
       - name: "chickpeas"
-        pct: 24
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,27 +193,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.978
+    load: 12.685
     ratios:
       oligos: 9.604
       fructose: 1.291
-      polyols: 0.329
-      lactose: 3.13
+      polyols: 0.073
+      lactose: 4.8
     perServing:
       fructan_g: 1.326
       gos_g: 1.281
       excessFructose_g: 0.194
-      lactose_g: 3.13
+      lactose_g: 4.8
       sorbitol_g: 0.011
-      mannitol_g: 0.055
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

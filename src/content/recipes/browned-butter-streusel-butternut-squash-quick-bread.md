@@ -52,7 +52,7 @@ ingredients:
     note: browned
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 33 g pecans, finely chopped
@@ -127,7 +127,7 @@ ingredients:
     note: browned, cooled
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 ml canola oil
@@ -182,15 +182,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1249
+    energyKcal: 306
+    energyKj: 1281
     protein_g: 3.5
     fat_g: 14.5
-    satFat_g: 1.8
+    satFat_g: 1.9
     carbs_g: 41.6
     fiber_g: 2.2
     sugar_g: 17.6
-    sodium_mg: 121
+    sodium_mg: 120
     availableCarb_g: 39.4
   glycemic:
     gi: 62
@@ -207,26 +207,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 11.2
-    nr: 27.2
-    lim: 16
+    nrf: 11
+    nr: 26.8
+    lim: 15.8
     penalties:
-      satFat: 3
-      freeSugar: 11.2
-      sodium: 1.8
+      satFat: 3.1
+      freeSugar: 10.9
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 31
+        pct: 30
       - name: "honey"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -234,7 +234,7 @@ nutrition:
   micronutrients:
     manganese: 58
     vitA: 19
-    vitE: 17
+    vitE: 18
     vitB6: 14
     copper: 14
     niacin: 12

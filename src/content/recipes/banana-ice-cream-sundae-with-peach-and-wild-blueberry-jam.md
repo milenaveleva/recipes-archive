@@ -88,8 +88,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1794
+    energyKcal: 449
+    energyKj: 1880
     protein_g: 2.7
     fat_g: 0.8
     satFat_g: 0.3
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.3
-    nr: 87.3
-    lim: 27.1
+    nrf: 57.5
+    nr: 83.3
+    lim: 25.8
     penalties:
       satFat: 0.3
-      freeSugar: 26.7
+      freeSugar: 25.5
       sodium: 0
     coverage: 0.77
     energySources:
       - name: "frozen bananas"
         pct: 49
       - name: "peach fruit spread"
-        pct: 17
+        pct: 16
       - name: "wild blueberry fruit spread"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -148,7 +148,7 @@ nutrition:
     folate: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 66.6
+    minimallyProcessedPct: 67.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -156,26 +156,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.233
+    load: 10.182
     ratios:
       oligos: 4.114
       fructose: 7.335
-      polyols: 0.84
+      polyols: 0.79
       lactose: 0
     perServing:
       fructan_g: 0.823
       gos_g: 0
       excessFructose_g: 1.1
       lactose_g: 0
-      sorbitol_g: 0.168
+      sorbitol_g: 0.158
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

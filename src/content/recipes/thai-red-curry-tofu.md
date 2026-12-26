@@ -109,12 +109,12 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1183
+    energyKcal: 299
+    energyKj: 1252
     protein_g: 24.1
     fat_g: 15.4
     satFat_g: 3.4
-    carbs_g: 17.9
+    carbs_g: 17.8
     fiber_g: 3.6
     sugar_g: 10.9
     sodium_mg: 534
@@ -141,19 +141,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 66.8
-    lim: 20.5
+    nrf: 43.7
+    nr: 63.1
+    lim: 19.4
     penalties:
-      satFat: 6.1
-      freeSugar: 6.2
-      sodium: 8.2
+      satFat: 5.8
+      freeSugar: 5.9
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 68
+        pct: 69
       - name: "honey"
-        pct: 11
+        pct: 12
       - name: "reduced-fat coconut milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,24 +172,24 @@ nutrition:
     folate: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 20.6
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 20.1
+    ultraProcessedPct: 4.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.18
+    load: 6.173
     ratios:
-      oligos: 4.313
-      fructose: 3.733
+      oligos: 4.323
+      fructose: 3.7
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.72
-      gos_g: 0.251
-      excessFructose_g: 0.56
+      gos_g: 0.253
+      excessFructose_g: 0.555
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -206,7 +206,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 3
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
   - raw: 75 g honey
@@ -278,16 +278,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 624
-    energyKj: 2611
+    energyKcal: 643
+    energyKj: 2692
     protein_g: 15
     fat_g: 22.5
     satFat_g: 4.5
-    carbs_g: 97
+    carbs_g: 96.9
     fiber_g: 3.3
-    sugar_g: 68
+    sugar_g: 67.9
     sodium_mg: 280
-    availableCarb_g: 93.7
+    availableCarb_g: 93.6
   glycemic:
     gi: 61
     gl: 57
@@ -298,7 +298,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -310,16 +310,16 @@ nutrition:
     score: 1
     band: poor
     nrf: 1.2
-    nr: 26
-    lim: 24.7
+    nr: 25.2
+    lim: 24
     penalties:
-      satFat: 3.6
-      freeSugar: 19.2
+      satFat: 3.5
+      freeSugar: 18.6
       sodium: 1.9
     coverage: 0.98
     energySources:
       - name: "honey"
-        pct: 34
+        pct: 36
       - name: "brown rice flour"
         pct: 16
       - name: "ground walnuts"
@@ -347,24 +347,24 @@ nutrition:
     niacin: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 92.5
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.633
+    load: 27.636
     ratios:
       oligos: 0.913
-      fructose: 27.175
+      fructose: 27.177
       polyols: 0
       lactose: 0.005
     perServing:
       fructan_g: 0.1
       gos_g: 0.122
-      excessFructose_g: 4.076
+      excessFructose_g: 4.077
       lactose_g: 0.005
       sorbitol_g: 0
       mannitol_g: 0

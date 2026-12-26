@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -125,19 +125,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1353
-    protein_g: 6.3
-    fat_g: 19.8
-    satFat_g: 2.3
-    carbs_g: 33.2
-    fiber_g: 4.4
-    sugar_g: 10
+    energyKcal: 315
+    energyKj: 1318
+    protein_g: 6
+    fat_g: 19.7
+    satFat_g: 2.4
+    carbs_g: 30.4
+    fiber_g: 4.1
+    sugar_g: 9.2
     sodium_mg: 677
-    availableCarb_g: 28.7
+    availableCarb_g: 26.3
   glycemic:
     gi: 63
-    gl: 18
+    gl: 16
     giBand: medium
     glBand: low
     glBasis: meal
@@ -150,38 +150,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 52.7
-    lim: 13.1
+    nrf: 39.7
+    nr: 53.2
+    lim: 13.6
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 0.4
-      sodium: 9.1
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "leeks"
-        pct: 38
+        pct: 35
       - name: "walnuts"
         pct: 22
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 87
+    vitK: 86
     manganese: 58
     copper: 51
-    vitE: 33
+    vitE: 32
     vitB6: 32
     folate: 26
-    iron: 26
+    iron: 25
     vitA: 22
     vitC: 22
     magnesium: 19
@@ -190,23 +190,23 @@ nutrition:
     phosphorus: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 79.1
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 18.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 64.039
+    load: 64.047
     ratios:
-      oligos: 61.331
+      oligos: 61.338
       fructose: 5.417
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 11.782
-      gos_g: 0.501
+      gos_g: 0.502
       excessFructose_g: 0.813
       lactose_g: 0
       sorbitol_g: 0
@@ -218,6 +218,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

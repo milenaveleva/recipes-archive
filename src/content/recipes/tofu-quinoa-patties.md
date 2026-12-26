@@ -99,24 +99,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1069
-    protein_g: 22.9
-    fat_g: 11
+    energyKcal: 263
+    energyKj: 1101
+    protein_g: 22.8
+    fat_g: 10.9
     satFat_g: 1.6
-    carbs_g: 21.5
-    fiber_g: 5
+    carbs_g: 20.9
+    fiber_g: 4.9
     sugar_g: 7.5
     sodium_mg: 469
-    availableCarb_g: 16.5
+    availableCarb_g: 16
   glycemic:
     gi: 40
-    gl: 7
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 41
   nutriScore:
     grade: A
     points: -2
@@ -129,21 +129,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 67.5
-    nr: 80.4
-    lim: 12.9
+    nrf: 65.4
+    nr: 77.9
+    lim: 12.5
     penalties:
-      satFat: 3.1
+      satFat: 3
       freeSugar: 1.8
-      sodium: 8
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 64
+        pct: 67
       - name: "quinoa"
-        pct: 17
+        pct: 15
       - name: "gochujang"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,7 +164,7 @@ nutrition:
     vitB6: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 19.8
+    minimallyProcessedPct: 18
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -172,15 +172,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.053
+    load: 4.063
     ratios:
-      oligos: 3.909
+      oligos: 3.918
       fructose: 0.175
       polyols: 0.114
       lactose: 0
     perServing:
       fructan_g: 0.638
-      gos_g: 0.246
+      gos_g: 0.248
       excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0.011
@@ -192,9 +192,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

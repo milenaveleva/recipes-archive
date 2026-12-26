@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 52.5
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground vanilla
@@ -144,14 +144,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1448
+    energyKcal: 348
+    energyKj: 1456
     protein_g: 5.9
     fat_g: 24.4
-    satFat_g: 8.9
+    satFat_g: 9
     carbs_g: 27.6
     fiber_g: 3.2
-    sugar_g: 16.8
+    sugar_g: 16.7
     sodium_mg: 84
     availableCarb_g: 24.4
   glycemic:
@@ -176,26 +176,26 @@ nutrition:
     score: 1
     band: poor
     nrf: 5.4
-    nr: 28.3
+    nr: 28.2
     lim: 22.8
     penalties:
-      satFat: 12.9
-      freeSugar: 8.9
-      sodium: 1.1
+      satFat: 13
+      freeSugar: 8.8
+      sodium: 1
     coverage: 1
     energySources:
       - name: "mascarpone"
         pct: 18
-      - name: "dark chocolate mini eggs"
-        pct: 16
       - name: "honey"
-        pct: 14
+        pct: 15
+      - name: "dark chocolate mini eggs"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 49
     manganese: 33
-    vitE: 27
+    vitE: 28
     magnesium: 16
     iron: 13
     phosphorus: 12
@@ -203,8 +203,8 @@ nutrition:
     selenium: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 55.9
-    ultraProcessedPct: 26.4
+    minimallyProcessedPct: 56.6
+    ultraProcessedPct: 25.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -230,7 +230,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

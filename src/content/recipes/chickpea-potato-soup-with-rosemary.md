@@ -50,7 +50,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 small leek, white and light green parts, chopped
@@ -143,24 +143,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1139
-    protein_g: 12
+    energyKcal: 258
+    energyKj: 1079
+    protein_g: 11.7
     fat_g: 6.5
-    satFat_g: 0.8
-    carbs_g: 44.3
-    fiber_g: 8.4
-    sugar_g: 8.3
+    satFat_g: 0.9
+    carbs_g: 42.4
+    fiber_g: 8.3
+    sugar_g: 8
     sodium_mg: 219
-    availableCarb_g: 35.9
+    availableCarb_g: 34.1
   glycemic:
-    gi: 48
-    gl: 17
+    gi: 47
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -2
@@ -175,20 +175,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.4
-    nr: 59.1
-    lim: 5.7
+    nrf: 55.5
+    nr: 61.7
+    lim: 6.1
     penalties:
-      satFat: 1.5
+      satFat: 1.7
       freeSugar: 0.7
-      sodium: 3.5
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 60
-      - name: "potato"
-        pct: 12
+        pct: 59
       - name: "olive oil"
+        pct: 12
+      - name: "potato"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -208,7 +208,7 @@ nutrition:
     pantothenicAcid: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 94.1
+    minimallyProcessedPct: 94.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,15 +216,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.506
+    load: 16.672
     ratios:
-      oligos: 15.419
+      oligos: 15.584
       fructose: 1.624
       polyols: 0.551
       lactose: 0
     perServing:
       fructan_g: 2.808
-      gos_g: 0.618
+      gos_g: 0.651
       excessFructose_g: 0.244
       lactose_g: 0
       sorbitol_g: 0.11
@@ -240,6 +240,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

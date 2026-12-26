@@ -86,27 +86,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1038
+    energyKcal: 243
+    energyKj: 1016
     protein_g: 3.6
     fat_g: 10.6
     satFat_g: 1
-    carbs_g: 38.5
-    fiber_g: 5.2
-    sugar_g: 26.3
+    carbs_g: 38.2
+    fiber_g: 7.8
+    sugar_g: 22.9
     sodium_mg: 10
-    availableCarb_g: 31.4
+    availableCarb_g: 27.6
   glycemic:
     gi: 50
-    gl: 16
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 61
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -116,23 +116,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.1
-    nr: 33.5
-    lim: 9.5
+    nrf: 28.4
+    nr: 38.1
+    lim: 9.7
     penalties:
       satFat: 2
-      freeSugar: 7.3
+      freeSugar: 7.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "raw walnuts"
-        pct: 43
+        pct: 44
       - name: "ripe pear"
-        pct: 20
-      - name: "dried cranberries"
         pct: 19
+      - name: "dried cranberries"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -153,18 +153,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.122
+    load: 36.844
     ratios:
       oligos: 0.866
       fructose: 26.454
-      polyols: 10.235
+      polyols: 9.957
       lactose: 0
     perServing:
       fructan_g: 0.149
       gos_g: 0.05
       excessFructose_g: 3.968
       lactose_g: 0
-      sorbitol_g: 2.047
+      sorbitol_g: 1.991
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -173,7 +173,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

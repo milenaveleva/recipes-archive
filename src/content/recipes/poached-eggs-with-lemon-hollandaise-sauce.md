@@ -97,21 +97,21 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1596
+    energyKcal: 374
+    energyKj: 1565
     protein_g: 20
     fat_g: 25.4
-    satFat_g: 6.4
-    carbs_g: 17.7
+    satFat_g: 6.6
+    carbs_g: 17.5
     fiber_g: 2.5
     sugar_g: 2.4
     sodium_mg: 323
-    availableCarb_g: 15.2
+    availableCarb_g: 15
   glycemic:
     gi: 48
     gl: 7
@@ -119,7 +119,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 3
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 41.3
-    lim: 13
+    nrf: 29
+    nr: 42.5
+    lim: 13.5
     penalties:
-      satFat: 8.4
+      satFat: 8.8
       freeSugar: 0.9
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "eggs"
@@ -148,7 +148,7 @@ nutrition:
       - name: "olive oil"
         pct: 24
       - name: "slices whole-wheat bread"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -159,8 +159,8 @@ nutrition:
     manganese: 39
     pantothenicAcid: 38
     vitA: 28
+    vitE: 28
     phosphorus: 28
-    vitE: 26
     zinc: 22
     copper: 20
     folate: 19
@@ -172,8 +172,8 @@ nutrition:
     magnesium: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 76.9
-    ultraProcessedPct: 23.1
+    minimallyProcessedPct: 77.5
+    ultraProcessedPct: 22.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

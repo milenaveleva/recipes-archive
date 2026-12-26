@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 ripe bananas
@@ -94,11 +94,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1788
+    energyKcal: 431
+    energyKj: 1804
     protein_g: 6.6
     fat_g: 21.7
-    satFat_g: 3.3
+    satFat_g: 3.6
     carbs_g: 53.4
     fiber_g: 2.2
     sugar_g: 11.1
@@ -125,17 +125,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 20.7
-    lim: 5.3
+    nrf: 14.6
+    nr: 20
+    lim: 5.5
     penalties:
-      satFat: 3.9
+      satFat: 4.1
       freeSugar: 0.5
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "gluten-free flour blend"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 25
       - name: "plant-based whipping cream"
@@ -143,7 +143,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 30
+    vitE: 28
     manganese: 27
     copper: 22
     vitB6: 14
@@ -154,26 +154,26 @@ nutrition:
     choline: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 43.8
-    ultraProcessedPct: 56.2
+    minimallyProcessedPct: 44.2
+    ultraProcessedPct: 55.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.662
+    load: 3.679
     ratios:
-      oligos: 3.42
+      oligos: 3.419
       fructose: 0.484
-      polyols: 0
+      polyols: 0.034
       lactose: 0
     perServing:
       fructan_g: 0.6
       gos_g: 0.26
       excessFructose_g: 0.073
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.007
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

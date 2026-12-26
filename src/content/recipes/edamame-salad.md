@@ -67,7 +67,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 ½ tsp toasted sesame oil
@@ -167,18 +167,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1408
-    protein_g: 21
-    fat_g: 17
+    energyKcal: 332
+    energyKj: 1391
+    protein_g: 19.8
+    fat_g: 16.5
     satFat_g: 2.2
-    carbs_g: 32.7
-    fiber_g: 11.2
-    sugar_g: 11.4
+    carbs_g: 31.7
+    fiber_g: 10.9
+    sugar_g: 11.1
     sodium_mg: 172
-    availableCarb_g: 21
+    availableCarb_g: 20.4
   glycemic:
-    gi: 27
+    gi: 28
     gl: 6
     giBand: low
     glBand: low
@@ -192,26 +192,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 8
     band: high
-    nrf: 81.2
-    nr: 89.4
-    lim: 8.2
+    nrf: 81.3
+    nr: 89.6
+    lim: 8.3
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 2.8
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "frozen shelled edamame"
-        pct: 32
+        pct: 29
       - name: "hemp seeds"
-        pct: 16
+        pct: 18
       - name: "black lentils"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -224,8 +224,8 @@ nutrition:
     folate: 63
     riboflavin: 43
     magnesium: 41
+    thiamin: 32
     phosphorus: 32
-    thiamin: 31
     zinc: 29
     iron: 26
     vitB6: 25
@@ -245,11 +245,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.645
+    load: 11.489
     ratios:
-      oligos: 9.288
+      oligos: 9.289
       fructose: 4.287
-      polyols: 0.42
+      polyols: 0.107
       lactose: 0.007
     perServing:
       fructan_g: 1.53
@@ -257,7 +257,7 @@ nutrition:
       excessFructose_g: 0.643
       lactose_g: 0.007
       sorbitol_g: 0.017
-      mannitol_g: 0.068
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -265,7 +265,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

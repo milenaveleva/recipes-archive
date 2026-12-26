@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried thyme
@@ -138,7 +138,7 @@ ingredients:
     group: Main ingredients
     item: finely grated zest of ½ lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 10 g basil leaves, fresh, cut into strips
@@ -171,16 +171,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1877
-    protein_g: 11.7
-    fat_g: 23.6
-    satFat_g: 4.3
-    carbs_g: 54.2
-    fiber_g: 16.7
-    sugar_g: 19.7
+    energyKcal: 434
+    energyKj: 1818
+    protein_g: 11.3
+    fat_g: 23.5
+    satFat_g: 4.5
+    carbs_g: 52.9
+    fiber_g: 16.6
+    sugar_g: 19.4
     sodium_mg: 264
-    availableCarb_g: 37.1
+    availableCarb_g: 35.9
   glycemic:
     gi: 38
     gl: 14
@@ -188,7 +188,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 5
+    measuredGiPct: 6
   nutriScore:
     grade: A
     points: -2
@@ -196,26 +196,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 52.3
-    lim: 7.5
+    nrf: 45.3
+    nr: 53.3
+    lim: 8
     penalties:
-      satFat: 4.8
+      satFat: 5.2
       freeSugar: 0.1
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "aubergines"
-        pct: 22
+        pct: 21
       - name: "bulgur"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -223,9 +223,9 @@ nutrition:
   micronutrients:
     manganese: 74
     copper: 59
-    vitK: 41
-    vitE: 31
+    vitK: 40
     niacin: 31
+    vitE: 30
     potassium: 30
     vitC: 29
     vitB6: 29
@@ -240,7 +240,7 @@ nutrition:
     calcium: 13
     selenium: 10
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -248,24 +248,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.732
+    load: 10.633
     ratios:
       oligos: 10.128
-      fructose: 0.999
-      polyols: 2.202
+      fructose: 1.001
+      polyols: 0.002
       lactose: 0.007
     perServing:
       fructan_g: 1.968
-      gos_g: 0.183
+      gos_g: 0.184
       excessFructose_g: 0.15
       lactose_g: 0.007
-      sorbitol_g: 0.44
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

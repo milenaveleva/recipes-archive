@@ -75,9 +75,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 794
-    protein_g: 10.2
+    energyKcal: 186
+    energyKj: 777
+    protein_g: 10.1
     fat_g: 14.3
     satFat_g: 2.9
     carbs_g: 4.8
@@ -106,19 +106,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
+    nrf: 40.3
     nr: 55.1
-    lim: 14.5
+    lim: 14.9
     penalties:
-      satFat: 7.6
+      satFat: 7.7
       freeSugar: 0.4
-      sodium: 6.6
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 57
+        pct: 56
       - name: "canola oil"
-        pct: 33
+        pct: 34
       - name: "carrot"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -131,39 +131,38 @@ nutrition:
     vitB12: 24
     vitK: 23
     pantothenicAcid: 20
-    vitE: 16
+    vitE: 14
     phosphorus: 13
     vitB6: 11
     zinc: 10
   processing:
     minimallyProcessedPct: 97.7
-    ultraProcessedPct: 1.5
+    ultraProcessedPct: 1.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.07
+    load: 3.354
     ratios:
-      oligos: 2.736
+      oligos: 2.741
       fructose: 0.369
-      polyols: 0.3
+      polyols: 0.858
       lactose: 0
     perServing:
       fructan_g: 0.536
       gos_g: 0.015
       excessFructose_g: 0.055
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.06
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 ml white wine vinegar
@@ -91,7 +91,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 16 g spring onion greens, finely chopped
@@ -153,16 +153,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1467
+    energyKcal: 347
+    energyKj: 1450
     protein_g: 13.9
-    fat_g: 15.3
-    satFat_g: 5.3
-    carbs_g: 42.6
-    fiber_g: 6.3
+    fat_g: 15.4
+    satFat_g: 5.5
+    carbs_g: 41.4
+    fiber_g: 6.2
     sugar_g: 4.7
-    sodium_mg: 570
-    availableCarb_g: 36.1
+    sodium_mg: 569
+    availableCarb_g: 35
   glycemic:
     gi: 45
     gl: 16
@@ -170,10 +170,10 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -185,27 +185,27 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 45
-    lim: 14.7
+    nrf: 31.6
+    nr: 46.6
+    lim: 15
     penalties:
-      satFat: 7.6
+      satFat: 7.9
       freeSugar: 0
       sodium: 7.1
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
-        pct: 43
+        pct: 42
       - name: "feta"
         pct: 22
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 83
     selenium: 68
-    vitC: 39
+    vitC: 40
     copper: 32
     riboflavin: 29
     zinc: 23
@@ -216,13 +216,14 @@ nutrition:
     vitB12: 20
     thiamin: 19
     pantothenicAcid: 18
-    magnesium: 17
+    magnesium: 16
+    vitE: 13
     vitK: 13
     iron: 13
     calcium: 12
-    vitE: 11
+    vitA: 11
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 78
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -230,11 +231,11 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.038
+    load: 1.966
     ratios:
-      oligos: 1.49
+      oligos: 1.491
       fructose: 0.896
-      polyols: 0.193
+      polyols: 0.045
       lactose: 0.008
     perServing:
       fructan_g: 0.273
@@ -242,17 +243,18 @@ nutrition:
       excessFructose_g: 0.134
       lactose_g: 0.008
       sorbitol_g: 0.007
-      mannitol_g: 0.032
+      mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

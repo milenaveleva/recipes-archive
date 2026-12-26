@@ -58,7 +58,7 @@ ingredients:
     note: for greasing the tin
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -112,11 +112,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2229
-    protein_g: 22.2
+    energyKcal: 524
+    energyKj: 2194
+    protein_g: 21.8
     fat_g: 23.4
-    satFat_g: 9.4
+    satFat_g: 9.5
     carbs_g: 60.3
     fiber_g: 7.3
     sugar_g: 4.8
@@ -143,17 +143,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.7
-    nr: 33.9
-    lim: 15.2
+    nrf: 18.9
+    nr: 34.4
+    lim: 15.6
     penalties:
-      satFat: 8.8
+      satFat: 9.1
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "cornmeal"
-        pct: 32
+        pct: 33
       - name: "bryndza"
         pct: 19
       - name: "whole-wheat flour"
@@ -178,12 +178,12 @@ nutrition:
     iron: 19
     choline: 17
     vitA: 13
+    vitE: 13
     folate: 13
-    vitE: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 76.8
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 76.9
+    ultraProcessedPct: 4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -209,6 +209,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

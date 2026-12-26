@@ -90,8 +90,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1528
+    energyKcal: 376
+    energyKj: 1572
     protein_g: 13
     fat_g: 15.6
     satFat_g: 2.9
@@ -115,27 +115,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
-    nr: 43.8
-    lim: 7.9
+    nrf: 34.8
+    nr: 42.5
+    lim: 7.7
     penalties:
-      satFat: 3.9
-      freeSugar: 3.3
+      satFat: 3.8
+      freeSugar: 3.2
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 27
+        pct: 28
       - name: "chia seeds"
-        pct: 23
-      - name: "oat milk"
-        pct: 15
+        pct: 22
+      - name: "hulled hemp seeds"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,25 +155,25 @@ nutrition:
     selenium: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 85.1
-    ultraProcessedPct: 14.9
+    minimallyProcessedPct: 85.5
+    ultraProcessedPct: 14.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.029
+    load: 3.308
     ratios:
       oligos: 2.128
       fructose: 0.075
-      polyols: 0.676
-      lactose: 1.05
+      polyols: 0.677
+      lactose: 1.607
     perServing:
       fructan_g: 0.297
       gos_g: 0.31
       excessFructose_g: 0.011
-      lactose_g: 1.05
+      lactose_g: 1.607
       sorbitol_g: 0.135
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

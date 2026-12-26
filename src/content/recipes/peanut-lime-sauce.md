@@ -21,7 +21,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 120 ml low-sodium soy sauce
@@ -97,11 +97,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1260
+    energyKcal: 309
+    energyKj: 1293
     protein_g: 5
     fat_g: 29
-    satFat_g: 4.6
+    satFat_g: 4.8
     carbs_g: 7.6
     fiber_g: 1
     sugar_g: 4
@@ -117,7 +117,7 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -129,30 +129,30 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.4
-    nr: 19.5
+    nrf: 3.5
+    nr: 19.6
     lim: 16.1
     penalties:
-      satFat: 7.6
-      freeSugar: 1.4
-      sodium: 7.2
+      satFat: 7.8
+      freeSugar: 1.3
+      sodium: 7
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 40
+        pct: 39
       - name: "smooth peanut butter"
-        pct: 33
+        pct: 34
       - name: "toasted sesame oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 24
+    vitE: 26
     manganese: 20
     niacin: 15
     copper: 10
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -160,16 +160,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.448
+    load: 1.438
     ratios:
       oligos: 0.745
-      fructose: 1.075
+      fructose: 1.065
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.176
       gos_g: 0.031
-      excessFructose_g: 0.161
+      excessFructose_g: 0.16
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -179,8 +179,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

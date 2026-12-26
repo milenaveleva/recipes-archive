@@ -95,7 +95,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -120,15 +120,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 563
+    energyKcal: 134
+    energyKj: 562
     protein_g: 6.3
     fat_g: 6.6
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 13.5
     fiber_g: 2.1
     sugar_g: 2.6
-    sodium_mg: 216
+    sodium_mg: 215
     availableCarb_g: 11.3
   glycemic:
     gi: 59
@@ -140,31 +140,31 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 37.1
-    nr: 50.1
-    lim: 13
+    nrf: 36.5
+    nr: 49.6
+    lim: 13.1
     penalties:
-      satFat: 6.1
+      satFat: 6.2
       freeSugar: 0
       sodium: 7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 27
-      - name: "Parmesan"
-        pct: 15
+        pct: 26
       - name: "canned sweetcorn kernels"
+        pct: 16
+      - name: "Parmesan"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -175,24 +175,24 @@ nutrition:
     copper: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 64.6
-    ultraProcessedPct: 6.6
+    minimallyProcessedPct: 64
+    ultraProcessedPct: 6.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.618
+    load: 1.805
     ratios:
       oligos: 0.902
-      fructose: 0.637
+      fructose: 0.824
       polyols: 0.509
       lactose: 0.041
     perServing:
       fructan_g: 0.15
       gos_g: 0.098
-      excessFructose_g: 0.096
+      excessFructose_g: 0.124
       lactose_g: 0.041
       sorbitol_g: 0.102
       mannitol_g: 0
@@ -203,7 +203,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

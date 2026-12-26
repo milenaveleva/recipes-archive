@@ -195,24 +195,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1287
-    protein_g: 14.5
-    fat_g: 8.3
+    energyKcal: 303
+    energyKj: 1269
+    protein_g: 14.1
+    fat_g: 8.2
     satFat_g: 1.4
-    carbs_g: 48
-    fiber_g: 7.4
-    sugar_g: 7.1
+    carbs_g: 46.9
+    fiber_g: 7.2
+    sugar_g: 9
     sodium_mg: 31
-    availableCarb_g: 40.6
+    availableCarb_g: 39.7
   glycemic:
     gi: 41
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -2
@@ -220,15 +220,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 7
     band: high
-    nrf: 62.6
-    nr: 65.6
+    nrf: 63.1
+    nr: 66.1
     lim: 3
     penalties:
       satFat: 2.3
@@ -237,11 +237,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 28
+        pct: 26
       - name: "quinoa"
-        pct: 25
+        pct: 23
       - name: "cashews"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -261,7 +261,7 @@ nutrition:
     vitE: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -269,16 +269,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.865
+    load: 8.862
     ratios:
       oligos: 8.5
-      fructose: 0.454
+      fructose: 0.449
       polyols: 0.276
       lactose: 0
     perServing:
       fructan_g: 1.323
       gos_g: 0.65
-      excessFructose_g: 0.068
+      excessFructose_g: 0.067
       lactose_g: 0
       sorbitol_g: 0.035
       mannitol_g: 0.02
@@ -291,7 +291,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

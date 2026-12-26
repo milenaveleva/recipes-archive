@@ -107,7 +107,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -122,16 +122,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 870
-    protein_g: 4.5
+    energyKcal: 209
+    energyKj: 875
+    protein_g: 4.4
     fat_g: 13.2
-    satFat_g: 1.8
+    satFat_g: 1.9
     carbs_g: 20
     fiber_g: 3.2
     sugar_g: 4.9
     sodium_mg: 530
-    availableCarb_g: 16.6
+    availableCarb_g: 16.5
   glycemic:
     gi: 31
     gl: 5
@@ -147,20 +147,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 3
-    band: low
-    nrf: 21.3
-    nr: 37.1
-    lim: 15.9
+    score: 2
+    band: poor
+    nrf: 20.3
+    nr: 36.3
+    lim: 16.1
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0.4
-      sodium: 11.1
+      sodium: 11
     coverage: 0.88
     energySources:
       - name: "extra virgin olive oil"
@@ -174,7 +174,7 @@ nutrition:
   micronutrients:
     pantothenicAcid: 32
     copper: 22
-    vitE: 20
+    vitE: 19
     niacin: 18
     riboflavin: 17
     vitB6: 16
@@ -185,27 +185,27 @@ nutrition:
     phosphorus: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 42.5
-    ultraProcessedPct: 27.4
+    minimallyProcessedPct: 42.6
+    ultraProcessedPct: 27.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.62
+    load: 11.601
     ratios:
-      oligos: 11.093
+      oligos: 11.141
       fructose: 0.352
-      polyols: 0.701
+      polyols: 0.568
       lactose: 0
     perServing:
       fructan_g: 2.024
-      gos_g: 0.249
+      gos_g: 0.262
       excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0.018
-      mannitol_g: 0.122
+      mannitol_g: 0.095
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

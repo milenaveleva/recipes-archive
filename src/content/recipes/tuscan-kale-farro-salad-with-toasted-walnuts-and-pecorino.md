@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 organic lemon (45 ml)
@@ -119,66 +119,66 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2658
-    protein_g: 18.3
-    fat_g: 35.8
-    satFat_g: 7.1
-    carbs_g: 66.7
-    fiber_g: 9.4
-    sugar_g: 9.1
+    energyKcal: 628
+    energyKj: 2627
+    protein_g: 17.8
+    fat_g: 35.6
+    satFat_g: 7.3
+    carbs_g: 63.7
+    fiber_g: 9.2
+    sugar_g: 8.8
     sodium_mg: 489
-    availableCarb_g: 57.2
+    availableCarb_g: 54.6
   glycemic:
     gi: 61
-    gl: 35
+    gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 4
     band: low
-    nrf: 27.2
-    nr: 36.7
-    lim: 9.5
+    nrf: 27.4
+    nr: 37.1
+    lim: 9.8
     penalties:
-      satFat: 5.6
-      freeSugar: 0.5
-      sodium: 3.3
+      satFat: 5.8
+      freeSugar: 0.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 134
+    vitK: 133
     manganese: 132
-    copper: 71
+    copper: 72
     vitC: 36
     zinc: 35
     magnesium: 34
     niacin: 33
     thiamin: 29
     phosphorus: 29
-    vitE: 26
+    vitE: 28
     calcium: 22
     vitB6: 20
     iron: 20
@@ -189,7 +189,7 @@ nutrition:
     potassium: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

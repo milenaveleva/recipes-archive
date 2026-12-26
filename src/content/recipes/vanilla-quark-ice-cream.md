@@ -56,8 +56,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1087
+    energyKcal: 263
+    energyKj: 1102
     protein_g: 16.7
     fat_g: 16.2
     satFat_g: 8.7
@@ -88,20 +88,20 @@ nutrition:
     score: 1
     band: poor
     nrf: 2
-    nr: 25.9
-    lim: 23.9
+    nr: 25.5
+    lim: 23.6
     penalties:
-      satFat: 16.7
-      freeSugar: 6.3
+      satFat: 16.4
+      freeSugar: 6.2
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "semi-skimmed quark"
-        pct: 73
+        pct: 72
       - name: "plant-based cooking cream"
         pct: 15
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

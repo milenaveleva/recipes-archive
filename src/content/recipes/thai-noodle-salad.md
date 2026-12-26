@@ -138,66 +138,64 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2047
+    energyKcal: 486
+    energyKj: 2032
     protein_g: 3.2
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 123.3
+    carbs_g: 119.8
     fiber_g: 5.3
     sugar_g: 42.7
-    sodium_mg: 67
-    availableCarb_g: 117.5
+    sodium_mg: 63
+    availableCarb_g: 114.1
   glycemic:
     gi: 42
-    gl: 49
+    gl: 47
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 34
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 57.3
-    lim: 15.1
+    nrf: 41.9
+    nr: 57
+    lim: 15.2
     penalties:
       satFat: 0.1
-      freeSugar: 14.4
+      freeSugar: 14.5
       sodium: 0.6
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "pea vermicelli noodles"
-        pct: 57
+        pct: 54
       - name: "raw honey"
-        pct: 26
-      - name: "carrot"
-        pct: 5
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 121
     vitK: 78
     vitA: 65
-    vitB6: 26
-    copper: 25
+    vitB6: 25
     manganese: 25
-    iron: 24
-    thiamin: 22
+    copper: 24
+    iron: 22
+    thiamin: 19
     folate: 19
-    choline: 18
+    choline: 17
     riboflavin: 16
     pantothenicAcid: 14
     potassium: 14
@@ -215,19 +213,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.795
+    load: 23.97
     ratios:
-      oligos: 13.883
-      fructose: 15.348
-      polyols: 0.506
+      oligos: 13.889
+      fructose: 15.341
+      polyols: 1.684
       lactose: 0
     perServing:
-      fructan_g: 2.021
+      fructan_g: 2.023
       gos_g: 1.147
-      excessFructose_g: 2.302
+      excessFructose_g: 2.301
       lactose_g: 0
-      sorbitol_g: 0.04
-      mannitol_g: 0.162
+      sorbitol_g: 0.1
+      mannitol_g: 0.574
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -235,7 +233,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
@@ -243,6 +240,7 @@ nutrition:
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

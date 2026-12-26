@@ -74,22 +74,22 @@ ingredients:
     note: for the ramekins
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 116
-    energyKj: 487
+    energyKcal: 115
+    energyKj: 481
     protein_g: 4.6
     fat_g: 4.6
     satFat_g: 2
-    carbs_g: 14.2
+    carbs_g: 14.1
     fiber_g: 0.6
     sugar_g: 9
     sodium_mg: 60
-    availableCarb_g: 13.6
+    availableCarb_g: 13.5
   glycemic:
     gi: 58
     gl: 8
@@ -97,7 +97,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 4
@@ -105,27 +105,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 1.5
-    nr: 25
-    lim: 23.5
+    nr: 25.3
+    lim: 23.8
     penalties:
-      satFat: 8.6
-      freeSugar: 12.6
-      sodium: 2.2
+      satFat: 8.7
+      freeSugar: 12.8
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 26
+        pct: 25
+      - name: "honey"
+        pct: 22
       - name: "egg yolks"
         pct: 21
-      - name: "honey"
-        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,8 +133,8 @@ nutrition:
     copper: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 59.7
-    ultraProcessedPct: 40.3
+    minimallyProcessedPct: 60.2
+    ultraProcessedPct: 39.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

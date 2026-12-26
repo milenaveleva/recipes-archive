@@ -122,7 +122,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 6 slices rye bread
@@ -152,24 +152,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1310
+    energyKcal: 316
+    energyKj: 1320
     protein_g: 20.4
     fat_g: 10.7
     satFat_g: 1.9
-    carbs_g: 38.8
-    fiber_g: 6.8
-    sugar_g: 5.5
+    carbs_g: 38.1
+    fiber_g: 7.3
+    sugar_g: 5.8
     sodium_mg: 1034
-    availableCarb_g: 32
+    availableCarb_g: 30.9
   glycemic:
-    gi: 55
-    gl: 17
+    gi: 54
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 1
@@ -184,19 +184,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
-    nr: 56.3
+    nrf: 38
+    nr: 56.4
     lim: 18.4
     penalties:
       satFat: 3
-      freeSugar: 1
-      sodium: 14.4
+      freeSugar: 1.2
+      sodium: 14.2
     coverage: 1
     energySources:
       - name: "slices rye bread"
-        pct: 42
+        pct: 40
       - name: "extra firm tofu"
-        pct: 35
+        pct: 38
       - name: "white miso"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -220,7 +220,7 @@ nutrition:
     choline: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 12.6
+    minimallyProcessedPct: 11.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -228,24 +228,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.807
+    load: 8.81
     ratios:
-      oligos: 8.162
+      oligos: 8.164
       fructose: 1.096
-      polyols: 0.077
+      polyols: 0.078
       lactose: 0.117
     perServing:
       fructan_g: 1.647
       gos_g: 0.335
       excessFructose_g: 0.164
       lactose_g: 0.117
-      sorbitol_g: 0.015
+      sorbitol_g: 0.016
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

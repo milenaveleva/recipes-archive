@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 908 g cream cheese, at room temperature
@@ -136,16 +136,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1225
-    protein_g: 7.1
-    fat_g: 20.9
-    satFat_g: 11.7
-    carbs_g: 19.5
+    energyKcal: 290
+    energyKj: 1212
+    protein_g: 6.9
+    fat_g: 20.7
+    satFat_g: 11.6
+    carbs_g: 19.1
     fiber_g: 0.7
-    sugar_g: 13.8
+    sugar_g: 13.6
     sodium_mg: 214
-    availableCarb_g: 18.8
+    availableCarb_g: 18.5
   glycemic:
     gi: 54
     gl: 10
@@ -153,15 +153,15 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 28
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
@@ -169,10 +169,10 @@ nutrition:
     score: 1
     band: poor
     nrf: -3.2
-    nr: 23.4
-    lim: 26.6
+    nr: 23.5
+    lim: 26.7
     penalties:
-      satFat: 19.9
+      satFat: 20
       freeSugar: 3.5
       sodium: 3.2
     coverage: 0.76
@@ -180,8 +180,8 @@ nutrition:
       - name: "cream cheese"
         pct: 60
       - name: "gingersnap cookies"
-        pct: 16
-      - name: "eggs"
+        pct: 15
+      - name: "honey"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -190,8 +190,8 @@ nutrition:
     selenium: 16
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 32.9
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 32.7
+    ultraProcessedPct: 1.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -219,6 +219,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

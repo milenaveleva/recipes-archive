@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.55
     cooking: raw
@@ -163,7 +163,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 223 g honey
@@ -207,16 +207,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 819
+    energyKcal: 202
+    energyKj: 847
     protein_g: 2.7
     fat_g: 9.7
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 26.2
     fiber_g: 0.8
     sugar_g: 10.2
     sodium_mg: 84
-    availableCarb_g: 25.4
+    availableCarb_g: 25.3
   glycemic:
     gi: 62
     gl: 16
@@ -227,39 +227,40 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 0.91
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 0.1
-    nr: 17.4
-    lim: 17.2
+    nrf: 0.2
+    nr: 17.1
+    lim: 16.9
     penalties:
       satFat: 5.3
-      freeSugar: 10.1
-      sodium: 1.9
+      freeSugar: 9.8
+      sodium: 1.8
     coverage: 0.91
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "brown rice flour"
         pct: 20
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
+    vitE: 10
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.6
+    minimallyProcessedPct: 71.4
+    ultraProcessedPct: 28.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -285,6 +286,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 organic lemon, zest and juice
@@ -103,19 +103,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2465
-    protein_g: 23.7
-    fat_g: 19.7
-    satFat_g: 4.2
-    carbs_g: 90.7
-    fiber_g: 15.5
-    sugar_g: 16.9
+    energyKcal: 586
+    energyKj: 2451
+    protein_g: 23.1
+    fat_g: 19.4
+    satFat_g: 4.4
+    carbs_g: 87.3
+    fiber_g: 15.2
+    sugar_g: 16.4
     sodium_mg: 227
-    availableCarb_g: 75
+    availableCarb_g: 71.9
   glycemic:
     gi: 56
-    gl: 42
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
@@ -136,18 +136,18 @@ nutrition:
     score: 7
     band: high
     nrf: 48.2
-    nr: 53.5
-    lim: 5.3
+    nr: 53.7
+    lim: 5.5
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0.1
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "cannellini beans"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,8 +168,8 @@ nutrition:
     potassium: 32
     selenium: 31
     pantothenicAcid: 29
+    vitE: 22
     riboflavin: 21
-    vitE: 20
     calcium: 19
     vitA: 10
     choline: 10
@@ -182,18 +182,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.29
+    load: 14.072
     ratios:
       oligos: 6.637
       fructose: 10.152
-      polyols: 0.813
-      lactose: 0.015
+      polyols: 0.556
+      lactose: 0.09
     perServing:
       fructan_g: 1.289
       gos_g: 0.557
       excessFructose_g: 1.523
-      lactose_g: 0.015
-      sorbitol_g: 0.163
+      lactose_g: 0.09
+      sorbitol_g: 0.111
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -201,7 +201,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

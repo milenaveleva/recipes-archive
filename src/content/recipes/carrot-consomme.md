@@ -97,16 +97,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 47
-    energyKj: 196
-    protein_g: 1.1
-    fat_g: 0.3
+    energyKcal: 40
+    energyKj: 167
+    protein_g: 1
+    fat_g: 0.2
     satFat_g: 0
-    carbs_g: 10.9
-    fiber_g: 3.2
-    sugar_g: 5.4
+    carbs_g: 9.9
+    fiber_g: 3
+    sugar_g: 4.9
     sodium_mg: 75
-    availableCarb_g: 7.7
+    availableCarb_g: 6.9
   glycemic:
     gi: 39
     gl: 3
@@ -122,19 +122,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 175.5
-    nr: 182.8
-    lim: 7.3
+    nrf: 186.1
+    nr: 194.6
+    lim: 8.5
     penalties:
       satFat: 0.4
       freeSugar: 0
-      sodium: 6.9
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "carrots"
@@ -150,28 +150,27 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 8
+    band: high
     lowFodmap: false
-    load: 2.25
+    load: 4.117
     ratios:
-      oligos: 1.639
+      oligos: 1.652
       fructose: 0.048
-      polyols: 1.175
+      polyols: 3.244
       lactose: 0
     perServing:
-      fructan_g: 0.317
+      fructan_g: 0.319
       gos_g: 0.011
       excessFructose_g: 0.007
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.235
+      sorbitol_g: 0.121
+      mannitol_g: 1.177
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -55,7 +55,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 3 mint leaves
@@ -170,7 +170,7 @@ ingredients:
     milliliters: 1000
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.05
+    eatenFraction: 0.062
     cooking: fried
   - raw: 1 tsp ground black pepper
     group: Pantry staples
@@ -184,24 +184,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 588
-    energyKj: 2461
+    energyKcal: 573
+    energyKj: 2396
     protein_g: 3.5
-    fat_g: 23.7
-    satFat_g: 3.1
-    carbs_g: 93.2
+    fat_g: 22.9
+    satFat_g: 2.8
+    carbs_g: 90.7
     fiber_g: 5.2
-    sugar_g: 27.4
-    sodium_mg: 1518
-    availableCarb_g: 87.9
+    sugar_g: 27.6
+    sodium_mg: 1519
+    availableCarb_g: 85.5
   glycemic:
     gi: 51
-    gl: 45
+    gl: 44
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 24
   nutriScore:
     grade: C
     points: 5
@@ -216,42 +216,42 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.7
-    nr: 33.6
-    lim: 19.9
+    nrf: 16.3
+    nr: 36.9
+    lim: 20.7
     penalties:
-      satFat: 2.6
-      freeSugar: 6
-      sodium: 11.2
+      satFat: 2.5
+      freeSugar: 6.7
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "rice paper sheets"
-        pct: 37
-      - name: "sesame oil"
-        pct: 16
+        pct: 36
       - name: "sunflower oil"
-        pct: 14
+        pct: 18
+      - name: "sesame oil"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 92
-    vitC: 50
-    vitA: 38
-    vitE: 37
+    vitC: 62
+    vitA: 40
+    vitE: 32
     manganese: 26
+    potassium: 22
+    vitB6: 20
     copper: 20
-    vitB6: 19
     folate: 16
     riboflavin: 15
-    potassium: 15
-    magnesium: 13
+    magnesium: 14
+    thiamin: 11
     niacin: 11
     pantothenicAcid: 11
     vitB12: 11
-    thiamin: 10
-    iron: 10
+    iron: 11
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -259,26 +259,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.72
+    load: 11.741
     ratios:
-      oligos: 4.571
-      fructose: 8.04
-      polyols: 0.395
+      oligos: 4.69
+      fructose: 8.052
+      polyols: 1.343
       lactose: 0
     perServing:
-      fructan_g: 0.866
-      gos_g: 0.056
-      excessFructose_g: 1.206
+      fructan_g: 0.876
+      gos_g: 0.069
+      excessFructose_g: 1.208
       lactose_g: 0
-      sorbitol_g: 0.068
-      mannitol_g: 0.09
+      sorbitol_g: 0.101
+      mannitol_g: 0.436
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

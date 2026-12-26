@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -88,49 +88,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2162
+    energyKcal: 513
+    energyKj: 2147
     protein_g: 15.7
     fat_g: 25.4
-    satFat_g: 4.9
-    carbs_g: 62
+    satFat_g: 5.2
+    carbs_g: 59.4
     fiber_g: 8
-    sugar_g: 2.5
+    sugar_g: 2.3
     sodium_mg: 175
-    availableCarb_g: 54
+    availableCarb_g: 51.4
   glycemic:
     gi: 51
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 28.9
-    lim: 6.2
+    nrf: 23
+    nr: 29.6
+    lim: 6.6
     penalties:
-      satFat: 4.7
+      satFat: 5.1
       freeSugar: 0
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 55
+        pct: 54
       - name: "extra virgin olive oil"
         pct: 35
       - name: "Parmesan cheese"
@@ -145,12 +145,12 @@ nutrition:
     niacin: 29
     phosphorus: 26
     zinc: 26
+    vitE: 25
     magnesium: 23
-    vitE: 22
     thiamin: 20
     vitB6: 19
-    iron: 16
     pantothenicAcid: 15
+    iron: 15
     riboflavin: 14
     folate: 12
     calcium: 12
@@ -163,30 +163,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.765
+    load: 9.802
     ratios:
       oligos: 9.516
       fructose: 0.482
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 1.897
       gos_g: 0.062
       excessFructose_g: 0.072
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

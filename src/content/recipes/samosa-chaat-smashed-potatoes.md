@@ -247,19 +247,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2718
-    protein_g: 23.1
+    energyKcal: 631
+    energyKj: 2641
+    protein_g: 22.9
     fat_g: 4.7
     satFat_g: 0.6
-    carbs_g: 136.4
+    carbs_g: 135.2
     fiber_g: 21.5
-    sugar_g: 22.3
+    sugar_g: 22.2
     sodium_mg: 76
-    availableCarb_g: 114.9
+    availableCarb_g: 113.6
   glycemic:
     gi: 63
-    gl: 72
+    gl: 71
     giBand: medium
     glBand: high
     glBasis: meal
@@ -277,21 +277,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.4
-    nr: 70
-    lim: 3.6
+    nrf: 68.1
+    nr: 71.8
+    lim: 3.8
     penalties:
       satFat: 0.5
       freeSugar: 2.7
       sodium: 0.5
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "baby potatoes"
         pct: 53
       - name: "chickpeas"
-        pct: 29
+        pct: 28
       - name: "raw honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -315,7 +315,7 @@ nutrition:
     choline: 22
     vitA: 18
     calcium: 14
-    vitE: 13
+    vitE: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -325,16 +325,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.139
+    load: 18.132
     ratios:
       oligos: 15.953
-      fructose: 4.36
-      polyols: 0.013
+      fructose: 4.343
+      polyols: 0.015
       lactose: 0
     perServing:
       fructan_g: 2.929
       gos_g: 0.66
-      excessFructose_g: 0.654
+      excessFructose_g: 0.651
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0

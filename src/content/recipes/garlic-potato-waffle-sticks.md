@@ -71,24 +71,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1172
-    protein_g: 8.7
-    fat_g: 0.5
+    energyKcal: 262
+    energyKj: 1097
+    protein_g: 8.4
+    fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 62.8
-    fiber_g: 8.2
-    sugar_g: 3
+    carbs_g: 60.1
+    fiber_g: 7.8
+    sugar_g: 2.9
     sodium_mg: 22
-    availableCarb_g: 54.6
+    availableCarb_g: 52.3
   glycemic:
     gi: 77
-    gl: 42
+    gl: 40
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: 0
@@ -96,26 +96,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 7
     band: high
-    nrf: 59.5
-    nr: 60.1
+    nrf: 62.8
+    nr: 63.4
     lim: 0.6
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 0.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 82
+        pct: 81
       - name: "garlic"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,6 +169,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

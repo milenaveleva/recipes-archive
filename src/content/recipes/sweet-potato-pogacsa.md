@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g sweet potato
@@ -83,11 +83,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1297
+    energyKcal: 304
+    energyKj: 1271
     protein_g: 6.9
     fat_g: 16.7
-    satFat_g: 2.4
+    satFat_g: 2.7
     carbs_g: 34
     fiber_g: 4.8
     sugar_g: 1.6
@@ -102,8 +102,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -114,19 +114,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
-    nr: 29.2
-    lim: 4.2
+    nrf: 25.7
+    nr: 30.4
+    lim: 4.8
     penalties:
-      satFat: 3.9
+      satFat: 4.4
       freeSugar: 0.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 44
       - name: "sweet potato"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,9 +134,9 @@ nutrition:
   micronutrients:
     manganese: 65
     copper: 24
+    vitE: 19
     thiamin: 19
     selenium: 19
-    vitE: 17
     niacin: 15
     zinc: 15
     magnesium: 14
@@ -171,6 +171,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

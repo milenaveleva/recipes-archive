@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g red cabbage
@@ -125,32 +125,32 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 845
-    energyKj: 3534
-    protein_g: 54.7
-    fat_g: 46.9
-    satFat_g: 13.1
-    carbs_g: 51.1
-    fiber_g: 10
-    sugar_g: 8.8
-    sodium_mg: 701
-    availableCarb_g: 41
+    energyKcal: 753
+    energyKj: 3151
+    protein_g: 52.9
+    fat_g: 39.4
+    satFat_g: 11.9
+    carbs_g: 51.7
+    fiber_g: 10.2
+    sugar_g: 9.2
+    sodium_mg: 702
+    availableCarb_g: 41.6
   glycemic:
-    gi: 39
-    gl: 16
+    gi: 40
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 8
+    measuredGiPct: 7
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -162,40 +162,40 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 44
-    lim: 11.8
+    nrf: 37.7
+    nr: 50.1
+    lim: 12.5
     penalties:
-      satFat: 7.7
-      freeSugar: 0.4
-      sodium: 3.6
+      satFat: 7.9
+      freeSugar: 0.5
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "skin-on salmon fillet"
-        pct: 46
+        pct: 49
       - name: "whole-wheat tortillas"
-        pct: 29
+        pct: 31
       - name: "Greek yogurt"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 212
     selenium: 150
     niacin: 130
-    vitB6: 91
+    vitB6: 93
     thiamin: 89
     vitD: 81
     phosphorus: 70
     riboflavin: 65
+    vitC: 64
     pantothenicAcid: 56
-    vitC: 52
-    vitE: 50
-    vitK: 47
+    vitK: 48
     folate: 47
-    copper: 43
+    vitE: 46
+    copper: 44
     choline: 35
-    magnesium: 34
+    magnesium: 35
     potassium: 27
     zinc: 27
     calcium: 25
@@ -203,7 +203,7 @@ nutrition:
     vitA: 19
     manganese: 11
   processing:
-    minimallyProcessedPct: 68.7
+    minimallyProcessedPct: 66.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,18 +211,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.604
+    load: 6.104
     ratios:
       oligos: 4.134
-      fructose: 0.066
-      polyols: 0.788
-      lactose: 2.086
+      fructose: 0.097
+      polyols: 0.642
+      lactose: 3.2
     perServing:
       fructan_g: 0.769
       gos_g: 0.195
-      excessFructose_g: 0.01
-      lactose_g: 2.086
-      sorbitol_g: 0.158
+      excessFructose_g: 0.015
+      lactose_g: 3.2
+      sorbitol_g: 0.128
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

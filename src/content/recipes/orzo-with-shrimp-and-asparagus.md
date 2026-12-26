@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 lemon, cut into wedges
@@ -125,24 +125,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2806
-    protein_g: 39.7
+    energyKcal: 658
+    energyKj: 2755
+    protein_g: 38.3
     fat_g: 26
-    satFat_g: 4.8
-    carbs_g: 77.1
-    fiber_g: 12.5
-    sugar_g: 13
+    satFat_g: 4.9
+    carbs_g: 73.9
+    fiber_g: 12.2
+    sugar_g: 12.5
     sodium_mg: 331
-    availableCarb_g: 64.4
+    availableCarb_g: 61.5
   glycemic:
     gi: 41
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -1
@@ -150,26 +150,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
     score: 7
     band: high
-    nrf: 49.4
-    nr: 56.2
-    lim: 6.8
+    nrf: 50.2
+    nr: 57.2
+    lim: 7
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 1.1
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
         pct: 42
       - name: "plant-based cooking cream"
-        pct: 20
+        pct: 21
       - name: "frozen peeled shrimp"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,8 +178,8 @@ nutrition:
     manganese: 128
     selenium: 126
     copper: 95
+    vitE: 73
     vitK: 72
-    vitE: 69
     iron: 51
     magnesium: 45
     thiamin: 42
@@ -195,40 +195,39 @@ nutrition:
     potassium: 22
     vitA: 16
   processing:
-    minimallyProcessedPct: 73.8
-    ultraProcessedPct: 20.4
+    minimallyProcessedPct: 73.2
+    ultraProcessedPct: 21
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.85
+    load: 32.737
     ratios:
-      oligos: 29.876
+      oligos: 29.748
       fructose: 5.037
-      polyols: 0.901
+      polyols: 0.93
       lactose: 0.011
     perServing:
-      fructan_g: 5.619
+      fructan_g: 5.593
       gos_g: 0.412
       excessFructose_g: 0.756
       lactose_g: 0.011
       sorbitol_g: 0
-      mannitol_g: 0.18
+      mannitol_g: 0.186
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

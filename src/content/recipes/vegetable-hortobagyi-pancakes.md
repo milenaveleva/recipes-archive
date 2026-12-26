@@ -144,16 +144,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
-    protein_g: 15.9
+    energyKcal: 430
+    energyKj: 1800
+    protein_g: 15.7
     fat_g: 16.6
     satFat_g: 2.4
-    carbs_g: 60.7
-    fiber_g: 10.9
-    sugar_g: 11.5
+    carbs_g: 59.8
+    fiber_g: 10.7
+    sugar_g: 11
     sodium_mg: 157
-    availableCarb_g: 49.8
+    availableCarb_g: 49.1
   glycemic:
     gi: 59
     gl: 29
@@ -176,21 +176,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.6
-    nr: 74
-    lim: 4.3
+    nrf: 70.8
+    nr: 75.3
+    lim: 4.5
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
         pct: 41
       - name: "sunflower oil"
-        pct: 20
-      - name: "mixed soup vegetables"
-        pct: 9
+        pct: 21
+      - name: "eggs"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -199,8 +199,8 @@ nutrition:
     vitK: 70
     vitC: 49
     copper: 47
-    vitE: 44
     selenium: 38
+    vitE: 37
     thiamin: 27
     phosphorus: 27
     magnesium: 26
@@ -214,32 +214,31 @@ nutrition:
     choline: 17
     folate: 16
   processing:
-    minimallyProcessedPct: 86.2
-    ultraProcessedPct: 13.8
+    minimallyProcessedPct: 86
+    ultraProcessedPct: 14
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.062
+    load: 13.987
     ratios:
-      oligos: 12.102
+      oligos: 12.113
       fructose: 0.74
-      polyols: 1.068
+      polyols: 2.895
       lactose: 0.112
     perServing:
-      fructan_g: 2.279
+      fructan_g: 2.282
       gos_g: 0.453
       excessFructose_g: 0.111
       lactose_g: 0.112
-      sorbitol_g: 0.014
-      mannitol_g: 0.2
+      sorbitol_g: 0.121
+      mannitol_g: 1.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

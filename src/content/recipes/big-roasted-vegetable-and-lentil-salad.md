@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 160 g cauliflower, diced
@@ -143,7 +143,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp balsamic vinegar
@@ -169,26 +169,26 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 438
-    energyKj: 1834
-    protein_g: 17.7
+    energyKj: 1832
+    protein_g: 17.3
     fat_g: 16.1
-    satFat_g: 4.7
-    carbs_g: 65.3
-    fiber_g: 16.5
-    sugar_g: 13.4
-    sodium_mg: 358
-    availableCarb_g: 47.6
+    satFat_g: 4.8
+    carbs_g: 64.5
+    fiber_g: 16.3
+    sugar_g: 13.1
+    sodium_mg: 357
+    availableCarb_g: 46.9
   glycemic:
     gi: 39
-    gl: 19
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 56
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -199,11 +199,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.5
-    nr: 86.6
-    lim: 9
+    nrf: 77.4
+    nr: 86.5
+    lim: 9.2
     penalties:
-      satFat: 5.3
+      satFat: 5.5
       freeSugar: 0.1
       sodium: 3.5
     coverage: 1
@@ -211,7 +211,7 @@ nutrition:
       - name: "sweet potatoes"
         pct: 26
       - name: "beluga lentils"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -233,31 +233,31 @@ nutrition:
     iron: 25
     phosphorus: 25
     zinc: 23
-    vitE: 17
+    vitE: 18
     niacin: 15
     calcium: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 92.1
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 91.8
+    ultraProcessedPct: 8.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.443
+    load: 10.411
     ratios:
-      oligos: 4.999
+      oligos: 5.005
       fructose: 1.491
-      polyols: 6.405
+      polyols: 6.371
       lactose: 0.095
     perServing:
-      fructan_g: 0.472
+      fructan_g: 0.473
       gos_g: 0.793
       excessFructose_g: 0.224
       lactose_g: 0.095
-      sorbitol_g: 0.257
+      sorbitol_g: 0.244
       mannitol_g: 2.305
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

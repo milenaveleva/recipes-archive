@@ -65,8 +65,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 812
+    energyKcal: 197
+    energyKj: 825
     protein_g: 2.7
     fat_g: 0.7
     satFat_g: 0.2
@@ -90,23 +90,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 61.5
-    lim: 12.4
+    nrf: 48.3
+    nr: 60.5
+    lim: 12.2
     penalties:
-      satFat: 0.5
-      freeSugar: 11.9
+      satFat: 0.4
+      freeSugar: 11.7
       sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "bananas"
-        pct: 54
+        pct: 56
       - name: "pitted cherries"
         pct: 25
       - name: "freshly squeezed orange juice"
@@ -132,26 +132,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.861
+    load: 9.697
     ratios:
       oligos: 3.267
-      fructose: 2.09
-      polyols: 8.138
+      fructose: 1.963
+      polyols: 6.1
       lactose: 0
     perServing:
       fructan_g: 0.653
       gos_g: 0
-      excessFructose_g: 0.314
+      excessFructose_g: 0.294
       lactose_g: 0
-      sorbitol_g: 1.628
+      sorbitol_g: 1.22
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

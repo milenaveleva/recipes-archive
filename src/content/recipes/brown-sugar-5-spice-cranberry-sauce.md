@@ -71,16 +71,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 27
+    energyKcal: 28
     energyKj: 115
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
-    carbs_g: 7.3
-    fiber_g: 0.6
-    sugar_g: 6.1
+    carbs_g: 7
+    fiber_g: 0.5
+    sugar_g: 6
     sodium_mg: 15
-    availableCarb_g: 6.7
+    availableCarb_g: 6.5
   glycemic:
     gi: 61
     gl: 4
@@ -91,7 +91,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -102,23 +102,23 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -17.4
-    nr: 25.4
-    lim: 42.7
+    nrf: -18.6
+    nr: 23.8
+    lim: 42.4
     penalties:
       satFat: 0.1
-      freeSugar: 40.2
-      sodium: 2.5
+      freeSugar: 39.9
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 74
+        pct: 80
       - name: "cranberries"
-        pct: 24
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 99.1
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -128,7 +128,7 @@ nutrition:
     lowFodmap: true
     load: 0.885
     ratios:
-      oligos: 0.039
+      oligos: 0.04
       fructose: 0.865
       polyols: 0
       lactose: 0
@@ -145,8 +145,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

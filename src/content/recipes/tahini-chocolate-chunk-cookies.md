@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 ml tahini, well stirred
@@ -104,11 +104,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 730
+    energyKcal: 176
+    energyKj: 735
     protein_g: 2.5
     fat_g: 10.8
-    satFat_g: 3.5
+    satFat_g: 3.6
     carbs_g: 17.8
     fiber_g: 1.7
     sugar_g: 9.6
@@ -136,16 +136,16 @@ nutrition:
     score: 1
     band: poor
     nrf: -2.4
-    nr: 19.9
+    nr: 20
     lim: 22.3
     penalties:
-      satFat: 10.2
+      satFat: 10.3
       freeSugar: 10.9
       sodium: 1.2
     coverage: 0.67
     energySources:
       - name: "bittersweet chocolate (60–70 % cocoa)"
-        pct: 39
+        pct: 37
       - name: "olive oil"
         pct: 17
       - name: "tahini"
@@ -156,18 +156,18 @@ nutrition:
     copper: 27
     manganese: 21
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 38.7
+    minimallyProcessedPct: 62.6
+    ultraProcessedPct: 37.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.399
+    load: 2.401
     ratios:
       oligos: 0.315
-      fructose: 2.223
+      fructose: 2.225
       polyols: 0
       lactose: 0.037
     perServing:
@@ -183,7 +183,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

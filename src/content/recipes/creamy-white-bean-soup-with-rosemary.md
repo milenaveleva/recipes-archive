@@ -77,16 +77,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 720
-    protein_g: 9
+    energyKcal: 169
+    energyKj: 706
+    protein_g: 8.8
     fat_g: 5.1
     satFat_g: 0.6
-    carbs_g: 26.1
+    carbs_g: 25.1
     fiber_g: 6.4
-    sugar_g: 1.8
+    sugar_g: 1.3
     sodium_mg: 208
-    availableCarb_g: 19.6
+    availableCarb_g: 18.7
   glycemic:
     gi: 32
     gl: 6
@@ -102,40 +102,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
-    band: high
-    nrf: 47.4
-    nr: 54.5
-    lim: 7.1
+    score: 6
+    band: moderate
+    nrf: 46.2
+    nr: 53.5
+    lim: 7.3
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.2
-      sodium: 5.2
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 72
+        pct: 70
       - name: "sunflower oil"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 35
     copper: 31
     folate: 18
-    vitE: 13
     magnesium: 12
     zinc: 12
     thiamin: 11
     iron: 11
+    vitE: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -143,9 +143,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.393
+    load: 6.396
     ratios:
-      oligos: 6.369
+      oligos: 6.372
       fructose: 0.049
       polyols: 0
       lactose: 0

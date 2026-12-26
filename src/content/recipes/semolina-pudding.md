@@ -41,9 +41,9 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 7.5
+    grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp honey
@@ -68,19 +68,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1591
+    energyKcal: 366
+    energyKj: 1530
     protein_g: 8.3
-    fat_g: 11.4
-    satFat_g: 1.6
-    carbs_g: 63
+    fat_g: 10.7
+    satFat_g: 1.7
+    carbs_g: 61.8
     fiber_g: 5.7
     sugar_g: 21.8
     sodium_mg: 92
-    availableCarb_g: 57.3
+    availableCarb_g: 56.1
   glycemic:
-    gi: 68
-    gl: 39
+    gi: 67
+    gl: 38
     giBand: medium
     glBand: high
     glBasis: portion
@@ -99,19 +99,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.8
-    nr: 23.5
-    lim: 9.7
+    nrf: 14.4
+    nr: 24.5
+    lim: 10.1
     penalties:
-      satFat: 2.1
-      freeSugar: 6.5
-      sodium: 1
+      satFat: 2.3
+      freeSugar: 6.7
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat semolina"
-        pct: 39
+        pct: 37
       - name: "oat milk"
-        pct: 30
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -119,7 +119,7 @@ nutrition:
   micronutrients:
     manganese: 97
     copper: 30
-    thiamin: 22
+    thiamin: 21
     selenium: 18
     phosphorus: 17
     vitE: 16
@@ -128,9 +128,9 @@ nutrition:
     niacin: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 70.1
-    ultraProcessedPct: 29.9
-    band: minimally-processed
+    minimallyProcessedPct: 68.9
+    ultraProcessedPct: 31.1
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

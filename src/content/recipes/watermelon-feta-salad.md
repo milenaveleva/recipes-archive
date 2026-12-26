@@ -66,7 +66,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp honey
@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1191
+    energyKcal: 293
+    energyKj: 1226
     protein_g: 8.2
     fat_g: 22.8
-    satFat_g: 7.8
+    satFat_g: 8
     carbs_g: 14.5
     fiber_g: 1.2
     sugar_g: 10.6
     sodium_mg: 742
-    availableCarb_g: 13
+    availableCarb_g: 13.1
   glycemic:
     gi: 41
     gl: 5
@@ -120,19 +120,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8
-    nr: 35.1
-    lim: 27.1
+    nrf: 7.9
+    nr: 34.6
+    lim: 26.7
     penalties:
       satFat: 13.6
       freeSugar: 2.1
-      sodium: 11.3
-    coverage: 1
+      sodium: 11
+    coverage: 0.98
     energySources:
       - name: "olive oil"
-        pct: 42
+        pct: 41
       - name: "feta cheese"
-        pct: 38
+        pct: 37
       - name: "watermelon"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,8 +143,8 @@ nutrition:
     vitB12: 28
     pantothenicAcid: 17
     vitC: 16
+    vitE: 16
     vitB6: 16
-    vitE: 15
     calcium: 15
     phosphorus: 14
     zinc: 14
@@ -154,7 +154,7 @@ nutrition:
     thiamin: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 62.1
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -162,11 +162,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.999
+    load: 14.451
     ratios:
       oligos: 1.536
       fructose: 13.65
-      polyols: 1.575
+      polyols: 0.027
       lactose: 0.012
     perServing:
       fructan_g: 0.307
@@ -174,15 +174,17 @@ nutrition:
       excessFructose_g: 2.047
       lactose_g: 0.012
       sorbitol_g: 0
-      mannitol_g: 0.315
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

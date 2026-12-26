@@ -47,8 +47,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 832
+    energyKcal: 209
+    energyKj: 874
     protein_g: 6.7
     fat_g: 15.6
     satFat_g: 2.9
@@ -67,7 +67,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -78,11 +78,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
-    nr: 32.5
-    lim: 7.4
+    nrf: 23.8
+    nr: 30.9
+    lim: 7.1
     penalties:
-      satFat: 7.3
+      satFat: 6.9
       freeSugar: 0
       sodium: 0.2
     coverage: 1
@@ -128,7 +128,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

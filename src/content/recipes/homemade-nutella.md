@@ -62,14 +62,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 556
+    energyKcal: 138
+    energyKj: 576
     protein_g: 2.5
     fat_g: 11.5
     satFat_g: 1.1
     carbs_g: 6.7
     fiber_g: 1.9
-    sugar_g: 4.2
+    sugar_g: 4.1
     sodium_mg: 1
     availableCarb_g: 4.9
   glycemic:
@@ -87,23 +87,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.3
-    nr: 35.6
-    lim: 9.4
+    nrf: 25.3
+    nr: 34.4
+    lim: 9
     penalties:
-      satFat: 4.1
-      freeSugar: 5.3
+      satFat: 4
+      freeSugar: 5.1
       sodium: 0
     coverage: 1
     energySources:
       - name: "hazelnuts"
-        pct: 66
+        pct: 67
       - name: "hazelnut oil"
         pct: 17
       - name: "honey"

@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium leek, halved lengthwise, rinsed and thinly sliced
@@ -128,7 +128,7 @@ ingredients:
     item: lemon zest
     grams: 9
     milliliters: 22.1802
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -145,24 +145,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1407
-    protein_g: 10.3
-    fat_g: 9.8
-    satFat_g: 1.5
-    carbs_g: 60
-    fiber_g: 9.9
-    sugar_g: 17.2
+    energyKcal: 328
+    energyKj: 1372
+    protein_g: 9.6
+    fat_g: 9.7
+    satFat_g: 1.6
+    carbs_g: 56.2
+    fiber_g: 9.3
+    sugar_g: 16
     sodium_mg: 986
-    availableCarb_g: 47.8
+    availableCarb_g: 44.8
   glycemic:
     gi: 55
-    gl: 26
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: 0
@@ -177,21 +177,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 103.4
-    nr: 118.7
-    lim: 15.2
+    nrf: 104.5
+    nr: 120.2
+    lim: 15.8
     penalties:
-      satFat: 2.2
+      satFat: 2.4
       freeSugar: 0.3
-      sodium: 12.8
+      sodium: 13.1
     coverage: 1
     energySources:
       - name: "butternut squash"
         pct: 25
       - name: "olive oil"
-        pct: 18
+        pct: 19
       - name: "oat milk"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -201,10 +201,10 @@ nutrition:
     vitK: 42
     vitB6: 39
     copper: 38
-    thiamin: 34
     pantothenicAcid: 34
-    folate: 33
-    vitE: 31
+    thiamin: 33
+    folate: 32
+    vitE: 30
     magnesium: 29
     potassium: 28
     niacin: 26
@@ -215,24 +215,24 @@ nutrition:
     calcium: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 75.1
-    ultraProcessedPct: 16.2
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 16.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.652
+    load: 25.644
     ratios:
-      oligos: 12.356
-      fructose: 1.794
+      oligos: 12.367
+      fructose: 1.781
       polyols: 17.679
       lactose: 0
     perServing:
-      fructan_g: 2.341
-      gos_g: 0.188
-      excessFructose_g: 0.269
+      fructan_g: 2.342
+      gos_g: 0.189
+      excessFructose_g: 0.267
       lactose_g: 0
       sorbitol_g: 0.161
       mannitol_g: 6.911

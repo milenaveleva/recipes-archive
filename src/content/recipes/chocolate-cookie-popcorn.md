@@ -49,20 +49,20 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1616
+    energyKcal: 382
+    energyKj: 1597
     protein_g: 6.5
     fat_g: 26
-    satFat_g: 7.2
+    satFat_g: 7.3
     carbs_g: 33.6
     fiber_g: 6.3
     sugar_g: 8.5
-    sodium_mg: 35
+    sodium_mg: 34
     availableCarb_g: 27.3
   glycemic:
     gi: 57
@@ -85,19 +85,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.5
-    nr: 25.5
-    lim: 14
+    nrf: 11.7
+    nr: 26.1
+    lim: 14.3
     penalties:
-      satFat: 9.3
+      satFat: 9.6
       freeSugar: 4.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "cocoa oat biscuits"
-        pct: 46
+        pct: 45
       - name: "dark chocolate"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -107,10 +107,10 @@ nutrition:
     magnesium: 23
     iron: 19
     manganese: 15
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 18.5
-    ultraProcessedPct: 21.7
+    minimallyProcessedPct: 19.1
+    ultraProcessedPct: 21.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -134,6 +134,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

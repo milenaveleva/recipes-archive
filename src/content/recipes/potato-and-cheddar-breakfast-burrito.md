@@ -76,8 +76,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 610
-    energyKj: 2552
+    energyKcal: 596
+    energyKj: 2492
     protein_g: 26.1
     fat_g: 38
     satFat_g: 12
@@ -96,31 +96,31 @@ nutrition:
     measuredGiPct: 46
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 39.2
-    lim: 14.6
+    nrf: 24.6
+    nr: 39.5
+    lim: 14.9
     penalties:
-      satFat: 9.9
+      satFat: 10.1
       freeSugar: 0.3
-      sodium: 4.4
+      sodium: 4.6
     coverage: 1
     energySources:
-      - name: "whole-wheat tortillas"
-        pct: 23
       - name: "eggs"
         pct: 23
+      - name: "whole-wheat tortillas"
+        pct: 22
       - name: "rapeseed oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,7 +139,7 @@ nutrition:
     folate: 31
     vitA: 30
     calcium: 30
-    vitE: 27
+    vitE: 23
     iron: 22
     niacin: 21
     magnesium: 20
@@ -149,7 +149,7 @@ nutrition:
     vitD: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 57.3
+    minimallyProcessedPct: 57.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,7 +179,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

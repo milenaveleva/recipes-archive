@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 17
-    energyKj: 71
+    energyKcal: 18
+    energyKj: 74
     protein_g: 0
     fat_g: 0.1
     satFat_g: 0
@@ -87,27 +87,27 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -34.7
-    nr: 24.9
-    lim: 59.6
+    nrf: -33.1
+    nr: 23.8
+    lim: 56.9
     penalties:
       satFat: 0
-      freeSugar: 36.1
-      sodium: 23.4
+      freeSugar: 34.5
+      sodium: 22.4
     coverage: 0.9
     energySources:
       - name: "honey"
-        pct: 56
+        pct: 58
       - name: "cranberry juice"
-        pct: 28
+        pct: 27
       - name: "fresh cranberries"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -139,7 +139,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

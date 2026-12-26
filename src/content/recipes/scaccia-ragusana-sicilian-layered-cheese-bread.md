@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 250 g ricotta
@@ -123,18 +123,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 713
-    energyKj: 2984
-    protein_g: 32.9
+    energyKcal: 691
+    energyKj: 2891
+    protein_g: 31.9
     fat_g: 32.3
-    satFat_g: 14.6
+    satFat_g: 14.7
     carbs_g: 73.2
     fiber_g: 10.4
     sugar_g: 3.3
     sodium_mg: 480
     availableCarb_g: 62.9
   glycemic:
-    gi: 62
+    gi: 63
     gl: 39
     giBand: medium
     glBand: medium
@@ -155,21 +155,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 38.4
-    lim: 13.6
+    nrf: 25.3
+    nr: 39.5
+    lim: 14.2
     penalties:
-      satFat: 10.2
+      satFat: 10.7
       freeSugar: 0.5
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 44
       - name: "mozzarella"
         pct: 18
-      - name: "extra virgin olive oil"
-        pct: 13
+      - name: "ricotta"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,15 +185,15 @@ nutrition:
     niacin: 35
     vitB12: 35
     vitA: 28
+    vitE: 23
     vitB6: 23
-    vitE: 22
     iron: 22
     pantothenicAcid: 20
     vitK: 18
     folate: 18
     potassium: 18
   processing:
-    minimallyProcessedPct: 59.5
+    minimallyProcessedPct: 59
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -220,7 +220,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

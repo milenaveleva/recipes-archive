@@ -78,24 +78,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1584
-    protein_g: 14.4
+    energyKcal: 365
+    energyKj: 1529
+    protein_g: 14.2
     fat_g: 3.3
     satFat_g: 0.6
-    carbs_g: 77.7
-    fiber_g: 10.1
-    sugar_g: 11.6
+    carbs_g: 74.6
+    fiber_g: 10
+    sugar_g: 10.9
     sodium_mg: 493
-    availableCarb_g: 67.6
+    availableCarb_g: 64.7
   glycemic:
     gi: 49
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 1
@@ -109,19 +109,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.7
-    nr: 56.1
-    lim: 7.4
+    nrf: 50.2
+    nr: 57.9
+    lim: 7.6
     penalties:
-      satFat: 0.7
+      satFat: 0.8
       freeSugar: 1
-      sodium: 5.7
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat flatbreads"
-        pct: 42
+        pct: 44
       - name: "medium-large sweet potato"
-        pct: 28
+        pct: 27
       - name: "chickpeas"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -146,7 +146,7 @@ nutrition:
     riboflavin: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 53.4
+    minimallyProcessedPct: 51
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -178,6 +178,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

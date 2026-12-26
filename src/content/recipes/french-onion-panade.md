@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tbsp extra virgin olive oil, for greasing the dish
@@ -60,7 +60,7 @@ ingredients:
     note: for greasing the dish
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -135,11 +135,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2157
-    protein_g: 22.4
+    energyKcal: 504
+    energyKj: 2110
+    protein_g: 21.8
     fat_g: 23.8
-    satFat_g: 8.4
+    satFat_g: 8.5
     carbs_g: 54.4
     fiber_g: 7.2
     sugar_g: 13.3
@@ -154,8 +154,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 71
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -168,16 +168,16 @@ nutrition:
     score: 3
     band: low
     nrf: 22
-    nr: 39.8
-    lim: 17.8
+    nr: 40.3
+    lim: 18.4
     penalties:
-      satFat: 8.1
+      satFat: 8.5
       freeSugar: 1.2
-      sodium: 8.5
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "whole-wheat sourdough bread"
-        pct: 37
+        pct: 36
       - name: "Gruyère"
         pct: 24
       - name: "extra virgin olive oil"
@@ -193,8 +193,8 @@ nutrition:
     copper: 33
     zinc: 28
     riboflavin: 26
-    vitE: 25
     vitB6: 25
+    vitE: 24
     niacin: 24
     pantothenicAcid: 22
     magnesium: 21
@@ -207,23 +207,23 @@ nutrition:
     potassium: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 31.4
-    ultraProcessedPct: 43.3
+    minimallyProcessedPct: 31.9
+    ultraProcessedPct: 42.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.294
+    load: 32.299
     ratios:
-      oligos: 29.425
+      oligos: 29.43
       fructose: 5.724
       polyols: 0
       lactose: 0.013
     perServing:
       fructan_g: 5.537
-      gos_g: 0.477
+      gos_g: 0.478
       excessFructose_g: 0.859
       lactose_g: 0.013
       sorbitol_g: 0

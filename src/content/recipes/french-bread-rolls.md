@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 15 g honey
@@ -60,8 +60,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 771
+    energyKcal: 177
+    energyKj: 741
     protein_g: 6
     fat_g: 4.7
     satFat_g: 0.7
@@ -80,7 +80,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 31.2
-    lim: 3.2
+    nrf: 29.3
+    nr: 32.7
+    lim: 3.5
     penalties:
-      satFat: 1.8
-      freeSugar: 1.1
+      satFat: 2.1
+      freeSugar: 1.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 75
+        pct: 74
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
       - name: "oat milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -118,8 +118,8 @@ nutrition:
     zinc: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 94.3
-    ultraProcessedPct: 5.7
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -145,6 +145,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

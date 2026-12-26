@@ -41,7 +41,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp cayenne pepper
@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 559
-    energyKj: 2338
+    energyKcal: 563
+    energyKj: 2357
     protein_g: 38.9
     fat_g: 29.8
-    satFat_g: 7
-    carbs_g: 40.9
+    satFat_g: 7.1
+    carbs_g: 41
     fiber_g: 12.3
     sugar_g: 6.3
-    sodium_mg: 1302
-    availableCarb_g: 28.7
+    sodium_mg: 1301
+    availableCarb_g: 28.8
   glycemic:
     gi: 43
     gl: 12
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.4
-    nr: 64.3
+    nrf: 47.1
+    nr: 63.9
     lim: 16.8
     penalties:
       satFat: 6.3
       freeSugar: 0.4
-      sodium: 10.1
+      sodium: 10
     coverage: 0.94
     energySources:
       - name: "extra firm tofu"
-        pct: 44
+        pct: 46
       - name: "whole-wheat tortillas"
-        pct: 39
+        pct: 36
       - name: "garlic-infused olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,7 +170,7 @@ nutrition:
     thiamin: 74
     phosphorus: 49
     folate: 43
-    vitK: 41
+    vitK: 40
     magnesium: 40
     zinc: 39
     iron: 38
@@ -179,27 +179,27 @@ nutrition:
     vitB6: 27
     vitC: 23
     potassium: 16
-    vitE: 12
+    vitE: 13
   processing:
     minimallyProcessedPct: 17.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.288
+    load: 3.446
     ratios:
-      oligos: 2.935
+      oligos: 2.953
       fructose: 0.043
       polyols: 0.142
-      lactose: 0.522
+      lactose: 0.8
     perServing:
       fructan_g: 0.378
-      gos_g: 0.45
+      gos_g: 0.453
       excessFructose_g: 0.006
-      lactose_g: 0.522
+      lactose_g: 0.8
       sorbitol_g: 0.028
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

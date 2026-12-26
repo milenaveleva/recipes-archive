@@ -48,7 +48,7 @@ ingredients:
     item: olive oil
     grams: 64.1
     milliliters: 70.2373
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 53 g honey
@@ -105,10 +105,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 139
-    energyKj: 580
+    energyKj: 581
     protein_g: 1.6
     fat_g: 8
-    satFat_g: 2.8
+    satFat_g: 2.9
     carbs_g: 15.8
     fiber_g: 1.4
     sugar_g: 8.1
@@ -129,35 +129,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -2.4
-    nr: 20.9
-    lim: 23.3
+    nrf: -2.3
+    nr: 21.1
+    lim: 23.5
     penalties:
-      satFat: 10.2
+      satFat: 10.4
       freeSugar: 11.6
       sodium: 1.5
     coverage: 0.89
     energySources:
       - name: "dark chocolate (about 60 %)"
-        pct: 37
+        pct: 35
       - name: "olive oil"
-        pct: 20
-      - name: "brown rice flour"
-        pct: 14
+        pct: 21
+      - name: "honey"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 19
     manganese: 17
   processing:
-    minimallyProcessedPct: 63.3
-    ultraProcessedPct: 36.7
+    minimallyProcessedPct: 64.7
+    ultraProcessedPct: 35.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -182,8 +182,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

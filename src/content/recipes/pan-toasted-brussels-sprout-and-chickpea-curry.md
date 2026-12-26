@@ -117,7 +117,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 320 g brown basmati rice, dry
@@ -150,19 +150,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 639
-    energyKj: 2672
-    protein_g: 20.2
-    fat_g: 17.7
+    energyKcal: 608
+    energyKj: 2543
+    protein_g: 19.3
+    fat_g: 17.4
     satFat_g: 6.5
-    carbs_g: 105.8
-    fiber_g: 15
-    sugar_g: 14.1
+    carbs_g: 100.8
+    fiber_g: 14.4
+    sugar_g: 13.4
     sodium_mg: 212
-    availableCarb_g: 90.8
+    availableCarb_g: 86.3
   glycemic:
     gi: 56
-    gl: 51
+    gl: 48
     giBand: medium
     glBand: high
     glBasis: meal
@@ -175,28 +175,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 7
     band: high
-    nrf: 50.9
-    nr: 57.5
-    lim: 6.6
+    nrf: 53
+    nr: 59.9
+    lim: 7
     penalties:
-      satFat: 5.1
+      satFat: 5.4
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 46
+        pct: 44
       - name: "chickpeas"
         pct: 20
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -214,12 +214,12 @@ nutrition:
     zinc: 32
     pantothenicAcid: 31
     selenium: 30
-    vitE: 28
+    vitE: 29
     potassium: 27
     riboflavin: 22
     choline: 16
   processing:
-    minimallyProcessedPct: 87.3
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,16 +227,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.31
+    load: 12.294
     ratios:
       oligos: 10.839
-      fructose: 2.147
-      polyols: 0.795
+      fructose: 2.114
+      polyols: 0.796
       lactose: 0
     perServing:
       fructan_g: 1.97
       gos_g: 0.503
-      excessFructose_g: 0.322
+      excessFructose_g: 0.317
       lactose_g: 0
       sorbitol_g: 0.159
       mannitol_g: 0

@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 g baking powder
@@ -115,15 +115,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 327
-    energyKj: 1368
-    protein_g: 7.1
-    fat_g: 9.6
+    energyKj: 1367
+    protein_g: 6.9
+    fat_g: 9.3
     satFat_g: 3
-    carbs_g: 59.4
-    fiber_g: 9.2
-    sugar_g: 23.1
+    carbs_g: 58.4
+    fiber_g: 9
+    sugar_g: 23
     sodium_mg: 226
-    availableCarb_g: 49.9
+    availableCarb_g: 49.1
   glycemic:
     gi: 52
     gl: 26
@@ -145,8 +145,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.1
-    nr: 50.9
+    nrf: 37
+    nr: 50.8
     lim: 13.8
     penalties:
       satFat: 4.6
@@ -155,9 +155,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quick-cooking oats"
-        pct: 36
+        pct: 34
       - name: "bananas"
-        pct: 23
+        pct: 24
       - name: "Dutch-process cocoa powder"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,19 +186,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.824
+    load: 14.759
     ratios:
-      oligos: 2.766
+      oligos: 2.77
       fructose: 11.978
-      polyols: 0.462
+      polyols: 1.396
       lactose: 0
     perServing:
-      fructan_g: 0.538
+      fructan_g: 0.539
       gos_g: 0.108
       excessFructose_g: 1.797
       lactose_g: 0
-      sorbitol_g: 0.12
-      mannitol_g: 0.065
+      sorbitol_g: 0.221
+      mannitol_g: 0.337
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -206,7 +206,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

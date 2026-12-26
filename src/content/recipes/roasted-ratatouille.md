@@ -57,7 +57,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 3 small sprigs fresh rosemary
@@ -102,19 +102,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 825
-    protein_g: 3.4
+    energyKcal: 196
+    energyKj: 818
+    protein_g: 3.3
     fat_g: 14.1
-    satFat_g: 2
-    carbs_g: 17.9
-    fiber_g: 7
+    satFat_g: 2.3
+    carbs_g: 17.5
+    fiber_g: 6.9
     sugar_g: 8.8
     sodium_mg: 15
-    availableCarb_g: 10.2
+    availableCarb_g: 10
   glycemic:
     gi: 15
-    gl: 2
+    gl: 1
     giBand: low
     glBand: low
     glBasis: meal
@@ -127,35 +127,35 @@ nutrition:
     version: "2023"
     coverage: 0.77
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 9
     band: excellent
-    nrf: 99.8
-    nr: 105.3
-    lim: 5.5
+    nrf: 100.5
+    nr: 106.7
+    lim: 6.1
     penalties:
-      satFat: 5.2
+      satFat: 5.8
       freeSugar: 0
       sodium: 0.3
     coverage: 0.77
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 61
+        pct: 62
       - name: "eggplant"
-        pct: 14
-      - name: "red bell peppers"
+        pct: 13
+      - name: "zucchini"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 105
     vitK: 26
+    vitE: 24
     vitB6: 23
-    vitE: 22
     manganese: 22
     copper: 18
     folate: 16
@@ -174,18 +174,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.06
+    load: 4.852
     ratios:
-      oligos: 1.558
-      fructose: 3.556
-      polyols: 0.726
+      oligos: 1.554
+      fructose: 3.975
+      polyols: 0.1
       lactose: 0
     perServing:
       fructan_g: 0.3
       gos_g: 0.011
-      excessFructose_g: 0.533
+      excessFructose_g: 0.596
       lactose_g: 0
-      sorbitol_g: 0.145
+      sorbitol_g: 0.02
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"

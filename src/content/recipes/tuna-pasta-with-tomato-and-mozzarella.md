@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 80 g red onion
@@ -127,19 +127,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2033
+    energyKcal: 481
+    energyKj: 2011
     protein_g: 33
     fat_g: 11.9
     satFat_g: 4.4
-    carbs_g: 67.7
+    carbs_g: 65.1
     fiber_g: 9.5
-    sugar_g: 6.7
+    sugar_g: 6.6
     sodium_mg: 510
-    availableCarb_g: 58.2
+    availableCarb_g: 55.6
   glycemic:
     gi: 46
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -159,17 +159,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 46.8
-    lim: 9.1
+    nrf: 37.9
+    nr: 47.1
+    lim: 9.3
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0
       sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 58
+        pct: 57
       - name: "light mozzarella"
         pct: 13
       - name: "canned tuna in its own juice"
@@ -188,16 +188,16 @@ nutrition:
     magnesium: 31
     thiamin: 26
     calcium: 25
-    iron: 25
     riboflavin: 24
+    iron: 24
     pantothenicAcid: 20
     folate: 15
-    vitE: 14
     vitC: 13
+    vitE: 13
     vitK: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 67.6
+    minimallyProcessedPct: 67.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -205,17 +205,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.063
+    load: 9.082
     ratios:
       oligos: 7.976
       fructose: 1.884
       polyols: 0
-      lactose: 0.29
+      lactose: 0.327
     perServing:
       fructan_g: 1.566
       gos_g: 0.085
       excessFructose_g: 0.283
-      lactose_g: 0.29
+      lactose_g: 0.327
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

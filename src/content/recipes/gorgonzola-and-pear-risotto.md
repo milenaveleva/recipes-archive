@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -120,19 +120,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 757
-    energyKj: 3167
-    protein_g: 19.7
-    fat_g: 40.7
-    satFat_g: 11.5
-    carbs_g: 82.1
-    fiber_g: 5.7
-    sugar_g: 10.9
+    energyKcal: 733
+    energyKj: 3066
+    protein_g: 19.4
+    fat_g: 40.4
+    satFat_g: 11.7
+    carbs_g: 76.4
+    fiber_g: 5.1
+    sugar_g: 9.4
     sodium_mg: 1137
-    availableCarb_g: 74.7
+    availableCarb_g: 69.3
   glycemic:
-    gi: 64
-    gl: 48
+    gi: 65
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
@@ -152,19 +152,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.5
-    nr: 24.8
-    lim: 14.3
+    nrf: 9.9
+    nr: 24.9
+    lim: 14.9
     penalties:
-      satFat: 7.6
+      satFat: 8
       freeSugar: 0.2
-      sodium: 6.5
+      sodium: 6.7
     coverage: 0.66
     energySources:
       - name: "short-grain brown rice"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "gorgonzola"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,10 +177,10 @@ nutrition:
     manganese: 24
     riboflavin: 19
     vitA: 18
-    vitE: 18
     vitB12: 17
+    vitE: 16
     zinc: 16
-    vitK: 14
+    vitK: 13
     pantothenicAcid: 13
     vitB6: 13
     iron: 13
@@ -188,7 +188,7 @@ nutrition:
     niacin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 76.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -196,18 +196,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.586
+    load: 34.378
     ratios:
-      oligos: 9.355
+      oligos: 9.363
       fructose: 20.701
-      polyols: 9.2
-      lactose: 0.015
+      polyols: 8.95
+      lactose: 0.09
     perServing:
       fructan_g: 1.793
-      gos_g: 0.116
+      gos_g: 0.117
       excessFructose_g: 3.105
-      lactose_g: 0.015
-      sorbitol_g: 1.84
+      lactose_g: 0.09
+      sorbitol_g: 1.79
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -216,7 +216,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

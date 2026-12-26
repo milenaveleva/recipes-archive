@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -115,24 +115,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2824
-    protein_g: 20.7
-    fat_g: 32.1
-    satFat_g: 8.7
-    carbs_g: 82.5
-    fiber_g: 10.1
-    sugar_g: 10.3
-    sodium_mg: 287
-    availableCarb_g: 72.4
+    energyKcal: 667
+    energyKj: 2790
+    protein_g: 20.2
+    fat_g: 31.9
+    satFat_g: 8.9
+    carbs_g: 79.5
+    fiber_g: 9.8
+    sugar_g: 10.2
+    sodium_mg: 286
+    availableCarb_g: 69.8
   glycemic:
     gi: 57
-    gl: 41
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 24
   nutriScore:
     grade: B
     points: 1
@@ -140,23 +140,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
-    nr: 46.1
-    lim: 9.6
+    nrf: 36.6
+    nr: 46.5
+    lim: 9.8
     penalties:
-      satFat: 6.5
+      satFat: 6.7
       freeSugar: 1.3
-      sodium: 1.8
+      sodium: 1.9
     coverage: 0.93
     energySources:
       - name: "bulgur"
-        pct: 41
+        pct: 39
       - name: "gorgonzola"
         pct: 18
       - name: "walnuts"
@@ -173,9 +173,9 @@ nutrition:
     phosphorus: 34
     vitC: 28
     vitB6: 28
+    vitE: 26
     vitK: 26
     thiamin: 26
-    vitE: 24
     pantothenicAcid: 23
     folate: 23
     calcium: 21
@@ -184,7 +184,7 @@ nutrition:
     riboflavin: 14
     vitB12: 11
   processing:
-    minimallyProcessedPct: 82.3
+    minimallyProcessedPct: 82
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,11 +192,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.791
+    load: 12.792
     ratios:
       oligos: 4.797
       fructose: 2.346
-      polyols: 8.047
+      polyols: 8.048
       lactose: 0
     perServing:
       fructan_g: 1.022
@@ -220,7 +220,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

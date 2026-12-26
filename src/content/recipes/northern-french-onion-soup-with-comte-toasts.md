@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -121,11 +121,11 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2186
-    protein_g: 19.9
+    energyKcal: 516
+    energyKj: 2157
+    protein_g: 19.3
     fat_g: 23.3
-    satFat_g: 9.7
+    satFat_g: 9.8
     carbs_g: 60.9
     fiber_g: 7.7
     sugar_g: 12.4
@@ -153,19 +153,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 34.9
-    lim: 20.5
+    nrf: 14
+    nr: 34.8
+    lim: 20.9
     penalties:
-      satFat: 9.3
+      satFat: 9.5
       freeSugar: 0.3
-      sodium: 10.9
+      sodium: 11.1
     coverage: 0.94
     energySources:
       - name: "Comté cheese"
         pct: 30
       - name: "whole-wheat baguette"
-        pct: 29
+        pct: 28
       - name: "onions"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -185,13 +185,13 @@ nutrition:
     niacin: 21
     magnesium: 20
     vitC: 17
-    vitK: 16
-    vitE: 13
+    vitK: 15
     iron: 13
     potassium: 13
+    vitE: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 38.8
+    minimallyProcessedPct: 39
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -199,15 +199,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.719
+    load: 47.73
     ratios:
-      oligos: 47.706
+      oligos: 47.717
       fructose: 0.024
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 9.001
-      gos_g: 0.651
+      gos_g: 0.654
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0
@@ -216,7 +216,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

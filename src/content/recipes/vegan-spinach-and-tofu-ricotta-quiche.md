@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 ml cold water
@@ -69,30 +69,30 @@ ingredients:
   - raw: 3 tbsp garlic-infused olive oil
     group: Filling
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 40.5
-    milliliters: 44.3604
-    fdcId: 171413
+    grams: 54.8
+    milliliters: 60
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 2½ tbsp lemon juice
     group: Filling
     quantity: 2.5
-    unit: tbsp
+    unit: AU tbsp
     item: lemon juice
-    grams: 38.1
-    milliliters: 36.967
+    grams: 51.6
+    milliliters: 50
     fdcId: 167747
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp apple cider vinegar
     group: Filling
     quantity: 1.5
-    unit: tbsp
+    unit: AU tbsp
     item: apple cider vinegar
-    grams: 22
-    milliliters: 22.1802
+    grams: 30.4
+    milliliters: 30
     fdcId: 173469
     matchConfidence: high
     cooking: baked
@@ -109,10 +109,10 @@ ingredients:
   - raw: 3 tbsp nutritional yeast
     group: Filling
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: nutritional yeast
-    grams: 15
-    milliliters: 44.3604
+    grams: 20.3
+    milliliters: 60
     fdcId: 82011009
     matchConfidence: high
     cooking: baked
@@ -146,16 +146,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 518
-    energyKj: 2169
-    protein_g: 16.8
-    fat_g: 35.5
-    satFat_g: 5
-    carbs_g: 38
-    fiber_g: 4.7
+    energyKcal: 554
+    energyKj: 2319
+    protein_g: 17.1
+    fat_g: 37.9
+    satFat_g: 5.9
+    carbs_g: 38.6
+    fiber_g: 4.9
     sugar_g: 1.6
     sodium_mg: 113
-    availableCarb_g: 33.3
+    availableCarb_g: 33.7
   glycemic:
     gi: 61
     gl: 20
@@ -163,60 +163,60 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
-    nr: 43.7
-    lim: 5.9
+    nrf: 36.4
+    nr: 42.6
+    lim: 6.3
     penalties:
-      satFat: 4.9
+      satFat: 5.3
       freeSugar: 0.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 35
       - name: "brown rice flour"
-        pct: 29
+        pct: 27
       - name: "extra-firm tofu"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 115
-    thiamin: 46
-    copper: 45
+    thiamin: 54
+    vitE: 46
+    copper: 46
     calcium: 41
-    vitE: 39
-    vitK: 32
+    vitK: 33
+    phosphorus: 26
     magnesium: 25
-    phosphorus: 25
-    zinc: 24
+    zinc: 25
+    vitC: 23
     vitB6: 23
-    vitC: 22
-    iron: 21
+    niacin: 21
     selenium: 21
-    niacin: 20
+    iron: 20
     vitA: 18
-    pantothenicAcid: 15
-    folate: 14
+    pantothenicAcid: 16
+    folate: 16
     riboflavin: 13
-    potassium: 10
+    potassium: 11
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -224,16 +224,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.661
+    load: 1.768
     ratios:
-      oligos: 0.748
-      fructose: 1.287
+      oligos: 0.764
+      fructose: 1.386
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.065
-      gos_g: 0.14
-      excessFructose_g: 0.193
+      fructan_g: 0.067
+      gos_g: 0.142
+      excessFructose_g: 0.208
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -242,8 +242,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -66,19 +66,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 939
-    protein_g: 9.6
+    energyKcal: 218
+    energyKj: 912
+    protein_g: 9.5
     fat_g: 6.7
     satFat_g: 1.8
-    carbs_g: 33.6
-    fiber_g: 5.8
-    sugar_g: 15.6
+    carbs_g: 32.9
+    fiber_g: 5.7
+    sugar_g: 15.5
     sodium_mg: 73
-    availableCarb_g: 27.7
+    availableCarb_g: 27.2
   glycemic:
     gi: 61
-    gl: 17
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -97,20 +97,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 51.2
-    lim: 7.2
+    nrf: 44.2
+    nr: 51.6
+    lim: 7.4
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 1.9
-      sodium: 1.4
-    coverage: 1
+      sodium: 1.5
+    coverage: 0.79
     energySources:
       - name: "egg"
         pct: 32
       - name: "whole durum wheat flour"
-        pct: 30
-      - name: "fresh fruit"
+        pct: 28
+      - name: "applesauce"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -125,7 +125,7 @@ nutrition:
     vitC: 16
     vitB12: 16
     zinc: 15
-    vitE: 14
+    vitE: 12
     vitB6: 12
     folate: 12
     iron: 12
@@ -133,7 +133,7 @@ nutrition:
     niacin: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 83.2
+    minimallyProcessedPct: 81.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -158,7 +158,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

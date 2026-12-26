@@ -127,19 +127,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1595
-    protein_g: 8.2
+    energyKcal: 366
+    energyKj: 1533
+    protein_g: 8.1
     fat_g: 3.1
     satFat_g: 0.1
-    carbs_g: 82.5
-    fiber_g: 4.5
-    sugar_g: 1.9
+    carbs_g: 78.6
+    fiber_g: 4.3
+    sugar_g: 1.8
     sodium_mg: 78
-    availableCarb_g: 78.1
+    availableCarb_g: 74.3
   glycemic:
     gi: 55
-    gl: 43
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
@@ -157,10 +157,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26
-    nr: 27.1
+    nrf: 26.9
+    nr: 28
     lim: 1.1
     penalties:
       satFat: 0.1
@@ -169,9 +169,9 @@ nutrition:
     coverage: 0.43
     energySources:
       - name: "brown rice elbow pasta"
-        pct: 77
+        pct: 78
       - name: "potatoes"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -184,7 +184,7 @@ nutrition:
     manganese: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 99.8
+    minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,28 +192,27 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.168
+    load: 5.531
     ratios:
-      oligos: 4.965
+      oligos: 4.967
       fructose: 0.24
-      polyols: 0.167
+      polyols: 0.887
       lactose: 0
     perServing:
-      fructan_g: 0.919
+      fructan_g: 0.92
       gos_g: 0.09
       excessFructose_g: 0.036
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.031
+      sorbitol_g: 0.019
+      mannitol_g: 0.158
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

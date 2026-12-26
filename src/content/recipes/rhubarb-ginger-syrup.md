@@ -55,27 +55,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 400
-    protein_g: 0.6
+    energyKcal: 101
+    energyKj: 422
+    protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 25.3
-    fiber_g: 1
-    sugar_g: 23.4
+    carbs_g: 24.8
+    fiber_g: 0.8
+    sugar_g: 23.3
     sodium_mg: 4
-    availableCarb_g: 24.3
+    availableCarb_g: 24
   glycemic:
-    gi: 58
+    gi: 59
     gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -86,19 +86,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -28
-    nr: 20.2
-    lim: 48.2
+    nrf: -27.2
+    nr: 18.5
+    lim: 45.7
     penalties:
       satFat: 0.1
-      freeSugar: 47.8
+      freeSugar: 45.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 89
+        pct: 91
       - name: "fresh rhubarb stalks"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -112,16 +112,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.625
+    load: 3.755
     ratios:
       oligos: 0.026
-      fructose: 3.611
+      fructose: 3.742
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0
-      excessFructose_g: 1.445
+      excessFructose_g: 1.497
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -130,7 +130,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

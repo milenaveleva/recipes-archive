@@ -71,9 +71,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 674
-    energyKj: 2818
-    protein_g: 16.3
+    energyKcal: 677
+    energyKj: 2831
+    protein_g: 16
     fat_g: 1.2
     satFat_g: 0.3
     carbs_g: 160.7
@@ -103,8 +103,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 124.7
-    nr: 126.6
+    nrf: 124.1
+    nr: 126
     lim: 1.9
     penalties:
       satFat: 0.2
@@ -113,7 +113,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 87
+        pct: 86
       - name: "asparagus"
         pct: 7
       - name: "red bell pepper"
@@ -150,19 +150,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.536
+    load: 33.4
     ratios:
-      oligos: 30.326
+      oligos: 30.182
       fructose: 5.806
-      polyols: 0.614
+      polyols: 0.63
       lactose: 0
     perServing:
-      fructan_g: 6.044
+      fructan_g: 6.016
       gos_g: 0.021
       excessFructose_g: 0.871
       lactose_g: 0
       sorbitol_g: 0.043
-      mannitol_g: 0.202
+      mannitol_g: 0.209
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

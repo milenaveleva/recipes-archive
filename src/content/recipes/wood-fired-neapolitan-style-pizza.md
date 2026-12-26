@@ -84,16 +84,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 420
-    energyKj: 1756
-    protein_g: 20.6
+    energyKcal: 406
+    energyKj: 1698
+    protein_g: 20.1
     fat_g: 16.6
-    satFat_g: 8.4
+    satFat_g: 8.5
     carbs_g: 47.9
     fiber_g: 7.6
     sugar_g: 2.5
@@ -120,19 +120,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29
-    nr: 41.7
-    lim: 12.7
+    nrf: 29.8
+    nr: 42.9
+    lim: 13.2
     penalties:
-      satFat: 10
+      satFat: 10.4
       freeSugar: 0.3
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 54
       - name: "fresh mozzarella"
-        pct: 34
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,11 +152,11 @@ nutrition:
     calcium: 18
     iron: 17
     vitB6: 15
-    vitE: 13
+    vitE: 14
     pantothenicAcid: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 62.4
+    minimallyProcessedPct: 61.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -183,7 +183,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

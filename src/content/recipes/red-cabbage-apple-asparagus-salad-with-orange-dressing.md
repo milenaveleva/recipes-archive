@@ -139,8 +139,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1091
+    energyKcal: 268
+    energyKj: 1120
     protein_g: 8.4
     fat_g: 1.4
     satFat_g: 0.2
@@ -171,21 +171,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 185.8
-    nr: 204.7
-    lim: 18.8
+    nrf: 181
+    nr: 199.3
+    lim: 18.3
     penalties:
-      satFat: 0.5
-      freeSugar: 15.2
-      sodium: 3.1
+      satFat: 0.4
+      freeSugar: 14.8
+      sodium: 3
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 25
+        pct: 24
       - name: "orange juice"
         pct: 22
       - name: "raw honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -217,19 +217,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 44.579
+    load: 46.274
     ratios:
-      oligos: 9.338
+      oligos: 9.302
       fructose: 38.032
-      polyols: 1.878
+      polyols: 3.591
       lactose: 0
     perServing:
-      fructan_g: 1.846
+      fructan_g: 1.839
       gos_g: 0.022
       excessFructose_g: 5.705
       lactose_g: 0
-      sorbitol_g: 0.503
-      mannitol_g: 0.248
+      sorbitol_g: 0.7
+      mannitol_g: 0.737
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -241,6 +241,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

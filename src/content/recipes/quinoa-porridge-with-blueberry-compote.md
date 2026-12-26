@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1709
-    protein_g: 12.6
-    fat_g: 7.6
-    satFat_g: 0.8
-    carbs_g: 76.2
-    fiber_g: 7.4
-    sugar_g: 22.8
+    energyKcal: 389
+    energyKj: 1628
+    protein_g: 12
+    fat_g: 7.1
+    satFat_g: 0.7
+    carbs_g: 71.4
+    fiber_g: 7
+    sugar_g: 21.5
     sodium_mg: 194
-    availableCarb_g: 68.7
+    availableCarb_g: 64.4
   glycemic:
     gi: 53
-    gl: 36
+    gl: 34
     giBand: low
     glBand: high
     glBasis: portion
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 39.1
-    lim: 9.1
+    nrf: 30.9
+    nr: 40.4
+    lim: 9.5
     penalties:
-      satFat: 1
-      freeSugar: 6
-      sodium: 2.1
+      satFat: 0.9
+      freeSugar: 6.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 70
+        pct: 68
       - name: "honey"
-        pct: 11
+        pct: 13
       - name: "almond milk"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,8 +171,8 @@ nutrition:
     pantothenicAcid: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 90.2
-    ultraProcessedPct: 9.8
+    minimallyProcessedPct: 89.7
+    ultraProcessedPct: 10.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -198,7 +198,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

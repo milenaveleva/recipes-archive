@@ -95,8 +95,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2184
+    energyKcal: 507
+    energyKj: 2122
     protein_g: 10.4
     fat_g: 2.4
     satFat_g: 0.6
@@ -120,27 +120,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 74.6
-    nr: 88
-    lim: 13.4
+    nrf: 76.8
+    nr: 90.6
+    lim: 13.8
     penalties:
       satFat: 0.5
-      freeSugar: 11
-      sodium: 1.8
+      freeSugar: 11.3
+      sodium: 1.9
     coverage: 0.99
     energySources:
       - name: "bananas"
-        pct: 40
+        pct: 44
       - name: "wild blueberries"
-        pct: 34
+        pct: 29
       - name: "fresh orange juice"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,18 +172,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.997
+    load: 15.166
     ratios:
       oligos: 4.752
       fructose: 12.621
-      polyols: 0
+      polyols: 0.169
       lactose: 0
     perServing:
       fructan_g: 0.97
       gos_g: 0.007
       excessFructose_g: 1.893
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.034
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -193,6 +193,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

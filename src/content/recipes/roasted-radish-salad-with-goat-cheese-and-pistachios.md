@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g goat cheese
@@ -72,9 +72,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp honey
@@ -112,11 +112,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1840
-    protein_g: 13.1
-    fat_g: 37.7
-    satFat_g: 9.9
+    energyKcal: 434
+    energyKj: 1814
+    protein_g: 13
+    fat_g: 36.8
+    satFat_g: 10.1
     carbs_g: 15.2
     fiber_g: 5.1
     sugar_g: 8.5
@@ -137,37 +137,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 3
     band: low
-    nrf: 21.3
+    nrf: 21
     nr: 36.4
-    lim: 15.1
+    lim: 15.5
     penalties:
-      satFat: 11.3
+      satFat: 11.7
       freeSugar: 1.4
-      sodium: 2.3
-    coverage: 1
+      sodium: 2.4
+    coverage: 0.98
     energySources:
+      - name: "goat cheese"
+        pct: 27
       - name: "pistachios"
         pct: 27
-      - name: "goat cheese"
-        pct: 26
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 44
-    vitK: 34
+    vitK: 33
     vitB6: 30
     vitC: 27
     manganese: 25
-    vitE: 21
+    vitE: 19
     thiamin: 18
     folate: 18
     phosphorus: 18
@@ -181,7 +181,7 @@ nutrition:
     pantothenicAcid: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 73.8
+    minimallyProcessedPct: 73.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,19 +189,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.527
+    load: 8.33
     ratios:
       oligos: 7.036
       fructose: 1.456
-      polyols: 0.911
+      polyols: 0.516
       lactose: 0.616
     perServing:
       fructan_g: 0.826
       gos_g: 0.912
       excessFructose_g: 0.218
       lactose_g: 0.616
-      sorbitol_g: 0.214
-      mannitol_g: 0.15
+      sorbitol_g: 0.103
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

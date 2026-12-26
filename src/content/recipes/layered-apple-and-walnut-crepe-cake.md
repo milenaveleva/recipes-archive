@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 49.2844044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 600 g apples
@@ -132,10 +132,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 665
-    energyKj: 2781
+    energyKj: 2782
     protein_g: 15.9
-    fat_g: 30.5
-    satFat_g: 3.9
+    fat_g: 30.4
+    satFat_g: 4
     carbs_g: 85.8
     fiber_g: 8.2
     sugar_g: 42
@@ -156,17 +156,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 12.2
-    nr: 23.9
-    lim: 11.7
+    nrf: 11.9
+    nr: 23.7
+    lim: 11.8
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 8.2
       sodium: 0.6
     coverage: 1
@@ -174,7 +174,7 @@ nutrition:
       - name: "walnuts"
         pct: 27
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,38 +184,38 @@ nutrition:
     copper: 36
     selenium: 34
     magnesium: 26
-    iron: 25
+    iron: 24
     phosphorus: 20
     thiamin: 18
     zinc: 18
-    vitE: 16
     riboflavin: 16
+    vitE: 15
     niacin: 14
     choline: 14
     pantothenicAcid: 13
-    vitB6: 12
+    vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 82.4
+    ultraProcessedPct: 7.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.805
+    load: 34.484
     ratios:
       oligos: 4.439
       fructose: 30.055
-      polyols: 1.5
+      polyols: 2.179
       lactose: 0.06
     perServing:
       fructan_g: 0.835
       gos_g: 0.342
       excessFructose_g: 4.508
       lactose_g: 0.06
-      sorbitol_g: 0.3
+      sorbitol_g: 0.436
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -224,7 +224,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

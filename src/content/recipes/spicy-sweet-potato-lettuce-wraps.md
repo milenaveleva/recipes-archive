@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1166
+    energyKcal: 283
+    energyKj: 1184
     protein_g: 5.4
     fat_g: 1
     satFat_g: 0.1
@@ -123,23 +123,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 97.9
-    nr: 104.2
-    lim: 6.3
+    nrf: 96.4
+    nr: 102.6
+    lim: 6.2
     penalties:
       satFat: 0.2
-      freeSugar: 4.3
+      freeSugar: 4.2
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 82
+        pct: 81
       - name: "raw honey"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

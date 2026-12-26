@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 ml lemon juice
@@ -119,19 +119,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 641
-    energyKj: 2682
-    protein_g: 19.7
-    fat_g: 29.6
-    satFat_g: 3.5
-    carbs_g: 80.9
-    fiber_g: 11.8
-    sugar_g: 15.5
-    sodium_mg: 196
-    availableCarb_g: 69.1
+    energyKcal: 624
+    energyKj: 2610
+    protein_g: 19
+    fat_g: 29.1
+    satFat_g: 3.7
+    carbs_g: 77.4
+    fiber_g: 11.7
+    sugar_g: 15.3
+    sodium_mg: 195
+    availableCarb_g: 65.7
   glycemic:
     gi: 49
-    gl: 34
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -149,19 +149,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 44.4
-    lim: 5.1
+    nrf: 40.3
+    nr: 45.6
+    lim: 5.4
     penalties:
-      satFat: 2.7
-      freeSugar: 1
-      sodium: 1.3
+      satFat: 2.9
+      freeSugar: 1.1
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 19
       - name: "walnuts"
@@ -169,7 +169,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 171
+    vitK: 170
     manganese: 126
     copper: 94
     magnesium: 49
@@ -180,7 +180,7 @@ nutrition:
     vitB6: 37
     riboflavin: 36
     zinc: 34
-    vitE: 31
+    vitE: 33
     iron: 29
     pantothenicAcid: 21
     potassium: 20
@@ -202,7 +202,7 @@ nutrition:
     ratios:
       oligos: 2.28
       fructose: 1.631
-      polyols: 0.48
+      polyols: 0.481
       lactose: 0
     perServing:
       fructan_g: 0.265

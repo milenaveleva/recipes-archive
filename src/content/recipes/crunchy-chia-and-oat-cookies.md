@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g rolled oats
@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 75 ml lemon juice
@@ -100,16 +100,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 845
-    protein_g: 4
-    fat_g: 9.4
-    satFat_g: 1.3
-    carbs_g: 27.2
+    energyKcal: 200
+    energyKj: 837
+    protein_g: 3.9
+    fat_g: 9.3
+    satFat_g: 1.4
+    carbs_g: 26.8
     fiber_g: 3.1
     sugar_g: 8.9
     sodium_mg: 106
-    availableCarb_g: 24.1
+    availableCarb_g: 23.7
   glycemic:
     gi: 63
     gl: 15
@@ -131,26 +131,27 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.1
-    nr: 25.2
-    lim: 14.1
+    nrf: 10.7
+    nr: 25.3
+    lim: 14.6
     penalties:
-      satFat: 3.2
-      freeSugar: 8.6
+      satFat: 3.6
+      freeSugar: 8.7
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 29
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 29
-    copper: 11
+    manganese: 38
+    copper: 15
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -160,15 +161,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.182
+    load: 4.188
     ratios:
-      oligos: 1.061
+      oligos: 1.073
       fructose: 3.651
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.22
-      gos_g: 0.097
+      fructan_g: 0.225
+      gos_g: 0.096
       excessFructose_g: 0.548
       lactose_g: 0
       sorbitol_g: 0
@@ -180,7 +181,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -188,8 +188,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

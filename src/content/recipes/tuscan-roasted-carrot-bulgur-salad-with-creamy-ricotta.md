@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: juice and zest of 1 organic lemon
@@ -110,24 +110,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 603
-    energyKj: 2525
-    protein_g: 18.3
-    fat_g: 26.6
-    satFat_g: 6.4
-    carbs_g: 79.5
-    fiber_g: 10.1
+    energyKcal: 596
+    energyKj: 2494
+    protein_g: 17.9
+    fat_g: 26.4
+    satFat_g: 6.6
+    carbs_g: 76.6
+    fiber_g: 9.8
     sugar_g: 10.7
-    sodium_mg: 137
-    availableCarb_g: 69.4
+    sodium_mg: 136
+    availableCarb_g: 66.8
   glycemic:
     gi: 54
-    gl: 37
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 17
   nutriScore:
     grade: B
     points: 1
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 49.4
-    lim: 7.9
+    nrf: 41.8
+    nr: 50
+    lim: 8.1
     penalties:
-      satFat: 5.3
-      freeSugar: 1.5
+      satFat: 5.6
+      freeSugar: 1.6
       sodium: 1
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 46
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 20
       - name: "ricotta"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -168,8 +168,8 @@ nutrition:
     phosphorus: 36
     zinc: 36
     vitK: 35
+    vitE: 22
     iron: 22
-    vitE: 20
     thiamin: 19
     riboflavin: 19
     vitB12: 18
@@ -181,7 +181,7 @@ nutrition:
     vitC: 13
     folate: 13
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 87.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,19 +189,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.297
+    load: 8.239
     ratios:
-      oligos: 5.759
+      oligos: 5.77
       fructose: 1.942
-      polyols: 1
+      polyols: 2.861
       lactose: 0.135
     perServing:
-      fructan_g: 1.185
+      fructan_g: 1.187
       gos_g: 0.414
       excessFructose_g: 0.291
       lactose_g: 0.135
-      sorbitol_g: 0
-      mannitol_g: 0.2
+      sorbitol_g: 0.107
+      mannitol_g: 1.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -212,7 +212,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

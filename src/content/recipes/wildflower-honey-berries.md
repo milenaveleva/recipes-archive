@@ -20,7 +20,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 125 g raspberries
@@ -58,15 +58,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 803
+    energyKcal: 179
+    energyKj: 747
     protein_g: 2.3
-    fat_g: 1.1
-    satFat_g: 0.1
+    fat_g: 1
+    satFat_g: 0
     carbs_g: 47.4
-    fiber_g: 12.5
-    sugar_g: 32.3
-    sodium_mg: 5
+    fiber_g: 12.6
+    sugar_g: 32.8
+    sodium_mg: 4
     availableCarb_g: 31.6
   glycemic:
     gi: 54
@@ -75,7 +75,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -4
@@ -83,37 +83,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 75.8
-    nr: 94.2
-    lim: 18.4
+    score: 9
+    band: excellent
+    nrf: 89.9
+    nr: 109.6
+    lim: 19.7
     penalties:
       satFat: 0.1
-      freeSugar: 18.1
+      freeSugar: 19.5
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw wildflower honey"
-        pct: 34
+        pct: 39
       - name: "wild blueberries"
-        pct: 21
+        pct: 19
       - name: "raspberries"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 139
-    vitC: 86
+    vitC: 100
     copper: 25
     vitK: 17
-    vitE: 12
     folate: 12
     zinc: 12
+    vitE: 11
     niacin: 10
     pantothenicAcid: 10
     magnesium: 10
@@ -126,18 +126,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.619
+    load: 18.807
     ratios:
       oligos: 0
-      fructose: 13.835
-      polyols: 8.784
+      fructose: 12.085
+      polyols: 6.721
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 2.075
+      excessFructose_g: 1.813
       lactose_g: 0
-      sorbitol_g: 3.451
+      sorbitol_g: 2.626
       mannitol_g: 0.063
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

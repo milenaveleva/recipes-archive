@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 29
-    energyKj: 123
+    energyKcal: 32
+    energyKj: 134
     protein_g: 0.3
     fat_g: 0.2
     satFat_g: 0
@@ -89,25 +89,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 1
     band: poor
-    nrf: -21.5
-    nr: 24.2
-    lim: 45.8
+    nrf: -19.7
+    nr: 22.2
+    lim: 42
     penalties:
       satFat: 0.3
-      freeSugar: 45.3
+      freeSugar: 41.6
       sodium: 0.1
     coverage: 1
     energySources:
@@ -115,6 +115,8 @@ nutrition:
         pct: 82
       - name: "mustard powder"
         pct: 9
+      - name: "lemon juice"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -128,7 +130,7 @@ nutrition:
     lowFodmap: false
     load: 3.006
     ratios:
-      oligos: 0.212
+      oligos: 0.211
       fructose: 2.9
       polyols: 0
       lactose: 0

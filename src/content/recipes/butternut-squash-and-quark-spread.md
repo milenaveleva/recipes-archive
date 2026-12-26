@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 slices whole-wheat sourdough bread (160 g)
@@ -81,11 +81,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1931
+    energyKcal: 468
+    energyKj: 1957
     protein_g: 18
-    fat_g: 26.3
-    satFat_g: 7.2
+    fat_g: 26.2
+    satFat_g: 7.4
     carbs_g: 43.4
     fiber_g: 7
     sugar_g: 8.2
@@ -113,11 +113,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 66
-    nr: 76.4
-    lim: 10.5
+    nrf: 65.2
+    nr: 75.8
+    lim: 10.6
     penalties:
-      satFat: 7.8
+      satFat: 7.9
       freeSugar: 0.6
       sodium: 2
     coverage: 1
@@ -125,15 +125,15 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "slices whole-wheat sourdough bread"
-        pct: 22
-      - name: "quark"
         pct: 21
+      - name: "butternut squash"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 114
     manganese: 75
-    vitE: 41
+    vitE: 43
     copper: 41
     vitC: 40
     magnesium: 39
@@ -148,10 +148,10 @@ nutrition:
     calcium: 18
     folate: 17
     zinc: 16
-    vitK: 15
+    vitK: 14
   processing:
-    minimallyProcessedPct: 78.2
-    ultraProcessedPct: 21.8
+    minimallyProcessedPct: 79.5
+    ultraProcessedPct: 20.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -175,6 +175,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

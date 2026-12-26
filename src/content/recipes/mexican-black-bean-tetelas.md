@@ -59,7 +59,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -132,16 +132,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2222
-    protein_g: 17.8
+    energyKcal: 519
+    energyKj: 2173
+    protein_g: 17.7
     fat_g: 16.8
-    satFat_g: 4.8
-    carbs_g: 80.4
+    satFat_g: 4.9
+    carbs_g: 79.7
     fiber_g: 10.9
     sugar_g: 2.3
     sodium_mg: 483
-    availableCarb_g: 69.4
+    availableCarb_g: 68.8
   glycemic:
     gi: 53
     gl: 36
@@ -152,31 +152,31 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
-    coverage: 0.7
+    coverage: 0.71
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 34.8
-    lim: 10.4
+    nrf: 24.7
+    nr: 35.3
+    lim: 10.6
     penalties:
-      satFat: 6.4
+      satFat: 6.6
       freeSugar: 0
       sodium: 4
-    coverage: 0.7
+    coverage: 0.71
     energySources:
       - name: "masa harina"
         pct: 52
       - name: "black beans"
-        pct: 17
+        pct: 16
       - name: "feta"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,12 +197,11 @@ nutrition:
     vitB12: 18
     potassium: 14
     niacin: 12
-    vitE: 10
     pantothenicAcid: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 84.1
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 83.9
+    ultraProcessedPct: 3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -226,7 +225,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

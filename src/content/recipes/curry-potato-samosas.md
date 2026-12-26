@@ -136,16 +136,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 476
-    protein_g: 1.9
+    energyKcal: 108
+    energyKj: 453
+    protein_g: 1.8
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 26.7
-    fiber_g: 1.9
+    carbs_g: 25.9
+    fiber_g: 1.8
     sugar_g: 1.2
     sodium_mg: 87
-    availableCarb_g: 24.8
+    availableCarb_g: 24.1
   glycemic:
     gi: 66
     gl: 16
@@ -153,7 +153,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 44
   nutriScore:
     grade: B
     points: 1
@@ -168,21 +168,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 36.8
-    lim: 3.6
+    nrf: 34.3
+    nr: 38.1
+    lim: 3.8
     penalties:
       satFat: 0.2
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "potato starch"
-        pct: 44
+        pct: 47
       - name: "potatoes"
-        pct: 38
+        pct: 37
       - name: "finely chopped potato"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -190,7 +190,7 @@ nutrition:
     vitB6: 13
     copper: 12
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,13 +200,13 @@ nutrition:
     lowFodmap: false
     load: 1.766
     ratios:
-      oligos: 1.719
-      fructose: 0.093
+      oligos: 1.72
+      fructose: 0.091
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.328
-      gos_g: 0.016
+      gos_g: 0.017
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
@@ -215,14 +215,14 @@ nutrition:
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

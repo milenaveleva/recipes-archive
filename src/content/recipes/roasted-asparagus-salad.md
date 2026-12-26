@@ -65,7 +65,7 @@ ingredients:
     note: optional
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -77,11 +77,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
+    energyKcal: 168
+    energyKj: 702
     protein_g: 9
     fat_g: 8.6
-    satFat_g: 0.8
+    satFat_g: 0.9
     carbs_g: 17.7
     fiber_g: 8.2
     sugar_g: 8
@@ -109,13 +109,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 161.3
-    nr: 168
-    lim: 6.7
+    nrf: 153.4
+    nr: 159.9
+    lim: 6.5
     penalties:
-      satFat: 2.7
+      satFat: 2.6
       freeSugar: 0.7
-      sodium: 3.3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "pine nuts"
@@ -154,19 +154,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.255
+    load: 19.159
     ratios:
-      oligos: 16.204
+      oligos: 16.096
       fructose: 5.337
-      polyols: 0.765
+      polyols: 0.79
       lactose: 0
     perServing:
-      fructan_g: 3.248
+      fructan_g: 3.226
       gos_g: 0.014
       excessFructose_g: 0.801
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.153
+      mannitol_g: 0.158
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

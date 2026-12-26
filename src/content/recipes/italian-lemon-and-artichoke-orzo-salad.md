@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 30 g pine nuts
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp black pepper
@@ -115,24 +115,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 549
-    energyKj: 2298
-    protein_g: 21.4
+    energyKcal: 552
+    energyKj: 2311
+    protein_g: 21.5
     fat_g: 24.5
-    satFat_g: 7.2
-    carbs_g: 68.6
-    fiber_g: 11.4
-    sugar_g: 5
-    sodium_mg: 201
-    availableCarb_g: 57.2
+    satFat_g: 7.3
+    carbs_g: 67
+    fiber_g: 11.2
+    sugar_g: 5.4
+    sodium_mg: 200
+    availableCarb_g: 55.8
   glycemic:
-    gi: 47
-    gl: 27
+    gi: 46
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33
-    nr: 41.2
-    lim: 8.2
+    nrf: 34.3
+    nr: 42.6
+    lim: 8.3
     penalties:
-      satFat: 6.5
+      satFat: 6.6
       freeSugar: 0.1
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 51
+        pct: 50
       - name: "mini mozzarella balls"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,20 +173,20 @@ nutrition:
     niacin: 35
     phosphorus: 35
     vitK: 33
-    vitC: 27
+    vitC: 30
     riboflavin: 27
     vitB12: 27
     thiamin: 26
     folate: 25
+    vitE: 22
     pantothenicAcid: 21
-    iron: 21
+    iron: 20
     vitB6: 19
-    vitE: 18
+    vitA: 17
     calcium: 15
-    vitA: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -194,14 +194,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.152
+    load: 31.031
     ratios:
-      oligos: 30.451
+      oligos: 30.33
       fructose: 1.402
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 4.843
+      fructan_g: 4.819
       gos_g: 1.321
       excessFructose_g: 0.21
       lactose_g: 0
@@ -216,6 +216,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

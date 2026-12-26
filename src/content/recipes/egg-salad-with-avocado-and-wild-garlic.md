@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 20 g pea shoots
@@ -103,24 +103,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 772
+    energyKcal: 182
+    energyKj: 762
     protein_g: 8.1
     fat_g: 9.3
-    satFat_g: 2.5
-    carbs_g: 17.5
-    fiber_g: 2.4
+    satFat_g: 2.6
+    carbs_g: 17.9
+    fiber_g: 2.8
     sugar_g: 0.6
     sodium_mg: 215
-    availableCarb_g: 15
+    availableCarb_g: 15.1
   glycemic:
-    gi: 65
+    gi: 64
     gl: 10
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: C
     points: 3
@@ -134,11 +134,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 38.7
-    lim: 12
+    nrf: 27.7
+    nr: 40
+    lim: 12.3
     penalties:
-      satFat: 6.9
+      satFat: 7
       freeSugar: 0.1
       sodium: 5.1
     coverage: 1
@@ -148,7 +148,7 @@ nutrition:
       - name: "eggs"
         pct: 29
       - name: "ripe avocado"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -165,7 +165,7 @@ nutrition:
     niacin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 56.3
+    minimallyProcessedPct: 57
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -193,7 +193,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

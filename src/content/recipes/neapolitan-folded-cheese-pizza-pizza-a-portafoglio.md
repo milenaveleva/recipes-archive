@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g mozzarella
@@ -95,11 +95,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1129
-    energyKj: 4724
-    protein_g: 57.7
+    energyKcal: 1092
+    energyKj: 4568
+    protein_g: 56
     fat_g: 50.4
-    satFat_g: 24.1
+    satFat_g: 24.3
     carbs_g: 112
     fiber_g: 16.7
     sugar_g: 2.4
@@ -126,17 +126,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 37.7
-    lim: 14.5
+    nrf: 23.7
+    nr: 38.8
+    lim: 15.2
     penalties:
-      satFat: 10.7
+      satFat: 11.1
       freeSugar: 0.2
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 49
+        pct: 48
       - name: "mozzarella"
         pct: 17
       - name: "smoked parenica cheese"
@@ -160,12 +160,12 @@ nutrition:
     folate: 31
     vitB6: 30
     pantothenicAcid: 29
-    vitK: 28
-    vitE: 23
+    vitK: 27
+    vitE: 25
     potassium: 15
     choline: 10
   processing:
-    minimallyProcessedPct: 61
+    minimallyProcessedPct: 60.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -173,17 +173,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.445
+    load: 7.52
     ratios:
       oligos: 7.162
       fructose: 0.536
       polyols: 0
-      lactose: 0.03
+      lactose: 0.18
     perServing:
       fructan_g: 1.613
       gos_g: 0.536
       excessFructose_g: 0.08
-      lactose_g: 0.03
+      lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -192,7 +192,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

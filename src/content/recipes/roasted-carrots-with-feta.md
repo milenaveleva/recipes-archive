@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp garlic granules
@@ -116,15 +116,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1617
+    energyKcal: 385
+    energyKj: 1610
     protein_g: 13
     fat_g: 25.5
-    satFat_g: 9.3
+    satFat_g: 9.5
     carbs_g: 29.6
     fiber_g: 7.7
     sugar_g: 15.1
-    sodium_mg: 1831
+    sodium_mg: 1830
     availableCarb_g: 21.9
   glycemic:
     gi: 39
@@ -148,21 +148,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.5
-    nr: 104.6
-    lim: 34.1
+    nrf: 70.9
+    nr: 105.5
+    lim: 34.5
     penalties:
-      satFat: 12
+      satFat: 12.3
       freeSugar: 1.5
-      sodium: 20.6
+      sodium: 20.7
     coverage: 1
     energySources:
       - name: "feta"
         pct: 35
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "carrots"
-        pct: 27
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,7 +171,7 @@ nutrition:
     riboflavin: 48
     vitB6: 36
     vitB12: 35
-    vitE: 27
+    vitE: 29
     manganese: 26
     pantothenicAcid: 25
     phosphorus: 24
@@ -187,7 +187,7 @@ nutrition:
     magnesium: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 62.1
+    minimallyProcessedPct: 61.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -195,27 +195,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.157
+    load: 11.181
     ratios:
-      oligos: 5.191
+      oligos: 5.22
       fructose: 1.405
-      polyols: 2.513
+      polyols: 7.159
       lactose: 0.015
     perServing:
-      fructan_g: 1.016
+      fructan_g: 1.022
       gos_g: 0.048
       excessFructose_g: 0.211
       lactose_g: 0.015
-      sorbitol_g: 0.003
-      mannitol_g: 0.5
+      sorbitol_g: 0.271
+      mannitol_g: 2.593
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

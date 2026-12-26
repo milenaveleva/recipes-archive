@@ -36,8 +36,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 13
-    energyKj: 56
+    energyKcal: 14
+    energyKj: 57
     protein_g: 0.2
     fat_g: 0.3
     satFat_g: 0
@@ -67,9 +67,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.1
-    nr: 20.9
-    lim: 5.8
+    nrf: 14.9
+    nr: 20.6
+    lim: 5.7
     penalties:
       satFat: 1.8
       freeSugar: 0.7
@@ -77,12 +77,12 @@ nutrition:
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 97
+        pct: 96
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 3.2
-    ultraProcessedPct: 96.8
+    minimallyProcessedPct: 4.3
+    ultraProcessedPct: 95.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

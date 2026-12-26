@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 40 g honey
@@ -55,8 +55,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 784
+    energyKcal: 188
+    energyKj: 788
     protein_g: 1.7
     fat_g: 15.7
     satFat_g: 10.1
@@ -80,14 +80,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -12.7
-    nr: 21.3
+    nrf: -12.6
+    nr: 21.4
     lim: 34
     penalties:
       satFat: 26.9
@@ -98,7 +98,7 @@ nutrition:
       - name: "desiccated coconut"
         pct: 44
       - name: "dark chocolate"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -107,8 +107,8 @@ nutrition:
     copper: 31
     manganese: 24
   processing:
-    minimallyProcessedPct: 68.1
-    ultraProcessedPct: 31.9
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 30.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -133,6 +133,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

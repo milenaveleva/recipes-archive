@@ -88,16 +88,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 787
-    protein_g: 7.7
-    fat_g: 9.4
+    energyKcal: 180
+    energyKj: 755
+    protein_g: 7.5
+    fat_g: 9.3
     satFat_g: 1
-    carbs_g: 20.7
-    fiber_g: 6.4
+    carbs_g: 19.9
+    fiber_g: 6.3
     sugar_g: 0.4
     sodium_mg: 5
-    availableCarb_g: 14.3
+    availableCarb_g: 13.6
   glycemic:
     gi: 50
     gl: 7
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.3
-    nr: 54.7
-    lim: 4.5
+    nrf: 52
+    nr: 56.7
+    lim: 4.6
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0
       sodium: 0.1
     coverage: 0.61
     energySources:
       - name: "steel-cut oats"
-        pct: 40
-      - name: "sunflower seeds"
-        pct: 18
+        pct: 37
       - name: "whole flax seeds"
-        pct: 17
+        pct: 18
+      - name: "pumpkin seeds"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -175,7 +175,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

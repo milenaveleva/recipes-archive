@@ -67,16 +67,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3095
+    energyKcal: 730
+    energyKj: 3054
     protein_g: 41.4
     fat_g: 44.8
     satFat_g: 24
-    carbs_g: 43.5
+    carbs_g: 43.9
     fiber_g: 7.4
     sugar_g: 12.4
     sodium_mg: 2862
-    availableCarb_g: 36
+    availableCarb_g: 36.5
   glycemic:
     gi: 42
     gl: 15
@@ -99,18 +99,18 @@ nutrition:
     score: 1
     band: poor
     nrf: 0.5
-    nr: 35.7
-    lim: 35.2
+    nr: 36.2
+    lim: 35.7
     penalties:
-      satFat: 16.2
+      satFat: 16.4
       freeSugar: 2.2
-      sodium: 16.8
+      sodium: 17
     coverage: 0.68
     energySources:
       - name: "plain cream cheese"
-        pct: 47
+        pct: 48
       - name: "whole-wheat tortillas or lavash breads"
-        pct: 27
+        pct: 26
       - name: "smoked salmon"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -135,7 +135,7 @@ nutrition:
     manganese: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 5.9
+    minimallyProcessedPct: 6.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -147,7 +147,7 @@ nutrition:
     ratios:
       oligos: 1.207
       fructose: 2.506
-      polyols: 0.001
+      polyols: 0.002
       lactose: 3.564
     perServing:
       fructan_g: 0.212

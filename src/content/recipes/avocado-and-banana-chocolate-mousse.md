@@ -82,16 +82,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 970
+    energyKcal: 238
+    energyKj: 996
     protein_g: 4.3
     fat_g: 13
     satFat_g: 2.9
-    carbs_g: 28.5
-    fiber_g: 6.5
+    carbs_g: 29.9
+    fiber_g: 7.8
     sugar_g: 14.9
     sodium_mg: 10
-    availableCarb_g: 22
+    availableCarb_g: 22.1
   glycemic:
     gi: 50
     gl: 11
@@ -102,7 +102,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 41.6
-    lim: 9
+    nrf: 33.7
+    nr: 42.5
+    lim: 8.8
     penalties:
-      satFat: 6.2
-      freeSugar: 2.6
+      satFat: 6
+      freeSugar: 2.5
       sodium: 0.2
     coverage: 0.99
     energySources:
       - name: "ripe avocado"
         pct: 52
       - name: "banana"
-        pct: 26
+        pct: 27
       - name: "Greek yogurt"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,25 +152,24 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.359
+    load: 2.474
     ratios:
       oligos: 1.144
-      fructose: 1.558
-      polyols: 0
-      lactose: 0.456
+      fructose: 1.504
+      polyols: 0.048
+      lactose: 0.7
     perServing:
       fructan_g: 0.229
       gos_g: 0
-      excessFructose_g: 0.234
-      lactose_g: 0.456
-      sorbitol_g: 0
+      excessFructose_g: 0.226
+      lactose_g: 0.7
+      sorbitol_g: 0.01
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

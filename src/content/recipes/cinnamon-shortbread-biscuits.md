@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 75 g whole-wheat flour
@@ -59,11 +59,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 351
+    energyKcal: 83
+    energyKj: 348
     protein_g: 1.4
     fat_g: 5.2
-    satFat_g: 0.7
+    satFat_g: 0.8
     carbs_g: 8.2
     fiber_g: 1
     sugar_g: 1.7
@@ -90,21 +90,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 21.4
-    lim: 8.2
+    nrf: 13.5
+    nr: 22.3
+    lim: 8.8
     penalties:
-      satFat: 4.3
+      satFat: 4.9
       freeSugar: 3.9
       sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 52
+        pct: 53
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 38
       - name: "honey"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -118,7 +118,7 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.909
+    load: 0.91
     ratios:
       oligos: 0.434
       fructose: 0.692
@@ -137,6 +137,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

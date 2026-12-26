@@ -70,16 +70,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 720
+    energyKcal: 173
+    energyKj: 725
     protein_g: 4.6
     fat_g: 12.2
     satFat_g: 2.5
-    carbs_g: 10.8
+    carbs_g: 10.7
     fiber_g: 0
     sugar_g: 7.7
     sodium_mg: 33
-    availableCarb_g: 10.8
+    availableCarb_g: 10.7
   glycemic:
     gi: 53
     gl: 6
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.2
-    nr: 30.7
-    lim: 14.5
+    nrf: 16.1
+    nr: 30.5
+    lim: 14.4
     penalties:
-      satFat: 7.3
-      freeSugar: 6.4
+      satFat: 7.2
+      freeSugar: 6.3
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 44
       - name: "egg yolks"
-        pct: 32
+        pct: 31
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

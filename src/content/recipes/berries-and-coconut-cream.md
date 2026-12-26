@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: ½ cup coconut cream, scooped from 2 chilled cans of full-fat coconut milk
@@ -96,7 +96,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 1 g mint leaves, fresh, minced
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1430
+    energyKcal: 343
+    energyKj: 1434
     protein_g: 5.1
-    fat_g: 22.1
+    fat_g: 22
     satFat_g: 18.5
-    carbs_g: 38.7
-    fiber_g: 12.7
-    sugar_g: 23.4
-    sodium_mg: 6
-    availableCarb_g: 22.8
+    carbs_g: 38.6
+    fiber_g: 12.8
+    sugar_g: 23.8
+    sodium_mg: 5
+    availableCarb_g: 22.6
   glycemic:
     gi: 41
     gl: 9
@@ -142,32 +142,32 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.2
-    nr: 64.1
-    lim: 28.9
+    nrf: 38.8
+    nr: 67.6
+    lim: 28.8
     penalties:
-      satFat: 27.1
+      satFat: 27
       freeSugar: 1.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "coconut cream"
-        pct: 58
+        pct: 61
       - name: "blueberries"
         pct: 13
       - name: "raspberries"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 98
+    vitC: 112
     manganese: 97
     copper: 55
     vitK: 29
-    vitE: 17
     folate: 17
     iron: 16
     pantothenicAcid: 15
+    vitE: 14
     magnesium: 14
     niacin: 13
     potassium: 13
@@ -175,7 +175,7 @@ nutrition:
     phosphorus: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 42.1
+    minimallyProcessedPct: 38.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -183,29 +183,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.584
+    load: 11.763
     ratios:
-      oligos: 0.716
-      fructose: 6.443
-      polyols: 8.784
+      oligos: 0.713
+      fructose: 4.685
+      polyols: 6.721
       lactose: 0
     perServing:
       fructan_g: 0.176
       gos_g: 0.037
-      excessFructose_g: 0.966
+      excessFructose_g: 0.703
       lactose_g: 0
-      sorbitol_g: 3.451
+      sorbitol_g: 2.626
       mannitol_g: 0.063
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

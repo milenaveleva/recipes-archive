@@ -47,7 +47,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 2/3 tbsp olive oil
@@ -56,7 +56,7 @@ ingredients:
     item: olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 sprigs thyme, fresh, leaves picked
@@ -96,24 +96,24 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 812
-    protein_g: 9.8
+    energyKcal: 190
+    energyKj: 794
+    protein_g: 9.6
     fat_g: 13.8
-    satFat_g: 5.4
+    satFat_g: 5.5
     carbs_g: 8.4
     fiber_g: 2.2
     sugar_g: 2.5
-    sodium_mg: 342
-    availableCarb_g: 5.2
+    sodium_mg: 341
+    availableCarb_g: 5.3
   glycemic:
-    gi: 21
+    gi: 22
     gl: 1
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 51
   nutriScore:
     grade: C
     points: 4
@@ -127,19 +127,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.9
-    nr: 53.5
-    lim: 21.6
+    nrf: 31.7
+    nr: 54.1
+    lim: 22.3
     penalties:
-      satFat: 14
+      satFat: 14.5
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "blue cheese"
         pct: 33
       - name: "eggs"
-        pct: 28
+        pct: 27
       - name: "olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,29 +156,28 @@ nutrition:
     calcium: 12
     zinc: 12
     vitB6: 11
-    vitE: 10
   processing:
-    minimallyProcessedPct: 66.9
+    minimallyProcessedPct: 66.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.251
+    load: 3.789
     ratios:
-      oligos: 0.449
-      fructose: 0.292
-      polyols: 2.735
+      oligos: 0.451
+      fructose: 0.583
+      polyols: 2.981
       lactose: 0
     perServing:
       fructan_g: 0.077
       gos_g: 0.013
-      excessFructose_g: 0.044
+      excessFructose_g: 0.087
       lactose_g: 0
-      sorbitol_g: 0.101
-      mannitol_g: 0.993
+      sorbitol_g: 0.074
+      mannitol_g: 1.118
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -186,9 +185,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -184,19 +184,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1379
-    protein_g: 14
+    energyKcal: 332
+    energyKj: 1388
+    protein_g: 13.8
     fat_g: 12.7
     satFat_g: 2.1
-    carbs_g: 47.3
-    fiber_g: 10.3
-    sugar_g: 25.5
+    carbs_g: 46.6
+    fiber_g: 10
+    sugar_g: 25.3
     sodium_mg: 35
-    availableCarb_g: 34.5
+    availableCarb_g: 34.2
   glycemic:
     gi: 51
-    gl: 18
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -209,26 +209,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 8
     band: high
-    nrf: 70.8
-    nr: 84.6
-    lim: 13.8
+    nrf: 69.9
+    nr: 83.6
+    lim: 13.7
     penalties:
-      satFat: 3.2
-      freeSugar: 10.2
+      satFat: 3.1
+      freeSugar: 10.1
       sodium: 0.5
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "pumpkin seeds"
-        pct: 28
+        pct: 29
       - name: "pomegranate molasses"
-        pct: 21
+        pct: 20
       - name: "tahini"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -248,11 +248,11 @@ nutrition:
     zinc: 25
     iron: 23
     potassium: 21
-    selenium: 18
+    selenium: 21
     choline: 17
     niacin: 16
   processing:
-    minimallyProcessedPct: 78.8
+    minimallyProcessedPct: 80.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -260,16 +260,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.403
+    load: 36.412
     ratios:
-      oligos: 5.784
-      fructose: 8.862
+      oligos: 5.797
+      fructose: 8.865
       polyols: 24.649
       lactose: 0
     perServing:
-      fructan_g: 0.991
+      fructan_g: 0.993
       gos_g: 0.347
-      excessFructose_g: 1.329
+      excessFructose_g: 1.33
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 4.93

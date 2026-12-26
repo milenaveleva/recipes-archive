@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 pinch black pepper
@@ -86,24 +86,24 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2588
-    protein_g: 43.3
-    fat_g: 42.6
-    satFat_g: 8.3
-    carbs_g: 14.3
+    energyKcal: 556
+    energyKj: 2325
+    protein_g: 41.2
+    fat_g: 37.2
+    satFat_g: 7.3
+    carbs_g: 14.9
     fiber_g: 2
     sugar_g: 12.3
     sodium_mg: 472
-    availableCarb_g: 12.3
+    availableCarb_g: 12.9
   glycemic:
-    gi: 33
+    gi: 32
     gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 67
   nutriScore:
     grade: B
     points: 1
@@ -116,23 +116,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
-    nrf: 28.6
-    nr: 41.5
-    lim: 12.9
+    score: 5
+    band: moderate
+    nrf: 32.3
+    nr: 45.8
+    lim: 13.5
     penalties:
-      satFat: 6.7
-      freeSugar: 2.9
-      sodium: 3.3
+      satFat: 6.5
+      freeSugar: 3.2
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 67
+        pct: 63
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 22
       - name: "honey"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,8 +141,8 @@ nutrition:
     selenium: 89
     vitD: 88
     vitB6: 78
+    vitE: 56
     pantothenicAcid: 55
-    vitE: 54
     phosphorus: 43
     vitC: 39
     thiamin: 39
@@ -165,11 +165,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.182
+    load: 6.181
     ratios:
-      oligos: 0.742
+      oligos: 0.738
       fructose: 5.81
-      polyols: 0.001
+      polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0.148
@@ -184,6 +184,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

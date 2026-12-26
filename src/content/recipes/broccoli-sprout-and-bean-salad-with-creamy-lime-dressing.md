@@ -202,16 +202,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1964
-    protein_g: 25.7
+    energyKcal: 462
+    energyKj: 1933
+    protein_g: 25.4
     fat_g: 15.7
     satFat_g: 1.6
-    carbs_g: 63.6
+    carbs_g: 62
     fiber_g: 14.1
-    sugar_g: 14.6
+    sugar_g: 14.5
     sodium_mg: 267
-    availableCarb_g: 49
+    availableCarb_g: 47.5
   glycemic:
     gi: 38
     gl: 18
@@ -219,7 +219,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -6
@@ -234,8 +234,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.4
-    nr: 65.7
+    nrf: 62.3
+    nr: 66.6
     lim: 4.3
     penalties:
       satFat: 1.7
@@ -244,11 +244,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 32
+        pct: 34
       - name: "kidney beans"
-        pct: 31
+        pct: 28
       - name: "chickpeas"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -271,7 +271,7 @@ nutrition:
     choline: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -279,11 +279,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.066
+    load: 11.008
     ratios:
       oligos: 9.965
       fructose: 0.605
-      polyols: 1.577
+      polyols: 1.461
       lactose: 0.019
     perServing:
       fructan_g: 1.628
@@ -291,12 +291,11 @@ nutrition:
       excessFructose_g: 0.091
       lactose_g: 0.019
       sorbitol_g: 0.101
-      mannitol_g: 0.53
+      mannitol_g: 0.484
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

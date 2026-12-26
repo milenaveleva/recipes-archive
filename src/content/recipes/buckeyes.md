@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp vanilla extract
@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 605
+    energyKcal: 155
+    energyKj: 648
     protein_g: 2.7
     fat_g: 10.4
     satFat_g: 2.6
@@ -93,26 +93,26 @@ nutrition:
     score: 1
     band: poor
     nrf: 1.6
-    nr: 20.8
-    lim: 19.2
+    nr: 19.7
+    lim: 18.1
     penalties:
-      satFat: 8.9
-      freeSugar: 10.2
+      satFat: 8.5
+      freeSugar: 9.5
       sodium: 0.1
     coverage: 0.68
     energySources:
       - name: "creamy peanut butter"
-        pct: 43
+        pct: 42
       - name: "semisweet chocolate"
-        pct: 30
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 70.5
-    ultraProcessedPct: 29.5
-    band: minimally-processed
+    minimallyProcessedPct: 69.3
+    ultraProcessedPct: 30.7
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
@@ -136,6 +136,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

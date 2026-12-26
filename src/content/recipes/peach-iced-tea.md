@@ -68,16 +68,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 125
+    energyKcal: 31
+    energyKj: 130
     protein_g: 0.2
     fat_g: 0
     satFat_g: 0
-    carbs_g: 8
-    fiber_g: 0.3
-    sugar_g: 7.2
+    carbs_g: 7.6
+    fiber_g: 0.2
+    sugar_g: 6.9
     sodium_mg: 8
-    availableCarb_g: 7.6
+    availableCarb_g: 7.4
   glycemic:
     gi: 58
     gl: 4
@@ -85,7 +85,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 3
@@ -99,21 +99,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.5
-    nr: 31.2
-    lim: 39.7
+    nrf: -8.8
+    nr: 29.4
+    lim: 38.2
     penalties:
       satFat: 0.1
-      freeSugar: 38.4
-      sodium: 1.2
+      freeSugar: 36.9
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 71
+        pct: 74
       - name: "peaches"
-        pct: 23
+        pct: 19
       - name: "black tea"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

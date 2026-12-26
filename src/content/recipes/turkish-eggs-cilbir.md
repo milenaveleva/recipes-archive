@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 10 g dill, fresh
@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp smoked paprika
@@ -105,14 +105,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1836
+    energyKcal: 438
+    energyKj: 1833
     protein_g: 22
     fat_g: 36.4
-    satFat_g: 8.5
+    satFat_g: 8.9
     carbs_g: 5.9
     fiber_g: 0.4
-    sugar_g: 4.7
+    sugar_g: 4.5
     sodium_mg: 181
     availableCarb_g: 5.5
   glycemic:
@@ -130,26 +130,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 3
-    band: low
-    nrf: 20.7
-    nr: 32.2
-    lim: 11.5
+    score: 2
+    band: poor
+    nrf: 20
+    nr: 31.9
+    lim: 12
     penalties:
-      satFat: 9.7
+      satFat: 10.2
       freeSugar: 0
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "eggs"
-        pct: 33
+        pct: 32
       - name: "Greek yogurt"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,16 +160,16 @@ nutrition:
     riboflavin: 57
     choline: 46
     pantothenicAcid: 32
-    vitE: 30
+    vitE: 29
     phosphorus: 27
     vitA: 22
     zinc: 17
     vitB6: 16
     calcium: 13
-    iron: 13
-    vitK: 12
     folate: 12
+    iron: 12
     copper: 12
+    vitK: 11
     vitD: 10
   processing:
     minimallyProcessedPct: 100
@@ -177,20 +177,20 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 3.602
+    load: 4.994
     ratios:
       oligos: 1.792
       fructose: 0.184
       polyols: 0.012
-      lactose: 2.608
+      lactose: 4
     perServing:
       fructan_g: 0.351
       gos_g: 0.007
       excessFructose_g: 0.028
-      lactose_g: 2.608
+      lactose_g: 4
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

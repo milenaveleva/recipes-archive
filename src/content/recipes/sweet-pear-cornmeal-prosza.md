@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: zest of 1 lemon
@@ -94,7 +94,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 400 g pears
@@ -138,24 +138,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2473
-    protein_g: 15.8
+    energyKcal: 588
+    energyKj: 2458
+    protein_g: 15.7
     fat_g: 18.1
-    satFat_g: 4.4
-    carbs_g: 96.4
-    fiber_g: 10.5
+    satFat_g: 4.5
+    carbs_g: 96.5
+    fiber_g: 10.6
     sugar_g: 35.2
     sodium_mg: 169
-    availableCarb_g: 83.9
+    availableCarb_g: 82.8
   glycemic:
     gi: 57
-    gl: 48
+    gl: 47
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 59
   nutriScore:
     grade: C
     points: 4
@@ -169,20 +169,20 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.9
-    nr: 29.9
-    lim: 12
+    nrf: 18.3
+    nr: 30.5
+    lim: 12.2
     penalties:
-      satFat: 3.7
-      freeSugar: 7
+      satFat: 3.9
+      freeSugar: 7.1
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
         pct: 29
       - name: "whole-wheat flour"
-        pct: 16
-      - name: "extra virgin olive oil"
+        pct: 15
+      - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -202,31 +202,32 @@ nutrition:
     vitB12: 17
     choline: 17
     calcium: 17
-    vitE: 15
+    vitE: 16
     potassium: 12
     vitK: 11
+    vitC: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 2.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.646
+    load: 47.349
     ratios:
-      oligos: 1.561
-      fructose: 34.223
-      polyols: 11.5
+      oligos: 1.564
+      fructose: 34.237
+      polyols: 11.188
       lactose: 2.284
     perServing:
-      fructan_g: 0.277
+      fructan_g: 0.278
       gos_g: 0.191
-      excessFructose_g: 5.134
+      excessFructose_g: 5.136
       lactose_g: 2.284
-      sorbitol_g: 2.3
+      sorbitol_g: 2.238
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -235,7 +236,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -77,9 +77,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 12 tsp grated Parmesan
@@ -142,24 +142,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 948
-    protein_g: 5.1
-    fat_g: 13
-    satFat_g: 6.6
-    carbs_g: 24.8
-    fiber_g: 3
-    sugar_g: 5.7
+    energyKcal: 221
+    energyKj: 925
+    protein_g: 4.9
+    fat_g: 12.8
+    satFat_g: 6.7
+    carbs_g: 22.9
+    fiber_g: 2.8
+    sugar_g: 5.4
     sodium_mg: 661
-    availableCarb_g: 21.8
+    availableCarb_g: 20.1
   glycemic:
-    gi: 63
-    gl: 14
+    gi: 62
+    gl: 12
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 39
   nutriScore:
     grade: B
     points: 2
@@ -172,23 +172,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 3
-    band: low
-    nrf: 20.5
-    nr: 48.2
-    lim: 27.7
+    score: 2
+    band: poor
+    nrf: 19.9
+    nr: 48.5
+    lim: 28.5
     penalties:
-      satFat: 14.6
+      satFat: 15.1
       freeSugar: 0.4
-      sodium: 12.7
+      sodium: 13
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 24
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 22
-      - name: "potatoes"
-        pct: 19
+        pct: 23
+      - name: "leeks"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -199,14 +199,14 @@ nutrition:
     vitC: 19
     iron: 17
     magnesium: 12
-    vitE: 11
     thiamin: 11
     folate: 11
     vitA: 10
+    vitE: 10
     phosphorus: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 65.2
+    minimallyProcessedPct: 62.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -214,15 +214,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.102
+    load: 27.109
     ratios:
-      oligos: 26.187
+      oligos: 26.194
       fructose: 1.824
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 5.073
-      gos_g: 0.183
+      gos_g: 0.185
       excessFructose_g: 0.274
       lactose_g: 0.004
       sorbitol_g: 0

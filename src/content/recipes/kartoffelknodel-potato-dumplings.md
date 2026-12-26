@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 23 g whole-wheat breadcrumbs
@@ -85,50 +85,50 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 370
-    energyKj: 1550
-    protein_g: 9.5
+    energyKcal: 349
+    energyKj: 1461
+    protein_g: 9.3
     fat_g: 13.2
-    satFat_g: 2.3
-    carbs_g: 54.8
-    fiber_g: 5.7
-    sugar_g: 2.3
+    satFat_g: 2.5
+    carbs_g: 51
+    fiber_g: 5.4
+    sugar_g: 2.2
     sodium_mg: 111
-    availableCarb_g: 49.2
+    availableCarb_g: 45.6
   glycemic:
     gi: 73
-    gl: 36
+    gl: 33
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 38.7
-    lim: 4.7
+    nrf: 35
+    nr: 40.3
+    lim: 5.3
     penalties:
-      satFat: 3.1
+      satFat: 3.5
       freeSugar: 0.3
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 39
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
       - name: "brown rice flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -145,14 +145,14 @@ nutrition:
     selenium: 19
     magnesium: 18
     potassium: 18
-    vitE: 15
+    vitE: 14
     riboflavin: 14
     iron: 14
     zinc: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 89.2
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 89.1
+    ultraProcessedPct: 10.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -179,6 +179,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

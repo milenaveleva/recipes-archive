@@ -63,9 +63,9 @@ ingredients:
     quantity: 5.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 72
+    grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -108,11 +108,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1550
+    energyKcal: 375
+    energyKj: 1568
     protein_g: 7.1
-    fat_g: 18.8
-    satFat_g: 2.7
+    fat_g: 19.4
+    satFat_g: 3.1
     carbs_g: 48.7
     fiber_g: 10.8
     sugar_g: 14.2
@@ -133,28 +133,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 8
     band: high
-    nrf: 74
-    nr: 86.6
-    lim: 12.7
+    nrf: 73.3
+    nr: 86.4
+    lim: 13
     penalties:
-      satFat: 3.6
+      satFat: 4.1
       freeSugar: 0
-      sodium: 9
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 45
       - name: "potatoes"
-        pct: 31
+        pct: 30
       - name: "aubergines"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,11 +162,11 @@ nutrition:
     copper: 57
     vitB6: 56
     manganese: 43
-    vitE: 37
+    vitE: 40
     potassium: 31
     niacin: 28
-    vitK: 26
     pantothenicAcid: 26
+    vitK: 25
     thiamin: 24
     folate: 23
     magnesium: 21
@@ -176,7 +176,7 @@ nutrition:
     phosphorus: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 90.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,24 +184,23 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.657
+    load: 3.971
     ratios:
       oligos: 2.741
       fructose: 2.328
-      polyols: 0.958
+      polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 0.538
       gos_g: 0.01
       excessFructose_g: 0.349
       lactose_g: 0
-      sorbitol_g: 0.192
+      sorbitol_g: 0.027
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

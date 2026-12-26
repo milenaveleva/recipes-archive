@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -94,14 +94,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
+    energyKcal: 229
+    energyKj: 958
     protein_g: 2.3
     fat_g: 12.1
-    satFat_g: 3
+    satFat_g: 3.2
     carbs_g: 28.3
     fiber_g: 1.4
-    sugar_g: 8.1
+    sugar_g: 8
     sodium_mg: 61
     availableCarb_g: 27
   glycemic:
@@ -117,7 +117,7 @@ nutrition:
     points: 16
     category: general
     version: "2023"
-    coverage: 0.72
+    coverage: 0.7
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory
@@ -125,35 +125,35 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2
-    nr: 16.4
-    lim: 18.4
+    nrf: -2.1
+    nr: 15.9
+    lim: 18
     penalties:
-      satFat: 7
-      freeSugar: 10.2
+      satFat: 6.9
+      freeSugar: 9.9
       sodium: 1.2
-    coverage: 0.72
+    coverage: 0.7
     energySources:
       - name: "semisweet chocolate chunks"
-        pct: 31
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "brown rice flour"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 25
   processing:
-    minimallyProcessedPct: 69.2
-    ultraProcessedPct: 30.8
+    minimallyProcessedPct: 67.3
+    ultraProcessedPct: 32.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.271
+    load: 1.272
     ratios:
       oligos: 0.034
       fructose: 1.254
@@ -171,9 +171,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Swiss Food Composition Database (FSVO)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -88,8 +88,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 857
+    energyKcal: 224
+    energyKj: 938
     protein_g: 3.5
     fat_g: 0.6
     satFat_g: 0.1
@@ -113,25 +113,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 93.1
-    nr: 110.7
-    lim: 17.6
+    score: 8
+    band: high
+    nrf: 85
+    nr: 101.1
+    lim: 16
     penalties:
       satFat: 0.2
-      freeSugar: 17.1
+      freeSugar: 15.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "kabocha squash"
         pct: 67
       - name: "raw honey"
-        pct: 32
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,7 +171,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

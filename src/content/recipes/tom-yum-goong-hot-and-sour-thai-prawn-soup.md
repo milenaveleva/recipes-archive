@@ -97,7 +97,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
   - raw: 10 g coriander, fresh
@@ -111,18 +111,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 321
-    protein_g: 9.3
+    energyKcal: 73
+    energyKj: 306
+    protein_g: 7.7
     fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 10
-    fiber_g: 2.7
-    sugar_g: 3.8
+    carbs_g: 10.1
+    fiber_g: 2.6
+    sugar_g: 3.9
     sodium_mg: 1891
-    availableCarb_g: 7.3
+    availableCarb_g: 7.5
   glycemic:
-    gi: 16
+    gi: 17
     gl: 1
     giBand: low
     glBand: low
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.6
-    nr: 101.2
-    lim: 110.8
+    nrf: -9.4
+    nr: 107
+    lim: 116.4
     penalties:
-      satFat: 1.3
-      freeSugar: 2.3
-      sodium: 107.2
+      satFat: 1.4
+      freeSugar: 2.4
+      sodium: 112.5
     coverage: 1
     energySources:
       - name: "tiger prawns"
-        pct: 33
+        pct: 27
+      - name: "vegetable stock"
+        pct: 22
       - name: "enoki mushrooms"
         pct: 22
-      - name: "vegetable stock"
-        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,12 +167,12 @@ nutrition:
     pantothenicAcid: 16
     riboflavin: 15
     vitB12: 15
-    vitC: 12
+    vitC: 13
     vitB6: 10
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 66.1
+    minimallyProcessedPct: 63.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -180,15 +180,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.038
+    load: 3.054
     ratios:
-      oligos: 2.695
+      oligos: 2.712
       fructose: 0.505
       polyols: 0.179
       lactose: 0
     perServing:
       fructan_g: 0.482
-      gos_g: 0.086
+      gos_g: 0.089
       excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0.022
@@ -197,9 +197,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -59,8 +59,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 576
+    energyKcal: 142
+    energyKj: 594
     protein_g: 4.1
     fat_g: 9
     satFat_g: 1.9
@@ -90,12 +90,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.2
-    nr: 36.2
-    lim: 8
+    nrf: 27.4
+    nr: 35.1
+    lim: 7.8
     penalties:
-      satFat: 7
-      freeSugar: 0.9
+      satFat: 6.8
+      freeSugar: 0.8
       sodium: 0.1
     coverage: 1
     energySources:
@@ -104,7 +104,7 @@ nutrition:
       - name: "unsalted peanuts"
         pct: 31
       - name: "apple"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -113,35 +113,34 @@ nutrition:
     niacin: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 89.1
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 89.9
+    ultraProcessedPct: 10.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.35
+    load: 11.662
     ratios:
       oligos: 0.529
       fructose: 10.41
-      polyols: 0.675
+      polyols: 0.987
       lactose: 0
     perServing:
       fructan_g: 0.127
       gos_g: 0.014
       excessFructose_g: 1.562
       lactose_g: 0
-      sorbitol_g: 0.135
+      sorbitol_g: 0.197
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

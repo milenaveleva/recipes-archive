@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp salt
@@ -85,16 +85,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1269
+    energyKcal: 310
+    energyKj: 1298
     protein_g: 10.2
-    fat_g: 25.5
-    satFat_g: 5.3
+    fat_g: 25.4
+    satFat_g: 5.6
     carbs_g: 10.6
     fiber_g: 0.9
-    sugar_g: 6.8
+    sugar_g: 6.7
     sodium_mg: 1184
-    availableCarb_g: 9.6
+    availableCarb_g: 9.7
   glycemic:
     gi: 14
     gl: 1
@@ -117,28 +117,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.1
-    nr: 27.9
-    lim: 25.8
+    nrf: 2.3
+    nr: 28.1
+    lim: 25.7
     penalties:
-      satFat: 8.7
+      satFat: 9
       freeSugar: 0.1
-      sodium: 17
+      sodium: 16.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 59
       - name: "Greek yogurt"
-        pct: 32
+        pct: 31
       - name: "cucumber"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 31
     vitB12: 31
+    vitK: 30
     riboflavin: 26
-    vitE: 20
+    vitE: 23
     selenium: 19
     pantothenicAcid: 15
     phosphorus: 14
@@ -151,29 +151,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.48
+    load: 5.523
     ratios:
       oligos: 1.805
       fructose: 1.189
-      polyols: 0.75
-      lactose: 2.608
+      polyols: 0.053
+      lactose: 4
     perServing:
       fructan_g: 0.354
       gos_g: 0.007
       excessFructose_g: 0.178
-      lactose_g: 2.608
+      lactose_g: 4
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

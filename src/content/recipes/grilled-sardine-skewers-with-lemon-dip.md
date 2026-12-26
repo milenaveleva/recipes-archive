@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 chilli
@@ -51,7 +51,7 @@ ingredients:
     note: from ½ lemon
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 sprig thyme, fresh
@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: cherry tomatoes on the vine
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: grilled
   - raw: 2 slices whole-wheat sourdough bread
@@ -122,24 +122,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1454
-    protein_g: 28.7
-    fat_g: 19.8
-    satFat_g: 4.5
-    carbs_g: 15.2
-    fiber_g: 4.2
-    sugar_g: 4.1
-    sodium_mg: 274
-    availableCarb_g: 11
+    energyKcal: 329
+    energyKj: 1376
+    protein_g: 27.7
+    fat_g: 17.7
+    satFat_g: 4
+    carbs_g: 16.8
+    fiber_g: 4.1
+    sugar_g: 5
+    sodium_mg: 273
+    availableCarb_g: 12.7
   glycemic:
-    gi: 33
+    gi: 30
     gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 52
   nutriScore:
     grade: A
     points: -1
@@ -154,19 +154,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.6
-    nr: 56.9
-    lim: 10.3
+    nrf: 53.4
+    nr: 63.5
+    lim: 10.1
     penalties:
-      satFat: 6.4
+      satFat: 6
       freeSugar: 0.4
-      sodium: 3.4
+      sodium: 3.6
     coverage: 0.97
     energySources:
       - name: "whole sardines"
-        pct: 55
+        pct: 51
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "slices whole-wheat sourdough bread"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,20 +178,20 @@ nutrition:
     copper: 69
     niacin: 63
     manganese: 43
+    vitC: 39
     vitB6: 35
     phosphorus: 34
-    vitC: 33
     riboflavin: 25
     potassium: 23
     zinc: 22
     pantothenicAcid: 21
-    iron: 21
+    iron: 20
     magnesium: 19
-    vitE: 13
+    vitE: 18
     thiamin: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 25.6
+    minimallyProcessedPct: 29.8
     ultraProcessedPct: 19.1
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -199,16 +199,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.667
+    load: 3.679
     ratios:
-      oligos: 0.757
-      fructose: 3.091
-      polyols: 0.151
+      oligos: 0.764
+      fructose: 3.1
+      polyols: 0.152
       lactose: 0.092
     perServing:
-      fructan_g: 0.059
+      fructan_g: 0.061
       gos_g: 0.164
-      excessFructose_g: 0.464
+      excessFructose_g: 0.465
       lactose_g: 0.092
       sorbitol_g: 0.03
       mannitol_g: 0
@@ -221,9 +221,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

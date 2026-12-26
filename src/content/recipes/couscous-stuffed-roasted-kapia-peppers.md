@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -112,19 +112,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1764
-    protein_g: 15.6
-    fat_g: 21.4
-    satFat_g: 7
-    carbs_g: 47.2
-    fiber_g: 5.5
+    energyKcal: 424
+    energyKj: 1774
+    protein_g: 15
+    fat_g: 21.3
+    satFat_g: 7.1
+    carbs_g: 46.4
+    fiber_g: 5.6
     sugar_g: 12.3
-    sodium_mg: 712
-    availableCarb_g: 40.4
+    sodium_mg: 711
+    availableCarb_g: 39.5
   glycemic:
     gi: 57
-    gl: 23
+    gl: 22
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.2
-    nr: 86.8
+    nrf: 70.5
+    nr: 86.2
     lim: 15.6
     penalties:
-      satFat: 8.3
+      satFat: 8.4
       freeSugar: 0
       sodium: 7.3
     coverage: 1
     energySources:
       - name: "couscous"
-        pct: 32
+        pct: 30
       - name: "feta"
         pct: 24
       - name: "extra virgin olive oil"
@@ -162,7 +162,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 185
+    vitC: 184
     vitK: 69
     manganese: 63
     copper: 53
@@ -170,7 +170,7 @@ nutrition:
     vitB6: 35
     vitA: 29
     niacin: 29
-    vitE: 26
+    vitE: 27
     pantothenicAcid: 26
     phosphorus: 25
     zinc: 23
@@ -183,7 +183,7 @@ nutrition:
     vitB12: 15
     calcium: 15
   processing:
-    minimallyProcessedPct: 76
+    minimallyProcessedPct: 76.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,6 +215,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

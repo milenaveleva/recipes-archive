@@ -48,9 +48,9 @@ ingredients:
     quantity: 2
     unit: tsp
     item: lemon zest
-    grams: 8.8
+    grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -94,21 +94,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 551
+    energyKcal: 138
+    energyKj: 577
     protein_g: 5.5
     fat_g: 11
     satFat_g: 1.9
-    carbs_g: 5.1
-    fiber_g: 1.5
-    sugar_g: 2.4
+    carbs_g: 4.8
+    fiber_g: 1.3
+    sugar_g: 2.2
     sodium_mg: 44
-    availableCarb_g: 3.6
+    availableCarb_g: 3.4
   glycemic:
     gi: 27
     gl: 1
@@ -116,10 +116,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 45
   nutriScore:
     grade: C
-    points: 3
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -129,19 +129,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 42.6
-    nr: 53.9
-    lim: 11.2
+    nrf: 38.7
+    nr: 49.6
+    lim: 10.9
     penalties:
-      satFat: 7
-      freeSugar: 2.7
-      sodium: 1.5
+      satFat: 6.9
+      freeSugar: 2.6
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 74
+        pct: 75
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,16 +161,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.112
+    load: 2.092
     ratios:
-      oligos: 1.729
-      fructose: 0.765
+      oligos: 1.72
+      fructose: 0.744
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.281
+      fructan_g: 0.279
       gos_g: 0.161
-      excessFructose_g: 0.115
+      excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -183,7 +183,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

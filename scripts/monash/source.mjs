@@ -8,6 +8,8 @@ export const LIST = 'Monash FODMAP';
 export const SOURCE = 'monashfodmap.com';
 export const ORIGIN = 'https://www.monashfodmap.com';
 export const ID_RE = /^[a-z0-9][a-z0-9-]*$/;
+/** Monash recipes are Australian: a tablespoon is the 20 ml Australian tablespoon. */
+export const SPOON = 'AU';
 
 /** The import id of a /recipe/<segment>/ path segment, or null when it folds to no valid id. */
 export function idOf(segment) {

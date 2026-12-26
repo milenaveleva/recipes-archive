@@ -48,9 +48,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -131,11 +131,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1074
-    energyKj: 4493
-    protein_g: 47.1
-    fat_g: 64.4
-    satFat_g: 16.2
+    energyKcal: 1070
+    energyKj: 4476
+    protein_g: 46.1
+    fat_g: 62.9
+    satFat_g: 16.3
     carbs_g: 85
     fiber_g: 10.4
     sugar_g: 24.2
@@ -156,15 +156,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 43.9
+    nrf: 32.5
+    nr: 43.5
     lim: 11
     penalties:
       satFat: 7.6
@@ -173,17 +173,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 22
       - name: "parmesan"
-        pct: 18
+        pct: 17
       - name: "sweet corn"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 97
+    vitK: 96
     selenium: 89
-    vitE: 85
+    vitE: 82
     phosphorus: 76
     riboflavin: 67
     pantothenicAcid: 62
@@ -193,37 +193,37 @@ nutrition:
     choline: 54
     vitA: 49
     zinc: 47
-    thiamin: 46
     magnesium: 46
+    thiamin: 45
     vitB6: 43
     folate: 43
     vitB12: 43
-    iron: 38
+    iron: 37
     vitC: 36
     niacin: 31
     potassium: 29
     vitD: 10
   processing:
-    minimallyProcessedPct: 56.3
-    ultraProcessedPct: 25.5
+    minimallyProcessedPct: 56.8
+    ultraProcessedPct: 25.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.925
+    load: 35.926
     ratios:
       oligos: 33.6
       fructose: 0.413
-      polyols: 4.182
+      polyols: 4.183
       lactose: 0.055
     perServing:
       fructan_g: 5.885
       gos_g: 0.859
       excessFructose_g: 0.062
       lactose_g: 0.055
-      sorbitol_g: 0.836
+      sorbitol_g: 0.837
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 455 g cream cheese, divided
@@ -96,9 +96,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1088
-    protein_g: 5.6
+    energyKcal: 262
+    energyKj: 1095
+    protein_g: 5.4
     fat_g: 19.5
     satFat_g: 8.7
     carbs_g: 16.8
@@ -107,7 +107,7 @@ nutrition:
     sodium_mg: 229
     availableCarb_g: 15.3
   glycemic:
-    gi: 52
+    gi: 53
     gl: 8
     giBand: low
     glBand: low
@@ -121,7 +121,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
@@ -131,15 +131,15 @@ nutrition:
     nr: 20.9
     lim: 24.4
     penalties:
-      satFat: 16.6
+      satFat: 16.7
       freeSugar: 3.9
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 51
+        pct: 50
       - name: "whole-wheat crackers"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,9 +148,10 @@ nutrition:
     vitA: 14
     selenium: 13
     manganese: 12
+    vitE: 10
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 28.8
+    minimallyProcessedPct: 29.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -53,7 +53,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 22
-    energyKj: 92
+    energyKj: 90
     protein_g: 1.4
     fat_g: 0.7
     satFat_g: 0.1
@@ -61,7 +61,7 @@ nutrition:
     fiber_g: 0.8
     sugar_g: 1.5
     sodium_mg: 88
-    availableCarb_g: 1.9
+    availableCarb_g: 2
   glycemic:
     gi: 41
     gl: 1
@@ -83,24 +83,24 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.6
-    nr: 89.4
-    lim: 19.8
+    nrf: 71
+    nr: 91.2
+    lim: 20.1
     penalties:
       satFat: 2
-      freeSugar: 0.4
-      sodium: 17.3
+      freeSugar: 0.5
+      sodium: 17.7
     coverage: 1
     energySources:
       - name: "plant-based sour cream"
-        pct: 61
+        pct: 58
       - name: "prepared horseradish"
-        pct: 33
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 39
-    ultraProcessedPct: 61
+    minimallyProcessedPct: 41.7
+    ultraProcessedPct: 58.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

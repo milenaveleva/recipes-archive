@@ -89,10 +89,10 @@ ingredients:
   - raw: 1 tbsp sesame seeds
     group: Toppings
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: sesame seeds
-    grams: 9.4
-    milliliters: 14.7868
+    grams: 12.7
+    milliliters: 20
     fdcId: 169412
     matchConfidence: high
     cooking: raw
@@ -128,24 +128,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2165
-    protein_g: 24.1
-    fat_g: 13.9
-    satFat_g: 3.2
-    carbs_g: 74.5
-    fiber_g: 4.3
-    sugar_g: 8.7
+    energyKcal: 501
+    energyKj: 2095
+    protein_g: 24
+    fat_g: 14.2
+    satFat_g: 3.3
+    carbs_g: 71.5
+    fiber_g: 4.2
+    sugar_g: 8.5
     sodium_mg: 597
-    availableCarb_g: 70.1
+    availableCarb_g: 67.2
   glycemic:
     gi: 65
-    gl: 46
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -157,40 +157,42 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.7
-    nr: 36.1
-    lim: 10.4
+    nrf: 26.7
+    nr: 37.5
+    lim: 10.8
     penalties:
-      satFat: 3.1
-      freeSugar: 2.2
-      sodium: 5
+      satFat: 3.3
+      freeSugar: 2.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 57
+        pct: 54
       - name: "sashimi-grade salmon"
-        pct: 29
+        pct: 30
+      - name: "honey"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 144
+    manganese: 145
     magnesium: 39
-    copper: 32
+    copper: 34
     vitB6: 30
     thiamin: 27
+    niacin: 26
     vitE: 25
-    niacin: 25
-    pantothenicAcid: 23
-    phosphorus: 21
+    pantothenicAcid: 24
+    phosphorus: 22
     vitC: 20
     zinc: 20
     iron: 16
     vitK: 15
     potassium: 15
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,25 +200,24 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.284
+    load: 3.2
     ratios:
-      oligos: 0.509
+      oligos: 0.557
       fructose: 2.76
-      polyols: 0.269
+      polyols: 0.161
       lactose: 0
     perServing:
-      fructan_g: 0.058
-      gos_g: 0.093
+      fructan_g: 0.064
+      gos_g: 0.101
       excessFructose_g: 0.414
       lactose_g: 0
-      sorbitol_g: 0.044
-      mannitol_g: 0.064
+      sorbitol_g: 0.029
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 150 g dark chocolate
@@ -101,8 +101,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1166
+    energyKcal: 276
+    energyKj: 1155
     protein_g: 5.6
     fat_g: 21.4
     satFat_g: 6.1
@@ -132,20 +132,20 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.5
-    nr: 34.4
-    lim: 15.9
+    nrf: 18.7
+    nr: 34.8
+    lim: 16.1
     penalties:
-      satFat: 10.9
+      satFat: 11.1
       freeSugar: 4.7
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 32
+        pct: 31
       - name: "oat biscuits"
         pct: 27
-      - name: "pistachios"
+      - name: "almonds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -153,11 +153,11 @@ nutrition:
     copper: 43
     magnesium: 21
     manganese: 21
-    iron: 18
     vitE: 17
+    iron: 17
   processing:
-    minimallyProcessedPct: 40.9
-    ultraProcessedPct: 32.2
+    minimallyProcessedPct: 41.9
+    ultraProcessedPct: 31.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -182,9 +182,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables

@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil
@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 g parmesan, grated
@@ -134,19 +134,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2466
-    protein_g: 17.2
-    fat_g: 25.5
-    satFat_g: 6
-    carbs_g: 74.7
-    fiber_g: 4.5
-    sugar_g: 6.2
+    energyKcal: 572
+    energyKj: 2393
+    protein_g: 16.7
+    fat_g: 25.3
+    satFat_g: 6.3
+    carbs_g: 71.5
+    fiber_g: 4.4
+    sugar_g: 6
     sodium_mg: 987
-    availableCarb_g: 70.2
+    availableCarb_g: 67.1
   glycemic:
     gi: 61
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
@@ -166,19 +166,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.8
-    nr: 32.4
-    lim: 12.6
+    nrf: 19.4
+    nr: 32.7
+    lim: 13.2
     penalties:
-      satFat: 5.1
+      satFat: 5.5
       freeSugar: 0.3
-      sodium: 7.3
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 49
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "parmesan"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,7 +186,7 @@ nutrition:
   micronutrients:
     manganese: 143
     copper: 87
-    vitK: 81
+    vitK: 80
     selenium: 57
     pantothenicAcid: 52
     riboflavin: 49
@@ -196,16 +196,16 @@ nutrition:
     thiamin: 36
     magnesium: 34
     zinc: 32
-    vitE: 24
     calcium: 24
+    vitE: 22
     potassium: 18
     vitC: 16
-    iron: 15
+    iron: 14
     folate: 11
     vitA: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 84.6
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -213,30 +213,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.684
+    load: 15.835
     ratios:
-      oligos: 13.397
+      oligos: 13.406
       fructose: 0.123
-      polyols: 4.428
+      polyols: 4.712
       lactose: 0.022
     perServing:
       fructan_g: 2.518
-      gos_g: 0.178
+      gos_g: 0.18
       excessFructose_g: 0.018
       lactose_g: 0.022
       sorbitol_g: 0.092
-      mannitol_g: 1.679
+      mannitol_g: 1.793
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

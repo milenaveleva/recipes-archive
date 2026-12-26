@@ -76,8 +76,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 55
-    energyKj: 229
+    energyKcal: 54
+    energyKj: 224
     protein_g: 1.7
     fat_g: 0.2
     satFat_g: 0
@@ -108,17 +108,17 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 105
-    nr: 106.7
-    lim: 1.7
+    nrf: 107.1
+    nr: 108.9
+    lim: 1.8
     penalties:
-      satFat: 0.4
+      satFat: 0.5
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 75
+        pct: 74
       - name: "carrots"
         pct: 11
       - name: "zucchini"
@@ -138,27 +138,25 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.099
+    load: 2.454
     ratios:
-      oligos: 1.718
+      oligos: 1.719
       fructose: 0.606
-      polyols: 0.156
+      polyols: 0.864
       lactose: 0
     perServing:
       fructan_g: 0.334
       gos_g: 0.01
       excessFructose_g: 0.091
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.03
+      sorbitol_g: 0.017
+      mannitol_g: 0.156
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

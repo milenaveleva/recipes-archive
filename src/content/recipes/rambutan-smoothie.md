@@ -49,8 +49,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 612
+    energyKcal: 148
+    energyKj: 621
     protein_g: 2.2
     fat_g: 6.6
     satFat_g: 5.6
@@ -80,21 +80,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.1
-    nr: 87.9
-    lim: 30.8
+    nrf: 56.3
+    nr: 86.7
+    lim: 30.4
     penalties:
-      satFat: 19
-      freeSugar: 8.5
+      satFat: 18.7
+      freeSugar: 8.4
       sodium: 3.3
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 38
+        pct: 40
       - name: "rambutans"
-        pct: 32
+        pct: 31
       - name: "pineapple"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -104,7 +104,7 @@ nutrition:
     magnesium: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 61.8
+    minimallyProcessedPct: 59.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -131,6 +131,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

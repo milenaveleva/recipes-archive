@@ -71,9 +71,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 150 g cheddar cheese
@@ -113,16 +113,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1280
-    protein_g: 12.5
-    fat_g: 19.3
+    energyKcal: 304
+    energyKj: 1274
+    protein_g: 12.2
+    fat_g: 19.4
     satFat_g: 6.2
-    carbs_g: 23
-    fiber_g: 3.7
-    sugar_g: 6.5
+    carbs_g: 22.1
+    fiber_g: 3.5
+    sugar_g: 6.3
     sodium_mg: 634
-    availableCarb_g: 19
+    availableCarb_g: 18.3
   glycemic:
     gi: 49
     gl: 9
@@ -130,7 +130,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 63
   nutriScore:
     grade: B
     points: 1
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.3
-    nr: 70.6
-    lim: 19.3
+    nrf: 51.2
+    nr: 70.7
+    lim: 19.5
     penalties:
-      satFat: 10.1
+      satFat: 10.2
       freeSugar: 0.2
-      sodium: 9
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "cheddar cheese"
@@ -166,7 +166,7 @@ nutrition:
     vitK: 136
     vitC: 70
     manganese: 37
-    vitE: 28
+    vitE: 29
     vitA: 25
     copper: 23
     riboflavin: 21
@@ -176,32 +176,32 @@ nutrition:
     folate: 18
     zinc: 17
     vitB6: 16
-    thiamin: 15
     magnesium: 15
+    thiamin: 14
     pantothenicAcid: 13
     potassium: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 31.8
-    ultraProcessedPct: 33.1
+    minimallyProcessedPct: 31
+    ultraProcessedPct: 33.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.88
+    load: 8.821
     ratios:
-      oligos: 7.376
+      oligos: 7.38
       fructose: 1.138
-      polyols: 1.667
+      polyols: 1.537
       lactose: 0.205
     perServing:
       fructan_g: 1.17
       gos_g: 0.365
       excessFructose_g: 0.171
       lactose_g: 0.205
-      sorbitol_g: 0.333
+      sorbitol_g: 0.308
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"

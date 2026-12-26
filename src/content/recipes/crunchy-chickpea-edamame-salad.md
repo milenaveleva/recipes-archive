@@ -64,7 +64,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 large red bell pepper, finely diced
@@ -219,24 +219,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 558
-    energyKj: 2336
-    protein_g: 29.9
+    energyKcal: 560
+    energyKj: 2341
+    protein_g: 29.7
     fat_g: 26.3
     satFat_g: 3.9
-    carbs_g: 60
+    carbs_g: 58.9
     fiber_g: 15.6
-    sugar_g: 17.3
+    sugar_g: 17.1
     sodium_mg: 38
-    availableCarb_g: 43.9
+    availableCarb_g: 42.8
   glycemic:
     gi: 36
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -6
@@ -251,8 +251,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.8
-    nr: 65.1
+    nrf: 60.6
+    nr: 65
     lim: 4.4
     penalties:
       satFat: 3.5
@@ -261,9 +261,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 30
+        pct: 28
       - name: "tahini"
-        pct: 20
+        pct: 21
       - name: "frozen shelled edamame"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -288,6 +288,7 @@ nutrition:
     vitE: 18
     calcium: 16
     vitA: 12
+    selenium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -297,19 +298,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.688
+    load: 19.589
     ratios:
       oligos: 17.305
-      fructose: 4.429
-      polyols: 0.337
+      fructose: 4.465
+      polyols: 0.104
       lactose: 0
     perServing:
       fructan_g: 2.874
       gos_g: 1.277
-      excessFructose_g: 0.664
+      excessFructose_g: 0.67
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.05
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

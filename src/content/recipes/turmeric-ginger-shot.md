@@ -54,8 +54,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 8
-    energyKj: 34
+    energyKcal: 9
+    energyKj: 37
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -86,21 +86,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 123.8
-    nr: 135.5
-    lim: 11.7
+    nrf: 111
+    nr: 121.6
+    lim: 10.6
     penalties:
-      satFat: 1.5
-      freeSugar: 8.8
-      sodium: 1.4
-    coverage: 1
+      satFat: 1.4
+      freeSugar: 8
+      sodium: 1.3
+    coverage: 0.94
     energySources:
       - name: "fresh ginger"
-        pct: 52
+        pct: 48
       - name: "lemon juice"
-        pct: 28
+        pct: 36
       - name: "ground turmeric"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -112,16 +112,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.053
+    load: 0.04
     ratios:
       oligos: 0.02
-      fructose: 0.043
+      fructose: 0.029
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.004
       gos_g: 0
-      excessFructose_g: 0.017
+      excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -129,8 +129,9 @@ nutrition:
   computedAt: "2026-12-01"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

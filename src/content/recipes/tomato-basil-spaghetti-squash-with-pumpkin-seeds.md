@@ -26,11 +26,11 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 250 g canned diced tomatoes, drained
@@ -78,11 +78,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 832
+    energyKcal: 228
+    energyKj: 953
     protein_g: 6.7
-    fat_g: 13.5
-    satFat_g: 2.8
+    fat_g: 15.9
+    satFat_g: 3.3
     carbs_g: 16.5
     fiber_g: 4.1
     sugar_g: 7.2
@@ -108,42 +108,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 41.9
-    nr: 54
-    lim: 12.1
+    nrf: 37
+    nr: 48.7
+    lim: 11.7
     penalties:
-      satFat: 7.1
+      satFat: 7.2
       freeSugar: 0
-      sodium: 5.1
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 30
+        pct: 36
       - name: "pumpkin seeds"
-        pct: 25
+        pct: 23
       - name: "spaghetti squash"
-        pct: 24
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 33
     manganese: 32
     magnesium: 21
+    vitE: 18
     niacin: 16
     pantothenicAcid: 15
     vitB6: 15
-    vitE: 14
+    vitK: 13
     phosphorus: 13
-    vitK: 12
     iron: 12
     zinc: 12
     thiamin: 11
     vitC: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 79
+    minimallyProcessedPct: 81.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -151,28 +151,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.198
+    load: 8.218
     ratios:
       oligos: 1.446
       fructose: 1.303
       polyols: 6.167
-      lactose: 0.008
+      lactose: 0.047
     perServing:
       fructan_g: 0.237
       gos_g: 0.101
       excessFructose_g: 0.196
-      lactose_g: 0.008
+      lactose_g: 0.047
       sorbitol_g: 0
       mannitol_g: 1.233
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

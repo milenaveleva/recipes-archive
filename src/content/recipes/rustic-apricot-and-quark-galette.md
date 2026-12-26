@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g honey, for the pastry
@@ -99,11 +99,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2320
-    protein_g: 19.2
-    fat_g: 30.5
-    satFat_g: 7.5
+    energyKcal: 548
+    energyKj: 2293
+    protein_g: 18.8
+    fat_g: 30.4
+    satFat_g: 7.9
     carbs_g: 52.5
     fiber_g: 6.8
     sugar_g: 15.5
@@ -130,17 +130,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.5
-    nr: 30.9
-    lim: 9.4
+    nrf: 21.7
+    nr: 31.5
+    lim: 9.8
     penalties:
-      satFat: 6.8
+      satFat: 7.2
       freeSugar: 2.2
       sodium: 0.4
     coverage: 0.98
     energySources:
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 30
       - name: "quark"
@@ -150,14 +150,14 @@ nutrition:
   micronutrients:
     manganese: 84
     copper: 38
-    vitE: 33
+    vitE: 36
     selenium: 29
     magnesium: 23
     thiamin: 19
     niacin: 19
     phosphorus: 19
     zinc: 19
-    iron: 16
+    iron: 15
     riboflavin: 14
     vitK: 12
     pantothenicAcid: 12
@@ -173,7 +173,7 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.694
+    load: 5.695
     ratios:
       oligos: 3.459
       fructose: 2.595
@@ -191,8 +191,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

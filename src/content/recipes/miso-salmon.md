@@ -87,11 +87,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1816
-    protein_g: 37.3
-    fat_g: 24.3
-    satFat_g: 5.4
+    energyKcal: 377
+    energyKj: 1578
+    protein_g: 35.6
+    fat_g: 19.7
+    satFat_g: 4.4
     carbs_g: 11.9
     fiber_g: 1.3
     sugar_g: 3.9
@@ -112,27 +112,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.4
-    nr: 39.4
-    lim: 15
+    nrf: 28.5
+    nr: 44.4
+    lim: 15.9
     penalties:
-      satFat: 6.2
-      freeSugar: 1.2
-      sodium: 7.6
+      satFat: 5.8
+      freeSugar: 1.4
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "skin-on salmon fillets"
-        pct: 81
+        pct: 79
       - name: "white miso"
-        pct: 8
+        pct: 9
       - name: "mirin"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -154,7 +154,7 @@ nutrition:
     folate: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 86
+    minimallyProcessedPct: 83.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

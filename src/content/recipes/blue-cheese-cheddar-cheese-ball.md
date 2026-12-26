@@ -71,8 +71,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 509
+    energyKcal: 123
+    energyKj: 513
     protein_g: 4.9
     fat_g: 10.9
     satFat_g: 5.6
@@ -103,12 +103,12 @@ nutrition:
     score: 1
     band: poor
     nrf: -0.6
-    nr: 28.9
-    lim: 29.4
+    nr: 28.6
+    lim: 29.2
     penalties:
-      satFat: 23.1
+      satFat: 22.9
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "sharp cheddar cheese"
@@ -122,7 +122,7 @@ nutrition:
   micronutrients:
     vitA: 10
   processing:
-    minimallyProcessedPct: 14.4
+    minimallyProcessedPct: 14.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: ½ tsp ground cinnamon
@@ -72,15 +72,15 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: flaked almonds
-    grams: 6
+    grams: 5.8
     milliliters: 14.7868
     fdcId: 83140870
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2005
+    energyKcal: 485
+    energyKj: 2029
     protein_g: 6.6
     fat_g: 32.2
     satFat_g: 19.9
@@ -111,28 +111,28 @@ nutrition:
     score: 1
     band: poor
     nrf: -3.1
-    nr: 25.2
-    lim: 28.3
+    nr: 24.9
+    lim: 28
     penalties:
-      satFat: 20.8
-      freeSugar: 7.3
+      satFat: 20.6
+      freeSugar: 7.2
       sodium: 0.2
     coverage: 0.99
     energySources:
       - name: "mascarpone"
-        pct: 58
+        pct: 57
       - name: "plums"
         pct: 19
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 34
     vitC: 17
     copper: 17
+    vitE: 16
     riboflavin: 16
-    vitE: 15
     vitB12: 15
     vitK: 13
     manganese: 12
@@ -140,7 +140,7 @@ nutrition:
     phosphorus: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 42.2
+    minimallyProcessedPct: 42.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -148,15 +148,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.496
+    load: 21.495
     ratios:
-      oligos: 0.072
+      oligos: 0.07
       fructose: 7.338
-      polyols: 13
+      polyols: 13.001
       lactose: 2.243
     perServing:
-      fructan_g: 0.018
-      gos_g: 0.004
+      fructan_g: 0.017
+      gos_g: 0.003
       excessFructose_g: 1.101
       lactose_g: 2.243
       sorbitol_g: 2.6
@@ -168,6 +168,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

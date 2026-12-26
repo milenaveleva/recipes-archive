@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking powder
@@ -96,15 +96,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 709
-    energyKj: 2968
-    protein_g: 33.7
+    energyKcal: 686
+    energyKj: 2869
+    protein_g: 32.7
     fat_g: 32.2
-    satFat_g: 8.2
+    satFat_g: 8.4
     carbs_g: 71.6
     fiber_g: 10.7
     sugar_g: 0.4
-    sodium_mg: 280
+    sodium_mg: 279
     availableCarb_g: 60.9
   glycemic:
     gi: 69
@@ -115,32 +115,32 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.76
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 3
     band: low
-    nrf: 24.6
-    nr: 34.5
-    lim: 9.9
+    nrf: 25.1
+    nr: 35.5
+    lim: 10.4
     penalties:
-      satFat: 7.6
+      satFat: 8
       freeSugar: 0
       sodium: 2.3
     coverage: 0.76
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 51
       - name: "stracchino cheese"
-        pct: 21
+        pct: 22
       - name: "mozzarella"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,15 +156,15 @@ nutrition:
     magnesium: 34
     niacin: 32
     riboflavin: 24
-    iron: 24
+    iron: 23
     vitB12: 19
     vitB6: 17
     vitA: 15
-    vitE: 12
+    vitE: 14
     pantothenicAcid: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 60.7
+    minimallyProcessedPct: 59.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -191,6 +191,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

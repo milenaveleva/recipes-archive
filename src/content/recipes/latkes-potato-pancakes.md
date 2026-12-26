@@ -59,7 +59,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 226
-    energyKj: 945
+    energyKj: 944
     protein_g: 3.6
     fat_g: 12.4
     satFat_g: 0.9
@@ -83,15 +83,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.6
-    nr: 30
+    nrf: 26.1
+    nr: 28.4
     lim: 2.3
     penalties:
       satFat: 2.1
@@ -108,13 +108,13 @@ nutrition:
   micronutrients:
     vitB6: 27
     copper: 17
-    vitE: 14
     vitK: 13
     potassium: 13
     manganese: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 97
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 2.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

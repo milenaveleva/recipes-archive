@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 36 g honey
@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 652
-    energyKj: 2728
-    protein_g: 25.9
+    energyKcal: 657
+    energyKj: 2750
+    protein_g: 25.7
     fat_g: 42
-    satFat_g: 11.9
-    carbs_g: 51.1
-    fiber_g: 14.9
+    satFat_g: 12.1
+    carbs_g: 52.6
+    fiber_g: 16.7
     sugar_g: 18.6
     sodium_mg: 1261
-    availableCarb_g: 36.1
+    availableCarb_g: 35.7
   glycemic:
     gi: 43
     gl: 15
@@ -120,7 +120,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 41
+    measuredGiPct: 42
   nutriScore:
     grade: A
     points: -1
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.7
-    nr: 45.8
-    lim: 22.1
+    nrf: 24.4
+    nr: 46.4
+    lim: 22
     penalties:
       satFat: 9.2
       freeSugar: 4.5
-      sodium: 8.4
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "avocado"
@@ -149,7 +149,7 @@ nutrition:
       - name: "feta cheese"
         pct: 21
       - name: "French lentils"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,14 +167,14 @@ nutrition:
     thiamin: 28
     potassium: 28
     selenium: 28
+    vitE: 27
     calcium: 27
-    vitE: 26
     iron: 25
     vitK: 23
     niacin: 20
     vitA: 19
   processing:
-    minimallyProcessedPct: 79.3
+    minimallyProcessedPct: 79.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,19 +182,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.258
+    load: 8.92
     ratios:
-      oligos: 4.133
+      oligos: 4.134
       fructose: 6.433
-      polyols: 0.75
+      polyols: 0.413
       lactose: 0.015
     perServing:
       fructan_g: 0.877
       gos_g: 0.36
       excessFructose_g: 0.965
       lactose_g: 0.015
-      sorbitol_g: 0.175
-      mannitol_g: 0.125
+      sorbitol_g: 0.083
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

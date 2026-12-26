@@ -181,16 +181,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1054
-    protein_g: 15.3
+    energyKcal: 243
+    energyKj: 1015
+    protein_g: 14.9
     fat_g: 5.9
     satFat_g: 0.9
-    carbs_g: 37.4
+    carbs_g: 36.2
     fiber_g: 7.5
     sugar_g: 4
     sodium_mg: 559
-    availableCarb_g: 29.9
+    availableCarb_g: 28.7
   glycemic:
     gi: 31
     gl: 9
@@ -211,21 +211,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.3
-    nr: 57.8
-    lim: 11.5
+    score: 7
+    band: high
+    nrf: 47.8
+    nr: 59.7
+    lim: 11.9
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 9.6
+      sodium: 10
     coverage: 1
     energySources:
       - name: "split red lentils"
-        pct: 68
+        pct: 66
       - name: "sesame seeds"
-        pct: 12
+        pct: 13
       - name: "zucchini"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -240,29 +240,29 @@ nutrition:
     vitC: 21
     thiamin: 20
     vitB6: 20
-    folate: 20
+    folate: 19
     magnesium: 17
     potassium: 14
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 96.1
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 3.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.227
+    load: 12.215
     ratios:
-      oligos: 10.981
-      fructose: 2.488
+      oligos: 10.977
+      fructose: 2.471
       polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 1.808
       gos_g: 0.76
-      excessFructose_g: 0.373
+      excessFructose_g: 0.371
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -270,7 +270,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

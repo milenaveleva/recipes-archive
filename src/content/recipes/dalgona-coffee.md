@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 709
+    energyKcal: 175
+    energyKj: 733
     protein_g: 2.2
     fat_g: 2.2
     satFat_g: 0.3
@@ -83,7 +83,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: E
-    points: 11
+    points: 12
     category: beverage
     version: "2023"
     coverage: 1
@@ -94,19 +94,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.6
-    nr: 13.8
-    lim: 23.5
+    nrf: -9.3
+    nr: 13.4
+    lim: 22.7
     penalties:
       satFat: 1
-      freeSugar: 20.6
+      freeSugar: 19.9
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 54
+        pct: 52
       - name: "honey"
-        pct: 38
+        pct: 40
       - name: "instant coffee granules"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -114,8 +114,8 @@ nutrition:
   micronutrients:
     manganese: 15
   processing:
-    minimallyProcessedPct: 38
-    ultraProcessedPct: 62
+    minimallyProcessedPct: 40
+    ultraProcessedPct: 60
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

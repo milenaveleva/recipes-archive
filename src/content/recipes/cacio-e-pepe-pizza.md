@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g mozzarella cheese
@@ -84,15 +84,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1035
-    energyKj: 4332
-    protein_g: 47
+    energyKcal: 997
+    energyKj: 4171
+    protein_g: 45.8
     fat_g: 45.9
-    satFat_g: 20.4
+    satFat_g: 20.7
     carbs_g: 108.6
     fiber_g: 16.9
     sugar_g: 0.6
-    sodium_mg: 1183
+    sodium_mg: 1182
     availableCarb_g: 91.7
   glycemic:
     gi: 70
@@ -114,19 +114,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 35
-    lim: 14.8
+    score: 3
+    band: low
+    nrf: 20.7
+    nr: 36.3
+    lim: 15.5
     penalties:
-      satFat: 9.9
+      satFat: 10.4
       freeSugar: 0
-      sodium: 5
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 54
+        pct: 52
       - name: "mozzarella cheese"
         pct: 19
       - name: "aged pecorino cheese"
@@ -144,17 +144,17 @@ nutrition:
     calcium: 55
     niacin: 54
     riboflavin: 44
-    iron: 34
+    iron: 33
     folate: 29
     vitB12: 29
     vitA: 27
     vitB6: 27
+    vitE: 24
     pantothenicAcid: 23
-    vitE: 22
     potassium: 14
-    vitK: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 66.2
+    minimallyProcessedPct: 65.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -180,6 +180,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

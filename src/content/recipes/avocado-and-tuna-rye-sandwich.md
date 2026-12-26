@@ -110,19 +110,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1722
+    energyKcal: 405
+    energyKj: 1694
     protein_g: 21
     fat_g: 11.8
     satFat_g: 2.3
-    carbs_g: 59.8
-    fiber_g: 9.1
-    sugar_g: 6.7
+    carbs_g: 58.9
+    fiber_g: 10.6
+    sugar_g: 7.2
     sodium_mg: 669
-    availableCarb_g: 50.7
+    availableCarb_g: 48.3
   glycemic:
     gi: 55
-    gl: 28
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 47.2
-    lim: 11.1
+    nrf: 37.8
+    nr: 49.3
+    lim: 11.6
     penalties:
-      satFat: 2.7
-      freeSugar: 1.3
-      sodium: 7.1
+      satFat: 2.8
+      freeSugar: 1.6
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "rye bread"
-        pct: 59
+        pct: 58
       - name: "ripe avocado"
         pct: 16
       - name: "canned tuna in water"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,7 +179,7 @@ nutrition:
     vitE: 14
     potassium: 14
   processing:
-    minimallyProcessedPct: 30.5
+    minimallyProcessedPct: 31.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -191,14 +191,14 @@ nutrition:
     ratios:
       oligos: 15.156
       fructose: 2.037
-      polyols: 0.027
+      polyols: 0.028
       lactose: 0.216
     perServing:
       fructan_g: 3.154
       gos_g: 0.451
       excessFructose_g: 0.306
       lactose_g: 0.216
-      sorbitol_g: 0.005
+      sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

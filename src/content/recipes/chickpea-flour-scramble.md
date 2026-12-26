@@ -135,9 +135,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1171
-    protein_g: 13.8
+    energyKcal: 269
+    energyKj: 1127
+    protein_g: 13.7
     fat_g: 4.9
     satFat_g: 0.6
     carbs_g: 47.3
@@ -167,17 +167,17 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 90.7
-    nr: 94.1
-    lim: 3.4
+    nrf: 94.2
+    nr: 97.7
+    lim: 3.6
     penalties:
-      satFat: 1
+      satFat: 1.1
       freeSugar: 0.3
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 64
+        pct: 61
       - name: "onion"
         pct: 8
       - name: "almond milk"
@@ -204,22 +204,22 @@ nutrition:
     niacin: 12
     selenium: 11
   processing:
-    minimallyProcessedPct: 93
-    ultraProcessedPct: 7
+    minimallyProcessedPct: 92.7
+    ultraProcessedPct: 7.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.539
+    load: 27.131
     ratios:
-      oligos: 28.844
+      oligos: 26.436
       fructose: 1.271
       polyols: 0.119
       lactose: 0
     perServing:
-      fructan_g: 5.367
+      fructan_g: 4.644
       gos_g: 0.9
       excessFructose_g: 0.191
       lactose_g: 0
@@ -229,11 +229,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

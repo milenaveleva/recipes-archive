@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp smoked paprika
@@ -220,19 +220,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1403
-    protein_g: 11.2
+    energyKcal: 331
+    energyKj: 1385
+    protein_g: 11.1
     fat_g: 15.2
-    satFat_g: 1.7
-    carbs_g: 41.9
+    satFat_g: 1.8
+    carbs_g: 41.4
     fiber_g: 8
-    sugar_g: 13.4
+    sugar_g: 13.3
     sodium_mg: 228
-    availableCarb_g: 33.9
+    availableCarb_g: 33.4
   glycemic:
     gi: 46
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
@@ -245,24 +245,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 58.3
-    nr: 65.5
-    lim: 7.2
+    nrf: 59.1
+    nr: 66.5
+    lim: 7.4
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 1.7
       sodium: 3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 24
+        pct: 23
       - name: "sweet potatoes"
         pct: 17
       - name: "walnuts"
@@ -287,7 +287,7 @@ nutrition:
     potassium: 15
     niacin: 13
     calcium: 13
-    vitE: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -297,11 +297,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.693
+    load: 11.695
     ratios:
       oligos: 10.324
-      fructose: 2.542
-      polyols: 0.193
+      fructose: 2.543
+      polyols: 0.194
       lactose: 0.004
     perServing:
       fructan_g: 1.926

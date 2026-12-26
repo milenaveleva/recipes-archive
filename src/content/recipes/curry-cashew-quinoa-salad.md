@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 3 g fresh ginger, grated
@@ -220,24 +220,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1039
-    energyKj: 4347
-    protein_g: 29.2
-    fat_g: 53.6
-    satFat_g: 8.6
-    carbs_g: 129.7
-    fiber_g: 23.3
-    sugar_g: 44.2
-    sodium_mg: 44
-    availableCarb_g: 102.8
+    energyKcal: 1049
+    energyKj: 4389
+    protein_g: 28.6
+    fat_g: 53.1
+    satFat_g: 8.7
+    carbs_g: 127.9
+    fiber_g: 24.4
+    sugar_g: 44.1
+    sodium_mg: 43
+    availableCarb_g: 99.9
   glycemic:
     gi: 49
-    gl: 50
+    gl: 49
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: 0
@@ -252,21 +252,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.7
-    nr: 52.4
+    nrf: 47.5
+    nr: 52.3
     lim: 4.8
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 0.4
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "quinoa"
-        pct: 27
       - name: "raw cashews"
-        pct: 27
+        pct: 28
+      - name: "quinoa"
+        pct: 25
       - name: "dried cherries"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -281,8 +281,8 @@ nutrition:
     phosphorus: 59
     thiamin: 58
     pantothenicAcid: 56
-    iron: 53
-    vitE: 47
+    iron: 52
+    vitE: 49
     potassium: 46
     riboflavin: 43
     selenium: 39
@@ -299,19 +299,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.434
+    load: 23.646
     ratios:
-      oligos: 18.095
-      fructose: 1.96
-      polyols: 8.718
+      oligos: 18.098
+      fructose: 1.955
+      polyols: 9.143
       lactose: 0
     perServing:
-      fructan_g: 2.564
+      fructan_g: 2.565
       gos_g: 1.735
-      excessFructose_g: 0.294
+      excessFructose_g: 0.293
       lactose_g: 0
-      sorbitol_g: 3.376
-      mannitol_g: 0.111
+      sorbitol_g: 3.395
+      mannitol_g: 0.262
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

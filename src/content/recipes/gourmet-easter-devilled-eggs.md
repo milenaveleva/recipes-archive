@@ -85,8 +85,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 46
-    energyKj: 191
+    energyKcal: 44
+    energyKj: 186
     protein_g: 4.1
     fat_g: 2.8
     satFat_g: 0.9
@@ -116,13 +116,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 72.9
-    lim: 29.2
+    nrf: 44.8
+    nr: 74.7
+    lim: 29.9
     penalties:
-      satFat: 11.2
+      satFat: 11.5
       freeSugar: 0
-      sodium: 17.9
+      sodium: 18.4
     coverage: 0.87
     energySources:
       - name: "eggs"
@@ -137,7 +137,7 @@ nutrition:
     selenium: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -145,17 +145,17 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.082
+    load: 0.117
     ratios:
       oligos: 0
       fructose: 0.025
       polyols: 0.008
-      lactose: 0.065
+      lactose: 0.1
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 0.01
-      lactose_g: 0.065
+      lactose_g: 0.1
       sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -164,7 +164,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

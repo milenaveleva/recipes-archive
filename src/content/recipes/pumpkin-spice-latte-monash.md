@@ -92,8 +92,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 147
-    energyKj: 616
+    energyKcal: 149
+    energyKj: 625
     protein_g: 2.8
     fat_g: 3.2
     satFat_g: 0.6
@@ -124,19 +124,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.2
-    nr: 25.1
-    lim: 12.9
+    nrf: 12.1
+    nr: 24.7
+    lim: 12.7
     penalties:
-      satFat: 2.2
-      freeSugar: 8
+      satFat: 2.1
+      freeSugar: 7.9
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 77
+        pct: 76
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -144,19 +144,19 @@ nutrition:
     niacin: 12
     copper: 12
   processing:
-    minimallyProcessedPct: 21.8
-    ultraProcessedPct: 77.1
+    minimallyProcessedPct: 22.8
+    ultraProcessedPct: 76
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.056
+    load: 3.057
     ratios:
       oligos: 0.686
       fructose: 2.475
-      polyols: 0.238
+      polyols: 0.239
       lactose: 0
     perServing:
       fructan_g: 0.109
@@ -172,6 +172,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -179,6 +180,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

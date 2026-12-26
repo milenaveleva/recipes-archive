@@ -105,8 +105,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 922
+    energyKcal: 224
+    energyKj: 936
     protein_g: 2.6
     fat_g: 13.6
     satFat_g: 1.3
@@ -136,17 +136,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.2
-    nr: 18.4
-    lim: 9.2
+    nrf: 9.1
+    nr: 18.2
+    lim: 9.1
     penalties:
-      satFat: 2.9
-      freeSugar: 5.1
+      satFat: 2.8
+      freeSugar: 5
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 39
+        pct: 38
       - name: "brown rice flour"
         pct: 29
       - name: "toasted pecan halves"
@@ -167,18 +167,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.69
+    load: 2.697
     ratios:
       oligos: 0.31
       fructose: 2.535
-      polyols: 0
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 0.059
       gos_g: 0.017
       excessFructose_g: 0.38
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
@@ -190,6 +190,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

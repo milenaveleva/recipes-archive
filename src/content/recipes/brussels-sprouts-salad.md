@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.6
     cooking: raw
@@ -128,11 +128,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 572
+    energyKcal: 140
+    energyKj: 584
     protein_g: 4.5
     fat_g: 10.5
-    satFat_g: 1.5
+    satFat_g: 1.6
     carbs_g: 8.6
     fiber_g: 3.4
     sugar_g: 4.1
@@ -153,18 +153,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 81.5
-    nr: 90.5
-    lim: 9
+    nrf: 79.9
+    nr: 89.1
+    lim: 9.2
     penalties:
-      satFat: 5.5
+      satFat: 5.7
       freeSugar: 1.5
       sodium: 2
     coverage: 1
@@ -174,13 +174,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 33
       - name: "Brussels sprouts"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 76
     vitC: 44
-    vitE: 22
+    vitE: 23
     copper: 16
     manganese: 15
     folate: 14
@@ -195,17 +195,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.101
+    load: 2.11
     ratios:
       oligos: 0.57
       fructose: 1.59
       polyols: 0.224
-      lactose: 0.004
+      lactose: 0.023
     perServing:
       fructan_g: 0.113
       gos_g: 0.022
       excessFructose_g: 0.239
-      lactose_g: 0.004
+      lactose_g: 0.023
       sorbitol_g: 0.045
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -215,7 +215,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

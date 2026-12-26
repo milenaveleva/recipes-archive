@@ -141,7 +141,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 180 ml water, for the dough
@@ -158,19 +158,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 559
-    energyKj: 2339
-    protein_g: 23.2
-    fat_g: 18.5
-    satFat_g: 2.8
-    carbs_g: 80.1
-    fiber_g: 16.5
-    sugar_g: 9.8
+    energyKcal: 527
+    energyKj: 2204
+    protein_g: 22.7
+    fat_g: 18.4
+    satFat_g: 2.9
+    carbs_g: 76.8
+    fiber_g: 16.2
+    sugar_g: 9.4
     sodium_mg: 77
-    availableCarb_g: 60.8
+    availableCarb_g: 58
   glycemic:
     gi: 60
-    gl: 36
+    gl: 34
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -190,21 +190,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.7
-    nr: 71
-    lim: 3.2
+    nrf: 70.7
+    nr: 74.2
+    lim: 3.5
     penalties:
-      satFat: 2.6
+      satFat: 2.9
       freeSugar: 0
       sodium: 0.6
     coverage: 0.97
     energySources:
       - name: "whole-wheat flour"
-        pct: 53
+        pct: 51
       - name: "sunflower oil"
-        pct: 11
-      - name: "cauliflower"
-        pct: 8
+        pct: 12
+      - name: "extra virgin olive oil"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -215,12 +215,12 @@ nutrition:
     selenium: 53
     vitB6: 45
     magnesium: 40
-    vitE: 39
     thiamin: 39
     pantothenicAcid: 38
     phosphorus: 38
     folate: 36
     zinc: 36
+    vitE: 35
     niacin: 35
     choline: 33
     iron: 32
@@ -237,14 +237,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.325
+    load: 40.332
     ratios:
-      oligos: 19.28
+      oligos: 19.294
       fructose: 2.376
       polyols: 28.264
       lactose: 0.09
     perServing:
-      fructan_g: 3.71
+      fructan_g: 3.713
       gos_g: 0.559
       excessFructose_g: 0.356
       lactose_g: 0.09
@@ -260,6 +260,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

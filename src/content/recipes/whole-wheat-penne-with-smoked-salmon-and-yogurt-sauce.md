@@ -43,7 +43,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
   - raw: 50 g pitted green olives, halved
@@ -117,27 +117,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 405
-    energyKj: 1693
+    energyKcal: 399
+    energyKj: 1668
     protein_g: 22.2
-    fat_g: 7.1
+    fat_g: 7.2
     satFat_g: 1.6
-    carbs_g: 68.5
-    fiber_g: 10
-    sugar_g: 8.1
-    sodium_mg: 963
-    availableCarb_g: 58.5
+    carbs_g: 66.2
+    fiber_g: 9.7
+    sugar_g: 8
+    sodium_mg: 962
+    availableCarb_g: 56.5
   glycemic:
-    gi: 49
-    gl: 28
+    gi: 48
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -148,17 +148,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    nr: 53.4
-    lim: 12.5
+    nrf: 42.6
+    nr: 55.3
+    lim: 12.7
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0.2
-      sodium: 10.3
-    coverage: 0.92
+      sodium: 10.5
+    coverage: 0.91
     energySources:
       - name: "whole-wheat penne"
-        pct: 70
+        pct: 69
       - name: "smoked salmon"
         pct: 12
       - name: "pitted green olives"
@@ -170,54 +170,54 @@ nutrition:
     manganese: 110
     vitK: 77
     copper: 48
-    vitA: 42
+    vitA: 44
     niacin: 32
     magnesium: 26
     zinc: 24
+    vitC: 22
     thiamin: 22
     phosphorus: 21
-    vitC: 20
     iron: 18
     pantothenicAcid: 17
     vitB6: 16
     folate: 15
     riboflavin: 14
-    potassium: 12
-    calcium: 10
+    potassium: 13
+    vitE: 10
   processing:
-    minimallyProcessedPct: 81.8
+    minimallyProcessedPct: 81.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.168
+    load: 3.041
     ratios:
-      oligos: 1.429
+      oligos: 1.437
       fructose: 0.987
-      polyols: 0.467
+      polyols: 1.335
       lactose: 0
     perServing:
-      fructan_g: 0.308
+      fructan_g: 0.309
       gos_g: 0.034
       excessFructose_g: 0.148
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.093
+      sorbitol_g: 0.05
+      mannitol_g: 0.484
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

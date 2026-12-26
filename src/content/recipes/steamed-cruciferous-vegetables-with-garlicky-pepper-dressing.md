@@ -108,11 +108,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 51
-    energyKj: 213
-    protein_g: 2.4
+    energyKj: 215
+    protein_g: 2.3
     fat_g: 1.4
     satFat_g: 0.1
-    carbs_g: 8.4
+    carbs_g: 8.3
     fiber_g: 1.6
     sugar_g: 5.4
     sodium_mg: 5
@@ -124,7 +124,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: -1
@@ -132,27 +132,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 9
     band: excellent
-    nrf: 114.4
-    nr: 133.3
-    lim: 18.9
+    nrf: 112.7
+    nr: 131.5
+    lim: 18.8
     penalties:
       satFat: 1.4
-      freeSugar: 17.1
+      freeSugar: 17
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 32
+        pct: 34
       - name: "hemp seeds"
-        pct: 27
-      - name: "rice vinegar"
+        pct: 29
+      - name: "broccoli florets"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -168,14 +168,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.276
+    load: 5.277
     ratios:
-      oligos: 1.122
+      oligos: 1.124
       fructose: 2.618
       polyols: 2.096
       lactose: 0.002
     perServing:
-      fructan_g: 0.174
+      fructan_g: 0.175
       gos_g: 0.064
       excessFructose_g: 0.393
       lactose_g: 0.002

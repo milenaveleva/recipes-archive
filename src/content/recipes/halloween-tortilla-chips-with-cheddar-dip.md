@@ -32,7 +32,7 @@ ingredients:
     note: for brushing
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 pinches ground sweet paprika
@@ -71,9 +71,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp whole-wheat flour
@@ -117,11 +117,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1555
+    energyKcal: 360
+    energyKj: 1505
     protein_g: 13.3
-    fat_g: 22.5
-    satFat_g: 9.6
+    fat_g: 22.2
+    satFat_g: 9.7
     carbs_g: 29.4
     fiber_g: 5.3
     sugar_g: 3
@@ -149,19 +149,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 34.3
-    lim: 19.8
+    nrf: 14.8
+    nr: 35.2
+    lim: 20.5
     penalties:
-      satFat: 13
+      satFat: 13.5
       freeSugar: 0.5
-      sodium: 6.3
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 42
+        pct: 40
       - name: "cheddar cheese"
-        pct: 36
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,8 +181,8 @@ nutrition:
     vitE: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 17.2
-    ultraProcessedPct: 4.9
+    minimallyProcessedPct: 17
+    ultraProcessedPct: 5.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -209,6 +209,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

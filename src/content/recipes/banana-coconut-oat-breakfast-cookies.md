@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 73 g brown rice flour
@@ -125,15 +125,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 234
-    energyKj: 981
-    protein_g: 3.2
-    fat_g: 12.4
+    energyKj: 978
+    protein_g: 3.1
+    fat_g: 12.3
     satFat_g: 2.9
-    carbs_g: 29.8
-    fiber_g: 3.7
+    carbs_g: 29.3
+    fiber_g: 3.6
     sugar_g: 10.5
-    sodium_mg: 21
-    availableCarb_g: 26.1
+    sodium_mg: 22
+    availableCarb_g: 25.6
   glycemic:
     gi: 58
     gl: 15
@@ -155,8 +155,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.1
-    nr: 23.7
+    nrf: 10.6
+    nr: 23.1
     lim: 12.6
     penalties:
       satFat: 6.1
@@ -169,14 +169,14 @@ nutrition:
       - name: "dried banana chips"
         pct: 18
       - name: "rolled oats"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 26
-    copper: 13
-    magnesium: 11
+    manganese: 38
+    copper: 17
     vitE: 10
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -186,18 +186,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.688
+    load: 3.705
     ratios:
-      oligos: 1.208
+      oligos: 1.228
       fructose: 3.083
-      polyols: 0
+      polyols: 0.007
       lactose: 0
     perServing:
-      fructan_g: 0.224
-      gos_g: 0.069
+      fructan_g: 0.229
+      gos_g: 0.07
       excessFructose_g: 0.463
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -214,8 +214,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

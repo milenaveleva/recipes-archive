@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 ml canola oil
@@ -96,9 +96,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 944
-    protein_g: 3.9
+    energyKcal: 228
+    energyKj: 952
+    protein_g: 3.8
     fat_g: 10.4
     satFat_g: 1.4
     carbs_g: 30.7
@@ -127,17 +127,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.3
-    nr: 25.2
+    nrf: 16.2
+    nr: 25.1
     lim: 8.9
     penalties:
-      satFat: 3
-      freeSugar: 3.1
+      satFat: 3.1
+      freeSugar: 3
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "fine yellow cornmeal"
-        pct: 31
+        pct: 30
       - name: "brown rice flour"
         pct: 20
       - name: "canola oil"

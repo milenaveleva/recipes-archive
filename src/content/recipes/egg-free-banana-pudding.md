@@ -86,24 +86,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1037
-    protein_g: 2.4
+    energyKcal: 231
+    energyKj: 966
+    protein_g: 2.3
     fat_g: 1.8
     satFat_g: 0.3
-    carbs_g: 57.4
-    fiber_g: 3.3
-    sugar_g: 27.8
+    carbs_g: 51.4
+    fiber_g: 2.6
+    sugar_g: 24.8
     sodium_mg: 47
-    availableCarb_g: 54.1
+    availableCarb_g: 48.7
   glycemic:
     gi: 58
-    gl: 31
+    gl: 28
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 3
@@ -118,19 +118,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.6
-    nr: 20.7
-    lim: 11.1
+    nrf: 9.9
+    nr: 21.2
+    lim: 11.3
     penalties:
       satFat: 0.7
-      freeSugar: 9.6
-      sodium: 0.8
+      freeSugar: 9.7
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "ripe bananas"
-        pct: 43
+        pct: 40
       - name: "oat milk"
-        pct: 23
+        pct: 25
       - name: "cornstarch"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -140,26 +140,26 @@ nutrition:
     manganese: 23
     copper: 15
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 75.4
+    ultraProcessedPct: 24.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.71
+    load: 4.796
     ratios:
       oligos: 2.499
       fructose: 3.46
-      polyols: 0
+      polyols: 0.086
       lactose: 0
     perServing:
       fructan_g: 0.497
       gos_g: 0.05
       excessFructose_g: 0.519
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

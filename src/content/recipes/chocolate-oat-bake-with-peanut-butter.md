@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 200
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 60 g dark chocolate (70 %)
@@ -71,16 +71,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 215
-    energyKj: 901
-    protein_g: 6
-    fat_g: 9.3
+    energyKcal: 210
+    energyKj: 877
+    protein_g: 5.8
+    fat_g: 9
     satFat_g: 3
-    carbs_g: 29.1
-    fiber_g: 3.7
-    sugar_g: 9.2
+    carbs_g: 27.8
+    fiber_g: 3.6
+    sugar_g: 9.1
     sodium_mg: 6
-    availableCarb_g: 25.3
+    availableCarb_g: 24.2
   glycemic:
     gi: 57
     gl: 14
@@ -102,46 +102,48 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.6
-    nr: 31
-    lim: 14.5
+    nrf: 15.4
+    nr: 30.2
+    lim: 14.8
     penalties:
-      satFat: 7
-      freeSugar: 7.4
+      satFat: 7.1
+      freeSugar: 7.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 44
+        pct: 41
       - name: "peanut butter"
-        pct: 22
+        pct: 24
       - name: "dark chocolate"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 20
-    magnesium: 16
-    manganese: 13
-    iron: 12
+    manganese: 42
+    copper: 29
+    magnesium: 15
+    iron: 11
+    phosphorus: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 78
-    ultraProcessedPct: 22
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 21.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.038
+    load: 3.056
     ratios:
-      oligos: 0.886
+      oligos: 0.922
       fructose: 2.595
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.146
-      gos_g: 0.119
+      fructan_g: 0.159
+      gos_g: 0.118
       excessFructose_g: 0.389
       lactose_g: 0
       sorbitol_g: 0
@@ -151,8 +153,16 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

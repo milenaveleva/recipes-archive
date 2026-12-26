@@ -64,7 +64,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: flaked almonds
-    grams: 20
+    grams: 17.3
     milliliters: 44.3604
     fdcId: 83140870
     matchConfidence: high
@@ -93,10 +93,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1368
-    protein_g: 4.9
-    fat_g: 15.4
+    energyKcal: 329
+    energyKj: 1376
+    protein_g: 4.7
+    fat_g: 15.2
     satFat_g: 1.7
     carbs_g: 43.8
     fiber_g: 1.7
@@ -113,7 +113,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 0.97
@@ -124,12 +124,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
-    nr: 25.5
-    lim: 8.6
+    nrf: 16.3
+    nr: 24.8
+    lim: 8.5
     penalties:
-      satFat: 2.6
-      freeSugar: 5.9
+      satFat: 2.5
+      freeSugar: 5.8
       sodium: 0.2
     coverage: 0.97
     energySources:
@@ -138,14 +138,14 @@ nutrition:
       - name: "sunflower oil"
         pct: 32
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 79
-    vitE: 41
-    copper: 19
+    manganese: 78
+    vitE: 40
     vitB6: 18
+    copper: 18
     niacin: 16
     magnesium: 15
     thiamin: 14
@@ -153,22 +153,22 @@ nutrition:
     pantothenicAcid: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 96.2
-    ultraProcessedPct: 3.8
+    minimallyProcessedPct: 96.3
+    ultraProcessedPct: 3.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.484
+    load: 4.478
     ratios:
-      oligos: 0.894
+      oligos: 0.883
       fructose: 4.037
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.066
+      fructan_g: 0.063
       gos_g: 0.202
       excessFructose_g: 0.605
       lactose_g: 0

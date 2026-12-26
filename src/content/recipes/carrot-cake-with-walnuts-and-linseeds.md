@@ -141,16 +141,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 347
-    energyKj: 1453
+    energyKcal: 352
+    energyKj: 1475
     protein_g: 6.2
     fat_g: 25.2
     satFat_g: 2.3
-    carbs_g: 27.6
-    fiber_g: 4.5
-    sugar_g: 13
+    carbs_g: 27.5
+    fiber_g: 4.6
+    sugar_g: 12.9
     sodium_mg: 101
-    availableCarb_g: 23.1
+    availableCarb_g: 22.9
   glycemic:
     gi: 56
     gl: 13
@@ -172,21 +172,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 33.6
-    lim: 10.2
+    nrf: 23.1
+    nr: 33.2
+    lim: 10
     penalties:
       satFat: 3.3
-      freeSugar: 5.6
-      sodium: 1.3
+      freeSugar: 5.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 32
+        pct: 31
       - name: "canola oil"
         pct: 26
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -210,19 +210,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.174
+    load: 5.659
     ratios:
-      oligos: 1.153
+      oligos: 1.17
       fructose: 4.341
-      polyols: 0.256
+      polyols: 0.733
       lactose: 0
     perServing:
-      fructan_g: 0.236
-      gos_g: 0.079
+      fructan_g: 0.237
+      gos_g: 0.083
       excessFructose_g: 0.651
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.051
+      sorbitol_g: 0.028
+      mannitol_g: 0.266
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

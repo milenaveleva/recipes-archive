@@ -23,7 +23,7 @@ ingredients:
     item: strawberries
     note: hulled
     grams: 280
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 100 g buttermilk
@@ -107,16 +107,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 770
+    energyKcal: 193
+    energyKj: 808
     protein_g: 1.9
     fat_g: 3.3
     satFat_g: 0.5
-    carbs_g: 39.6
-    fiber_g: 1
-    sugar_g: 34.5
-    sodium_mg: 49
-    availableCarb_g: 38.5
+    carbs_g: 39.5
+    fiber_g: 1.1
+    sugar_g: 34.7
+    sodium_mg: 48
+    availableCarb_g: 38.4
   glycemic:
     gi: 60
     gl: 23
@@ -127,7 +127,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -138,45 +138,45 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.5
-    nr: 32.6
-    lim: 34.1
+    nrf: 3.3
+    nr: 35.8
+    lim: 32.5
     penalties:
-      satFat: 1.3
-      freeSugar: 31.7
+      satFat: 1.2
+      freeSugar: 30.2
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 59
+        pct: 61
       - name: "plant-based cream"
-        pct: 14
+        pct: 13
       - name: "oat milk"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 31
+    vitC: 40
     manganese: 13
   processing:
-    minimallyProcessedPct: 73.9
-    ultraProcessedPct: 26.1
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 25
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.382
+    load: 13.293
     ratios:
       oligos: 0.492
-      fructose: 13.689
+      fructose: 12.6
       polyols: 0
       lactose: 0.893
     perServing:
       fructan_g: 0.038
       gos_g: 0.074
-      excessFructose_g: 2.053
+      excessFructose_g: 1.89
       lactose_g: 0.893
       sorbitol_g: 0
       mannitol_g: 0

@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves garlic
@@ -121,18 +121,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2283
-    protein_g: 21.6
+    energyKcal: 536
+    energyKj: 2243
+    protein_g: 21
     fat_g: 25.3
-    satFat_g: 12.1
+    satFat_g: 12.2
     carbs_g: 60.5
     fiber_g: 8.8
     sugar_g: 8.6
     sodium_mg: 435
     availableCarb_g: 51.7
   glycemic:
-    gi: 62
+    gi: 63
     gl: 32
     giBand: medium
     glBand: medium
@@ -154,10 +154,10 @@ nutrition:
     score: 5
     band: moderate
     nrf: 35.3
-    nr: 49.9
-    lim: 14.6
+    nr: 50.3
+    lim: 14.9
     penalties:
-      satFat: 11.1
+      satFat: 11.4
       freeSugar: 0
       sodium: 3.5
     coverage: 1
@@ -190,10 +190,9 @@ nutrition:
     niacin: 18
     vitB12: 18
     vitA: 13
-    vitE: 10
   processing:
-    minimallyProcessedPct: 57.8
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 57.9
+    ultraProcessedPct: 5.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -217,13 +216,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

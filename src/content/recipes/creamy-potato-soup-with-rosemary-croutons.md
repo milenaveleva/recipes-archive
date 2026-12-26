@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 53
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 70 ml plant-based cooking cream
@@ -111,24 +111,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1442
-    protein_g: 4.5
-    fat_g: 23.4
-    satFat_g: 3.2
-    carbs_g: 31.1
-    fiber_g: 3.9
-    sugar_g: 3.2
+    energyKcal: 336
+    energyKj: 1406
+    protein_g: 4.4
+    fat_g: 23.3
+    satFat_g: 3.5
+    carbs_g: 28.9
+    fiber_g: 3.7
+    sugar_g: 3.1
     sodium_mg: 55
-    availableCarb_g: 27.2
+    availableCarb_g: 25.3
   glycemic:
     gi: 69
-    gl: 19
+    gl: 17
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 69
   nutriScore:
     grade: C
     points: 3
@@ -143,35 +143,35 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.6
-    nr: 32.1
-    lim: 5.5
+    nrf: 26.7
+    nr: 32.8
+    lim: 6.2
     penalties:
-      satFat: 4.6
+      satFat: 5.3
       freeSugar: 0.2
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 54
       - name: "potatoes"
-        pct: 28
+        pct: 25
       - name: "whole-wheat bread roll"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 29
+    vitE: 30
     vitB6: 25
     vitC: 23
-    vitK: 20
-    copper: 19
+    copper: 20
+    vitK: 19
     potassium: 13
     manganese: 13
     magnesium: 10
   processing:
-    minimallyProcessedPct: 92.3
-    ultraProcessedPct: 7.7
+    minimallyProcessedPct: 92
+    ultraProcessedPct: 8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

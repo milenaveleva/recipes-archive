@@ -18,20 +18,20 @@ lists:
 ingredients:
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 160 g eggplant, finely diced
@@ -142,19 +142,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1856
-    protein_g: 11.9
-    fat_g: 14.7
-    satFat_g: 2.7
-    carbs_g: 69.4
-    fiber_g: 5.8
+    energyKcal: 462
+    energyKj: 1935
+    protein_g: 11.5
+    fat_g: 18.1
+    satFat_g: 3.4
+    carbs_g: 66.5
+    fiber_g: 5.7
     sugar_g: 6.2
     sodium_mg: 493
-    availableCarb_g: 63.3
+    availableCarb_g: 60.5
   glycemic:
-    gi: 65
-    gl: 41
+    gi: 64
+    gl: 39
     giBand: medium
     glBand: high
     glBasis: portion
@@ -172,23 +172,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
-    band: moderate
-    nrf: 34
-    nr: 42.2
-    lim: 8.2
+    score: 4
+    band: low
+    nrf: 31.9
+    nr: 40.5
+    lim: 8.6
     penalties:
-      satFat: 3.1
+      satFat: 3.7
       freeSugar: 0.2
-      sodium: 4.8
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 64
+        pct: 58
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 18
       - name: "garlic-infused olive oil"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -196,14 +196,14 @@ nutrition:
     copper: 49
     vitC: 46
     niacin: 41
-    vitK: 38
+    vitK: 39
     selenium: 32
     magnesium: 30
     thiamin: 28
     phosphorus: 26
     pantothenicAcid: 23
+    vitE: 21
     iron: 21
-    vitE: 19
     zinc: 19
     vitB6: 17
     riboflavin: 16
@@ -218,18 +218,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.004
+    load: 4.108
     ratios:
-      oligos: 3.071
+      oligos: 3.076
       fructose: 0.818
-      polyols: 0.265
-      lactose: 0.782
+      polyols: 0.046
+      lactose: 1.2
     perServing:
       fructan_g: 0.568
-      gos_g: 0.063
+      gos_g: 0.064
       excessFructose_g: 0.123
-      lactose_g: 0.782
-      sorbitol_g: 0.053
+      lactose_g: 1.2
+      sorbitol_g: 0.009
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

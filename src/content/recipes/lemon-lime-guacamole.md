@@ -84,16 +84,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1104
+    energyKcal: 272
+    energyKj: 1138
     protein_g: 3.7
     fat_g: 23
     satFat_g: 4.3
-    carbs_g: 15.1
-    fiber_g: 8
+    carbs_g: 17.8
+    fiber_g: 10.6
     sugar_g: 3.4
     sodium_mg: 9
-    availableCarb_g: 7.1
+    availableCarb_g: 7.2
   glycemic:
     gi: 22
     gl: 2
@@ -104,7 +104,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -114,19 +114,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.9
-    nr: 53.7
-    lim: 8.8
+    score: 7
+    band: high
+    nrf: 47.1
+    nr: 55.6
+    lim: 8.5
     penalties:
-      satFat: 8.2
+      satFat: 7.9
       freeSugar: 0.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 91
+        pct: 90
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

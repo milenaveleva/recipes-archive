@@ -158,24 +158,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2369
-    protein_g: 28.5
-    fat_g: 16.6
-    satFat_g: 2.3
-    carbs_g: 82.9
-    fiber_g: 16.2
-    sugar_g: 16.7
+    energyKcal: 543
+    energyKj: 2273
+    protein_g: 28
+    fat_g: 16.2
+    satFat_g: 2.2
+    carbs_g: 79.7
+    fiber_g: 16
+    sugar_g: 16.6
     sodium_mg: 564
-    availableCarb_g: 66.2
+    availableCarb_g: 63.2
   glycemic:
-    gi: 48
-    gl: 31
+    gi: 47
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: 0
@@ -183,27 +183,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 55.1
-    nr: 63.6
-    lim: 8.4
+    nrf: 57.2
+    nr: 65.9
+    lim: 8.7
     penalties:
       satFat: 2
-      freeSugar: 2.1
-      sodium: 4.3
+      freeSugar: 2.2
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 50
+        pct: 49
       - name: "frozen shelled edamame"
-        pct: 17
+        pct: 18
       - name: "frozen green peas"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -228,7 +228,7 @@ nutrition:
     vitA: 15
     calcium: 13
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -236,11 +236,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.193
+    load: 12.115
     ratios:
       oligos: 8.597
       fructose: 5.503
-      polyols: 1.688
+      polyols: 1.534
       lactose: 0
     perServing:
       fructan_g: 1.313
@@ -248,7 +248,7 @@ nutrition:
       excessFructose_g: 0.825
       lactose_g: 0
       sorbitol_g: 0.029
-      mannitol_g: 0.647
+      mannitol_g: 0.585
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -256,7 +256,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

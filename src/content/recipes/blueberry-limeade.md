@@ -69,8 +69,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 39
-    energyKj: 164
+    energyKcal: 43
+    energyKj: 182
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -94,27 +94,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 3
-    nr: 39.1
-    lim: 36.1
+    nrf: 2.7
+    nr: 35.4
+    lim: 32.7
     penalties:
       satFat: 0.1
-      freeSugar: 35.4
-      sodium: 0.6
+      freeSugar: 32.1
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 63
+        pct: 62
       - name: "blueberries"
-        pct: 27
+        pct: 25
       - name: "lime juice"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -144,7 +144,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

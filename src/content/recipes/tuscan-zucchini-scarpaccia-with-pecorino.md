@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp fine salt
@@ -94,11 +94,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 396
-    energyKj: 1657
-    protein_g: 13
+    energyKcal: 389
+    energyKj: 1627
+    protein_g: 12.7
     fat_g: 23.2
-    satFat_g: 6.9
+    satFat_g: 7.2
     carbs_g: 35.3
     fiber_g: 5.8
     sugar_g: 4.6
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 39.6
-    lim: 21.2
+    nrf: 18.7
+    nr: 40.6
+    lim: 21.9
     penalties:
-      satFat: 8.8
+      satFat: 9.2
       freeSugar: 0
-      sodium: 12.5
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "whole-wheat flour"
-        pct: 28
+        pct: 27
       - name: "aged pecorino"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,8 +150,8 @@ nutrition:
     calcium: 21
     magnesium: 21
     vitB6: 19
+    vitE: 18
     thiamin: 18
-    vitE: 16
     selenium: 16
     niacin: 15
     phosphorus: 15
@@ -162,7 +162,7 @@ nutrition:
     potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 75.2
+    minimallyProcessedPct: 75.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -170,14 +170,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.26
+    load: 8.255
     ratios:
-      oligos: 6.969
+      oligos: 6.964
       fructose: 2.583
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.376
+      fructan_g: 1.375
       gos_g: 0.16
       excessFructose_g: 0.387
       lactose_g: 0

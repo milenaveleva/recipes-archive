@@ -24,8 +24,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 156
-    energyKj: 652
+    energyKcal: 163
+    energyKj: 683
     protein_g: 7.1
     fat_g: 13.5
     satFat_g: 1.7
@@ -55,11 +55,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 39.7
-    lim: 5.7
+    nrf: 32.5
+    nr: 37.9
+    lim: 5.4
     penalties:
-      satFat: 5.5
+      satFat: 5.3
       freeSugar: 0
       sodium: 0.1
     coverage: 1
@@ -104,7 +104,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -26,7 +26,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -94,18 +94,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2447
-    protein_g: 26.2
+    energyKcal: 587
+    energyKj: 2456
+    protein_g: 25
     fat_g: 44.6
-    satFat_g: 23.4
+    satFat_g: 23.6
     carbs_g: 22.1
     fiber_g: 1.1
     sugar_g: 20.2
-    sodium_mg: 1379
+    sodium_mg: 1378
     availableCarb_g: 21
   glycemic:
-    gi: 42
+    gi: 43
     gl: 9
     giBand: low
     glBand: low
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.4
-    nr: 32.7
+    nrf: -3.8
+    nr: 32.4
     lim: 36.2
     penalties:
-      satFat: 20
-      freeSugar: 6
+      satFat: 20.1
+      freeSugar: 5.9
       sodium: 10.2
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "halloumi"
-        pct: 66
+        pct: 65
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,11 +151,11 @@ nutrition:
     vitA: 30
     riboflavin: 24
     vitB12: 23
-    vitE: 15
+    vitE: 17
     magnesium: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 34.2
+    minimallyProcessedPct: 35.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -167,7 +167,7 @@ nutrition:
     ratios:
       oligos: 1.362
       fructose: 7.989
-      polyols: 0.018
+      polyols: 0.019
       lactose: 1.25
     perServing:
       fructan_g: 0.267

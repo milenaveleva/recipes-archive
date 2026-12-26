@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g plant-based sour cream
@@ -126,7 +126,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 240 ml lukewarm water
@@ -142,11 +142,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2714
-    protein_g: 30.4
+    energyKcal: 624
+    energyKj: 2611
+    protein_g: 29.8
     fat_g: 22.8
-    satFat_g: 8.7
+    satFat_g: 8.8
     carbs_g: 82.2
     fiber_g: 14.4
     sugar_g: 3.1
@@ -174,17 +174,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 41.2
-    lim: 8.9
+    nrf: 33.3
+    nr: 42.7
+    lim: 9.4
     penalties:
-      satFat: 6.7
+      satFat: 7.1
       freeSugar: 0.2
-      sodium: 2
+      sodium: 2.1
     coverage: 0.82
     energySources:
       - name: "whole-wheat flour"
-        pct: 57
+        pct: 56
       - name: "smoked parenica cheese"
         pct: 23
       - name: "extra virgin olive oil"
@@ -208,11 +208,11 @@ nutrition:
     vitB6: 21
     vitD: 20
     potassium: 18
+    vitE: 15
     vitB12: 15
-    vitE: 14
     vitA: 12
   processing:
-    minimallyProcessedPct: 73.7
+    minimallyProcessedPct: 73.3
     ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,11 +220,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.225
+    load: 11.189
     ratios:
-      oligos: 10.832
+      oligos: 10.834
       fructose: 0.292
-      polyols: 0.404
+      polyols: 0.327
       lactose: 0.09
     perServing:
       fructan_g: 2.147
@@ -232,7 +232,7 @@ nutrition:
       excessFructose_g: 0.044
       lactose_g: 0.09
       sorbitol_g: 0.021
-      mannitol_g: 0.14
+      mannitol_g: 0.11
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

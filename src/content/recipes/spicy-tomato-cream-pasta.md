@@ -26,11 +26,11 @@ ingredients:
     cooking: boiled
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 70 g tomato paste
@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 30 g parmesan, grated
@@ -113,19 +113,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2449
+    energyKcal: 627
+    energyKj: 2624
     protein_g: 20.1
-    fat_g: 28.9
-    satFat_g: 5.9
-    carbs_g: 68.4
+    fat_g: 33.6
+    satFat_g: 6.9
+    carbs_g: 65.8
     fiber_g: 9.4
-    sugar_g: 8
-    sodium_mg: 374
-    availableCarb_g: 59
+    sugar_g: 7.9
+    sodium_mg: 373
+    availableCarb_g: 56.5
   glycemic:
     gi: 50
-    gl: 30
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
@@ -138,70 +138,70 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 4
     band: low
-    nrf: 30.7
-    nr: 38.9
-    lim: 8.2
+    nrf: 28.2
+    nr: 36.7
+    lim: 8.5
     penalties:
-      satFat: 5.1
+      satFat: 5.5
       freeSugar: 0.4
-      sodium: 2.8
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 48
+        pct: 44
       - name: "garlic-infused olive oil"
-        pct: 20
+        pct: 26
       - name: "plant-based cooking cream"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 123
     manganese: 116
     copper: 63
-    vitE: 45
-    vitK: 41
+    vitE: 48
+    vitK: 43
     niacin: 36
     phosphorus: 33
     zinc: 30
     magnesium: 29
     thiamin: 22
-    iron: 22
+    iron: 21
     riboflavin: 20
     vitB6: 20
     calcium: 19
     pantothenicAcid: 17
-    vitA: 15
+    vitA: 16
     folate: 14
     vitC: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 73.2
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 10.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.74
+    load: 3.797
     ratios:
-      oligos: 3.228
+      oligos: 3.229
       fructose: 0.982
       polyols: 0.018
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 0.51
       gos_g: 0.191
       excessFructose_g: 0.147
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -209,8 +209,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

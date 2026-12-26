@@ -94,7 +94,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -106,11 +106,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 60
-    energyKj: 252
+    energyKcal: 61
+    energyKj: 255
     protein_g: 3.7
     fat_g: 3.2
-    satFat_g: 0.9
+    satFat_g: 1
     carbs_g: 4.6
     fiber_g: 0.3
     sugar_g: 2.6
@@ -129,30 +129,30 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 7
-    band: high
-    nrf: 46.7
-    nr: 62
-    lim: 15.3
+    score: 6
+    band: moderate
+    nrf: 43.7
+    nr: 59.1
+    lim: 15.4
     penalties:
-      satFat: 7.8
+      satFat: 8
       freeSugar: 0.5
-      sodium: 7
-    coverage: 1
+      sodium: 6.9
+    coverage: 0.99
     energySources:
       - name: "Greek yogurt"
         pct: 45
       - name: "oat milk"
-        pct: 23
+        pct: 22
       - name: "garlic-infused olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,25 +160,25 @@ nutrition:
     vitC: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 22.6
+    minimallyProcessedPct: 71
+    ultraProcessedPct: 22.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.702
+    load: 1.899
     ratios:
       oligos: 1.233
       fructose: 0.203
       polyols: 0
-      lactose: 0.737
+      lactose: 1.13
     perServing:
       fructan_g: 0.239
       gos_g: 0.014
       excessFructose_g: 0.03
-      lactose_g: 0.737
+      lactose_g: 1.13
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

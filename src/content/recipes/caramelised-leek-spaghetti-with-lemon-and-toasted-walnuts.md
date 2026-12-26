@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -57,9 +57,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 g Parmesan, grated
@@ -104,24 +104,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2607
+    energyKcal: 614
+    energyKj: 2570
     protein_g: 19.7
-    fat_g: 30.4
-    satFat_g: 5.5
-    carbs_g: 74
+    fat_g: 30
+    satFat_g: 5.7
+    carbs_g: 71.4
     fiber_g: 9.9
-    sugar_g: 6
-    sodium_mg: 197
-    availableCarb_g: 64
+    sugar_g: 5.9
+    sodium_mg: 196
+    availableCarb_g: 61.5
   glycemic:
     gi: 53
-    gl: 34
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: 0
@@ -136,11 +136,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27
+    nrf: 26.7
     nr: 32.8
-    lim: 5.8
+    lim: 6.1
     penalties:
-      satFat: 4.4
+      satFat: 4.7
       freeSugar: 0
       sodium: 1.4
     coverage: 1
@@ -157,7 +157,7 @@ nutrition:
     manganese: 142
     selenium: 122
     copper: 75
-    vitK: 44
+    vitK: 43
     magnesium: 33
     niacin: 32
     phosphorus: 32
@@ -165,7 +165,7 @@ nutrition:
     vitB6: 28
     thiamin: 25
     iron: 25
-    vitE: 24
+    vitE: 22
     folate: 22
     calcium: 20
     pantothenicAcid: 18
@@ -173,7 +173,7 @@ nutrition:
     vitA: 10
     vitC: 10
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

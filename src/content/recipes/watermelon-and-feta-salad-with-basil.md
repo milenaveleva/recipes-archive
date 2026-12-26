@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 ml balsamic vinegar
@@ -94,11 +94,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 961
+    energyKcal: 239
+    energyKj: 1000
     protein_g: 6.2
     fat_g: 13.3
-    satFat_g: 5
+    satFat_g: 5.1
     carbs_g: 24.4
     fiber_g: 1
     sugar_g: 20.8
@@ -113,8 +113,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 38.1
-    lim: 25
+    nrf: 12.7
+    nr: 37
+    lim: 24.3
     penalties:
-      satFat: 10.9
-      freeSugar: 4.5
-      sodium: 9.7
+      satFat: 10.7
+      freeSugar: 4.3
+      sodium: 9.3
     coverage: 1
     energySources:
-      - name: "feta"
-        pct: 32
       - name: "watermelon"
+        pct: 33
+      - name: "feta"
         pct: 31
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -148,7 +148,7 @@ nutrition:
     vitB12: 19
     vitB6: 18
     pantothenicAcid: 16
-    vitK: 14
+    vitK: 13
     copper: 13
     vitA: 12
     thiamin: 10
@@ -156,7 +156,7 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 67.7
+    minimallyProcessedPct: 68.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -164,11 +164,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.271
+    load: 32.421
     ratios:
       oligos: 3.618
       fructose: 30.608
-      polyols: 2.85
+      polyols: 0.001
       lactose: 0.008
     perServing:
       fructan_g: 0.724
@@ -176,16 +176,17 @@ nutrition:
       excessFructose_g: 4.591
       lactose_g: 0.008
       sorbitol_g: 0
-      mannitol_g: 0.57
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

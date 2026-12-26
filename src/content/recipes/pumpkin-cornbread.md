@@ -63,7 +63,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -76,15 +76,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 562
+    energyKcal: 136
+    energyKj: 569
     protein_g: 2.1
     fat_g: 4.4
     satFat_g: 0.8
     carbs_g: 22.4
     fiber_g: 0.9
     sugar_g: 7.6
-    sodium_mg: 79
+    sodium_mg: 78
     availableCarb_g: 21.5
   glycemic:
     gi: 63
@@ -107,19 +107,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
-    nr: 29
-    lim: 12.2
+    nrf: 16.7
+    nr: 28.9
+    lim: 12.3
     penalties:
-      satFat: 2.8
-      freeSugar: 6.9
+      satFat: 3
+      freeSugar: 6.8
       sodium: 2.5
     coverage: 0.82
     energySources:
       - name: "brown rice flour"
-        pct: 25
+        pct: 24
       - name: "fine stone-ground cornmeal"
-        pct: 23
+        pct: 22
       - name: "olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -129,7 +129,7 @@ nutrition:
     vitA: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 87.1
+    minimallyProcessedPct: 87.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -155,8 +155,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

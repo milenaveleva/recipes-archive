@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch black pepper
@@ -59,16 +59,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1640
-    protein_g: 11.5
+    energyKcal: 391
+    energyKj: 1635
+    protein_g: 11.2
     fat_g: 15.8
-    satFat_g: 6.5
-    carbs_g: 54.9
+    satFat_g: 6.6
+    carbs_g: 54.6
     fiber_g: 7.1
     sugar_g: 12
     sodium_mg: 798
-    availableCarb_g: 47.8
+    availableCarb_g: 47.5
   glycemic:
     gi: 46
     gl: 22
@@ -79,7 +79,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -90,11 +90,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.4
-    nr: 79.6
-    lim: 17.2
+    nrf: 62.5
+    nr: 79.9
+    lim: 17.4
     penalties:
-      satFat: 8.3
+      satFat: 8.5
       freeSugar: 0
       sodium: 8.9
     coverage: 1
@@ -104,7 +104,7 @@ nutrition:
       - name: "feta"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -121,15 +121,15 @@ nutrition:
     phosphorus: 22
     potassium: 21
     zinc: 18
+    vitE: 15
     vitB12: 15
-    vitE: 14
     niacin: 14
     folate: 14
     selenium: 14
     magnesium: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 74.2
+    minimallyProcessedPct: 74.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

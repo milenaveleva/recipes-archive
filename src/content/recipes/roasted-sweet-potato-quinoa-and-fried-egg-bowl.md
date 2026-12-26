@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 160 g quinoa
@@ -69,11 +69,11 @@ ingredients:
     cooking: fried
   - raw: ¾ tbsp extra virgin olive oil
     quantity: 0.75
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 10.1
-    milliliters: 11.0901
-    fdcId: 171413
+    grams: 13.7
+    milliliters: 15
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -85,19 +85,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2371
-    protein_g: 25.2
-    fat_g: 22
-    satFat_g: 4.8
-    carbs_g: 70.1
-    fiber_g: 7.4
-    sugar_g: 7
+    energyKcal: 562
+    energyKj: 2350
+    protein_g: 24.6
+    fat_g: 23.3
+    satFat_g: 5.1
+    carbs_g: 66.9
+    fiber_g: 7.2
+    sugar_g: 6.9
     sodium_mg: 515
-    availableCarb_g: 62.7
+    availableCarb_g: 59.7
   glycemic:
     gi: 50
-    gl: 31
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -117,21 +117,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 48
-    lim: 8.3
+    nrf: 39.7
+    nr: 48.3
+    lim: 8.6
     penalties:
-      satFat: 4.2
+      satFat: 4.6
       freeSugar: 0.1
       sodium: 4
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 50
+        pct: 47
       - name: "eggs"
         pct: 25
-      - name: "sweet potato"
-        pct: 11
+      - name: "extra virgin olive oil"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -148,14 +148,14 @@ nutrition:
     folate: 37
     zinc: 37
     vitB12: 32
-    vitE: 30
+    vitE: 31
     iron: 30
     thiamin: 29
     potassium: 20
     vitC: 13
     niacin: 12
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -163,15 +163,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.614
+    load: 2.618
     ratios:
-      oligos: 2.46
+      oligos: 2.465
       fructose: 0.036
       polyols: 0.271
       lactose: 0
     perServing:
       fructan_g: 0.371
-      gos_g: 0.233
+      gos_g: 0.234
       excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0.033
@@ -182,7 +182,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

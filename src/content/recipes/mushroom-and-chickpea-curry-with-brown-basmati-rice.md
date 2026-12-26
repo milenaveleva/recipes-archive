@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: brown button mushrooms
     grams: 250
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: boiled
   - raw: 136 g chickpeas, dry
@@ -87,7 +87,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp curry powder
@@ -150,24 +150,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2573
-    protein_g: 17.4
-    fat_g: 20.6
+    energyKcal: 591
+    energyKj: 2471
+    protein_g: 16.5
+    fat_g: 20.2
     satFat_g: 9.3
-    carbs_g: 94.8
-    fiber_g: 10.8
-    sugar_g: 8.9
-    sodium_mg: 118
-    availableCarb_g: 84
+    carbs_g: 91
+    fiber_g: 9.9
+    sugar_g: 9.6
+    sodium_mg: 117
+    availableCarb_g: 80.2
   glycemic:
     gi: 59
-    gl: 49
+    gl: 47
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -182,44 +182,44 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.1
-    nr: 32.6
-    lim: 8.4
+    nrf: 24.2
+    nr: 33
+    lim: 8.8
     penalties:
-      satFat: 7.5
+      satFat: 7.9
       freeSugar: 0.1
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 48
+        pct: 46
       - name: "chickpeas"
-        pct: 21
+        pct: 20
       - name: "reduced-fat coconut milk"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 194
-    copper: 94
-    niacin: 55
-    selenium: 48
-    thiamin: 46
+    copper: 90
+    niacin: 54
+    thiamin: 47
     vitB6: 41
     magnesium: 38
     pantothenicAcid: 37
+    selenium: 37
     phosphorus: 35
-    riboflavin: 33
+    riboflavin: 31
     folate: 31
     zinc: 31
     iron: 30
     potassium: 20
-    vitE: 19
+    vitE: 18
     vitK: 16
+    vitC: 14
     choline: 14
-    vitC: 13
   processing:
-    minimallyProcessedPct: 84.6
+    minimallyProcessedPct: 82.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,19 +227,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.565
+    load: 11.573
     ratios:
       oligos: 9.937
-      fructose: 1.114
-      polyols: 2.143
+      fructose: 1.081
+      polyols: 2.193
       lactose: 0
     perServing:
       fructan_g: 1.794
       gos_g: 0.508
-      excessFructose_g: 0.167
+      excessFructose_g: 0.162
       lactose_g: 0
-      sorbitol_g: 0.045
-      mannitol_g: 0.813
+      sorbitol_g: 0.053
+      mannitol_g: 0.824
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

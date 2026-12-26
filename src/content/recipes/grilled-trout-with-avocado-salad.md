@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 2 avocados (about 400 g whole, 280 g flesh)
@@ -121,16 +121,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 485
-    energyKj: 2029
-    protein_g: 36
-    fat_g: 33.7
-    satFat_g: 6.3
-    carbs_g: 10.7
-    fiber_g: 5.7
+    energyKcal: 458
+    energyKj: 1915
+    protein_g: 34.4
+    fat_g: 31.7
+    satFat_g: 6
+    carbs_g: 12.4
+    fiber_g: 7.3
     sugar_g: 3.2
     sodium_mg: 96
-    availableCarb_g: 5
+    availableCarb_g: 5.1
   glycemic:
     gi: 10
     gl: 1
@@ -146,15 +146,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.1
-    nr: 52.6
-    lim: 7.4
+    score: 7
+    band: high
+    nrf: 48.9
+    nr: 56.5
+    lim: 7.6
     penalties:
       satFat: 6.5
       freeSugar: 0.1
@@ -162,11 +162,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole trout"
-        pct: 48
+        pct: 43
       - name: "avocados"
-        pct: 31
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -177,7 +177,7 @@ nutrition:
     selenium: 72
     niacin: 71
     vitB6: 52
-    vitE: 43
+    vitE: 44
     phosphorus: 37
     copper: 37
     vitC: 36
@@ -200,14 +200,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.886
+    load: 7.883
     ratios:
-      oligos: 7.049
+      oligos: 7.047
       fructose: 1.673
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.383
+      fructan_g: 1.382
       gos_g: 0.027
       excessFructose_g: 0.251
       lactose_g: 0
@@ -218,7 +218,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

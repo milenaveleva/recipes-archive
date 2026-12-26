@@ -94,9 +94,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 42
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -111,24 +111,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 789
-    energyKj: 3299
+    energyKcal: 783
+    energyKj: 3277
     protein_g: 28
-    fat_g: 46.4
-    satFat_g: 11.8
-    carbs_g: 73.5
+    fat_g: 45.6
+    satFat_g: 12
+    carbs_g: 70.9
     fiber_g: 11.3
-    sugar_g: 4.3
+    sugar_g: 4.2
     sodium_mg: 631
-    availableCarb_g: 62.1
+    availableCarb_g: 59.5
   glycemic:
     gi: 45
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 3
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 34.9
-    lim: 11
+    nrf: 23.5
+    nr: 34.7
+    lim: 11.2
     penalties:
-      satFat: 7.5
+      satFat: 7.7
       freeSugar: 0
       sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "ricotta"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,23 +166,23 @@ nutrition:
     copper: 74
     phosphorus: 48
     zinc: 42
-    vitE: 40
     magnesium: 40
     riboflavin: 38
+    vitE: 37
     vitB12: 37
     niacin: 36
     calcium: 34
     folate: 26
-    vitK: 25
     thiamin: 25
     pantothenicAcid: 25
-    iron: 22
+    vitK: 24
     vitB6: 21
+    iron: 21
     vitC: 16
     vitA: 15
     potassium: 12
   processing:
-    minimallyProcessedPct: 72.7
+    minimallyProcessedPct: 72.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,14 +190,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.362
+    load: 41.206
     ratios:
-      oligos: 41.053
+      oligos: 40.897
       fructose: 0.394
       polyols: 0
       lactose: 0.225
     perServing:
-      fructan_g: 6.626
+      fructan_g: 6.595
       gos_g: 1.677
       excessFructose_g: 0.059
       lactose_g: 0.225
@@ -215,6 +215,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 41
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 ml balsamic vinegar
@@ -102,27 +102,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 670
-    energyKj: 2804
-    protein_g: 18.6
-    fat_g: 31.9
-    satFat_g: 8.8
-    carbs_g: 83.2
-    fiber_g: 10.5
-    sugar_g: 16.3
+    energyKcal: 655
+    energyKj: 2741
+    protein_g: 18.2
+    fat_g: 31.8
+    satFat_g: 9
+    carbs_g: 82.3
+    fiber_g: 14.3
+    sugar_g: 16.2
     sodium_mg: 285
-    availableCarb_g: 70.9
+    availableCarb_g: 65.2
   glycemic:
     gi: 55
-    gl: 39
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 19
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -133,17 +133,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.2
-    nr: 28
-    lim: 9.7
+    nrf: 20.3
+    nr: 30.3
+    lim: 10
     penalties:
-      satFat: 6.6
+      satFat: 6.8
       freeSugar: 1.3
       sodium: 1.9
     coverage: 0.91
     energySources:
       - name: "pearl barley"
-        pct: 40
+        pct: 38
       - name: "gorgonzola or another blue cheese"
         pct: 18
       - name: "walnuts"
@@ -159,8 +159,8 @@ nutrition:
     phosphorus: 27
     selenium: 27
     zinc: 25
-    vitE: 23
     magnesium: 23
+    vitE: 22
     thiamin: 17
     riboflavin: 16
     folate: 16
@@ -171,7 +171,7 @@ nutrition:
     vitA: 13
     vitB12: 11
   processing:
-    minimallyProcessedPct: 82.2
+    minimallyProcessedPct: 81.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,18 +179,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.769
+    load: 39.488
     ratios:
       oligos: 7.19
       fructose: 25.823
-      polyols: 10.35
+      polyols: 10.07
       lactose: 0
     perServing:
       fructan_g: 1.964
       gos_g: 0.131
       excessFructose_g: 3.873
       lactose_g: 0
-      sorbitol_g: 2.07
+      sorbitol_g: 2.014
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -199,13 +199,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -78,8 +78,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1031
+    energyKcal: 242
+    energyKj: 1012
     protein_g: 7
     fat_g: 0.6
     satFat_g: 0.2
@@ -110,8 +110,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 144.7
-    nr: 145.4
+    nrf: 147.4
+    nr: 148.1
     lim: 0.7
     penalties:
       satFat: 0.4
@@ -120,9 +120,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 80
+        pct: 79
       - name: "red bell peppers"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,7 +172,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

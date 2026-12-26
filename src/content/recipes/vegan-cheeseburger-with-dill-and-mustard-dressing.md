@@ -143,7 +143,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -158,16 +158,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2231
+    energyKcal: 524
+    energyKj: 2194
     protein_g: 21
     fat_g: 23.5
-    satFat_g: 5.9
-    carbs_g: 62.1
+    satFat_g: 6
+    carbs_g: 62.5
     fiber_g: 11.2
     sugar_g: 17.2
     sodium_mg: 1403
-    availableCarb_g: 50.9
+    availableCarb_g: 51.3
   glycemic:
     gi: 48
     gl: 25
@@ -190,21 +190,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 48.8
-    lim: 19.7
+    nrf: 30
+    nr: 50.3
+    lim: 20.3
     penalties:
-      satFat: 5.8
-      freeSugar: 2.4
-      sodium: 11.4
+      satFat: 6
+      freeSugar: 2.6
+      sodium: 11.6
     coverage: 0.89
     energySources:
       - name: "whole-wheat hamburger buns"
-        pct: 33
+        pct: 34
       - name: "vegan burger patties"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -212,20 +212,20 @@ nutrition:
     manganese: 52
     vitE: 46
     magnesium: 39
-    iron: 29
-    potassium: 26
+    iron: 28
+    potassium: 27
     phosphorus: 21
     vitK: 20
     calcium: 19
     zinc: 17
+    vitC: 15
     folate: 15
-    vitC: 13
     niacin: 12
     pantothenicAcid: 12
     thiamin: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 87.4
+    minimallyProcessedPct: 87.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -233,18 +233,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.795
+    load: 10.829
     ratios:
-      oligos: 8.013
+      oligos: 8.046
       fructose: 5.553
-      polyols: 0.01
+      polyols: 0.012
       lactose: 0
     perServing:
-      fructan_g: 0.729
-      gos_g: 1.333
+      fructan_g: 0.731
+      gos_g: 1.336
       excessFructose_g: 0.833
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -253,7 +253,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

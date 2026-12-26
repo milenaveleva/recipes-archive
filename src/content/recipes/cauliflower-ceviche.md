@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 680
+    energyKcal: 171
+    energyKj: 714
     protein_g: 9.1
     fat_g: 1.4
     satFat_g: 0.2
@@ -121,28 +121,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 10
     band: excellent
-    nrf: 238.4
-    nr: 248.8
-    lim: 10.5
+    nrf: 231.9
+    nr: 241.9
+    lim: 10
     penalties:
       satFat: 0.7
-      freeSugar: 8.4
-      sodium: 1.4
+      freeSugar: 8
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "cauliflower"
-        pct: 31
+        pct: 30
       - name: "tomatoes"
         pct: 20
       - name: "romaine lettuce"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -174,14 +174,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 44.794
+    load: 44.802
     ratios:
-      oligos: 9.882
+      oligos: 9.897
       fructose: 9.564
       polyols: 30.289
       lactose: 0
     perServing:
-      fructan_g: 1.763
+      fructan_g: 1.766
       gos_g: 0.213
       excessFructose_g: 1.435
       lactose_g: 0

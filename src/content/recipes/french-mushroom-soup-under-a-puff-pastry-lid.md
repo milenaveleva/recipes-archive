@@ -129,7 +129,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -144,16 +144,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1566
-    protein_g: 8.2
+    energyKcal: 379
+    energyKj: 1587
+    protein_g: 8
     fat_g: 27
-    satFat_g: 5.2
-    carbs_g: 27.5
+    satFat_g: 5.4
+    carbs_g: 27.4
     fiber_g: 2.9
     sugar_g: 5.2
     sodium_mg: 595
-    availableCarb_g: 24.6
+    availableCarb_g: 24.5
   glycemic:
     gi: 44
     gl: 11
@@ -169,24 +169,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 2
     band: poor
-    nrf: 11
-    nr: 25.1
-    lim: 14.2
+    nrf: 10.3
+    nr: 24.4
+    lim: 14.1
     penalties:
-      satFat: 7
+      satFat: 7.1
       freeSugar: 0.2
-      sodium: 6.9
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 18
       - name: "plant-based cooking cream"
@@ -201,7 +201,7 @@ nutrition:
     niacin: 45
     pantothenicAcid: 28
     thiamin: 27
-    vitE: 22
+    vitE: 21
     manganese: 21
     folate: 19
     phosphorus: 16
@@ -212,27 +212,27 @@ nutrition:
     iron: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 32
-    ultraProcessedPct: 65.8
+    minimallyProcessedPct: 32.7
+    ultraProcessedPct: 65
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.195
+    load: 12.274
     ratios:
-      oligos: 10.126
+      oligos: 10.132
       fructose: 0.302
-      polyols: 3.669
+      polyols: 3.816
       lactose: 0.165
     perServing:
       fructan_g: 1.835
-      gos_g: 0.267
+      gos_g: 0.268
       excessFructose_g: 0.045
       lactose_g: 0.165
       sorbitol_g: 0.087
-      mannitol_g: 1.38
+      mannitol_g: 1.439
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

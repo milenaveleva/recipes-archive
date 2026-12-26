@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -92,14 +92,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1553
-    protein_g: 23.3
+    energyKcal: 372
+    energyKj: 1558
+    protein_g: 22.3
     fat_g: 26.3
-    satFat_g: 13.2
+    satFat_g: 13.3
     carbs_g: 13.2
     fiber_g: 3.3
-    sugar_g: 9
+    sugar_g: 8.9
     sodium_mg: 253
     availableCarb_g: 9.9
   glycemic:
@@ -124,9 +124,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 54.7
-    lim: 20.7
+    nrf: 33.5
+    nr: 54.3
+    lim: 20.8
     penalties:
       satFat: 17.8
       freeSugar: 0
@@ -134,7 +134,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 41
+        pct: 40
       - name: "trappista cheese"
         pct: 26
       - name: "extra virgin olive oil"
@@ -155,26 +155,26 @@ nutrition:
     magnesium: 17
     zinc: 17
     vitA: 11
-    vitE: 10
+    vitE: 11
     thiamin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 4.5
+    minimallyProcessedPct: 69.7
+    ultraProcessedPct: 4.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.627
+    load: 6.616
     ratios:
-      oligos: 3.415
+      oligos: 3.404
       fructose: 3.358
       polyols: 0
       lactose: 3.068
     perServing:
-      fructan_g: 0.614
+      fructan_g: 0.611
       gos_g: 0.104
       excessFructose_g: 0.504
       lactose_g: 3.068
@@ -184,7 +184,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

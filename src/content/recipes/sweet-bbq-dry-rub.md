@@ -88,8 +88,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 17
-    energyKj: 70
+    energyKcal: 18
+    energyKj: 76
     protein_g: 0.4
     fat_g: 0.4
     satFat_g: 0.1
@@ -108,7 +108,7 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -120,21 +120,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 101.6
-    nr: 132.3
-    lim: 30.7
+    nrf: 93.3
+    nr: 121.5
+    lim: 28.2
     penalties:
-      satFat: 1.9
-      freeSugar: 25.1
-      sodium: 3.7
+      satFat: 1.7
+      freeSugar: 23.1
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 47
+        pct: 46
       - name: "smoked paprika"
-        pct: 29
+        pct: 30
       - name: "chili powder"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:

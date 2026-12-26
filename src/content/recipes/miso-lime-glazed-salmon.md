@@ -90,11 +90,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1744
-    protein_g: 36.9
-    fat_g: 23.5
-    satFat_g: 5.3
+    energyKcal: 362
+    energyKj: 1514
+    protein_g: 35.2
+    fat_g: 18.9
+    satFat_g: 4.3
     carbs_g: 13.4
     fiber_g: 1.5
     sugar_g: 5.6
@@ -115,26 +115,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
-    nr: 40.9
-    lim: 15.1
+    nrf: 30.2
+    nr: 46.1
+    lim: 15.9
     penalties:
-      satFat: 6.4
-      freeSugar: 1.9
-      sodium: 6.8
+      satFat: 5.9
+      freeSugar: 2.2
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 85
+        pct: 82
       - name: "white miso"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,7 +156,7 @@ nutrition:
     vitA: 10
     vitC: 10
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 87.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -164,10 +164,10 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.72
+    load: 1.715
     ratios:
       oligos: 0.142
-      fructose: 1.649
+      fructose: 1.644
       polyols: 0
       lactose: 0
     perServing:
@@ -182,10 +182,13 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

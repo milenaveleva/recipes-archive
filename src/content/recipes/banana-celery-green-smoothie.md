@@ -54,8 +54,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1457
+    energyKcal: 366
+    energyKj: 1530
     protein_g: 7.6
     fat_g: 1.7
     satFat_g: 0.5
@@ -79,23 +79,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 90.3
-    nr: 99
-    lim: 8.8
+    score: 8
+    band: high
+    nrf: 86
+    nr: 94.3
+    lim: 8.3
     penalties:
       satFat: 0.7
-      freeSugar: 6.4
-      sodium: 1.7
+      freeSugar: 6.1
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 90
+        pct: 91
       - name: "spinach"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -129,18 +129,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.638
+    load: 7.202
     ratios:
       oligos: 6.478
       fructose: 0.32
-      polyols: 2
+      polyols: 1.126
       lactose: 0
     perServing:
       fructan_g: 1.293
       gos_g: 0.003
       excessFructose_g: 0.048
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.051
       mannitol_g: 0.4
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -148,6 +148,7 @@ nutrition:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

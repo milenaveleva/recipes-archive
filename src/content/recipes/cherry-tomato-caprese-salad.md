@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 80 g bocconcini, sliced
@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
@@ -69,16 +69,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 100
-    energyKj: 417
-    protein_g: 4.3
-    fat_g: 7.4
-    satFat_g: 3.2
-    carbs_g: 4.2
-    fiber_g: 1.1
-    sugar_g: 3
-    sodium_mg: 84
-    availableCarb_g: 3.1
+    energyKcal: 105
+    energyKj: 440
+    protein_g: 4.5
+    fat_g: 7.5
+    satFat_g: 3.3
+    carbs_g: 5.4
+    fiber_g: 0.9
+    sugar_g: 3.7
+    sodium_mg: 82
+    availableCarb_g: 4.5
   glycemic:
     gi: 20
     gl: 1
@@ -99,30 +99,31 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 6
-    band: moderate
-    nrf: 39.9
-    nr: 59.6
-    lim: 19.8
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 66.5
+    lim: 19
     penalties:
-      satFat: 16.1
+      satFat: 15.6
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "bocconcini"
-        pct: 52
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 29
       - name: "cherry tomatoes"
-        pct: 14
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 18
+    vitC: 22
     vitB12: 14
+    vitA: 12
   processing:
-    minimallyProcessedPct: 48.4
+    minimallyProcessedPct: 51.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -130,14 +131,14 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.577
+    load: 0.579
     ratios:
-      oligos: 0.024
+      oligos: 0.028
       fructose: 0.565
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.005
+      fructan_g: 0.006
       gos_g: 0
       excessFructose_g: 0.226
       lactose_g: 0
@@ -151,6 +152,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

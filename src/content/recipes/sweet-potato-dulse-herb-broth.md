@@ -114,19 +114,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1796
-    protein_g: 11.8
-    fat_g: 1.4
+    energyKcal: 381
+    energyKj: 1592
+    protein_g: 10.8
+    fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 100
-    fiber_g: 19.1
-    sugar_g: 23.3
+    carbs_g: 90.6
+    fiber_g: 17.8
+    sugar_g: 21
     sodium_mg: 695
-    availableCarb_g: 80.1
+    availableCarb_g: 72.1
   glycemic:
     gi: 43
-    gl: 34
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -146,21 +146,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 119.2
-    nr: 126.7
-    lim: 7.4
+    nrf: 132.7
+    nr: 141.1
+    lim: 8.3
     penalties:
       satFat: 0.4
       freeSugar: 0
-      sodium: 7
+      sodium: 7.9
     coverage: 0.99
     energySources:
       - name: "sweet potatoes"
-        pct: 52
+        pct: 53
       - name: "onions"
         pct: 21
-      - name: "kelp powder"
-        pct: 6
+      - name: "garlic"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -194,16 +194,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 61.644
+    load: 61.578
     ratios:
       oligos: 55.364
-      fructose: 0.425
+      fructose: 0.292
       polyols: 12.135
       lactose: 0
     perServing:
       fructan_g: 10.56
-      gos_g: 0.512
-      excessFructose_g: 0.064
+      gos_g: 0.513
+      excessFructose_g: 0.044
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 2.427
@@ -219,6 +219,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

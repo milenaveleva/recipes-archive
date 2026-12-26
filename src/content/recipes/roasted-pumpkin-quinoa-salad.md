@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey
@@ -156,7 +156,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground sumac
@@ -200,16 +200,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 920
+    energyKcal: 227
+    energyKj: 950
     protein_g: 4.7
     fat_g: 10.8
-    satFat_g: 1.4
-    carbs_g: 30.8
+    satFat_g: 1.5
+    carbs_g: 30.4
     fiber_g: 5
     sugar_g: 11.4
     sodium_mg: 5
-    availableCarb_g: 25.8
+    availableCarb_g: 25.4
   glycemic:
     gi: 53
     gl: 13
@@ -225,33 +225,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 64.4
-    nr: 70.5
+    nrf: 62.4
+    nr: 68.5
     lim: 6.1
     penalties:
-      satFat: 3.2
-      freeSugar: 2.8
+      satFat: 3.4
+      freeSugar: 2.7
       sodium: 0.1
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "kabocha squash"
-        pct: 27
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 27
       - name: "quinoa"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 37
-    vitE: 32
+    vitE: 33
     manganese: 27
     copper: 21
     vitA: 19

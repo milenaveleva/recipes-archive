@@ -67,7 +67,7 @@ ingredients:
     group: Quark and rice dumplings
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
   - raw: 60 g honey
@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 g whole-wheat breadcrumbs
@@ -119,24 +119,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2826
-    protein_g: 26.4
-    fat_g: 22.5
-    satFat_g: 7
-    carbs_g: 93.9
-    fiber_g: 7.4
-    sugar_g: 25.5
+    energyKcal: 660
+    energyKj: 2759
+    protein_g: 26.3
+    fat_g: 22.4
+    satFat_g: 7.1
+    carbs_g: 91.9
+    fiber_g: 7.5
+    sugar_g: 25.6
     sodium_mg: 341
-    availableCarb_g: 86.5
+    availableCarb_g: 84.4
   glycemic:
     gi: 66
-    gl: 57
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 4
@@ -150,19 +150,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.7
-    nr: 28.8
-    lim: 14.1
+    nrf: 15
+    nr: 29.6
+    lim: 14.5
     penalties:
-      satFat: 5.2
-      freeSugar: 6.7
+      satFat: 5.4
+      freeSugar: 6.9
       sodium: 2.2
     coverage: 0.72
     energySources:
       - name: "whole-wheat breadcrumbs"
         pct: 21
       - name: "short-grain brown rice"
-        pct: 19
+        pct: 18
       - name: "quark"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,7 +175,7 @@ nutrition:
     phosphorus: 31
     thiamin: 28
     niacin: 24
-    vitE: 23
+    vitE: 22
     iron: 21
     zinc: 21
     riboflavin: 19
@@ -187,24 +187,24 @@ nutrition:
     vitK: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 24.8
+    minimallyProcessedPct: 75.9
+    ultraProcessedPct: 24.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.928
+    load: 10.938
     ratios:
-      oligos: 2.591
-      fructose: 8.65
+      oligos: 2.582
+      fructose: 8.664
       polyols: 0
       lactose: 1.965
     perServing:
-      fructan_g: 0.426
+      fructan_g: 0.424
       gos_g: 0.35
-      excessFructose_g: 1.297
+      excessFructose_g: 1.3
       lactose_g: 1.965
       sorbitol_g: 0
       mannitol_g: 0
@@ -214,6 +214,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

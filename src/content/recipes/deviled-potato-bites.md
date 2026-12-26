@@ -127,7 +127,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 38
-    energyKj: 159
+    energyKj: 158
     protein_g: 1.1
     fat_g: 0.8
     satFat_g: 0.1
@@ -158,19 +158,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 59.2
-    lim: 14.5
+    nrf: 45.1
+    nr: 59.7
+    lim: 14.6
     penalties:
-      satFat: 1.5
+      satFat: 1.6
       freeSugar: 1.6
-      sodium: 11.3
+      sodium: 11.4
     coverage: 0.99
     energySources:
       - name: "potatoes"
-        pct: 71
+        pct: 69
       - name: "tahini"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -185,13 +185,13 @@ nutrition:
     load: 0.39
     ratios:
       oligos: 0.297
-      fructose: 0.183
+      fructose: 0.184
       polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.053
       gos_g: 0.016
-      excessFructose_g: 0.027
+      excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0

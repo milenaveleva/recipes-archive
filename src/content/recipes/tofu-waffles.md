@@ -74,24 +74,24 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 928
+    energyKcal: 231
+    energyKj: 965
     protein_g: 21.4
     fat_g: 11.2
     satFat_g: 1.6
-    carbs_g: 13.3
+    carbs_g: 13
     fiber_g: 3.8
     sugar_g: 1.5
     sodium_mg: 23
-    availableCarb_g: 9.6
+    availableCarb_g: 9.2
   glycemic:
     gi: 38
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
@@ -99,7 +99,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -109,23 +109,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 68.8
-    nr: 72.9
-    lim: 4.1
+    nrf: 66.1
+    nr: 70.1
+    lim: 4
     penalties:
-      satFat: 3.7
+      satFat: 3.6
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 74
+        pct: 76
       - name: "cornstarch"
-        pct: 14
+        pct: 12
       - name: "nutritional yeast"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,7 +141,7 @@ nutrition:
     folate: 15
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 26.3
+    minimallyProcessedPct: 24.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -149,16 +149,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.834
+    load: 3.846
     ratios:
-      oligos: 3.693
-      fructose: 0.283
+      oligos: 3.7
+      fructose: 0.292
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.613
-      gos_g: 0.218
-      excessFructose_g: 0.042
+      gos_g: 0.219
+      excessFructose_g: 0.044
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -167,6 +167,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

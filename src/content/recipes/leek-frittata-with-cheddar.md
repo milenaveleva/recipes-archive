@@ -38,16 +38,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tbsp extra virgin olive oil
     quantity: 0.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 7.5
+    grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp dried thyme
@@ -105,11 +105,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 975
-    protein_g: 13.3
-    fat_g: 15.8
-    satFat_g: 5.3
+    energyKcal: 229
+    energyKj: 956
+    protein_g: 13.1
+    fat_g: 15.6
+    satFat_g: 5.4
     carbs_g: 9.5
     fiber_g: 1.2
     sugar_g: 2.7
@@ -137,13 +137,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.8
-    nr: 47.9
-    lim: 21.1
+    nrf: 26.7
+    nr: 48.3
+    lim: 21.6
     penalties:
-      satFat: 11.5
+      satFat: 11.8
       freeSugar: 0
-      sodium: 9.7
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "eggs"
@@ -168,12 +168,12 @@ nutrition:
     manganese: 15
     zinc: 14
     copper: 14
-    vitE: 13
     folate: 13
     calcium: 13
+    vitE: 12
   processing:
-    minimallyProcessedPct: 75
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 3.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -200,7 +200,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

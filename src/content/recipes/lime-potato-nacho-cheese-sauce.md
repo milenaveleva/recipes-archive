@@ -71,16 +71,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 40
-    energyKj: 167
+    energyKcal: 38
+    energyKj: 158
     protein_g: 1.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 9.1
-    fiber_g: 1.4
+    carbs_g: 8.8
+    fiber_g: 1.3
     sugar_g: 0.8
     sodium_mg: 9
-    availableCarb_g: 7.8
+    availableCarb_g: 7.5
   glycemic:
     gi: 70
     gl: 5
@@ -88,10 +88,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -101,19 +101,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 8
-    band: high
-    nrf: 82.8
-    nr: 84.2
+    score: 9
+    band: excellent
+    nrf: 86.8
+    nr: 88.4
     lim: 1.5
     penalties:
       satFat: 0.3
       freeSugar: 0.2
-      sodium: 1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "potato"
-        pct: 72
+        pct: 70
       - name: "onion powder"
         pct: 10
       - name: "carrot"
@@ -129,27 +129,25 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.826
+    load: 4.016
     ratios:
-      oligos: 3.703
+      oligos: 3.704
       fructose: 0.161
-      polyols: 0.085
+      polyols: 0.463
       lactose: 0
     perServing:
       fructan_g: 0.713
       gos_g: 0.028
       excessFructose_g: 0.024
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.016
+      sorbitol_g: 0.01
+      mannitol_g: 0.083
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

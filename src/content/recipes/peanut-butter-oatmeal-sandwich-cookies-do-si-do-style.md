@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 173
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 109 g brown rice flour
@@ -116,7 +116,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 170 g honey
@@ -161,16 +161,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1394
-    protein_g: 5.8
-    fat_g: 17.8
-    satFat_g: 3.7
-    carbs_g: 42.4
-    fiber_g: 2.6
+    energyKcal: 344
+    energyKj: 1441
+    protein_g: 5.7
+    fat_g: 17.6
+    satFat_g: 3.8
+    carbs_g: 41.7
+    fiber_g: 2.5
     sugar_g: 20.8
     sodium_mg: 69
-    availableCarb_g: 39.8
+    availableCarb_g: 39.2
   glycemic:
     gi: 60
     gl: 24
@@ -192,46 +192,48 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.4
-    nr: 19.7
-    lim: 19.3
+    nrf: 0
+    nr: 18.8
+    lim: 18.9
     penalties:
       satFat: 5.5
-      freeSugar: 12.9
+      freeSugar: 12.5
       sodium: 0.9
     coverage: 0.9
     energySources:
       - name: "honey"
-        pct: 21
+        pct: 22
       - name: "smooth peanut butter"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 23
-    vitE: 16
-    niacin: 13
+    manganese: 38
+    vitE: 17
+    niacin: 14
+    copper: 14
     magnesium: 13
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 87.9
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 87
+    ultraProcessedPct: 13
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.399
+    load: 8.408
     ratios:
-      oligos: 0.585
+      oligos: 0.604
       fructose: 8.106
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.119
-      gos_g: 0.057
+      fructan_g: 0.125
+      gos_g: 0.056
       excessFructose_g: 1.216
       lactose_g: 0
       sorbitol_g: 0
@@ -242,6 +244,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -249,6 +252,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

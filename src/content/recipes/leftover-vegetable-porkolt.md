@@ -109,19 +109,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 863
-    protein_g: 5.5
+    energyKcal: 193
+    energyKj: 809
+    protein_g: 5.2
     fat_g: 11.4
     satFat_g: 1.2
-    carbs_g: 22.9
+    carbs_g: 22.6
     fiber_g: 9.5
-    sugar_g: 4.4
+    sugar_g: 5.1
     sodium_mg: 345
-    availableCarb_g: 13.4
+    availableCarb_g: 12.3
   glycemic:
-    gi: 19
-    gl: 3
+    gi: 20
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
@@ -134,26 +134,26 @@ nutrition:
     version: "2023"
     coverage: 0.52
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 9
     band: excellent
-    nrf: 96.8
-    nr: 107.3
-    lim: 10.5
+    nrf: 97.8
+    nr: 109
+    lim: 11.2
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 0
-      sodium: 7.3
-    coverage: 0.94
+      sodium: 7.8
+    coverage: 0.46
     energySources:
       - name: "sunflower oil"
-        pct: 44
+        pct: 48
       - name: "mixed root vegetables"
-        pct: 26
+        pct: 22
       - name: "onions"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,8 +162,8 @@ nutrition:
     vitA: 52
     copper: 46
     vitC: 41
-    vitE: 39
     manganese: 38
+    vitE: 29
     riboflavin: 28
     niacin: 21
     vitB6: 21
@@ -177,7 +177,7 @@ nutrition:
     selenium: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 73.8
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,19 +185,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.651
+    load: 13.203
     ratios:
       oligos: 11.481
-      fructose: 1.718
-      polyols: 2.623
+      fructose: 1.201
+      polyols: 2.243
       lactose: 0
     perServing:
       fructan_g: 2.172
       gos_g: 0.124
-      excessFructose_g: 0.258
+      excessFructose_g: 0.18
       lactose_g: 0
-      sorbitol_g: 0.074
-      mannitol_g: 0.976
+      sorbitol_g: 0.073
+      mannitol_g: 0.824
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

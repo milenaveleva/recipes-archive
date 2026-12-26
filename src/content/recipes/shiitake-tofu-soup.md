@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 227 g shiitake mushrooms, sliced
@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 878
-    protein_g: 15
-    fat_g: 10.7
-    satFat_g: 1.6
-    carbs_g: 18.2
-    fiber_g: 7
-    sugar_g: 10.1
+    energyKcal: 212
+    energyKj: 888
+    protein_g: 14.7
+    fat_g: 10.6
+    satFat_g: 1.7
+    carbs_g: 17.8
+    fiber_g: 6.8
+    sugar_g: 9.9
     sodium_mg: 751
-    availableCarb_g: 11.2
+    availableCarb_g: 11
   glycemic:
     gi: 22
     gl: 2
@@ -149,20 +149,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.8
-    nr: 76.1
-    lim: 21.4
+    nrf: 53.5
+    nr: 74.7
+    lim: 21.2
     penalties:
       satFat: 3.9
       freeSugar: 1.9
-      sodium: 15.6
+      sodium: 15.4
     coverage: 1
     energySources:
       - name: "super-firm tofu"
-        pct: 40
+        pct: 42
       - name: "chili crisp"
         pct: 11
-      - name: "shiitake mushrooms"
+      - name: "olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -183,7 +183,7 @@ nutrition:
     iron: 18
     potassium: 15
   processing:
-    minimallyProcessedPct: 44
+    minimallyProcessedPct: 42.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -191,27 +191,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.557
+    load: 16.931
     ratios:
-      oligos: 16.112
-      fructose: 0.303
-      polyols: 0.588
+      oligos: 16.552
+      fructose: 0.27
+      polyols: 0.488
       lactose: 0
     perServing:
-      fructan_g: 3.015
-      gos_g: 0.252
-      excessFructose_g: 0.045
+      fructan_g: 3.013
+      gos_g: 0.342
+      excessFructose_g: 0.04
       lactose_g: 0
       sorbitol_g: 0.053
-      mannitol_g: 0.182
+      mannitol_g: 0.142
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

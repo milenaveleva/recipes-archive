@@ -147,19 +147,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 1000
-    protein_g: 11.1
-    fat_g: 3.7
-    satFat_g: 1.2
-    carbs_g: 42.9
-    fiber_g: 9.4
-    sugar_g: 16.1
+    energyKcal: 215
+    energyKj: 900
+    protein_g: 10.6
+    fat_g: 3.6
+    satFat_g: 1.1
+    carbs_g: 39.8
+    fiber_g: 8.8
+    sugar_g: 15.1
     sodium_mg: 357
-    availableCarb_g: 32
+    availableCarb_g: 29.6
   glycemic:
     gi: 49
-    gl: 16
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
@@ -172,28 +172,28 @@ nutrition:
     version: "2023"
     coverage: 0.94
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 9
     band: excellent
-    nrf: 108.6
-    nr: 118.1
-    lim: 9.5
+    nrf: 119.4
+    nr: 129.9
+    lim: 10.5
     penalties:
-      satFat: 2.6
-      freeSugar: 0.4
-      sodium: 6.5
+      satFat: 2.8
+      freeSugar: 0.5
+      sodium: 7.2
     coverage: 0.94
     energySources:
-      - name: "carrots"
+      - name: "plain Greek yogurt"
         pct: 17
+      - name: "carrots"
+        pct: 16
       - name: "potatoes"
         pct: 16
-      - name: "plain Greek yogurt"
-        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -218,27 +218,27 @@ nutrition:
     zinc: 12
     selenium: 12
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 7
+    minimallyProcessedPct: 89.7
+    ultraProcessedPct: 7.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.254
+    load: 17.808
     ratios:
-      oligos: 3.031
-      fructose: 10.135
-      polyols: 4.081
-      lactose: 1.046
+      oligos: 3.042
+      fructose: 10.051
+      polyols: 5.451
+      lactose: 1.568
     perServing:
-      fructan_g: 0.502
+      fructan_g: 0.505
       gos_g: 0.138
-      excessFructose_g: 1.52
-      lactose_g: 1.046
-      sorbitol_g: 0.195
-      mannitol_g: 1.437
+      excessFructose_g: 1.508
+      lactose_g: 1.568
+      sorbitol_g: 0.316
+      mannitol_g: 1.864
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -246,12 +246,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

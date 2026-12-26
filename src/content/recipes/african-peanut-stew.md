@@ -239,24 +239,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 624
-    energyKj: 2613
-    protein_g: 25.8
+    energyKcal: 628
+    energyKj: 2630
+    protein_g: 25.3
     fat_g: 31.8
     satFat_g: 5.7
-    carbs_g: 71.1
-    fiber_g: 16.2
-    sugar_g: 23.7
+    carbs_g: 68.3
+    fiber_g: 15.9
+    sugar_g: 23
     sodium_mg: 232
-    availableCarb_g: 54.8
+    availableCarb_g: 52.3
   glycemic:
     gi: 41
-    gl: 22
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 61
   nutriScore:
     grade: A
     points: -2
@@ -264,15 +264,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 7
     band: high
-    nrf: 67.1
-    nr: 74.7
+    nrf: 66.3
+    nr: 73.9
     lim: 7.6
     penalties:
       satFat: 4.6
@@ -281,11 +281,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 41
+        pct: 43
       - name: "peanuts"
-        pct: 16
+        pct: 17
       - name: "red kidney beans"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -310,7 +310,7 @@ nutrition:
     calcium: 15
     selenium: 12
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -318,16 +318,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.891
+    load: 22.886
     ratios:
       oligos: 17.2
-      fructose: 4.898
+      fructose: 4.888
       polyols: 6.484
       lactose: 0
     perServing:
       fructan_g: 3.275
       gos_g: 0.455
-      excessFructose_g: 0.735
+      excessFructose_g: 0.733
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 1.288

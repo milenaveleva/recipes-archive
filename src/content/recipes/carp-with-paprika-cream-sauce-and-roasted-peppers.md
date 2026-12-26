@@ -34,7 +34,7 @@ ingredients:
     note: for the fish
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil, for the sauce
@@ -43,9 +43,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the sauce
-    grams: 30
+    grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 60 g whole-wheat flour, for dusting
@@ -99,11 +99,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2425
-    protein_g: 39.4
-    fat_g: 41
-    satFat_g: 6.2
+    energyKcal: 539
+    energyKj: 2255
+    protein_g: 37.6
+    fat_g: 38
+    satFat_g: 6
     carbs_g: 13.3
     fiber_g: 2.8
     sugar_g: 4.4
@@ -124,28 +124,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 54.3
-    nr: 60.5
-    lim: 6.2
+    nrf: 57.1
+    nr: 63.6
+    lim: 6.5
     penalties:
-      satFat: 5.3
+      satFat: 5.6
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "carp fillets"
-        pct: 44
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 36
       - name: "plant-based cooking cream"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -153,7 +153,7 @@ nutrition:
     vitB12: 108
     vitC: 103
     phosphorus: 73
-    vitE: 59
+    vitE: 55
     selenium: 49
     vitB6: 39
     zinc: 33
@@ -164,15 +164,15 @@ nutrition:
     thiamin: 26
     choline: 25
     manganese: 25
-    iron: 23
+    iron: 22
     magnesium: 22
     riboflavin: 21
     potassium: 21
-    vitK: 19
+    vitK: 18
     folate: 17
   processing:
-    minimallyProcessedPct: 88.2
-    ultraProcessedPct: 11.8
+    minimallyProcessedPct: 87.2
+    ultraProcessedPct: 12.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -197,6 +197,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

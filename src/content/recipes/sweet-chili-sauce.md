@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 29
-    energyKj: 122
+    energyKcal: 31
+    energyKj: 132
     protein_g: 0
     fat_g: 0
     satFat_g: 0
@@ -88,27 +88,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -47.9
-    nr: 6.9
-    lim: 54.9
+    nrf: -44.4
+    nr: 6.4
+    lim: 50.8
     penalties:
       satFat: 0
-      freeSugar: 52.7
-      sodium: 2.1
+      freeSugar: 48.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 97
+        pct: 98
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

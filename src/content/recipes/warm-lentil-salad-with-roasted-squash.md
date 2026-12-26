@@ -50,7 +50,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 red onion
@@ -101,16 +101,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1938
-    protein_g: 17.6
+    energyKcal: 460
+    energyKj: 1926
+    protein_g: 17.4
     fat_g: 20
-    satFat_g: 5.7
-    carbs_g: 58.9
+    satFat_g: 5.9
+    carbs_g: 57.9
     fiber_g: 10.7
-    sugar_g: 10.5
+    sugar_g: 10.4
     sodium_mg: 564
-    availableCarb_g: 48.1
+    availableCarb_g: 47.2
   glycemic:
     gi: 38
     gl: 18
@@ -133,21 +133,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.4
-    nr: 88
-    lim: 11.6
+    nrf: 76.9
+    nr: 88.8
+    lim: 11.9
     penalties:
-      satFat: 6.1
+      satFat: 6.4
       freeSugar: 0.2
       sodium: 5.3
     coverage: 1
     energySources:
       - name: "green lentils"
-        pct: 29
+        pct: 27
       - name: "olive oil"
         pct: 26
       - name: "butternut squash"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,13 +155,13 @@ nutrition:
     vitC: 63
     copper: 54
     manganese: 51
-    vitE: 45
+    vitE: 47
     thiamin: 43
     vitB6: 42
     folate: 40
     potassium: 34
     pantothenicAcid: 33
-    vitK: 31
+    vitK: 30
     niacin: 28
     riboflavin: 27
     magnesium: 27
@@ -173,7 +173,7 @@ nutrition:
     choline: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 80.1
+    minimallyProcessedPct: 80.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

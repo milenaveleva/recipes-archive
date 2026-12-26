@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -54,9 +54,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: lemon zest
-    grams: 2
+    grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -80,19 +80,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 484
-    energyKj: 2026
-    protein_g: 38.4
-    fat_g: 22.9
-    satFat_g: 3.6
-    carbs_g: 30.3
-    fiber_g: 3.7
+    energyKcal: 464
+    energyKj: 1942
+    protein_g: 36.6
+    fat_g: 22.6
+    satFat_g: 3.8
+    carbs_g: 30.4
+    fiber_g: 3.8
     sugar_g: 1.6
-    sodium_mg: 64
+    sodium_mg: 63
     availableCarb_g: 26.6
   glycemic:
-    gi: 54
-    gl: 14
+    gi: 55
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
@@ -100,7 +100,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -112,19 +112,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 47
-    lim: 4.3
+    nrf: 44.4
+    nr: 49.2
+    lim: 4.8
     penalties:
-      satFat: 3.7
+      satFat: 4.1
       freeSugar: 0
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "bluefish fillet"
-        pct: 42
+        pct: 39
       - name: "garlic-infused olive oil"
-        pct: 31
+        pct: 33
       - name: "waxy potatoes"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,16 +136,16 @@ nutrition:
     phosphorus: 45
     copper: 42
     selenium: 40
-    vitC: 37
+    vitC: 38
     pantothenicAcid: 35
     potassium: 33
     thiamin: 25
     manganese: 24
-    vitK: 22
     magnesium: 22
+    vitK: 21
     zinc: 21
+    vitE: 19
     riboflavin: 18
-    vitE: 17
     iron: 15
     folate: 11
     calcium: 11
@@ -158,16 +158,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.018
+    load: 0.023
     ratios:
-      oligos: 0.01
-      fructose: 0.013
+      oligos: 0.013
+      fructose: 0.016
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.002
+      fructan_g: 0.003
       gos_g: 0
-      excessFructose_g: 0.005
+      excessFructose_g: 0.006
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -175,12 +175,11 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

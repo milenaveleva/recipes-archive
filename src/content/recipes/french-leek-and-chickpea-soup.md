@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried thyme
@@ -124,19 +124,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1325
-    protein_g: 10.8
+    energyKcal: 298
+    energyKj: 1248
+    protein_g: 10.5
     fat_g: 9.4
-    satFat_g: 1.3
-    carbs_g: 49.9
-    fiber_g: 7.7
-    sugar_g: 8.8
+    satFat_g: 1.4
+    carbs_g: 46.7
+    fiber_g: 7.5
+    sugar_g: 8.2
     sodium_mg: 693
-    availableCarb_g: 42.2
+    availableCarb_g: 39.2
   glycemic:
     gi: 55
-    gl: 23
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
@@ -149,28 +149,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 48.7
-    lim: 11.9
+    nrf: 38.1
+    nr: 50.9
+    lim: 12.8
     penalties:
-      satFat: 2
+      satFat: 2.3
       freeSugar: 0.4
-      sodium: 9.5
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "potatoes"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,7 +185,7 @@ nutrition:
     magnesium: 15
     pantothenicAcid: 14
     potassium: 14
-    vitE: 13
+    vitE: 12
     phosphorus: 12
     zinc: 12
     riboflavin: 11
@@ -193,7 +193,7 @@ nutrition:
     vitA: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -201,15 +201,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.115
+    load: 29.123
     ratios:
-      oligos: 28.083
+      oligos: 28.091
       fructose: 2.065
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 5.351
-      gos_g: 0.552
+      gos_g: 0.554
       excessFructose_g: 0.31
       lactose_g: 0
       sorbitol_g: 0
@@ -224,6 +224,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

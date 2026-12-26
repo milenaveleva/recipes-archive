@@ -40,7 +40,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 86 g chickpeas, dry
@@ -152,19 +152,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1836
-    protein_g: 15
+    energyKcal: 425
+    energyKj: 1780
+    protein_g: 14.7
     fat_g: 13.6
-    satFat_g: 1.8
-    carbs_g: 69.1
-    fiber_g: 10.6
-    sugar_g: 7.6
+    satFat_g: 1.9
+    carbs_g: 66.3
+    fiber_g: 10.4
+    sugar_g: 7.4
     sodium_mg: 160
-    availableCarb_g: 58.4
+    availableCarb_g: 55.8
   glycemic:
     gi: 59
-    gl: 34
+    gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -184,30 +184,30 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.9
-    nr: 42.3
-    lim: 4.4
+    nrf: 38.8
+    nr: 43.4
+    lim: 4.6
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.8
       sodium: 1.6
     coverage: 0.98
     energySources:
       - name: "baby potatoes"
-        pct: 30
-      - name: "chickpeas"
-        pct: 19
+        pct: 28
       - name: "tahini"
-        pct: 19
+        pct: 21
+      - name: "whole-wheat orzo"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 93
     copper: 73
     vitB6: 40
+    selenium: 39
     thiamin: 37
     vitC: 35
-    selenium: 34
     folate: 28
     phosphorus: 28
     niacin: 26
@@ -217,7 +217,6 @@ nutrition:
     pantothenicAcid: 20
     iron: 20
     riboflavin: 16
-    vitK: 10
     calcium: 10
   processing:
     minimallyProcessedPct: 100
@@ -228,16 +227,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.623
+    load: 10.626
     ratios:
       oligos: 9.882
-      fructose: 0.852
-      polyols: 0.631
+      fructose: 0.857
+      polyols: 0.632
       lactose: 0
     perServing:
       fructan_g: 1.779
       gos_g: 0.472
-      excessFructose_g: 0.128
+      excessFructose_g: 0.129
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.125

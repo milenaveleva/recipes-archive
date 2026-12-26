@@ -43,8 +43,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1152
+    energyKcal: 273
+    energyKj: 1140
     protein_g: 4.1
     fat_g: 1.6
     satFat_g: 0.3
@@ -68,37 +68,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.6
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 37.1
-    nr: 78.6
-    lim: 41.5
+    score: 4
+    band: low
+    nrf: 28.4
+    nr: 70.4
+    lim: 41.9
     penalties:
       satFat: 0.6
-      freeSugar: 38.4
-      sodium: 2.5
-    coverage: 1
+      freeSugar: 38.8
+      sodium: 2.6
+    coverage: 0
     energySources:
       - name: "apples"
         pct: 85
       - name: "dandelion greens"
-        pct: 10
-      - name: "celery stalks"
-        pct: 5
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 510
     vitC: 57
     vitA: 46
     copper: 36
     riboflavin: 32
     vitB6: 27
-    vitE: 25
     manganese: 25
     potassium: 24
     thiamin: 22
@@ -117,25 +113,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 119.652
+    load: 121.306
     ratios:
       oligos: 0.046
       fructose: 112.835
-      polyols: 6.793
+      polyols: 8.448
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.009
       excessFructose_g: 16.925
       lactose_g: 0
-      sorbitol_g: 1.463
+      sorbitol_g: 2.125
       mannitol_g: 1.254
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables

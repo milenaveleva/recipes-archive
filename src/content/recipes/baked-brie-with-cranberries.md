@@ -76,23 +76,23 @@ ingredients:
     unit: tbsp
     item: slivered almonds
     note: toasted
-    grams: 8.9
+    grams: 6.8
     milliliters: 14.7868
     fdcId: 170567
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 116
-    energyKj: 487
-    protein_g: 5.4
-    fat_g: 8.5
+    energyKcal: 115
+    energyKj: 482
+    protein_g: 5.1
+    fat_g: 8.4
     satFat_g: 5.3
-    carbs_g: 5
+    carbs_g: 4.8
     fiber_g: 0.3
-    sugar_g: 2.6
+    sugar_g: 2.5
     sodium_mg: 156
-    availableCarb_g: 4.7
+    availableCarb_g: 4.6
   glycemic:
     gi: 31
     gl: 1
@@ -100,7 +100,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 57
   nutriScore:
     grade: E
     points: 19
@@ -114,13 +114,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.6
-    nr: 30.7
-    lim: 32.3
+    nrf: -2.6
+    nr: 30
+    lim: 32.6
     penalties:
-      satFat: 22.9
-      freeSugar: 3.6
-      sodium: 5.8
+      satFat: 23.1
+      freeSugar: 3.7
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "Brie"
@@ -134,7 +134,7 @@ nutrition:
     calcium: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 12.3
+    minimallyProcessedPct: 11.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -142,9 +142,9 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.339
+    load: 0.338
     ratios:
-      oligos: 0.013
+      oligos: 0.01
       fructose: 0.332
       polyols: 0
       lactose: 0
@@ -164,7 +164,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

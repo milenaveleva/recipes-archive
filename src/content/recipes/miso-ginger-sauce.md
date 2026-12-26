@@ -71,7 +71,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 41
-    energyKj: 174
+    energyKj: 173
     protein_g: 1.1
     fat_g: 0.2
     satFat_g: 0
@@ -102,25 +102,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -25.8
-    nr: 25
-    lim: 50.8
+    nrf: -25.9
+    nr: 25.1
+    lim: 51
     penalties:
       satFat: 0.5
-      freeSugar: 21
-      sodium: 29.3
+      freeSugar: 21.1
+      sodium: 29.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 39
+        pct: 42
       - name: "white miso"
         pct: 32
       - name: "rice vinegar"
-        pct: 12
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 63.1
+    minimallyProcessedPct: 62.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -128,16 +128,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.579
+    load: 2.554
     ratios:
       oligos: 1.392
-      fructose: 1.883
+      fructose: 1.858
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.273
       gos_g: 0.01
-      excessFructose_g: 0.282
+      excessFructose_g: 0.279
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

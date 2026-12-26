@@ -52,7 +52,7 @@ ingredients:
     note: 7½ tbsp for the base, 2 tbsp for the glaze
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 100 g dark chocolate (at least 70% cocoa)
@@ -67,11 +67,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1091
+    energyKcal: 263
+    energyKj: 1099
     protein_g: 1.8
     fat_g: 25
-    satFat_g: 13.1
+    satFat_g: 13.2
     carbs_g: 9.3
     fiber_g: 3.6
     sugar_g: 4.7
@@ -98,30 +98,30 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9
-    nr: 18.8
-    lim: 27.8
+    nrf: -8.8
+    nr: 19.1
+    lim: 27.9
     penalties:
-      satFat: 25
+      satFat: 25.2
       freeSugar: 2.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "desiccated coconut"
-        pct: 42
+        pct: 43
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "dark chocolate"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 31
     manganese: 27
-    vitE: 11
+    vitE: 13
   processing:
-    minimallyProcessedPct: 80.9
-    ultraProcessedPct: 19.1
+    minimallyProcessedPct: 81.7
+    ultraProcessedPct: 18.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -146,6 +146,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

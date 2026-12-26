@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -94,11 +94,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 983
+    energyKcal: 242
+    energyKj: 1014
     protein_g: 2.7
     fat_g: 8.4
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 39.5
     fiber_g: 1.1
     sugar_g: 27.6
@@ -114,7 +114,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -125,17 +125,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.3
-    nr: 18.1
-    lim: 24.5
+    nrf: -6
+    nr: 17.9
+    lim: 23.9
     penalties:
-      satFat: 3
-      freeSugar: 20.6
+      satFat: 3.2
+      freeSugar: 20
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 38
+        pct: 40
       - name: "olive oil"
         pct: 25
       - name: "brown rice flour"
@@ -144,9 +144,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 31
+    vitE: 10
   processing:
-    minimallyProcessedPct: 92.3
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 92.8
+    ultraProcessedPct: 1.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

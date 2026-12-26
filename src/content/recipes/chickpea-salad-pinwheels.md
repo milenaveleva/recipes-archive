@@ -105,24 +105,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2052
-    protein_g: 15.9
+    energyKcal: 474
+    energyKj: 1982
+    protein_g: 15.7
     fat_g: 16.5
     satFat_g: 3
-    carbs_g: 73.5
+    carbs_g: 72.2
     fiber_g: 13.1
-    sugar_g: 8.7
+    sugar_g: 8.4
     sodium_mg: 273
-    availableCarb_g: 60.1
+    availableCarb_g: 58.9
   glycemic:
-    gi: 48
+    gi: 49
     gl: 29
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 41
   nutriScore:
     grade: A
     points: -2
@@ -137,21 +137,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 32.4
-    lim: 6
+    nrf: 27.3
+    nr: 33.4
+    lim: 6.2
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.5
-      sodium: 2.4
+      sodium: 2.5
     coverage: 0.76
     energySources:
       - name: "chickpeas"
-        pct: 39
+        pct: 37
       - name: "red lentil tortillas"
         pct: 35
       - name: "tahini"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,8 +172,9 @@ nutrition:
     niacin: 11
     vitK: 10
     choline: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 64.9
+    minimallyProcessedPct: 65.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -181,16 +182,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.957
+    load: 12.961
     ratios:
       oligos: 12.254
-      fructose: 0.156
+      fructose: 0.163
       polyols: 1.25
       lactose: 0
     perServing:
       fructan_g: 2.107
       gos_g: 0.998
-      excessFructose_g: 0.023
+      excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.25

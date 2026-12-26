@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 149 g honey
@@ -194,11 +194,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1344
+    energyKcal: 331
+    energyKj: 1384
     protein_g: 4.6
     fat_g: 15
-    satFat_g: 2.2
+    satFat_g: 2.4
     carbs_g: 45.1
     fiber_g: 2.3
     sugar_g: 24.6
@@ -227,25 +227,25 @@ nutrition:
     score: 1
     band: poor
     nrf: 2.6
-    nr: 21.5
-    lim: 19
+    nr: 21.3
+    lim: 18.7
     penalties:
-      satFat: 3.4
-      freeSugar: 14.2
-      sodium: 1.4
+      satFat: 3.6
+      freeSugar: 13.8
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
-      - name: "brown rice flour"
-        pct: 26
       - name: "honey"
-        pct: 26
+        pct: 28
+      - name: "brown rice flour"
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 50
-    vitE: 23
+    vitE: 25
     copper: 15
     phosphorus: 13
     riboflavin: 12
@@ -280,11 +280,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

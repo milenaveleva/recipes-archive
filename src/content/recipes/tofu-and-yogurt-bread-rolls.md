@@ -68,16 +68,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 693
-    protein_g: 11.5
+    energyKcal: 165
+    energyKj: 689
+    protein_g: 11.4
     fat_g: 5.4
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 19.1
     fiber_g: 3.2
     sugar_g: 1.8
@@ -104,9 +104,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.8
-    nr: 56.7
-    lim: 6.9
+    nrf: 49.9
+    nr: 56.9
+    lim: 7
     penalties:
       satFat: 3.5
       freeSugar: 0
@@ -114,9 +114,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pastry flour"
-        pct: 50
+        pct: 48
       - name: "extra-firm tofu"
-        pct: 31
+        pct: 33
       - name: "Greek yogurt"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,7 +132,7 @@ nutrition:
     zinc: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 66.2
+    minimallyProcessedPct: 63.8
     ultraProcessedPct: 3.1
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -140,17 +140,17 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.655
+    load: 1.803
     ratios:
       oligos: 1.378
       fructose: 0
       polyols: 0
-      lactose: 0.554
+      lactose: 0.85
     perServing:
       fructan_g: 0.266
       gos_g: 0.148
       excessFructose_g: 0
-      lactose_g: 0.554
+      lactose_g: 0.85
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -158,6 +158,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

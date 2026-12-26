@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp baking powder
@@ -93,7 +93,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 171
-    energyKj: 715
+    energyKj: 717
     protein_g: 6.8
     fat_g: 14.8
     satFat_g: 1.6
@@ -117,16 +117,16 @@ nutrition:
     version: "2023"
     coverage: 0.7
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 7
     band: high
-    nrf: 50.3
-    nr: 57.2
-    lim: 6.8
+    nrf: 50.2
+    nr: 57.1
+    lim: 6.9
     penalties:
       satFat: 4.8
       freeSugar: 0
@@ -136,7 +136,7 @@ nutrition:
       - name: "ground almonds"
         pct: 72
       - name: "eggs"
-        pct: 13
+        pct: 12
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,9 +157,9 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.405
+    load: 1.404
     ratios:
-      oligos: 1.092
+      oligos: 1.091
       fructose: 0.626
       polyols: 0
       lactose: 0

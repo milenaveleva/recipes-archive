@@ -51,7 +51,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 100 g pitted black olives, sliced
@@ -119,7 +119,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp dried oregano
@@ -142,24 +142,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1785
-    protein_g: 21.9
+    energyKcal: 421
+    energyKj: 1763
+    protein_g: 21.5
     fat_g: 25.2
-    satFat_g: 10.1
-    carbs_g: 28.7
-    fiber_g: 5
-    sugar_g: 6.6
-    sodium_mg: 1089
-    availableCarb_g: 23.9
+    satFat_g: 10.2
+    carbs_g: 29.6
+    fiber_g: 4.9
+    sugar_g: 6.9
+    sodium_mg: 1088
+    availableCarb_g: 24.7
   glycemic:
-    gi: 55
+    gi: 54
     gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 5
@@ -172,23 +172,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 2
-    band: poor
-    nrf: 20
-    nr: 43.7
-    lim: 23.7
+    score: 3
+    band: low
+    nrf: 21
+    nr: 45.1
+    lim: 24.1
     penalties:
-      satFat: 11.9
+      satFat: 12.1
       freeSugar: 0.8
-      sodium: 11.1
+      sodium: 11.2
     coverage: 0.94
     energySources:
       - name: "slices stale whole-wheat bread"
-        pct: 26
+        pct: 25
       - name: "feta"
         pct: 21
       - name: "eggs"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -201,29 +201,28 @@ nutrition:
     pantothenicAcid: 26
     choline: 25
     calcium: 25
-    thiamin: 24
+    thiamin: 23
     vitB6: 23
     iron: 23
     copper: 23
-    vitA: 20
-    vitE: 18
+    vitA: 22
+    vitE: 19
+    vitC: 17
     niacin: 16
-    vitC: 15
     folate: 15
     magnesium: 15
-    vitK: 10
   processing:
-    minimallyProcessedPct: 31.2
-    ultraProcessedPct: 30.9
+    minimallyProcessedPct: 32
+    ultraProcessedPct: 30.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.266
+    load: 7.267
     ratios:
-      oligos: 5.012
+      oligos: 5.013
       fructose: 4.493
       polyols: 0
       lactose: 0.014

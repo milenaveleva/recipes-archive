@@ -126,7 +126,7 @@ ingredients:
     note: optional
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: ¼ cup water
@@ -194,27 +194,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1120
+    energyKcal: 278
+    energyKj: 1163
     protein_g: 1.6
     fat_g: 2.3
     satFat_g: 0.4
-    carbs_g: 62.9
+    carbs_g: 65
     fiber_g: 4.4
     sugar_g: 6
     sodium_mg: 22
-    availableCarb_g: 58.5
+    availableCarb_g: 60.6
   glycemic:
     gi: 66
-    gl: 39
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 9
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -226,17 +226,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.6
-    nr: 29.9
-    lim: 4.3
+    nrf: 24.5
+    nr: 28.7
+    lim: 4.2
     penalties:
       satFat: 0.7
-      freeSugar: 3.3
-      sodium: 0.4
+      freeSugar: 3.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 60
+        pct: 61
       - name: "arrowroot starch"
         pct: 19
       - name: "raw honey"
@@ -258,19 +258,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.427
+    load: 10.61
     ratios:
-      oligos: 9.253
-      fructose: 2.115
-      polyols: 0.209
+      oligos: 9.255
+      fructose: 2.109
+      polyols: 0.579
       lactose: 0.024
     perServing:
-      fructan_g: 1.784
+      fructan_g: 1.785
       gos_g: 0.09
-      excessFructose_g: 0.317
+      excessFructose_g: 0.316
       lactose_g: 0.024
-      sorbitol_g: 0.052
-      mannitol_g: 0.032
+      sorbitol_g: 0.065
+      mannitol_g: 0.166
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

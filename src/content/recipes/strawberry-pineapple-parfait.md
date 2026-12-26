@@ -49,7 +49,7 @@ ingredients:
     item: strawberries
     note: diced
     grams: 250
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 18 g dried mulberries
@@ -72,16 +72,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 945
-    protein_g: 3.5
-    fat_g: 0.9
-    satFat_g: 0.2
+    energyKcal: 234
+    energyKj: 979
+    protein_g: 3.6
+    fat_g: 0.8
+    satFat_g: 0.1
     carbs_g: 57.1
-    fiber_g: 7.9
-    sugar_g: 35.7
-    sodium_mg: 9
-    availableCarb_g: 49.2
+    fiber_g: 8.1
+    sugar_g: 36.5
+    sodium_mg: 8
+    availableCarb_g: 49.1
   glycemic:
     gi: 53
     gl: 26
@@ -97,39 +97,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 103.4
-    nr: 111.4
-    lim: 8.1
+    nrf: 110.4
+    nr: 118.2
+    lim: 7.7
     penalties:
-      satFat: 0.4
-      freeSugar: 7.5
+      satFat: 0.3
+      freeSugar: 7.3
       sodium: 0.2
     coverage: 0.97
     energySources:
       - name: "frozen bananas"
         pct: 47
       - name: "pineapple"
-        pct: 18
+        pct: 19
       - name: "strawberries"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 165
+    vitC: 189
     manganese: 69
     vitB6: 35
     copper: 28
     folate: 17
-    potassium: 16
+    potassium: 17
     pantothenicAcid: 15
     magnesium: 14
-    iron: 12
+    iron: 13
     thiamin: 11
     niacin: 11
     riboflavin: 10
@@ -139,21 +139,21 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.395
+    load: 5.581
     ratios:
       oligos: 2.012
-      fructose: 7.389
-      polyols: 0
+      fructose: 4.491
+      polyols: 0.084
       lactose: 0
     perServing:
       fructan_g: 0.402
       gos_g: 0
-      excessFructose_g: 1.108
+      excessFructose_g: 0.674
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -162,6 +162,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

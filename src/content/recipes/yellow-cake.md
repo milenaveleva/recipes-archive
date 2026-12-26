@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 248 g honey
@@ -79,15 +79,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 698
+    energyKcal: 170
+    energyKj: 713
     protein_g: 2.2
     fat_g: 8.4
-    satFat_g: 1.3
+    satFat_g: 1.5
     carbs_g: 21.7
     fiber_g: 0.6
     sugar_g: 8.9
-    sodium_mg: 55
+    sodium_mg: 54
     availableCarb_g: 21
   glycemic:
     gi: 64
@@ -110,12 +110,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.8
-    nr: 17.4
+    nrf: 1.9
+    nr: 17.5
     lim: 15.6
     penalties:
-      satFat: 4
-      freeSugar: 10.2
+      satFat: 4.3
+      freeSugar: 10
       sodium: 1.4
     coverage: 1
     energySources:
@@ -124,11 +124,12 @@ nutrition:
       - name: "brown rice flour"
         pct: 33
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 27
+    vitE: 10
   processing:
     minimallyProcessedPct: 97.3
     ultraProcessedPct: 2.7
@@ -157,6 +158,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

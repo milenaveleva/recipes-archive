@@ -151,16 +151,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1174
-    protein_g: 14.5
-    fat_g: 8.5
+    energyKcal: 278
+    energyKj: 1163
+    protein_g: 14
+    fat_g: 8.4
     satFat_g: 1
-    carbs_g: 45
-    fiber_g: 13.4
-    sugar_g: 7.9
+    carbs_g: 43.4
+    fiber_g: 13.2
+    sugar_g: 7.2
     sodium_mg: 48
-    availableCarb_g: 30.7
+    availableCarb_g: 29.5
   glycemic:
     gi: 31
     gl: 9
@@ -168,7 +168,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: -8
@@ -176,15 +176,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 9
     band: excellent
-    nrf: 91.8
-    nr: 94.3
+    nrf: 90.3
+    nr: 92.8
     lim: 2.5
     penalties:
       satFat: 1.8
@@ -193,10 +193,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 44
+        pct: 43
       - name: "sunflower oil"
-        pct: 21
-      - name: "carrots"
+        pct: 22
+      - name: "cremini mushrooms"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -207,8 +207,8 @@ nutrition:
     manganese: 52
     selenium: 47
     riboflavin: 40
-    vitE: 34
     pantothenicAcid: 30
+    vitE: 29
     vitB6: 27
     folate: 27
     potassium: 27
@@ -230,24 +230,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.565
+    load: 19.268
     ratios:
-      oligos: 15.015
+      oligos: 15.021
       fructose: 1.472
-      polyols: 5.629
+      polyols: 7.022
       lactose: 0
     perServing:
-      fructan_g: 2.754
+      fructan_g: 2.755
       gos_g: 0.564
       excessFructose_g: 0.221
       lactose_g: 0
-      sorbitol_g: 0.125
-      mannitol_g: 2.126
+      sorbitol_g: 0.179
+      mannitol_g: 2.63
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -88,7 +88,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 80 g hulled hemp seeds
@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -151,24 +151,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1503
-    protein_g: 8.3
-    fat_g: 20.3
-    satFat_g: 2.4
-    carbs_g: 41.8
-    fiber_g: 5.8
+    energyKcal: 365
+    energyKj: 1528
+    protein_g: 8.1
+    fat_g: 20.2
+    satFat_g: 2.5
+    carbs_g: 40.9
+    fiber_g: 5.7
     sugar_g: 24.9
     sodium_mg: 2
-    availableCarb_g: 34.6
+    availableCarb_g: 33.9
   glycemic:
     gi: 60
-    gl: 21
+    gl: 20
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: B
     points: 2
@@ -183,33 +183,33 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.4
-    nr: 35.7
+    nrf: 23.4
+    nr: 34.8
     lim: 11.4
     penalties:
-      satFat: 3.3
-      freeSugar: 8
+      satFat: 3.4
+      freeSugar: 7.9
       sodium: 0
     coverage: 1
     energySources:
+      - name: "hulled hemp seeds"
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 22
-      - name: "hulled hemp seeds"
-        pct: 21
-      - name: "rolled oats"
-        pct: 18
+      - name: "honey"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 67
-    copper: 42
-    magnesium: 33
-    vitE: 18
-    phosphorus: 17
-    zinc: 17
-    thiamin: 16
-    iron: 14
-    niacin: 13
+    manganese: 86
+    copper: 48
+    magnesium: 32
+    phosphorus: 21
+    zinc: 21
+    thiamin: 20
+    vitE: 19
+    niacin: 15
+    iron: 13
     vitC: 12
     vitK: 11
     potassium: 10
@@ -222,18 +222,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.864
+    load: 11.186
     ratios:
-      oligos: 3.135
-      fructose: 6.321
-      polyols: 3.97
+      oligos: 3.159
+      fructose: 6.319
+      polyols: 3.283
       lactose: 0.009
     perServing:
-      fructan_g: 0.571
-      gos_g: 0.179
+      fructan_g: 0.579
+      gos_g: 0.178
       excessFructose_g: 0.948
       lactose_g: 0.009
-      sorbitol_g: 1.46
+      sorbitol_g: 1.185
       mannitol_g: 0.128
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -245,8 +245,12 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

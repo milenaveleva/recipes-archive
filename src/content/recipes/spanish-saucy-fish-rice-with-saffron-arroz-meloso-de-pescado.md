@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -143,24 +143,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2254
-    protein_g: 30.9
-    fat_g: 13.5
-    satFat_g: 2.1
-    carbs_g: 75.4
-    fiber_g: 5.6
-    sugar_g: 7.8
-    sodium_mg: 866
-    availableCarb_g: 69.5
+    energyKcal: 497
+    energyKj: 2079
+    protein_g: 25
+    fat_g: 13.2
+    satFat_g: 2.2
+    carbs_g: 72.3
+    fiber_g: 5.4
+    sugar_g: 7.6
+    sodium_mg: 865
+    availableCarb_g: 66.5
   glycemic:
-    gi: 61
-    gl: 42
+    gi: 62
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: 0
@@ -175,21 +175,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 52.9
-    lim: 9.2
+    nrf: 44.5
+    nr: 54.6
+    lim: 10.1
     penalties:
-      satFat: 2
+      satFat: 2.3
       freeSugar: 0.3
-      sodium: 7
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "brown arborio rice"
         pct: 54
-      - name: "cod fillet"
-        pct: 18
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
+      - name: "cod fillet"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -200,8 +200,8 @@ nutrition:
     vitB6: 41
     magnesium: 41
     thiamin: 33
-    vitE: 32
     niacin: 31
+    vitE: 30
     pantothenicAcid: 28
     potassium: 21
     phosphorus: 20
@@ -211,7 +211,7 @@ nutrition:
     riboflavin: 14
     folate: 11
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -219,15 +219,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.335
+    load: 11.343
     ratios:
-      oligos: 10.49
+      oligos: 10.499
       fructose: 1.599
       polyols: 0.091
       lactose: 0
     perServing:
       fructan_g: 1.965
-      gos_g: 0.15
+      gos_g: 0.151
       excessFructose_g: 0.24
       lactose_g: 0
       sorbitol_g: 0.018
@@ -236,13 +236,14 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 250 g mozzarella
@@ -104,11 +104,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 706
-    energyKj: 2956
+    energyKcal: 686
+    energyKj: 2872
     protein_g: 35.2
     fat_g: 29.6
-    satFat_g: 14.6
+    satFat_g: 14.7
     carbs_g: 75.5
     fiber_g: 11.3
     sugar_g: 0.6
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.2
-    nr: 37.6
-    lim: 13.4
+    nrf: 25
+    nr: 38.8
+    lim: 13.9
     penalties:
-      satFat: 10.3
+      satFat: 10.7
       freeSugar: 0
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 51
       - name: "mozzarella"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,10 +171,10 @@ nutrition:
     pantothenicAcid: 22
     folate: 22
     vitK: 19
-    vitE: 13
+    vitE: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 62
+    minimallyProcessedPct: 60.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -182,17 +182,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.837
+    load: 4.884
     ratios:
       oligos: 4.777
       fructose: 0
       polyols: 0
-      lactose: 0.12
+      lactose: 0.214
     perServing:
       fructan_g: 1.076
       gos_g: 0.357
       excessFructose_g: 0
-      lactose_g: 0.12
+      lactose_g: 0.214
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -201,6 +201,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

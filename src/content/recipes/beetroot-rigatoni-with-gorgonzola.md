@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch black pepper
@@ -102,27 +102,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2785
-    protein_g: 25.7
+    energyKcal: 655
+    energyKj: 2740
+    protein_g: 25.6
     fat_g: 33.9
-    satFat_g: 10.4
-    carbs_g: 70.9
-    fiber_g: 11.2
-    sugar_g: 9.4
+    satFat_g: 10.6
+    carbs_g: 67.5
+    fiber_g: 11
+    sugar_g: 8.6
     sodium_mg: 513
-    availableCarb_g: 59.7
+    availableCarb_g: 56.5
   glycemic:
     gi: 51
-    gl: 31
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 32.3
-    lim: 11.2
+    nrf: 21.4
+    nr: 32.9
+    lim: 11.5
     penalties:
-      satFat: 7.8
+      satFat: 8.1
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.4
     coverage: 0.9
     energySources:
       - name: "whole-wheat rigatoni"
         pct: 42
       - name: "gorgonzola"
         pct: 18
-      - name: "walnuts"
-        pct: 13
+      - name: "extra virgin olive oil"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,11 +166,11 @@ nutrition:
     pantothenicAcid: 23
     vitB6: 22
     iron: 20
+    vitE: 16
     vitA: 15
-    vitE: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 75.9
+    minimallyProcessedPct: 75.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -178,17 +178,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.864
+    load: 5.902
     ratios:
       oligos: 5.011
       fructose: 1.691
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 0.958
       gos_g: 0.121
       excessFructose_g: 0.254
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -139,7 +139,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 36 g honey
@@ -174,24 +174,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1796
-    protein_g: 53.5
+    energyKcal: 413
+    energyKj: 1728
+    protein_g: 51.1
     fat_g: 16
-    satFat_g: 2.5
+    satFat_g: 2.6
     carbs_g: 17.8
-    fiber_g: 3.5
+    fiber_g: 3.3
     sugar_g: 12.2
     sodium_mg: 358
-    availableCarb_g: 14.3
+    availableCarb_g: 14.5
   glycemic:
-    gi: 38
+    gi: 37
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -4
@@ -206,21 +206,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.9
-    nr: 56.4
-    lim: 10.5
+    nrf: 46.4
+    nr: 57.5
+    lim: 11.1
     penalties:
-      satFat: 2.9
-      freeSugar: 4
-      sodium: 3.6
+      satFat: 3.2
+      freeSugar: 4.1
+      sodium: 3.8
     coverage: 0.97
     energySources:
       - name: "fresh tuna steaks"
-        pct: 51
+        pct: 47
       - name: "black sesame seeds"
-        pct: 18
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -239,14 +239,14 @@ nutrition:
     iron: 17
     zinc: 17
     vitC: 16
+    vitE: 16
     manganese: 16
     vitD: 15
-    vitE: 15
     pantothenicAcid: 14
     vitA: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 99.1
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -254,16 +254,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.391
+    load: 6.477
     ratios:
       oligos: 1.95
-      fructose: 5.364
+      fructose: 5.451
       polyols: 0.052
       lactose: 0
     perServing:
       fructan_g: 0.312
       gos_g: 0.16
-      excessFructose_g: 0.805
+      excessFructose_g: 0.818
       lactose_g: 0
       sorbitol_g: 0.01
       mannitol_g: 0

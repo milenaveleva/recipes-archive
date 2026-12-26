@@ -132,8 +132,8 @@ nutrition:
     score: 2
     band: poor
     nrf: 17.6
-    nr: 25.8
-    lim: 8.2
+    nr: 25.7
+    lim: 8.1
     penalties:
       satFat: 1.2
       freeSugar: 4.4
@@ -141,11 +141,11 @@ nutrition:
     coverage: 0.77
     energySources:
       - name: "gluten-free oat flour"
-        pct: 48
+        pct: 46
       - name: "tapioca starch"
-        pct: 24
+        pct: 25
       - name: "millet flour"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,7 +158,7 @@ nutrition:
     calcium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -166,15 +166,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.666
+    load: 4.669
     ratios:
-      oligos: 0.812
+      oligos: 0.817
       fructose: 4.26
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.152
-      gos_g: 0.091
+      gos_g: 0.093
       excessFructose_g: 0.639
       lactose_g: 0
       sorbitol_g: 0

@@ -65,7 +65,7 @@ ingredients:
     note: optional
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
@@ -194,11 +194,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 706
-    energyKj: 2952
+    energyKcal: 731
+    energyKj: 3059
     protein_g: 9.7
-    fat_g: 32.1
-    satFat_g: 4.9
+    fat_g: 32
+    satFat_g: 5.2
     carbs_g: 102.9
     fiber_g: 4.8
     sugar_g: 61.6
@@ -225,21 +225,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.4
-    nr: 18.9
-    lim: 20.2
+    nrf: -1.2
+    nr: 18.5
+    lim: 19.8
     penalties:
-      satFat: 3.5
-      freeSugar: 16
+      satFat: 3.6
+      freeSugar: 15.4
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 29
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "cashews"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -250,15 +250,15 @@ nutrition:
     selenium: 32
     thiamin: 26
     zinc: 25
-    vitE: 22
-    iron: 21
-    vitK: 17
+    vitE: 24
+    iron: 20
+    vitK: 16
     vitB6: 15
     calcium: 12
     niacin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 97
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -266,15 +266,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.051
+    load: 37.055
     ratios:
-      oligos: 3.427
+      oligos: 3.435
       fructose: 35.337
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.262
-      gos_g: 0.761
+      gos_g: 0.763
       excessFructose_g: 5.301
       lactose_g: 0
       sorbitol_g: 0
@@ -289,6 +289,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

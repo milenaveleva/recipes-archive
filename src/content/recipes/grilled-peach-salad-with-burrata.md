@@ -70,7 +70,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 tbsp balsamic glaze
@@ -93,11 +93,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2170
+    energyKcal: 531
+    energyKj: 2221
     protein_g: 17
     fat_g: 30.3
-    satFat_g: 11.7
+    satFat_g: 12
     carbs_g: 52.2
     fiber_g: 8.7
     sugar_g: 40
@@ -125,9 +125,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 51
-    lim: 13.5
+    nrf: 36.9
+    nr: 50.3
+    lim: 13.4
     penalties:
       satFat: 11.3
       freeSugar: 0.6
@@ -144,14 +144,14 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 69
-    vitK: 54
+    vitK: 53
     vitC: 44
     manganese: 36
+    vitE: 34
     potassium: 34
-    vitE: 32
     niacin: 31
     vitA: 27
-    magnesium: 23
+    magnesium: 24
     pantothenicAcid: 22
     iron: 22
     thiamin: 18
@@ -162,23 +162,23 @@ nutrition:
     folate: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 62.5
+    ultraProcessedPct: 3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.138
+    load: 19.141
     ratios:
-      oligos: 5.72
+      oligos: 5.727
       fructose: 13.1
       polyols: 3.178
       lactose: 0
     perServing:
       fructan_g: 1.133
-      gos_g: 0.011
+      gos_g: 0.012
       excessFructose_g: 1.965
       lactose_g: 0
       sorbitol_g: 0.9
@@ -192,7 +192,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -67,8 +67,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 127
+    energyKcal: 32
+    energyKj: 136
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
@@ -98,19 +98,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.5
-    nr: 53.2
-    lim: 39.6
+    nrf: 12.5
+    nr: 49.7
+    lim: 37.2
     penalties:
       satFat: 0.1
-      freeSugar: 38.4
-      sodium: 1.1
+      freeSugar: 36
+      sodium: 1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 71
+        pct: 72
       - name: "vanilla extract"
-        pct: 20
+        pct: 19
       - name: "matcha powder"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -126,11 +126,11 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.935
+    load: 0.936
     ratios:
       oligos: 0.028
       fructose: 0.921
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.004
@@ -144,7 +144,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

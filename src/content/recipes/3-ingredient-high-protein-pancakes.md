@@ -36,29 +36,29 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 50
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 465
-    protein_g: 8
-    fat_g: 4.5
+    energyKcal: 105
+    energyKj: 438
+    protein_g: 7.7
+    fat_g: 4.4
     satFat_g: 1.4
-    carbs_g: 9.9
-    fiber_g: 1.3
+    carbs_g: 9.3
+    fiber_g: 1.2
     sugar_g: 1
     sodium_mg: 125
-    availableCarb_g: 8.6
+    availableCarb_g: 8.1
   glycemic:
-    gi: 45
+    gi: 44
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 1
@@ -72,30 +72,33 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.5
-    nr: 40.8
-    lim: 11.3
+    nrf: 29.3
+    nr: 41.2
+    lim: 11.9
     penalties:
-      satFat: 6.4
+      satFat: 6.7
       freeSugar: 0
-      sodium: 4.9
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 43
+        pct: 41
       - name: "eggs"
-        pct: 32
+        pct: 33
       - name: "cottage cheese"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 19
+    selenium: 20
+    manganese: 15
     riboflavin: 12
     choline: 12
+    pantothenicAcid: 11
     vitB12: 11
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 75.1
+    minimallyProcessedPct: 74.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -103,15 +106,15 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.892
+    load: 0.901
     ratios:
-      oligos: 0.274
+      oligos: 0.293
       fructose: 0
       polyols: 0
       lactose: 0.754
     perServing:
-      fructan_g: 0.044
-      gos_g: 0.039
+      fructan_g: 0.05
+      gos_g: 0.038
       excessFructose_g: 0
       lactose_g: 0.754
       sorbitol_g: 0
@@ -121,7 +124,15 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

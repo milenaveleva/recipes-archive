@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 440 g whole-wheat flour
@@ -113,15 +113,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 624
-    energyKj: 2613
+    energyKcal: 617
+    energyKj: 2583
     protein_g: 12.9
-    fat_g: 32.4
-    satFat_g: 7.3
+    fat_g: 32.3
+    satFat_g: 7.7
     carbs_g: 73.4
     fiber_g: 9.6
     sugar_g: 16.7
-    sodium_mg: 26
+    sodium_mg: 25
     availableCarb_g: 63.8
   glycemic:
     gi: 67
@@ -144,41 +144,41 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14
-    nr: 24.5
-    lim: 10.6
+    nrf: 14.3
+    nr: 25.3
+    lim: 11
     penalties:
-      satFat: 5.8
+      satFat: 6.2
       freeSugar: 4.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 43
+        pct: 41
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 141
     copper: 41
     thiamin: 37
+    vitE: 33
     selenium: 32
-    vitE: 30
     niacin: 27
     magnesium: 25
     phosphorus: 24
     zinc: 24
-    iron: 19
-    vitK: 15
+    iron: 18
+    vitK: 14
     riboflavin: 13
-    vitB6: 13
     folate: 13
+    vitB6: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 88.7
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -186,7 +186,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.008
+    load: 8.009
     ratios:
       oligos: 3.609
       fructose: 6.004

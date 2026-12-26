@@ -140,8 +140,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2330
+    energyKcal: 566
+    energyKj: 2367
     protein_g: 13.3
     fat_g: 33.3
     satFat_g: 3.8
@@ -165,25 +165,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 34.7
+    nrf: 29.7
+    nr: 34.2
     lim: 4.5
     penalties:
-      satFat: 3.4
+      satFat: 3.3
       freeSugar: 0.5
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 32
+        pct: 31
       - name: "Medjool dates"
-        pct: 18
+        pct: 19
       - name: "chia seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -205,27 +205,27 @@ nutrition:
     pantothenicAcid: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 77.6
-    ultraProcessedPct: 13.5
+    minimallyProcessedPct: 78.1
+    ultraProcessedPct: 13.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.077
+    load: 3.258
     ratios:
-      oligos: 2.849
+      oligos: 2.851
       fructose: 0.037
-      polyols: 0.414
+      polyols: 0.775
       lactose: 0.004
     perServing:
-      fructan_g: 0.457
+      fructan_g: 0.458
       gos_g: 0.347
       excessFructose_g: 0.006
       lactose_g: 0.004
-      sorbitol_g: 0.135
-      mannitol_g: 0.031
+      sorbitol_g: 0.152
+      mannitol_g: 0.158
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

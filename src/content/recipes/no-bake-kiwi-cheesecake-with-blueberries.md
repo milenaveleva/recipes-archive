@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 500 g quark (túró)
@@ -145,12 +145,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1743
+    energyKcal: 422
+    energyKj: 1764
     protein_g: 11.1
-    fat_g: 27.9
-    satFat_g: 9.5
-    carbs_g: 33.1
+    fat_g: 27.8
+    satFat_g: 9.6
+    carbs_g: 33
     fiber_g: 3.7
     sugar_g: 22.5
     sodium_mg: 107
@@ -176,32 +176,32 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.8
-    nr: 33.8
-    lim: 20
+    nrf: 13.7
+    nr: 33.5
+    lim: 19.8
     penalties:
       satFat: 11.4
-      freeSugar: 7.4
+      freeSugar: 7.3
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "cocoa oat biscuits"
-        pct: 26
+        pct: 25
       - name: "plain cream cheese"
-        pct: 17
+        pct: 16
       - name: "quark"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 38
-    vitE: 23
+    vitE: 24
     vitK: 19
     magnesium: 13
     copper: 12
   processing:
-    minimallyProcessedPct: 45.2
-    ultraProcessedPct: 12.2
+    minimallyProcessedPct: 46.1
+    ultraProcessedPct: 12.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -210,7 +210,7 @@ nutrition:
     lowFodmap: false
     load: 6.97
     ratios:
-      oligos: 0.898
+      oligos: 0.899
       fructose: 5.539
       polyols: 0
       lactose: 1.963

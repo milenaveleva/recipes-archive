@@ -73,8 +73,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 520
+    energyKcal: 115
+    energyKj: 482
     protein_g: 7
     fat_g: 2.1
     satFat_g: 0.2
@@ -105,13 +105,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 45.7
-    lim: 3.7
+    nrf: 45.4
+    nr: 49.3
+    lim: 3.9
     penalties:
       satFat: 0.9
-      freeSugar: 0.5
-      sodium: 2.2
+      freeSugar: 0.6
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -125,23 +125,23 @@ nutrition:
     thiamin: 13
     magnesium: 13
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.226
+    load: 3.096
     ratios:
-      oligos: 4.218
+      oligos: 3.087
       fructose: 0.017
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.727
-      gos_g: 0.357
+      fructan_g: 0.366
+      gos_g: 0.372
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
@@ -150,7 +150,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

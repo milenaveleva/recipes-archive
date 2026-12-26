@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: zest and juice of 1 organic lemon
@@ -120,21 +120,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2632
-    protein_g: 18.1
-    fat_g: 30.4
-    satFat_g: 5.2
-    carbs_g: 76.3
-    fiber_g: 9.5
+    energyKcal: 617
+    energyKj: 2583
+    protein_g: 17.6
+    fat_g: 30.2
+    satFat_g: 5.4
+    carbs_g: 73.4
+    fiber_g: 9.1
     sugar_g: 5.3
     sodium_mg: 178
-    availableCarb_g: 66.8
+    availableCarb_g: 64.2
   glycemic:
     gi: 59
-    gl: 40
+    gl: 38
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
@@ -152,19 +152,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.8
-    nr: 34.2
-    lim: 5.4
+    nrf: 28.4
+    nr: 34.1
+    lim: 5.7
     penalties:
-      satFat: 4.1
+      satFat: 4.4
       freeSugar: 0.1
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 44
+        pct: 42
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,10 +177,10 @@ nutrition:
     magnesium: 31
     phosphorus: 31
     zinc: 31
-    iron: 27
-    vitE: 22
+    iron: 26
     folate: 22
     calcium: 21
+    vitE: 20
     vitB6: 20
     vitC: 19
     thiamin: 19
@@ -189,7 +189,7 @@ nutrition:
     potassium: 13
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 92.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

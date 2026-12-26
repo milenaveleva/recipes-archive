@@ -58,7 +58,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 1 1/2 tbsp garlic-infused olive oil
@@ -67,7 +67,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -143,19 +143,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 674
-    energyKj: 2820
-    protein_g: 30.3
-    fat_g: 30
-    satFat_g: 5.7
-    carbs_g: 69.8
-    fiber_g: 4.4
+    energyKcal: 613
+    energyKj: 2565
+    protein_g: 28.8
+    fat_g: 26.6
+    satFat_g: 5.1
+    carbs_g: 66.7
+    fiber_g: 4.3
     sugar_g: 5.5
     sodium_mg: 106
-    availableCarb_g: 65.3
+    availableCarb_g: 62.4
   glycemic:
     gi: 64
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
@@ -168,28 +168,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 33.8
-    lim: 5.5
+    nrf: 31.2
+    nr: 36.8
+    lim: 5.6
     penalties:
       satFat: 4.2
-      freeSugar: 0.6
-      sodium: 0.7
+      freeSugar: 0.7
+      sodium: 0.8
     coverage: 0.93
     energySources:
       - name: "brown rice"
         pct: 44
       - name: "salmon fillets"
-        pct: 35
+        pct: 33
       - name: "garlic-infused olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -202,7 +202,7 @@ nutrition:
     thiamin: 51
     pantothenicAcid: 45
     phosphorus: 43
-    vitE: 38
+    vitE: 40
     copper: 35
     vitA: 34
     magnesium: 33
@@ -220,28 +220,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.958
+    load: 2.575
     ratios:
-      oligos: 1.036
+      oligos: 1.04
       fructose: 1.173
-      polyols: 0.267
+      polyols: 0.882
       lactose: 0
     perServing:
-      fructan_g: 0.163
+      fructan_g: 0.164
       gos_g: 0.061
       excessFructose_g: 0.176
       lactose_g: 0
-      sorbitol_g: 0.022
-      mannitol_g: 0.085
+      sorbitol_g: 0.053
+      mannitol_g: 0.3
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

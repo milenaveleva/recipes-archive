@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -65,7 +65,7 @@ ingredients:
     item: grated lemon zest
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: ½ tsp black pepper
@@ -80,24 +80,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 868
-    protein_g: 13.1
+    energyKcal: 205
+    energyKj: 859
+    protein_g: 12.8
     fat_g: 11.6
-    satFat_g: 3.5
-    carbs_g: 16.7
+    satFat_g: 3.6
+    carbs_g: 16.6
     fiber_g: 8.1
     sugar_g: 5.7
     sodium_mg: 206
-    availableCarb_g: 8.4
+    availableCarb_g: 8.3
   glycemic:
-    gi: 16
+    gi: 15
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 1
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -6
@@ -105,28 +105,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 10
     band: excellent
-    nrf: 145.5
-    nr: 158.3
-    lim: 12.8
+    nrf: 146.9
+    nr: 160
+    lim: 13.2
     penalties:
-      satFat: 8.4
+      satFat: 8.8
       freeSugar: 0
-      sodium: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
         pct: 38
       - name: "Parmesan"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -137,8 +137,8 @@ nutrition:
     folate: 22
     calcium: 19
     phosphorus: 19
+    vitE: 18
     thiamin: 18
-    vitE: 17
     potassium: 17
     riboflavin: 15
     copper: 14
@@ -148,7 +148,7 @@ nutrition:
     magnesium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 68.5
+    minimallyProcessedPct: 69.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -156,14 +156,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.158
+    load: 4.155
     ratios:
-      oligos: 3.465
-      fructose: 0.042
+      oligos: 3.464
+      fructose: 0.039
       polyols: 1.325
       lactose: 0.018
     perServing:
-      fructan_g: 0.682
+      fructan_g: 0.681
       gos_g: 0.012
       excessFructose_g: 0.006
       lactose_g: 0.018
@@ -175,7 +175,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

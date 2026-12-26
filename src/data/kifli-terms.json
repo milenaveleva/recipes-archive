@@ -86588,5 +86588,51 @@
    "meggy",
    "malna"
   ]
+ },
+ "167749": {
+  "any": [
+   "citrom"
+  ],
+  "not": [
+   "le ",
+   "citromle",
+   "ital",
+   "szorp",
+   "aroma",
+   "tea",
+   "fu"
+  ]
+ },
+ "9000186": {
+  "any": [
+   "citromhej",
+   "reszelt citromhej",
+   "szaritott citromhej"
+  ]
+ },
+ "81006347": {
+  "any": [
+   "sargarepa"
+  ],
+  "not": [
+   "konzerv",
+   "pure",
+   "le ",
+   "chips",
+   "lekvar"
+  ]
+ },
+ "88107668": {
+  "any": [
+   "gomba",
+   "csiperke"
+  ],
+  "not": [
+   "konzerv",
+   "krem",
+   "szaritott",
+   "leves",
+   "laska"
+  ]
  }
 }

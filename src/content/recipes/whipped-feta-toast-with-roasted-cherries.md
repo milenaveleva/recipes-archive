@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -86,11 +86,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2822
+    energyKcal: 673
+    energyKj: 2817
     protein_g: 25.8
     fat_g: 34.5
-    satFat_g: 14
+    satFat_g: 14.2
     carbs_g: 69.2
     fiber_g: 7.2
     sugar_g: 34.7
@@ -118,19 +118,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.3
-    nr: 31.1
-    lim: 27.7
+    nrf: 2.9
+    nr: 30.8
+    lim: 27.9
     penalties:
-      satFat: 10.4
-      freeSugar: 6
+      satFat: 10.5
+      freeSugar: 6.1
       sodium: 11.3
     coverage: 1
     energySources:
-      - name: "slices whole-grain sourdough bread"
-        pct: 30
       - name: "feta"
         pct: 30
+      - name: "slices whole-grain sourdough bread"
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -145,37 +145,37 @@ nutrition:
     calcium: 36
     zinc: 35
     vitB6: 33
+    copper: 32
     pantothenicAcid: 31
-    copper: 31
-    vitE: 29
     niacin: 28
+    vitE: 27
     magnesium: 20
-    iron: 18
+    iron: 17
     vitK: 15
     folate: 15
     vitA: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 40.1
-    ultraProcessedPct: 29.9
+    minimallyProcessedPct: 41.3
+    ultraProcessedPct: 28.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.535
+    load: 22.954
     ratios:
       oligos: 2.621
       fructose: 13.415
-      polyols: 10.5
-      lactose: 0.617
+      polyols: 7.763
+      lactose: 0.931
     perServing:
       fructan_g: 0.493
       gos_g: 0.151
       excessFructose_g: 2.012
-      lactose_g: 0.617
-      sorbitol_g: 2.1
+      lactose_g: 0.931
+      sorbitol_g: 1.553
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

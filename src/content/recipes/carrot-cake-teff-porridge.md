@@ -111,27 +111,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1046
-    protein_g: 10.7
+    energyKcal: 247
+    energyKj: 1032
+    protein_g: 10.6
     fat_g: 7.8
     satFat_g: 2
-    carbs_g: 35.7
-    fiber_g: 3.8
+    carbs_g: 34.8
+    fiber_g: 3.7
     sugar_g: 13.3
     sodium_mg: 50
-    availableCarb_g: 31.9
+    availableCarb_g: 31.1
   glycemic:
-    gi: 55
+    gi: 54
     gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 45
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -141,23 +141,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 44.4
+    nrf: 39.7
+    nr: 44.7
     lim: 5
     penalties:
       satFat: 4.1
       freeSugar: 0
       sodium: 0.9
-    coverage: 1
+    coverage: 0.62
     energySources:
       - name: "teff"
-        pct: 35
+        pct: 32
       - name: "pumpkin seeds"
-        pct: 20
+        pct: 21
       - name: "plain Greek yogurt"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,27 +176,27 @@ nutrition:
     pantothenicAcid: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 89.1
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 11
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.183
+    load: 2.811
     ratios:
-      oligos: 1.497
+      oligos: 1.499
       fructose: 0.017
-      polyols: 0.182
-      lactose: 1.174
+      polyols: 0.506
+      lactose: 1.8
     perServing:
       fructan_g: 0.282
       gos_g: 0.14
       excessFructose_g: 0.003
-      lactose_g: 1.174
-      sorbitol_g: 0.045
-      mannitol_g: 0.028
+      lactose_g: 1.8
+      sorbitol_g: 0.06
+      mannitol_g: 0.143
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

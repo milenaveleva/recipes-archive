@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1004
-    energyKj: 4201
+    energyKcal: 1013
+    energyKj: 4238
     protein_g: 44.1
     fat_g: 37.6
     satFat_g: 10.7
@@ -118,27 +118,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 34.2
-    lim: 21.6
+    nrf: 12.5
+    nr: 33.9
+    lim: 21.4
     penalties:
       satFat: 5.3
-      freeSugar: 13.5
+      freeSugar: 13.4
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 43
+        pct: 41
+      - name: "honey"
+        pct: 27
       - name: "oat milk"
         pct: 27
-      - name: "honey"
-        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -163,8 +163,8 @@ nutrition:
     potassium: 17
     vitK: 12
   processing:
-    minimallyProcessedPct: 68.6
-    ultraProcessedPct: 29.4
+    minimallyProcessedPct: 68.8
+    ultraProcessedPct: 29.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -175,7 +175,7 @@ nutrition:
     ratios:
       oligos: 2.146
       fructose: 28.55
-      polyols: 2.851
+      polyols: 2.852
       lactose: 0
     perServing:
       fructan_g: 0.31

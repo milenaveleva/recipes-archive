@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 bell pepper
@@ -118,7 +118,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp Dijon mustard
@@ -153,24 +153,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 816
-    energyKj: 3415
-    protein_g: 48.2
+    energyKcal: 804
+    energyKj: 3364
+    protein_g: 46.3
     fat_g: 49.9
-    satFat_g: 10.7
-    carbs_g: 48.9
-    fiber_g: 10.2
-    sugar_g: 12.7
-    sodium_mg: 784
-    availableCarb_g: 39.1
+    satFat_g: 11.2
+    carbs_g: 47.3
+    fiber_g: 9.7
+    sugar_g: 12.8
+    sodium_mg: 783
+    availableCarb_g: 37.6
   glycemic:
-    gi: 40
-    gl: 16
+    gi: 38
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: 0
@@ -185,39 +185,39 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.1
-    nr: 70.9
-    lim: 10.8
+    nrf: 61.4
+    nr: 72.7
+    lim: 11.2
     penalties:
-      satFat: 6.6
+      satFat: 6.9
       freeSugar: 0
       sodium: 4.2
     coverage: 0.8
     energySources:
+      - name: "extra virgin olive oil"
+        pct: 30
       - name: "fresh tuna fillet"
         pct: 29
-      - name: "extra virgin olive oil"
-        pct: 29
       - name: "potatoes"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 258
     vitB12: 244
-    vitC: 181
+    vitC: 185
     vitB6: 137
     niacin: 110
-    vitA: 79
+    vitA: 82
     vitK: 61
+    vitE: 51
     riboflavin: 49
     pantothenicAcid: 49
-    iron: 48
     phosphorus: 48
+    iron: 46
     copper: 46
-    vitE: 45
     thiamin: 42
-    potassium: 41
+    potassium: 42
     magnesium: 34
     manganese: 33
     folate: 31
@@ -225,7 +225,7 @@ nutrition:
     zinc: 19
     calcium: 17
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -233,28 +233,27 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.263
+    load: 6.179
     ratios:
-      oligos: 4.901
+      oligos: 4.904
       fructose: 1.829
-      polyols: 0.894
+      polyols: 0.72
       lactose: 0
     perServing:
-      fructan_g: 0.922
+      fructan_g: 0.923
       gos_g: 0.058
       excessFructose_g: 0.274
       lactose_g: 0
       sorbitol_g: 0.181
-      mannitol_g: 0.177
+      mannitol_g: 0.107
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1790
+    energyKcal: 435
+    energyKj: 1822
     protein_g: 17.4
     fat_g: 23.2
     satFat_g: 4.4
@@ -73,10 +73,10 @@ nutrition:
     fiber_g: 6.3
     sugar_g: 24.1
     sodium_mg: 96
-    availableCarb_g: 35.2
+    availableCarb_g: 33.8
   glycemic:
-    gi: 37
-    gl: 13
+    gi: 36
+    gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
@@ -95,21 +95,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28
-    nr: 39.4
-    lim: 11.4
+    nrf: 27.5
+    nr: 38.7
+    lim: 11.2
     penalties:
-      satFat: 5.1
-      freeSugar: 5.3
+      satFat: 5
+      freeSugar: 5.2
       sodium: 1
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 48
+        pct: 50
       - name: "soy milk"
         pct: 23
       - name: "pears"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,34 +128,32 @@ nutrition:
     folate: 18
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 76.8
-    ultraProcessedPct: 23.2
+    minimallyProcessedPct: 77.3
+    ultraProcessedPct: 22.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 54.663
+    load: 54.273
     ratios:
       oligos: 9.99
       fructose: 35.293
-      polyols: 14.375
+      polyols: 13.984
       lactose: 0
     perServing:
       fructan_g: 0.583
       gos_g: 2.414
       excessFructose_g: 5.294
       lactose_g: 0
-      sorbitol_g: 2.875
+      sorbitol_g: 2.797
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

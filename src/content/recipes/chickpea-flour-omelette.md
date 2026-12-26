@@ -74,7 +74,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 38 g onion, thinly sliced
@@ -115,11 +115,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1081
-    protein_g: 13.3
-    fat_g: 8
-    satFat_g: 1
+    energyKcal: 247
+    energyKj: 1032
+    protein_g: 13.2
+    fat_g: 7.9
+    satFat_g: 1.1
     carbs_g: 34.2
     fiber_g: 7.4
     sugar_g: 6.9
@@ -135,7 +135,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -11
+    points: -10
     category: general
     version: "2023"
     coverage: 1
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.4
-    nr: 57.4
-    lim: 2.9
+    nrf: 56.6
+    nr: 59.8
+    lim: 3.2
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 0
-      sodium: 0.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 69
+        pct: 67
       - name: "olive oil"
-        pct: 15
+        pct: 16
       - name: "onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,10 +177,10 @@ nutrition:
     zinc: 17
     potassium: 14
     vitA: 11
-    vitE: 11
     riboflavin: 11
     niacin: 11
     pantothenicAcid: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -190,16 +190,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.49
+    load: 11.095
     ratios:
-      oligos: 13.325
-      fructose: 0.328
+      oligos: 10.924
+      fructose: 0.338
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 2.4
-      gos_g: 0.747
-      excessFructose_g: 0.049
+      fructan_g: 1.678
+      gos_g: 0.748
+      excessFructose_g: 0.051
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 72 g white peaches, sliced
@@ -79,11 +79,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 722
+    energyKcal: 173
+    energyKj: 723
     protein_g: 4.8
     fat_g: 8.3
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 20.3
     fiber_g: 1
     sugar_g: 4.4
@@ -111,11 +111,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 24.3
-    lim: 8.2
+    nrf: 16.2
+    nr: 24.6
+    lim: 8.4
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 2.2
       sodium: 1.2
     coverage: 1
@@ -125,7 +125,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "eggs"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,6 +133,7 @@ nutrition:
     selenium: 14
     pantothenicAcid: 11
     choline: 11
+    vitE: 10
     riboflavin: 10
   processing:
     minimallyProcessedPct: 92.1

@@ -144,8 +144,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 821
+    energyKcal: 201
+    energyKj: 840
     protein_g: 3.3
     fat_g: 11.8
     satFat_g: 1.2
@@ -175,19 +175,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 26.8
-    lim: 10.6
+    nrf: 15.8
+    nr: 26.2
+    lim: 10.4
     penalties:
-      satFat: 3.1
-      freeSugar: 5.8
-      sodium: 1.8
+      satFat: 3
+      freeSugar: 5.7
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "hazelnuts"
-        pct: 27
+        pct: 28
       - name: "brown rice flour"
-        pct: 23
+        pct: 22
       - name: "canola oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -206,18 +206,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.68
+    load: 2.692
     ratios:
       oligos: 0.555
       fructose: 2.403
-      polyols: 0
+      polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 0.119
       gos_g: 0.019
       excessFructose_g: 0.36
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"

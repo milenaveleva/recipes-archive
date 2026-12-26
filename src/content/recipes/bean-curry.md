@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 large yellow onion, chopped
@@ -152,16 +152,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1147
-    protein_g: 13.4
+    energyKcal: 266
+    energyKj: 1112
+    protein_g: 13.1
     fat_g: 5.2
-    satFat_g: 0.7
-    carbs_g: 47.5
+    satFat_g: 0.8
+    carbs_g: 47.1
     fiber_g: 10.7
-    sugar_g: 11.7
+    sugar_g: 12.9
     sodium_mg: 25
-    availableCarb_g: 36.8
+    availableCarb_g: 36.3
   glycemic:
     gi: 39
     gl: 14
@@ -169,7 +169,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -1
@@ -177,28 +177,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 7
     band: high
-    nrf: 61.7
-    nr: 66.4
-    lim: 4.6
+    nrf: 63.2
+    nr: 68.1
+    lim: 4.9
     penalties:
-      satFat: 1.3
-      freeSugar: 2.9
+      satFat: 1.5
+      freeSugar: 3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "kidney beans"
-        pct: 53
+        pct: 49
       - name: "olive oil"
         pct: 11
       - name: "plain soy yogurt"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -219,7 +219,7 @@ nutrition:
     niacin: 12
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 90.7
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,16 +227,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.739
+    load: 13.735
     ratios:
       oligos: 12.966
-      fructose: 1.54
-      polyols: 0.005
+      fructose: 1.53
+      polyols: 0.006
       lactose: 0
     perServing:
       fructan_g: 2.362
       gos_g: 0.565
-      excessFructose_g: 0.231
+      excessFructose_g: 0.23
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0

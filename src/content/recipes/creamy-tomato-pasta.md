@@ -43,9 +43,9 @@ ingredients:
     quantity: 2
     unit: tsp
     item: extra virgin olive oil
-    grams: 10
+    grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 80 g Parmesan
@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g tomato paste
@@ -136,27 +136,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 691
-    energyKj: 2892
-    protein_g: 25.2
-    fat_g: 36.1
-    satFat_g: 7.8
-    carbs_g: 73.3
+    energyKcal: 685
+    energyKj: 2866
+    protein_g: 25.1
+    fat_g: 35.7
+    satFat_g: 8.1
+    carbs_g: 70.8
     fiber_g: 10.1
-    sugar_g: 9.6
+    sugar_g: 9.5
     sodium_mg: 355
-    availableCarb_g: 63.3
+    availableCarb_g: 60.7
   glycemic:
     gi: 48
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -168,17 +168,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.6
-    nr: 38.8
-    lim: 8.2
+    nrf: 30.3
+    nr: 38.7
+    lim: 8.4
     penalties:
-      satFat: 5.7
+      satFat: 5.9
       freeSugar: 0.3
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 22
       - name: "plant-based cooking cream"
@@ -189,17 +189,17 @@ nutrition:
     selenium: 128
     manganese: 120
     copper: 67
-    vitE: 55
+    vitE: 52
     phosphorus: 41
     niacin: 36
     zinc: 34
     magnesium: 32
     calcium: 29
     vitB6: 25
-    vitK: 24
     thiamin: 24
+    vitK: 23
     riboflavin: 23
-    iron: 23
+    iron: 22
     pantothenicAcid: 19
     vitA: 17
     folate: 16
@@ -207,8 +207,8 @@ nutrition:
     vitC: 13
     vitB12: 13
   processing:
-    minimallyProcessedPct: 66.3
-    ultraProcessedPct: 14.7
+    minimallyProcessedPct: 65.9
+    ultraProcessedPct: 14.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -238,6 +238,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -110,18 +110,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1079
-    protein_g: 11.9
-    fat_g: 15.7
+    energyKcal: 252
+    energyKj: 1054
+    protein_g: 11.7
+    fat_g: 15.5
     satFat_g: 7.1
-    carbs_g: 18.4
-    fiber_g: 2.5
-    sugar_g: 3.4
+    carbs_g: 17.6
+    fiber_g: 2.3
+    sugar_g: 3.3
     sodium_mg: 157
-    availableCarb_g: 16
+    availableCarb_g: 15.3
   glycemic:
-    gi: 46
+    gi: 45
     gl: 7
     giBand: low
     glBand: low
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 32.3
-    lim: 16.5
+    nrf: 15.6
+    nr: 32.5
+    lim: 16.8
     penalties:
-      satFat: 13.8
+      satFat: 14.1
       freeSugar: 0.1
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "quick oats"
-        pct: 32
+        pct: 31
       - name: "semi-fat quark"
         pct: 25
       - name: "plain cream cheese"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,7 +169,7 @@ nutrition:
     riboflavin: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 77.5
+    minimallyProcessedPct: 77
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

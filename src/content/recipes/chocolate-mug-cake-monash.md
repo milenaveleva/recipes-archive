@@ -18,28 +18,28 @@ lists:
 ingredients:
   - raw: 4 tbsp brown rice flour
     quantity: 4
-    unit: tbsp
+    unit: AU tbsp
     item: brown rice flour
-    grams: 39.5
-    milliliters: 59.1472
+    grams: 53.4
+    milliliters: 80
     fdcId: 81001157
     matchConfidence: medium
     cooking: microwaved
   - raw: 1 tbsp honey
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: honey
-    grams: 21.2
-    milliliters: 14.7868
+    grams: 28.7
+    milliliters: 20
     fdcId: 169640
     matchConfidence: high
     cooking: microwaved
   - raw: 2 tbsp cocoa powder
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: cocoa powder
-    grams: 10.8
-    milliliters: 29.5736
+    grams: 14.6
+    milliliters: 40
     fdcId: 169593
     matchConfidence: medium
     cooking: microwaved
@@ -54,20 +54,20 @@ ingredients:
     cooking: microwaved
   - raw: 3 tbsp oat milk, unsweetened
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: oat milk
     note: unsweetened
-    grams: 45.7
-    milliliters: 44.3604
+    grams: 61.8
+    milliliters: 60
     fdcId: 9000103
     matchConfidence: high
     cooking: microwaved
   - raw: 1 tbsp sunflower oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: sunflower oil
-    grams: 13.6
-    milliliters: 14.7868
+    grams: 18.4
+    milliliters: 20
     fdcId: 171017
     matchConfidence: high
     cooking: microwaved
@@ -91,27 +91,27 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 1998
-    protein_g: 6.3
-    fat_g: 22.7
-    satFat_g: 6
-    carbs_g: 63.9
-    fiber_g: 5.5
-    sugar_g: 22.6
-    sodium_mg: 207
-    availableCarb_g: 58.3
+    energyKcal: 617
+    energyKj: 2582
+    protein_g: 8.2
+    fat_g: 28.9
+    satFat_g: 7.1
+    carbs_g: 82
+    fiber_g: 7
+    sugar_g: 29.2
+    sodium_mg: 215
+    availableCarb_g: 75
   glycemic:
     gi: 63
-    gl: 37
+    gl: 47
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -122,55 +122,56 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 31.2
-    lim: 16.7
+    nrf: 14.6
+    nr: 30.5
+    lim: 15.8
     penalties:
-      satFat: 6.3
-      freeSugar: 8.5
-      sodium: 1.9
+      satFat: 5.8
+      freeSugar: 8.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 30
       - name: "sunflower oil"
-        pct: 25
-      - name: "dark chocolate"
+        pct: 27
+      - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 101
-    copper: 82
-    vitE: 42
-    phosphorus: 39
-    magnesium: 31
-    iron: 20
-    zinc: 20
-    niacin: 17
-    vitB6: 17
-    calcium: 15
-    thiamin: 14
-    pantothenicAcid: 14
+    manganese: 133
+    copper: 102
+    vitE: 57
+    phosphorus: 46
+    magnesium: 39
+    zinc: 26
+    iron: 24
+    niacin: 23
+    vitB6: 23
+    thiamin: 19
+    pantothenicAcid: 18
+    calcium: 16
+    potassium: 10
   processing:
-    minimallyProcessedPct: 80.8
-    ultraProcessedPct: 19.2
+    minimallyProcessedPct: 84.4
+    ultraProcessedPct: 15.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.456
+    load: 10.084
     ratios:
-      oligos: 0.241
-      fructose: 7.335
+      oligos: 0.306
+      fructose: 9.93
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.026
-      gos_g: 0.046
-      excessFructose_g: 1.1
+      fructan_g: 0.032
+      gos_g: 0.06
+      excessFructose_g: 1.49
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

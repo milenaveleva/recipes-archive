@@ -72,7 +72,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -99,7 +99,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 65
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 28 g pecans, chopped
@@ -124,16 +124,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1424
-    protein_g: 4.4
-    fat_g: 14.6
-    satFat_g: 1.9
-    carbs_g: 53.3
+    energyKcal: 349
+    energyKj: 1459
+    protein_g: 4.3
+    fat_g: 14.5
+    satFat_g: 2.1
+    carbs_g: 52.9
     fiber_g: 4.8
     sugar_g: 33.3
     sodium_mg: 2
-    availableCarb_g: 47.9
+    availableCarb_g: 47.6
   glycemic:
     gi: 63
     gl: 30
@@ -156,12 +156,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 27.5
-    lim: 12.4
+    nrf: 14.6
+    nr: 26.9
+    lim: 12.3
     penalties:
-      satFat: 2.8
-      freeSugar: 9.5
+      satFat: 3
+      freeSugar: 9.3
       sodium: 0
     coverage: 1
     energySources:
@@ -170,19 +170,22 @@ nutrition:
       - name: "ripe yellow peaches"
         pct: 23
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 39
-    copper: 23
-    vitE: 22
+    manganese: 49
+    copper: 26
+    vitE: 23
     niacin: 15
     vitC: 12
+    pantothenicAcid: 12
     magnesium: 12
+    thiamin: 11
+    vitB6: 11
     vitK: 10
-    pantothenicAcid: 10
-    vitB6: 10
+    phosphorus: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -192,15 +195,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.952
+    load: 10.958
     ratios:
-      oligos: 3.976
+      oligos: 3.988
       fructose: 6.845
       polyols: 2.119
       lactose: 0
     perServing:
-      fructan_g: 0.786
-      gos_g: 0.039
+      fructan_g: 0.79
+      gos_g: 0.038
       excessFructose_g: 1.027
       lactose_g: 0
       sorbitol_g: 0.6
@@ -210,13 +213,17 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

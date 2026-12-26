@@ -46,8 +46,8 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
-    fdcId: 171413
+    grams: 27
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g parmesan cheese
@@ -61,7 +61,7 @@ ingredients:
   - raw: zest of 1 organic lemon
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -70,7 +70,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chilli flakes
@@ -95,19 +95,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2755
-    protein_g: 20.8
-    fat_g: 36.7
-    satFat_g: 7.8
-    carbs_g: 68.6
+    energyKcal: 642
+    energyKj: 2685
+    protein_g: 20.7
+    fat_g: 35.2
+    satFat_g: 8.1
+    carbs_g: 65.7
     fiber_g: 10.5
-    sugar_g: 5.2
-    sodium_mg: 359
-    availableCarb_g: 58.1
+    sugar_g: 4.8
+    sodium_mg: 358
+    availableCarb_g: 55.3
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -120,18 +120,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 35
-    lim: 8.3
+    nrf: 26.2
+    nr: 34.9
+    lim: 8.7
     penalties:
-      satFat: 5.9
+      satFat: 6.3
       freeSugar: 0
       sodium: 2.4
     coverage: 1
@@ -139,33 +139,33 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 43
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 38
       - name: "parmesan cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 188
+    vitK: 187
     selenium: 124
     manganese: 114
     copper: 52
-    vitE: 34
     phosphorus: 34
     niacin: 32
     zinc: 31
+    vitE: 29
     magnesium: 28
     calcium: 27
-    thiamin: 24
-    iron: 23
+    thiamin: 23
     riboflavin: 22
-    folate: 22
-    vitC: 21
+    iron: 22
+    folate: 21
+    vitC: 20
     vitB6: 18
     pantothenicAcid: 17
     vitB12: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 87.4
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -173,17 +173,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.465
+    load: 29.526
     ratios:
-      oligos: 28.841
-      fructose: 1.216
+      oligos: 28.835
+      fructose: 1.202
       polyols: 0.001
-      lactose: 0.03
+      lactose: 0.18
     perServing:
-      fructan_g: 5.682
+      fructan_g: 5.68
       gos_g: 0.142
-      excessFructose_g: 0.182
-      lactose_g: 0.03
+      excessFructose_g: 0.18
+      lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -195,8 +195,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

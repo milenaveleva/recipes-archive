@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -96,24 +96,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 694
-    energyKj: 2905
-    protein_g: 26.3
+    energyKcal: 691
+    energyKj: 2891
+    protein_g: 26.2
     fat_g: 37.6
-    satFat_g: 7.7
-    carbs_g: 69.5
+    satFat_g: 8
+    carbs_g: 67
     fiber_g: 9.8
-    sugar_g: 9.4
+    sugar_g: 8.9
     sodium_mg: 344
-    availableCarb_g: 59.8
+    availableCarb_g: 57.2
   glycemic:
     gi: 46
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: 0
@@ -128,28 +128,28 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 45.2
-    lim: 7.7
+    nrf: 37.2
+    nr: 45.1
+    lim: 7.9
     penalties:
-      satFat: 5.6
+      satFat: 5.8
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 41
+        pct: 40
       - name: "plant-based cooking cream"
         pct: 22
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 136
     selenium: 125
     copper: 67
-    vitE: 54
+    vitE: 52
     phosphorus: 45
     vitC: 44
     magnesium: 38
@@ -162,27 +162,27 @@ nutrition:
     pantothenicAcid: 26
     folate: 26
     iron: 24
-    vitK: 21
+    vitK: 20
     potassium: 19
     vitA: 18
     vitB12: 13
   processing:
     minimallyProcessedPct: 64
-    ultraProcessedPct: 21.9
+    ultraProcessedPct: 22.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.86
+    load: 9.852
     ratios:
-      oligos: 7.587
+      oligos: 7.579
       fructose: 4.518
-      polyols: 0
+      polyols: 0.001
       lactose: 0.028
     perServing:
-      fructan_g: 1.192
+      fructan_g: 1.191
       gos_g: 0.381
       excessFructose_g: 0.678
       lactose_g: 0.028

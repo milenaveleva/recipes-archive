@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp white wine vinegar
@@ -101,19 +101,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2005
-    protein_g: 12.3
-    fat_g: 18.7
-    satFat_g: 2.7
-    carbs_g: 72.4
-    fiber_g: 10
-    sugar_g: 13.9
+    energyKcal: 471
+    energyKj: 1972
+    protein_g: 11.8
+    fat_g: 18.4
+    satFat_g: 2.9
+    carbs_g: 69.4
+    fiber_g: 9.7
+    sugar_g: 13.7
     sodium_mg: 209
-    availableCarb_g: 62.4
+    availableCarb_g: 59.7
   glycemic:
     gi: 59
-    gl: 37
+    gl: 35
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -121,7 +121,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -133,11 +133,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 46.3
-    lim: 4.7
+    nrf: 42
+    nr: 47
+    lim: 5
     penalties:
-      satFat: 2.8
+      satFat: 3.1
       freeSugar: 0
       sodium: 1.9
     coverage: 1
@@ -145,13 +145,13 @@ nutrition:
       - name: "farro"
         pct: 57
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "oranges"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 128
+    vitK: 127
     manganese: 99
     copper: 58
     vitC: 56
@@ -160,8 +160,8 @@ nutrition:
     magnesium: 28
     thiamin: 27
     phosphorus: 27
+    vitE: 26
     iron: 26
-    vitE: 24
     pantothenicAcid: 20
     selenium: 19
     folate: 18
@@ -197,7 +197,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

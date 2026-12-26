@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1157
+    energyKcal: 289
+    energyKj: 1210
     protein_g: 11.1
     fat_g: 22.6
     satFat_g: 3.5
     carbs_g: 12.5
-    fiber_g: 4.6
-    sugar_g: 1
+    fiber_g: 4.5
+    sugar_g: 0.9
     sodium_mg: 229
-    availableCarb_g: 7.9
+    availableCarb_g: 8
   glycemic:
     gi: 18
     gl: 1
@@ -136,26 +136,26 @@ nutrition:
     points: 8
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.98
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 5
     band: moderate
-    nrf: 38.1
-    nr: 48.2
-    lim: 10
+    nrf: 35.4
+    nr: 45.2
+    lim: 9.7
     penalties:
-      satFat: 6.3
+      satFat: 6.1
       freeSugar: 0.1
-      sodium: 3.6
-    coverage: 1
+      sodium: 3.4
+    coverage: 0.98
     energySources:
       - name: "tahini"
-        pct: 62
+        pct: 61
       - name: "pumpkin seeds"
         pct: 33
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,10 +168,11 @@ nutrition:
     phosphorus: 35
     magnesium: 32
     zinc: 26
-    iron: 19
     niacin: 17
+    iron: 17
     vitC: 16
     riboflavin: 16
+    selenium: 15
     folate: 14
     calcium: 12
   processing:
@@ -183,16 +184,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.298
+    load: 4.304
     ratios:
       oligos: 4.207
-      fructose: 0.181
-      polyols: 0
+      fructose: 0.192
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.658
       gos_g: 0.45
-      excessFructose_g: 0.027
+      excessFructose_g: 0.029
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

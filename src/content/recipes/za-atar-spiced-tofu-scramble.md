@@ -186,16 +186,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1316
+    energyKcal: 321
+    energyKj: 1345
     protein_g: 25.4
     fat_g: 14.5
     satFat_g: 2
-    carbs_g: 25.8
+    carbs_g: 25.9
     fiber_g: 7.4
     sugar_g: 5
     sodium_mg: 494
-    availableCarb_g: 18.4
+    availableCarb_g: 18.5
   glycemic:
     gi: 51
     gl: 9
@@ -211,26 +211,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 7
     band: high
-    nrf: 63.7
-    nr: 74.6
-    lim: 10.8
+    nrf: 61.9
+    nr: 72.5
+    lim: 10.6
     penalties:
       satFat: 3.2
-      freeSugar: 0.8
-      sodium: 6.8
+      freeSugar: 0.7
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 46
+        pct: 48
       - name: "slices whole-wheat bread"
-        pct: 26
+        pct: 24
       - name: "nutritional yeast"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -250,29 +250,28 @@ nutrition:
     niacin: 22
     pantothenicAcid: 16
     vitB6: 16
-    vitE: 15
     vitK: 15
-    vitB12: 11
+    vitE: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 22.9
-    ultraProcessedPct: 31.3
-    band: highly-processed
+    minimallyProcessedPct: 22.7
+    ultraProcessedPct: 29.3
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.111
+    load: 4.137
     ratios:
-      oligos: 2.245
-      fructose: 2.981
-      polyols: 0.005
+      oligos: 2.258
+      fructose: 3
+      polyols: 0.006
       lactose: 0.003
     perServing:
       fructan_g: 0.318
-      gos_g: 0.261
-      excessFructose_g: 0.447
+      gos_g: 0.263
+      excessFructose_g: 0.45
       lactose_g: 0.003
       sorbitol_g: 0.001
       mannitol_g: 0

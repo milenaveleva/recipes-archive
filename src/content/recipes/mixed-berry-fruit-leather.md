@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 200
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 150 g blueberries
@@ -60,15 +60,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 33
-    energyKj: 140
+    energyKcal: 35
+    energyKj: 145
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 8.7
-    fiber_g: 1
-    sugar_g: 7.2
-    sodium_mg: 1
+    fiber_g: 1.1
+    sugar_g: 7.3
+    sodium_mg: 0
     availableCarb_g: 7.6
   glycemic:
     gi: 55
@@ -89,25 +89,27 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.6
-    nr: 51.9
-    lim: 33.4
+    score: 3
+    band: low
+    nrf: 22.5
+    nr: 54.6
+    lim: 32.1
     penalties:
       satFat: 0.1
-      freeSugar: 33.2
+      freeSugar: 31.9
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "plus 1 tbsp raw honey"
-        pct: 61
+        pct: 64
       - name: "raspberries"
-        pct: 16
+        pct: 13
       - name: "blueberries"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -117,16 +119,16 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.177
+    load: 1.089
     ratios:
       oligos: 0.003
-      fructose: 1.125
+      fructose: 1.038
       polyols: 0.05
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0
-      excessFructose_g: 0.45
+      excessFructose_g: 0.415
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.01
@@ -135,7 +137,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

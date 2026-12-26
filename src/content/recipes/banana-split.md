@@ -52,7 +52,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -186,15 +186,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 995
-    energyKj: 4164
+    energyKcal: 1031
+    energyKj: 4314
     protein_g: 10.7
     fat_g: 2.7
     satFat_g: 0.8
     carbs_g: 253.9
-    fiber_g: 27.6
-    sugar_g: 163.7
-    sodium_mg: 22
+    fiber_g: 27.7
+    sugar_g: 164.2
+    sodium_mg: 21
     availableCarb_g: 225.6
   glycemic:
     gi: 53
@@ -211,23 +211,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 61.1
-    nr: 74
-    lim: 13
+    nrf: 60.4
+    nr: 72.9
+    lim: 12.5
     penalties:
       satFat: 0.4
-      freeSugar: 12.5
+      freeSugar: 12.1
       sodium: 0.1
     coverage: 0.9
     energySources:
       - name: "frozen bananas"
-        pct: 47
+        pct: 48
       - name: "Medjool dates"
         pct: 13
       - name: "bananas"
@@ -235,7 +235,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 451
+    vitC: 465
     manganese: 183
     vitB6: 152
     copper: 83
@@ -253,7 +253,7 @@ nutrition:
     selenium: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -261,18 +261,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.631
+    load: 15.493
     ratios:
       oligos: 11.953
-      fructose: 4.574
-      polyols: 4.783
+      fructose: 2.86
+      polyols: 4.22
       lactose: 0
     perServing:
       fructan_g: 2.368
       gos_g: 0.023
-      excessFructose_g: 0.686
+      excessFructose_g: 0.429
       lactose_g: 0
-      sorbitol_g: 0.957
+      sorbitol_g: 0.844
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -281,6 +281,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

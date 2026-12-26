@@ -53,10 +53,10 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp honey
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: honey
-    grams: 21.2
-    milliliters: 14.7868
+    grams: 28.7
+    milliliters: 20
     fdcId: 169640
     matchConfidence: high
     cooking: raw
@@ -71,19 +71,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 308
+    energyKcal: 77
+    energyKj: 323
     protein_g: 2.4
     fat_g: 2.4
     satFat_g: 1.2
-    carbs_g: 11.2
+    carbs_g: 11.9
     fiber_g: 0.9
-    sugar_g: 8.1
+    sugar_g: 8.7
     sodium_mg: 35
-    availableCarb_g: 10.3
+    availableCarb_g: 11
   glycemic:
     gi: 51
-    gl: 5
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
@@ -100,19 +100,19 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 22
-    nr: 37.1
-    lim: 15.1
+    score: 2
+    band: poor
+    nrf: 19.4
+    nr: 35.4
+    lim: 16
     penalties:
-      satFat: 8.3
-      freeSugar: 4.7
-      sodium: 2.1
+      satFat: 7.9
+      freeSugar: 6.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "plain yoghurt"
-        pct: 50
+        pct: 47
       - name: "blueberries"
         pct: 24
       - name: "oat milk"
@@ -120,24 +120,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 84.6
-    ultraProcessedPct: 15.4
+    minimallyProcessedPct: 85.3
+    ultraProcessedPct: 14.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.028
+    load: 2.157
     ratios:
       oligos: 0.058
-      fructose: 0.924
+      fructose: 1.183
       polyols: 0
       lactose: 1.537
     perServing:
       fructan_g: 0.009
       gos_g: 0.008
-      excessFructose_g: 0.139
+      excessFructose_g: 0.177
       lactose_g: 1.537
       sorbitol_g: 0
       mannitol_g: 0

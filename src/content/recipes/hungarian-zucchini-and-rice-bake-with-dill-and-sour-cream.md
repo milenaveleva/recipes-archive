@@ -131,24 +131,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1924
-    protein_g: 19.9
-    fat_g: 24.4
+    energyKcal: 449
+    energyKj: 1878
+    protein_g: 19.3
+    fat_g: 24.2
     satFat_g: 9.9
-    carbs_g: 42.6
-    fiber_g: 5.7
-    sugar_g: 7.6
+    carbs_g: 41.2
+    fiber_g: 5.6
+    sugar_g: 7.4
     sodium_mg: 933
-    availableCarb_g: 37
+    availableCarb_g: 35.6
   glycemic:
     gi: 55
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 3
@@ -163,21 +163,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
+    nrf: 34.1
     nr: 54.1
-    lim: 19.6
+    lim: 20
     penalties:
-      satFat: 10.8
+      satFat: 11
       freeSugar: 0
-      sodium: 8.8
+      sodium: 9
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 32
+        pct: 33
       - name: "brown rice"
-        pct: 30
+        pct: 28
       - name: "sunflower oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -189,9 +189,9 @@ nutrition:
     riboflavin: 34
     zinc: 32
     selenium: 32
-    vitE: 30
     calcium: 28
     magnesium: 28
+    vitE: 25
     thiamin: 24
     niacin: 23
     folate: 22
@@ -203,22 +203,22 @@ nutrition:
     vitK: 15
     choline: 12
   processing:
-    minimallyProcessedPct: 59.5
-    ultraProcessedPct: 8.5
+    minimallyProcessedPct: 59.3
+    ultraProcessedPct: 8.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.445
+    load: 11.437
     ratios:
-      oligos: 8.95
+      oligos: 8.942
       fructose: 4.789
       polyols: 0.045
       lactose: 0.158
     perServing:
-      fructan_g: 1.563
+      fructan_g: 1.561
       gos_g: 0.316
       excessFructose_g: 0.718
       lactose_g: 0.158

@@ -57,7 +57,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 73
-    energyKj: 304
+    energyKj: 307
     protein_g: 1.5
     fat_g: 1.9
     satFat_g: 0.5
@@ -87,9 +87,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12
-    nr: 23.7
-    lim: 11.7
+    nrf: 11.9
+    nr: 23.5
+    lim: 11.6
     penalties:
       satFat: 3.7
       freeSugar: 5.3
@@ -97,19 +97,19 @@ nutrition:
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 75
+        pct: 74
       - name: "cocoa powder"
         pct: 15
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 16
     manganese: 12
   processing:
-    minimallyProcessedPct: 25
-    ultraProcessedPct: 75
+    minimallyProcessedPct: 25.6
+    ultraProcessedPct: 74.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -141,6 +141,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

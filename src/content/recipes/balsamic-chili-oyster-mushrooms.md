@@ -59,29 +59,29 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 556
+    energyKcal: 137
+    energyKj: 572
     protein_g: 3.9
     fat_g: 5
-    satFat_g: 0.7
+    satFat_g: 0.8
     carbs_g: 20.5
     fiber_g: 2.7
     sugar_g: 14.8
-    sodium_mg: 143
-    availableCarb_g: 17.4
+    sodium_mg: 142
+    availableCarb_g: 17.7
   glycemic:
-    gi: 52
+    gi: 51
     gl: 9
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 49
   nutriScore:
     grade: B
     points: 2
@@ -95,21 +95,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 43.8
-    lim: 20.9
+    nrf: 22.4
+    nr: 42.9
+    lim: 20.6
     penalties:
-      satFat: 2.6
-      freeSugar: 13.6
-      sodium: 4.7
+      satFat: 2.8
+      freeSugar: 13.2
+      sodium: 4.5
     coverage: 1
     energySources:
+      - name: "oyster mushrooms"
+        pct: 30
       - name: "olive oil"
         pct: 30
-      - name: "oyster mushrooms"
-        pct: 28
       - name: "honey"
-        pct: 24
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -124,7 +124,7 @@ nutrition:
     folate: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -132,11 +132,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.623
+    load: 5.737
     ratios:
       oligos: 0
       fructose: 5.052
-      polyols: 0.571
+      polyols: 0.684
       lactose: 0
     perServing:
       fructan_g: 0
@@ -144,13 +144,13 @@ nutrition:
       excessFructose_g: 0.758
       lactose_g: 0
       sorbitol_g: 0.047
-      mannitol_g: 0.181
+      mannitol_g: 0.227
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

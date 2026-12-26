@@ -205,24 +205,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1728
-    protein_g: 10.3
-    fat_g: 8
+    energyKcal: 396
+    energyKj: 1659
+    protein_g: 10
+    fat_g: 7.9
     satFat_g: 1.4
-    carbs_g: 80.9
-    fiber_g: 12.3
-    sugar_g: 9.6
+    carbs_g: 77.7
+    fiber_g: 12.6
+    sugar_g: 9.4
     sodium_mg: 64
-    availableCarb_g: 68.2
+    availableCarb_g: 64.7
   glycemic:
     gi: 61
-    gl: 42
+    gl: 39
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 1
@@ -237,19 +237,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.1
-    nr: 75.3
-    lim: 4.2
+    nrf: 74.2
+    nr: 78.6
+    lim: 4.3
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 1.8
       sodium: 0.7
     coverage: 0.89
     energySources:
       - name: "potatoes"
-        pct: 42
+        pct: 39
       - name: "corn tortillas"
-        pct: 27
+        pct: 28
       - name: "avocado"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -274,7 +274,7 @@ nutrition:
     vitA: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 73.1
+    minimallyProcessedPct: 72.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

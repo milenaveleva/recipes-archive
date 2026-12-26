@@ -83,7 +83,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp alcohol-free vanilla extract
@@ -118,11 +118,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1012
+    energyKcal: 245
+    energyKj: 1024
     protein_g: 5.1
     fat_g: 15.2
-    satFat_g: 2.3
+    satFat_g: 2.4
     carbs_g: 23.8
     fiber_g: 4.6
     sugar_g: 18.3
@@ -149,25 +149,25 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20.3
-    nr: 39.3
-    lim: 19
+    nrf: 20.1
+    nr: 39.1
+    lim: 18.9
     penalties:
-      satFat: 4.7
-      freeSugar: 13.5
+      satFat: 4.9
+      freeSugar: 13.3
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "almond flour"
         pct: 42
       - name: "raw honey"
-        pct: 25
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 34
+    vitE: 35
     copper: 34
     manganese: 33
     magnesium: 15
@@ -182,7 +182,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.141
+    load: 7.142
     ratios:
       oligos: 0.567
       fructose: 6.858

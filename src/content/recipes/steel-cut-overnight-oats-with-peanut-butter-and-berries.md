@@ -92,93 +92,93 @@ ingredients:
     item: strawberries
     note: sliced
     grams: 225
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1922
-    protein_g: 13.8
-    fat_g: 18.2
-    satFat_g: 2.6
-    carbs_g: 63.6
-    fiber_g: 11.1
-    sugar_g: 18.4
-    sodium_mg: 104
-    availableCarb_g: 52.5
+    energyKcal: 446
+    energyKj: 1865
+    protein_g: 13.5
+    fat_g: 17.8
+    satFat_g: 2.5
+    carbs_g: 61.7
+    fiber_g: 10.8
+    sugar_g: 18.9
+    sodium_mg: 103
+    availableCarb_g: 50.9
   glycemic:
     gi: 52
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 0.47
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 34.9
-    nr: 45
-    lim: 10.1
+    score: 4
+    band: low
+    nrf: 31.7
+    nr: 49.3
+    lim: 17.7
     penalties:
-      satFat: 3.4
-      freeSugar: 5.8
+      satFat: 6.1
+      freeSugar: 10.5
       sodium: 1
-    coverage: 0.83
+    coverage: 0.47
     energySources:
       - name: "steel-cut oats"
-        pct: 44
+        pct: 40
       - name: "natural peanut butter"
-        pct: 28
+        pct: 30
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 121
+    vitC: 63
     copper: 52
-    vitC: 49
     selenium: 48
     magnesium: 35
     phosphorus: 28
     niacin: 25
     zinc: 24
-    vitE: 19
     thiamin: 19
     iron: 19
+    vitE: 18
     folate: 14
     vitB6: 13
     potassium: 11
   processing:
-    minimallyProcessedPct: 95.7
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 4.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.913
+    load: 6.174
     ratios:
-      oligos: 2.095
-      fructose: 6.865
-      polyols: 0
+      oligos: 2.115
+      fructose: 5.115
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.393
-      gos_g: 0.236
-      excessFructose_g: 1.03
+      gos_g: 0.242
+      excessFructose_g: 0.767
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

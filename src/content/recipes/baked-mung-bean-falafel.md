@@ -99,16 +99,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 401
-    protein_g: 5.8
+    energyKcal: 89
+    energyKj: 371
+    protein_g: 5.7
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 16.8
+    carbs_g: 16.2
     fiber_g: 3.8
-    sugar_g: 2.3
+    sugar_g: 2.2
     sodium_mg: 51
-    availableCarb_g: 13
+    availableCarb_g: 12.4
   glycemic:
     gi: 39
     gl: 5
@@ -116,7 +116,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: -10
@@ -131,19 +131,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.4
-    nr: 56.5
-    lim: 3.1
+    nrf: 57.5
+    nr: 60.9
+    lim: 3.4
     penalties:
       satFat: 0.7
       freeSugar: 0.1
-      sodium: 2.3
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 49
+        pct: 50
       - name: "mung beans"
-        pct: 47
+        pct: 46
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,16 +160,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.659
+    load: 4.616
     ratios:
       oligos: 4.576
-      fructose: 0.164
+      fructose: 0.077
       polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.841
       gos_g: 0.443
-      excessFructose_g: 0.025
+      excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -177,7 +177,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

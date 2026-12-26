@@ -117,18 +117,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 374
-    protein_g: 4.4
+    energyKcal: 88
+    energyKj: 368
+    protein_g: 4.3
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 18.7
-    fiber_g: 4.7
-    sugar_g: 11.5
+    carbs_g: 18.1
+    fiber_g: 4.5
+    sugar_g: 11.1
     sodium_mg: 208
-    availableCarb_g: 14
+    availableCarb_g: 13.6
   glycemic:
-    gi: 35
+    gi: 36
     gl: 5
     giBand: low
     glBand: low
@@ -142,20 +142,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 9
     band: excellent
-    nrf: 130.8
-    nr: 146.9
-    lim: 16.1
+    nrf: 131.9
+    nr: 148.3
+    lim: 16.4
     penalties:
       satFat: 0.7
-      freeSugar: 5.3
-      sodium: 10.1
+      freeSugar: 5.4
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "plum tomatoes"
@@ -163,7 +163,7 @@ nutrition:
       - name: "nutritional yeast"
         pct: 14
       - name: "coconut aminos"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,7 +180,7 @@ nutrition:
     vitE: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 85.7
+    minimallyProcessedPct: 85.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,16 +188,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.809
+    load: 4.822
     ratios:
-      oligos: 3.005
-      fructose: 3.302
+      oligos: 3.012
+      fructose: 3.311
       polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 0.583
-      gos_g: 0.021
-      excessFructose_g: 0.495
+      gos_g: 0.023
+      excessFructose_g: 0.497
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0

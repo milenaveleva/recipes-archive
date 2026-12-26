@@ -153,21 +153,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 943
-    protein_g: 13
+    energyKcal: 212
+    energyKj: 888
+    protein_g: 12.8
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 44.4
+    carbs_g: 43.4
     fiber_g: 11.5
-    sugar_g: 10.2
+    sugar_g: 10.1
     sodium_mg: 479
-    availableCarb_g: 33
+    availableCarb_g: 31.9
   glycemic:
     gi: 33
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
@@ -183,23 +183,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 8
-    band: high
-    nrf: 85.1
-    nr: 96.3
-    lim: 11.2
+    score: 9
+    band: excellent
+    nrf: 90.2
+    nr: 102.1
+    lim: 11.9
     penalties:
-      satFat: 0.4
-      freeSugar: 1.5
-      sodium: 9.2
+      satFat: 0.5
+      freeSugar: 1.6
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 66
+        pct: 63
       - name: "tomatoes"
-        pct: 15
+        pct: 16
       - name: "tomato salsa"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -221,7 +221,7 @@ nutrition:
     vitA: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 91.6
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -229,15 +229,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.331
+    load: 17.344
     ratios:
-      oligos: 15.338
+      oligos: 15.351
       fructose: 3.977
       polyols: 0.009
       lactose: 0
     perServing:
       fructan_g: 2.814
-      gos_g: 0.594
+      gos_g: 0.597
       excessFructose_g: 0.597
       lactose_g: 0
       sorbitol_g: 0.002

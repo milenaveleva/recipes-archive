@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 464
+    energyKcal: 118
+    energyKj: 493
     protein_g: 6.9
     fat_g: 7.9
     satFat_g: 1.7
@@ -107,26 +107,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 109.9
-    nr: 123
-    lim: 13.1
+    nrf: 103.4
+    nr: 115.8
+    lim: 12.3
     penalties:
-      satFat: 7.8
-      freeSugar: 0.4
-      sodium: 5
+      satFat: 7.3
+      freeSugar: 0.3
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 66
+        pct: 67
       - name: "plain coconut yogurt"
-        pct: 13
+        pct: 12
       - name: "frozen spinach"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,24 +148,24 @@ nutrition:
     vitB6: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 86
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 86.8
+    ultraProcessedPct: 12.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.598
+    load: 1.605
     ratios:
-      oligos: 1.277
-      fructose: 0.515
+      oligos: 1.281
+      fructose: 0.521
       polyols: 0
       lactose: 0.127
     perServing:
       fructan_g: 0.205
-      gos_g: 0.127
-      excessFructose_g: 0.077
+      gos_g: 0.128
+      excessFructose_g: 0.078
       lactose_g: 0.127
       sorbitol_g: 0
       mannitol_g: 0
@@ -174,7 +174,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

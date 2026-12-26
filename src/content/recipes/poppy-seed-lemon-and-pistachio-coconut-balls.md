@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml coconut cream
@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: lemon zest
     grams: 10
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 5 g vanilla extract
@@ -111,18 +111,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 663
+    energyKcal: 163
+    energyKj: 682
     protein_g: 1.7
     fat_g: 13.3
     satFat_g: 6.4
     carbs_g: 9.8
-    fiber_g: 1.9
-    sugar_g: 7.5
+    fiber_g: 2
+    sugar_g: 7.6
     sodium_mg: 4
     availableCarb_g: 7.8
   glycemic:
-    gi: 58
+    gi: 59
     gl: 5
     giBand: medium
     glBand: low
@@ -130,8 +130,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -142,12 +142,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.2
-    nr: 19.1
-    lim: 28.3
+    nrf: -8.3
+    nr: 19.5
+    lim: 27.8
     penalties:
-      satFat: 20.1
-      freeSugar: 8.2
+      satFat: 19.8
+      freeSugar: 7.9
       sodium: 0.1
     coverage: 1
     energySources:
@@ -156,12 +156,12 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 18
-    copper: 16
+    copper: 17
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -171,16 +171,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.147
+    load: 3.156
     ratios:
-      oligos: 0.815
-      fructose: 2.732
+      oligos: 0.817
+      fructose: 2.74
       polyols: 0.008
       lactose: 0
     perServing:
       fructan_g: 0.089
       gos_g: 0.155
-      excessFructose_g: 0.41
+      excessFructose_g: 0.411
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0

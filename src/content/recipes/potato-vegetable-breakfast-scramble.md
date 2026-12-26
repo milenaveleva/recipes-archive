@@ -116,9 +116,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2063
-    protein_g: 10.9
+    energyKcal: 486
+    energyKj: 2035
+    protein_g: 10.4
     fat_g: 1.3
     satFat_g: 0.8
     carbs_g: 114.4
@@ -136,25 +136,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 8
     band: high
-    nrf: 68.1
-    nr: 73.5
-    lim: 5.4
+    nrf: 68.9
+    nr: 74.3
+    lim: 5.5
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "potato flakes"
@@ -187,11 +187,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.289
+    load: 17.287
     ratios:
-      oligos: 16.212
+      oligos: 16.21
       fructose: 2.02
-      polyols: 0.133
+      polyols: 0.134
       lactose: 0
     perServing:
       fructan_g: 3.034
@@ -204,11 +204,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

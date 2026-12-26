@@ -79,7 +79,7 @@ ingredients:
     group: Cake
     item: zest of 2 medium lemons
     grams: 8
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     prep: blended
@@ -112,7 +112,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp alcohol-free vanilla extract
@@ -169,16 +169,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 905
-    energyKj: 3786
+    energyKcal: 935
+    energyKj: 3912
     protein_g: 11.8
     fat_g: 41.6
-    satFat_g: 6.3
-    carbs_g: 129.9
+    satFat_g: 6.7
+    carbs_g: 129.7
     fiber_g: 4.9
-    sugar_g: 72.9
-    sodium_mg: 76
-    availableCarb_g: 125
+    sugar_g: 72.7
+    sodium_mg: 75
+    availableCarb_g: 124.8
   glycemic:
     gi: 58
     gl: 73
@@ -194,27 +194,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -1.1
-    nr: 18.4
-    lim: 19.5
+    nrf: -1
+    nr: 18.1
+    lim: 19.1
     penalties:
-      satFat: 3.5
-      freeSugar: 15.6
-      sodium: 0.4
+      satFat: 3.6
+      freeSugar: 15.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 29
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 26
       - name: "gluten-free oat flour"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -223,16 +223,15 @@ nutrition:
     magnesium: 37
     phosphorus: 37
     selenium: 37
+    vitE: 35
     thiamin: 32
-    vitE: 31
     zinc: 30
-    iron: 23
-    vitK: 21
+    iron: 22
+    vitK: 20
     vitB6: 19
     vitC: 18
     niacin: 13
     pantothenicAcid: 12
-    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -242,16 +241,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.483
+    load: 31.475
     ratios:
-      oligos: 3.579
-      fructose: 29.693
+      oligos: 3.58
+      fructose: 29.684
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.294
-      gos_g: 0.773
-      excessFructose_g: 4.454
+      fructan_g: 0.293
+      gos_g: 0.774
+      excessFructose_g: 4.453
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -265,6 +264,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

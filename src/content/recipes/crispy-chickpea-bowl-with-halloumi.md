@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -98,27 +98,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 777
-    energyKj: 3252
-    protein_g: 43.1
-    fat_g: 49.1
-    satFat_g: 23.9
-    carbs_g: 44.3
-    fiber_g: 8.2
-    sugar_g: 15.9
-    sodium_mg: 1292
-    availableCarb_g: 36
+    energyKcal: 775
+    energyKj: 3244
+    protein_g: 42
+    fat_g: 49.2
+    satFat_g: 24.2
+    carbs_g: 45.2
+    fiber_g: 7.9
+    sugar_g: 16.8
+    sodium_mg: 1290
+    availableCarb_g: 37.2
   glycemic:
-    gi: 25
+    gi: 24
     gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 56
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -130,21 +130,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.5
-    nr: 43.1
-    lim: 22.6
+    nrf: 21.8
+    nr: 44.7
+    lim: 22.8
     penalties:
-      satFat: 15.4
+      satFat: 15.6
       freeSugar: 0
       sodium: 7.2
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 45
+        pct: 44
       - name: "chickpeas"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,21 +155,21 @@ nutrition:
     riboflavin: 52
     vitB12: 52
     zinc: 46
+    vitC: 42
     copper: 42
+    vitA: 37
     folate: 37
-    vitC: 35
     vitK: 31
-    vitA: 30
     pantothenicAcid: 29
     magnesium: 25
     vitB6: 24
+    vitE: 22
     thiamin: 21
-    potassium: 20
-    vitE: 19
-    iron: 17
+    potassium: 21
+    iron: 15
     choline: 12
   processing:
-    minimallyProcessedPct: 55.5
+    minimallyProcessedPct: 56
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -177,30 +177,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.993
+    load: 10.347
     ratios:
-      oligos: 6.148
+      oligos: 6.154
       fructose: 3.185
-      polyols: 0.772
-      lactose: 3.733
+      polyols: 0.076
+      lactose: 5.125
     perServing:
-      fructan_g: 1.083
+      fructan_g: 1.084
       gos_g: 0.489
       excessFructose_g: 0.478
-      lactose_g: 3.733
+      lactose_g: 5.125
       sorbitol_g: 0.004
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -80,11 +80,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1002
+    energyKcal: 238
+    energyKj: 995
     protein_g: 9.2
     fat_g: 14.6
-    satFat_g: 5.4
+    satFat_g: 5.5
     carbs_g: 18.3
     fiber_g: 2
     sugar_g: 2
@@ -111,40 +111,40 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.8
-    nr: 39
-    lim: 16.2
+    nrf: 23.1
+    nr: 39.7
+    lim: 16.6
     penalties:
-      satFat: 11.3
+      satFat: 11.7
       freeSugar: 0.9
-      sodium: 3.9
+      sodium: 4
     coverage: 1
     energySources:
       - name: "ricotta cheese"
-        pct: 39
+        pct: 40
       - name: "slices whole-wheat toast bread"
-        pct: 32
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 41
+    vitK: 40
     manganese: 32
     vitB12: 24
     riboflavin: 21
     selenium: 21
     calcium: 15
+    vitE: 14
     phosphorus: 14
     vitA: 13
-    vitE: 13
     thiamin: 11
     pantothenicAcid: 11
     copper: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 29.3
-    ultraProcessedPct: 31.6
+    minimallyProcessedPct: 30
+    ultraProcessedPct: 30.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

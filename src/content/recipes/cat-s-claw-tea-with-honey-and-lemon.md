@@ -46,8 +46,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 25
-    energyKj: 105
+    energyKcal: 27
+    energyKj: 113
     protein_g: 0
     fat_g: 0
     satFat_g: 0
@@ -77,21 +77,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -26.1
-    nr: 22
-    lim: 48.1
+    nrf: -24.3
+    nr: 20.5
+    lim: 44.8
     penalties:
       satFat: 0.1
-      freeSugar: 47.4
-      sodium: 0.5
+      freeSugar: 44.2
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 86
+        pct: 87
       - name: "cat's claw tea"
-        pct: 10
+        pct: 7
       - name: "fresh lemon juice"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:

@@ -83,8 +83,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 383
+    energyKcal: 95
+    energyKj: 397
     protein_g: 1.1
     fat_g: 1.4
     satFat_g: 0.2
@@ -114,26 +114,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.5
-    nr: 17.1
-    lim: 22.6
+    nrf: -5.3
+    nr: 16.5
+    lim: 21.8
     penalties:
       satFat: 1.1
-      freeSugar: 19
-      sodium: 2.4
+      freeSugar: 18.4
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 60
+        pct: 58
       - name: "honey"
-        pct: 35
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 37
   processing:
-    minimallyProcessedPct: 40.2
-    ultraProcessedPct: 59.8
+    minimallyProcessedPct: 42.3
+    ultraProcessedPct: 57.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -168,6 +168,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

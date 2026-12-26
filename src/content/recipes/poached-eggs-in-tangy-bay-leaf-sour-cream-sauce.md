@@ -36,7 +36,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 20 g whole-wheat flour
@@ -104,11 +104,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1444
+    energyKcal: 336
+    energyKj: 1408
     protein_g: 20.1
     fat_g: 23
-    satFat_g: 4.9
+    satFat_g: 5.1
     carbs_g: 13.8
     fiber_g: 3.1
     sugar_g: 1.6
@@ -129,18 +129,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 5
     band: moderate
-    nrf: 38.4
-    nr: 48.1
-    lim: 9.7
+    nrf: 38.7
+    nr: 48.9
+    lim: 10.2
     penalties:
-      satFat: 7.2
+      satFat: 7.6
       freeSugar: 0
       sodium: 2.5
     coverage: 1
@@ -148,7 +148,7 @@ nutrition:
       - name: "eggs"
         pct: 41
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "plant-based sour cream"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,8 +164,8 @@ nutrition:
     pantothenicAcid: 28
     phosphorus: 25
     vitA: 23
-    vitE: 22
     vitC: 21
+    vitE: 21
     zinc: 20
     folate: 19
     iron: 19
@@ -173,8 +173,8 @@ nutrition:
     vitB6: 13
     magnesium: 13
   processing:
-    minimallyProcessedPct: 80.6
-    ultraProcessedPct: 19.4
+    minimallyProcessedPct: 81.3
+    ultraProcessedPct: 18.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -185,23 +185,23 @@ nutrition:
     ratios:
       oligos: 1.51
       fructose: 0.347
-      polyols: 0.022
+      polyols: 0.023
       lactose: 0.27
     perServing:
       fructan_g: 0.122
       gos_g: 0.331
       excessFructose_g: 0.052
       lactose_g: 0.27
-      sorbitol_g: 0.004
+      sorbitol_g: 0.005
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

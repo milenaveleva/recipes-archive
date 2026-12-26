@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 90
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 25 g almond flour
@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 40 ml water
@@ -107,19 +107,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1034
-    protein_g: 6.5
-    fat_g: 13.2
+    energyKcal: 244
+    energyKj: 1022
+    protein_g: 6.4
+    fat_g: 13.1
     satFat_g: 5.9
-    carbs_g: 26.6
+    carbs_g: 25.8
     fiber_g: 1.2
     sugar_g: 10.2
     sodium_mg: 91
-    availableCarb_g: 25.3
+    availableCarb_g: 24.6
   glycemic:
     gi: 58
-    gl: 15
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -138,42 +138,43 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.6
-    nr: 20.4
-    lim: 18.8
+    nrf: 1.2
+    nr: 20.3
+    lim: 19.1
     penalties:
-      satFat: 11.9
-      freeSugar: 5.3
+      satFat: 12.1
+      freeSugar: 5.4
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "plain cream cheese"
         pct: 28
       - name: "rolled oats"
-        pct: 14
-      - name: "vanilla pudding powder"
+        pct: 13
+      - name: "semi-fat quark"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 16
     vitE: 10
   processing:
-    minimallyProcessedPct: 61.2
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 60.7
+    ultraProcessedPct: 10.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.674
+    load: 3.681
     ratios:
-      oligos: 0.499
+      oligos: 0.512
       fructose: 2.768
       polyols: 0
       lactose: 1.313
     perServing:
-      fructan_g: 0.094
+      fructan_g: 0.099
       gos_g: 0.055
       excessFructose_g: 0.415
       lactose_g: 1.313
@@ -194,8 +195,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

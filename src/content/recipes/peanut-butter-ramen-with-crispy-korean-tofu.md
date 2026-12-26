@@ -198,24 +198,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 775
-    energyKj: 3245
+    energyKcal: 768
+    energyKj: 3214
     protein_g: 27.1
     fat_g: 30.3
     satFat_g: 4.6
-    carbs_g: 104.2
+    carbs_g: 101.2
     fiber_g: 8.8
     sugar_g: 25.5
     sodium_mg: 2462
-    availableCarb_g: 95.3
+    availableCarb_g: 92.4
   glycemic:
     gi: 51
-    gl: 48
+    gl: 47
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 16
   nutriScore:
     grade: C
     points: 3
@@ -230,19 +230,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.3
-    nr: 37.8
-    lim: 20.5
+    nrf: 17.4
+    nr: 38
+    lim: 20.7
     penalties:
       satFat: 3
-      freeSugar: 3.7
-      sodium: 13.8
-    coverage: 0.79
+      freeSugar: 3.8
+      sodium: 13.9
+    coverage: 0.75
     energySources:
       - name: "whole-grain brown rice ramen noodles"
-        pct: 35
+        pct: 33
       - name: "smooth peanut butter"
-        pct: 18
+        pct: 19
       - name: "plain firm tofu"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -252,23 +252,23 @@ nutrition:
     copper: 60
     vitA: 56
     magnesium: 38
+    vitB6: 35
     niacin: 34
+    thiamin: 28
     iron: 27
     phosphorus: 27
     vitE: 26
     vitC: 25
     zinc: 25
+    riboflavin: 24
     folate: 24
     vitK: 23
-    thiamin: 23
-    vitB6: 20
-    riboflavin: 19
     pantothenicAcid: 18
     calcium: 18
     potassium: 18
     selenium: 11
   processing:
-    minimallyProcessedPct: 78.8
+    minimallyProcessedPct: 78.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -276,19 +276,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.716
+    load: 14.666
     ratios:
-      oligos: 7.892
-      fructose: 9.506
-      polyols: 0.264
+      oligos: 7.926
+      fructose: 9.495
+      polyols: 1.208
       lactose: 0
     perServing:
-      fructan_g: 1.491
-      gos_g: 0.23
-      excessFructose_g: 1.426
+      fructan_g: 1.492
+      gos_g: 0.236
+      excessFructose_g: 1.424
       lactose_g: 0
-      sorbitol_g: 0.025
-      mannitol_g: 0.08
+      sorbitol_g: 0.068
+      mannitol_g: 0.415
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

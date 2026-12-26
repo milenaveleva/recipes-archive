@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp honey
@@ -103,19 +103,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1678
+    energyKcal: 402
+    energyKj: 1681
     protein_g: 9
     fat_g: 12.8
-    satFat_g: 2.7
+    satFat_g: 2.8
     carbs_g: 66
     fiber_g: 4.6
     sugar_g: 46.8
     sodium_mg: 163
-    availableCarb_g: 58.6
+    availableCarb_g: 57.2
   glycemic:
     gi: 58
-    gl: 34
+    gl: 33
     giBand: medium
     glBand: high
     glBasis: portion
@@ -134,11 +134,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.6
-    nr: 22.8
+    nrf: 5.3
+    nr: 22.5
     lim: 17.2
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 12
       sodium: 1.8
     coverage: 1
@@ -146,9 +146,9 @@ nutrition:
       - name: "oat milk"
         pct: 28
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "pears"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,11 +157,11 @@ nutrition:
     manganese: 24
     choline: 23
     riboflavin: 22
-    vitE: 16
     pantothenicAcid: 16
     vitB12: 16
+    vitE: 15
     phosphorus: 14
-    thiamin: 11
+    thiamin: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 71.7
@@ -172,18 +172,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 60.352
+    load: 59.93
     ratios:
       oligos: 0.59
       fructose: 44.532
-      polyols: 15.525
+      polyols: 15.104
       lactose: 0
     perServing:
       fructan_g: 0.094
       gos_g: 0.082
       excessFructose_g: 6.68
       lactose_g: 0
-      sorbitol_g: 3.105
+      sorbitol_g: 3.021
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -192,7 +192,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

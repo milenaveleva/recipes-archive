@@ -76,8 +76,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 659
+    energyKcal: 160
+    energyKj: 670
     protein_g: 2.2
     fat_g: 2.8
     satFat_g: 2.2
@@ -107,17 +107,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6
-    nr: 39.4
-    lim: 33.4
+    nrf: 5.9
+    nr: 38.8
+    lim: 32.9
     penalties:
-      satFat: 7
-      freeSugar: 25.6
+      satFat: 6.9
+      freeSugar: 25.2
       sodium: 0.8
     coverage: 0.97
     energySources:
       - name: "honey"
-        pct: 41
+        pct: 44
       - name: "dragon fruit"
         pct: 31
       - name: "coconut chips"
@@ -140,16 +140,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.964
+    load: 10.993
     ratios:
       oligos: 0.231
-      fructose: 10.848
+      fructose: 10.877
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.052
       gos_g: 0.006
-      excessFructose_g: 1.627
+      excessFructose_g: 1.632
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

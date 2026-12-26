@@ -69,9 +69,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -80,7 +80,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -105,24 +105,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2601
-    protein_g: 22
-    fat_g: 29.2
-    satFat_g: 6.1
-    carbs_g: 73.6
+    energyKcal: 610
+    energyKj: 2552
+    protein_g: 21.9
+    fat_g: 28.6
+    satFat_g: 6.3
+    carbs_g: 71.1
     fiber_g: 9.9
-    sugar_g: 8.6
-    sodium_mg: 261
-    availableCarb_g: 63.8
+    sugar_g: 8.5
+    sodium_mg: 260
+    availableCarb_g: 61.2
   glycemic:
     gi: 44
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -130,20 +130,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 35.5
-    lim: 6.8
+    nrf: 28.8
+    nr: 35.8
+    lim: 7
     penalties:
-      satFat: 4.9
+      satFat: 5.1
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -151,7 +151,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
       - name: "plant-based cooking cream"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -159,14 +159,14 @@ nutrition:
     manganese: 121
     vitK: 63
     copper: 56
-    vitE: 37
     phosphorus: 36
+    vitE: 35
     zinc: 31
     niacin: 30
     magnesium: 29
     thiamin: 25
     vitB6: 24
-    calcium: 24
+    calcium: 23
     pantothenicAcid: 20
     riboflavin: 19
     folate: 18
@@ -175,8 +175,8 @@ nutrition:
     vitA: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 72.1
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 71.8
+    ultraProcessedPct: 15.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -200,13 +200,13 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

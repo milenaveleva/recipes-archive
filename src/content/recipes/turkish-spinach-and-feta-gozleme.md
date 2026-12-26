@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 250 g fresh spinach
@@ -91,16 +91,16 @@ ingredients:
     note: for brushing
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2232
-    protein_g: 21.6
-    fat_g: 25.4
-    satFat_g: 9.3
+    energyKcal: 519
+    energyKj: 2172
+    protein_g: 21.2
+    fat_g: 25.3
+    satFat_g: 9.5
     carbs_g: 56.3
     fiber_g: 9.4
     sugar_g: 0.7
@@ -116,7 +116,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -128,19 +128,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
-    nr: 47.8
-    lim: 16.6
+    nrf: 31.6
+    nr: 48.9
+    lim: 17.3
     penalties:
-      satFat: 8.7
+      satFat: 9.1
       freeSugar: 0
-      sodium: 7.9
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 50
       - name: "feta"
-        pct: 25
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,7 +159,7 @@ nutrition:
     thiamin: 32
     niacin: 29
     vitB6: 28
-    iron: 28
+    iron: 27
     vitE: 24
     calcium: 22
     vitB12: 19
@@ -167,7 +167,7 @@ nutrition:
     pantothenicAcid: 15
     potassium: 14
   processing:
-    minimallyProcessedPct: 74.7
+    minimallyProcessedPct: 74.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

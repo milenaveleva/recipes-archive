@@ -98,16 +98,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1266
+    energyKcal: 308
+    energyKj: 1288
     protein_g: 7.9
     fat_g: 0.5
     satFat_g: 0.2
     carbs_g: 70.6
     fiber_g: 5.5
-    sugar_g: 11
+    sugar_g: 10.9
     sodium_mg: 30
-    availableCarb_g: 65
+    availableCarb_g: 65.1
   glycemic:
     gi: 66
     gl: 43
@@ -115,7 +115,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -129,9 +129,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 49.8
-    lim: 4.6
+    nrf: 44.4
+    nr: 48.9
+    lim: 4.5
     penalties:
       satFat: 0.3
       freeSugar: 3.9
@@ -139,11 +139,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 78
+        pct: 77
       - name: "cucumber"
-        pct: 7
+        pct: 8
       - name: "raw honey"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,25 +171,24 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.167
+    load: 4.775
     ratios:
       oligos: 1.796
       fructose: 3.73
-      polyols: 0.54
+      polyols: 0.147
       lactose: 0
     perServing:
       fructan_g: 0.361
       gos_g: 0.004
       excessFructose_g: 0.559
       lactose_g: 0
-      sorbitol_g: 0.039
-      mannitol_g: 0.177
+      sorbitol_g: 0.019
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

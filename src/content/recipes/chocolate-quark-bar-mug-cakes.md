@@ -71,29 +71,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2547
+    energyKcal: 608
+    energyKj: 2542
     protein_g: 14.5
     fat_g: 35.1
-    satFat_g: 8.8
-    carbs_g: 63.2
+    satFat_g: 9.2
+    carbs_g: 62.2
     fiber_g: 7.6
-    sugar_g: 32
+    sugar_g: 31.8
     sodium_mg: 172
-    availableCarb_g: 55.6
+    availableCarb_g: 54.6
   glycemic:
     gi: 64
-    gl: 36
+    gl: 35
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: D
     points: 15
@@ -107,32 +107,32 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.9
-    nr: 26.7
-    lim: 18.8
+    nrf: 8.1
+    nr: 27.3
+    lim: 19.2
     penalties:
-      satFat: 7.2
+      satFat: 7.6
       freeSugar: 10.4
       sodium: 1.2
     coverage: 0.87
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 18
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 90
     manganese: 81
     phosphorus: 35
+    vitE: 31
     magnesium: 31
     selenium: 28
-    vitE: 27
     zinc: 23
-    iron: 22
+    iron: 21
     vitK: 13
     thiamin: 13
     niacin: 13
@@ -140,8 +140,8 @@ nutrition:
     riboflavin: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 88.1
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 11.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -166,7 +166,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

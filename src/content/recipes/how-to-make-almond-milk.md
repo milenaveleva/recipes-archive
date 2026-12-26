@@ -41,8 +41,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 953
-    energyKj: 3985
+    energyKcal: 983
+    energyKj: 4111
     protein_g: 32.3
     fat_g: 74.9
     satFat_g: 5.7
@@ -66,20 +66,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 54.5
-    nr: 62.2
-    lim: 7.7
+    nrf: 52.8
+    nr: 60.3
+    lim: 7.4
     penalties:
-      satFat: 3
-      freeSugar: 4.4
+      satFat: 2.9
+      freeSugar: 4.3
       sodium: 0.3
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "raw almonds"
         pct: 91
@@ -132,7 +132,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

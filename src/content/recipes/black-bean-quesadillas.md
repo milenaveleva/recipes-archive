@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 g plant-based sour cream
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1098
-    energyKj: 4593
-    protein_g: 46.2
+    energyKcal: 1059
+    energyKj: 4432
+    protein_g: 45.1
     fat_g: 53.4
-    satFat_g: 22.4
-    carbs_g: 112.9
+    satFat_g: 22.6
+    carbs_g: 111.6
     fiber_g: 23.8
-    sugar_g: 11
+    sugar_g: 10.9
     sodium_mg: 1422
-    availableCarb_g: 89.1
+    availableCarb_g: 87.8
   glycemic:
     gi: 49
     gl: 43
@@ -127,7 +127,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 10
+    measuredGiPct: 11
   nutriScore:
     grade: B
     points: 2
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.3
-    nr: 41.5
-    lim: 16.2
+    nrf: 25.7
+    nr: 42.6
+    lim: 16.9
     penalties:
-      satFat: 10.2
+      satFat: 10.7
       freeSugar: 0.4
-      sodium: 5.6
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 34
+        pct: 33
       - name: "cheddar cheese"
         pct: 28
       - name: "black beans"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,21 +169,21 @@ nutrition:
     riboflavin: 65
     zinc: 61
     magnesium: 53
-    iron: 48
     niacin: 47
+    iron: 47
     manganese: 42
     vitB6: 39
     vitK: 38
     vitA: 31
-    vitE: 28
     potassium: 28
+    vitE: 26
     vitC: 19
     vitB12: 19
     pantothenicAcid: 17
     choline: 10
   processing:
-    minimallyProcessedPct: 31
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 30.6
+    ultraProcessedPct: 3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g whole-wheat flour
@@ -139,27 +139,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1484
-    protein_g: 6
-    fat_g: 19.6
-    satFat_g: 2.8
-    carbs_g: 41.5
-    fiber_g: 6.6
+    energyKcal: 343
+    energyKj: 1436
+    protein_g: 5.8
+    fat_g: 19.5
+    satFat_g: 3.1
+    carbs_g: 39.6
+    fiber_g: 6.4
     sugar_g: 6.2
     sodium_mg: 57
-    availableCarb_g: 34
+    availableCarb_g: 32.4
   glycemic:
-    gi: 62
-    gl: 21
+    gi: 61
+    gl: 20
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -171,37 +171,37 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 47.4
-    lim: 4.6
+    nrf: 42.6
+    nr: 47.8
+    lim: 5.2
     penalties:
-      satFat: 3.9
+      satFat: 4.5
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 49
       - name: "all-purpose potatoes"
-        pct: 22
+        pct: 20
       - name: "whole-wheat flour"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 39
-    copper: 38
+    copper: 39
     vitC: 35
     manganese: 33
     vitB6: 30
-    vitE: 23
+    vitE: 21
     vitA: 20
     potassium: 19
     pantothenicAcid: 17
     magnesium: 16
     niacin: 15
     thiamin: 14
-    iron: 14
+    iron: 13
     phosphorus: 13
     zinc: 10
   processing:
@@ -213,31 +213,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.302
+    load: 15.297
     ratios:
-      oligos: 13.96
+      oligos: 13.963
       fructose: 0.37
-      polyols: 2.314
+      polyols: 2.298
       lactose: 0
     perServing:
-      fructan_g: 2.658
+      fructan_g: 2.659
       gos_g: 0.181
       excessFructose_g: 0.055
       lactose_g: 0
-      sorbitol_g: 0.064
-      mannitol_g: 0.862
+      sorbitol_g: 0.066
+      mannitol_g: 0.854
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

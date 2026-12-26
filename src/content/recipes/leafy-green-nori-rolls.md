@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 86
-    energyKj: 361
+    energyKcal: 89
+    energyKj: 373
     protein_g: 6
     fat_g: 0.8
     satFat_g: 0.1
@@ -102,7 +102,7 @@ nutrition:
     fiber_g: 7.2
     sugar_g: 8.1
     sodium_mg: 139
-    availableCarb_g: 10.9
+    availableCarb_g: 11
   glycemic:
     gi: 28
     gl: 3
@@ -118,26 +118,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 249
-    nr: 263
-    lim: 14
+    nrf: 241.1
+    nr: 254.7
+    lim: 13.5
     penalties:
-      satFat: 0.9
-      freeSugar: 6.1
-      sodium: 7
+      satFat: 0.8
+      freeSugar: 5.9
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "romaine lettuce"
-        pct: 18
+        pct: 17
       - name: "orange juice"
         pct: 16
-      - name: "sheets nori"
+      - name: "asparagus spears"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -169,28 +169,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.487
+    load: 13.276
     ratios:
-      oligos: 10.166
+      oligos: 10.124
       fructose: 5.974
-      polyols: 0.668
+      polyols: 0.329
       lactose: 0
     perServing:
-      fructan_g: 1.961
+      fructan_g: 1.953
       gos_g: 0.072
       excessFructose_g: 0.896
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.134
+      mannitol_g: 0.066
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

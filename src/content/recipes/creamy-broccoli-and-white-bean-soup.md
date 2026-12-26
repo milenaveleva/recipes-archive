@@ -113,7 +113,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -162,14 +162,14 @@ nutrition:
   perServing:
     energyKcal: 306
     energyKj: 1280
-    protein_g: 23.9
-    fat_g: 7.3
+    protein_g: 22.7
+    fat_g: 7.2
     satFat_g: 1.2
-    carbs_g: 48.5
-    fiber_g: 18
-    sugar_g: 8.9
+    carbs_g: 46.2
+    fiber_g: 17.4
+    sugar_g: 7.9
     sodium_mg: 255
-    availableCarb_g: 30.4
+    availableCarb_g: 28.9
   glycemic:
     gi: 31
     gl: 9
@@ -185,15 +185,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.4
   balance:
     score: 10
     band: excellent
-    nrf: 162.1
-    nr: 168.5
+    nrf: 160.6
+    nr: 166.9
     lim: 6.4
     penalties:
       satFat: 2
@@ -202,11 +202,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 42
+        pct: 40
       - name: "broccoli"
-        pct: 21
+        pct: 22
       - name: "pumpkin seeds"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -227,7 +227,7 @@ nutrition:
     selenium: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 94
+    minimallyProcessedPct: 94.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,16 +235,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.162
+    load: 22.388
     ratios:
-      oligos: 17.159
-      fructose: 5.956
+      oligos: 17.383
+      fructose: 5.96
       polyols: 4.05
       lactose: 0
     perServing:
-      fructan_g: 2.781
-      gos_g: 1.034
-      excessFructose_g: 0.893
+      fructan_g: 2.78
+      gos_g: 1.08
+      excessFructose_g: 0.894
       lactose_g: 0
       sorbitol_g: 0.81
       mannitol_g: 0
@@ -252,7 +252,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

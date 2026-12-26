@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g honey
@@ -92,10 +92,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 373
-    energyKj: 1559
+    energyKj: 1562
     protein_g: 8.6
-    fat_g: 21.4
-    satFat_g: 2.7
+    fat_g: 21.3
+    satFat_g: 2.9
     carbs_g: 38.9
     fiber_g: 5
     sugar_g: 13.7
@@ -123,26 +123,26 @@ nutrition:
     score: 3
     band: low
     nrf: 25.4
-    nr: 31.8
-    lim: 6.4
+    nr: 32.1
+    lim: 6.7
     penalties:
-      satFat: 3.6
-      freeSugar: 2.8
+      satFat: 3.9
+      freeSugar: 2.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 28
       - name: "almond flour"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 61
-    vitE: 38
-    copper: 37
+    vitE: 40
+    copper: 38
     magnesium: 20
     selenium: 16
     phosphorus: 15
@@ -180,6 +180,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

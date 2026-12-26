@@ -81,24 +81,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1006
-    protein_g: 19.5
+    energyKcal: 226
+    energyKj: 944
+    protein_g: 19.2
     fat_g: 11.5
-    satFat_g: 4
-    carbs_g: 14.7
-    fiber_g: 5
-    sugar_g: 6.9
+    satFat_g: 3.9
+    carbs_g: 13.9
+    fiber_g: 4.7
+    sugar_g: 6.5
     sodium_mg: 185
-    availableCarb_g: 9.5
+    availableCarb_g: 9.1
   glycemic:
-    gi: 19
+    gi: 18
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: -1
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62
-    nr: 73.8
-    lim: 11.8
+    nrf: 65.2
+    nr: 77.7
+    lim: 12.6
     penalties:
-      satFat: 8.2
-      freeSugar: 0.2
-      sodium: 3.4
+      satFat: 8.7
+      freeSugar: 0.3
+      sodium: 3.6
     coverage: 0.99
     energySources:
       - name: "eggs"
-        pct: 59
+        pct: 61
       - name: "frozen green peas"
-        pct: 21
+        pct: 18
       - name: "Greek yogurt"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,27 +160,25 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.123
+    load: 5.237
     ratios:
       oligos: 3.836
       fructose: 1.329
-      polyols: 0.463
-      lactose: 0.782
+      polyols: 0.273
+      lactose: 1.2
     perServing:
       fructan_g: 0.729
       gos_g: 0.039
       excessFructose_g: 0.199
-      lactose_g: 0.782
-      sorbitol_g: 0.11
-      mannitol_g: 0.075
+      lactose_g: 1.2
+      sorbitol_g: 0.055
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

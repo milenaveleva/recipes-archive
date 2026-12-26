@@ -53,16 +53,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 25
-    energyKj: 106
+    energyKcal: 26
+    energyKj: 107
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 6.6
-    fiber_g: 0.6
-    sugar_g: 6
+    carbs_g: 6.3
+    fiber_g: 0.5
+    sugar_g: 5.8
     sodium_mg: 1
-    availableCarb_g: 6
+    availableCarb_g: 5.8
   glycemic:
     gi: 61
     gl: 4
@@ -70,7 +70,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 88
   nutriScore:
     grade: D
     points: 11
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.1
-    nr: 34.9
-    lim: 41
+    nrf: -7.7
+    nr: 32.8
+    lim: 40.5
     penalties:
       satFat: 0.2
-      freeSugar: 40.6
+      freeSugar: 40.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 75
+        pct: 81
       - name: "kumquats"
-        pct: 25
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -108,16 +108,16 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.831
+    load: 0.853
     ratios:
       oligos: 0.039
-      fructose: 0.811
+      fructose: 0.833
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.008
       gos_g: 0
-      excessFructose_g: 0.324
+      excessFructose_g: 0.333
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -127,6 +127,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -91,16 +91,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 956
+    energyKcal: 242
+    energyKj: 1011
     protein_g: 23.5
     fat_g: 14.1
     satFat_g: 2
-    carbs_g: 7
+    carbs_g: 6.9
     fiber_g: 3.4
     sugar_g: 1.8
     sodium_mg: 102
-    availableCarb_g: 3.6
+    availableCarb_g: 3.5
   glycemic:
     gi: 33
     gl: 1
@@ -111,31 +111,31 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -9
+    points: -8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 8
     band: high
-    nrf: 71.7
-    nr: 78
-    lim: 6.4
+    nrf: 67.8
+    nr: 73.8
+    lim: 6
     penalties:
-      satFat: 4.4
+      satFat: 4.2
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 84
+        pct: 85
       - name: "chili crisp"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,7 +151,7 @@ nutrition:
     riboflavin: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 15.4
+    minimallyProcessedPct: 14.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -159,7 +159,7 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.701
+    load: 4.702
     ratios:
       oligos: 4.669
       fructose: 0.065
@@ -180,7 +180,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -51,9 +51,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -79,9 +79,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: garlic-infused olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 10 ml lemon juice
@@ -124,10 +124,10 @@ ingredients:
   - raw: 1 tbsp cornflour
     group: Sticky tofu
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: cornflour
-    grams: 8
-    milliliters: 14.7868
+    grams: 10.8
+    milliliters: 20
     fdcId: 169698
     matchConfidence: medium
     cooking: fried
@@ -185,10 +185,10 @@ ingredients:
   - raw: 1 tbsp honey
     group: Sticky tofu
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: honey
-    grams: 21.2
-    milliliters: 14.7868
+    grams: 28.7
+    milliliters: 20
     fdcId: 169640
     matchConfidence: high
     cooking: fried
@@ -205,10 +205,10 @@ ingredients:
   - raw: 1 tbsp water
     group: Sticky tofu
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: water
-    grams: 14.8
-    milliliters: 14.7868
+    grams: 20
+    milliliters: 20
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -216,11 +216,11 @@ ingredients:
   - raw: 1 tbsp garlic-infused olive oil
     group: Sticky tofu
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 30 g baby spinach, roughly chopped
@@ -236,11 +236,11 @@ ingredients:
   - raw: 1 tbsp spring onion greens, finely sliced
     group: To serve
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: spring onion greens
     note: finely sliced
     grams: 6
-    milliliters: 14.7868
+    milliliters: 20
     fdcId: 170006
     matchConfidence: medium
     cooking: raw
@@ -256,24 +256,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 827
-    energyKj: 3461
-    protein_g: 32.8
-    fat_g: 27
-    satFat_g: 3.9
-    carbs_g: 123.2
-    fiber_g: 14.2
-    sugar_g: 31.1
+    energyKcal: 862
+    energyKj: 3608
+    protein_g: 32.5
+    fat_g: 29.3
+    satFat_g: 4.4
+    carbs_g: 124.2
+    fiber_g: 14.1
+    sugar_g: 34.2
     sodium_mg: 129
-    availableCarb_g: 108.3
+    availableCarb_g: 110.1
   glycemic:
     gi: 61
-    gl: 66
+    gl: 67
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -1
@@ -281,38 +281,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 7
-    band: high
-    nrf: 49.4
-    nr: 56.7
-    lim: 7.3
+    score: 6
+    band: moderate
+    nrf: 46.5
+    nr: 54.5
+    lim: 8
     penalties:
-      satFat: 2.3
-      freeSugar: 4.3
-      sodium: 0.7
+      satFat: 2.5
+      freeSugar: 4.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 35
+        pct: 31
       - name: "firm tofu"
         pct: 22
       - name: "garlic-infused olive oil"
-        pct: 8
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 197
     copper: 120
     vitA: 99
-    vitK: 94
+    vitK: 95
     calcium: 76
+    selenium: 70
     thiamin: 67
-    selenium: 67
     magnesium: 55
     niacin: 54
     phosphorus: 52
@@ -324,9 +324,9 @@ nutrition:
     vitC: 33
     riboflavin: 33
     potassium: 32
-    vitE: 21
+    vitE: 23
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 77.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -334,19 +334,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.707
+    load: 13.313
     ratios:
-      oligos: 4.355
-      fructose: 7.808
-      polyols: 0.721
+      oligos: 4.383
+      fructose: 9.109
+      polyols: 2.013
       lactose: 0
     perServing:
-      fructan_g: 0.661
-      gos_g: 0.366
-      excessFructose_g: 1.171
+      fructan_g: 0.667
+      gos_g: 0.367
+      excessFructose_g: 1.366
       lactose_g: 0
-      sorbitol_g: 0.004
-      mannitol_g: 0.14
+      sorbitol_g: 0.079
+      mannitol_g: 0.726
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

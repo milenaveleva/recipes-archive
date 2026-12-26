@@ -53,8 +53,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1114
+    energyKcal: 276
+    energyKj: 1156
     protein_g: 3.5
     fat_g: 6.8
     satFat_g: 5.7
@@ -78,25 +78,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 50.3
-    lim: 16.5
+    nrf: 32.5
+    nr: 48.4
+    lim: 15.9
     penalties:
-      satFat: 10.8
-      freeSugar: 5.5
-      sodium: 0.3
+      satFat: 10.4
+      freeSugar: 5.3
+      sodium: 0.2
     coverage: 0.78
     energySources:
       - name: "Medjool dates"
-        pct: 46
+        pct: 47
       - name: "shredded coconut"
-        pct: 25
+        pct: 24
       - name: "dried mulberries"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -113,19 +113,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.6
+    load: 2.403
     ratios:
       oligos: 0.651
-      fructose: 1.454
+      fructose: 1.256
       polyols: 0.821
       lactose: 0
     perServing:
       fructan_g: 0.12
       gos_g: 0.035
-      excessFructose_g: 0.218
+      excessFructose_g: 0.188
       lactose_g: 0
       sorbitol_g: 0.164
       mannitol_g: 0

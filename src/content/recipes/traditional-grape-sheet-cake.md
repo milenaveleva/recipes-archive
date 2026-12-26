@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -89,7 +89,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -114,11 +114,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1334
+    energyKcal: 320
+    energyKj: 1339
     protein_g: 8.2
     fat_g: 12.4
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 45.6
     fiber_g: 4.1
     sugar_g: 21
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.3
-    nr: 28.7
-    lim: 13.4
+    nrf: 15.4
+    nr: 29
+    lim: 13.6
     penalties:
-      satFat: 3.3
+      satFat: 3.5
       freeSugar: 8
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 26
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,29 +167,29 @@ nutrition:
     copper: 26
     phosphorus: 25
     selenium: 25
-    vitE: 13
+    vitE: 14
     thiamin: 13
     zinc: 13
     vitK: 12
     riboflavin: 12
-    iron: 12
     magnesium: 12
     niacin: 11
     calcium: 11
+    iron: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 97.4
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.399
+    load: 9.401
     ratios:
-      oligos: 1.765
-      fructose: 8.499
+      oligos: 1.766
+      fructose: 8.501
       polyols: 0
       lactose: 0.034
     perServing:
@@ -206,7 +206,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

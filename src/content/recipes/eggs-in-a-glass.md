@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1118
+    energyKcal: 259
+    energyKj: 1082
     protein_g: 17.7
     fat_g: 13.5
     satFat_g: 3.8
@@ -93,21 +93,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
-    nr: 45.5
-    lim: 13.4
+    nrf: 33.2
+    nr: 47.2
+    lim: 14
     penalties:
-      satFat: 7
-      freeSugar: 1.1
-      sodium: 5.3
+      satFat: 7.4
+      freeSugar: 1.2
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 54
       - name: "whole-wheat sandwich bread"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -132,8 +132,8 @@ nutrition:
     calcium: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 62.3
-    ultraProcessedPct: 37.7
+    minimallyProcessedPct: 62.9
+    ultraProcessedPct: 37.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -158,7 +158,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

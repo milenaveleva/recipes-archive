@@ -50,7 +50,7 @@ ingredients:
     item: olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tsp ground cinnamon
@@ -139,7 +139,7 @@ ingredients:
     item: olive oil
     grams: 50.6
     milliliters: 55.4505
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 106 g honey
@@ -230,11 +230,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1162
+    energyKcal: 287
+    energyKj: 1202
     protein_g: 3.1
     fat_g: 11
-    satFat_g: 1.5
+    satFat_g: 1.6
     carbs_g: 44.9
     fiber_g: 1.9
     sugar_g: 25.5
@@ -262,32 +262,32 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0
-    nr: 20.1
-    lim: 20
+    nrf: 0.1
+    nr: 19.6
+    lim: 19.5
     penalties:
-      satFat: 2.7
-      freeSugar: 15.6
+      satFat: 2.8
+      freeSugar: 15.1
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 29
+        pct: 30
       - name: "brown rice flour"
-        pct: 29
+        pct: 28
       - name: "olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 57
-    copper: 15
+    copper: 16
     phosphorus: 14
     vitA: 11
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 94.2
+    minimallyProcessedPct: 94.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -313,7 +313,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

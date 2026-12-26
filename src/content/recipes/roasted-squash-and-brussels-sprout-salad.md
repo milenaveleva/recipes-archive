@@ -87,8 +87,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1157
+    energyKcal: 283
+    energyKj: 1184
     protein_g: 8.6
     fat_g: 1
     satFat_g: 0.2
@@ -112,27 +112,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 179.9
-    nr: 194.6
-    lim: 14.7
+    nrf: 175.8
+    nr: 190.1
+    lim: 14.3
     penalties:
       satFat: 0.3
-      freeSugar: 14
-      sodium: 0.4
+      freeSugar: 13.7
+      sodium: 0.3
     coverage: 0.9
     energySources:
       - name: "butternut squash"
-        pct: 34
+        pct: 35
       - name: "Brussels sprouts"
         pct: 22
-      - name: "cranberry-orange sauce"
-        pct: 21
+      - name: "raw honey"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,7 +155,7 @@ nutrition:
     calcium: 13
     zinc: 10
   processing:
-    minimallyProcessedPct: 79
+    minimallyProcessedPct: 81
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -163,16 +163,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.425
+    load: 16.427
     ratios:
-      oligos: 2.758
-      fructose: 7.769
+      oligos: 2.759
+      fructose: 7.771
       polyols: 7.276
       lactose: 0
     perServing:
       fructan_g: 0.474
       gos_g: 0.077
-      excessFructose_g: 1.165
+      excessFructose_g: 1.166
       lactose_g: 0
       sorbitol_g: 0.207
       mannitol_g: 2.704

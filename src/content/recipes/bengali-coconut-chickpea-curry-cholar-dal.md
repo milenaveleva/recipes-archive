@@ -77,9 +77,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2½ tsp ground cumin
@@ -143,19 +143,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2759
-    protein_g: 19.7
-    fat_g: 23.8
+    energyKcal: 632
+    energyKj: 2646
+    protein_g: 19.1
+    fat_g: 23
     satFat_g: 9.5
-    carbs_g: 97.1
-    fiber_g: 11.5
-    sugar_g: 7.3
-    sodium_mg: 23
-    availableCarb_g: 85.5
+    carbs_g: 93
+    fiber_g: 11.4
+    sugar_g: 7.1
+    sodium_mg: 22
+    availableCarb_g: 81.6
   glycemic:
     gi: 60
-    gl: 51
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
@@ -175,29 +175,29 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.1
-    nr: 31.5
-    lim: 7.4
+    nrf: 24.7
+    nr: 32.4
+    lim: 7.6
     penalties:
-      satFat: 7.2
+      satFat: 7.5
       freeSugar: 0
-      sodium: 0.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 43
+        pct: 42
       - name: "chickpeas"
-        pct: 26
+        pct: 25
       - name: "coconut chips"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 178
-    copper: 97
+    copper: 98
     magnesium: 42
     niacin: 40
-    iron: 40
+    iron: 39
     thiamin: 36
     folate: 34
     phosphorus: 33
@@ -207,8 +207,8 @@ nutrition:
     vitB6: 21
     vitK: 20
     potassium: 14
-    vitE: 13
     vitC: 12
+    vitE: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -218,16 +218,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.243
+    load: 5.222
     ratios:
       oligos: 5.206
-      fructose: 0.064
-      polyols: 0.011
+      fructose: 0.022
+      polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 0.706
       gos_g: 0.853
-      excessFructose_g: 0.01
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
@@ -240,9 +240,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

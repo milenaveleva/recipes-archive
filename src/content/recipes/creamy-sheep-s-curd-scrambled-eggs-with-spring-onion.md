@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -110,18 +110,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 750
-    energyKj: 3137
-    protein_g: 43
+    energyKcal: 732
+    energyKj: 3061
+    protein_g: 42.3
     fat_g: 45.7
-    satFat_g: 17.8
+    satFat_g: 18
     carbs_g: 41.3
     fiber_g: 7
     sugar_g: 6.5
     sodium_mg: 1969
     availableCarb_g: 34.2
   glycemic:
-    gi: 50
+    gi: 51
     gl: 17
     giBand: low
     glBand: low
@@ -133,7 +133,7 @@ nutrition:
     points: 12
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 0.84
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -143,20 +143,20 @@ nutrition:
     score: 3
     band: low
     nrf: 24.8
-    nr: 51
-    lim: 26.3
+    nr: 51.9
+    lim: 27.1
     penalties:
-      satFat: 14
+      satFat: 14.6
       freeSugar: 0.8
-      sodium: 11.4
-    coverage: 0.85
+      sodium: 11.7
+    coverage: 0.84
     energySources:
       - name: "eggs"
-        pct: 29
+        pct: 28
       - name: "sheep's curd cheese"
         pct: 27
       - name: "slices whole-grain sourdough bread"
-        pct: 27
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -168,23 +168,23 @@ nutrition:
     choline: 74
     pantothenicAcid: 59
     phosphorus: 59
-    vitK: 53
+    vitK: 52
     zinc: 52
     vitA: 41
     vitB6: 41
     calcium: 41
-    vitE: 39
     thiamin: 39
     copper: 39
-    iron: 33
+    vitE: 37
+    iron: 32
     folate: 30
     niacin: 29
     magnesium: 24
     vitD: 16
     potassium: 14
   processing:
-    minimallyProcessedPct: 45.2
-    ultraProcessedPct: 27.8
+    minimallyProcessedPct: 45.5
+    ultraProcessedPct: 27.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -209,6 +209,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

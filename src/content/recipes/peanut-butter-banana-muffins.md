@@ -95,8 +95,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1085
+    energyKcal: 267
+    energyKj: 1118
     protein_g: 7.6
     fat_g: 9.3
     satFat_g: 2
@@ -115,7 +115,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -126,17 +126,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.5
-    nr: 27.4
-    lim: 13.9
+    nrf: 13
+    nr: 26.5
+    lim: 13.5
     penalties:
-      satFat: 3.9
-      freeSugar: 6.3
-      sodium: 3.7
+      satFat: 3.8
+      freeSugar: 6.1
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 38
+        pct: 37
       - name: "natural peanut butter"
         pct: 26
       - name: "honey"
@@ -161,31 +161,30 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.666
+    load: 4.68
     ratios:
       oligos: 0.746
       fructose: 3.46
-      polyols: 0
+      polyols: 0.014
       lactose: 1.665
     perServing:
       fructan_g: 0.158
       gos_g: 0.033
       excessFructose_g: 0.519
       lactose_g: 1.665
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

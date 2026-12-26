@@ -33,7 +33,7 @@ ingredients:
     note: for the base
     grams: 97.5
     milliliters: 107.20429999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¾ tbsp extra virgin olive oil, for the sauce
@@ -42,9 +42,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the sauce
-    grams: 11.3
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
   - raw: 900 g cream cheese
@@ -115,18 +115,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 646
-    energyKj: 2704
-    protein_g: 13.7
-    fat_g: 51.9
-    satFat_g: 21.9
+    energyKcal: 648
+    energyKj: 2710
+    protein_g: 13.4
+    fat_g: 51.8
+    satFat_g: 22.1
     carbs_g: 33.1
     fiber_g: 2.7
     sugar_g: 23.5
     sodium_mg: 336
     availableCarb_g: 30.4
   glycemic:
-    gi: 51
+    gi: 52
     gl: 16
     giBand: low
     glBand: medium
@@ -140,17 +140,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -5.1
+    nrf: -5.2
     nr: 20.3
-    lim: 25.4
+    lim: 25.5
     penalties:
-      satFat: 17
+      satFat: 17.1
       freeSugar: 6.2
       sodium: 2.3
     coverage: 1
@@ -166,16 +166,16 @@ nutrition:
   micronutrients:
     vitA: 33
     selenium: 26
+    vitE: 24
     riboflavin: 23
-    vitE: 22
     pantothenicAcid: 13
     choline: 12
     magnesium: 12
     phosphorus: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 28.9
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 29.6
+    ultraProcessedPct: 3.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -203,6 +203,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice (from 1 lime)
@@ -95,7 +95,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -139,16 +139,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 672
-    energyKj: 2813
-    protein_g: 29.9
-    fat_g: 34.9
-    satFat_g: 8.6
-    carbs_g: 65.6
-    fiber_g: 15.6
-    sugar_g: 13.4
-    sodium_mg: 844
-    availableCarb_g: 50
+    energyKcal: 669
+    energyKj: 2801
+    protein_g: 29.1
+    fat_g: 35
+    satFat_g: 8.8
+    carbs_g: 67.9
+    fiber_g: 16.7
+    sugar_g: 14
+    sodium_mg: 843
+    availableCarb_g: 51.2
   glycemic:
     gi: 50
     gl: 25
@@ -156,7 +156,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 18
   nutriScore:
     grade: A
     points: 0
@@ -164,24 +164,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.8
-    nr: 51.2
-    lim: 13.4
+    nrf: 39.8
+    nr: 53.4
+    lim: 13.6
     penalties:
-      satFat: 6.4
+      satFat: 6.6
       freeSugar: 1.6
       sodium: 5.5
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 37
+        pct: 35
       - name: "avocado"
         pct: 18
       - name: "extra virgin olive oil"
@@ -193,22 +193,23 @@ nutrition:
     folate: 57
     selenium: 57
     copper: 55
-    vitK: 50
-    vitE: 45
+    vitE: 50
+    vitK: 49
+    vitC: 41
     niacin: 41
     magnesium: 40
-    vitC: 37
-    iron: 37
     vitB6: 36
+    iron: 36
     riboflavin: 34
     phosphorus: 33
     pantothenicAcid: 30
     calcium: 30
-    potassium: 29
+    potassium: 30
     zinc: 24
     manganese: 19
+    vitA: 12
   processing:
-    minimallyProcessedPct: 55.6
+    minimallyProcessedPct: 57
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -216,11 +217,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.726
+    load: 15.729
     ratios:
-      oligos: 14.497
+      oligos: 14.5
       fructose: 1.095
-      polyols: 1.363
+      polyols: 1.364
       lactose: 0
     perServing:
       fructan_g: 2.713
@@ -233,7 +234,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

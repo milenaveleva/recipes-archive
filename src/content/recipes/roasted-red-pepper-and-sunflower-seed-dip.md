@@ -48,7 +48,7 @@ ingredients:
     item: olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp crushed red pepper
@@ -131,16 +131,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1249
+    energyKcal: 301
+    energyKj: 1261
     protein_g: 8.1
     fat_g: 26.3
-    satFat_g: 3
-    carbs_g: 10.6
+    satFat_g: 3.2
+    carbs_g: 10.7
     fiber_g: 4.9
     sugar_g: 3.1
     sodium_mg: 67
-    availableCarb_g: 5.4
+    availableCarb_g: 5.5
   glycemic:
     gi: 30
     gl: 2
@@ -163,23 +163,23 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.7
-    nr: 78
-    lim: 6.3
+    nrf: 71.2
+    nr: 77.7
+    lim: 6.5
     penalties:
-      satFat: 5
+      satFat: 5.3
       freeSugar: 0.2
       sodium: 1
     coverage: 1
     energySources:
       - name: "sunflower seeds"
-        pct: 54
+        pct: 53
       - name: "olive oil"
         pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 94
+    vitE: 96
     copper: 62
     vitC: 50
     thiamin: 37
@@ -192,7 +192,7 @@ nutrition:
     riboflavin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,16 +200,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.446
+    load: 7.485
     ratios:
       oligos: 7.081
-      fructose: 0.657
+      fructose: 0.732
       polyols: 0.075
       lactose: 0
     perServing:
       fructan_g: 1.446
       gos_g: 0.05
-      excessFructose_g: 0.098
+      excessFructose_g: 0.11
       lactose_g: 0
       sorbitol_g: 0.015
       mannitol_g: 0

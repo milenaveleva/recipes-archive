@@ -82,9 +82,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -110,7 +110,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 180 ml water
@@ -140,7 +140,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: pinch of garlic powder
@@ -175,19 +175,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1285
-    protein_g: 9.5
-    fat_g: 13.4
-    satFat_g: 1.8
-    carbs_g: 40.5
+    energyKcal: 304
+    energyKj: 1271
+    protein_g: 9.4
+    fat_g: 13.3
+    satFat_g: 1.9
+    carbs_g: 39.6
     fiber_g: 6.3
-    sugar_g: 6.6
+    sugar_g: 6.4
     sodium_mg: 45
-    availableCarb_g: 34.1
+    availableCarb_g: 33.3
   glycemic:
     gi: 40
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
@@ -195,7 +195,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -207,11 +207,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 47.2
-    lim: 3.8
+    nrf: 43.5
+    nr: 47.5
+    lim: 4
     penalties:
-      satFat: 3
+      satFat: 3.2
       freeSugar: 0.2
       sodium: 0.6
     coverage: 1
@@ -219,9 +219,9 @@ nutrition:
       - name: "sweet potato"
         pct: 25
       - name: "tahini"
-        pct: 22
+        pct: 23
       - name: "chickpeas"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -229,17 +229,18 @@ nutrition:
     copper: 51
     vitA: 34
     thiamin: 27
-    vitC: 22
     folate: 22
+    vitC: 21
     pantothenicAcid: 20
     vitB6: 18
     phosphorus: 16
     zinc: 14
     riboflavin: 12
     iron: 11
-    potassium: 11
+    vitE: 10
     niacin: 10
     magnesium: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -249,16 +250,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.196
+    load: 4.19
     ratios:
-      oligos: 4.045
-      fructose: 0.299
+      oligos: 4.041
+      fructose: 0.295
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.658
+      fructan_g: 0.657
       gos_g: 0.403
-      excessFructose_g: 0.045
+      excessFructose_g: 0.044
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -275,6 +276,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

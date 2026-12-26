@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1680
+    energyKcal: 417
+    energyKj: 1744
     protein_g: 6.2
     fat_g: 0.8
     satFat_g: 0
@@ -104,27 +104,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 62.1
-    nr: 70.1
-    lim: 8
+    nrf: 59.7
+    nr: 67.5
+    lim: 7.7
     penalties:
       satFat: 0
-      freeSugar: 7.7
+      freeSugar: 7.5
       sodium: 0.3
     coverage: 0.82
     energySources:
       - name: "pitted dates"
-        pct: 64
+        pct: 65
       - name: "dried mulberries"
-        pct: 28
+        pct: 27
       - name: "raspberries"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -144,19 +144,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.621
+    load: 4.692
     ratios:
       oligos: 0.866
-      fructose: 3.168
+      fructose: 3.239
       polyols: 1.02
       lactose: 0
     perServing:
       fructan_g: 0.126
       gos_g: 0.047
-      excessFructose_g: 0.475
+      excessFructose_g: 0.486
       lactose_g: 0
       sorbitol_g: 0.346
       mannitol_g: 0.062

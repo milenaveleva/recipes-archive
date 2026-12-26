@@ -36,10 +36,10 @@ ingredients:
     cooking: boiled
   - raw: 1 tbsp honey
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: honey
-    grams: 21.2
-    milliliters: 14.7868
+    grams: 28.7
+    milliliters: 20
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
@@ -64,18 +64,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 984
-    protein_g: 4.2
+    energyKcal: 236
+    energyKj: 988
+    protein_g: 4.1
     fat_g: 3.5
-    satFat_g: 0.6
-    carbs_g: 47.3
+    satFat_g: 0.5
+    carbs_g: 47.9
     fiber_g: 1.6
-    sugar_g: 16.3
+    sugar_g: 17.7
     sodium_mg: 91
-    availableCarb_g: 45.7
+    availableCarb_g: 46.3
   glycemic:
-    gi: 68
+    gi: 67
     gl: 31
     giBand: medium
     glBand: high
@@ -89,54 +89,54 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 13.3
-    nr: 19.8
-    lim: 6.5
+    nrf: 11.8
+    nr: 19.6
+    lim: 7.8
     penalties:
-      satFat: 1.2
-      freeSugar: 3.7
+      satFat: 1.1
+      freeSugar: 5
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "oat milk"
         pct: 48
       - name: "brown rice"
-        pct: 38
+        pct: 35
       - name: "honey"
-        pct: 7
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 62
     copper: 18
-    thiamin: 16
+    thiamin: 15
     magnesium: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 51.7
-    ultraProcessedPct: 48.3
+    minimallyProcessedPct: 51.9
+    ultraProcessedPct: 48.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.303
+    load: 2.952
     ratios:
       oligos: 0.635
-      fructose: 1.985
+      fructose: 2.634
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.092
       gos_g: 0.098
-      excessFructose_g: 0.298
+      excessFructose_g: 0.395
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

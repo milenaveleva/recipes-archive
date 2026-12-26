@@ -100,19 +100,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1597
-    protein_g: 16.9
-    fat_g: 8.5
+    energyKcal: 373
+    energyKj: 1559
+    protein_g: 16.8
+    fat_g: 8.4
     satFat_g: 1.4
-    carbs_g: 64.5
-    fiber_g: 8.6
-    sugar_g: 25.6
+    carbs_g: 60.7
+    fiber_g: 8.3
+    sugar_g: 24.6
     sodium_mg: 192
-    availableCarb_g: 55.9
+    availableCarb_g: 52.3
   glycemic:
     gi: 46
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     glBasis: portion
@@ -120,7 +120,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -131,9 +131,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.9
-    nr: 68.9
-    lim: 6.1
+    nrf: 64.1
+    nr: 70.3
+    lim: 6.2
     penalties:
       satFat: 1.8
       freeSugar: 2.1
@@ -141,9 +141,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 43
+        pct: 39
       - name: "Medjool dates"
-        pct: 17
+        pct: 19
       - name: "pea protein powder"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,23 +168,23 @@ nutrition:
     folate: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 82
-    ultraProcessedPct: 18
+    minimallyProcessedPct: 81.2
+    ultraProcessedPct: 18.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.668
+    load: 3.682
     ratios:
-      oligos: 3.441
+      oligos: 3.454
       fructose: 0.004
       polyols: 0.451
       lactose: 0
     perServing:
       fructan_g: 0.427
-      gos_g: 0.476
+      gos_g: 0.48
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0.09

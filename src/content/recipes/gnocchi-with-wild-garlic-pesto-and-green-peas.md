@@ -71,8 +71,8 @@ ingredients:
     quantity: 11.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 23
-    fdcId: 171413
+    grams: 155.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp lemon juice
@@ -97,63 +97,63 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 718
-    energyKj: 3003
-    protein_g: 21.4
-    fat_g: 23.2
-    satFat_g: 5.2
-    carbs_g: 110
+    energyKcal: 1286
+    energyKj: 5380
+    protein_g: 21.1
+    fat_g: 89.2
+    satFat_g: 15.7
+    carbs_g: 105.6
     fiber_g: 12
-    sugar_g: 14
-    sodium_mg: 888
-    availableCarb_g: 98
+    sugar_g: 13.6
+    sodium_mg: 887
+    availableCarb_g: 93.6
   glycemic:
     gi: 57
-    gl: 56
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 9
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
-    nrf: 20.8
-    nr: 29.8
-    lim: 9
+    score: 2
+    band: poor
+    nrf: 13.3
+    nr: 22.4
+    lim: 9.1
     penalties:
-      satFat: 3.6
+      satFat: 6.1
       freeSugar: 0
-      sodium: 5.4
+      sodium: 3
     coverage: 1
     energySources:
-      - name: "potato gnocchi"
-        pct: 61
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 54
+      - name: "potato gnocchi"
+        pct: 33
       - name: "frozen green peas"
-        pct: 11
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 93
+    vitK: 59
     vitC: 45
     manganese: 37
-    copper: 32
-    vitK: 27
+    copper: 33
     thiamin: 23
     magnesium: 20
-    vitE: 18
     vitB6: 15
     niacin: 13
     folate: 13
@@ -164,7 +164,7 @@ nutrition:
     phosphorus: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 31.3
+    minimallyProcessedPct: 63.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

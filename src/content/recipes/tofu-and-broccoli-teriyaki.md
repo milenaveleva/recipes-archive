@@ -124,16 +124,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1621
+    energyKcal: 410
+    energyKj: 1717
     protein_g: 33.9
     fat_g: 15.6
     satFat_g: 2.2
-    carbs_g: 38.5
+    carbs_g: 38.1
     fiber_g: 10.4
     sugar_g: 21
     sodium_mg: 1347
-    availableCarb_g: 28.1
+    availableCarb_g: 27.8
   glycemic:
     gi: 37
     gl: 10
@@ -141,7 +141,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 56
   nutriScore:
     grade: B
     points: 1
@@ -149,20 +149,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 9
     band: excellent
-    nrf: 99.3
-    nr: 125.8
-    lim: 26.5
+    nrf: 93.7
+    nr: 118.7
+    lim: 25
     penalties:
-      satFat: 2.9
-      freeSugar: 8.5
-      sodium: 15.1
+      satFat: 2.7
+      freeSugar: 8.1
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -170,7 +170,7 @@ nutrition:
       - name: "honey"
         pct: 15
       - name: "broccoli florets"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,7 +191,7 @@ nutrition:
     folate: 14
     vitA: 11
   processing:
-    minimallyProcessedPct: 42.6
+    minimallyProcessedPct: 42.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -199,16 +199,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.424
+    load: 17.417
     ratios:
       oligos: 6.438
-      fructose: 11.032
+      fructose: 11.026
       polyols: 3.173
       lactose: 0
     perServing:
       fructan_g: 0.897
       gos_g: 0.54
-      excessFructose_g: 1.655
+      excessFructose_g: 1.654
       lactose_g: 0
       sorbitol_g: 0.635
       mannitol_g: 0

@@ -110,24 +110,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1861
-    protein_g: 19.8
-    fat_g: 17.4
+    energyKcal: 432
+    energyKj: 1809
+    protein_g: 19.4
+    fat_g: 17.2
     satFat_g: 2.9
-    carbs_g: 58.1
-    fiber_g: 12.1
-    sugar_g: 6.8
+    carbs_g: 55.8
+    fiber_g: 11.8
+    sugar_g: 6.6
     sodium_mg: 1754
-    availableCarb_g: 46.1
+    availableCarb_g: 44
   glycemic:
     gi: 46
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 4
+    measuredGiPct: 5
   nutriScore:
     grade: B
     points: 2
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49
-    nr: 69.7
-    lim: 20.7
+    nrf: 49.5
+    nr: 70.8
+    lim: 21.3
     penalties:
       satFat: 3.3
       freeSugar: 0.3
-      sodium: 17.1
+      sodium: 17.6
     coverage: 1
     energySources:
       - name: "whole-wheat udon noodles"
-        pct: 46
+        pct: 45
       - name: "eggs"
         pct: 16
       - name: "rapeseed oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,7 +171,7 @@ nutrition:
     choline: 29
     copper: 29
     manganese: 29
-    vitE: 27
+    vitE: 25
     niacin: 19
     potassium: 19
     pantothenicAcid: 18
@@ -182,7 +182,7 @@ nutrition:
     thiamin: 15
     calcium: 15
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,26 +190,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.338
+    load: 14.705
     ratios:
-      oligos: 13.959
+      oligos: 13.971
       fructose: 0.435
-      polyols: 0.324
+      polyols: 1.032
       lactose: 0
     perServing:
-      fructan_g: 2.719
-      gos_g: 0.14
+      fructan_g: 2.72
+      gos_g: 0.142
       excessFructose_g: 0.065
       lactose_g: 0
-      sorbitol_g: 0.07
-      mannitol_g: 0.06
+      sorbitol_g: 0.102
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -143,8 +143,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 872
+    energyKcal: 216
+    energyKj: 904
     protein_g: 20.2
     fat_g: 9.3
     satFat_g: 1.3
@@ -175,19 +175,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.8
-    nr: 92
-    lim: 7.1
+    nrf: 81.8
+    nr: 88.7
+    lim: 6.9
     penalties:
-      satFat: 3.2
+      satFat: 3
       freeSugar: 0.3
-      sodium: 3.7
-    coverage: 1
+      sodium: 3.5
+    coverage: 0.99
     energySources:
       - name: "extra-firm tofu"
-        pct: 64
+        pct: 67
       - name: "chickpea flour"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -207,7 +207,7 @@ nutrition:
     potassium: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 30.3
+    minimallyProcessedPct: 28
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -215,14 +215,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.737
+    load: 8.213
     ratios:
-      oligos: 8.63
+      oligos: 8.106
       fructose: 0.197
       polyols: 0.017
       lactose: 0
     perServing:
-      fructan_g: 1.532
+      fructan_g: 1.375
       gos_g: 0.371
       excessFructose_g: 0.029
       lactose_g: 0
@@ -232,7 +232,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

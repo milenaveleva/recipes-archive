@@ -113,27 +113,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1024
-    protein_g: 3.3
+    energyKcal: 219
+    energyKj: 917
+    protein_g: 3.2
     fat_g: 6.8
     satFat_g: 0.8
-    carbs_g: 47.1
-    fiber_g: 9
-    sugar_g: 34.8
+    carbs_g: 39.8
+    fiber_g: 7.3
+    sugar_g: 29.7
     sodium_mg: 13
-    availableCarb_g: 37.6
+    availableCarb_g: 32.1
   glycemic:
-    gi: 53
-    gl: 20
+    gi: 54
+    gl: 17
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 53
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.7
-    nr: 59.8
-    lim: 9.1
+    nrf: 53.8
+    nr: 63.9
+    lim: 10.2
     penalties:
-      satFat: 1.6
-      freeSugar: 7.3
-      sodium: 0.2
+      satFat: 1.8
+      freeSugar: 8.1
+      sodium: 0.3
     coverage: 1
     energySources:
-      - name: "mixed berries"
-        pct: 31
       - name: "plant-based whipping cream"
-        pct: 25
-      - name: "apples"
-        pct: 15
+        pct: 28
+      - name: "mixed berries"
+        pct: 27
+      - name: "honey"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,26 +169,26 @@ nutrition:
     pantothenicAcid: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 24.8
+    minimallyProcessedPct: 72
+    ultraProcessedPct: 28
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.589
+    load: 28.504
     ratios:
       oligos: 1.537
       fructose: 23.74
-      polyols: 3.08
+      polyols: 3.996
       lactose: 0
     perServing:
       fructan_g: 0.171
       gos_g: 0.136
       excessFructose_g: 3.561
       lactose_g: 0
-      sorbitol_g: 0.616
+      sorbitol_g: 0.799
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"

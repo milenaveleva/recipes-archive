@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp ground black pepper
@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp harissa seasoning
@@ -89,7 +89,7 @@ ingredients:
     group: Tahini sauce
     item: zest of 1 Meyer lemon
     grams: 3
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 45 ml Meyer lemon juice
@@ -150,7 +150,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 240 g quinoa, dry
@@ -195,52 +195,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1083
-    energyKj: 4529
-    protein_g: 35.9
-    fat_g: 56.8
-    satFat_g: 8.2
-    carbs_g: 121.4
-    fiber_g: 23.8
-    sugar_g: 19.3
-    sodium_mg: 197
-    availableCarb_g: 96.8
+    energyKcal: 1068
+    energyKj: 4469
+    protein_g: 35.2
+    fat_g: 56.3
+    satFat_g: 8.5
+    carbs_g: 117.7
+    fiber_g: 24.5
+    sugar_g: 18.7
+    sodium_mg: 196
+    availableCarb_g: 92.4
   glycemic:
-    gi: 44
-    gl: 42
+    gi: 43
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 49
-    nr: 54.7
-    lim: 5.8
+    nrf: 49.4
+    nr: 55.4
+    lim: 6
     penalties:
-      satFat: 3.8
+      satFat: 4
       freeSugar: 1.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 26
+        pct: 25
       - name: "tahini"
-        pct: 21
-      - name: "chickpeas"
+        pct: 22
+      - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -257,16 +257,16 @@ nutrition:
     riboflavin: 64
     zinc: 62
     pantothenicAcid: 60
-    vitE: 56
-    iron: 45
+    vitE: 55
+    iron: 44
     niacin: 40
     potassium: 40
+    selenium: 38
     choline: 28
     calcium: 27
-    selenium: 23
     vitA: 10
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -274,18 +274,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.294
+    load: 14.219
     ratios:
-      oligos: 10.293
-      fructose: 5.315
-      polyols: 2.268
+      oligos: 10.291
+      fructose: 5.324
+      polyols: 2.113
       lactose: 0.42
     perServing:
-      fructan_g: 1.313
+      fructan_g: 1.312
       gos_g: 1.513
-      excessFructose_g: 0.797
+      excessFructose_g: 0.799
       lactose_g: 0.42
-      sorbitol_g: 0.832
+      sorbitol_g: 0.77
       mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

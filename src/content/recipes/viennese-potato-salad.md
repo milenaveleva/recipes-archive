@@ -83,19 +83,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1238
-    protein_g: 5.8
+    energyKcal: 272
+    energyKj: 1139
+    protein_g: 5.6
     fat_g: 9.8
     satFat_g: 0.8
-    carbs_g: 47.3
-    fiber_g: 5.7
-    sugar_g: 4
+    carbs_g: 43.1
+    fiber_g: 5.4
+    sugar_g: 3.8
     sodium_mg: 203
-    availableCarb_g: 41.6
+    availableCarb_g: 37.8
   glycemic:
     gi: 73
-    gl: 30
+    gl: 27
     giBand: high
     glBand: high
     glBasis: portion
@@ -108,26 +108,26 @@ nutrition:
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.2
-    nr: 48.6
-    lim: 4.4
+    score: 7
+    band: high
+    nrf: 47.4
+    nr: 52.2
+    lim: 4.8
     penalties:
-      satFat: 1.3
+      satFat: 1.4
       freeSugar: 0.1
-      sodium: 3
+      sodium: 3.2
     coverage: 0.93
     energySources:
       - name: "waxy potatoes"
-        pct: 65
+        pct: 62
       - name: "vegetable oil"
-        pct: 29
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -145,7 +145,7 @@ nutrition:
     vitE: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -153,11 +153,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.205
+    load: 5.208
     ratios:
-      oligos: 5.201
+      oligos: 5.203
       fructose: 0
-      polyols: 0.008
+      polyols: 0.009
       lactose: 0
     perServing:
       fructan_g: 0.981
@@ -173,9 +173,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

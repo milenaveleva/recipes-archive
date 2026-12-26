@@ -51,16 +51,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 303
+    energyKcal: 70
+    energyKj: 292
     protein_g: 1.6
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 15.6
-    fiber_g: 1.8
+    carbs_g: 15.2
+    fiber_g: 1.7
     sugar_g: 6.4
     sodium_mg: 0
-    availableCarb_g: 13.8
+    availableCarb_g: 13.5
   glycemic:
     gi: 57
     gl: 8
@@ -68,10 +68,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -82,21 +82,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 31
-    lim: 7
+    nrf: 24.5
+    nr: 31.6
+    lim: 7.1
     penalties:
       satFat: 1
-      freeSugar: 6
+      freeSugar: 6.2
       sodium: 0
     coverage: 1
     energySources:
       - name: "gluten-free rolled oats"
-        pct: 52
+        pct: 49
       - name: "ripe bananas"
-        pct: 18
+        pct: 20
       - name: "dried wild blueberries"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -110,18 +110,18 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.667
+    load: 1.541
     ratios:
       oligos: 0.464
-      fructose: 1.435
-      polyols: 0
+      fructose: 1.298
+      polyols: 0.011
       lactose: 0
     perServing:
       fructan_g: 0.084
       gos_g: 0.03
-      excessFructose_g: 0.215
+      excessFructose_g: 0.195
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -130,6 +130,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

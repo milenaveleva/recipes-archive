@@ -60,21 +60,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 698
-    protein_g: 6.2
+    energyKcal: 163
+    energyKj: 681
+    protein_g: 5.9
     fat_g: 8.5
     satFat_g: 4.5
-    carbs_g: 16.8
+    carbs_g: 16.2
     fiber_g: 0.8
     sugar_g: 1
     sodium_mg: 276
-    availableCarb_g: 16
+    availableCarb_g: 15.3
   glycemic:
     gi: 45
     gl: 7
@@ -97,19 +97,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 35.3
-    lim: 20.9
+    nrf: 14.5
+    nr: 36
+    lim: 21.5
     penalties:
-      satFat: 13.4
+      satFat: 13.9
       freeSugar: 0.3
-      sodium: 7.2
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 46
+        pct: 47
       - name: "rice paper sheets"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -120,7 +120,7 @@ nutrition:
     vitA: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 45.2
+    minimallyProcessedPct: 45
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -147,7 +147,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

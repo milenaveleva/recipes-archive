@@ -90,8 +90,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 666
+    energyKcal: 165
+    energyKj: 690
     protein_g: 3.2
     fat_g: 5.7
     satFat_g: 4.7
@@ -115,28 +115,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 99
-    nr: 120.1
-    lim: 21.1
+    nrf: 95.5
+    nr: 115.9
+    lim: 20.4
     penalties:
-      satFat: 14.8
-      freeSugar: 5.4
+      satFat: 14.3
+      freeSugar: 5.2
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "orange"
-        pct: 38
+        pct: 37
       - name: "reduced-fat coconut milk"
-        pct: 30
+        pct: 31
       - name: "frozen banana"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -154,7 +154,7 @@ nutrition:
     riboflavin: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 69.8
+    minimallyProcessedPct: 68.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -162,18 +162,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.535
+    load: 2.524
     ratios:
-      oligos: 1.356
-      fructose: 1.857
-      polyols: 0
+      oligos: 1.357
+      fructose: 1.817
+      polyols: 0.029
       lactose: 0
     perServing:
       fructan_g: 0.279
       gos_g: 0.009
-      excessFructose_g: 0.279
+      excessFructose_g: 0.273
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -181,6 +181,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

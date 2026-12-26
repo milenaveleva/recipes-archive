@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 90
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -122,11 +122,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1526
+    energyKcal: 355
+    energyKj: 1485
     protein_g: 10.5
     fat_g: 10.5
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 59.2
     fiber_g: 8.9
     sugar_g: 17
@@ -153,20 +153,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 34.1
-    lim: 6
+    nrf: 29
+    nr: 35.3
+    lim: 6.3
     penalties:
-      satFat: 2.3
-      freeSugar: 1.9
+      satFat: 2.5
+      freeSugar: 2
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
-      - name: "apples"
-        pct: 18
+        pct: 41
       - name: "extra virgin olive oil"
+        pct: 19
+      - name: "apples"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -179,32 +179,32 @@ nutrition:
     niacin: 19
     magnesium: 19
     zinc: 17
-    vitE: 15
+    vitE: 16
     iron: 14
     riboflavin: 12
     vitB6: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 15
+    minimallyProcessedPct: 85.3
+    ultraProcessedPct: 14.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.654
+    load: 35.502
     ratios:
       oligos: 2.358
       fructose: 31.592
-      polyols: 1.875
+      polyols: 2.723
       lactose: 0.016
     perServing:
       fructan_g: 0.501
       gos_g: 0.206
       excessFructose_g: 4.739
       lactose_g: 0.016
-      sorbitol_g: 0.375
+      sorbitol_g: 0.545
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -213,7 +213,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

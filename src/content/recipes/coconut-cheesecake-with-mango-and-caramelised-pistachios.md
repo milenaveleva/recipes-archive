@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 350 g ricotta
@@ -97,11 +97,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1436
+    energyKcal: 347
+    energyKj: 1453
     protein_g: 6.1
     fat_g: 25.7
-    satFat_g: 9.5
+    satFat_g: 9.7
     carbs_g: 25
     fiber_g: 4
     sugar_g: 14.7
@@ -117,23 +117,23 @@ nutrition:
     measuredGiPct: 51
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 6.8
-    nr: 27.2
+    nr: 27.1
     lim: 20.3
     penalties:
       satFat: 13.9
-      freeSugar: 5.7
+      freeSugar: 5.6
       sodium: 0.7
     coverage: 1
     energySources:
@@ -146,14 +146,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 16
+    vitE: 17
     copper: 15
     vitC: 13
     manganese: 13
     magnesium: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 49.5
+    minimallyProcessedPct: 50.4
     ultraProcessedPct: 7.4
     band: moderately-processed
     method: NOVA (energy-weighted)

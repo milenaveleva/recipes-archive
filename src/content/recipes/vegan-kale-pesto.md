@@ -80,23 +80,23 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 91
-    energyKj: 381
+    energyKcal: 94
+    energyKj: 392
     protein_g: 1.5
-    fat_g: 9.1
-    satFat_g: 1.1
-    carbs_g: 2.1
+    fat_g: 9
+    satFat_g: 1.2
+    carbs_g: 2
     fiber_g: 1
     sugar_g: 0.4
     sodium_mg: 7
     availableCarb_g: 1.1
   glycemic:
-    gi: 24
+    gi: 25
     gl: 0
     giBand: low
     glBand: low
@@ -110,17 +110,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
-    nr: 43.1
-    lim: 6.6
+    nrf: 35.8
+    nr: 42.8
+    lim: 7.1
     penalties:
-      satFat: 6.1
+      satFat: 6.5
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
@@ -128,7 +128,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 65
       - name: "pine nuts"
-        pct: 23
+        pct: 24
       - name: "nutritional yeast"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,6 +138,7 @@ nutrition:
     thiamin: 20
     manganese: 17
     vitC: 10
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -147,10 +148,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.225
+    load: 0.231
     ratios:
-      oligos: 0.102
-      fructose: 0.145
+      oligos: 0.105
+      fructose: 0.15
       polyols: 0.028
       lactose: 0
     perServing:
@@ -168,7 +169,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

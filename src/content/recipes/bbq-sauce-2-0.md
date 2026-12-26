@@ -123,8 +123,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 394
+    energyKcal: 99
+    energyKj: 413
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0
@@ -132,7 +132,7 @@ nutrition:
     fiber_g: 1.1
     sugar_g: 18
     sodium_mg: 330
-    availableCarb_g: 22.4
+    availableCarb_g: 22.5
   glycemic:
     gi: 52
     gl: 12
@@ -148,24 +148,24 @@ nutrition:
     version: "2023"
     coverage: 0.42
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: -63.1
-    nr: 41.9
-    lim: 105
+    nrf: -66.8
+    nr: 33.2
+    lim: 100
     penalties:
       satFat: 0.2
-      freeSugar: 89.6
-      sodium: 15.2
-    coverage: 0.99
+      freeSugar: 85.3
+      sodium: 14.5
+    coverage: 0.42
     energySources:
       - name: "honey"
-        pct: 69
+        pct: 71
       - name: "canned tomato sauce"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,7 +174,7 @@ nutrition:
     copper: 12
     manganese: 10
   processing:
-    minimallyProcessedPct: 75
+    minimallyProcessedPct: 75.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,16 +182,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.974
+    load: 10.535
     ratios:
-      oligos: 0.966
-      fructose: 9.487
-      polyols: 0.004
+      oligos: 0.968
+      fructose: 10.047
+      polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 0.183
-      gos_g: 0.01
-      excessFructose_g: 1.423
+      gos_g: 0.011
+      excessFructose_g: 1.507
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -205,7 +205,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

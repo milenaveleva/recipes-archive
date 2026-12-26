@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 ml honey
@@ -115,16 +115,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2894
-    protein_g: 19.9
-    fat_g: 49.6
-    satFat_g: 11
-    carbs_g: 51.4
-    fiber_g: 12.9
+    energyKcal: 701
+    energyKj: 2933
+    protein_g: 19.7
+    fat_g: 49.4
+    satFat_g: 11.2
+    carbs_g: 50.3
+    fiber_g: 12.7
     sugar_g: 18.8
-    sodium_mg: 7
-    availableCarb_g: 38.5
+    sodium_mg: 6
+    availableCarb_g: 37.6
   glycemic:
     gi: 52
     gl: 20
@@ -146,8 +146,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 41.7
+    nrf: 28.7
+    nr: 41.2
     lim: 12.5
     penalties:
       satFat: 8
@@ -156,17 +156,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "raw almonds"
-        pct: 29
+        pct: 30
       - name: "pumpkin seeds"
         pct: 18
       - name: "rolled oats"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 145
     copper: 107
-    vitE: 75
+    vitE: 77
     magnesium: 69
     phosphorus: 41
     zinc: 38

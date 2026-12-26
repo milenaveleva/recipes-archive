@@ -80,7 +80,7 @@ ingredients:
     item: finely grated lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -137,16 +137,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1038
-    protein_g: 7.2
+    energyKcal: 245
+    energyKj: 1027
+    protein_g: 7.1
     fat_g: 7.5
     satFat_g: 1.6
-    carbs_g: 39.9
-    fiber_g: 4.8
-    sugar_g: 10.5
+    carbs_g: 39.1
+    fiber_g: 4.6
+    sugar_g: 10
     sodium_mg: 116
-    availableCarb_g: 35
+    availableCarb_g: 34.5
   glycemic:
     gi: 58
     gl: 20
@@ -168,19 +168,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.8
-    nr: 33.7
-    lim: 9.9
+    nrf: 23.9
+    nr: 33.9
+    lim: 10
     penalties:
       satFat: 3.2
       freeSugar: 4.7
-      sodium: 2
+      sodium: 2.1
     coverage: 0.64
     energySources:
       - name: "whole-grain spelt flour"
         pct: 53
       - name: "rapeseed oil"
-        pct: 16
+        pct: 17
       - name: "kefir"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -202,18 +202,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.907
+    load: 10.913
     ratios:
       oligos: 1.722
-      fructose: 2.465
-      polyols: 6.797
+      fructose: 2.469
+      polyols: 6.798
       lactose: 1.569
     perServing:
       fructan_g: 0.359
       gos_g: 0.157
       excessFructose_g: 0.37
       lactose_g: 1.569
-      sorbitol_g: 1.359
+      sorbitol_g: 1.36
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -222,8 +222,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

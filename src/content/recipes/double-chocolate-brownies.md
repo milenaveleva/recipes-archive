@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 60
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp xanthan gum
@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 67 g plain Greek yoghurt
@@ -111,24 +111,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 678
-    protein_g: 3.5
-    fat_g: 8.2
+    energyKcal: 163
+    energyKj: 684
+    protein_g: 3.4
+    fat_g: 8.1
     satFat_g: 2.4
-    carbs_g: 20.7
+    carbs_g: 20.5
     fiber_g: 1.9
     sugar_g: 11.5
     sodium_mg: 24
-    availableCarb_g: 17.5
+    availableCarb_g: 17.2
   glycemic:
     gi: 61
-    gl: 11
+    gl: 10
     giBand: medium
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: D
     points: 14
@@ -136,52 +136,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 3.9
-    nr: 25.5
+    nrf: 3.5
+    nr: 25.2
     lim: 21.6
     penalties:
-      satFat: 7.3
-      freeSugar: 13.7
+      satFat: 7.4
+      freeSugar: 13.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 25
       - name: "honey"
-        pct: 21
+        pct: 23
       - name: "brown rice flour"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 15
-    manganese: 15
+    manganese: 21
+    copper: 17
   processing:
-    minimallyProcessedPct: 88.3
-    ultraProcessedPct: 11.7
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 11.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.027
+    load: 4.07
     ratios:
-      oligos: 0.123
+      oligos: 0.131
       fructose: 3.892
       polyols: 0
-      lactose: 0.146
+      lactose: 0.223
     perServing:
-      fructan_g: 0.018
+      fructan_g: 0.02
       gos_g: 0.019
       excessFructose_g: 0.584
-      lactose_g: 0.146
+      lactose_g: 0.223
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -194,11 +194,13 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

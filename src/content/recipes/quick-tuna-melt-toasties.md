@@ -99,16 +99,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2815
-    protein_g: 41.4
+    energyKcal: 656
+    energyKj: 2746
+    protein_g: 40.7
     fat_g: 31.4
     satFat_g: 17
-    carbs_g: 57.1
+    carbs_g: 57.3
     fiber_g: 9.1
     sugar_g: 8.7
     sodium_mg: 1262
-    availableCarb_g: 48
+    availableCarb_g: 48.2
   glycemic:
     gi: 59
     gl: 28
@@ -131,17 +131,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
-    nr: 47
-    lim: 22
+    nrf: 25.4
+    nr: 48
+    lim: 22.6
     penalties:
-      satFat: 12.6
-      freeSugar: 1.2
-      sodium: 8.2
+      satFat: 12.9
+      freeSugar: 1.3
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "slices whole-wheat sandwich bread"
-        pct: 42
+        pct: 41
       - name: "cream cheese"
         pct: 26
       - name: "Edam cheese"
@@ -170,15 +170,15 @@ nutrition:
     potassium: 15
     choline: 13
   processing:
-    minimallyProcessedPct: 5.9
-    ultraProcessedPct: 41.9
+    minimallyProcessedPct: 6.2
+    ultraProcessedPct: 41
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.07
+    load: 11.071
     ratios:
       oligos: 1.82
       fructose: 8.792
@@ -195,11 +195,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

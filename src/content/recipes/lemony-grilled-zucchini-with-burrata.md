@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 30 g pine nuts
@@ -104,11 +104,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2603
+    energyKcal: 636
+    energyKj: 2659
     protein_g: 21
     fat_g: 55.5
-    satFat_g: 19.3
+    satFat_g: 19.6
     carbs_g: 14.7
     fiber_g: 3.3
     sugar_g: 7
@@ -124,7 +124,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -137,43 +137,43 @@ nutrition:
     score: 3
     band: low
     nrf: 20.5
-    nr: 38.5
-    lim: 18
+    nr: 38.3
+    lim: 17.9
     penalties:
-      satFat: 15.5
+      satFat: 15.4
       freeSugar: 0.1
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "burrata"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 29
       - name: "pine nuts"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 82
     vitC: 49
     vitK: 43
-    copper: 39
-    vitE: 32
+    copper: 40
+    vitE: 35
     vitA: 28
     vitB6: 26
-    magnesium: 23
+    magnesium: 25
     calcium: 21
     riboflavin: 20
     potassium: 17
     zinc: 17
     folate: 15
-    iron: 15
     thiamin: 14
+    iron: 14
     phosphorus: 14
     niacin: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 52.9
+    minimallyProcessedPct: 53.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -181,14 +181,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.646
+    load: 7.641
     ratios:
-      oligos: 4.748
+      oligos: 4.738
       fructose: 5.272
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.957
+      fructan_g: 0.955
       gos_g: 0.03
       excessFructose_g: 0.791
       lactose_g: 0

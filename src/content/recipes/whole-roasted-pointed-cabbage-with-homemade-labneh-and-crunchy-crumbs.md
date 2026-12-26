@@ -48,7 +48,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 150
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp whole-wheat panko breadcrumbs
@@ -109,11 +109,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 594
-    energyKj: 2485
+    energyKcal: 596
+    energyKj: 2494
     protein_g: 20.1
     fat_g: 46.7
-    satFat_g: 8.2
+    satFat_g: 8.9
     carbs_g: 28.4
     fiber_g: 8.9
     sugar_g: 14.9
@@ -134,35 +134,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 48.9
-    lim: 16.7
+    nrf: 32.3
+    nr: 49.5
+    lim: 17.2
     penalties:
-      satFat: 6.9
+      satFat: 7.5
       freeSugar: 0.1
-      sodium: 9.7
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 56
+        pct: 57
       - name: "Greek yogurt"
         pct: 16
       - name: "heads pointed cabbage"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 232
+    vitK: 231
     vitC: 98
+    vitE: 48
     manganese: 48
-    vitE: 42
     riboflavin: 36
     folate: 34
     copper: 32
@@ -176,38 +176,39 @@ nutrition:
     potassium: 19
     thiamin: 18
     zinc: 17
-    iron: 16
+    iron: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 88.7
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 89.2
+    ultraProcessedPct: 8.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.174
+    load: 5.566
     ratios:
       oligos: 1.923
       fructose: 0.018
       polyols: 0.82
-      lactose: 2.793
+      lactose: 4.185
     perServing:
       fructan_g: 0.119
       gos_g: 0.443
       excessFructose_g: 0.003
-      lactose_g: 2.793
+      lactose_g: 4.185
       sorbitol_g: 0.164
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

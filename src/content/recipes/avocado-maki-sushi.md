@@ -70,19 +70,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 998
-    protein_g: 4.6
-    fat_g: 7.9
+    energyKcal: 232
+    energyKj: 969
+    protein_g: 4.5
+    fat_g: 7.8
     satFat_g: 1.5
-    carbs_g: 39.1
-    fiber_g: 3.7
+    carbs_g: 38.1
+    fiber_g: 4.4
     sugar_g: 0.7
     sodium_mg: 253
-    availableCarb_g: 35.4
+    availableCarb_g: 33.7
   glycemic:
     gi: 68
-    gl: 24
+    gl: 23
     giBand: medium
     glBand: high
     glBasis: portion
@@ -101,19 +101,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.9
-    nr: 31.6
-    lim: 7.7
+    nrf: 25.6
+    nr: 33.5
+    lim: 7.9
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.8
     coverage: 0.32
     energySources:
       - name: "short-grain brown rice"
-        pct: 66
+        pct: 65
       - name: "avocado"
-        pct: 28
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -123,7 +123,7 @@ nutrition:
     pantothenicAcid: 12
     copper: 11
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -131,15 +131,15 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.147
+    load: 0.149
     ratios:
-      oligos: 0.147
+      oligos: 0.149
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
-      gos_g: 0.032
+      gos_g: 0.033
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0

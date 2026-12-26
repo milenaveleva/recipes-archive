@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 156 g oat flour
@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 840 g frozen wild blueberries
@@ -160,11 +160,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 691
-    energyKj: 2891
+    energyKcal: 696
+    energyKj: 2911
     protein_g: 6.8
     fat_g: 21.8
-    satFat_g: 3.1
+    satFat_g: 3.4
     carbs_g: 123.2
     fiber_g: 10.3
     sugar_g: 68.6
@@ -191,37 +191,37 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.7
-    nr: 18.3
-    lim: 19
+    nrf: -0.6
+    nr: 18.4
+    lim: 19.1
     penalties:
-      satFat: 2.2
-      freeSugar: 16.6
+      satFat: 2.4
+      freeSugar: 16.5
       sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "raw honey"
-        pct: 31
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 22
       - name: "oat flour"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 267
     selenium: 29
     copper: 29
+    vitE: 24
     thiamin: 24
     zinc: 24
-    vitE: 22
     magnesium: 21
     phosphorus: 19
-    iron: 17
+    iron: 16
     niacin: 15
     vitB6: 12
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 99.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -229,15 +229,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.345
+    load: 31.35
     ratios:
-      oligos: 0.986
+      oligos: 0.996
       fructose: 30.852
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.164
-      gos_g: 0.13
+      gos_g: 0.133
       excessFructose_g: 4.628
       lactose_g: 0
       sorbitol_g: 0

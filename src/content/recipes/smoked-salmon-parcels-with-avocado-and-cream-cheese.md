@@ -64,20 +64,20 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2441
+    energyKcal: 588
+    energyKj: 2459
     protein_g: 24
     fat_g: 50.3
-    satFat_g: 14.6
-    carbs_g: 11.3
-    fiber_g: 4.6
+    satFat_g: 15
+    carbs_g: 12.7
+    fiber_g: 6
     sugar_g: 5.1
-    sodium_mg: 1505
+    sodium_mg: 1504
     availableCarb_g: 6.7
   glycemic:
     gi: 21
@@ -98,15 +98,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.2
-    nr: 32.2
-    lim: 24
+    nrf: 9.1
+    nr: 33.2
+    lim: 24.1
     penalties:
-      satFat: 12.5
+      satFat: 12.7
       freeSugar: 0.3
-      sodium: 11.2
+      sodium: 11.1
     coverage: 0.75
     energySources:
       - name: "extra virgin olive oil"
@@ -118,7 +118,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 34
+    vitE: 37
     pantothenicAcid: 29
     vitB6: 26
     vitA: 25
@@ -129,9 +129,8 @@ nutrition:
     riboflavin: 19
     magnesium: 15
     manganese: 15
-    iron: 10
   processing:
-    minimallyProcessedPct: 55.6
+    minimallyProcessedPct: 55.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -156,7 +155,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

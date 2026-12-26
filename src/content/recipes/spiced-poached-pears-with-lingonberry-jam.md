@@ -87,24 +87,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 416
+    energyKcal: 87
+    energyKj: 366
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 26.2
-    fiber_g: 2.9
-    sugar_g: 19.3
+    carbs_g: 23.4
+    fiber_g: 2.4
+    sugar_g: 17.5
     sodium_mg: 4
-    availableCarb_g: 21.5
+    availableCarb_g: 18.9
   glycemic:
-    gi: 51
-    gl: 11
+    gi: 53
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 67
   nutriScore:
     grade: B
     points: 1
@@ -112,31 +112,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 2.7
-    nr: 24.2
-    lim: 21.4
+    nrf: 0.8
+    nr: 25.2
+    lim: 24.4
     penalties:
       satFat: 0.1
-      freeSugar: 21.2
+      freeSugar: 24
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "pears"
-        pct: 52
-      - name: "lingonberry jam"
-        pct: 24
+        pct: 43
       - name: "honey"
-        pct: 23
+        pct: 28
+      - name: "lingonberry jam"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 75.5
+    minimallyProcessedPct: 72.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -144,27 +144,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.903
+    load: 35.622
     ratios:
       oligos: 0.008
       fructose: 25.549
-      polyols: 10.35
+      polyols: 10.069
       lactose: 0
     perServing:
       fructan_g: 0.002
       gos_g: 0
       excessFructose_g: 3.832
       lactose_g: 0
-      sorbitol_g: 2.07
+      sorbitol_g: 2.014
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

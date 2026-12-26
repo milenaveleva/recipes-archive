@@ -85,7 +85,7 @@ ingredients:
     group: Main ingredients
     item: zest of 1 organic lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice (from the same lemon)
@@ -106,7 +106,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -121,19 +121,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1093
-    energyKj: 4572
-    protein_g: 41.4
-    fat_g: 54.2
-    satFat_g: 11.2
-    carbs_g: 122.7
-    fiber_g: 18.2
-    sugar_g: 19.2
-    sodium_mg: 810
-    availableCarb_g: 104.5
+    energyKcal: 1084
+    energyKj: 4534
+    protein_g: 40.6
+    fat_g: 53.9
+    satFat_g: 11.6
+    carbs_g: 118
+    fiber_g: 18
+    sugar_g: 18.8
+    sodium_mg: 809
+    availableCarb_g: 100
   glycemic:
     gi: 50
-    gl: 52
+    gl: 50
     giBand: low
     glBand: high
     glBasis: meal
@@ -153,11 +153,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 42.2
-    lim: 8.5
+    nrf: 34
+    nr: 42.7
+    lim: 8.7
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 0.1
       sodium: 3.2
     coverage: 1
@@ -165,24 +165,24 @@ nutrition:
       - name: "farro"
         pct: 25
       - name: "brown lentils"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 211
     copper: 134
-    vitC: 76
+    vitC: 77
     thiamin: 67
     folate: 62
     zinc: 62
     vitK: 60
     magnesium: 55
     niacin: 53
-    iron: 52
+    vitE: 52
+    iron: 51
     phosphorus: 50
-    vitE: 48
     pantothenicAcid: 41
     vitB6: 41
     potassium: 37
@@ -192,7 +192,7 @@ nutrition:
     choline: 16
     vitA: 12
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,16 +200,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.36
+    load: 15.293
     ratios:
-      oligos: 10.442
-      fructose: 7.835
+      oligos: 10.436
+      fructose: 9.714
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.779
+      fructan_g: 1.777
       gos_g: 1.05
-      excessFructose_g: 1.175
+      excessFructose_g: 1.457
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -220,7 +220,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

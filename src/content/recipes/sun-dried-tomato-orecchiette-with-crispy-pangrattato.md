@@ -58,7 +58,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 15 g basil, fresh
@@ -102,76 +102,76 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 606
-    energyKj: 2535
-    protein_g: 20.5
-    fat_g: 27.3
-    satFat_g: 5.6
-    carbs_g: 77.3
-    fiber_g: 11
-    sugar_g: 10.8
+    energyKcal: 572
+    energyKj: 2394
+    protein_g: 20.4
+    fat_g: 23.6
+    satFat_g: 5.2
+    carbs_g: 75.1
+    fiber_g: 11.1
+    sugar_g: 10.9
     sodium_mg: 402
-    availableCarb_g: 66.3
+    availableCarb_g: 64
   glycemic:
     gi: 54
-    gl: 36
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 40.4
-    lim: 7.8
+    nrf: 35.2
+    nr: 43.1
+    lim: 7.9
     penalties:
       satFat: 4.6
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
-        pct: 46
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 19
       - name: "sun-dried tomatoes in oil"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 137
     selenium: 130
     copper: 69
-    niacin: 42
-    vitC: 41
+    vitC: 46
+    niacin: 43
     magnesium: 34
     phosphorus: 34
     zinc: 32
     thiamin: 31
     riboflavin: 27
-    vitE: 25
-    vitB6: 23
+    vitB6: 24
     vitK: 22
     iron: 22
+    vitE: 21
     pantothenicAcid: 20
     calcium: 18
     potassium: 17
     folate: 14
   processing:
-    minimallyProcessedPct: 83.5
+    minimallyProcessedPct: 83
     ultraProcessedPct: 8
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,18 +179,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.942
+    load: 8.334
     ratios:
       oligos: 3.617
-      fructose: 5.042
-      polyols: 0.083
-      lactose: 0.019
+      fructose: 6.459
+      polyols: 0.01
+      lactose: 0.113
     perServing:
       fructan_g: 0.734
       gos_g: 0.074
-      excessFructose_g: 0.756
-      lactose_g: 0.019
-      sorbitol_g: 0.017
+      excessFructose_g: 0.969
+      lactose_g: 0.113
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -202,6 +202,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

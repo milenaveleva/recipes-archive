@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -78,24 +78,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 666
-    protein_g: 11.8
-    fat_g: 7
+    energyKcal: 157
+    energyKj: 656
+    protein_g: 11.1
+    fat_g: 6.9
     satFat_g: 1.5
-    carbs_g: 16.4
-    fiber_g: 6.7
-    sugar_g: 2.9
+    carbs_g: 15.6
+    fiber_g: 6.3
+    sugar_g: 2.8
     sodium_mg: 260
-    availableCarb_g: 9.7
+    availableCarb_g: 9.4
   glycemic:
-    gi: 27
+    gi: 28
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 30
   nutriScore:
     grade: A
     points: -5
@@ -110,13 +110,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 240.6
-    nr: 252.7
-    lim: 12.1
+    nrf: 242.2
+    nr: 254.6
+    lim: 12.4
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0.4
-      sodium: 7.1
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "fresh spinach"
@@ -149,8 +149,8 @@ nutrition:
     niacin: 13
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 87.9
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 88.3
+    ultraProcessedPct: 11.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 125 g honey
@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 30 g honey
@@ -138,11 +138,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1857
+    energyKcal: 445
+    energyKj: 1864
     protein_g: 10.4
     fat_g: 28
-    satFat_g: 3.7
+    satFat_g: 4
     carbs_g: 40.7
     fiber_g: 5.1
     sugar_g: 17.9
@@ -170,34 +170,34 @@ nutrition:
     score: 2
     band: poor
     nrf: 20.3
-    nr: 31.2
-    lim: 10.9
+    nr: 31.5
+    lim: 11.2
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 6.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
-      - name: "whole-wheat flour"
-        pct: 23
+        pct: 33
       - name: "almond flour"
-        pct: 23
+        pct: 24
+      - name: "whole-wheat flour"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 60
-    vitE: 47
-    copper: 36
+    vitE: 50
+    copper: 37
     selenium: 23
     magnesium: 21
     riboflavin: 19
     phosphorus: 17
     zinc: 15
     niacin: 14
-    iron: 13
     thiamin: 12
+    iron: 12
     vitK: 10
     choline: 10
   processing:

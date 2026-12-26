@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -105,8 +105,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 371
+    energyKcal: 93
+    energyKj: 388
     protein_g: 1.4
     fat_g: 5.3
     satFat_g: 2.6
@@ -137,25 +137,25 @@ nutrition:
     score: 1
     band: poor
     nrf: -1.3
-    nr: 25.9
-    lim: 27.2
+    nr: 24.8
+    lim: 26
     penalties:
-      satFat: 14.7
-      freeSugar: 12.1
+      satFat: 14
+      freeSugar: 11.6
       sodium: 0.4
     coverage: 0.72
     energySources:
       - name: "bittersweet chocolate (60–70 %)"
-        pct: 37
+        pct: 36
       - name: "semisweet chocolate (50–55 %)"
-        pct: 30
+        pct: 32
       - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 32.3
-    ultraProcessedPct: 67.7
+    minimallyProcessedPct: 32
+    ultraProcessedPct: 68
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

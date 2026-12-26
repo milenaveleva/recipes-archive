@@ -134,24 +134,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1834
-    protein_g: 32
-    fat_g: 8.6
-    satFat_g: 1.3
-    carbs_g: 67.7
-    fiber_g: 15.6
-    sugar_g: 6.9
+    energyKcal: 431
+    energyKj: 1804
+    protein_g: 31.4
+    fat_g: 8.5
+    satFat_g: 1.2
+    carbs_g: 65.1
+    fiber_g: 15.5
+    sugar_g: 6.2
     sodium_mg: 392
-    availableCarb_g: 52.1
+    availableCarb_g: 49.6
   glycemic:
     gi: 41
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -2
@@ -166,20 +166,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61
-    nr: 66.4
-    lim: 5.4
+    nrf: 61.7
+    nr: 67.2
+    lim: 5.5
     penalties:
       satFat: 1.4
       freeSugar: 0.1
-      sodium: 3.9
+      sodium: 4
     coverage: 1
     energySources:
       - name: "white beans"
         pct: 42
-      - name: "quinoa"
-        pct: 23
       - name: "firm tofu"
+        pct: 24
+      - name: "quinoa"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -203,7 +203,7 @@ nutrition:
     choline: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 74.5
+    minimallyProcessedPct: 72.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,16 +211,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.258
+    load: 17.273
     ratios:
-      oligos: 16.984
-      fructose: 0.317
+      oligos: 16.993
+      fructose: 0.327
       polyols: 0.232
       lactose: 0
     perServing:
       fructan_g: 2.995
-      gos_g: 0.949
-      excessFructose_g: 0.048
+      gos_g: 0.951
+      excessFructose_g: 0.049
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0.027
@@ -231,9 +231,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

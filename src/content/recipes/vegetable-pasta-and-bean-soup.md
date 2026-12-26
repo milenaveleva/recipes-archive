@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 48 g spring onion greens, finely chopped
@@ -177,19 +177,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 783
-    protein_g: 8.1
+    energyKcal: 182
+    energyKj: 763
+    protein_g: 7.8
     fat_g: 3.8
     satFat_g: 0.6
-    carbs_g: 35
-    fiber_g: 7.9
-    sugar_g: 7.9
+    carbs_g: 33.2
+    fiber_g: 7.7
+    sugar_g: 7.4
     sodium_mg: 177
-    availableCarb_g: 27.1
+    availableCarb_g: 25.5
   glycemic:
     gi: 40
-    gl: 11
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
@@ -202,20 +202,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 9
     band: excellent
-    nrf: 103.5
-    nr: 109.1
-    lim: 5.7
+    nrf: 105.2
+    nr: 111.1
+    lim: 5.9
     penalties:
-      satFat: 1.5
+      satFat: 1.7
       freeSugar: 0
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "cannellini beans"
@@ -223,7 +223,7 @@ nutrition:
       - name: "whole-wheat elbow pasta"
         pct: 19
       - name: "canned crushed tomatoes"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -232,22 +232,22 @@ nutrition:
     vitA: 45
     copper: 43
     vitC: 35
-    vitB6: 21
+    vitB6: 25
+    thiamin: 19
     folate: 19
     magnesium: 19
     selenium: 19
-    thiamin: 18
     potassium: 18
     niacin: 17
     iron: 17
     vitE: 16
-    riboflavin: 14
+    riboflavin: 15
     pantothenicAcid: 13
     zinc: 13
     phosphorus: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 86.4
+    minimallyProcessedPct: 85
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -255,19 +255,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.547
+    load: 5.972
     ratios:
-      oligos: 3.056
+      oligos: 3.057
       fructose: 2.783
-      polyols: 1.236
+      polyols: 1.661
       lactose: 0
     perServing:
       fructan_g: 0.546
       gos_g: 0.188
       excessFructose_g: 0.417
       lactose_g: 0
-      sorbitol_g: 0.021
-      mannitol_g: 0.474
+      sorbitol_g: 0.04
+      mannitol_g: 0.624
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -277,7 +277,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

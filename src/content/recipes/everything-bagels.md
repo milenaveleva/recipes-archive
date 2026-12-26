@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp raw honey
@@ -168,24 +168,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 698
-    energyKj: 2920
+    energyKcal: 700
+    energyKj: 2930
     protein_g: 9.7
     fat_g: 32.4
-    satFat_g: 7.1
-    carbs_g: 97.9
+    satFat_g: 7.4
+    carbs_g: 100.1
     fiber_g: 15.3
     sugar_g: 15.8
     sodium_mg: 200
-    availableCarb_g: 82.6
+    availableCarb_g: 84.8
   glycemic:
     gi: 65
-    gl: 54
+    gl: 55
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 26
   nutriScore:
     grade: C
     points: 8
@@ -200,21 +200,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.3
-    nr: 27.6
-    lim: 9.3
+    nrf: 18.4
+    nr: 27.9
+    lim: 9.5
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 3
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "cassava flour"
-        pct: 24
+        pct: 26
       - name: "coconut flour"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -223,8 +223,8 @@ nutrition:
     phosphorus: 39
     magnesium: 35
     selenium: 29
-    vitE: 25
-    iron: 25
+    vitE: 28
+    iron: 24
     zinc: 23
     calcium: 19
     thiamin: 16
@@ -241,15 +241,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.822
+    load: 18.834
     ratios:
-      oligos: 16.611
+      oligos: 16.623
       fructose: 4.417
       polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 3.206
-      gos_g: 0.267
+      gos_g: 0.27
       excessFructose_g: 0.663
       lactose_g: 0
       sorbitol_g: 0.001

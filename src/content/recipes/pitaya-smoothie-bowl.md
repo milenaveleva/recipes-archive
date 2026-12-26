@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1482
+    energyKcal: 362
+    energyKj: 1516
     protein_g: 5.9
     fat_g: 1.9
     satFat_g: 0.4
@@ -94,8 +94,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.5
-    nr: 77.8
+    nrf: 73.8
+    nr: 76
     lim: 2.3
     penalties:
       satFat: 0.6
@@ -104,11 +104,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "frozen banana"
-        pct: 38
+        pct: 39
       - name: "frozen mango"
-        pct: 28
+        pct: 29
       - name: "frozen red dragon fruit"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,18 +135,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.04
+    load: 37.39
     ratios:
       oligos: 2.854
-      fructose: 35.613
-      polyols: 0
+      fructose: 35.856
+      polyols: 0.107
       lactose: 0
     perServing:
       fructan_g: 0.574
       gos_g: 0.004
-      excessFructose_g: 5.342
+      excessFructose_g: 5.378
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.021
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -154,6 +154,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

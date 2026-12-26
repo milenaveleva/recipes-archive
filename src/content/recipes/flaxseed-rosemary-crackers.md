@@ -64,8 +64,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 156
-    energyKj: 652
+    energyKcal: 152
+    energyKj: 636
     protein_g: 5.5
     fat_g: 11.4
     satFat_g: 1.1
@@ -89,18 +89,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 7
     band: high
-    nrf: 49
-    nr: 52.8
-    lim: 3.7
+    nrf: 50.3
+    nr: 54.1
+    lim: 3.8
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0
       sodium: 0.3
     coverage: 1
@@ -126,18 +126,18 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.481
+    load: 2.559
     ratios:
-      oligos: 2.476
+      oligos: 2.555
       fructose: 0.009
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.46
-      gos_g: 0.157
+      gos_g: 0.18
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0

@@ -106,7 +106,7 @@ ingredients:
     unit: tbsp
     item: olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 10 g fresh parsley
@@ -129,18 +129,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2050
-    protein_g: 72
-    fat_g: 13
-    satFat_g: 2.3
-    carbs_g: 21.3
-    fiber_g: 3.3
-    sugar_g: 6.4
+    energyKcal: 415
+    energyKj: 1735
+    protein_g: 56.4
+    fat_g: 12.8
+    satFat_g: 2.4
+    carbs_g: 20
+    fiber_g: 3.2
+    sugar_g: 5.4
     sodium_mg: 1396
-    availableCarb_g: 17.9
+    availableCarb_g: 16.9
   glycemic:
-    gi: 31
+    gi: 30
     gl: 5
     giBand: low
     glBand: low
@@ -149,33 +149,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 60.4
-    nr: 75.1
-    lim: 14.8
+    nrf: 63.8
+    nr: 81.3
+    lim: 17.5
     penalties:
-      satFat: 2.3
+      satFat: 2.8
       freeSugar: 0
-      sodium: 12.4
+      sodium: 14.6
     coverage: 1
     energySources:
       - name: "mixed sea fish"
-        pct: 39
+        pct: 35
       - name: "mixed seafood"
-        pct: 21
-      - name: "fish stock"
-        pct: 13
+        pct: 20
+      - name: "olive oil"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,7 +185,7 @@ nutrition:
     selenium: 88
     vitK: 71
     niacin: 50
-    vitE: 37
+    vitE: 38
     potassium: 37
     vitC: 35
     iron: 33
@@ -201,7 +201,7 @@ nutrition:
     thiamin: 14
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 86.9
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -209,15 +209,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.292
+    load: 25.323
     ratios:
-      oligos: 24.034
+      oligos: 24.065
       fructose: 2.515
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 4.655
-      gos_g: 0.152
+      gos_g: 0.158
       excessFructose_g: 0.377
       lactose_g: 0
       sorbitol_g: 0
@@ -233,6 +233,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

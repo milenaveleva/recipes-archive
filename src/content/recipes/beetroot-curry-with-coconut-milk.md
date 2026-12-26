@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cardamom
@@ -153,19 +153,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1494
-    protein_g: 4.3
-    fat_g: 29.8
-    satFat_g: 8.5
-    carbs_g: 22.4
-    fiber_g: 6.9
-    sugar_g: 13.9
+    energyKcal: 354
+    energyKj: 1480
+    protein_g: 4
+    fat_g: 29.7
+    satFat_g: 8.7
+    carbs_g: 20.8
+    fiber_g: 6.5
+    sugar_g: 12.7
     sodium_mg: 139
-    availableCarb_g: 15.5
+    availableCarb_g: 14.3
   glycemic:
-    gi: 58
-    gl: 9
+    gi: 57
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: meal
@@ -178,43 +178,43 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.7
-    nr: 41.3
-    lim: 13.6
+    nrf: 24.4
+    nr: 38.3
+    lim: 14
     penalties:
-      satFat: 11.9
+      satFat: 12.3
       freeSugar: 0
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 31
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "fresh beetroot"
-        pct: 21
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 58
-    vitE: 48
+    vitE: 38
     folate: 36
     copper: 28
     vitK: 18
-    iron: 17
+    iron: 16
     magnesium: 15
     potassium: 15
     vitC: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 83.2
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -222,16 +222,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.45
+    load: 11.446
     ratios:
       oligos: 10.185
-      fructose: 2.528
+      fructose: 2.52
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.873
       gos_g: 0.185
-      excessFructose_g: 0.379
+      excessFructose_g: 0.378
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -239,7 +239,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

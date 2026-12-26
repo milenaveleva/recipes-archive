@@ -120,19 +120,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2292
-    protein_g: 27.5
-    fat_g: 13.8
+    energyKcal: 523
+    energyKj: 2189
+    protein_g: 26.9
+    fat_g: 13.7
     satFat_g: 2.7
-    carbs_g: 81.9
-    fiber_g: 9.5
-    sugar_g: 7.1
+    carbs_g: 77.5
+    fiber_g: 9.1
+    sugar_g: 6.6
     sodium_mg: 675
-    availableCarb_g: 71.6
+    availableCarb_g: 68.4
   glycemic:
     gi: 49
-    gl: 35
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -140,28 +140,28 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 0.91
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 47.4
-    lim: 7.8
+    nrf: 40.9
+    nr: 49.1
+    lim: 8.2
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0
-      sodium: 5.4
-    coverage: 0.65
+      sodium: 5.6
+    coverage: 0.64
     energySources:
       - name: "brown rice ramen noodles"
-        pct: 50
+        pct: 49
       - name: "plain tofu"
         pct: 14
       - name: "eggs"
@@ -191,7 +191,7 @@ nutrition:
     potassium: 16
     calcium: 11
   processing:
-    minimallyProcessedPct: 82.1
+    minimallyProcessedPct: 81.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -199,24 +199,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.427
+    load: 23.274
     ratios:
-      oligos: 18.916
+      oligos: 18.836
       fructose: 7.922
-      polyols: 1.099
+      polyols: 0.952
       lactose: 0
     perServing:
-      fructan_g: 3.664
+      fructan_g: 3.648
       gos_g: 0.183
       excessFructose_g: 1.188
       lactose_g: 0
       sorbitol_g: 0.043
-      mannitol_g: 0.397
+      mannitol_g: 0.338
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

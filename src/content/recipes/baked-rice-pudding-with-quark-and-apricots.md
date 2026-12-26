@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g honey
@@ -108,7 +108,7 @@ ingredients:
     item: grated lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp whole-wheat breadcrumbs
@@ -131,19 +131,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 924
-    energyKj: 3866
-    protein_g: 29.2
-    fat_g: 39.2
-    satFat_g: 13
-    carbs_g: 118.9
-    fiber_g: 4.5
-    sugar_g: 59.4
+    energyKcal: 922
+    energyKj: 3860
+    protein_g: 28.2
+    fat_g: 39
+    satFat_g: 13.2
+    carbs_g: 116.3
+    fiber_g: 4.4
+    sugar_g: 59.2
     sodium_mg: 187
-    availableCarb_g: 114.4
+    availableCarb_g: 111.9
   glycemic:
     gi: 64
-    gl: 73
+    gl: 71
     giBand: medium
     glBand: high
     glBasis: portion
@@ -151,7 +151,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -162,44 +162,43 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.9
+    nrf: 8.7
     nr: 23.6
-    lim: 14.7
+    lim: 14.8
     penalties:
-      satFat: 7
+      satFat: 7.2
       freeSugar: 6.8
       sodium: 0.9
     coverage: 0.75
     energySources:
       - name: "short-grain brown rice"
-        pct: 25
+        pct: 23
       - name: "quark"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 32
     magnesium: 32
     selenium: 30
-    vitE: 29
     phosphorus: 29
     vitA: 22
     riboflavin: 22
     choline: 22
     copper: 21
-    iron: 18
     pantothenicAcid: 17
+    iron: 17
     manganese: 17
     calcium: 16
     potassium: 16
     vitB12: 15
-    vitK: 13
+    vitK: 12
     vitB6: 11
-    thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 66.3
+    minimallyProcessedPct: 66.5
     ultraProcessedPct: 6.9
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -207,16 +206,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.738
+    load: 18.729
     ratios:
-      oligos: 2.115
-      fructose: 15.805
+      oligos: 2.112
+      fructose: 15.798
       polyols: 0
       lactose: 3.75
     perServing:
-      fructan_g: 0.33
+      fructan_g: 0.329
       gos_g: 0.139
-      excessFructose_g: 2.371
+      excessFructose_g: 2.37
       lactose_g: 3.75
       sorbitol_g: 0
       mannitol_g: 0
@@ -226,7 +225,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

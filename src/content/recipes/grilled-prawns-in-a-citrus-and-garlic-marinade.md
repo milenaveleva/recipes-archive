@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 135
     milliliters: 147.868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 6 g fresh ginger, finely chopped
@@ -94,21 +94,21 @@ ingredients:
     item: red chilli
     note: to taste
     grams: 10
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1709
-    protein_g: 14.9
-    fat_g: 37
-    satFat_g: 5.4
-    carbs_g: 5.9
+    energyKcal: 389
+    energyKj: 1629
+    protein_g: 14.2
+    fat_g: 34.4
+    satFat_g: 5.6
+    carbs_g: 5.7
     fiber_g: 0.2
-    sugar_g: 4.3
+    sugar_g: 4.2
     sodium_mg: 158
-    availableCarb_g: 5.7
+    availableCarb_g: 5.5
   glycemic:
     gi: 20
     gl: 1
@@ -116,43 +116,41 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 16
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 31.3
-    lim: 10.4
+    nrf: 21.7
+    nr: 32.8
+    lim: 11
     penalties:
-      satFat: 6.6
+      satFat: 7.2
       freeSugar: 2.1
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 73
+        pct: 78
       - name: "prawns"
         pct: 19
-      - name: "red chilli"
-        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 45
+    vitE: 43
     vitK: 18
-    vitC: 13
-    iron: 12
+    vitC: 16
+    iron: 11
     magnesium: 11
   processing:
     minimallyProcessedPct: 100
@@ -163,18 +161,18 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.298
+    load: 2.274
     ratios:
       oligos: 2.065
       fructose: 0.411
-      polyols: 0.055
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 0.405
       gos_g: 0.008
       excessFructose_g: 0.062
       lactose_g: 0
-      sorbitol_g: 0.011
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -184,9 +182,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

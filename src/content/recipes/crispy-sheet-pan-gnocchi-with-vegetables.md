@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: baked
   - raw: 1 yellow bell pepper
@@ -93,19 +93,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2413
-    protein_g: 26.1
-    fat_g: 25.5
+    energyKcal: 576
+    energyKj: 2409
+    protein_g: 25.5
+    fat_g: 25.6
     satFat_g: 12.1
-    carbs_g: 63.9
-    fiber_g: 7.1
-    sugar_g: 13.7
-    sodium_mg: 804
-    availableCarb_g: 56.8
+    carbs_g: 64.2
+    fiber_g: 6.7
+    sugar_g: 14.9
+    sodium_mg: 801
+    availableCarb_g: 57.5
   glycemic:
-    gi: 51
-    gl: 29
+    gi: 49
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
@@ -118,15 +118,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 59.6
+    nrf: 46.2
+    nr: 62.8
     lim: 16.6
     penalties:
       satFat: 10.5
@@ -135,7 +135,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 38
+        pct: 37
       - name: "mozzarella cheese"
         pct: 28
       - name: "canola oil"
@@ -143,27 +143,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 138
+    vitC: 146
     calcium: 36
+    vitA: 34
     riboflavin: 31
     vitB12: 29
     phosphorus: 29
-    vitA: 26
+    vitE: 26
     vitB6: 25
     zinc: 25
-    vitE: 21
     manganese: 19
+    potassium: 18
     copper: 18
-    magnesium: 17
-    potassium: 17
+    magnesium: 16
     selenium: 15
     folate: 14
     pantothenicAcid: 12
-    iron: 12
     thiamin: 11
     vitK: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 23.2
+    minimallyProcessedPct: 25.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -171,17 +171,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.606
+    load: 20.67
     ratios:
-      oligos: 19.139
+      oligos: 19.146
       fructose: 2.782
       polyols: 0.131
-      lactose: 0.023
+      lactose: 0.135
     perServing:
-      fructan_g: 3.682
+      fructan_g: 3.684
       gos_g: 0.146
       excessFructose_g: 0.417
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0.026
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -191,7 +191,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

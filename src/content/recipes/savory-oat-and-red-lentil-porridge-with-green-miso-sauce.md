@@ -145,19 +145,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1576
-    protein_g: 14.9
-    fat_g: 14.1
+    energyKcal: 358
+    energyKj: 1498
+    protein_g: 14.6
+    fat_g: 13.9
     satFat_g: 1.2
-    carbs_g: 50
-    fiber_g: 9.1
+    carbs_g: 48.1
+    fiber_g: 8.9
     sugar_g: 4.5
     sodium_mg: 113
-    availableCarb_g: 40.9
+    availableCarb_g: 39.1
   glycemic:
     gi: 43
-    gl: 18
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -165,10 +165,10 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -5
+    points: 0
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 0.48
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -177,21 +177,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 37.2
-    lim: 3.4
+    nrf: 33.6
+    nr: 38.7
+    lim: 5.1
     penalties:
-      satFat: 1.9
-      freeSugar: 0.2
-      sodium: 1.3
-    coverage: 0.84
+      satFat: 3.5
+      freeSugar: 0.3
+      sodium: 1.4
+    coverage: 0.48
     energySources:
       - name: "walnuts"
-        pct: 31
-      - name: "steel-cut oats"
-        pct: 30
+        pct: 33
       - name: "split red lentils"
         pct: 30
+      - name: "steel-cut oats"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -208,8 +208,8 @@ nutrition:
     vitB6: 15
     vitC: 12
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 1.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

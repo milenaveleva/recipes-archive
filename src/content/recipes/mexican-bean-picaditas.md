@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 400 ml lukewarm water
@@ -146,16 +146,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2806
-    protein_g: 20.2
+    energyKcal: 659
+    energyKj: 2759
+    protein_g: 20.1
     fat_g: 25.3
-    satFat_g: 6.4
-    carbs_g: 94.9
+    satFat_g: 6.7
+    carbs_g: 94.3
     fiber_g: 12.8
-    sugar_g: 5.2
+    sugar_g: 5.1
     sodium_mg: 577
-    availableCarb_g: 82.2
+    availableCarb_g: 81.5
   glycemic:
     gi: 52
     gl: 42
@@ -169,7 +169,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 0.77
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -178,21 +178,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.8
-    nr: 35.9
-    lim: 10.1
+    nrf: 25.7
+    nr: 36.1
+    lim: 10.4
     penalties:
-      satFat: 6.3
+      satFat: 6.6
       freeSugar: 0
-      sodium: 3.7
-    coverage: 0.76
+      sodium: 3.8
+    coverage: 0.77
     energySources:
       - name: "masa harina"
         pct: 48
       - name: "extra virgin olive oil"
         pct: 18
       - name: "black beans"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -203,21 +203,21 @@ nutrition:
     magnesium: 34
     vitB6: 31
     zinc: 29
-    iron: 27
     vitC: 26
     riboflavin: 26
+    iron: 26
     vitK: 24
     folate: 23
     calcium: 22
     vitB12: 21
-    vitE: 18
     potassium: 18
+    vitE: 17
     niacin: 16
     pantothenicAcid: 12
     selenium: 12
   processing:
-    minimallyProcessedPct: 85.9
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 85.8
+    ultraProcessedPct: 1.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -228,7 +228,7 @@ nutrition:
     ratios:
       oligos: 13.9
       fructose: 0.905
-      polyols: 0.009
+      polyols: 0.01
       lactose: 0.063
     perServing:
       fructan_g: 2.516

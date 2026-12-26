@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 112.5
     milliliters: 123.2184044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1454
+    energyKcal: 343
+    energyKj: 1436
     protein_g: 6.3
     fat_g: 15.9
-    satFat_g: 2.3
-    carbs_g: 47.2
+    satFat_g: 2.6
+    carbs_g: 47
     fiber_g: 5.8
     sugar_g: 17
     sodium_mg: 16
-    availableCarb_g: 40.7
+    availableCarb_g: 40.5
   glycemic:
     gi: 58
     gl: 24
@@ -129,7 +129,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 2
@@ -143,28 +143,28 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 24.8
-    lim: 7.8
+    nrf: 17.3
+    nr: 25.6
+    lim: 8.3
     penalties:
-      satFat: 3.3
+      satFat: 3.7
       freeSugar: 4.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 32
       - name: "apples"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 54
     copper: 21
+    vitE: 19
     selenium: 18
-    vitE: 17
     thiamin: 12
     magnesium: 12
     phosphorus: 11
@@ -172,26 +172,26 @@ nutrition:
     vitK: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 1.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.124
+    load: 26.734
     ratios:
       oligos: 1.666
       fructose: 23.929
-      polyols: 1.35
+      polyols: 1.961
       lactose: 0.023
     perServing:
       fructan_g: 0.353
       gos_g: 0.146
       excessFructose_g: 3.589
       lactose_g: 0.023
-      sorbitol_g: 0.27
+      sorbitol_g: 0.392
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g smoked salmon
@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp lemon juice
@@ -106,14 +106,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 538
-    energyKj: 2250
+    energyKj: 2252
     protein_g: 24.6
     fat_g: 42.5
-    satFat_g: 7.5
-    carbs_g: 15.6
+    satFat_g: 8
+    carbs_g: 15.5
     fiber_g: 2.4
     sugar_g: 2.5
-    sodium_mg: 1505
+    sodium_mg: 1504
     availableCarb_g: 13.1
   glycemic:
     gi: 42
@@ -125,7 +125,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -136,50 +136,50 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 29.8
-    lim: 19.8
+    nrf: 9.9
+    nr: 30.2
+    lim: 20.3
     penalties:
-      satFat: 7
+      satFat: 7.5
       freeSugar: 0.7
       sodium: 12.2
     coverage: 0.74
     energySources:
       - name: "extra virgin olive oil"
-        pct: 53
-      - name: "slices whole-wheat sandwich bread"
-        pct: 14
+        pct: 54
       - name: "smoked salmon"
         pct: 14
+      - name: "slices whole-wheat sandwich bread"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 51
-    vitE: 42
+    vitE: 45
     choline: 33
     manganese: 31
-    vitK: 30
+    vitK: 29
     riboflavin: 26
     vitB12: 22
     pantothenicAcid: 21
     copper: 20
     phosphorus: 16
-    iron: 15
-    vitA: 14
+    vitA: 15
+    iron: 14
     thiamin: 13
     zinc: 13
     folate: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 71.6
-    ultraProcessedPct: 14.1
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 13.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.408
+    load: 3.409
     ratios:
       oligos: 1.896
       fructose: 2.455

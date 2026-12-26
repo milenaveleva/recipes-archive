@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1698
-    protein_g: 20.4
-    fat_g: 27.8
-    satFat_g: 4.5
-    carbs_g: 26.8
-    fiber_g: 8.4
-    sugar_g: 13.2
+    energyKcal: 413
+    energyKj: 1728
+    protein_g: 19.5
+    fat_g: 27.4
+    satFat_g: 4.4
+    carbs_g: 26.3
+    fiber_g: 8.1
+    sugar_g: 13
     sodium_mg: 213
-    availableCarb_g: 18.3
+    availableCarb_g: 18.1
   glycemic:
     gi: 28
     gl: 5
@@ -135,26 +135,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    nr: 58.8
-    lim: 9.9
+    nrf: 47.4
+    nr: 57
+    lim: 9.6
     penalties:
-      satFat: 5.5
-      freeSugar: 2.1
-      sodium: 2.3
+      satFat: 5.4
+      freeSugar: 2
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 32
-      - name: "frozen shelled edamame"
-        pct: 23
+        pct: 33
       - name: "unsalted peanuts"
+        pct: 22
+      - name: "frozen shelled edamame"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -186,26 +186,24 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.023
+    load: 4.909
     ratios:
       oligos: 1.955
       fructose: 3.687
-      polyols: 0.359
+      polyols: 0.245
       lactose: 0
     perServing:
       fructan_g: 0.273
       gos_g: 0.303
       excessFructose_g: 0.553
       lactose_g: 0
-      sorbitol_g: 0.034
-      mannitol_g: 0.11
+      sorbitol_g: 0.039
+      mannitol_g: 0.059
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

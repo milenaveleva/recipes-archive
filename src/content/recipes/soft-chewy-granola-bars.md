@@ -146,27 +146,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 959
+    energyKcal: 230
+    energyKj: 964
     protein_g: 4.1
     fat_g: 12.8
     satFat_g: 2
-    carbs_g: 26.9
-    fiber_g: 2.9
-    sugar_g: 16
+    carbs_g: 26.5
+    fiber_g: 3.7
+    sugar_g: 14.9
     sodium_mg: 3
-    availableCarb_g: 24
+    availableCarb_g: 22.8
   glycemic:
     gi: 58
-    gl: 14
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 14
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -177,20 +177,20 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.6
-    nr: 25.9
+    nrf: 14.8
+    nr: 27
     lim: 12.3
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 8
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "old-fashioned rolled oats"
-        pct: 17
       - name: "canola oil"
         pct: 17
       - name: "honey"
+        pct: 16
+      - name: "old-fashioned rolled oats"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28

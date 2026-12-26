@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice (1 lemon)
@@ -148,24 +148,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1424
-    energyKj: 5960
-    protein_g: 61.9
+    energyKcal: 1418
+    energyKj: 5935
+    protein_g: 61.2
     fat_g: 65.9
-    satFat_g: 17.1
-    carbs_g: 163.1
+    satFat_g: 17.5
+    carbs_g: 159.2
     fiber_g: 28.1
-    sugar_g: 22.8
+    sugar_g: 22.7
     sodium_mg: 1637
-    availableCarb_g: 135
+    availableCarb_g: 131.1
   glycemic:
-    gi: 42
-    gl: 57
+    gi: 43
+    gl: 56
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 24
   nutriScore:
     grade: A
     points: -1
@@ -180,17 +180,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 37.8
-    lim: 11.3
+    nrf: 26.5
+    nr: 38
+    lim: 11.5
     penalties:
-      satFat: 6
+      satFat: 6.2
       freeSugar: 0.4
       sodium: 5
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "yellow split peas"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 17
       - name: "feta"
@@ -198,9 +198,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 306
+    vitK: 305
     manganese: 187
-    copper: 178
+    copper: 179
     selenium: 115
     thiamin: 105
     zinc: 87
@@ -208,19 +208,19 @@ nutrition:
     phosphorus: 80
     pantothenicAcid: 76
     folate: 64
-    iron: 64
+    iron: 63
     vitB6: 58
     magnesium: 58
     vitB12: 53
     vitC: 52
+    vitE: 41
     potassium: 41
     calcium: 40
     niacin: 39
-    vitE: 37
     vitA: 22
     choline: 11
   processing:
-    minimallyProcessedPct: 73.9
+    minimallyProcessedPct: 73.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -228,11 +228,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.178
+    load: 22.83
     ratios:
       oligos: 18.462
       fructose: 8.65
-      polyols: 0.751
+      polyols: 0.054
       lactose: 0.031
     perServing:
       fructan_g: 3.177
@@ -240,7 +240,7 @@ nutrition:
       excessFructose_g: 1.298
       lactose_g: 0.031
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

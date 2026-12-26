@@ -41,7 +41,7 @@ ingredients:
     item: strawberries
     note: diced
     grams: 166
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 1 medium avocado, diced
@@ -133,16 +133,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1932
+    energyKcal: 477
+    energyKj: 1997
     protein_g: 11.6
     fat_g: 25.3
     satFat_g: 3.6
-    carbs_g: 56
-    fiber_g: 11.3
-    sugar_g: 25.6
-    sodium_mg: 12
-    availableCarb_g: 44.7
+    carbs_g: 57.2
+    fiber_g: 12.6
+    sugar_g: 26
+    sodium_mg: 11
+    availableCarb_g: 44.6
   glycemic:
     gi: 42
     gl: 19
@@ -165,25 +165,25 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.1
-    nr: 63.1
-    lim: 5
+    nrf: 59.4
+    nr: 64.2
+    lim: 4.8
     penalties:
-      satFat: 3.9
+      satFat: 3.7
       freeSugar: 1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "tortilla chips"
-        pct: 29
+        pct: 30
       - name: "avocado"
         pct: 23
       - name: "mangoes"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 118
+    vitC: 128
     folate: 71
     copper: 54
     vitK: 41
@@ -193,33 +193,33 @@ nutrition:
     vitB6: 28
     riboflavin: 23
     magnesium: 23
-    potassium: 22
+    potassium: 23
     niacin: 18
     thiamin: 15
     iron: 15
     phosphorus: 13
     zinc: 12
-    vitA: 11
+    vitA: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 70.7
-    ultraProcessedPct: 29.3
+    minimallyProcessedPct: 70.4
+    ultraProcessedPct: 29.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.873
+    load: 27.582
     ratios:
       oligos: 2.935
-      fructose: 27.397
+      fructose: 26.106
       polyols: 0.009
       lactose: 0
     perServing:
       fructan_g: 0.417
       gos_g: 0.253
-      excessFructose_g: 4.11
+      excessFructose_g: 3.916
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0

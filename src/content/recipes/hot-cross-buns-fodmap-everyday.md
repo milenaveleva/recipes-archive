@@ -146,7 +146,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg yolk, for brushing
@@ -176,16 +176,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1392
+    energyKcal: 328
+    energyKj: 1372
     protein_g: 3.5
     fat_g: 16.3
-    satFat_g: 2.6
-    carbs_g: 43.3
+    satFat_g: 2.8
+    carbs_g: 42.3
     fiber_g: 2
     sugar_g: 8.5
     sodium_mg: 32
-    availableCarb_g: 41.3
+    availableCarb_g: 40.3
   glycemic:
     gi: 61
     gl: 25
@@ -193,7 +193,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 38
   nutriScore:
     grade: C
     points: 4
@@ -207,31 +207,31 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8
-    nr: 16.2
-    lim: 8.1
+    nrf: 8.3
+    nr: 16.9
+    lim: 8.6
     penalties:
-      satFat: 3.9
-      freeSugar: 3.8
+      satFat: 4.3
+      freeSugar: 3.9
       sodium: 0.4
     coverage: 0.96
     energySources:
       - name: "olive oil"
-        pct: 37
+        pct: 39
       - name: "cornstarch"
-        pct: 25
+        pct: 23
       - name: "brown rice flour"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 18
     manganese: 18
-    vitE: 16
     thiamin: 14
     selenium: 12
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 96.5
+    ultraProcessedPct: 3.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -257,6 +257,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

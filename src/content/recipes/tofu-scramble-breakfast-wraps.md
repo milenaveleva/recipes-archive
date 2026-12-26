@@ -114,7 +114,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: black pepper to taste
@@ -163,13 +163,13 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2287
+    energyKcal: 549
+    energyKj: 2298
     protein_g: 19
     fat_g: 37.2
     satFat_g: 14.2
-    carbs_g: 39.4
-    fiber_g: 11.5
+    carbs_g: 41.2
+    fiber_g: 13.3
     sugar_g: 3.4
     sodium_mg: 743
     availableCarb_g: 27.9
@@ -183,7 +183,7 @@ nutrition:
     measuredGiPct: 6
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -195,9 +195,9 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.3
-    nr: 43.5
-    lim: 19.2
+    nrf: 25.2
+    nr: 44.3
+    lim: 19.1
     penalties:
       satFat: 13
       freeSugar: 0.3
@@ -205,9 +205,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 29
+        pct: 30
       - name: "whole-wheat tortillas"
-        pct: 23
+        pct: 22
       - name: "slices plant-based cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -229,26 +229,26 @@ nutrition:
     zinc: 25
     iron: 22
     vitC: 20
-    vitE: 20
+    vitE: 19
     potassium: 19
   processing:
-    minimallyProcessedPct: 36.1
-    ultraProcessedPct: 23.1
+    minimallyProcessedPct: 36.6
+    ultraProcessedPct: 23
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.276
+    load: 2.282
     ratios:
-      oligos: 2.15
-      fructose: 0.192
+      oligos: 2.153
+      fructose: 0.197
       polyols: 0.062
       lactose: 0
     perServing:
       fructan_g: 0.335
-      gos_g: 0.217
+      gos_g: 0.218
       excessFructose_g: 0.029
       lactose_g: 0
       sorbitol_g: 0.012

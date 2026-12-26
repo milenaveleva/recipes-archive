@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: pinch dried chilli flakes
@@ -69,11 +69,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 708
+    energyKcal: 177
+    energyKj: 739
     protein_g: 3.6
     fat_g: 13
-    satFat_g: 1.8
+    satFat_g: 1.9
     carbs_g: 12.2
     fiber_g: 1.9
     sugar_g: 6.6
@@ -88,8 +88,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 60
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -100,21 +100,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 23.4
-    lim: 13.4
+    nrf: 9.6
+    nr: 22.6
+    lim: 13
     penalties:
-      satFat: 5.4
-      freeSugar: 7.6
+      satFat: 5.3
+      freeSugar: 7.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 67
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,16 +131,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.293
+    load: 3.3
     ratios:
       oligos: 1.197
-      fructose: 2.694
+      fructose: 2.701
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.157
       gos_g: 0.2
-      excessFructose_g: 0.404
+      excessFructose_g: 0.405
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -149,6 +149,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables

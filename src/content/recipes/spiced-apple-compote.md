@@ -44,7 +44,7 @@ ingredients:
     item: zest of 1 lemon
     note: strips, removed
     grams: 3
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
@@ -84,27 +84,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1527
-    protein_g: 1.3
+    energyKcal: 337
+    energyKj: 1412
+    protein_g: 1.2
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 98
-    fiber_g: 9.8
-    sugar_g: 83.2
+    carbs_g: 86.6
+    fiber_g: 7.8
+    sugar_g: 74.8
     sodium_mg: 6
-    availableCarb_g: 85.2
+    availableCarb_g: 76.4
   glycemic:
-    gi: 48
-    gl: 41
+    gi: 49
+    gl: 38
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -115,19 +115,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1
-    nr: 24.1
-    lim: 23.1
+    nrf: -0.9
+    nr: 23.9
+    lim: 24.9
     penalties:
       satFat: 0.2
-      freeSugar: 22.8
+      freeSugar: 24.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 57
+        pct: 49
       - name: "honey"
-        pct: 42
+        pct: 49
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -144,26 +144,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 116.018
+    load: 118.732
     ratios:
       oligos: 0.039
       fructose: 109.998
-      polyols: 6
+      polyols: 8.714
       lactose: 0
     perServing:
       fructan_g: 0.008
       gos_g: 0
       excessFructose_g: 16.5
       lactose_g: 0
-      sorbitol_g: 1.2
+      sorbitol_g: 1.743
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

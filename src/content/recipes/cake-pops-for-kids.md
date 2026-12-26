@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 30 g cocoa powder
@@ -158,14 +158,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1258
+    energyKcal: 305
+    energyKj: 1276
     protein_g: 5.7
     fat_g: 19.9
     satFat_g: 9.5
     carbs_g: 27.3
     fiber_g: 2.8
-    sugar_g: 19.5
+    sugar_g: 19.4
     sodium_mg: 78
     availableCarb_g: 24.5
   glycemic:
@@ -183,18 +183,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -6.2
-    nr: 22.9
-    lim: 29.2
+    nrf: -6.1
+    nr: 22.7
+    lim: 28.8
     penalties:
-      satFat: 15.8
-      freeSugar: 12.2
+      satFat: 15.6
+      freeSugar: 12
       sodium: 1.1
     coverage: 1
     energySources:
@@ -216,24 +216,24 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 51.9
-    ultraProcessedPct: 35.9
+    ultraProcessedPct: 36
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.36
+    load: 3.395
     ratios:
       oligos: 0.752
       fructose: 2.768
       polyols: 0.001
-      lactose: 0.429
+      lactose: 0.499
     perServing:
       fructan_g: 0.145
       gos_g: 0.081
       excessFructose_g: 0.415
-      lactose_g: 0.429
+      lactose_g: 0.499
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -242,7 +242,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

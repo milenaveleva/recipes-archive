@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp curry powder
@@ -168,24 +168,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2769
-    protein_g: 25.8
-    fat_g: 11.6
+    energyKcal: 629
+    energyKj: 2631
+    protein_g: 25.1
+    fat_g: 11.3
     satFat_g: 1.8
-    carbs_g: 120.2
-    fiber_g: 16.5
-    sugar_g: 11.9
-    sodium_mg: 225
-    availableCarb_g: 103.6
+    carbs_g: 114.9
+    fiber_g: 16.1
+    sugar_g: 11.4
+    sodium_mg: 224
+    availableCarb_g: 98.7
   glycemic:
     gi: 52
-    gl: 54
+    gl: 51
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -2
@@ -193,28 +193,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.2
-    nr: 48.1
-    lim: 2.9
+    score: 7
+    band: high
+    nrf: 46.9
+    nr: 49.9
+    lim: 3.1
     penalties:
-      satFat: 1.3
+      satFat: 1.5
       freeSugar: 0.1
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 43
+        pct: 42
       - name: "red lentils"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -232,12 +232,12 @@ nutrition:
     pantothenicAcid: 28
     folate: 28
     selenium: 28
-    vitE: 26
+    vitE: 25
     potassium: 25
     vitC: 21
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 95.2
+    minimallyProcessedPct: 94.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -245,19 +245,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.777
+    load: 12.138
     ratios:
-      oligos: 10.314
-      fructose: 2.52
-      polyols: 0.407
+      oligos: 10.318
+      fructose: 2.495
+      polyols: 1.145
       lactose: 0
     perServing:
-      fructan_g: 1.699
+      fructan_g: 1.7
       gos_g: 0.666
-      excessFructose_g: 0.378
+      excessFructose_g: 0.374
       lactose_g: 0
-      sorbitol_g: 0.083
-      mannitol_g: 0.08
+      sorbitol_g: 0.043
+      mannitol_g: 0.415
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

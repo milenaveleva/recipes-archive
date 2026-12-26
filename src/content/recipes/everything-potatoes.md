@@ -69,8 +69,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 741
-    energyKj: 3099
+    energyKcal: 744
+    energyKj: 3111
     protein_g: 22.9
     fat_g: 28.8
     satFat_g: 4.2
@@ -101,8 +101,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.8
-    nr: 53
+    nrf: 49.7
+    nr: 52.9
     lim: 3.2
     penalties:
       satFat: 2.8
@@ -111,18 +111,18 @@ nutrition:
     coverage: 1
     energySources:
       - name: "small potatoes"
-        pct: 47
+        pct: 45
       - name: "white sesame seeds"
         pct: 19
       - name: "black sesame seeds"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 149
     vitB6: 112
     manganese: 94
-    vitC: 85
+    vitC: 86
     magnesium: 70
     thiamin: 62
     potassium: 53
@@ -164,7 +164,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

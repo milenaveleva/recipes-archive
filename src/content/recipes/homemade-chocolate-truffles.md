@@ -18,7 +18,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 100 g almond butter
@@ -57,8 +57,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 384
+    energyKcal: 95
+    energyKj: 398
     protein_g: 2.4
     fat_g: 7.7
     satFat_g: 1.6
@@ -77,7 +77,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: C
-    points: 9
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -88,12 +88,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 48
-    lim: 13.2
+    nrf: 33.6
+    nr: 46.5
+    lim: 12.9
     penalties:
-      satFat: 8.6
-      freeSugar: 4.5
+      satFat: 8.5
+      freeSugar: 4.3
       sodium: 0.1
     coverage: 1
     energySources:
@@ -102,7 +102,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 16
       - name: "Dutch-process cocoa powder"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -110,7 +110,7 @@ nutrition:
     vitE: 15
     manganese: 14
   processing:
-    minimallyProcessedPct: 92.8
+    minimallyProcessedPct: 92.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -136,6 +136,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

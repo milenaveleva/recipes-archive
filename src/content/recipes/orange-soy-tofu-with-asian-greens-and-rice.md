@@ -36,10 +36,10 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp low-sodium soy sauce
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: low-sodium soy sauce
-    grams: 13.5
-    milliliters: 14.7868
+    grams: 18.3
+    milliliters: 20
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 g bok choy
@@ -115,24 +115,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2466
-    protein_g: 25.7
-    fat_g: 21
-    satFat_g: 3.1
-    carbs_g: 79.4
-    fiber_g: 6.6
-    sugar_g: 12.4
-    sodium_mg: 274
-    availableCarb_g: 72.8
+    energyKcal: 582
+    energyKj: 2437
+    protein_g: 25.6
+    fat_g: 20.8
+    satFat_g: 3.2
+    carbs_g: 76.4
+    fiber_g: 6.5
+    sugar_g: 12.2
+    sodium_mg: 360
+    availableCarb_g: 70
   glycemic:
-    gi: 66
-    gl: 48
+    gi: 65
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -2
@@ -147,44 +147,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 51.5
-    lim: 7.8
+    nrf: 43.3
+    nr: 52
+    lim: 8.6
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 3.2
-      sodium: 2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 49
+        pct: 46
       - name: "firm tofu"
-        pct: 24
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 194
+    manganese: 195
     copper: 77
     calcium: 59
     magnesium: 49
+    vitB6: 48
+    thiamin: 47
     vitC: 44
-    thiamin: 40
-    phosphorus: 36
+    phosphorus: 37
     zinc: 34
     selenium: 34
-    vitB6: 31
     niacin: 27
     iron: 27
     folate: 25
     pantothenicAcid: 23
     vitA: 20
+    riboflavin: 20
     potassium: 16
-    vitE: 14
-    riboflavin: 13
+    vitE: 13
   processing:
-    minimallyProcessedPct: 74.9
+    minimallyProcessedPct: 72.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -192,16 +192,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.391
+    load: 4.373
     ratios:
-      oligos: 1.312
-      fructose: 3.591
+      oligos: 1.343
+      fructose: 3.558
       polyols: 0.143
       lactose: 0
     perServing:
-      fructan_g: 0.114
-      gos_g: 0.265
-      excessFructose_g: 0.539
+      fructan_g: 0.121
+      gos_g: 0.268
+      excessFructose_g: 0.534
       lactose_g: 0
       sorbitol_g: 0.029
       mannitol_g: 0
@@ -210,9 +210,12 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

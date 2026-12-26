@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -115,19 +115,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 578
-    energyKj: 2417
-    protein_g: 22.6
-    fat_g: 27
-    satFat_g: 5.1
-    carbs_g: 68.7
+    energyKcal: 571
+    energyKj: 2390
+    protein_g: 22.4
+    fat_g: 26.9
+    satFat_g: 5.3
+    carbs_g: 66.1
     fiber_g: 11
-    sugar_g: 5.9
-    sodium_mg: 194
-    availableCarb_g: 55.6
+    sugar_g: 5.8
+    sodium_mg: 193
+    availableCarb_g: 53
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 51.4
-    lim: 5.9
+    nrf: 45.4
+    nr: 51.6
+    lim: 6.1
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0
       sodium: 1.5
     coverage: 0.97
     energySources:
       - name: "whole-wheat penne"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 21
       - name: "flaked almonds"
@@ -169,11 +169,11 @@ nutrition:
     selenium: 122
     vitK: 96
     vitC: 77
-    copper: 63
-    vitE: 37
+    copper: 64
     phosphorus: 37
     niacin: 36
     magnesium: 36
+    vitE: 35
     pantothenicAcid: 34
     zinc: 33
     vitB6: 29
@@ -181,11 +181,11 @@ nutrition:
     folate: 28
     thiamin: 26
     calcium: 21
-    iron: 21
+    iron: 20
     potassium: 15
     choline: 12
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,14 +193,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.177
+    load: 24.182
     ratios:
-      oligos: 3.587
+      oligos: 3.598
       fructose: 1.247
       polyols: 21.128
       lactose: 0.017
     perServing:
-      fructan_g: 0.734
+      fructan_g: 0.736
       gos_g: 0.069
       excessFructose_g: 0.187
       lactose_g: 0.017
@@ -217,6 +217,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

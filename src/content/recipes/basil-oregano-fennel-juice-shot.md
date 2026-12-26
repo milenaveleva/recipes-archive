@@ -75,8 +75,8 @@ nutrition:
     protein_g: 1.6
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 4.6
-    fiber_g: 2.5
+    carbs_g: 4.5
+    fiber_g: 2.4
     sugar_g: 1.3
     sodium_mg: 15
     availableCarb_g: 2.1
@@ -102,25 +102,25 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 323.3
-    nr: 336.8
-    lim: 13.5
+    nrf: 317.7
+    nr: 331.2
+    lim: 13.4
     penalties:
-      satFat: 2.8
-      freeSugar: 8
+      satFat: 2.7
+      freeSugar: 7.9
       sodium: 2.8
-    coverage: 1
+    coverage: 0.48
     energySources:
       - name: "oregano"
         pct: 30
       - name: "fennel bulb"
         pct: 24
       - name: "basil"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 85
+    vitK: 69
     manganese: 23
     vitC: 20
     copper: 16
@@ -134,19 +134,19 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.28
+    load: 0.156
     ratios:
       oligos: 0.078
-      fructose: 0.022
-      polyols: 0.219
+      fructose: 0
+      polyols: 0.117
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.016
-      excessFructose_g: 0.003
+      excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.027
+      sorbitol_g: 0.008
+      mannitol_g: 0.015
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -159,6 +159,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

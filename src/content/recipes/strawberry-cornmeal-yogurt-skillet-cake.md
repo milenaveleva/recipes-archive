@@ -22,7 +22,7 @@ ingredients:
     item: strawberries
     note: halved
     grams: 225
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 149 g honey, divided
@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp vanilla extract
@@ -105,14 +105,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1207
-    protein_g: 4.6
-    fat_g: 13.2
-    satFat_g: 2.2
+    energyKcal: 294
+    energyKj: 1232
+    protein_g: 4.5
+    fat_g: 13.1
+    satFat_g: 2.4
     carbs_g: 40.3
-    fiber_g: 1.7
-    sugar_g: 17.9
+    fiber_g: 1.8
+    sugar_g: 18
     sodium_mg: 76
     availableCarb_g: 38.5
   glycemic:
@@ -130,18 +130,18 @@ nutrition:
     version: "2023"
     coverage: 0.92
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.5
-    nr: 24
+    nrf: 9
+    nr: 25.5
     lim: 16.5
     penalties:
-      satFat: 3.8
-      freeSugar: 11.5
+      satFat: 4.1
+      freeSugar: 11.3
       sodium: 1.1
     coverage: 0.92
     energySources:
@@ -150,14 +150,14 @@ nutrition:
       - name: "brown rice flour"
         pct: 23
       - name: "honey"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 37
-    vitC: 15
+    vitC: 19
+    vitE: 15
     phosphorus: 14
-    vitE: 13
     pantothenicAcid: 10
     vitB6: 10
   processing:
@@ -169,17 +169,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.66
+    load: 7.21
     ratios:
       oligos: 0.054
-      fructose: 7.293
+      fructose: 6.637
       polyols: 0
-      lactose: 0.681
+      lactose: 1.094
     perServing:
       fructan_g: 0.003
       gos_g: 0.013
-      excessFructose_g: 1.094
-      lactose_g: 0.681
+      excessFructose_g: 0.995
+      lactose_g: 1.094
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -187,7 +187,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

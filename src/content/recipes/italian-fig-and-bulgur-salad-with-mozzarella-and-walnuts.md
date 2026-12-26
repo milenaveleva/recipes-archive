@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -92,19 +92,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2596
-    protein_g: 19
-    fat_g: 31.2
-    satFat_g: 8
-    carbs_g: 70.3
-    fiber_g: 8.4
+    energyKcal: 607
+    energyKj: 2540
+    protein_g: 18.6
+    fat_g: 31.1
+    satFat_g: 8.2
+    carbs_g: 67.4
+    fiber_g: 8
     sugar_g: 8.5
     sodium_mg: 164
-    availableCarb_g: 62
+    availableCarb_g: 59.3
   glycemic:
     gi: 58
-    gl: 36
+    gl: 35
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -123,19 +123,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20.1
-    nr: 27.7
-    lim: 7.6
+    nrf: 20.3
+    nr: 28.2
+    lim: 8
     penalties:
-      satFat: 6.5
+      satFat: 6.8
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "mozzarella"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -149,8 +149,8 @@ nutrition:
     vitK: 28
     vitB12: 27
     magnesium: 26
+    vitE: 19
     vitB6: 19
-    vitE: 17
     thiamin: 17
     calcium: 17
     riboflavin: 16
@@ -161,7 +161,7 @@ nutrition:
     selenium: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 84.5
+    minimallyProcessedPct: 84.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -173,7 +173,7 @@ nutrition:
     ratios:
       oligos: 4.17
       fructose: 0.512
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.912

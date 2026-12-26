@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: zest of 1 lemon
@@ -77,7 +77,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: 500 g plums
@@ -110,14 +110,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1898
-    protein_g: 12.5
+    energyKcal: 453
+    energyKj: 1897
+    protein_g: 12.4
     fat_g: 17.3
-    satFat_g: 3.1
+    satFat_g: 3.3
     carbs_g: 65.3
-    fiber_g: 5.5
-    sugar_g: 26.4
+    fiber_g: 5.6
+    sugar_g: 26.5
     sodium_mg: 83
     availableCarb_g: 58.1
   glycemic:
@@ -141,11 +141,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 27.8
-    lim: 9
+    nrf: 18.3
+    nr: 27.5
+    lim: 9.2
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 4.8
       sodium: 0.8
     coverage: 1
@@ -161,10 +161,10 @@ nutrition:
   micronutrients:
     manganese: 32
     selenium: 27
+    magnesium: 20
     copper: 20
-    vitE: 19
-    magnesium: 19
     choline: 18
+    vitE: 17
     riboflavin: 17
     pantothenicAcid: 15
     vitK: 13
@@ -184,16 +184,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.861
+    load: 13.866
     ratios:
-      oligos: 2.296
-      fructose: 4.588
+      oligos: 2.297
+      fructose: 4.592
       polyols: 8.125
       lactose: 0
     perServing:
       fructan_g: 0.506
       gos_g: 0.182
-      excessFructose_g: 0.688
+      excessFructose_g: 0.689
       lactose_g: 0
       sorbitol_g: 1.625
       mannitol_g: 0
@@ -204,7 +204,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

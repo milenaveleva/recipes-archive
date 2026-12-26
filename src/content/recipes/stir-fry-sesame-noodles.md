@@ -178,19 +178,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2772
-    protein_g: 18.1
+    energyKcal: 642
+    energyKj: 2686
+    protein_g: 17.8
     fat_g: 5.3
     satFat_g: 0.6
-    carbs_g: 141.5
+    carbs_g: 137.2
     fiber_g: 12.1
-    sugar_g: 43.3
+    sugar_g: 43
     sodium_mg: 1590
-    availableCarb_g: 128.6
+    availableCarb_g: 124.4
   glycemic:
     gi: 50
-    gl: 65
+    gl: 63
     giBand: low
     glBand: high
     glBasis: meal
@@ -210,13 +210,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 56.2
-    lim: 18.6
+    nrf: 38.7
+    nr: 57.9
+    lim: 19.2
     penalties:
-      satFat: 0.4
-      freeSugar: 7.7
-      sodium: 10.4
+      satFat: 0.5
+      freeSugar: 8
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "brown rice noodles"
@@ -224,7 +224,7 @@ nutrition:
       - name: "chickpeas"
         pct: 16
       - name: "coconut aminos"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -248,7 +248,7 @@ nutrition:
     niacin: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 85.7
+    minimallyProcessedPct: 86.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -256,19 +256,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.937
+    load: 19.313
     ratios:
-      oligos: 13.606
-      fructose: 9.09
-      polyols: 1.336
+      oligos: 13.61
+      fructose: 9.07
+      polyols: 2.099
       lactose: 0.236
     perServing:
-      fructan_g: 2.357
+      fructan_g: 2.358
       gos_g: 0.662
-      excessFructose_g: 1.363
+      excessFructose_g: 1.36
       lactose_g: 0.236
-      sorbitol_g: 0.462
-      mannitol_g: 0.072
+      sorbitol_g: 0.466
+      mannitol_g: 0.373
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -280,6 +280,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

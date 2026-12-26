@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 27
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 20 g chia seeds
@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 602
-    energyKj: 2519
-    protein_g: 17.6
-    fat_g: 36.7
+    energyKcal: 612
+    energyKj: 2563
+    protein_g: 17.5
+    fat_g: 36.6
     satFat_g: 7.4
-    carbs_g: 60.3
-    fiber_g: 13.9
+    carbs_g: 59.9
+    fiber_g: 13.8
     sugar_g: 26
     sodium_mg: 200
-    availableCarb_g: 46.4
+    availableCarb_g: 46
   glycemic:
     gi: 55
     gl: 25
@@ -127,56 +127,58 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 36.8
-    lim: 14.1
+    nrf: 21.8
+    nr: 35.7
+    lim: 13.9
     penalties:
-      satFat: 6.1
-      freeSugar: 6.6
+      satFat: 6
+      freeSugar: 6.5
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 32
+        pct: 33
       - name: "rolled oats"
-        pct: 17
+        pct: 16
       - name: "chia seeds"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 92
-    manganese: 87
-    magnesium: 49
-    niacin: 38
+    manganese: 118
+    copper: 102
+    magnesium: 48
+    niacin: 40
+    phosphorus: 35
     vitE: 31
-    iron: 31
-    phosphorus: 28
-    zinc: 24
+    iron: 30
+    zinc: 30
+    thiamin: 19
+    pantothenicAcid: 18
+    vitB6: 16
+    folate: 14
     calcium: 14
-    folate: 13
-    vitB6: 12
+    selenium: 13
     potassium: 12
-    pantothenicAcid: 11
-    thiamin: 10
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 84
+    ultraProcessedPct: 16
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.782
+    load: 8.802
     ratios:
-      oligos: 2.89
+      oligos: 2.929
       fructose: 7.337
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.524
-      gos_g: 0.342
+      fructan_g: 0.538
+      gos_g: 0.341
       excessFructose_g: 1.1
       lactose_g: 0
       sorbitol_g: 0
@@ -195,8 +197,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

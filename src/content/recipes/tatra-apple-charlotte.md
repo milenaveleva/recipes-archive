@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -117,15 +117,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1721
+    energyKcal: 410
+    energyKj: 1713
     protein_g: 7.1
-    fat_g: 14.1
-    satFat_g: 2.1
+    fat_g: 14
+    satFat_g: 2.3
     carbs_g: 69.1
     fiber_g: 9.8
     sugar_g: 34.5
-    sodium_mg: 91
+    sodium_mg: 90
     availableCarb_g: 57.8
   glycemic:
     gi: 56
@@ -148,19 +148,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.3
-    nr: 29
-    lim: 10.7
+    nrf: 18.5
+    nr: 29.5
+    lim: 11
     penalties:
-      satFat: 2.6
+      satFat: 2.8
       freeSugar: 7.2
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "apples"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -169,7 +169,7 @@ nutrition:
     manganese: 81
     copper: 26
     selenium: 21
-    vitE: 18
+    vitE: 19
     phosphorus: 17
     thiamin: 16
     magnesium: 15
@@ -180,26 +180,26 @@ nutrition:
     vitB6: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 53.107
+    load: 54.38
     ratios:
       oligos: 1.692
       fructose: 49.442
-      polyols: 2.813
+      polyols: 4.086
       lactose: 0.013
     perServing:
       fructan_g: 0.362
       gos_g: 0.146
       excessFructose_g: 7.416
       lactose_g: 0.013
-      sorbitol_g: 0.563
+      sorbitol_g: 0.817
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -208,9 +208,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

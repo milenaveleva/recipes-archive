@@ -45,8 +45,8 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: olive oil
-    grams: 35
-    fdcId: 171413
+    grams: 33.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 120 g pumpkin purée
@@ -87,11 +87,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 484
-    energyKj: 2024
+    energyKcal: 480
+    energyKj: 2010
     protein_g: 13.9
-    fat_g: 32.5
-    satFat_g: 4.5
+    fat_g: 31.9
+    satFat_g: 4.7
     carbs_g: 39.1
     fiber_g: 9.3
     sugar_g: 6.8
@@ -117,23 +117,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.1
-    nr: 44.1
-    lim: 5
+    nrf: 39.5
+    nr: 44.7
+    lim: 5.3
     penalties:
-      satFat: 4.6
+      satFat: 4.9
       freeSugar: 0.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 32
-      - name: "chickpeas"
-        pct: 32
       - name: "tahini"
-        pct: 29
+        pct: 31
+      - name: "chickpeas"
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -142,18 +142,19 @@ nutrition:
     folate: 66
     vitA: 52
     thiamin: 45
+    vitE: 26
     phosphorus: 26
-    vitE: 24
     iron: 24
     zinc: 23
     pantothenicAcid: 22
-    vitK: 20
+    vitK: 19
     riboflavin: 19
     vitB6: 19
     magnesium: 18
     niacin: 15
     calcium: 12
     potassium: 12
+    selenium: 10
   processing:
     minimallyProcessedPct: 95.8
     ultraProcessedPct: 0
@@ -163,16 +164,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.581
+    load: 9.586
     ratios:
       oligos: 8.095
-      fructose: 0.122
+      fructose: 0.131
       polyols: 2.851
       lactose: 0
     perServing:
       fructan_g: 1.319
       gos_g: 0.882
-      excessFructose_g: 0.018
+      excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.57

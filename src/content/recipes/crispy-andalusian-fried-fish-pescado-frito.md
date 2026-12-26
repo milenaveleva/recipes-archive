@@ -55,7 +55,7 @@ ingredients:
     milliliters: 300
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.2
+    eatenFraction: 0.178
     cooking: fried
   - raw: 4 tbsp plain Greek yogurt
     group: Garlic dip
@@ -83,7 +83,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 lemons (juice of half for the dip, the rest in wedges)
@@ -107,11 +107,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1357
-    protein_g: 29.8
-    fat_g: 19
-    satFat_g: 2.4
+    energyKcal: 307
+    energyKj: 1283
+    protein_g: 28.5
+    fat_g: 17.5
+    satFat_g: 2.3
     carbs_g: 9.5
     fiber_g: 1.4
     sugar_g: 1
@@ -132,24 +132,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 6
     band: moderate
-    nrf: 44.3
-    nr: 49.6
-    lim: 5.3
+    nrf: 42.2
+    nr: 47.7
+    lim: 5.5
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0.2
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 38
+        pct: 36
       - name: "cod fillet"
         pct: 35
       - name: "whole-wheat flour"
@@ -157,8 +157,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 48
     vitK: 37
+    vitE: 36
     manganese: 20
     magnesium: 14
     potassium: 14
@@ -171,29 +171,29 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.093
+    load: 2.198
     ratios:
       oligos: 1.84
       fructose: 0.116
       polyols: 0
-      lactose: 0.391
+      lactose: 0.6
     perServing:
       fructan_g: 0.375
       gos_g: 0.041
       excessFructose_g: 0.017
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

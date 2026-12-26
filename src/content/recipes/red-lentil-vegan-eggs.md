@@ -127,24 +127,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 648
-    protein_g: 8.8
+    energyKcal: 147
+    energyKj: 616
+    protein_g: 8.6
     fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 27.1
+    carbs_g: 26.3
     fiber_g: 4
-    sugar_g: 3.2
+    sugar_g: 3.1
     sodium_mg: 214
-    availableCarb_g: 23.1
+    availableCarb_g: 22.3
   glycemic:
     gi: 42
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -152,24 +152,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.4
-    nr: 45.3
-    lim: 6.8
+    nrf: 40.2
+    nr: 47.5
+    lim: 7.2
     penalties:
-      satFat: 0.8
+      satFat: 0.9
       freeSugar: 0
-      sodium: 6
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 67
+        pct: 65
       - name: "oat milk"
         pct: 18
       - name: "chickpea flour"
@@ -185,22 +185,22 @@ nutrition:
     folate: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 82.4
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 81.5
+    ultraProcessedPct: 18.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.644
+    load: 3.404
     ratios:
-      oligos: 3.505
-      fructose: 0.271
-      polyols: 0.006
+      oligos: 3.265
+      fructose: 0.272
+      polyols: 0.007
       lactose: 0
     perServing:
-      fructan_g: 0.508
+      fructan_g: 0.436
       gos_g: 0.433
       excessFructose_g: 0.041
       lactose_g: 0
@@ -211,7 +211,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

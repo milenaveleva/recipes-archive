@@ -173,24 +173,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1305
+    energyKcal: 317
+    energyKj: 1327
     protein_g: 11.9
     fat_g: 13.9
     satFat_g: 1.6
-    carbs_g: 40.9
-    fiber_g: 8.4
-    sugar_g: 26.7
+    carbs_g: 40.8
+    fiber_g: 9.3
+    sugar_g: 25.5
     sodium_mg: 47
-    availableCarb_g: 32.5
+    availableCarb_g: 31.6
   glycemic:
-    gi: 50
-    gl: 16
+    gi: 49
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -3
@@ -198,19 +198,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 48.3
-    nr: 55.6
-    lim: 7.4
+    nrf: 48.6
+    nr: 55.7
+    lim: 7.1
     penalties:
       satFat: 2.6
-      freeSugar: 4.1
-      sodium: 0.7
+      freeSugar: 3.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "soy milk"
@@ -240,24 +240,24 @@ nutrition:
     pantothenicAcid: 13
     vitE: 12
   processing:
-    minimallyProcessedPct: 84.7
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 85
+    ultraProcessedPct: 15
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.458
+    load: 10.465
     ratios:
-      oligos: 4.042
-      fructose: 8.168
+      oligos: 4.052
+      fructose: 8.17
       polyols: 0.267
       lactose: 0.004
     perServing:
       fructan_g: 0.375
-      gos_g: 0.827
-      excessFructose_g: 1.225
+      gos_g: 0.83
+      excessFructose_g: 1.226
       lactose_g: 0.004
       sorbitol_g: 0.053
       mannitol_g: 0

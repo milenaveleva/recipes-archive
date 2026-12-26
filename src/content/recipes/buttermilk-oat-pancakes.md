@@ -64,7 +64,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 1½ tsp honey
@@ -96,21 +96,21 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1090
-    protein_g: 6.4
-    fat_g: 11
+    energyKcal: 253
+    energyKj: 1057
+    protein_g: 6.2
+    fat_g: 10.8
     satFat_g: 1.4
-    carbs_g: 35.4
-    fiber_g: 3
-    sugar_g: 4.6
+    carbs_g: 34.2
+    fiber_g: 2.9
+    sugar_g: 4.5
     sodium_mg: 243
-    availableCarb_g: 32.4
+    availableCarb_g: 31.3
   glycemic:
     gi: 62
-    gl: 20
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
@@ -127,46 +127,52 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.1
-    nr: 27.4
-    lim: 8.3
+    nrf: 17.6
+    nr: 26.1
+    lim: 8.5
     penalties:
       satFat: 2.7
       freeSugar: 1.6
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 36
+        pct: 34
       - name: "canola oil"
-        pct: 24
+        pct: 25
       - name: "brown rice flour"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 27
-    vitE: 13
-    magnesium: 13
-    phosphorus: 11
+    manganese: 56
+    phosphorus: 17
+    copper: 16
+    thiamin: 12
+    magnesium: 12
+    vitE: 11
+    pantothenicAcid: 11
+    vitB6: 10
+    zinc: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 89.2
+    ultraProcessedPct: 10.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.215
+    load: 1.233
     ratios:
-      oligos: 0.746
+      oligos: 0.782
       fructose: 0.842
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.115
-      gos_g: 0.109
+      fructan_g: 0.127
+      gos_g: 0.107
       excessFructose_g: 0.126
       lactose_g: 0
       sorbitol_g: 0
@@ -185,8 +191,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

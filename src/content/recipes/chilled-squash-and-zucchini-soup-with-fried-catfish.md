@@ -115,8 +115,8 @@ ingredients:
     quantity: 6.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 91.3
-    fdcId: 171413
+    grams: 87.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: vegetable oil, for deep frying
@@ -135,52 +135,52 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2652
-    protein_g: 23.3
-    fat_g: 41.3
-    satFat_g: 6.9
-    carbs_g: 45.5
-    fiber_g: 5.3
-    sugar_g: 10.3
-    sodium_mg: 1162
-    availableCarb_g: 40.2
+    energyKcal: 616
+    energyKj: 2577
+    protein_g: 22.2
+    fat_g: 40.3
+    satFat_g: 7.2
+    carbs_g: 43.5
+    fiber_g: 5
+    sugar_g: 9.6
+    sodium_mg: 1161
+    availableCarb_g: 38.5
   glycemic:
     gi: 45
-    gl: 18
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 30
+    measuredGiPct: 28
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 33.9
-    nr: 47.6
-    lim: 13.7
+    nrf: 34.4
+    nr: 48.6
+    lim: 14.3
     penalties:
-      satFat: 5.5
+      satFat: 5.8
       freeSugar: 0.2
-      sodium: 8
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "catfish fillet"
-        pct: 19
-      - name: "cornmeal"
+        pct: 18
+      - name: "vegetable oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -188,9 +188,9 @@ nutrition:
     vitB12: 98
     vitA: 73
     vitC: 47
-    vitE: 45
-    vitK: 37
+    vitE: 47
     vitB6: 37
+    vitK: 36
     riboflavin: 29
     niacin: 29
     pantothenicAcid: 29
@@ -204,10 +204,10 @@ nutrition:
     folate: 16
     choline: 16
     zinc: 14
-    iron: 13
+    iron: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 97.2
+    minimallyProcessedPct: 97
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,17 +215,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.053
+    load: 16.231
     ratios:
-      oligos: 10.11
+      oligos: 10.117
       fructose: 2.625
       polyols: 8.047
-      lactose: 0.652
+      lactose: 1
     perServing:
-      fructan_g: 1.92
-      gos_g: 0.102
+      fructan_g: 1.919
+      gos_g: 0.105
       excessFructose_g: 0.394
-      lactose_g: 0.652
+      lactose_g: 1
       sorbitol_g: 0
       mannitol_g: 1.609
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -235,7 +235,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

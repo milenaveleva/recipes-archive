@@ -95,24 +95,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1404
+    energyKcal: 326
+    energyKj: 1363
     protein_g: 1
     fat_g: 1.6
     satFat_g: 0.1
-    carbs_g: 82.6
+    carbs_g: 77.1
     fiber_g: 0.6
-    sugar_g: 66.6
+    sugar_g: 64.1
     sodium_mg: 39
-    availableCarb_g: 82
+    availableCarb_g: 76.6
   glycemic:
-    gi: 47
-    gl: 38
+    gi: 49
+    gl: 37
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 72
   nutriScore:
     grade: C
     points: 5
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -29.4
-    nr: 11
-    lim: 40.4
+    nrf: -28.7
+    nr: 11.4
+    lim: 40
     penalties:
       satFat: 0.2
-      freeSugar: 39.7
+      freeSugar: 39.3
       sodium: 0.5
     coverage: 0.5
     energySources:
       - name: "red grape juice"
-        pct: 46
+        pct: 48
       - name: "cranberry juice"
-        pct: 35
+        pct: 30
       - name: "raw honey"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,7 +149,7 @@ nutrition:
     copper: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 54.1
+    minimallyProcessedPct: 51.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

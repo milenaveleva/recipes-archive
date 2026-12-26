@@ -25,6 +25,8 @@ export interface FoodRecord {
   src?: string[];
   /** Per-100g nutrients. */
   n: NutrientVector;
+  /** 'AOAC 2011.25' when `n.fiber_g` is fibre by that method (it counts resistant starch and low-molecular-weight fibre), absent for the classic AOAC 985.29/991.43 methods. */
+  fiberMethod?: string;
   /** Named portion weights (e.g. "1 large" egg → 50 g) for count units. */
   portions?: { label: string; grams: number }[];
   /**
@@ -49,6 +51,8 @@ export interface FoodMatch {
   confidence: MatchConfidence;
   /** The rank key the list is ordered by (score plus the rank-only adjustments). */
   rank?: number;
+  /** The food is another form or part than the line names (an oil, a drink, a pasta, a yolk …). */
+  otherForm?: boolean;
 }
 
 // Preparation/quantity words that carry no identity — dropped before scoring so
@@ -71,7 +75,7 @@ const STOP = new Set([
 // to the relaxed pass. searchFoods retries requiring only the non-optional tokens.
 // "unsweetened" and "plain" are the same kind of descriptor: most plain foods (gelatin, nuts,
 // chestnut purée) never say it.
-const OPTIONAL = new Set(['whole', 'unsweetened', 'plain']);
+const OPTIONAL = new Set(['whole', 'unsweetened', 'plain', 'gluten', 'free', 'aged']);
 // NB: words that distinguish one food from another (e.g. "smoked", "toasted",
 // colours, "sweet") are NOT stopwords — they are identity, and under the
 // all-tokens-required rule they correctly steer "smoked salmon" to the smoked
@@ -176,14 +180,23 @@ function tokenize(s: string): string[] {
     // "(ghee)", "(sake)", "(pak-choi)" — is kept; it's often the only token a user
     // searches by, and USDA does not always put the identity before the parens.
     .replace(/\((?:includes|may contain)[^)]*\)/g, ' ')
+    // How a record was compiled or sourced names no identity either ("Bread, whole-wheat,
+    // commercially prepared", "Tomatoes, red, ripe, raw, year round average").
+    .replace(/\b(?:commercially prepared|year round average)\b/g, ' ')
     .split(/[^a-z]+/)
     .filter((w) => w.length > 1 && !STOP.has(w))
     .map(stem)
     .map((w) => SYNONYMS.get(w) ?? w);
 }
 
+/** USDA class words a description may open with before the food's own name. */
+const CLASS_PREFIX = new Set(['nut', 'spice', 'seed', 'cereal', 'beverage']);
+
+/** "Lemons, raw, without peel": the word after "without" names what the record leaves out. */
+const WITHOUT_PART = /\bwithout\s+([a-z]+)/gi;
+
 function scoreMatch(queryTokens: string[], food: FoodRecord, requireAll: boolean): number {
-  const desc = tokenize(food.description);
+  const desc = tokenize(food.description.replace(WITHOUT_PART, ' '));
   if (!desc.length || !queryTokens.length) return 0;
   const descSet = new Set(desc);
   let matched = 0; // exact token matches
@@ -216,7 +229,9 @@ function scoreMatch(queryTokens: string[], food: FoodRecord, requireAll: boolean
   // USDA descriptions lead with the food's identity ("Apples, raw" vs
   // "Croissants, apple"), so a leading-token match strongly favours the base
   // food over a product that merely contains it — essential at full-dataset scale.
-  const leads = desc[0] === qHead ? 0.3 : 0;
+  // A record filed under its class ("Nuts, cashew nuts", "Spices, pepper, black") leads with
+  // the food named right after the class word.
+  const leads = desc[0] === qHead || (CLASS_PREFIX.has(desc[0]) && desc[1] === qHead) ? 0.3 : 0;
   // Uncapped: returned so the caller can tie-break by the TRUE score among
   // candidates whose displayed score saturates at 1 — the precision term then
   // favours a focused name ("Beets", raw 1.15) over one that merely leads with
@@ -239,7 +254,18 @@ function scoreMatch(queryTokens: string[], food: FoodRecord, requireAll: boolean
  *   - a fresh or raw plant record for a line that asks for a dried, ground or powdered one,
  *     which instead favours the dried record ("dried thyme" → "Spices, thyme, dried").
  */
-const FORM_WORDS = /\b(noodles?|flour|starch|paste|butter|meal|powder|juices?|oil|sauce|chips|leaves|leaf|greens|tops|peel|sprouts?|concentrate|puree|jam|jelly|syrup|glaze|nectar|cones?|soup|liquid|pickled?|seeds?|bran|germ|crackers?|bread|cake|pie|muffins?)\b/g;
+const FORM_WORDS = /\b(noodles?|pasta|flour|starch|paste|butter|meal|powder|juices?|oil|sauce|pesto|chips|leaves|leaf|greens|tops|peel|sprouts?|concentrate|puree|jam|jelly|syrup|glaze|nectar|cones?|soup|liquid|pickled?|seeds?|bran|germ|crackers?|bread|crumbs|breadcrumbs|croutons?|pita|naan|bagels?|tortillas?|cake|pie|muffins?|drinks?|beverages?|yolks?)\b/g;
+/** A pasta shape names pasta ("whole-wheat penne" → "Pasta, whole-wheat, dry"). */
+const PASTA_SHAPE = /\b(penne|spaghetti|orzo|tagliatelle|fusilli|macaroni|linguine|lasagn[ae]|rigatoni|farfalle|fettuccine|pappardelle|conchiglie|rotini|ziti|vermicelli|capellini|bucatini|orecchiette|gemelli|ditalini|cavatappi|paccheri|tortiglioni|elbows?)\b/;
+/**
+ * A part of a plant a line may name with the food ("pomegranate seeds", "celery leaves"), or the
+ * powder a ground spice is ("chipotle powder" → "Spices, chipotle chile, ground").
+ */
+const PART_WORDS = /\b(seeds?|leaves|leaf|arils?|kernels?|pods?|florets?|powder)\b/g;
+/** An egg white record ("Egg, white, raw") — a part of the egg, not the colour of a food. */
+const EGG_WHITE = /\beggs?,? whites?\b/;
+/** A record a table compiles as the average of the food's varieties ("…, year round average"). */
+const VARIETY_AVERAGE = /\byear round average\b/;
 /** A skin-only record ("Potatoes, raw, skin"), or one without the skin the plain food keeps. */
 const SKIN_PART = /(?<!\b(?:with|and|includes) )\bskins?\b/;
 const STATE_WORDS = /\b(cooked|boiled|canned|fried|roasted|toasted|baked|stewed|sauteed|steamed|drained|microwaved|frozen|dehydrated|dried|sweetened|candied|salted|with salt)\b/g;
@@ -257,17 +283,42 @@ function words(text: string, re: RegExp): Set<string> {
   return new Set([...text.matchAll(re)].map((m) => m[1].replace(/s$/, '')));
 }
 
+/**
+ * Whether a food is another form or part of the food than the line names: it carries a form
+ * word (oil, drink, pasta, flour, yolk …) the line does not, or is an egg white for a line
+ * that names no white.
+ */
+export function namesOtherForm(queryText: string, food: FoodRecord): boolean {
+  const d = food.description.toLowerCase().replace(/\((?:includes|may contain)[^)]*\)/g, ' ').replace(WITHOUT_PART, ' ');
+  const q = queryText;
+  const qForms = words(q.replace(WHOLE_FOOD_PHRASE, ' '), FORM_WORDS);
+  // A ground spice is usually the ground seed ("ground caraway" → "Spices, caraway seed").
+  if (DRY_QUERY.test(q) && /^spices\b/.test(d)) qForms.add('seed');
+  if (PASTA_SHAPE.test(q)) qForms.add('pasta');
+  if ([...words(d.replace(WHOLE_FOOD_PHRASE, ' '), FORM_WORDS)].some((w) => !qForms.has(w))) return true;
+  return EGG_WHITE.test(d) && !/\bwhites?\b/.test(q);
+}
+
+/**
+ * Rank penalty of a food that is another form than the line names. It outweighs every other
+ * rank term together (leading word, precision, a weighable record), so a red chilli never ranks
+ * a chili oil above the fresh pod, nor "cashews" a cashew drink; the other form still lists as a
+ * candidate when nothing else matches.
+ */
+const OTHER_FORM_PENALTY = 0.45;
+
 /** Rank adjustment of a food for a query (the line's item and note text, lowercase). */
 function formAdjust(queryText: string, food: FoodRecord): number {
   const d = food.description.toLowerCase().replace(/\((?:includes|may contain)[^)]*\)/g, ' ');
   const q = queryText;
   let adj = 0;
-  const qForms = words(q.replace(WHOLE_FOOD_PHRASE, ' '), FORM_WORDS);
-  // A ground spice is usually the ground seed ("ground caraway" → "Spices, caraway seed").
-  if (DRY_QUERY.test(q) && /^spices\b/.test(d)) qForms.add('seed');
-  if ([...words(d.replace(WHOLE_FOOD_PHRASE, ' '), FORM_WORDS)].some((w) => !qForms.has(w))) adj -= 0.25;
+  if (namesOtherForm(q, food)) adj -= OTHER_FORM_PENALTY;
+  // With no variety named, the table's average of the varieties is the plain food.
+  if (VARIETY_AVERAGE.test(d)) adj += 0.05;
   // The line asks for the peel or skin ("lemon zest") and the record leaves it out.
-  if (/\bwithout (peel|skin)\b/.test(d) && (qForms.has('peel') || /\bskins?\b/.test(q))) adj -= 0.25;
+  if (/\bwithout (peel|skin)\b/.test(d) && (/\bpeel\b/.test(q) || /\bskins?\b/.test(q))) adj -= 0.25;
+  // The line asks for the peel and the record is the flesh only.
+  if (/\bflesh only\b/.test(d) && /\bpeel\b/.test(q)) adj -= 0.25;
   if (SKIN_PART.test(d) && !SKIN_PART.test(q)) adj -= 0.1;
   // A flavour or a stand-in the line does not name: the plain food is meant.
   const afterIdentity = d.split(',').slice(1).join(',');
@@ -285,6 +336,8 @@ function formAdjust(queryText: string, food: FoodRecord): number {
   const dStates = /\bjuice\b/.test(d) && /\bjuice\b/.test(q) ? d.replace(/\bcanned or bottled\b/g, ' ') : d;
   const extraStates = [...words(dStates.replace(/\b(?:not |un)sweetened\b|\bunsalted\b/g, ' '), STATE_WORDS)].filter((w) => !qStates.has(w) && !(w === 'dried' && (DRY_QUERY.test(q) || !driedIsForm)));
   adj -= Math.min(0.2, extraStates.length * 0.1);
+  // A line asking for the fresh food takes no dried, ground or spice record ("fresh ginger").
+  if (/\bfresh\b/.test(q) && !DRY_QUERY.test(q) && DRY_FOOD.test(d)) adj -= 0.3;
   if (DRY_QUERY.test(q)) {
     if (DRY_FOOD.test(d)) adj += 0.1;
     else adj -= /\bfresh\b/.test(d) || (PLANT_CATEGORY.test(food.category ?? '') && /\b(raw|root)\b/.test(d)) ? 0.3 : 0.15;
@@ -347,7 +400,7 @@ export function searchFoods(
       .map((food) => {
         const raw = scoreMatch(tokens, food, requireAll);
         const score = Math.min(1, raw); // displayed score + confidence basis, capped to 0..1
-        if (score === 0) return { food, score, raw, ranked: 0 };
+        if (score === 0) return { food, score, raw, ranked: 0, otherForm: false };
         // Small rank-only tie-breaker toward foods we hold curated data for, so a
         // common ingredient lands on its better-documented food among equally-good
         // matches. Gated on a non-low score so a weak curated match can't leapfrog
@@ -359,7 +412,7 @@ export function searchFoods(
           const desc = new Set(tokenize(food.description));
           ranked += 0.05 * steer.filter((t) => desc.has(t)).length;
         }
-        return { food, score, raw, ranked };
+        return { food, score, raw, ranked, otherForm: namesOtherForm(queryText, food) };
       })
       .filter((m) => m.score > 0)
       // Tie-break deterministically so selection never depends on the dataset's
@@ -401,6 +454,12 @@ export function searchFoods(
     ranked = byItem.length ? byItem : rank([...noteTokens, ...itemTokens], false);
   }
   if (!ranked.length) ranked = rank(itemTokens, true);
+  // When every food carrying all the item's words is another form ("red lentils, dry" finds only
+  // "Pasta, red lentil, dry"), the foods carrying its identity words alone compete with them.
+  if (ranked.length && ranked.every((m) => m.otherForm)) {
+    const required = itemTokens.filter((t) => !OPTIONAL.has(t));
+    if (required.length) ranked = mergeRanked(ranked, rank(required, true, noteTokens));
+  }
   // Soft-optional retry: a descriptor like "whole" ("whole onion") ranked in the passes
   // above (so "whole wheat" already preferred the whole-grain food) but no base food
   // carries it. Before relaxing to a partial match, require only the identity tokens so
@@ -415,8 +474,22 @@ export function searchFoods(
     const firstTokens = rest.length ? tokenize(aliasQuery(first)) : [];
     if (firstTokens.length) ranked = rank(firstTokens, true);
   }
+  // A line naming a part of the food ("pomegranate seeds", "celery leaves") that no record
+  // carries together with the food matches the food itself before any partial match.
+  if (!ranked.length) {
+    const parts = words(queryText, PART_WORDS);
+    const identity = itemTokens.filter((t) => !parts.has(t.replace(/s$/, '')));
+    if (identity.length && identity.length < itemTokens.length) ranked = rank(identity, true);
+  }
   if (!ranked.length) ranked = rank(itemTokens, false);
-  return ranked.slice(0, limit).map(({ food, score, ranked: rank }) => ({ food, score, confidence: confidenceFor(score), rank }));
+  return ranked.slice(0, limit).map(({ food, score, ranked: rank, otherForm }) => ({ food, score, confidence: confidenceFor(score), rank, otherForm }));
+}
+
+type Ranked = { food: FoodRecord; score: number; raw: number; ranked: number; otherForm: boolean };
+/** Two ranked lists as one, each food once, in rank order. */
+function mergeRanked(a: Ranked[], b: Ranked[]): Ranked[] {
+  const seen = new Set(a.map((m) => m.food));
+  return [...a, ...b.filter((m) => !seen.has(m.food))].sort((x, y) => y.ranked - x.ranked || y.raw - x.raw || (y.food.fdcId ?? 0) - (x.food.fdcId ?? 0));
 }
 
 /** The per-100g nutrient vector for a matched food. */

@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -92,24 +92,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 798
-    energyKj: 3340
+    energyKcal: 796
+    energyKj: 3332
     protein_g: 24.9
     fat_g: 48.7
-    satFat_g: 8.7
-    carbs_g: 73
+    satFat_g: 9.1
+    carbs_g: 70.5
     fiber_g: 11.5
-    sugar_g: 6.7
-    sodium_mg: 355
-    availableCarb_g: 61.3
+    sugar_g: 6.6
+    sodium_mg: 354
+    availableCarb_g: 58.8
   glycemic:
     gi: 46
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: 0
@@ -124,11 +124,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23
-    nr: 30.5
-    lim: 7.5
+    nrf: 22.3
+    nr: 30.1
+    lim: 7.8
     penalties:
-      satFat: 5.4
+      satFat: 5.7
       freeSugar: 0.1
       sodium: 1.9
     coverage: 1
@@ -136,7 +136,7 @@ nutrition:
       - name: "whole-wheat tagliatelle"
         pct: 35
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "walnuts"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -144,25 +144,25 @@ nutrition:
   micronutrients:
     manganese: 153
     selenium: 126
-    copper: 98
+    copper: 99
     phosphorus: 42
     zinc: 38
     magnesium: 37
     thiamin: 36
     niacin: 33
     folate: 33
-    vitE: 29
     vitB6: 28
+    vitE: 26
     calcium: 26
     riboflavin: 24
     pantothenicAcid: 24
-    iron: 22
+    iron: 21
     vitC: 18
     potassium: 15
-    vitK: 14
+    vitK: 13
     vitB12: 12
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -170,19 +170,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.433
+    load: 7.587
     ratios:
       oligos: 6.636
-      fructose: 0.565
-      polyols: 1
-      lactose: 0.03
+      fructose: 1.724
+      polyols: 0
+      lactose: 0.18
     perServing:
       fructan_g: 1.207
       gos_g: 0.217
-      excessFructose_g: 0.085
-      lactose_g: 0.03
+      excessFructose_g: 0.259
+      lactose_g: 0.18
       sorbitol_g: 0
-      mannitol_g: 0.2
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

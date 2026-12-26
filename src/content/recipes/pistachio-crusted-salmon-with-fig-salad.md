@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground white pepper
@@ -107,21 +107,21 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 846
-    energyKj: 3540
-    protein_g: 48.5
-    fat_g: 63.3
-    satFat_g: 11.8
-    carbs_g: 21.4
-    fiber_g: 4.6
-    sugar_g: 10.4
-    sodium_mg: 306
-    availableCarb_g: 16.8
+    energyKcal: 719
+    energyKj: 3007
+    protein_g: 46.5
+    fat_g: 50.4
+    satFat_g: 9.8
+    carbs_g: 22.1
+    fiber_g: 4.7
+    sugar_g: 10.8
+    sodium_mg: 307
+    availableCarb_g: 17.4
   glycemic:
     gi: 36
     gl: 6
@@ -129,7 +129,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 75
   nutriScore:
     grade: B
     points: 1
@@ -137,73 +137,73 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
-    nr: 36.4
-    lim: 8.8
+    score: 5
+    band: moderate
+    nrf: 35.1
+    nr: 44
+    lim: 8.9
     penalties:
-      satFat: 7
+      satFat: 6.8
       freeSugar: 0.2
-      sodium: 1.6
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 25
       - name: "shelled unsalted pistachios"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 230
-    niacin: 113
+    niacin: 114
     selenium: 96
     vitD: 88
-    vitB6: 85
-    vitE: 67
-    pantothenicAcid: 56
+    vitB6: 88
+    vitE: 66
+    pantothenicAcid: 57
     phosphorus: 50
     thiamin: 48
-    copper: 44
+    copper: 45
     riboflavin: 34
+    vitC: 31
     magnesium: 31
+    manganese: 31
     choline: 30
-    manganese: 30
     potassium: 27
     vitA: 22
     folate: 21
-    vitC: 19
     vitK: 17
+    zinc: 16
     calcium: 15
-    zinc: 15
     iron: 14
   processing:
-    minimallyProcessedPct: 94.8
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 3.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.741
+    load: 2.703
     ratios:
       oligos: 2.58
-      fructose: 0.092
-      polyols: 0.221
-      lactose: 0.008
+      fructose: 0.124
+      polyols: 0.076
+      lactose: 0.045
     perServing:
       fructan_g: 0.137
       gos_g: 0.616
-      excessFructose_g: 0.014
-      lactose_g: 0.008
-      sorbitol_g: 0.044
+      excessFructose_g: 0.019
+      lactose_g: 0.045
+      sorbitol_g: 0.015
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -218,7 +218,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

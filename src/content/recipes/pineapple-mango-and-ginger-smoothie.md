@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 776
+    energyKcal: 196
+    energyKj: 820
     protein_g: 2.3
     fat_g: 0.9
     satFat_g: 0.2
@@ -82,31 +82,31 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 9
     band: excellent
-    nrf: 111.3
-    nr: 122.5
-    lim: 11.1
+    nrf: 105.4
+    nr: 115.9
+    lim: 10.5
     penalties:
       satFat: 0.5
-      freeSugar: 10.5
+      freeSugar: 9.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chopped mango"
         pct: 53
       - name: "chopped pineapple"
-        pct: 44
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,16 +131,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.636
+    load: 12.624
     ratios:
       oligos: 0.002
-      fructose: 12.635
+      fructose: 12.623
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 5.054
+      excessFructose_g: 5.049
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -148,8 +148,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

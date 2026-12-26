@@ -93,19 +93,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1613
+    energyKcal: 380
+    energyKj: 1589
     protein_g: 14.1
     fat_g: 7.6
     satFat_g: 1
-    carbs_g: 69.3
+    carbs_g: 66.3
     fiber_g: 4.8
     sugar_g: 2.6
     sodium_mg: 303
-    availableCarb_g: 64
+    availableCarb_g: 61
   glycemic:
     gi: 49
-    gl: 32
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -125,19 +125,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 50.3
-    lim: 4.7
+    nrf: 46.3
+    nr: 51.1
+    lim: 4.8
     penalties:
       satFat: 1.3
       freeSugar: 0
-      sodium: 3.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 74
+        pct: 72
       - name: "tofu"
-        pct: 11
+        pct: 12
       - name: "sesame oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,7 +155,7 @@ nutrition:
     calcium: 13
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 88.1
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -163,24 +163,23 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.442
+    load: 4.418
     ratios:
       oligos: 3.874
-      fructose: 0.517
-      polyols: 0.567
+      fructose: 0.507
+      polyols: 0.528
       lactose: 0.053
     perServing:
       fructan_g: 0.665
       gos_g: 0.159
-      excessFructose_g: 0.077
+      excessFructose_g: 0.076
       lactose_g: 0.053
-      sorbitol_g: 0.113
+      sorbitol_g: 0.106
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

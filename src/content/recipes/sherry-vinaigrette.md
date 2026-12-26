@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 175.5
     milliliters: 192.2284
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 75 ml sherry vinegar
@@ -51,16 +51,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 828
+    energyKcal: 200
+    energyKj: 836
     protein_g: 0.1
     fat_g: 22.1
-    satFat_g: 3
+    satFat_g: 3.4
     carbs_g: 0.2
     fiber_g: 0.1
     sugar_g: 0.1
-    sodium_mg: 30
-    availableCarb_g: 0.1
+    sodium_mg: 29
+    availableCarb_g: 0.2
   glycemic:
     gi: 12
     gl: 0
@@ -71,33 +71,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: 3.5
-    nr: 11.9
-    lim: 8.3
+    nrf: 3.9
+    nr: 13.1
+    lim: 9.2
     penalties:
-      satFat: 7.7
+      satFat: 8.6
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 98
+        pct: 99
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 21
+    vitE: 24
     vitK: 11
   processing:
     minimallyProcessedPct: 100
@@ -126,7 +126,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

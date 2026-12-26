@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1326
+    energyKcal: 323
+    energyKj: 1352
     protein_g: 7.2
     fat_g: 17.5
     satFat_g: 3.8
@@ -110,20 +110,20 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.6
-    nr: 25
-    lim: 20.4
+    nrf: 4.5
+    nr: 24.5
+    lim: 20
     penalties:
-      satFat: 5.9
-      freeSugar: 13.5
+      satFat: 5.8
+      freeSugar: 13.2
       sodium: 1
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 30
-      - name: "egg yolks"
-        pct: 26
       - name: "honey"
+        pct: 27
+      - name: "egg yolks"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -140,15 +140,15 @@ nutrition:
     riboflavin: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 52.1
-    ultraProcessedPct: 47.9
+    minimallyProcessedPct: 52.8
+    ultraProcessedPct: 47.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.81
+    load: 9.811
     ratios:
       oligos: 1.607
       fructose: 8.998
@@ -168,6 +168,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -35,11 +35,11 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 425 g canned button mushrooms
@@ -69,19 +69,19 @@ ingredients:
     cooking: boiled
   - raw: 3 tbsp low-sodium soy sauce
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: low-sodium soy sauce
-    grams: 40.5
-    milliliters: 44.3604
+    grams: 54.8
+    milliliters: 60
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tbsp rice vinegar
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: rice vinegar
     grams: 60
-    milliliters: 44.3604
+    milliliters: 60
     fdcId: 81017016
     matchConfidence: high
     cooking: boiled
@@ -122,10 +122,10 @@ ingredients:
     cooking: boiled
   - raw: 3 tbsp warm water
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: warm water
-    grams: 44.4
-    milliliters: 44.3604
+    grams: 60.1
+    milliliters: 60
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -156,16 +156,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1040
-    protein_g: 17.6
-    fat_g: 11.5
-    satFat_g: 1.7
-    carbs_g: 25
-    fiber_g: 7.8
-    sugar_g: 8.8
-    sodium_mg: 1446
-    availableCarb_g: 17.1
+    energyKcal: 270
+    energyKj: 1129
+    protein_g: 17.5
+    fat_g: 12.5
+    satFat_g: 1.9
+    carbs_g: 24.6
+    fiber_g: 7.7
+    sugar_g: 8.7
+    sodium_mg: 1575
+    availableCarb_g: 16.9
   glycemic:
     gi: 34
     gl: 6
@@ -181,36 +181,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.6
-    nr: 65
+    score: 4
+    band: low
+    nrf: 28.9
+    nr: 60.3
     lim: 31.4
     penalties:
-      satFat: 3.4
-      freeSugar: 2.7
-      sodium: 25.3
+      satFat: 3.5
+      freeSugar: 2.5
+      sodium: 25.4
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 22
-      - name: "edamame"
-        pct: 15
+        pct: 21
       - name: "garlic-infused olive oil"
-        pct: 12
+        pct: 15
+      - name: "edamame"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 46
+    manganese: 48
     copper: 45
     calcium: 24
+    vitB6: 21
     folate: 21
-    vitB6: 20
     iron: 19
     riboflavin: 18
     zinc: 17
@@ -219,12 +219,12 @@ nutrition:
     vitC: 15
     phosphorus: 14
     selenium: 13
-    vitK: 11
-    potassium: 11
-    vitE: 10
+    vitK: 12
+    potassium: 12
+    vitE: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 55.3
+    minimallyProcessedPct: 52.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -232,16 +232,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.735
+    load: 8.742
     ratios:
-      oligos: 2.65
-      fructose: 2.637
+      oligos: 2.705
+      fructose: 2.617
       polyols: 4.773
       lactose: 0
     perServing:
-      fructan_g: 0.423
-      gos_g: 0.186
-      excessFructose_g: 0.396
+      fructan_g: 0.434
+      gos_g: 0.191
+      excessFructose_g: 0.393
       lactose_g: 0
       sorbitol_g: 0.103
       mannitol_g: 1.806
@@ -250,9 +250,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

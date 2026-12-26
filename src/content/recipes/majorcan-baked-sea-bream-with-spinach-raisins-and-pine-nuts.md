@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 4 cloves garlic
@@ -113,7 +113,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 ml vegetable broth
@@ -148,24 +148,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 914
-    energyKj: 3825
-    protein_g: 52.8
-    fat_g: 51.6
+    energyKcal: 901
+    energyKj: 3771
+    protein_g: 51
+    fat_g: 49
     satFat_g: 7.2
-    carbs_g: 67.5
-    fiber_g: 11.4
-    sugar_g: 19.3
-    sodium_mg: 368
-    availableCarb_g: 56.1
+    carbs_g: 69.5
+    fiber_g: 11.1
+    sugar_g: 20.4
+    sodium_mg: 366
+    availableCarb_g: 58.4
   glycemic:
     gi: 50
-    gl: 28
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -1
@@ -173,15 +173,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 56.8
-    nr: 62.6
+    nrf: 59.3
+    nr: 65.1
     lim: 5.8
     penalties:
       satFat: 4
@@ -190,9 +190,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
-        pct: 31
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "potatoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,18 +201,18 @@ nutrition:
     vitK: 565
     vitB12: 224
     manganese: 132
-    vitC: 120
+    vitC: 126
     niacin: 118
     vitB6: 105
     copper: 80
+    vitE: 71
+    potassium: 66
     phosphorus: 65
-    potassium: 65
-    vitE: 63
-    magnesium: 63
     folate: 62
-    vitA: 55
+    magnesium: 62
+    vitA: 61
     thiamin: 44
-    iron: 44
+    iron: 42
     riboflavin: 38
     zinc: 32
     pantothenicAcid: 31
@@ -229,14 +229,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.47
+    load: 19.477
     ratios:
-      oligos: 16.18
+      oligos: 16.187
       fructose: 6.58
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.112
+      fructan_g: 3.113
       gos_g: 0.161
       excessFructose_g: 0.987
       lactose_g: 0

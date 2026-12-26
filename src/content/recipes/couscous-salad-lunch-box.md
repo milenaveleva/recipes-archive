@@ -28,9 +28,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: extra virgin olive oil
-    grams: 5
+    grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 50 g canned sweetcorn, drained
@@ -113,24 +113,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 672
-    energyKj: 2810
-    protein_g: 31.9
-    fat_g: 24.1
+    energyKcal: 656
+    energyKj: 2745
+    protein_g: 31.3
+    fat_g: 23.5
     satFat_g: 12
-    carbs_g: 86.6
-    fiber_g: 9.1
-    sugar_g: 8.7
+    carbs_g: 84.4
+    fiber_g: 9.3
+    sugar_g: 8.6
     sodium_mg: 1123
-    availableCarb_g: 77.5
+    availableCarb_g: 75.1
   glycemic:
     gi: 57
-    gl: 44
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 1
@@ -143,21 +143,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 36.4
-    lim: 16.2
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 37.2
+    lim: 16.6
     penalties:
-      satFat: 9
+      satFat: 9.2
       freeSugar: 0
-      sodium: 7.3
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "whole-wheat couscous"
         pct: 42
       - name: "feta"
-        pct: 16
+        pct: 17
       - name: "sliced Edam"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,7 +184,7 @@ nutrition:
     potassium: 18
     vitE: 11
   processing:
-    minimallyProcessedPct: 62.9
+    minimallyProcessedPct: 61.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,11 +192,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.384
+    load: 6.5
     ratios:
       oligos: 5.262
       fructose: 1.533
-      polyols: 0.697
+      polyols: 0.929
       lactose: 0.012
     perServing:
       fructan_g: 1.079
@@ -204,7 +204,7 @@ nutrition:
       excessFructose_g: 0.23
       lactose_g: 0.012
       sorbitol_g: 0.179
-      mannitol_g: 0.1
+      mannitol_g: 0.007
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

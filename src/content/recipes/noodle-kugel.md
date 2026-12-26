@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 6 eggs, at room temperature
@@ -95,16 +95,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 756
-    protein_g: 8.5
+    energyKcal: 176
+    energyKj: 736
+    protein_g: 8.4
     fat_g: 4.1
     satFat_g: 1
-    carbs_g: 29.6
+    carbs_g: 27.9
     fiber_g: 3
-    sugar_g: 8.2
+    sugar_g: 7.5
     sodium_mg: 86
-    availableCarb_g: 26.6
+    availableCarb_g: 24.9
   glycemic:
     gi: 51
     gl: 13
@@ -112,7 +112,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: 0
@@ -126,12 +126,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 31.7
-    lim: 8.6
+    nrf: 23.5
+    nr: 32.4
+    lim: 8.8
     penalties:
-      satFat: 2.8
-      freeSugar: 3.7
+      satFat: 2.9
+      freeSugar: 3.8
       sodium: 2.1
     coverage: 1
     energySources:
@@ -152,8 +152,8 @@ nutrition:
     zinc: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 85.3
+    ultraProcessedPct: 4.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -181,7 +181,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

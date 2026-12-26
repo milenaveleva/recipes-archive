@@ -32,7 +32,7 @@ ingredients:
     note: 6 tbsp for the pastry, 1 tbsp for the filling
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 117 g honey (55 g for the pastry, 40 g for the filling, 22 g for the jelly)
@@ -152,7 +152,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 50 g fresh raspberries
@@ -184,16 +184,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1083
+    energyKcal: 256
+    energyKj: 1070
     protein_g: 8.4
-    fat_g: 15
-    satFat_g: 3.9
-    carbs_g: 23.9
-    fiber_g: 3.4
-    sugar_g: 12.4
+    fat_g: 14.9
+    satFat_g: 4
+    carbs_g: 23
+    fiber_g: 3.1
+    sugar_g: 11.9
     sodium_mg: 25
-    availableCarb_g: 20.5
+    availableCarb_g: 19.9
   glycemic:
     gi: 59
     gl: 12
@@ -201,7 +201,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 4
@@ -209,53 +209,54 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 32.4
-    lim: 13.8
+    nrf: 19.2
+    nr: 33.3
+    lim: 14.1
     penalties:
-      satFat: 7.5
-      freeSugar: 5.9
+      satFat: 7.8
+      freeSugar: 5.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "quark"
         pct: 21
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 41
-    vitE: 19
+    vitE: 20
     copper: 16
     vitK: 11
+    vitC: 10
   processing:
-    minimallyProcessedPct: 85.2
-    ultraProcessedPct: 14.8
+    minimallyProcessedPct: 85
+    ultraProcessedPct: 15
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.823
+    load: 11.656
     ratios:
       oligos: 1.179
-      fructose: 3.288
+      fructose: 3.122
       polyols: 7.398
       lactose: 1.095
     perServing:
       fructan_g: 0.157
       gos_g: 0.151
-      excessFructose_g: 0.493
+      excessFructose_g: 0.468
       lactose_g: 1.095
       sorbitol_g: 1.476
       mannitol_g: 0.004

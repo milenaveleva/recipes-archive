@@ -79,16 +79,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1155
+    energyKcal: 284
+    energyKj: 1187
     protein_g: 4.6
     fat_g: 23.3
     satFat_g: 4.4
-    carbs_g: 16.8
-    fiber_g: 8.7
+    carbs_g: 19.5
+    fiber_g: 11.4
     sugar_g: 5.9
     sodium_mg: 25
-    availableCarb_g: 7.9
+    availableCarb_g: 8
   glycemic:
     gi: 18
     gl: 1
@@ -99,7 +99,7 @@ nutrition:
     measuredGiPct: 13
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -110,11 +110,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.6
-    nr: 76.1
-    lim: 8.5
+    nrf: 69
+    nr: 77.3
+    lim: 8.3
     penalties:
-      satFat: 8
+      satFat: 7.8
       freeSugar: 0.1
       sodium: 0.4
     coverage: 1
@@ -122,7 +122,7 @@ nutrition:
       - name: "avocados"
         pct: 87
       - name: "zucchini"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,25 +151,23 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.476
+    load: 3.657
     ratios:
-      oligos: 1
+      oligos: 0.997
       fructose: 2.71
-      polyols: 0.265
+      polyols: 0.448
       lactose: 0
     perServing:
-      fructan_g: 0.199
+      fructan_g: 0.198
       gos_g: 0.001
       excessFructose_g: 0.407
       lactose_g: 0
-      sorbitol_g: 0.007
-      mannitol_g: 0.047
+      sorbitol_g: 0.023
+      mannitol_g: 0.157
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

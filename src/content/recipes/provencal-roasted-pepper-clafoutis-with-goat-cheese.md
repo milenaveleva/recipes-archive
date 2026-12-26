@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -95,18 +95,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1540
-    protein_g: 17.2
+    energyKcal: 362
+    energyKj: 1514
+    protein_g: 16.8
     fat_g: 21.8
-    satFat_g: 8.6
+    satFat_g: 8.7
     carbs_g: 26.6
     fiber_g: 3.3
     sugar_g: 7
     sodium_mg: 255
     availableCarb_g: 22.5
   glycemic:
-    gi: 52
+    gi: 53
     gl: 12
     giBand: low
     glBand: low
@@ -120,27 +120,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 56.8
-    nr: 71.4
-    lim: 14.7
+    nrf: 57.6
+    nr: 72.7
+    lim: 15.1
     penalties:
-      satFat: 11.7
+      satFat: 12
       freeSugar: 0
-      sodium: 3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "goat cheese"
-        pct: 29
-      - name: "whole-wheat flour"
-        pct: 20
+        pct: 30
       - name: "eggs"
+        pct: 19
+      - name: "whole-wheat flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -152,8 +152,8 @@ nutrition:
     riboflavin: 33
     vitB6: 24
     choline: 24
+    vitE: 23
     phosphorus: 23
-    vitE: 22
     copper: 22
     pantothenicAcid: 20
     folate: 16
@@ -164,8 +164,8 @@ nutrition:
     iron: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 62.9
-    ultraProcessedPct: 7.7
+    minimallyProcessedPct: 62.6
+    ultraProcessedPct: 7.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

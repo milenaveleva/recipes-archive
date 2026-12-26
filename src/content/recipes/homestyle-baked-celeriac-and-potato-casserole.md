@@ -83,9 +83,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 ml sunflower oil
@@ -140,15 +140,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 561
-    energyKj: 2348
-    protein_g: 27.9
-    fat_g: 29.9
+    energyKcal: 540
+    energyKj: 2258
+    protein_g: 27.3
+    fat_g: 29.5
     satFat_g: 11.5
     carbs_g: 47.1
     fiber_g: 8
     sugar_g: 6.3
-    sodium_mg: 745
+    sodium_mg: 744
     availableCarb_g: 34.6
   glycemic:
     gi: 46
@@ -170,15 +170,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39
-    nr: 55.1
-    lim: 16
+    nrf: 40.4
+    nr: 57
+    lim: 16.7
     penalties:
-      satFat: 10.2
+      satFat: 10.7
       freeSugar: 0
-      sodium: 5.8
+      sodium: 6
     coverage: 1
     energySources:
       - name: "Trappista cheese"
@@ -186,11 +186,11 @@ nutrition:
       - name: "potatoes"
         pct: 17
       - name: "celeriac"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 131
+    vitK: 130
     phosphorus: 56
     vitC: 50
     vitB6: 49
@@ -212,26 +212,26 @@ nutrition:
     folate: 19
     niacin: 18
   processing:
-    minimallyProcessedPct: 61
-    ultraProcessedPct: 7
+    minimallyProcessedPct: 60.9
+    ultraProcessedPct: 6.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.274
+    load: 18.112
     ratios:
       oligos: 7.053
-      fructose: 1.562
-      polyols: 12.107
+      fructose: 2.895
+      polyols: 11.612
       lactose: 0.158
     perServing:
       fructan_g: 1.163
       gos_g: 0.328
-      excessFructose_g: 0.234
+      excessFructose_g: 0.434
       lactose_g: 0.158
-      sorbitol_g: 0.443
+      sorbitol_g: 0.245
       mannitol_g: 4.4
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
@@ -240,9 +240,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

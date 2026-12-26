@@ -113,16 +113,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 350
-    protein_g: 3.1
+    energyKcal: 74
+    energyKj: 310
+    protein_g: 2.8
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 18.7
-    fiber_g: 5.4
-    sugar_g: 8.2
+    carbs_g: 17
+    fiber_g: 5
+    sugar_g: 7.4
     sodium_mg: 75
-    availableCarb_g: 13.1
+    availableCarb_g: 11.8
   glycemic:
     gi: 32
     gl: 4
@@ -133,7 +133,7 @@ nutrition:
     measuredGiPct: 37
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 197.9
-    nr: 202.5
-    lim: 4.6
+    nrf: 221.3
+    nr: 226.4
+    lim: 5.1
     penalties:
-      satFat: 0.6
+      satFat: 0.7
       freeSugar: 0
-      sodium: 3.9
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "carrots"
-        pct: 34
+        pct: 33
       - name: "onions"
         pct: 26
       - name: "tomatoes, chopped"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -183,30 +183,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.229
+    load: 16.573
     ratios:
-      oligos: 14.996
-      fructose: 0.601
-      polyols: 1.863
+      oligos: 15.005
+      fructose: 0.567
+      polyols: 2.569
       lactose: 0
     perServing:
-      fructan_g: 2.864
+      fructan_g: 2.866
       gos_g: 0.135
-      excessFructose_g: 0.09
+      excessFructose_g: 0.085
       lactose_g: 0
-      sorbitol_g: 0.005
-      mannitol_g: 0.368
+      sorbitol_g: 0.08
+      mannitol_g: 0.948
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

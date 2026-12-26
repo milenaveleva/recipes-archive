@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp honey
@@ -78,8 +78,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 572
+    energyKcal: 141
+    energyKj: 589
     protein_g: 2.4
     fat_g: 12.1
     satFat_g: 1.2
@@ -109,17 +109,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 30.4
-    lim: 8.9
+    nrf: 21
+    nr: 29.9
+    lim: 8.8
     penalties:
-      satFat: 4.3
-      freeSugar: 4.2
+      satFat: 4.4
+      freeSugar: 4.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 36
+        pct: 35
       - name: "pecan pieces"
         pct: 32
       - name: "extra virgin olive oil"
@@ -128,7 +128,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 19
-    vitE: 17
+    vitE: 18
     copper: 17
   processing:
     minimallyProcessedPct: 100

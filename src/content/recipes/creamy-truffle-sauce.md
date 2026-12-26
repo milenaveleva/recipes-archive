@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: black truffle
     grams: 10
-    fdcId: 84005946
+    fdcId: 169251
     matchConfidence: medium
     cooking: fried
     proxyOk: true
@@ -31,9 +31,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 14 g garlic
@@ -86,24 +86,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1300
+    energyKcal: 303
+    energyKj: 1270
     protein_g: 6.5
-    fat_g: 26.3
+    fat_g: 25.5
     satFat_g: 3.2
-    carbs_g: 13.1
+    carbs_g: 12.8
     fiber_g: 1.6
-    sugar_g: 2.8
+    sugar_g: 2.9
     sodium_mg: 378
-    availableCarb_g: 11.4
+    availableCarb_g: 11.1
   glycemic:
-    gi: 51
-    gl: 6
+    gi: 50
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 53
   nutriScore:
     grade: B
     points: 2
@@ -111,70 +111,72 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 3
     band: low
-    nrf: 23.7
-    nr: 34.3
-    lim: 10.6
+    nrf: 23.6
+    nr: 34.4
+    lim: 10.9
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 61
+        pct: 63
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
       - name: "whole-wheat flour"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 52
+    vitE: 50
     manganese: 34
     copper: 27
-    vitK: 12
+    vitK: 11
     vitB6: 11
     phosphorus: 11
     vitA: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 36.9
-    ultraProcessedPct: 61.2
+    minimallyProcessedPct: 34.8
+    ultraProcessedPct: 63.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.525
+    load: 10.532
     ratios:
-      oligos: 10.296
+      oligos: 10.3
       fructose: 0.113
-      polyols: 0.345
+      polyols: 0.351
       lactose: 0
     perServing:
       fructan_g: 1.614
-      gos_g: 0.493
+      gos_g: 0.494
       excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0.004
-      mannitol_g: 0.065
+      mannitol_g: 0.066
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 egg
@@ -87,11 +87,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 953
+    energyKcal: 231
+    energyKj: 965
     protein_g: 3.8
     fat_g: 7.3
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 37.9
     fiber_g: 1.5
     sugar_g: 6
@@ -118,11 +118,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.9
-    nr: 24.7
+    nrf: 13.1
+    nr: 24.1
     lim: 10.9
     penalties:
-      satFat: 2.6
+      satFat: 2.8
       freeSugar: 3.4
       sodium: 4.8
     coverage: 1
@@ -146,8 +146,8 @@ nutrition:
     pantothenicAcid: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 89.7
+    ultraProcessedPct: 10.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -173,6 +173,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

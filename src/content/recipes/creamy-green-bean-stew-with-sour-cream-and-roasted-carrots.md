@@ -77,9 +77,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 20 ml sunflower oil
@@ -137,16 +137,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 950
-    protein_g: 7
-    fat_g: 11.2
-    satFat_g: 1.4
-    carbs_g: 27.8
-    fiber_g: 7.6
-    sugar_g: 10.2
+    energyKcal: 222
+    energyKj: 929
+    protein_g: 6.7
+    fat_g: 11.5
+    satFat_g: 1.5
+    carbs_g: 26.6
+    fiber_g: 7.4
+    sugar_g: 9.5
     sodium_mg: 427
-    availableCarb_g: 20.2
+    availableCarb_g: 19.2
   glycemic:
     gi: 35
     gl: 7
@@ -154,7 +154,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: 0
@@ -169,21 +169,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.7
-    nr: 96.2
-    lim: 11.5
+    nrf: 86
+    nr: 98.1
+    lim: 12.1
     penalties:
-      satFat: 3.1
+      satFat: 3.5
       freeSugar: 0.2
-      sodium: 8.2
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 21
       - name: "sunflower oil"
-        pct: 18
+        pct: 19
       - name: "green beans"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,7 +191,7 @@ nutrition:
     vitK: 55
     manganese: 40
     vitC: 29
-    vitE: 27
+    vitE: 28
     copper: 27
     vitB6: 22
     thiamin: 17
@@ -204,35 +204,33 @@ nutrition:
     pantothenicAcid: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 87.6
-    ultraProcessedPct: 9.8
+    minimallyProcessedPct: 87.8
+    ultraProcessedPct: 9.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.126
+    load: 11.024
     ratios:
-      oligos: 9.388
+      oligos: 9.401
       fructose: 0.21
-      polyols: 1.177
+      polyols: 2.948
       lactose: 0.09
     perServing:
-      fructan_g: 1.741
+      fructan_g: 1.743
       gos_g: 0.207
       excessFructose_g: 0.031
       lactose_g: 0.09
-      sorbitol_g: 0.193
-      mannitol_g: 0.277
+      sorbitol_g: 0.274
+      mannitol_g: 0.905
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

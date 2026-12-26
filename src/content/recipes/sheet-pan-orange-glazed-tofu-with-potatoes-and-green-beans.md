@@ -49,7 +49,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper to taste
@@ -104,53 +104,53 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1463
+    energyKcal: 356
+    energyKj: 1489
     protein_g: 15.6
     fat_g: 12.7
-    satFat_g: 1.9
+    satFat_g: 2
     carbs_g: 48.5
-    fiber_g: 21.2
+    fiber_g: 7.4
     sugar_g: 18.9
-    sodium_mg: 204
-    availableCarb_g: 27.4
+    sodium_mg: 203
+    availableCarb_g: 41.1
   glycemic:
-    gi: 46
-    gl: 12
+    gi: 36
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 4
+    measuredGiPct: 3
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 0.76
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 63
-    nr: 76
-    lim: 13
+    nrf: 48.1
+    nr: 61
+    lim: 12.9
     penalties:
-      satFat: 3.6
-      freeSugar: 6.8
+      satFat: 3.8
+      freeSugar: 6.7
       sodium: 2.5
     coverage: 0.76
     energySources:
       - name: "super-firm tofu"
-        pct: 24
+        pct: 25
       - name: "Yukon Gold potatoes"
-        pct: 23
-      - name: "peach preserves"
-        pct: 18
+        pct: 22
+      - name: "olive oil"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,10 +171,10 @@ nutrition:
     zinc: 18
     riboflavin: 15
     folate: 13
-    vitE: 10
+    vitE: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 57.5
+    minimallyProcessedPct: 56.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

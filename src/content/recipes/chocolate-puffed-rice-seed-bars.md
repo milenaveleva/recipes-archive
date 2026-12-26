@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: puffed brown rice
     grams: 15
-    fdcId: 169706
+    fdcId: 9000164
     matchConfidence: high
     cooking: raw
   - raw: 70 g sunflower seeds
@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp vanilla extract
@@ -110,24 +110,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 670
+    energyKcal: 166
+    energyKj: 694
     protein_g: 4.9
-    fat_g: 12.4
+    fat_g: 12.3
     satFat_g: 1.5
     carbs_g: 9.9
-    fiber_g: 2.4
+    fiber_g: 2.5
     sugar_g: 6
     sodium_mg: 2
-    availableCarb_g: 7.4
+    availableCarb_g: 7.5
   glycemic:
-    gi: 49
+    gi: 48
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 10
@@ -135,35 +135,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 38.5
-    nr: 49.9
-    lim: 11.4
+    nrf: 37
+    nr: 48.1
+    lim: 11.1
     penalties:
       satFat: 4.5
-      freeSugar: 6.8
+      freeSugar: 6.6
       sodium: 0
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "almond butter"
         pct: 31
       - name: "sunflower seeds"
-        pct: 16
+        pct: 15
       - name: "pumpkin seeds"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 33
-    manganese: 30
+    copper: 32
     vitE: 28
+    manganese: 28
     magnesium: 19
-    phosphorus: 12
+    phosphorus: 11
     zinc: 10
   processing:
     minimallyProcessedPct: 100
@@ -182,7 +182,7 @@ nutrition:
       lactose: 0.001
     perServing:
       fructan_g: 0.131
-      gos_g: 0.074
+      gos_g: 0.073
       excessFructose_g: 0.346
       lactose_g: 0.001
       sorbitol_g: 0
@@ -194,7 +194,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -99,19 +99,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 788
-    energyKj: 3295
-    protein_g: 14.8
-    fat_g: 5.6
-    satFat_g: 1.1
-    carbs_g: 183.3
-    fiber_g: 20.9
-    sugar_g: 103.6
+    energyKcal: 723
+    energyKj: 3025
+    protein_g: 14.2
+    fat_g: 5.1
+    satFat_g: 1
+    carbs_g: 164.6
+    fiber_g: 19
+    sugar_g: 91.2
     sodium_mg: 4
-    availableCarb_g: 162.2
+    availableCarb_g: 145.5
   glycemic:
     gi: 54
-    gl: 87
+    gl: 78
     giBand: low
     glBand: high
     glBasis: portion
@@ -130,21 +130,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 31.9
-    lim: 5.2
+    nrf: 28
+    nr: 33.6
+    lim: 5.6
     penalties:
       satFat: 0.7
-      freeSugar: 4.4
+      freeSugar: 4.8
       sodium: 0
     coverage: 1
     energySources:
       - name: "gluten-free rolled oats"
         pct: 38
       - name: "Medjool dates, pitted and roughly chopped"
-        pct: 25
+        pct: 24
       - name: "mashed banana"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,18 +172,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.528
+    load: 12.577
     ratios:
-      oligos: 5.625
+      oligos: 5.626
       fructose: 8.315
-      polyols: 1.4
+      polyols: 1.449
       lactose: 0
     perServing:
       fructan_g: 1.006
       gos_g: 0.29
       excessFructose_g: 1.247
       lactose_g: 0
-      sorbitol_g: 0.48
+      sorbitol_g: 0.5
       mannitol_g: 0.079
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -193,6 +193,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

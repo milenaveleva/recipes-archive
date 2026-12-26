@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2045
+    energyKcal: 511
+    energyKj: 2140
     protein_g: 4.1
     fat_g: 1.9
     satFat_g: 0.6
@@ -94,21 +94,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 104
-    nr: 119.4
-    lim: 15.4
+    nrf: 99.4
+    nr: 114.1
+    lim: 14.7
     penalties:
       satFat: 0.6
-      freeSugar: 14.4
+      freeSugar: 13.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "papaya"
-        pct: 49
+        pct: 48
       - name: "raw honey"
-        pct: 26
+        pct: 27
       - name: "ripe banana"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -137,18 +137,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.417
+    load: 16.502
     ratios:
       oligos: 2.561
       fructose: 15.137
-      polyols: 0
+      polyols: 0.084
       lactose: 0
     perServing:
       fructan_g: 0.512
       gos_g: 0
       excessFructose_g: 2.27
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

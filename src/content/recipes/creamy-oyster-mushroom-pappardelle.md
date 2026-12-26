@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -115,24 +115,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2248
-    protein_g: 20.9
+    energyKcal: 536
+    energyKj: 2242
+    protein_g: 20.7
     fat_g: 23.6
-    satFat_g: 4.9
-    carbs_g: 67.9
+    satFat_g: 5.1
+    carbs_g: 65.3
     fiber_g: 10.1
-    sugar_g: 4.4
-    sodium_mg: 321
-    availableCarb_g: 57.4
+    sugar_g: 4.2
+    sodium_mg: 320
+    availableCarb_g: 55
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
@@ -140,26 +140,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.2
-    nr: 39.4
-    lim: 7.2
+    score: 4
+    band: low
+    nrf: 31.7
+    nr: 39.1
+    lim: 7.4
     penalties:
-      satFat: 4.5
-      freeSugar: 0.1
+      satFat: 4.7
+      freeSugar: 0
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat pappardelle"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "plant-based cooking cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,7 +176,7 @@ nutrition:
     zinc: 35
     thiamin: 30
     magnesium: 29
-    vitE: 28
+    vitE: 26
     iron: 24
     vitB6: 21
     folate: 21
@@ -185,38 +185,38 @@ nutrition:
     vitC: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 79.5
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 10.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.698
+    load: 4.796
     ratios:
-      oligos: 4.239
+      oligos: 4.24
       fructose: 0.397
-      polyols: 0.503
-      lactose: 0.019
+      polyols: 0.603
+      lactose: 0.113
     perServing:
       fructan_g: 0.736
       gos_g: 0.167
       excessFructose_g: 0.059
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0.041
-      mannitol_g: 0.16
+      mannitol_g: 0.2
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

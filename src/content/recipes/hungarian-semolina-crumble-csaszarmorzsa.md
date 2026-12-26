@@ -44,14 +44,14 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 48.0571
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: zest of ½ organic lemon
     group: Main ingredients
     item: zest of ½ organic lemon
     grams: 1.5
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: fried
   - raw: 2 eggs
@@ -99,16 +99,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1215
-    energyKj: 5085
-    protein_g: 31
+    energyKcal: 1205
+    energyKj: 5044
+    protein_g: 30.9
     fat_g: 59.7
-    satFat_g: 10.1
-    carbs_g: 142.2
+    satFat_g: 10.9
+    carbs_g: 142.1
     fiber_g: 11.9
-    sugar_g: 53.5
-    sodium_mg: 219
-    availableCarb_g: 130.3
+    sugar_g: 53.3
+    sodium_mg: 218
+    availableCarb_g: 130.2
   glycemic:
     gi: 67
     gl: 87
@@ -119,7 +119,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -130,19 +130,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.6
-    nr: 32
-    lim: 12.4
+    nrf: 18.8
+    nr: 31.6
+    lim: 12.8
     penalties:
-      satFat: 4.2
-      freeSugar: 7.4
+      satFat: 4.5
+      freeSugar: 7.5
       sodium: 0.8
     coverage: 0.94
     energySources:
-      - name: "whole-wheat semolina"
-        pct: 33
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
+      - name: "whole-wheat semolina"
+        pct: 32
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,24 +152,24 @@ nutrition:
     vitC: 108
     selenium: 104
     copper: 72
-    vitE: 59
+    vitE: 54
     choline: 52
     phosphorus: 51
     zinc: 47
     riboflavin: 46
-    thiamin: 44
+    thiamin: 43
     magnesium: 41
-    pantothenicAcid: 38
+    pantothenicAcid: 37
     niacin: 36
-    iron: 36
+    iron: 35
     vitB12: 32
     vitB6: 27
-    vitK: 25
+    vitK: 24
     vitA: 18
     folate: 17
     potassium: 14
   processing:
-    minimallyProcessedPct: 88.1
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 7.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -177,16 +177,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.703
+    load: 16.695
     ratios:
-      oligos: 5.685
-      fructose: 13.861
+      oligos: 5.682
+      fructose: 13.854
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.251
       gos_g: 0.453
-      excessFructose_g: 2.079
+      excessFructose_g: 2.078
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,6 +196,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

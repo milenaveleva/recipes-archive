@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 50
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp baking powder
@@ -82,7 +82,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 360 ml sparkling water
@@ -115,16 +115,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 892
-    protein_g: 5.4
-    fat_g: 7.3
+    energyKcal: 214
+    energyKj: 894
+    protein_g: 5.3
+    fat_g: 7.2
     satFat_g: 2
-    carbs_g: 32.9
+    carbs_g: 32.7
     fiber_g: 1.7
     sugar_g: 5.2
     sodium_mg: 141
-    availableCarb_g: 31.2
+    availableCarb_g: 31
   glycemic:
     gi: 64
     gl: 20
@@ -146,11 +146,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15
-    nr: 27.1
+    nrf: 14.7
+    nr: 26.9
     lim: 12.2
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 4.7
       sodium: 2.9
     coverage: 1
@@ -164,16 +164,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 53
-    phosphorus: 21
-    vitB6: 13
+    manganese: 58
+    phosphorus: 22
+    vitB6: 14
     niacin: 11
     pantothenicAcid: 11
+    zinc: 11
+    copper: 11
+    thiamin: 10
     calcium: 10
     magnesium: 10
-    zinc: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 91.3
+    minimallyProcessedPct: 91.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,14 +184,14 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.324
+    load: 2.327
     ratios:
-      oligos: 0.347
+      oligos: 0.353
       fructose: 2.147
       polyols: 0
       lactose: 0.006
     perServing:
-      fructan_g: 0.05
+      fructan_g: 0.052
       gos_g: 0.038
       excessFructose_g: 0.322
       lactose_g: 0.006
@@ -200,9 +203,16 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

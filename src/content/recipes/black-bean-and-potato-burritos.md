@@ -172,19 +172,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2192
-    protein_g: 18
+    energyKcal: 489
+    energyKj: 2046
+    protein_g: 17.6
     fat_g: 8.3
     satFat_g: 2
-    carbs_g: 97.4
-    fiber_g: 18
-    sugar_g: 5.9
+    carbs_g: 94.8
+    fiber_g: 17.8
+    sugar_g: 5.7
     sodium_mg: 539
-    availableCarb_g: 79.4
+    availableCarb_g: 77
   glycemic:
     gi: 57
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
@@ -197,26 +197,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 49.5
-    lim: 6.9
+    nrf: 45.4
+    nr: 52.8
+    lim: 7.4
     penalties:
-      satFat: 1.9
-      freeSugar: 0.5
-      sodium: 4.5
+      satFat: 2
+      freeSugar: 0.6
+      sodium: 4.8
     coverage: 0.79
     energySources:
       - name: "black beans"
-        pct: 34
+        pct: 33
       - name: "tortillas"
-        pct: 29
+        pct: 30
       - name: "potatoes"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -239,7 +239,7 @@ nutrition:
     riboflavin: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 60.4
+    minimallyProcessedPct: 59.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -247,15 +247,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.728
+    load: 13.735
     ratios:
-      oligos: 13.015
+      oligos: 13.022
       fructose: 1.399
       polyols: 0.026
       lactose: 0
     perServing:
       fructan_g: 2.313
-      gos_g: 0.828
+      gos_g: 0.829
       excessFructose_g: 0.21
       lactose_g: 0
       sorbitol_g: 0.005

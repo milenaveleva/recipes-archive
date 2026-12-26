@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 229.5
     milliliters: 251.3756
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 2 oranges, juiced
@@ -109,21 +109,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2575
-    protein_g: 26.4
+    energyKcal: 592
+    energyKj: 2475
+    protein_g: 25.7
     fat_g: 26.2
-    satFat_g: 3.7
-    carbs_g: 72.9
-    fiber_g: 12.9
-    sugar_g: 6.8
+    satFat_g: 4.1
+    carbs_g: 69.6
+    fiber_g: 12.8
+    sugar_g: 6.4
     sodium_mg: 161
-    availableCarb_g: 60
+    availableCarb_g: 56.8
   glycemic:
     gi: 33
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
@@ -134,40 +134,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 38.4
-    lim: 4.6
+    nrf: 35.1
+    nr: 40.2
+    lim: 5.1
     penalties:
-      satFat: 3
+      satFat: 3.4
       freeSugar: 0.5
-      sodium: 1.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 57
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 69
+    copper: 70
     manganese: 69
     folate: 58
     thiamin: 49
-    iron: 40
-    vitE: 31
+    iron: 39
+    vitE: 34
     vitB6: 28
     zinc: 28
     vitC: 27
     pantothenicAcid: 26
-    vitK: 25
+    vitK: 24
     phosphorus: 22
     choline: 19
     potassium: 17
@@ -175,7 +175,7 @@ nutrition:
     riboflavin: 13
     magnesium: 12
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

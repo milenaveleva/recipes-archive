@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -100,10 +100,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 365
-    energyKj: 1526
+    energyKj: 1527
     protein_g: 5.7
     fat_g: 22.8
-    satFat_g: 7.3
+    satFat_g: 7.5
     carbs_g: 36.1
     fiber_g: 4
     sugar_g: 23.2
@@ -119,7 +119,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: E
-    points: 19
+    points: 20
     category: general
     version: "2023"
     coverage: 1
@@ -130,21 +130,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.8
-    nr: 23.8
-    lim: 22.9
+    nrf: 0.9
+    nr: 24.1
+    lim: 23.1
     penalties:
-      satFat: 10
+      satFat: 10.2
       freeSugar: 12.6
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 24
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -153,12 +153,12 @@ nutrition:
     iron: 19
     magnesium: 18
     selenium: 16
+    vitE: 13
     zinc: 13
-    vitE: 12
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 67.2
-    ultraProcessedPct: 32.8
+    minimallyProcessedPct: 68.4
+    ultraProcessedPct: 31.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

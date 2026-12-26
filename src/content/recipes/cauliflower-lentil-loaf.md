@@ -132,27 +132,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2550
-    protein_g: 43.8
-    fat_g: 4.9
+    energyKcal: 569
+    energyKj: 2381
+    protein_g: 42.6
+    fat_g: 4.8
     satFat_g: 0.8
-    carbs_g: 107.9
-    fiber_g: 27.1
-    sugar_g: 21.8
-    sodium_mg: 774
-    availableCarb_g: 76.4
+    carbs_g: 105.2
+    fiber_g: 26.8
+    sugar_g: 24.9
+    sodium_mg: 773
+    availableCarb_g: 71
   glycemic:
-    gi: 33
-    gl: 25
+    gi: 34
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 47
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -162,48 +162,48 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 8
-    band: high
-    nrf: 86
-    nr: 92.4
-    lim: 6.4
+    score: 9
+    band: excellent
+    nrf: 93.5
+    nr: 101.1
+    lim: 7.5
     penalties:
       satFat: 0.7
-      freeSugar: 0.2
-      sodium: 5.5
+      freeSugar: 1
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "lentils"
         pct: 38
       - name: "nutritional yeast"
-        pct: 16
+        pct: 18
       - name: "riced cauliflower"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     thiamin: 353
+    vitC: 173
     copper: 165
-    vitC: 163
     pantothenicAcid: 150
     folate: 138
     riboflavin: 124
     manganese: 107
     niacin: 106
     vitB6: 95
+    potassium: 80
     phosphorus: 74
-    potassium: 71
     zinc: 64
-    iron: 51
+    iron: 53
     vitK: 45
     choline: 45
     magnesium: 45
     selenium: 45
-    vitE: 18
     calcium: 17
-    vitA: 14
+    vitA: 16
+    vitE: 10
   processing:
-    minimallyProcessedPct: 91.1
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,19 +211,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 55.12
+    load: 53.001
     ratios:
-      oligos: 35.691
-      fructose: 6.859
-      polyols: 30.415
+      oligos: 35.942
+      fructose: 5.073
+      polyols: 29.045
       lactose: 0
     perServing:
-      fructan_g: 6.475
-      gos_g: 0.964
-      excessFructose_g: 1.029
+      fructan_g: 6.494
+      gos_g: 0.994
+      excessFructose_g: 0.761
       lactose_g: 0
-      sorbitol_g: 0.202
-      mannitol_g: 11.963
+      sorbitol_g: 0.199
+      mannitol_g: 11.419
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

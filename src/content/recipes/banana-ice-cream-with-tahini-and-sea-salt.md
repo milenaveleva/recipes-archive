@@ -83,8 +83,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 907
+    energyKcal: 222
+    energyKj: 928
     protein_g: 3.5
     fat_g: 11.7
     satFat_g: 2.2
@@ -114,12 +114,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.3
-    nr: 29.2
-    lim: 11.9
+    nrf: 16.9
+    nr: 28.5
+    lim: 11.6
     penalties:
-      satFat: 5.1
-      freeSugar: 6.3
+      satFat: 5
+      freeSugar: 6.2
       sodium: 0.5
     coverage: 1
     energySources:
@@ -139,26 +139,26 @@ nutrition:
     thiamin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 59.3
-    ultraProcessedPct: 40.7
+    minimallyProcessedPct: 60.8
+    ultraProcessedPct: 39.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.945
+    load: 2.97
     ratios:
       oligos: 2.202
-      fructose: 1.486
-      polyols: 0
+      fructose: 1.487
+      polyols: 0.048
       lactose: 0
     perServing:
       fructan_g: 0.328
       gos_g: 0.159
       excessFructose_g: 0.223
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.01
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -168,6 +168,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

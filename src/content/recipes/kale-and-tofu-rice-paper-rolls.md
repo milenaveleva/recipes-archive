@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp lime juice
@@ -162,16 +162,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1067
+    energyKcal: 266
+    energyKj: 1111
     protein_g: 16.9
     fat_g: 12.5
-    satFat_g: 1.8
-    carbs_g: 23.6
+    satFat_g: 1.9
+    carbs_g: 23.5
     fiber_g: 4
     sugar_g: 3.7
     sodium_mg: 269
-    availableCarb_g: 19.6
+    availableCarb_g: 19.4
   glycemic:
     gi: 39
     gl: 8
@@ -193,21 +193,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.4
-    nr: 73.8
-    lim: 9.4
+    nrf: 61.9
+    nr: 71
+    lim: 9.1
     penalties:
       satFat: 3.5
-      freeSugar: 1.3
-      sodium: 4.6
-    coverage: 1
+      freeSugar: 1.2
+      sodium: 4.4
+    coverage: 0.97
     energySources:
       - name: "extra firm tofu"
-        pct: 49
+        pct: 51
       - name: "rice paper wrappers"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -226,7 +226,7 @@ nutrition:
     folate: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 49.8
+    minimallyProcessedPct: 48.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -234,11 +234,11 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.395
+    load: 1.367
     ratios:
       oligos: 0.708
       fructose: 0.896
-      polyols: 0.146
+      polyols: 0.117
       lactose: 0
     perServing:
       fructan_g: 0.052
@@ -246,17 +246,15 @@ nutrition:
       excessFructose_g: 0.134
       lactose_g: 0
       sorbitol_g: 0.021
-      mannitol_g: 0.038
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

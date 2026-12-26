@@ -84,24 +84,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2070
-    protein_g: 15.8
+    energyKcal: 482
+    energyKj: 2015
+    protein_g: 15.4
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 115.9
-    fiber_g: 17.8
-    sugar_g: 28.1
+    carbs_g: 111.1
+    fiber_g: 17.3
+    sugar_g: 27
     sodium_mg: 459
-    availableCarb_g: 97
+    availableCarb_g: 92.8
   glycemic:
     gi: 43
-    gl: 41
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
@@ -115,17 +115,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 159.1
-    nr: 163.8
-    lim: 4.6
+    nrf: 162.9
+    nr: 167.7
+    lim: 4.8
     penalties:
       satFat: 0.3
       freeSugar: 0.3
-      sodium: 4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 78
+        pct: 76
       - name: "red bell pepper"
         pct: 6
       - name: "nori sheets"
@@ -163,11 +163,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.618
+    load: 3.539
     ratios:
       oligos: 2.663
       fructose: 1.512
-      polyols: 0.398
+      polyols: 0.238
       lactose: 0
     perServing:
       fructan_g: 0.525
@@ -175,7 +175,7 @@ nutrition:
       excessFructose_g: 0.227
       lactose_g: 0
       sorbitol_g: 0.039
-      mannitol_g: 0.12
+      mannitol_g: 0.009
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -183,7 +183,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

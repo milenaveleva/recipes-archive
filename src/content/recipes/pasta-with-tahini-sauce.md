@@ -121,19 +121,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2631
-    protein_g: 28.1
+    energyKcal: 624
+    energyKj: 2612
+    protein_g: 27.5
     fat_g: 19
     satFat_g: 2.6
-    carbs_g: 98.6
-    fiber_g: 18.3
-    sugar_g: 13.2
+    carbs_g: 94.9
+    fiber_g: 18
+    sugar_g: 12.8
     sodium_mg: 522
-    availableCarb_g: 80.4
+    availableCarb_g: 76.9
   glycemic:
     gi: 46
-    gl: 37
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
@@ -141,7 +141,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -154,7 +154,7 @@ nutrition:
     score: 7
     band: high
     nrf: 51.4
-    nr: 58.9
+    nr: 59
     lim: 7.6
     penalties:
       satFat: 2.1
@@ -163,17 +163,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 45
+        pct: 44
       - name: "tahini"
-        pct: 24
+        pct: 25
       - name: "chickpeas"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 181
+    selenium: 124
     vitC: 117
-    selenium: 114
     copper: 104
     thiamin: 54
     phosphorus: 42
@@ -189,7 +189,7 @@ nutrition:
     potassium: 17
     calcium: 15
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -197,16 +197,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.636
+    load: 11.645
     ratios:
       oligos: 7.313
-      fructose: 5.831
+      fructose: 5.841
       polyols: 2.148
       lactose: 0
     perServing:
       fructan_g: 1.114
       gos_g: 0.807
-      excessFructose_g: 0.875
+      excessFructose_g: 0.876
       lactose_g: 0
       sorbitol_g: 0.43
       mannitol_g: 0
@@ -221,6 +221,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -84,27 +84,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1225
+    energyKcal: 274
+    energyKj: 1146
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 72.4
+    carbs_g: 67.1
     fiber_g: 0.5
-    sugar_g: 62
+    sugar_g: 57.9
     sodium_mg: 21
-    availableCarb_g: 71.8
+    availableCarb_g: 66.5
   glycemic:
-    gi: 56
-    gl: 40
-    giBand: medium
+    gi: 55
+    gl: 37
+    giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 68
   nutriScore:
     grade: D
-    points: 9
+    points: 8
     category: beverage
     version: "2023"
     coverage: 1
@@ -115,27 +115,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -30.9
-    nr: 11.8
-    lim: 42.8
+    nrf: -30.1
+    nr: 12.6
+    lim: 42.7
     penalties:
       satFat: 0.1
-      freeSugar: 42.4
+      freeSugar: 42.3
       sodium: 0.3
     coverage: 0.55
     energySources:
       - name: "apple juice"
-        pct: 40
+        pct: 43
       - name: "wild blueberry juice"
-        pct: 38
+        pct: 32
       - name: "raw honey"
-        pct: 22
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 10
   processing:
-    minimallyProcessedPct: 60.5
+    minimallyProcessedPct: 57.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -143,18 +143,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 68.807
+    load: 67.631
     ratios:
       oligos: 0
-      fructose: 65.526
-      polyols: 3.281
+      fructose: 63.932
+      polyols: 3.699
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 9.829
+      excessFructose_g: 9.59
       lactose_g: 0
-      sorbitol_g: 0.656
+      sorbitol_g: 0.74
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

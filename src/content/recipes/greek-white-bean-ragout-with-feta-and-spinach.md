@@ -45,9 +45,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 250 g whole-wheat pita bread
@@ -71,7 +71,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
   - raw: 200 g fresh spinach
@@ -97,7 +97,7 @@ ingredients:
     item: grated lemon zest
     grams: 3
     milliliters: 7.3934
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
   - raw: 400 g red bell peppers
@@ -119,16 +119,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1797
-    protein_g: 24.4
+    energyKcal: 429
+    energyKj: 1794
+    protein_g: 24.1
     fat_g: 6.8
     satFat_g: 3.4
-    carbs_g: 77.2
-    fiber_g: 15.9
-    sugar_g: 12.8
-    sodium_mg: 726
-    availableCarb_g: 60.5
+    carbs_g: 75.8
+    fiber_g: 15.5
+    sugar_g: 12
+    sodium_mg: 725
+    availableCarb_g: 59.6
   glycemic:
     gi: 39
     gl: 23
@@ -136,7 +136,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -6
@@ -151,8 +151,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 88.4
-    nr: 100.6
+    nrf: 90
+    nr: 102.1
     lim: 12.1
     penalties:
       satFat: 4
@@ -161,7 +161,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 38
+        pct: 37
       - name: "whole-wheat pita bread"
         pct: 31
       - name: "feta cheese"
@@ -170,28 +170,28 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 172
-    vitC: 135
+    vitC: 138
     manganese: 110
     copper: 84
     selenium: 60
     folate: 54
     vitB6: 48
     thiamin: 42
-    iron: 39
+    vitA: 40
     magnesium: 39
     riboflavin: 38
-    vitA: 37
+    iron: 38
     zinc: 34
     phosphorus: 30
     potassium: 30
+    vitE: 27
     pantothenicAcid: 27
-    vitE: 25
     niacin: 25
     calcium: 21
     vitB12: 14
     choline: 14
   processing:
-    minimallyProcessedPct: 50.6
+    minimallyProcessedPct: 49.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -201,14 +201,14 @@ nutrition:
     lowFodmap: false
     load: 10.147
     ratios:
-      oligos: 7.79
-      fructose: 4.559
+      oligos: 7.792
+      fructose: 4.556
       polyols: 0.142
       lactose: 0.013
     perServing:
       fructan_g: 1.349
       gos_g: 0.714
-      excessFructose_g: 0.684
+      excessFructose_g: 0.683
       lactose_g: 0.013
       sorbitol_g: 0.028
       mannitol_g: 0
@@ -216,7 +216,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

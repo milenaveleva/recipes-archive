@@ -65,21 +65,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 195
-    energyKj: 814
+    energyKcal: 198
+    energyKj: 827
     protein_g: 4.2
     fat_g: 7.1
-    satFat_g: 1.4
-    carbs_g: 28.8
+    satFat_g: 1.5
+    carbs_g: 28.6
     fiber_g: 0.1
     sugar_g: 19.8
     sodium_mg: 79
-    availableCarb_g: 28.8
+    availableCarb_g: 28.6
   glycemic:
     gi: 63
     gl: 18
@@ -87,7 +87,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 4
@@ -95,23 +95,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -5.7
+    nrf: -5.6
     nr: 15.4
-    lim: 21.1
+    lim: 20.9
     penalties:
-      satFat: 3.7
-      freeSugar: 15.6
-      sodium: 1.8
+      satFat: 3.8
+      freeSugar: 15.4
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 29
+        pct: 31
       - name: "oat milk"
         pct: 28
       - name: "eggs"
@@ -123,8 +123,8 @@ nutrition:
     choline: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 72
-    ultraProcessedPct: 28
+    minimallyProcessedPct: 72.4
+    ultraProcessedPct: 27.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -150,6 +150,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

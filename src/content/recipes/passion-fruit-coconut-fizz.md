@@ -51,8 +51,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 685
+    energyKcal: 172
+    energyKj: 718
     protein_g: 0.9
     fat_g: 0.3
     satFat_g: 0
@@ -71,7 +71,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: E
-    points: 15
+    points: 16
     category: beverage
     version: "2023"
     coverage: 1
@@ -82,19 +82,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -16.6
-    nr: 26.3
-    lim: 43
+    nrf: -15.9
+    nr: 25.1
+    lim: 41
     penalties:
       satFat: 0.1
-      freeSugar: 42.5
+      freeSugar: 40.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 79
+        pct: 82
       - name: "passion fruit pulp"
-        pct: 21
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

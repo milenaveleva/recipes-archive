@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 14 g garlic
@@ -55,7 +55,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tsp extra virgin olive oil
@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.39338
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 g herb sprigs, fresh, thyme, rosemary, sage
@@ -106,16 +106,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 957
-    protein_g: 12.5
+    energyKcal: 237
+    energyKj: 990
+    protein_g: 12.1
     fat_g: 11.8
-    satFat_g: 1.9
-    carbs_g: 21.6
-    fiber_g: 4.3
-    sugar_g: 9.9
-    sodium_mg: 147
-    availableCarb_g: 17.3
+    satFat_g: 2.1
+    carbs_g: 22.6
+    fiber_g: 4.1
+    sugar_g: 10.5
+    sodium_mg: 146
+    availableCarb_g: 18.5
   glycemic:
     gi: 18
     gl: 3
@@ -131,20 +131,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 53.4
-    nr: 62.5
+    nrf: 54.8
+    nr: 64
     lim: 9.2
     penalties:
-      satFat: 4.1
+      satFat: 4.4
       freeSugar: 2.2
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "spaghetti squash"
@@ -152,20 +152,20 @@ nutrition:
       - name: "olive oil"
         pct: 26
       - name: "prawns"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 27
+    vitC: 30
+    vitE: 24
     manganese: 21
-    vitE: 20
     vitB6: 18
     pantothenicAcid: 16
     copper: 16
     vitK: 15
     magnesium: 15
-    iron: 14
     niacin: 13
+    iron: 13
     potassium: 13
     calcium: 11
   processing:
@@ -177,9 +177,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.945
+    load: 12.946
     ratios:
-      oligos: 7.52
+      oligos: 7.523
       fructose: 1.227
       polyols: 7.958
       lactose: 0
@@ -194,13 +194,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

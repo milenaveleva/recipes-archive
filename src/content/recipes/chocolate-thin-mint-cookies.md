@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 121.5
     milliliters: 133.0812
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp peppermint extract, divided
@@ -89,14 +89,14 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1045
+    energyKcal: 253
+    energyKj: 1057
     protein_g: 2.8
     fat_g: 14.5
-    satFat_g: 5.9
+    satFat_g: 6
     carbs_g: 28.9
     fiber_g: 2.8
-    sugar_g: 17.4
+    sugar_g: 17.3
     sodium_mg: 8
     availableCarb_g: 26.1
   glycemic:
@@ -120,12 +120,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.7
+    nrf: -3.6
     nr: 22.1
-    lim: 25.8
+    lim: 25.7
     penalties:
-      satFat: 11.8
-      freeSugar: 13.8
+      satFat: 11.9
+      freeSugar: 13.7
       sodium: 0.1
     coverage: 0.56
     energySources:
@@ -141,10 +141,11 @@ nutrition:
     manganese: 23
     copper: 17
     magnesium: 14
+    vitE: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 51.7
-    ultraProcessedPct: 48.3
+    minimallyProcessedPct: 52.2
+    ultraProcessedPct: 47.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -169,8 +170,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

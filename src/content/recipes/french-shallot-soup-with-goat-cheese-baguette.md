@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp honey
@@ -120,7 +120,7 @@ ingredients:
     note: to drizzle
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 sprigs thyme, fresh
@@ -135,16 +135,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2172
-    protein_g: 15.7
+    energyKcal: 515
+    energyKj: 2155
+    protein_g: 15.2
     fat_g: 26.8
-    satFat_g: 8.3
-    carbs_g: 56.9
+    satFat_g: 8.6
+    carbs_g: 56.8
     fiber_g: 7
     sugar_g: 12.5
     sodium_mg: 1074
-    availableCarb_g: 50
+    availableCarb_g: 49.9
   glycemic:
     gi: 66
     gl: 33
@@ -167,19 +167,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.3
-    nr: 29.8
-    lim: 17.5
+    nrf: 11.6
+    nr: 29.5
+    lim: 17.9
     penalties:
-      satFat: 8
+      satFat: 8.3
       freeSugar: 0.5
-      sodium: 9
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
       - name: "whole-wheat baguette"
-        pct: 29
+        pct: 28
       - name: "goat cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,17 +194,17 @@ nutrition:
     phosphorus: 21
     manganese: 21
     niacin: 19
-    vitE: 18
+    vitE: 17
     magnesium: 17
     vitA: 15
-    iron: 14
     zinc: 14
     vitC: 13
+    iron: 13
     potassium: 13
-    vitK: 12
+    vitK: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 48.3
+    minimallyProcessedPct: 49
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -212,15 +212,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 63.777
+    load: 63.785
     ratios:
-      oligos: 62.083
+      oligos: 62.091
       fructose: 2.81
       polyols: 0
       lactose: 0.578
     perServing:
       fructan_g: 12.126
-      gos_g: 0.391
+      gos_g: 0.393
       excessFructose_g: 0.422
       lactose_g: 0.578
       sorbitol_g: 0

@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -107,15 +107,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2547
-    protein_g: 47.3
+    energyKcal: 611
+    energyKj: 2557
+    protein_g: 45.1
     fat_g: 34.8
-    satFat_g: 5.6
+    satFat_g: 6
     carbs_g: 33.5
     fiber_g: 7.7
     sugar_g: 18.3
-    sodium_mg: 494
+    sodium_mg: 493
     availableCarb_g: 25.1
   glycemic:
     gi: 12
@@ -132,26 +132,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 68.3
-    nr: 76.6
-    lim: 8.3
+    nrf: 66.5
+    nr: 75.1
+    lim: 8.6
     penalties:
-      satFat: 4.6
+      satFat: 4.9
       freeSugar: 0.2
       sodium: 3.5
     coverage: 1
     energySources:
       - name: "sea bream fillets"
-        pct: 47
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "canned chopped tomatoes"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,17 +161,17 @@ nutrition:
     vitC: 153
     niacin: 116
     vitB6: 93
-    vitE: 56
-    copper: 56
+    copper: 57
+    vitE: 54
     phosphorus: 52
     potassium: 46
     manganese: 43
-    vitK: 35
     thiamin: 35
     riboflavin: 35
+    vitK: 34
     magnesium: 34
     pantothenicAcid: 31
-    iron: 29
+    iron: 28
     vitD: 25
     folate: 23
     zinc: 19
@@ -179,7 +179,7 @@ nutrition:
     vitA: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 88.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,14 +187,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.087
+    load: 21.083
     ratios:
-      oligos: 17.691
+      oligos: 17.687
       fructose: 6.658
       polyols: 0.133
       lactose: 0
     perServing:
-      fructan_g: 3.375
+      fructan_g: 3.374
       gos_g: 0.163
       excessFructose_g: 0.999
       lactose_g: 0

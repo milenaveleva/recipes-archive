@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 213
+    energyKcal: 50
+    energyKj: 211
     protein_g: 2.8
     fat_g: 1.2
     satFat_g: 0.5
@@ -126,20 +126,20 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 129.4
-    nr: 144.7
-    lim: 15.3
+    nrf: 131
+    nr: 146.4
+    lim: 15.5
     penalties:
       satFat: 5
-      freeSugar: 7.6
+      freeSugar: 7.7
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 38
+        pct: 39
       - name: "green cabbage"
-        pct: 23
-      - name: "carrot"
+        pct: 22
+      - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -153,22 +153,22 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.394
+    load: 1.967
     ratios:
-      oligos: 0.256
+      oligos: 0.258
       fructose: 0.83
-      polyols: 0.175
-      lactose: 0.522
+      polyols: 0.608
+      lactose: 0.8
     perServing:
       fructan_g: 0.043
       gos_g: 0.008
       excessFructose_g: 0.124
-      lactose_g: 0.522
-      sorbitol_g: 0.033
-      mannitol_g: 0.037
+      lactose_g: 0.8
+      sorbitol_g: 0.053
+      mannitol_g: 0.19
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

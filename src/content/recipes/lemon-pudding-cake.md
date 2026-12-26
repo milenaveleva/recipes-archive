@@ -55,7 +55,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp lemon zest
@@ -64,7 +64,7 @@ ingredients:
     item: lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -80,16 +80,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 740
-    protein_g: 4.3
+    energyKcal: 183
+    energyKj: 764
+    protein_g: 4.2
     fat_g: 4.8
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 30.8
     fiber_g: 0.5
-    sugar_g: 21.2
+    sugar_g: 21.1
     sodium_mg: 53
-    availableCarb_g: 30.3
+    availableCarb_g: 30.2
   glycemic:
     gi: 62
     gl: 19
@@ -100,7 +100,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -111,19 +111,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 20.6
-    lim: 26.4
+    nrf: -5.7
+    nr: 20
+    lim: 25.7
     penalties:
       satFat: 3.2
-      freeSugar: 21.9
+      freeSugar: 21.2
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 40
+        pct: 42
       - name: "eggs"
-        pct: 20
+        pct: 19
       - name: "brown rice flour"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,24 +134,24 @@ nutrition:
     choline: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 88.4
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 11.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.198
+    load: 8.194
     ratios:
-      oligos: 0.145
-      fructose: 8.126
+      oligos: 0.143
+      fructose: 8.122
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.021
       gos_g: 0.02
-      excessFructose_g: 1.219
+      excessFructose_g: 1.218
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -161,6 +161,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

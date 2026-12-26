@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 552
+    energyKcal: 131
+    energyKj: 548
     protein_g: 2
     fat_g: 8.5
     satFat_g: 3.5
@@ -122,23 +122,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 5.5
-    nr: 25.7
-    lim: 20.2
+    nrf: 5.6
+    nr: 25.9
+    lim: 20.3
     penalties:
-      satFat: 13.2
+      satFat: 13.3
       freeSugar: 5.3
       sodium: 1.7
     coverage: 0.73
     energySources:
       - name: "dark chocolate (60–66 % cocoa)"
-        pct: 32
+        pct: 31
       - name: "shortbread biscuits"
         pct: 30
       - name: "walnuts"
@@ -149,8 +149,8 @@ nutrition:
     copper: 25
     manganese: 13
   processing:
-    minimallyProcessedPct: 56.8
-    ultraProcessedPct: 43.2
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 42.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

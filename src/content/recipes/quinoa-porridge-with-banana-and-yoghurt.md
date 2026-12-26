@@ -83,19 +83,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1590
-    protein_g: 11.3
-    fat_g: 7.9
+    energyKcal: 372
+    energyKj: 1555
+    protein_g: 11
+    fat_g: 7.6
     satFat_g: 1.9
-    carbs_g: 69.1
-    fiber_g: 4.5
-    sugar_g: 23
+    carbs_g: 67.1
+    fiber_g: 4.4
+    sugar_g: 22.9
     sodium_mg: 115
-    availableCarb_g: 64.6
+    availableCarb_g: 62.7
   glycemic:
-    gi: 57
-    gl: 37
+    gi: 58
+    gl: 36
     giBand: medium
     glBand: high
     glBasis: portion
@@ -114,9 +114,9 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.8
-    nr: 31.8
-    lim: 6.9
+    nrf: 25.1
+    nr: 32.2
+    lim: 7
     penalties:
       satFat: 2.5
       freeSugar: 3.1
@@ -124,10 +124,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa flakes"
-        pct: 47
+        pct: 45
       - name: "oat milk"
-        pct: 30
-      - name: "plain yoghurt"
+        pct: 31
+      - name: "banana"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -137,7 +137,7 @@ nutrition:
     magnesium: 29
     phosphorus: 27
     vitB6: 24
-    thiamin: 23
+    thiamin: 22
     riboflavin: 20
     zinc: 20
     folate: 19
@@ -147,26 +147,26 @@ nutrition:
     iron: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 70.1
-    ultraProcessedPct: 29.9
-    band: minimally-processed
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 30.6
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.456
+    load: 4.307
     ratios:
       oligos: 1.872
       fructose: 2.458
-      polyols: 0.324
+      polyols: 0.175
       lactose: 1.478
     perServing:
       fructan_g: 0.28
       gos_g: 0.222
       excessFructose_g: 0.369
       lactose_g: 1.478
-      sorbitol_g: 0.018
+      sorbitol_g: 0.023
       mannitol_g: 0.047
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -175,7 +175,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

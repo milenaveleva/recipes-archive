@@ -148,24 +148,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 719
-    energyKj: 3010
+    energyKcal: 747
+    energyKj: 3124
     protein_g: 44.3
     fat_g: 48.5
     satFat_g: 6.2
-    carbs_g: 38.6
+    carbs_g: 38
     fiber_g: 9
     sugar_g: 13.9
     sodium_mg: 697
-    availableCarb_g: 28.8
+    availableCarb_g: 28.3
   glycemic:
     gi: 33
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 22
   nutriScore:
     grade: A
     points: 0
@@ -180,17 +180,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.4
-    nr: 72.6
-    lim: 10.3
+    nrf: 58.8
+    nr: 68.7
+    lim: 9.9
     penalties:
-      satFat: 4.3
-      freeSugar: 1.7
-      sodium: 4.2
+      satFat: 4.2
+      freeSugar: 1.6
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 40
+        pct: 41
       - name: "unsalted peanuts"
         pct: 20
       - name: "sunflower oil"
@@ -203,7 +203,7 @@ nutrition:
     calcium: 109
     vitC: 106
     selenium: 69
-    vitE: 64
+    vitE: 54
     magnesium: 45
     vitK: 44
     thiamin: 44
@@ -218,7 +218,7 @@ nutrition:
     pantothenicAcid: 21
     vitA: 14
   processing:
-    minimallyProcessedPct: 58.5
+    minimallyProcessedPct: 57.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -226,16 +226,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.639
+    load: 13.614
     ratios:
       oligos: 11.994
-      fructose: 3.137
+      fructose: 3.087
       polyols: 0.151
       lactose: 0
     perServing:
       fructan_g: 2.21
       gos_g: 0.43
-      excessFructose_g: 0.471
+      excessFructose_g: 0.463
       lactose_g: 0
       sorbitol_g: 0.03
       mannitol_g: 0

@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g mozzarella
@@ -92,15 +92,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1201
-    energyKj: 5026
-    protein_g: 55.8
+    energyKcal: 1160
+    energyKj: 4852
+    protein_g: 54.3
     fat_g: 51.5
-    satFat_g: 25.5
+    satFat_g: 25.6
     carbs_g: 128.6
     fiber_g: 17.9
     sugar_g: 0.6
-    sodium_mg: 1503
+    sodium_mg: 1502
     availableCarb_g: 110.8
   glycemic:
     gi: 69
@@ -124,19 +124,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 34.8
-    lim: 16
+    nrf: 19.3
+    nr: 35.9
+    lim: 16.7
     penalties:
-      satFat: 10.6
+      satFat: 11.1
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 46
+        pct: 45
       - name: "mozzarella"
-        pct: 21
+        pct: 22
       - name: "Pecorino Romano"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,14 +154,14 @@ nutrition:
     riboflavin: 54
     vitB12: 39
     vitB6: 38
-    iron: 36
     vitA: 35
+    iron: 35
     folate: 31
     pantothenicAcid: 30
-    vitE: 22
+    vitE: 23
     potassium: 16
   processing:
-    minimallyProcessedPct: 62.2
+    minimallyProcessedPct: 61.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -187,6 +187,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

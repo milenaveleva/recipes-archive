@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1.13 kg gold potatoes, scrubbed and sliced 3 mm thick
@@ -62,11 +62,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1008
+    energyKcal: 235
+    energyKj: 984
     protein_g: 5.8
     fat_g: 2.8
-    satFat_g: 0.4
+    satFat_g: 0.5
     carbs_g: 49.7
     fiber_g: 6.1
     sugar_g: 2.3
@@ -94,11 +94,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.9
-    nr: 60.1
-    lim: 1.2
+    nrf: 60.4
+    nr: 61.7
+    lim: 1.3
     penalties:
-      satFat: 0.9
+      satFat: 1
       freeSugar: 0
       sodium: 0.3
     coverage: 1
@@ -106,7 +106,7 @@ nutrition:
       - name: "gold potatoes"
         pct: 90
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -119,7 +119,7 @@ nutrition:
     thiamin: 16
     magnesium: 16
     pantothenicAcid: 15
-    iron: 14
+    iron: 13
     phosphorus: 13
     folate: 10
   processing:
@@ -156,7 +156,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

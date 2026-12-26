@@ -62,7 +62,7 @@ ingredients:
     note: for greasing the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
@@ -95,9 +95,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1215
-    protein_g: 20.3
+    energyKcal: 284
+    energyKj: 1187
+    protein_g: 20
     fat_g: 21
     satFat_g: 9
     carbs_g: 4.2
@@ -126,13 +126,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 57.8
-    lim: 23
+    nrf: 35.4
+    nr: 59
+    lim: 23.6
     penalties:
-      satFat: 17.7
+      satFat: 18.2
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.4
     coverage: 0.87
     energySources:
       - name: "eggs"
@@ -162,8 +162,8 @@ nutrition:
     vitD: 11
     vitE: 11
   processing:
-    minimallyProcessedPct: 60.4
-    ultraProcessedPct: 5.8
+    minimallyProcessedPct: 60.2
+    ultraProcessedPct: 5.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -187,10 +187,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

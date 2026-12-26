@@ -187,24 +187,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2399
-    protein_g: 18.2
+    energyKcal: 549
+    energyKj: 2297
+    protein_g: 18
     fat_g: 1.4
     satFat_g: 0.3
-    carbs_g: 127.9
-    fiber_g: 20.4
-    sugar_g: 12.9
+    carbs_g: 126.1
+    fiber_g: 20.1
+    sugar_g: 12.7
     sodium_mg: 91
-    availableCarb_g: 107.4
+    availableCarb_g: 105.9
   glycemic:
     gi: 70
-    gl: 74
+    gl: 73
     giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -219,9 +219,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.4
-    nr: 83.4
-    lim: 1
+    nrf: 85.8
+    nr: 86.9
+    lim: 1.1
     penalties:
       satFat: 0.3
       freeSugar: 0.1
@@ -229,7 +229,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 60
+        pct: 61
       - name: "potato"
         pct: 15
       - name: "black beans, dry, soaked and cooked, to serve"
@@ -265,19 +265,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.552
+    load: 15.272
     ratios:
-      oligos: 13.478
+      oligos: 13.485
       fructose: 1.694
-      polyols: 0.455
+      polyols: 1.88
       lactose: 0
     perServing:
-      fructan_g: 2.568
+      fructan_g: 2.57
       gos_g: 0.264
       excessFructose_g: 0.254
       lactose_g: 0
-      sorbitol_g: 0.052
-      mannitol_g: 0.13
+      sorbitol_g: 0.078
+      mannitol_g: 0.674
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -285,7 +285,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

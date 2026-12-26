@@ -58,8 +58,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1502
+    energyKcal: 379
+    energyKj: 1585
     protein_g: 6.6
     fat_g: 1.8
     satFat_g: 0.2
@@ -83,26 +83,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 68.4
-    nr: 107.2
-    lim: 38.8
+    nrf: 64.2
+    nr: 101
+    lim: 36.8
     penalties:
       satFat: 0.3
-      freeSugar: 38.4
+      freeSugar: 36.4
       sodium: 0.1
-    coverage: 1
+    coverage: 0.38
     energySources:
       - name: "watermelon"
-        pct: 48
+        pct: 50
       - name: "orange juice"
-        pct: 47
+        pct: 46
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -130,25 +130,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 92.834
+    load: 85.574
     ratios:
       oligos: 10.044
-      fructose: 80.684
-      polyols: 7.128
+      fructose: 80.552
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.007
       gos_g: 0.002
-      excessFructose_g: 12.103
+      excessFructose_g: 12.083
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 1.426
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

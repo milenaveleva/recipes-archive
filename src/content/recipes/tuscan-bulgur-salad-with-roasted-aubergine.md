@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g rocket
@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp balsamic vinegar
@@ -120,19 +120,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 846
-    energyKj: 3538
-    protein_g: 25.3
-    fat_g: 48.9
-    satFat_g: 9
-    carbs_g: 82.6
-    fiber_g: 14.8
-    sugar_g: 14.4
-    sodium_mg: 329
-    availableCarb_g: 67.7
+    energyKcal: 837
+    energyKj: 3502
+    protein_g: 24.9
+    fat_g: 48.8
+    satFat_g: 9.4
+    carbs_g: 81.7
+    fiber_g: 14.2
+    sugar_g: 15.5
+    sodium_mg: 326
+    availableCarb_g: 67.3
   glycemic:
-    gi: 53
-    gl: 36
+    gi: 51
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -145,26 +145,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.2
-    nr: 38.2
-    lim: 7
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 39.8
+    lim: 7.3
     penalties:
-      satFat: 5.3
+      satFat: 5.6
       freeSugar: 0
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,27 +172,27 @@ nutrition:
   micronutrients:
     manganese: 115
     copper: 92
-    vitK: 83
+    vitK: 82
+    vitC: 48
     phosphorus: 44
-    vitC: 42
-    magnesium: 41
     zinc: 41
+    magnesium: 40
     vitB6: 39
     niacin: 38
+    vitE: 35
     calcium: 35
-    vitE: 34
     folate: 33
     thiamin: 26
-    iron: 26
     potassium: 26
     pantothenicAcid: 25
+    iron: 24
+    vitA: 23
     selenium: 20
     riboflavin: 18
-    vitA: 16
     vitB12: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,18 +200,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.039
+    load: 8.633
     ratios:
-      oligos: 7.076
+      oligos: 7.082
       fructose: 3.073
-      polyols: 0.826
+      polyols: 0.002
       lactose: 0.028
     perServing:
-      fructan_g: 1.462
+      fructan_g: 1.463
       gos_g: 0.365
       excessFructose_g: 0.461
       lactose_g: 0.028
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

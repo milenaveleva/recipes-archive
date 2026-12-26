@@ -79,7 +79,7 @@ ingredients:
     note: for the pan
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp brown rice flour, for the pan
@@ -94,8 +94,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 768
+    energyKcal: 189
+    energyKj: 789
     protein_g: 4.1
     fat_g: 10.5
     satFat_g: 1.3
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.1
-    nr: 15.5
-    lim: 17.6
+    nrf: -2
+    nr: 15.1
+    lim: 17.1
     penalties:
-      satFat: 3.4
-      freeSugar: 13.4
+      satFat: 3.3
+      freeSugar: 13.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 25
-      - name: "walnuts"
-        pct: 24
+        pct: 26
       - name: "pecans"
         pct: 24
+      - name: "walnuts"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

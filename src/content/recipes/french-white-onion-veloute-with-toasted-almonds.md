@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 sprigs thyme, fresh
@@ -115,19 +115,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1220
-    protein_g: 5.6
+    energyKcal: 289
+    energyKj: 1211
+    protein_g: 5.4
     fat_g: 22.6
-    satFat_g: 2.8
-    carbs_g: 19.4
-    fiber_g: 3.9
-    sugar_g: 8.5
+    satFat_g: 2.9
+    carbs_g: 18
+    fiber_g: 3.7
+    sugar_g: 7.9
     sodium_mg: 573
-    availableCarb_g: 15.5
+    availableCarb_g: 14.3
   glycemic:
     gi: 16
-    gl: 3
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
@@ -140,32 +140,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 3
     band: low
-    nrf: 25.6
-    nr: 39.2
-    lim: 13.6
+    nrf: 24.5
+    nr: 38.5
+    lim: 14
     penalties:
-      satFat: 4.7
+      satFat: 5.1
       freeSugar: 0.3
-      sodium: 8.5
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
-      - name: "white onions"
+        pct: 37
+      - name: "flaked almonds"
         pct: 21
       - name: "plant-based whipping cream"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 42
+    vitE: 40
     copper: 25
     manganese: 22
     riboflavin: 15
@@ -173,25 +173,24 @@ nutrition:
     magnesium: 12
     vitC: 11
     thiamin: 11
-    vitK: 10
   processing:
-    minimallyProcessedPct: 77.2
-    ultraProcessedPct: 19.5
+    minimallyProcessedPct: 76.7
+    ultraProcessedPct: 19.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.575
+    load: 29.581
     ratios:
-      oligos: 29.549
+      oligos: 29.555
       fructose: 0.052
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 5.479
-      gos_g: 0.454
+      gos_g: 0.456
       excessFructose_g: 0.008
       lactose_g: 0
       sorbitol_g: 0

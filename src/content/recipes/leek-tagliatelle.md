@@ -45,9 +45,9 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 57.4
+    grams: 54
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 100 ml vegetable broth with a squeeze of lemon
@@ -87,27 +87,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2171
-    protein_g: 17.9
-    fat_g: 20.7
-    satFat_g: 4.6
-    carbs_g: 71
+    energyKcal: 506
+    energyKj: 2116
+    protein_g: 17.8
+    fat_g: 19.9
+    satFat_g: 4.7
+    carbs_g: 68.4
     fiber_g: 8.9
-    sugar_g: 5.3
-    sodium_mg: 265
-    availableCarb_g: 62
+    sugar_g: 5.2
+    sodium_mg: 264
+    availableCarb_g: 59.5
   glycemic:
     gi: 53
-    gl: 33
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -119,13 +119,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.4
-    nr: 36.1
-    lim: 6.7
+    nrf: 29.5
+    nr: 36.4
+    lim: 6.9
     penalties:
-      satFat: 4.4
+      satFat: 4.7
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -139,7 +139,7 @@ nutrition:
   micronutrients:
     manganese: 122
     selenium: 121
-    vitK: 72
+    vitK: 71
     copper: 52
     niacin: 31
     phosphorus: 30
@@ -148,7 +148,7 @@ nutrition:
     vitB6: 23
     iron: 23
     thiamin: 22
-    vitE: 21
+    vitE: 19
     folate: 19
     calcium: 19
     pantothenicAcid: 17
@@ -156,7 +156,7 @@ nutrition:
     vitC: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -164,7 +164,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.045
+    load: 26.046
     ratios:
       oligos: 24.853
       fructose: 2.369
@@ -172,7 +172,7 @@ nutrition:
       lactose: 0.017
     perServing:
       fructan_g: 4.86
-      gos_g: 0.166
+      gos_g: 0.167
       excessFructose_g: 0.355
       lactose_g: 0.017
       sorbitol_g: 0
@@ -188,6 +188,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

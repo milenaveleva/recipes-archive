@@ -141,16 +141,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 519
-    protein_g: 2.9
-    fat_g: 4.1
+    energyKcal: 121
+    energyKj: 508
+    protein_g: 2.8
+    fat_g: 4
     satFat_g: 0.4
-    carbs_g: 20.3
+    carbs_g: 19.9
     fiber_g: 2.8
     sugar_g: 8.6
     sodium_mg: 122
-    availableCarb_g: 17.4
+    availableCarb_g: 17
   glycemic:
     gi: 53
     gl: 9
@@ -158,7 +158,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 43
   nutriScore:
     grade: B
     points: 1
@@ -170,23 +170,23 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.9
-    nr: 49
-    lim: 10.1
+    nrf: 39.5
+    nr: 49.8
+    lim: 10.3
     penalties:
       satFat: 1.6
-      freeSugar: 4.2
-      sodium: 4.3
-    coverage: 1
+      freeSugar: 4.3
+      sodium: 4.4
+    coverage: 0.63
     energySources:
       - name: "whole teff"
-        pct: 36
+        pct: 33
       - name: "walnuts"
-        pct: 27
+        pct: 28
       - name: "Medjool dates"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -195,7 +195,7 @@ nutrition:
     phosphorus: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 94.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,19 +203,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.521
+    load: 7.584
     ratios:
-      oligos: 0.666
+      oligos: 0.67
       fructose: 6.793
-      polyols: 0.395
+      polyols: 0.456
       lactose: 0
     perServing:
       fructan_g: 0.143
-      gos_g: 0.036
+      gos_g: 0.037
       excessFructose_g: 1.019
       lactose_g: 0
-      sorbitol_g: 0.061
-      mannitol_g: 0.018
+      sorbitol_g: 0.087
+      mannitol_g: 0.095
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

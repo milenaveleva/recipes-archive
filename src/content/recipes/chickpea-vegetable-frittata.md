@@ -120,7 +120,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g parsley, fresh, chopped
@@ -144,16 +144,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2761
-    protein_g: 35.1
+    energyKcal: 626
+    energyKj: 2618
+    protein_g: 34.7
     fat_g: 16.6
-    satFat_g: 2.1
-    carbs_g: 95.3
+    satFat_g: 2.2
+    carbs_g: 95.1
     fiber_g: 19
-    sugar_g: 23.4
+    sugar_g: 25.1
     sodium_mg: 111
-    availableCarb_g: 75.1
+    availableCarb_g: 73.2
   glycemic:
     gi: 39
     gl: 29
@@ -176,19 +176,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 89.2
-    nr: 91.5
-    lim: 2.3
+    nrf: 93.7
+    nr: 96.3
+    lim: 2.5
     penalties:
-      satFat: 1.6
+      satFat: 1.8
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 70
+        pct: 69
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
       - name: "red bell peppers"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -203,15 +203,15 @@ nutrition:
     thiamin: 72
     riboflavin: 66
     magnesium: 65
-    iron: 60
+    iron: 61
     pantothenicAcid: 59
     niacin: 50
     phosphorus: 50
-    potassium: 50
+    potassium: 49
     zinc: 47
     selenium: 41
     vitA: 32
-    vitE: 31
+    vitE: 30
     calcium: 12
   processing:
     minimallyProcessedPct: 100
@@ -222,19 +222,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.206
+    load: 33.179
     ratios:
-      oligos: 35.757
-      fructose: 4.161
-      polyols: 4.738
+      oligos: 29.471
+      fructose: 3.363
+      polyols: 4.053
       lactose: 0
     perServing:
-      fructan_g: 6.554
+      fructan_g: 4.668
       gos_g: 1.854
-      excessFructose_g: 0.624
+      excessFructose_g: 0.504
       lactose_g: 0
-      sorbitol_g: 0.139
-      mannitol_g: 1.756
+      sorbitol_g: 0.137
+      mannitol_g: 1.484
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

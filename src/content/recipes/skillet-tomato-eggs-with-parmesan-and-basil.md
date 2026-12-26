@@ -112,8 +112,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 459
-    energyKj: 1921
-    protein_g: 26.4
+    energyKj: 1920
+    protein_g: 25.9
     fat_g: 30.6
     satFat_g: 9
     carbs_g: 22.6
@@ -136,15 +136,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 63.1
+    nrf: 42.2
+    nr: 60.9
     lim: 18.7
     penalties:
       satFat: 9.8
@@ -153,17 +153,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 31
+        pct: 30
       - name: "sunflower oil"
         pct: 26
       - name: "parmesan"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 70
-    vitE: 62
     copper: 56
+    vitE: 53
     riboflavin: 50
     choline: 49
     pantothenicAcid: 40
@@ -184,7 +184,7 @@ nutrition:
     niacin: 17
     vitD: 10
   processing:
-    minimallyProcessedPct: 63.5
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,17 +192,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.333
+    load: 14.427
     ratios:
       oligos: 12.211
       fructose: 4.196
       polyols: 0.009
-      lactose: 0.038
+      lactose: 0.225
     perServing:
       fructan_g: 2.323
       gos_g: 0.119
       excessFructose_g: 0.629
-      lactose_g: 0.038
+      lactose_g: 0.225
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

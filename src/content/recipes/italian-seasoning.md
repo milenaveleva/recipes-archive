@@ -81,7 +81,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 3
-    energyKj: 11
+    energyKj: 12
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 308.7
-    nr: 315.2
-    lim: 6.5
+    nrf: 299.1
+    nr: 305.3
+    lim: 6.2
     penalties:
-      satFat: 5.6
+      satFat: 5.3
       freeSugar: 0
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "dried oregano"
-        pct: 25
+        pct: 24
       - name: "dried basil"
         pct: 23
-      - name: "dried rosemary"
-        pct: 18
+      - name: "red pepper flakes"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -160,7 +160,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

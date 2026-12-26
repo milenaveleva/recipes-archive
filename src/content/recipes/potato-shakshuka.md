@@ -136,19 +136,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
-    protein_g: 5.3
-    fat_g: 0.9
-    satFat_g: 0.2
-    carbs_g: 35.6
-    fiber_g: 6.3
-    sugar_g: 9
+    energyKcal: 145
+    energyKj: 607
+    protein_g: 5
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 32.5
+    fiber_g: 5.9
+    sugar_g: 8.2
     sodium_mg: 25
-    availableCarb_g: 29
+    availableCarb_g: 26.2
   glycemic:
     gi: 59
-    gl: 17
+    gl: 15
     giBand: medium
     glBand: low
     glBasis: meal
@@ -166,11 +166,11 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 134.6
-    nr: 136.1
-    lim: 1.5
+    nrf: 146.8
+    nr: 148.4
+    lim: 1.6
     penalties:
       satFat: 0.5
       freeSugar: 0.3
@@ -178,9 +178,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "baby potatoes"
-        pct: 58
+        pct: 56
       - name: "tomatoes"
-        pct: 15
+        pct: 16
       - name: "onion"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -203,7 +203,7 @@ nutrition:
     phosphorus: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95.9
+    minimallyProcessedPct: 95.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -215,7 +215,7 @@ nutrition:
     ratios:
       oligos: 8.265
       fructose: 1.499
-      polyols: 0.085
+      polyols: 0.086
       lactose: 0
     perServing:
       fructan_g: 1.564
@@ -228,7 +228,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

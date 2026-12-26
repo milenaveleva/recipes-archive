@@ -42,7 +42,7 @@ import type { FoodRecord } from './match';
 import type { Issue, ValidatableIngredient, ValidatableRecipe } from './validate';
 import { normalizeCourse } from './course';
 import { parseIngredientLine, estimateMetric } from './parse';
-import { canonicalUnit, classifyUnit } from './units';
+import { canonicalUnit, classifyUnit, isSpoonUnit } from './units';
 import { BLACK_PEPPER_ID, isSaltLine, pepperOfSaltLine, saltFreeMethod, saltLinesToKeep } from './saltFree';
 
 export interface HouseIssue extends Issue {
@@ -407,8 +407,7 @@ export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number,
     if (nd) out.push({ severity: 'error', code: 'NOT_DRY_STAPLE', ingredientIndex: idx, message: `${label(ing)}: ${nd}` });
 
     if (/\bolive oil\b/i.test(item) && ing.quantity != null) {
-      const canon = canonicalUnit(ing.unit);
-      if (canon !== 'tablespoon' && canon !== 'teaspoon') {
+      if (!isSpoonUnit(ing.unit)) {
         out.push({ severity: 'warn', code: 'OLIVE_OIL_UNIT', ingredientIndex: idx, message: `${label(ing)}: olive oil is stored in tbsp/tsp` });
       }
     }
@@ -648,7 +647,7 @@ export interface NormalizeResult<T> {
 
 /** Foods the auto-fixes pin. */
 export const HOUSE_FOODS = {
-  oliveOil: 171413,
+  oliveOil: 84006177,
   oatMilk: 9000103,
   plantCream: 82011214,
   plantSourCream: 82019693,
@@ -837,7 +836,8 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   168546: [{ to: 82020275, when: /\broasted\b/i }], // canned red peppers → the roasted red pepper record
   170583: [{ to: 170582, when: /\bhazelnut butter\b/i }], // dry-roasted hazelnuts → the hazelnut-butter record
   2779261: [{ to: 81001157, when: /\bbrown rice flour\b/i }, { to: 84003990, when: /\bgluten[- ]free\b.*\bflour\b/i }],
-  173904: [{ to: 82032140, when: /\bquick/i }], // oats, regular and quick → oat flakes
+  173904: [{ to: 84006143, when: /\bquick/i }], // oats, regular and quick → oat flakes
+  82020078: [{ to: 169988, unless: /\b(canned|tinned|jarred)\b/i }], // Celery stalk, canned, drained → Celery, raw (fresh stalks)
   88214562: [{ to: 84003239, when: /\bcouscous\b/i }], // Dry lily bulb → Couscous
   83140132: [{ to: 168155, when: /\bzest\b/i }], // lime flesh weighed with peel → Limes, raw
   81007117: [{ to: 168164, when: /\bgolden\b|\bsultanas?\b/i }, { to: 168165 }], // Raisins → golden / dark seedless
@@ -869,7 +869,7 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   // A namesake in another food the matcher picks for a plain line.
   88608222: [{ to: 81006308, when: /\bleeks?\b/i }], // Green peppercorns, dried → Leek, bulb and leaves
   88248084: [{ to: 170931, when: /\bblack\b/i }], // Red peppercorns, whole → Spices, pepper, black
-  93000559: [{ to: 95723239, when: /\bcardamom\b/i }], // Peas, green, in pod → Spices, cardamom, green
+  93000559: [{ to: 170919, when: /\bcardamom\b/i }], // Peas, green, in pod → Spices, cardamom, green
   88179650: [{ to: 95236198, unless: /\bXO\b|\bsauce\b|\bdried\b|\bconpoy\b/i }], // Dried scallop sauce (XO) → Scallops, raw
   172344: [{ to: 172470, when: /\bpeanut butter\b/i }], // Butter, light, stick → Peanut butter, smooth
   88412597: [{ to: 2685572, when: /\bbok choy\b|\bpak choi\b/i }], // Choy sum → Cabbage, bok choy, raw
@@ -898,7 +898,7 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   170108: 2258590, // Peppers, sweet, red, raw → Peppers, bell, red, raw
   91004456: 89000455, // Sea Buckthorn (SE-SLV) → Sea buckthorn berry (FI-FINELI)
   168166: 168165, // Raisins, seeded → Raisins, dark, seedless
-  168173: 167762, // Strawberries, frozen, unsweetened → Strawberries, raw
+  168173: 84008952, // Strawberries, frozen, unsweetened → Strawberries, raw
   168209: 167755, // Raspberries, frozen, red, unsweetened → Raspberries, raw
   81006249: 2258589, // Peppers, sweet, yellow, raw → Peppers, bell, yellow, raw
   169968: 170379, // Broccoli, frozen, chopped, unprepared → Broccoli, raw
@@ -926,7 +926,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   82011083: 94402918, // Salt, grey sea → Salt, table
   82015044: 170184, // Pistachios, roasted → Nuts, pistachio nuts, raw
   82015054: 170162, // Cashews, roasted, unsalted → Nuts, cashew nuts, raw
-  81006119: 169988, // Celery, stalk, raw → Celery, raw
   82025948: 171583, // Broth, vegetable, from dehydrated, reconstitu → Soup, vegetable broth, ready to serve
   88291462: 169279, // Sauerkraut, drained → Sauerkraut, canned, solids and liquids
   81006116: 169291, // Courgette, raw → Squash, summer, zucchini, includes skin, raw
@@ -934,7 +933,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   84002896: 170497, // Chilli (chili), green, raw → Peppers, hot chili, green, raw
   84002901: 170106, // Chilli (chili), red, raw → Peppers, hot chili, red, raw
   81006286: 168384, // Sprout, alfalfa, fresh, raw → Alfalfa seeds, sprouted, raw
-  84009076: 169410, // Tahini, sesame seed pulp → Seeds, sesame butter, tahini, from raw and st
   91005135: 169910, // Mango, frozen → Mangos, raw
   167748: 167747, // Lemon juice from concentrate → Lemon juice, raw
   81008059: 168434, // Mushrooms, brown (cremini) → crimini
@@ -944,13 +942,11 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   89034244: 170010, // Sugar snap peas → Peas, edible-podded
   83140838: 170182, // Pecan nuts → Nuts, pecans
   81017035: 170459, // Tomato paste → Tomato products, canned, paste
-  84006177: 171413, // Oil, olive → Oil, olive, salad or cooking
   85000628: 171695, // Applesauce, unsweetened, canned → Applesauce, canned, unsweetened
   89000399: 172420, // Lentils, green/brown, dried → Lentils, raw
   82013997: 9000167, // Red berries → Berries, mixed, frozen
   81009020: 82020990, // Kombu, shredded → Kombu
   83110899: 87006184, // Flour, gari → Cassava (manioc), flour
-  95579158: 169410, // Tahini (no density) → Seeds, sesame butter, tahini
   89000433: 173933, // Apple juice, unsweetened, vitamin c (no density) → Apple juice, canned or bottled, unsweetened
   86001692: 9000101, // Almond drink, unfortified → Milk, almond, unsweetened, unfortified
   88553650: 170567, // Almond Slices (Raw) → Nuts, almonds
@@ -960,7 +956,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   82020066: 169214, // Corn, sweet, canned, drained → Corn, sweet, yellow, canned, whole kernel, drained solids
   168397: 169214, // Corn, sweet, canned, rinsed → Corn, sweet, yellow, canned, whole kernel, drained solids
   96122100: 175165, // Catfish, raw → Fish, catfish, channel, raw
-  81006183: 84009190, // Tomato, cherry, red → Tomato, cherry, raw
   84002982: 170580, // Coconut, cream, regular fat → Nuts, coconut cream, raw
   171955: 95401253, // Fish, cod, Atlantic, raw → Cod, fresh, raw
   2758997: 173241, // Tortilla, corn, shelf stable → Tortillas, corn, without added salt
@@ -979,7 +974,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   81006291: 169957, // Mung bean sprouts (JP) → Mung beans, sprouted, raw
   84006198: 169094, // Olive, green or black, drained → Olives, ripe, canned
   84008026: 174529, // Sauce, oyster, commercial → Sauce, oyster
-  84001301: 2685572, // Bok choy, raw → Cabbage, bok choy, raw
   88699855: 2685572, // Pak-choi → Cabbage, bok choy, raw
   82013195: 169928, // Peach, yellow-flesh, without skin → Peaches, yellow, raw
   88004037: 169928, // Peach → Peaches, yellow, raw
@@ -998,7 +992,6 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   84006189: 171017, // Oil, sunflower (AU) → Oil, sunflower, linoleic
   168400: 2710826, // Corn, sweet, frozen kernels → Corn, sweet, kernels, raw
   89000363: 2710826, // Sweet corn kernels (FI) → Corn, sweet, kernels, raw
-  84002015: 169975, // Cabbage, white → Cabbage, raw
   86001723: 91003786, // Spelt flour, wholemeal (DK) → Spelt flour wholegrain
   89031226: 91003786, // Spelt flour, whole meal (FI) → Spelt flour wholegrain
   168893: 790085, // Wheat flour, whole-grain → Flour, whole wheat, unenriched
@@ -1022,7 +1015,7 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   91006998: 82011009, // Nutritional yeast → Yeast, flakes
   83140178: 169108, // Passion fruit, flesh and pips → Passion-fruit, purple, raw
   93000233: 169108, // Passion fruit pulp, frozen → Passion-fruit, purple, raw
-  88571982: 84000155, // Asparagus, green, short spears → Asparagus, green, raw
+  88571982: 168389, // Asparagus, green, short spears → Asparagus, green, raw
   84003331: 171724, // Currant, dried → Currants, zante, dried
   81017018: 173469, // Vinegar, apple (cider vinegar) → Vinegar, cider
   84006043: 168906, // Noodle, soba, dry → Noodles, japanese, soba, dry
@@ -1391,8 +1384,7 @@ export function normalizeIngredient(
 
   // Olive oil → spoons.
   if (/\bolive oil\b/i.test(p.item) && p.quantity != null) {
-    const canon = canonicalUnit(p.unitId ?? p.unit);
-    if (canon !== 'tablespoon' && canon !== 'teaspoon') {
+    if (!isSpoonUnit(p.unitId ?? p.unit)) {
       const g = lineGrams(p, 0.91) ?? cur.grams;
       if (g != null && g > 0) {
         const o = oliveOilAmount(g);

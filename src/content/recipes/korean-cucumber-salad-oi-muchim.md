@@ -135,24 +135,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 639
-    energyKj: 2675
-    protein_g: 16.5
-    fat_g: 23.5
-    satFat_g: 3.5
-    carbs_g: 95.3
-    fiber_g: 8
+    energyKcal: 627
+    energyKj: 2624
+    protein_g: 16.2
+    fat_g: 23.2
+    satFat_g: 3.4
+    carbs_g: 92.2
+    fiber_g: 7.8
     sugar_g: 23.3
     sodium_mg: 2039
-    availableCarb_g: 87.2
+    availableCarb_g: 84.4
   glycemic:
-    gi: 62
-    gl: 54
+    gi: 61
+    gl: 52
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 4
@@ -168,20 +168,20 @@ nutrition:
     score: 1
     band: poor
     nrf: 6
-    nr: 28
-    lim: 22
+    nr: 28.4
+    lim: 22.4
     penalties:
       satFat: 2.7
-      freeSugar: 5.4
-      sodium: 13.9
+      freeSugar: 5.6
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 46
+        pct: 43
       - name: "sesame oil"
-        pct: 22
+        pct: 23
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -203,7 +203,7 @@ nutrition:
     vitC: 16
     choline: 12
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,11 +211,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.728
+    load: 14.799
     ratios:
       oligos: 9.701
       fructose: 9.85
-      polyols: 1.027
+      polyols: 0.098
       lactose: 0
     perServing:
       fructan_g: 1.719
@@ -223,7 +223,7 @@ nutrition:
       excessFructose_g: 1.477
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 0.2
+      mannitol_g: 0.014
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -231,7 +231,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -100,7 +100,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp fresh parsley
@@ -131,14 +131,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 362
-    energyKj: 1513
+    energyKcal: 357
+    energyKj: 1494
     protein_g: 15.2
-    fat_g: 15.3
-    satFat_g: 2.1
+    fat_g: 15.2
+    satFat_g: 2.3
     carbs_g: 44.7
     fiber_g: 9.9
-    sugar_g: 5.2
+    sugar_g: 5
     sodium_mg: 13
     availableCarb_g: 34.8
   glycemic:
@@ -163,38 +163,38 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 47.4
-    lim: 3.2
+    nrf: 44.9
+    nr: 48.5
+    lim: 3.5
     penalties:
-      satFat: 2.9
+      satFat: 3.2
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 33
+        pct: 34
       - name: "chickpeas"
-        pct: 19
-      - name: "red kidney beans"
+        pct: 18
+      - name: "white beans"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     folate: 79
     manganese: 67
-    copper: 61
-    vitK: 45
+    copper: 62
+    vitK: 44
     thiamin: 34
     iron: 24
     vitB6: 21
     zinc: 20
+    vitE: 19
     magnesium: 19
     potassium: 19
     vitC: 18
     pantothenicAcid: 18
     phosphorus: 18
-    vitE: 17
     riboflavin: 12
     choline: 10
   processing:
@@ -223,7 +223,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

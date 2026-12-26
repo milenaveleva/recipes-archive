@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g fresh chanterelles
@@ -67,11 +67,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1342
+    energyKcal: 310
+    energyKj: 1299
     protein_g: 9.1
-    fat_g: 13.6
-    satFat_g: 1.9
+    fat_g: 13.5
+    satFat_g: 2.1
     carbs_g: 41.5
     fiber_g: 6.9
     sugar_g: 0.6
@@ -98,31 +98,31 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 31.7
-    lim: 3
+    nrf: 29.8
+    nr: 33.2
+    lim: 3.4
     penalties:
-      satFat: 2.9
+      satFat: 3.4
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 65
+        pct: 63
       - name: "olive oil"
-        pct: 33
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 87
-    copper: 28
+    copper: 29
     selenium: 24
     thiamin: 21
     magnesium: 19
     niacin: 18
     zinc: 18
+    vitE: 16
     phosphorus: 16
-    vitE: 14
     iron: 14
   processing:
     minimallyProcessedPct: 100
@@ -133,11 +133,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.855
+    load: 2.82
     ratios:
       oligos: 2.673
       fructose: 0
-      polyols: 0.364
+      polyols: 0.295
       lactose: 0
     perServing:
       fructan_g: 0.603
@@ -145,7 +145,7 @@ nutrition:
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.01
-      mannitol_g: 0.063
+      mannitol_g: 0.049
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -154,6 +154,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

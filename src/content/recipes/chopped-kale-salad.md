@@ -103,18 +103,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 165
-    energyKj: 691
+    energyKcal: 170
+    energyKj: 709
     protein_g: 7.7
     fat_g: 1.4
     satFat_g: 0.3
-    carbs_g: 37.3
-    fiber_g: 10.1
+    carbs_g: 36.8
+    fiber_g: 10.2
     sugar_g: 22.8
     sodium_mg: 97
-    availableCarb_g: 26.4
+    availableCarb_g: 26
   glycemic:
-    gi: 33
+    gi: 34
     gl: 9
     giBand: low
     glBand: low
@@ -135,20 +135,20 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 195.8
-    nr: 203.9
-    lim: 8.2
+    nrf: 190.9
+    nr: 198.9
+    lim: 8
     penalties:
       satFat: 0.8
-      freeSugar: 4.8
-      sodium: 2.6
+      freeSugar: 4.7
+      sodium: 2.5
     coverage: 1
     energySources:
+      - name: "Medjool date, pitted and finely chopped"
+        pct: 21
       - name: "tomatoes"
         pct: 20
-      - name: "Medjool date, pitted and finely chopped"
-        pct: 20
-      - name: "kale"
+      - name: "cucumber"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -180,19 +180,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.325
+    load: 16.12
     ratios:
-      oligos: 12.573
+      oligos: 12.541
       fructose: 5.239
-      polyols: 2.265
+      polyols: 1.921
       lactose: 0
     perServing:
-      fructan_g: 2.462
+      fructan_g: 2.456
       gos_g: 0.052
       excessFructose_g: 0.786
       lactose_g: 0
       sorbitol_g: 0.111
-      mannitol_g: 0.795
+      mannitol_g: 0.657
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
@@ -202,7 +202,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

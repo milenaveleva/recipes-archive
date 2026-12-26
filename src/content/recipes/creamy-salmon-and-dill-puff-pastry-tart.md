@@ -93,18 +93,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 624
-    energyKj: 2610
-    protein_g: 25.4
-    fat_g: 41.6
-    satFat_g: 11.8
+    energyKcal: 601
+    energyKj: 2513
+    protein_g: 24.7
+    fat_g: 39.9
+    satFat_g: 11.4
     carbs_g: 36.5
     fiber_g: 1.5
-    sugar_g: 1.5
+    sugar_g: 1.3
     sodium_mg: 300
     availableCarb_g: 35
   glycemic:
-    gi: 45
+    gi: 47
     gl: 16
     giBand: low
     glBand: low
@@ -113,31 +113,31 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 2
     band: poor
-    nrf: 12.2
-    nr: 23.9
-    lim: 11.7
+    nrf: 12.7
+    nr: 24.5
+    lim: 11.8
     penalties:
       satFat: 9.5
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
-        pct: 61
+        pct: 63
       - name: "salmon fillet"
-        pct: 21
+        pct: 18
       - name: "ricotta"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,8 +165,8 @@ nutrition:
     magnesium: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 27.6
-    ultraProcessedPct: 63.4
+    minimallyProcessedPct: 25.1
+    ultraProcessedPct: 65.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

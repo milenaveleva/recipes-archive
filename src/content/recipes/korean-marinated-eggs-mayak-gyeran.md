@@ -126,8 +126,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 606
+    energyKcal: 148
+    energyKj: 617
     protein_g: 8.4
     fat_g: 6.4
     satFat_g: 1.8
@@ -159,18 +159,18 @@ nutrition:
     score: 1
     band: poor
     nrf: -1.8
-    nr: 42.6
-    lim: 44.4
+    nr: 41.8
+    lim: 43.6
     penalties:
-      satFat: 6.2
-      freeSugar: 16.2
-      sodium: 21.9
+      satFat: 6.1
+      freeSugar: 15.9
+      sodium: 21.5
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 49
+        pct: 47
       - name: "honey"
-        pct: 30
+        pct: 32
       - name: "low-sodium soy sauce"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -185,7 +185,7 @@ nutrition:
     manganese: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 92.8
+    minimallyProcessedPct: 92.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -121,27 +121,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1272
-    protein_g: 11
+    energyKcal: 301
+    energyKj: 1261
+    protein_g: 10.9
     fat_g: 19.3
-    satFat_g: 5.5
-    carbs_g: 24.2
+    satFat_g: 5.7
+    carbs_g: 23.6
     fiber_g: 5.3
-    sugar_g: 7
+    sugar_g: 6.9
     sodium_mg: 627
-    availableCarb_g: 18.9
+    availableCarb_g: 18.3
   glycemic:
-    gi: 34
+    gi: 33
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -153,18 +153,18 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 41.3
-    lim: 18.2
+    nrf: 23.4
+    nr: 42
+    lim: 18.6
     penalties:
-      satFat: 9.1
+      satFat: 9.4
       freeSugar: 0.1
       sodium: 9
     coverage: 0.96
     energySources:
-      - name: "chickpeas"
-        pct: 31
       - name: "extra virgin olive oil"
+        pct: 30
+      - name: "chickpeas"
         pct: 29
       - name: "feta"
         pct: 22
@@ -177,9 +177,9 @@ nutrition:
     folate: 23
     riboflavin: 22
     vitC: 19
+    vitE: 18
     vitB6: 18
     vitB12: 18
-    vitE: 17
     pantothenicAcid: 15
     phosphorus: 15
     zinc: 15
@@ -188,7 +188,7 @@ nutrition:
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 72.2
+    minimallyProcessedPct: 71.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -196,11 +196,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.419
+    load: 8.274
     ratios:
       oligos: 7.701
       fructose: 1.115
-      polyols: 0.313
+      polyols: 0.022
       lactose: 0.008
     perServing:
       fructan_g: 1.396
@@ -208,7 +208,7 @@ nutrition:
       excessFructose_g: 0.167
       lactose_g: 0.008
       sorbitol_g: 0
-      mannitol_g: 0.063
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -218,6 +218,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -101,18 +101,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 376
-    energyKj: 1575
-    protein_g: 13.3
+    energyKcal: 378
+    energyKj: 1583
+    protein_g: 12.8
     fat_g: 29.3
-    satFat_g: 10.3
+    satFat_g: 10.5
     carbs_g: 17.8
     fiber_g: 2.7
     sugar_g: 9.9
     sodium_mg: 308
     availableCarb_g: 14
   glycemic:
-    gi: 27
+    gi: 29
     gl: 4
     giBand: low
     glBand: low
@@ -133,17 +133,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.4
-    nr: 82
-    lim: 19.6
+    nrf: 61.8
+    nr: 81.5
+    lim: 19.7
     penalties:
-      satFat: 13.7
+      satFat: 13.8
       freeSugar: 2.3
-      sodium: 3.6
+      sodium: 3.5
     coverage: 0.83
     energySources:
       - name: "gorgonzola"
-        pct: 32
+        pct: 31
       - name: "walnuts"
         pct: 23
       - name: "extra virgin olive oil"
@@ -157,7 +157,7 @@ nutrition:
     copper: 31
     vitB6: 29
     manganese: 29
-    vitE: 21
+    vitE: 22
     phosphorus: 20
     calcium: 19
     folate: 18
@@ -169,7 +169,7 @@ nutrition:
     magnesium: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 53.4
+    minimallyProcessedPct: 53.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 100
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: blanched
   - raw: 1 zucchini
@@ -89,7 +89,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 105
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 50 g baby spinach
@@ -120,16 +120,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1264
-    protein_g: 4.9
-    fat_g: 26.8
-    satFat_g: 3.7
-    carbs_g: 13
-    fiber_g: 5
-    sugar_g: 5.5
+    energyKcal: 297
+    energyKj: 1241
+    protein_g: 4.4
+    fat_g: 26.7
+    satFat_g: 4.2
+    carbs_g: 11.9
+    fiber_g: 4.6
+    sugar_g: 4.9
     sodium_mg: 100
-    availableCarb_g: 7.9
+    availableCarb_g: 7.2
   glycemic:
     gi: 30
     gl: 2
@@ -137,7 +137,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: 0
@@ -145,43 +145,44 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 49.1
-    lim: 7.7
+    nrf: 41.9
+    nr: 50.5
+    lim: 8.6
     penalties:
-      satFat: 6.2
+      satFat: 7.1
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 77
+        pct: 80
       - name: "green peas"
-        pct: 13
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 118
-    vitC: 44
-    vitE: 29
+    vitK: 117
+    vitC: 41
+    vitE: 34
     manganese: 24
-    copper: 20
+    copper: 23
     folate: 17
     thiamin: 16
-    riboflavin: 14
+    riboflavin: 15
     vitB6: 14
+    vitA: 12
     iron: 12
-    vitA: 11
     magnesium: 11
     niacin: 10
     potassium: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
@@ -191,27 +192,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.449
+    load: 7.315
     ratios:
-      oligos: 6.082
-      fructose: 2.492
-      polyols: 0.242
+      oligos: 5.92
+      fructose: 2.575
+      polyols: 0.215
       lactose: 0
     perServing:
-      fructan_g: 1.181
-      gos_g: 0.035
-      excessFructose_g: 0.374
+      fructan_g: 1.148
+      gos_g: 0.036
+      excessFructose_g: 0.386
       lactose_g: 0
-      sorbitol_g: 0.042
-      mannitol_g: 0.055
+      sorbitol_g: 0.02
+      mannitol_g: 0.023
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

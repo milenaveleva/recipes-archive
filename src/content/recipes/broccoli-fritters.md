@@ -108,24 +108,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1289
-    protein_g: 14.6
-    fat_g: 16.4
+    energyKcal: 299
+    energyKj: 1253
+    protein_g: 14.2
+    fat_g: 16.3
     satFat_g: 2.9
-    carbs_g: 27.9
-    fiber_g: 6.3
-    sugar_g: 2.9
+    carbs_g: 27.2
+    fiber_g: 6.1
+    sugar_g: 2.7
     sodium_mg: 117
-    availableCarb_g: 21.1
+    availableCarb_g: 20.7
   glycemic:
-    gi: 54
+    gi: 55
     gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -1
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.8
-    nr: 84.2
-    lim: 6.4
+    nrf: 78
+    nr: 84.6
+    lim: 6.6
     penalties:
-      satFat: 4.7
+      satFat: 4.9
       freeSugar: 0
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 29
       - name: "eggs"
         pct: 23
       - name: "sunflower oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,7 +162,7 @@ nutrition:
     vitC: 99
     manganese: 55
     selenium: 44
-    vitE: 39
+    vitE: 34
     riboflavin: 30
     choline: 28
     copper: 27
@@ -179,26 +179,26 @@ nutrition:
     niacin: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 87.7
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 87.2
+    ultraProcessedPct: 12.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.259
+    load: 6.128
     ratios:
       oligos: 4.039
       fructose: 1.608
-      polyols: 2.5
+      polyols: 2.307
       lactose: 0.263
     perServing:
       fructan_g: 0.561
       gos_g: 0.365
       excessFructose_g: 0.241
       lactose_g: 0.263
-      sorbitol_g: 0.5
+      sorbitol_g: 0.461
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

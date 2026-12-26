@@ -105,8 +105,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 841
+    energyKcal: 204
+    energyKj: 852
     protein_g: 2.7
     fat_g: 11.7
     satFat_g: 1.1
@@ -137,11 +137,11 @@ nutrition:
     score: 1
     band: poor
     nrf: 5.3
-    nr: 18.2
-    lim: 12.9
+    nr: 18
+    lim: 12.7
     penalties:
       satFat: 2.8
-      freeSugar: 8.7
+      freeSugar: 8.6
       sodium: 1.4
     coverage: 1
     energySources:
@@ -150,7 +150,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 28
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -168,7 +168,7 @@ nutrition:
     lowFodmap: false
     load: 3.93
     ratios:
-      oligos: 0.154
+      oligos: 0.153
       fructose: 3.853
       polyols: 0
       lactose: 0

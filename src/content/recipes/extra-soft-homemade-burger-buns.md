@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sunflower oil
@@ -94,11 +94,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 256
-    energyKj: 1071
+    energyKcal: 248
+    energyKj: 1038
     protein_g: 8.4
     fat_g: 8.6
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 36.8
     fiber_g: 5
     sugar_g: 3.8
@@ -119,25 +119,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.9
-    nr: 31.1
-    lim: 5.2
+    nrf: 26.8
+    nr: 32.4
+    lim: 5.5
     penalties:
-      satFat: 2.8
-      freeSugar: 2
+      satFat: 3.1
+      freeSugar: 2.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 63
+        pct: 61
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "oat milk"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,13 +152,13 @@ nutrition:
     phosphorus: 16
     magnesium: 15
     folate: 12
-    pantothenicAcid: 11
+    vitE: 11
     iron: 11
-    vitE: 10
     riboflavin: 10
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 94.9
+    ultraProcessedPct: 5.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -184,6 +184,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

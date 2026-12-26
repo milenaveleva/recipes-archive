@@ -84,9 +84,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2124
-    protein_g: 26.8
+    energyKcal: 493
+    energyKj: 2063
+    protein_g: 26.4
     fat_g: 32.8
     satFat_g: 11.8
     carbs_g: 26
@@ -95,7 +95,7 @@ nutrition:
     sodium_mg: 893
     availableCarb_g: 20.1
   glycemic:
-    gi: 44
+    gi: 45
     gl: 9
     giBand: low
     glBand: low
@@ -109,24 +109,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 49.8
-    lim: 19.6
+    nrf: 29.5
+    nr: 49.7
+    lim: 20.2
     penalties:
-      satFat: 11.6
+      satFat: 12
       freeSugar: 0.3
-      sodium: 7.6
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat tortilla"
-        pct: 31
+        pct: 29
       - name: "eggs"
         pct: 28
       - name: "reduced-fat Edam cheese"
@@ -140,11 +140,11 @@ nutrition:
     choline: 49
     phosphorus: 45
     vitB12: 42
-    vitE: 41
     thiamin: 41
     folate: 37
     vitA: 35
     calcium: 35
+    vitE: 34
     zinc: 33
     copper: 30
     pantothenicAcid: 28
@@ -157,7 +157,7 @@ nutrition:
     potassium: 11
     vitD: 10
   processing:
-    minimallyProcessedPct: 48.2
+    minimallyProcessedPct: 49.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -165,9 +165,9 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.81
+    load: 1.808
     ratios:
-      oligos: 1.266
+      oligos: 1.264
       fructose: 1.087
       polyols: 0
       lactose: 0
@@ -182,7 +182,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

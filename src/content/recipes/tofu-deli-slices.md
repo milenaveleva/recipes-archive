@@ -120,7 +120,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: black pepper to taste
@@ -131,8 +131,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 835
+    energyKcal: 212
+    energyKj: 885
     protein_g: 20.8
     fat_g: 12.3
     satFat_g: 1.8
@@ -151,29 +151,29 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -9
+    points: -8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 8
     band: high
-    nrf: 75.2
-    nr: 81.1
-    lim: 5.9
+    nrf: 71
+    nr: 76.6
+    lim: 5.7
     penalties:
-      satFat: 4.5
+      satFat: 4.3
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 82
+        pct: 83
       - name: "olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,7 +181,7 @@ nutrition:
   micronutrients:
     manganese: 61
     calcium: 60
-    copper: 50
+    copper: 51
     selenium: 37
     thiamin: 35
     phosphorus: 20
@@ -191,7 +191,7 @@ nutrition:
     folate: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 16.5
+    minimallyProcessedPct: 15.8
     ultraProcessedPct: 0.1
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -199,15 +199,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.492
+    load: 3.498
     ratios:
-      oligos: 3.392
-      fructose: 0.197
+      oligos: 3.396
+      fructose: 0.202
       polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.576
-      gos_g: 0.163
+      gos_g: 0.164
       excessFructose_g: 0.03
       lactose_g: 0
       sorbitol_g: 0.001
@@ -222,7 +222,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

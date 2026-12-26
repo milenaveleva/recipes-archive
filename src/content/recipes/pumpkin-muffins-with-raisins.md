@@ -146,8 +146,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 942
+    energyKcal: 231
+    energyKj: 965
     protein_g: 2.9
     fat_g: 7.6
     satFat_g: 1
@@ -178,21 +178,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 28.9
-    lim: 13.2
+    nrf: 15.3
+    nr: 28.2
+    lim: 12.9
     penalties:
-      satFat: 2.3
-      freeSugar: 8.5
-      sodium: 2.4
+      satFat: 2.2
+      freeSugar: 8.3
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 33
+        pct: 32
       - name: "sunflower oil"
         pct: 24
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -202,7 +202,7 @@ nutrition:
     vitB6: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 1.3
     band: minimally-processed
     method: NOVA (energy-weighted)

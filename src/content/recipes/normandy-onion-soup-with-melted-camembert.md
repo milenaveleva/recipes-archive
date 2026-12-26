@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -122,16 +122,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1964
-    protein_g: 15.5
+    energyKcal: 461
+    energyKj: 1928
+    protein_g: 15
     fat_g: 21.7
-    satFat_g: 8.4
-    carbs_g: 54.7
+    satFat_g: 8.6
+    carbs_g: 54.5
     fiber_g: 6.5
     sugar_g: 10.2
     sodium_mg: 1217
-    availableCarb_g: 48.3
+    availableCarb_g: 48.1
   glycemic:
     gi: 49
     gl: 24
@@ -154,21 +154,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15
-    nr: 35.6
-    lim: 20.6
+    nrf: 14.5
+    nr: 35.7
+    lim: 21.1
     penalties:
-      satFat: 9
-      freeSugar: 0.4
-      sodium: 11.3
+      satFat: 9.3
+      freeSugar: 0.3
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 32
+        pct: 31
       - name: "Camembert"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -187,12 +187,12 @@ nutrition:
     vitC: 18
     pantothenicAcid: 16
     magnesium: 16
-    vitE: 14
+    vitE: 12
     vitK: 12
     vitB12: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 39
+    minimallyProcessedPct: 39.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -200,15 +200,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.379
+    load: 39.388
     ratios:
-      oligos: 39.319
+      oligos: 39.328
       fructose: 0.12
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 7.421
-      gos_g: 0.544
+      gos_g: 0.546
       excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0

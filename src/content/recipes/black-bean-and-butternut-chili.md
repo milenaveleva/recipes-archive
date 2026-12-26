@@ -172,24 +172,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1588
-    protein_g: 15.3
+    energyKcal: 362
+    energyKj: 1517
+    protein_g: 14.8
     fat_g: 9.4
     satFat_g: 1.7
-    carbs_g: 65.4
-    fiber_g: 15.8
-    sugar_g: 12
+    carbs_g: 62.9
+    fiber_g: 16.4
+    sugar_g: 11.3
     sodium_mg: 184
-    availableCarb_g: 49.6
+    availableCarb_g: 46.5
   glycemic:
     gi: 37
-    gl: 18
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 26
   nutriScore:
     grade: A
     points: -7
@@ -204,19 +204,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 90.8
-    nr: 95.7
-    lim: 5
+    nrf: 95.4
+    nr: 100.5
+    lim: 5.2
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 2.2
     coverage: 0.82
     energySources:
       - name: "black beans"
-        pct: 42
+        pct: 40
       - name: "avocado, sliced, to serve"
-        pct: 21
+        pct: 23
       - name: "butternut squash"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -241,7 +241,7 @@ nutrition:
     zinc: 17
     calcium: 16
   processing:
-    minimallyProcessedPct: 94
+    minimallyProcessedPct: 92.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -266,7 +266,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

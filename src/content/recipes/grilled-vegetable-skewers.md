@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: grilled
   - raw: 250 g red bell pepper
@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 tbsp lemon juice
@@ -104,16 +104,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 669
-    protein_g: 2.1
+    energyKcal: 166
+    energyKj: 695
+    protein_g: 2.2
     fat_g: 12.7
-    satFat_g: 1.8
-    carbs_g: 11.3
-    fiber_g: 2.6
-    sugar_g: 6.3
-    sodium_mg: 9
-    availableCarb_g: 8.3
+    satFat_g: 2
+    carbs_g: 12.2
+    fiber_g: 2.4
+    sugar_g: 6.8
+    sodium_mg: 8
+    availableCarb_g: 9.3
   glycemic:
     gi: 19
     gl: 2
@@ -129,36 +129,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
     score: 8
     band: high
-    nrf: 82.8
-    nr: 88.8
-    lim: 5.9
+    nrf: 83.8
+    nr: 90.1
+    lim: 6.4
     penalties:
-      satFat: 5.6
+      satFat: 6.1
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 69
+        pct: 67
       - name: "red onion"
         pct: 10
-      - name: "red bell pepper"
-        pct: 7
+      - name: "cherry tomatoes"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 80
-    vitK: 19
+    vitC: 83
+    vitE: 21
+    vitK: 18
     vitB6: 18
-    vitE: 17
     manganese: 14
+    vitA: 12
     copper: 11
     folate: 10
   processing:
@@ -172,7 +173,7 @@ nutrition:
     lowFodmap: false
     load: 10.94
     ratios:
-      oligos: 9.879
+      oligos: 9.88
       fructose: 2.047
       polyols: 0.074
       lactose: 0
@@ -187,7 +188,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

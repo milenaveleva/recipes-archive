@@ -57,8 +57,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 554
+    energyKcal: 140
+    energyKj: 584
     protein_g: 4.4
     fat_g: 10.3
     satFat_g: 1.8
@@ -87,13 +87,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.5
-    nr: 34.7
-    lim: 7.2
+    nrf: 26.1
+    nr: 32.9
+    lim: 6.8
     penalties:
-      satFat: 6.9
+      satFat: 6.5
       freeSugar: 0.2
       sodium: 0.1
     coverage: 1
@@ -137,6 +137,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

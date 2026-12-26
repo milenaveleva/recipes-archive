@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 45
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 20 g pitted black olives, halved
@@ -111,24 +111,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1946
-    protein_g: 35.9
+    energyKcal: 450
+    energyKj: 1882
+    protein_g: 35.7
     fat_g: 18.9
     satFat_g: 3.7
-    carbs_g: 39.5
-    fiber_g: 7.7
-    sugar_g: 5.8
-    sodium_mg: 902
-    availableCarb_g: 32.1
+    carbs_g: 37.8
+    fiber_g: 7.2
+    sugar_g: 5.9
+    sodium_mg: 901
+    availableCarb_g: 30.6
   glycemic:
-    gi: 49
-    gl: 15
+    gi: 46
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: 0
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.9
-    nr: 60.3
-    lim: 12.4
+    nrf: 50.8
+    nr: 63.6
+    lim: 12.8
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0
-      sodium: 8.4
+      sodium: 8.7
     coverage: 0.96
     energySources:
       - name: "canned tuna in oil"
-        pct: 41
+        pct: 43
       - name: "potato"
-        pct: 25
+        pct: 23
       - name: "egg"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,26 +165,26 @@ nutrition:
     vitB12: 104
     vitB6: 63
     vitK: 58
-    vitC: 47
+    vitC: 50
     iron: 37
     copper: 37
     riboflavin: 36
     phosphorus: 35
     pantothenicAcid: 31
     choline: 28
-    potassium: 27
+    potassium: 28
     folate: 26
     magnesium: 25
     manganese: 25
     zinc: 24
-    vitA: 20
+    vitA: 23
     thiamin: 20
+    vitE: 17
     niacin: 17
     vitD: 15
-    vitE: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 50.5
+    minimallyProcessedPct: 48.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,14 +192,14 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.664
+    load: 1.666
     ratios:
-      oligos: 0.232
+      oligos: 0.234
       fructose: 1.103
       polyols: 0.446
       lactose: 0
     perServing:
-      fructan_g: 0.024
+      fructan_g: 0.025
       gos_g: 0.023
       excessFructose_g: 0.165
       lactose_g: 0
@@ -209,10 +209,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

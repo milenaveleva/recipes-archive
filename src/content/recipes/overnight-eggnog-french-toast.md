@@ -79,8 +79,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 959
+    energyKcal: 225
+    energyKj: 943
     protein_g: 9.8
     fat_g: 9.9
     satFat_g: 1.8
@@ -104,27 +104,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 39.6
-    lim: 14.9
+    nrf: 25.1
+    nr: 40.2
+    lim: 15.1
     penalties:
-      satFat: 3.9
-      freeSugar: 6.4
-      sodium: 4.5
+      satFat: 4
+      freeSugar: 6.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat sandwich bread"
-        pct: 47
+        pct: 45
       - name: "plant-based cooking cream"
-        pct: 27
+        pct: 28
       - name: "eggs"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -142,8 +142,8 @@ nutrition:
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 26.3
-    ultraProcessedPct: 73.7
+    minimallyProcessedPct: 27.1
+    ultraProcessedPct: 72.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -170,6 +170,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

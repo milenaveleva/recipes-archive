@@ -55,8 +55,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 426
-    energyKj: 1783
+    energyKcal: 455
+    energyKj: 1902
     protein_g: 5.5
     fat_g: 1.4
     satFat_g: 0.4
@@ -86,13 +86,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.7
-    nr: 78.8
-    lim: 20.1
+    nrf: 55
+    nr: 73.9
+    lim: 18.8
     penalties:
       satFat: 0.4
-      freeSugar: 17.8
-      sodium: 1.9
+      freeSugar: 16.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "honeydew melon"

@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp olive oil, for greasing the bowl
@@ -56,7 +56,7 @@ ingredients:
     note: for greasing the bowl
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.3
     cooking: raw
@@ -82,8 +82,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 733
+    energyKcal: 166
+    energyKj: 694
     protein_g: 6.5
     fat_g: 2.4
     satFat_g: 0.4
@@ -113,17 +113,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 34.6
-    lim: 1.7
+    nrf: 34.8
+    nr: 36.6
+    lim: 1.8
     penalties:
-      satFat: 1
-      freeSugar: 0.6
+      satFat: 1.1
+      freeSugar: 0.7
       sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 90
+        pct: 89
       - name: "extra virgin olive oil"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,23 +138,23 @@ nutrition:
     zinc: 13
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 3.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.03
+    load: 2.032
     ratios:
-      oligos: 2.03
+      oligos: 2.032
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.457
-      gos_g: 0.151
+      gos_g: 0.152
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
@@ -163,7 +163,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

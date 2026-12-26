@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp white wine vinegar
@@ -96,15 +96,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1089
+    energyKcal: 259
+    energyKj: 1084
     protein_g: 7.6
     fat_g: 16
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 23.5
     fiber_g: 4.5
     sugar_g: 3.9
-    sodium_mg: 327
+    sodium_mg: 326
     availableCarb_g: 19
   glycemic:
     gi: 54
@@ -128,26 +128,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 53.2
-    lim: 8.6
+    nrf: 44.9
+    nr: 53.7
+    lim: 8.8
     penalties:
-      satFat: 3.1
+      satFat: 3.4
       freeSugar: 0
       sodium: 5.5
     coverage: 1
     energySources:
-      - name: "whole-wheat sourdough bread"
-        pct: 28
       - name: "whole almonds"
-        pct: 28
+        pct: 29
+      - name: "whole-wheat sourdough bread"
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 44
-    vitE: 38
+    vitE: 39
     copper: 29
     manganese: 22
     riboflavin: 21
@@ -161,8 +161,8 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 57.1
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 15.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -188,9 +188,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

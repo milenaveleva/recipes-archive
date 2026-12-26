@@ -70,9 +70,9 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 56
+    grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2–3 tbsp oat milk, unsweetened
@@ -91,7 +91,7 @@ ingredients:
     group: Main ingredients
     item: zest of ½ organic lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp organic lemon juice
@@ -106,15 +106,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1387
+    energyKcal: 323
+    energyKj: 1352
     protein_g: 7
-    fat_g: 15.5
-    satFat_g: 2.2
+    fat_g: 15
+    satFat_g: 2.4
     carbs_g: 42.5
     fiber_g: 5
     sugar_g: 9.4
-    sodium_mg: 36
+    sodium_mg: 35
     availableCarb_g: 37.5
   glycemic:
     gi: 68
@@ -126,7 +126,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -137,34 +137,34 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 25.2
-    lim: 9.1
+    nrf: 16.7
+    nr: 26.3
+    lim: 9.6
     penalties:
-      satFat: 3.3
-      freeSugar: 5.3
+      satFat: 3.7
+      freeSugar: 5.4
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 78
     copper: 24
     selenium: 20
-    vitE: 16
+    vitE: 17
     phosphorus: 16
     thiamin: 15
     magnesium: 15
     niacin: 14
     zinc: 14
-    iron: 12
+    iron: 11
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 1.3
@@ -174,14 +174,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.76
+    load: 4.762
     ratios:
-      oligos: 2.166
-      fructose: 3.677
-      polyols: 0
+      oligos: 2.165
+      fructose: 3.679
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.487
+      fructan_g: 0.486
       gos_g: 0.163
       excessFructose_g: 0.552
       lactose_g: 0
@@ -193,6 +193,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

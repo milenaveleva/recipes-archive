@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -139,18 +139,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1750
-    protein_g: 13.2
-    fat_g: 21.2
-    satFat_g: 2.6
-    carbs_g: 50.7
-    fiber_g: 10.3
-    sugar_g: 12.9
+    energyKcal: 420
+    energyKj: 1756
+    protein_g: 12.9
+    fat_g: 21.1
+    satFat_g: 2.8
+    carbs_g: 49.5
+    fiber_g: 10.1
+    sugar_g: 12.4
     sodium_mg: 313
-    availableCarb_g: 40.3
+    availableCarb_g: 39.4
   glycemic:
-    gi: 38
+    gi: 39
     gl: 15
     giBand: low
     glBand: low
@@ -171,21 +171,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 51.2
-    lim: 6.9
+    nrf: 43
+    nr: 50.2
+    lim: 7.2
     penalties:
-      satFat: 3.1
+      satFat: 3.4
       freeSugar: 0.6
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
       - name: "whole-wheat pitas"
-        pct: 20
+        pct: 21
       - name: "chickpeas"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,12 +193,12 @@ nutrition:
     vitK: 100
     copper: 62
     vitC: 33
-    vitE: 31
+    vitE: 30
     thiamin: 30
     vitB6: 30
     folate: 29
-    iron: 29
     selenium: 29
+    iron: 28
     magnesium: 25
     niacin: 22
     pantothenicAcid: 20
@@ -209,7 +209,7 @@ nutrition:
     choline: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 72.1
+    minimallyProcessedPct: 71.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,7 +217,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.222
+    load: 11.223
     ratios:
       oligos: 9.358
       fructose: 3.088

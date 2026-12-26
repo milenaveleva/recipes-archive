@@ -52,9 +52,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp raw honey
@@ -87,10 +87,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2327
+    energyKcal: 560
+    energyKj: 2343
     protein_g: 4.9
-    fat_g: 26.5
+    fat_g: 26.6
     satFat_g: 4.1
     carbs_g: 80.9
     fiber_g: 11.3
@@ -112,15 +112,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 2
     band: poor
-    nrf: 17.8
-    nr: 25.8
+    nrf: 17.7
+    nr: 25.6
     lim: 8
     penalties:
       satFat: 3.7

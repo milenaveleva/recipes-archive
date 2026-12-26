@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 3 cloves fresh garlic
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -103,24 +103,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2072
+    energyKcal: 499
+    energyKj: 2086
     protein_g: 18.6
     fat_g: 19.4
-    satFat_g: 4.4
-    carbs_g: 68.4
-    fiber_g: 9.4
-    sugar_g: 7.2
-    sodium_mg: 222
-    availableCarb_g: 58.6
+    satFat_g: 4.7
+    carbs_g: 67.1
+    fiber_g: 9.2
+    sugar_g: 7.8
+    sodium_mg: 221
+    availableCarb_g: 57.5
   glycemic:
-    gi: 46
-    gl: 27
+    gi: 45
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: 0
@@ -135,17 +135,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 49.5
-    lim: 6.4
+    nrf: 44
+    nr: 50.6
+    lim: 6.6
     penalties:
-      satFat: 4.5
+      satFat: 4.7
       freeSugar: 0
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 57
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 24
       - name: "Parmesan cheese"
@@ -156,7 +156,7 @@ nutrition:
     selenium: 149
     manganese: 117
     copper: 83
-    vitC: 68
+    vitC: 72
     niacin: 46
     riboflavin: 41
     pantothenicAcid: 35
@@ -165,47 +165,47 @@ nutrition:
     thiamin: 27
     magnesium: 27
     vitB6: 25
-    vitE: 21
+    vitE: 22
     folate: 19
     vitK: 18
-    iron: 18
+    iron: 17
     calcium: 16
+    vitA: 15
     potassium: 14
-    vitA: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.17
+    load: 6.396
     ratios:
-      oligos: 3.269
+      oligos: 3.272
       fructose: 1.725
-      polyols: 2.801
-      lactose: 0.019
+      polyols: 2.979
+      lactose: 0.113
     perServing:
-      fructan_g: 0.672
+      fructan_g: 0.673
       gos_g: 0.038
       excessFructose_g: 0.259
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0.071
-      mannitol_g: 1.05
+      mannitol_g: 1.121
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

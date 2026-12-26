@@ -157,18 +157,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 737
-    energyKj: 3083
-    protein_g: 40.3
-    fat_g: 43.2
-    satFat_g: 8.3
-    carbs_g: 61.8
-    fiber_g: 15.5
-    sugar_g: 35.4
+    energyKcal: 757
+    energyKj: 3167
+    protein_g: 39.3
+    fat_g: 42.8
+    satFat_g: 8.2
+    carbs_g: 61.3
+    fiber_g: 15.2
+    sugar_g: 35.2
     sodium_mg: 376
-    availableCarb_g: 46.3
+    availableCarb_g: 46.1
   glycemic:
-    gi: 36
+    gi: 37
     gl: 17
     giBand: low
     glBand: low
@@ -182,28 +182,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 7
     band: high
-    nrf: 60.9
-    nr: 68.8
-    lim: 7.9
+    nrf: 58.9
+    nr: 66.6
+    lim: 7.7
     penalties:
-      satFat: 5.6
+      satFat: 5.4
       freeSugar: 0.1
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 51
+        pct: 52
       - name: "firm tofu"
         pct: 13
       - name: "shelled edamame, thawed"
-        pct: 13
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -228,7 +228,7 @@ nutrition:
     selenium: 34
     choline: 28
   processing:
-    minimallyProcessedPct: 86.6
+    minimallyProcessedPct: 85.9
     ultraProcessedPct: 0.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -236,24 +236,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.526
+    load: 22.358
     ratios:
-      oligos: 18.28
-      fructose: 5.904
-      polyols: 0.588
+      oligos: 18.281
+      fructose: 5.854
+      polyols: 2.3
       lactose: 0
     perServing:
       fructan_g: 3.446
       gos_g: 0.51
-      excessFructose_g: 0.886
+      excessFructose_g: 0.878
       lactose_g: 0
-      sorbitol_g: 0.09
-      mannitol_g: 0.145
+      sorbitol_g: 0.168
+      mannitol_g: 0.752
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

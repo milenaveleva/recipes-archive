@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp parsley, fresh, finely chopped
@@ -48,19 +48,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1057
-    protein_g: 5.2
+    energyKcal: 231
+    energyKj: 966
+    protein_g: 4.9
     fat_g: 7
-    satFat_g: 1
-    carbs_g: 43.8
-    fiber_g: 5.3
-    sugar_g: 2.1
+    satFat_g: 1.1
+    carbs_g: 39.6
+    fiber_g: 4.9
+    sugar_g: 1.9
     sodium_mg: 15
-    availableCarb_g: 38.5
+    availableCarb_g: 34.7
   glycemic:
     gi: 78
-    gl: 30
+    gl: 27
     giBand: high
     glBand: high
     glBasis: portion
@@ -79,19 +79,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    nr: 50.4
-    lim: 2.2
+    nrf: 52.1
+    nr: 54.7
+    lim: 2.7
     penalties:
-      satFat: 2
+      satFat: 2.4
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 76
+        pct: 73
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,9 +133,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -186,52 +186,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1545
-    protein_g: 21.6
-    fat_g: 15.3
+    energyKcal: 373
+    energyKj: 1560
+    protein_g: 21.2
+    fat_g: 15.2
     satFat_g: 2.2
-    carbs_g: 44.7
-    fiber_g: 11.3
-    sugar_g: 9.9
-    sodium_mg: 190
-    availableCarb_g: 33.3
+    carbs_g: 43.5
+    fiber_g: 11.2
+    sugar_g: 9.8
+    sodium_mg: 189
+    availableCarb_g: 32.3
   glycemic:
     gi: 35
-    gl: 12
+    gl: 11
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 24
   nutriScore:
     grade: A
-    points: -8
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 7
     band: high
-    nrf: 63
-    nr: 71
-    lim: 8
+    nrf: 62
+    nr: 69.9
+    lim: 7.9
     penalties:
       satFat: 2.9
-      freeSugar: 2.9
+      freeSugar: 2.8
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 25
-      - name: "adzuki beans"
-        pct: 18
       - name: "extra-firm tofu"
+        pct: 19
+      - name: "adzuki beans"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -248,14 +248,14 @@ nutrition:
     vitC: 28
     magnesium: 27
     iron: 26
+    selenium: 25
     riboflavin: 24
     niacin: 19
     vitB6: 19
-    selenium: 19
     potassium: 17
     pantothenicAcid: 15
   processing:
-    minimallyProcessedPct: 81.7
+    minimallyProcessedPct: 80.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -263,19 +263,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.574
+    load: 9.991
     ratios:
-      oligos: 8.05
-      fructose: 2.761
-      polyols: 0.285
+      oligos: 8.054
+      fructose: 2.767
+      polyols: 1.107
       lactose: 0
     perServing:
-      fructan_g: 1.026
+      fructan_g: 1.027
       gos_g: 0.974
-      excessFructose_g: 0.414
+      excessFructose_g: 0.415
       lactose_g: 0
-      sorbitol_g: 0.042
-      mannitol_g: 0.072
+      sorbitol_g: 0.069
+      mannitol_g: 0.373
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -284,7 +284,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

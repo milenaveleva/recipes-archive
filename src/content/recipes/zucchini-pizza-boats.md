@@ -92,7 +92,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 75
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 34 g black olives, pitted and halved (optional)
@@ -156,16 +156,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 788
-    protein_g: 9.1
-    fat_g: 4.6
+    energyKcal: 202
+    energyKj: 845
+    protein_g: 9.2
+    fat_g: 4.7
     satFat_g: 0.8
-    carbs_g: 34.9
-    fiber_g: 9.3
-    sugar_g: 22.8
-    sodium_mg: 192
-    availableCarb_g: 25.5
+    carbs_g: 35.6
+    fiber_g: 9.2
+    sugar_g: 23.8
+    sodium_mg: 191
+    availableCarb_g: 25.7
   glycemic:
     gi: 44
     gl: 11
@@ -181,20 +181,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 10
     band: excellent
-    nrf: 156.2
-    nr: 167.8
-    lim: 11.6
+    nrf: 148.5
+    nr: 159.4
+    lim: 10.9
     penalties:
-      satFat: 2
-      freeSugar: 5.2
-      sodium: 4.4
+      satFat: 1.9
+      freeSugar: 4.8
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "tomato paste"
@@ -202,31 +202,31 @@ nutrition:
       - name: "zucchini"
         pct: 27
       - name: "black olives, pitted and halved"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 106
+    vitC: 108
     copper: 72
     vitB6: 46
     manganese: 45
     riboflavin: 43
     potassium: 41
     vitK: 37
+    vitE: 35
     niacin: 34
-    vitE: 33
     iron: 33
     pantothenicAcid: 27
     magnesium: 26
     folate: 24
     thiamin: 22
+    vitA: 19
     phosphorus: 19
     zinc: 17
-    vitA: 16
     selenium: 14
     choline: 12
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 56.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -234,19 +234,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.851
+    load: 14.329
     ratios:
-      oligos: 4.732
-      fructose: 10.977
-      polyols: 1.508
+      oligos: 4.722
+      fructose: 10.679
+      polyols: 1.288
       lactose: 0
     perServing:
-      fructan_g: 0.917
+      fructan_g: 0.915
       gos_g: 0.03
-      excessFructose_g: 1.647
+      excessFructose_g: 1.602
       lactose_g: 0
       sorbitol_g: 0.041
-      mannitol_g: 0.562
+      mannitol_g: 0.475
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -256,6 +256,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

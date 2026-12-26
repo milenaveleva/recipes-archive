@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 g thyme, fresh, 6 sprigs
@@ -100,11 +100,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1608
-    protein_g: 13.1
+    energyKcal: 381
+    energyKj: 1592
+    protein_g: 12.8
     fat_g: 20.4
-    satFat_g: 6.9
+    satFat_g: 7
     carbs_g: 39
     fiber_g: 5.1
     sugar_g: 3.3
@@ -132,17 +132,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
-    nr: 49.5
-    lim: 17.2
+    nrf: 32.5
+    nr: 50
+    lim: 17.4
     penalties:
-      satFat: 9
+      satFat: 9.2
       freeSugar: 0
-      sodium: 8.2
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "all-purpose potatoes"
-        pct: 40
+        pct: 39
       - name: "sheep's milk feta"
         pct: 26
       - name: "plant-based cooking cream"
@@ -155,7 +155,7 @@ nutrition:
     vitC: 40
     copper: 37
     riboflavin: 31
-    vitE: 26
+    vitE: 27
     phosphorus: 23
     manganese: 23
     potassium: 22
@@ -171,15 +171,15 @@ nutrition:
     selenium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 49
-    ultraProcessedPct: 24.7
+    minimallyProcessedPct: 48.5
+    ultraProcessedPct: 25.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.624
+    load: 9.625
     ratios:
       oligos: 9.502
       fructose: 0.233

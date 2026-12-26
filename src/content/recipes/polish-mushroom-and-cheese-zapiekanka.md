@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -80,7 +80,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 844
-    energyKj: 3530
-    protein_g: 33
-    fat_g: 47.5
-    satFat_g: 19.5
+    energyKcal: 837
+    energyKj: 3501
+    protein_g: 31.9
+    fat_g: 47.4
+    satFat_g: 19.9
     carbs_g: 74.2
     fiber_g: 7.3
     sugar_g: 4.8
     sodium_mg: 1076
     availableCarb_g: 66.9
   glycemic:
-    gi: 62
-    gl: 41
+    gi: 63
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
@@ -137,21 +137,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.6
-    nr: 30.7
-    lim: 17.1
+    nrf: 12.9
+    nr: 30.3
+    lim: 17.5
     penalties:
-      satFat: 11.6
+      satFat: 11.9
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat baguettes (about 150 g each)"
-        pct: 36
+        pct: 35
       - name: "gouda"
         pct: 35
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,14 +169,14 @@ nutrition:
     vitB12: 34
     vitB6: 27
     magnesium: 26
-    vitE: 24
+    vitE: 21
     potassium: 18
     vitA: 17
-    iron: 16
     vitC: 15
+    iron: 15
     manganese: 13
   processing:
-    minimallyProcessedPct: 28.9
+    minimallyProcessedPct: 30
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -184,30 +184,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.417
+    load: 16.664
     ratios:
       oligos: 13.983
       fructose: 0.049
-      polyols: 4.428
-      lactose: 0.391
+      polyols: 4.712
+      lactose: 0.6
     perServing:
       fructan_g: 2.628
       gos_g: 0.356
       excessFructose_g: 0.007
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0.092
-      mannitol_g: 1.679
+      mannitol_g: 1.793
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

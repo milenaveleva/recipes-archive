@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g whole-wheat flour
@@ -143,16 +143,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1059
-    protein_g: 6.7
-    fat_g: 16.4
-    satFat_g: 2.3
-    carbs_g: 24.4
+    energyKcal: 254
+    energyKj: 1064
+    protein_g: 6.3
+    fat_g: 16.3
+    satFat_g: 2.5
+    carbs_g: 24
     fiber_g: 6.8
-    sugar_g: 5.2
-    sodium_mg: 25
-    availableCarb_g: 17.2
+    sugar_g: 5.1
+    sodium_mg: 24
+    availableCarb_g: 17.1
   glycemic:
     gi: 37
     gl: 6
@@ -168,27 +168,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.44
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 48.7
-    lim: 4.9
+    nrf: 41.9
+    nr: 47.3
+    lim: 5.4
     penalties:
-      satFat: 4.5
+      satFat: 5
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 52
-      - name: "onions"
-        pct: 14
+        pct: 53
       - name: "oyster mushrooms"
+        pct: 13
+      - name: "onions"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -197,12 +197,12 @@ nutrition:
     niacin: 33
     manganese: 33
     riboflavin: 32
-    vitK: 27
+    vitK: 26
     pantothenicAcid: 23
     vitB6: 22
-    vitE: 20
-    iron: 18
+    vitE: 18
     thiamin: 17
+    iron: 17
     phosphorus: 15
     potassium: 14
     zinc: 13
@@ -219,11 +219,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.312
+    load: 22.362
     ratios:
       oligos: 21.644
       fructose: 0.808
-      polyols: 0.528
+      polyols: 0.629
       lactose: 0
     perServing:
       fructan_g: 4.134
@@ -231,7 +231,7 @@ nutrition:
       excessFructose_g: 0.121
       lactose_g: 0
       sorbitol_g: 0.051
-      mannitol_g: 0.16
+      mannitol_g: 0.2
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -244,6 +244,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

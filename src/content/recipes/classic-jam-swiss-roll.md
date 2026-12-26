@@ -50,7 +50,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 124
-    energyKj: 518
+    energyKj: 517
     protein_g: 4.7
     fat_g: 2.7
     satFat_g: 0.8
@@ -80,8 +80,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 67.9
+    nrf: 43
+    nr: 68.1
     lim: 25.1
     penalties:
       satFat: 3.3
@@ -89,10 +89,10 @@ nutrition:
       sodium: 1.3
     coverage: 0.73
     energySources:
-      - name: "whole-wheat flour"
-        pct: 30
       - name: "eggs"
-        pct: 29
+        pct: 28
+      - name: "whole-wheat flour"
+        pct: 28
       - name: "fruit spread (apricot"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -104,7 +104,7 @@ nutrition:
     choline: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -130,7 +130,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

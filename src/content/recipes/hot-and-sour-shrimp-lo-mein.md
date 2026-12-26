@@ -146,7 +146,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, chopped
@@ -190,19 +190,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2160
-    protein_g: 24.4
-    fat_g: 13.5
-    satFat_g: 2.3
-    carbs_g: 75.6
-    fiber_g: 5.2
-    sugar_g: 8.9
+    energyKcal: 492
+    energyKj: 2060
+    protein_g: 23.3
+    fat_g: 13.3
+    satFat_g: 2.4
+    carbs_g: 72.5
+    fiber_g: 5.1
+    sugar_g: 8.8
     sodium_mg: 784
-    availableCarb_g: 70.4
+    availableCarb_g: 67.4
   glycemic:
     gi: 64
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
@@ -215,24 +215,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 44.6
-    lim: 11.2
+    nrf: 35
+    nr: 46.8
+    lim: 11.8
     penalties:
-      satFat: 2.2
-      freeSugar: 2.3
-      sodium: 6.6
+      satFat: 2.4
+      freeSugar: 2.5
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "wide brown rice noodles"
-        pct: 57
+        pct: 55
       - name: "medium prawns"
         pct: 16
       - name: "garlic-infused olive oil"
@@ -244,8 +244,8 @@ nutrition:
     vitC: 42
     magnesium: 37
     niacin: 35
+    vitE: 31
     thiamin: 31
-    vitE: 28
     copper: 28
     selenium: 25
     iron: 24
@@ -258,7 +258,7 @@ nutrition:
     vitK: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -266,16 +266,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.841
+    load: 3.825
     ratios:
-      oligos: 1.756
-      fructose: 2.288
+      oligos: 1.759
+      fructose: 2.272
       polyols: 0.674
       lactose: 0
     perServing:
       fructan_g: 0.256
       gos_g: 0.13
-      excessFructose_g: 0.343
+      excessFructose_g: 0.341
       lactose_g: 0
       sorbitol_g: 0.135
       mannitol_g: 0
@@ -288,8 +288,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

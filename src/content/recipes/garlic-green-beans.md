@@ -27,9 +27,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 small shallot, finely chopped
@@ -71,11 +71,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 281
-    protein_g: 2.9
+    energyKcal: 69
+    energyKj: 288
+    protein_g: 2.8
     fat_g: 1.5
-    satFat_g: 0.2
+    satFat_g: 0.3
     carbs_g: 13
     fiber_g: 4
     sugar_g: 5.5
@@ -96,28 +96,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 9
     band: excellent
-    nrf: 108.7
-    nr: 111.5
-    lim: 2.7
+    nrf: 105.4
+    nr: 108.3
+    lim: 2.9
     penalties:
-      satFat: 1.7
+      satFat: 1.9
       freeSugar: 0.4
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "green beans"
-        pct: 52
+        pct: 51
       - name: "shallot"
         pct: 21
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

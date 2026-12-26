@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 86
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 6 eggs
@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 ml water
@@ -113,11 +113,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
-    protein_g: 13.3
+    energyKcal: 390
+    energyKj: 1634
+    protein_g: 13.1
     fat_g: 28.5
-    satFat_g: 6.3
+    satFat_g: 6.5
     carbs_g: 22
     fiber_g: 3
     sugar_g: 2
@@ -133,7 +133,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 32.1
-    lim: 9.7
+    nrf: 22.4
+    nr: 32.4
+    lim: 10
     penalties:
-      satFat: 8
+      satFat: 8.4
       freeSugar: 0.2
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "whole-wheat flour"
-        pct: 24
+        pct: 22
       - name: "plant-based cooking cream"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,8 +166,8 @@ nutrition:
     selenium: 53
     manganese: 46
     copper: 43
+    vitE: 34
     riboflavin: 34
-    vitE: 33
     pantothenicAcid: 24
     phosphorus: 21
     zinc: 20
@@ -182,27 +182,27 @@ nutrition:
     iron: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 71.7
-    ultraProcessedPct: 16.9
+    minimallyProcessedPct: 71.4
+    ultraProcessedPct: 17.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.121
+    load: 4.175
     ratios:
       oligos: 3.182
       fructose: 0.219
-      polyols: 1.661
+      polyols: 1.767
       lactose: 0
     perServing:
       fructan_g: 0.518
       gos_g: 0.237
       excessFructose_g: 0.033
       lactose_g: 0
-      sorbitol_g: 0.035
-      mannitol_g: 0.63
+      sorbitol_g: 0.034
+      mannitol_g: 0.672
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

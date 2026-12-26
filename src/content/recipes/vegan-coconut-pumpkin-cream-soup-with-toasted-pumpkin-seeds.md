@@ -93,8 +93,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 500 ml reduced-fat coconut milk
@@ -124,24 +124,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2104
-    protein_g: 8.6
-    fat_g: 35.4
-    satFat_g: 13.4
-    carbs_g: 47
-    fiber_g: 7.4
-    sugar_g: 14.3
-    sodium_mg: 368
-    availableCarb_g: 39.6
+    energyKcal: 515
+    energyKj: 2157
+    protein_g: 8.3
+    fat_g: 35.8
+    satFat_g: 13.7
+    carbs_g: 43.5
+    fiber_g: 7
+    sugar_g: 13.6
+    sodium_mg: 367
+    availableCarb_g: 36.5
   glycemic:
     gi: 47
-    gl: 19
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 2
@@ -149,26 +149,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 68
-    nr: 86.5
-    lim: 18.5
+    nrf: 65.3
+    nr: 83.6
+    lim: 18.3
     penalties:
-      satFat: 13.4
+      satFat: 13.3
       freeSugar: 1.9
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 27
+        pct: 25
       - name: "olive oil"
-        pct: 20
+        pct: 21
       - name: "reduced-fat coconut milk"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,7 +179,7 @@ nutrition:
     vitC: 66
     copper: 57
     magnesium: 48
-    vitE: 47
+    vitE: 46
     vitB6: 30
     thiamin: 28
     niacin: 28
@@ -192,7 +192,7 @@ nutrition:
     zinc: 17
     calcium: 13
   processing:
-    minimallyProcessedPct: 79.3
+    minimallyProcessedPct: 78.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,9 +200,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.453
+    load: 26.455
     ratios:
-      oligos: 10.215
+      oligos: 10.219
       fructose: 2.027
       polyols: 19.319
       lactose: 0

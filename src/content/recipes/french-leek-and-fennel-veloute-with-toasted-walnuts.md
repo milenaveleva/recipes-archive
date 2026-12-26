@@ -77,9 +77,9 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36
+    grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -103,16 +103,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1196
-    protein_g: 5.3
-    fat_g: 21.8
-    satFat_g: 2.6
-    carbs_g: 19.9
-    fiber_g: 3.8
-    sugar_g: 6.9
+    energyKcal: 277
+    energyKj: 1161
+    protein_g: 5.1
+    fat_g: 21.2
+    satFat_g: 2.7
+    carbs_g: 18.4
+    fiber_g: 3.5
+    sugar_g: 6.4
     sodium_mg: 630
-    availableCarb_g: 16.1
+    availableCarb_g: 14.9
   glycemic:
     gi: 52
     gl: 8
@@ -128,34 +128,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 29.4
-    nr: 43.9
-    lim: 14.5
+    nrf: 29.1
+    nr: 44.1
+    lim: 15
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0.4
-      sodium: 9.6
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "walnuts"
         pct: 25
       - name: "plant-based cooking cream"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 75
+    vitK: 74
     copper: 40
     manganese: 40
-    vitE: 30
+    vitE: 28
     vitB6: 18
     folate: 16
     vitC: 15
@@ -165,23 +165,23 @@ nutrition:
     thiamin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 76.6
-    ultraProcessedPct: 19.9
+    minimallyProcessedPct: 75.5
+    ultraProcessedPct: 20.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.937
+    load: 28.944
     ratios:
-      oligos: 27.677
+      oligos: 27.684
       fructose: 2.361
       polyols: 0.158
       lactose: 0
     perServing:
       fructan_g: 5.217
-      gos_g: 0.335
+      gos_g: 0.337
       excessFructose_g: 0.354
       lactose_g: 0
       sorbitol_g: 0

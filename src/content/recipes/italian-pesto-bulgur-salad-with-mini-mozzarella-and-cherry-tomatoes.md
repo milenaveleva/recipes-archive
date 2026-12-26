@@ -59,7 +59,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 50 g rocket
@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -122,19 +122,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 640
-    energyKj: 2680
-    protein_g: 22.1
+    energyKcal: 637
+    energyKj: 2664
+    protein_g: 21.7
     fat_g: 33.6
-    satFat_g: 9.6
-    carbs_g: 67.7
-    fiber_g: 8.5
-    sugar_g: 5
-    sodium_mg: 808
-    availableCarb_g: 59.2
+    satFat_g: 9.7
+    carbs_g: 66
+    fiber_g: 8
+    sugar_g: 5.7
+    sodium_mg: 807
+    availableCarb_g: 58
   glycemic:
-    gi: 55
-    gl: 32
+    gi: 53
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -154,17 +154,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 40.5
-    lim: 13.1
+    nrf: 28.8
+    nr: 42.1
+    lim: 13.3
     penalties:
-      satFat: 7.5
+      satFat: 7.6
       freeSugar: 0.1
       sodium: 5.5
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 43
+        pct: 41
       - name: "mini mozzarella balls"
         pct: 20
       - name: "basil pesto"
@@ -174,25 +174,25 @@ nutrition:
   micronutrients:
     manganese: 96
     copper: 58
-    vitK: 53
+    vitK: 52
+    vitE: 46
     zinc: 43
-    vitE: 42
-    vitC: 36
+    vitC: 40
     vitB12: 35
     phosphorus: 35
     niacin: 33
     magnesium: 29
-    vitA: 23
+    vitA: 27
     riboflavin: 23
-    calcium: 22
+    calcium: 21
     thiamin: 20
-    iron: 19
+    iron: 18
     folate: 16
     potassium: 14
     pantothenicAcid: 13
     selenium: 12
   processing:
-    minimallyProcessedPct: 63.2
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -200,15 +200,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.41
+    load: 6.444
     ratios:
-      oligos: 5.537
+      oligos: 5.571
       fructose: 1.445
       polyols: 0
       lactose: 0.3
     perServing:
-      fructan_g: 1.186
-      gos_g: 0.318
+      fructan_g: 1.187
+      gos_g: 0.324
       excessFructose_g: 0.217
       lactose_g: 0.3
       sorbitol_g: 0
@@ -222,10 +222,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

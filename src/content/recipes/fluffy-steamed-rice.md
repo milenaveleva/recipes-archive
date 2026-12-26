@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cups water
@@ -54,19 +54,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 927
-    protein_g: 3.7
-    fat_g: 6.6
+    energyKcal: 209
+    energyKj: 873
+    protein_g: 3.5
+    fat_g: 6.4
     satFat_g: 1
-    carbs_g: 36.9
-    fiber_g: 2
+    carbs_g: 35.1
+    fiber_g: 1.9
     sugar_g: 1
     sodium_mg: 3
-    availableCarb_g: 34.9
+    availableCarb_g: 33.3
   glycemic:
     gi: 68
-    gl: 24
+    gl: 23
     giBand: medium
     glBand: high
     glBasis: portion
@@ -86,19 +86,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 19.1
-    lim: 2.3
+    nrf: 17.1
+    nr: 19.6
+    lim: 2.6
     penalties:
-      satFat: 2.2
+      satFat: 2.5
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
-        pct: 77
+        pct: 75
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -136,6 +136,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

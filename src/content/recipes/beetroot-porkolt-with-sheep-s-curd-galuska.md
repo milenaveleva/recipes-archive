@@ -167,27 +167,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2756
-    protein_g: 27.5
-    fat_g: 24.7
+    energyKcal: 621
+    energyKj: 2599
+    protein_g: 27.1
+    fat_g: 24.6
     satFat_g: 7.9
-    carbs_g: 85.2
-    fiber_g: 17.3
-    sugar_g: 18.7
+    carbs_g: 81.2
+    fiber_g: 16.9
+    sugar_g: 17.4
     sodium_mg: 1106
-    availableCarb_g: 67.9
+    availableCarb_g: 64.3
   glycemic:
-    gi: 63
-    gl: 43
+    gi: 62
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.97
@@ -199,21 +199,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 54.6
-    lim: 13.5
+    nrf: 42.1
+    nr: 56.4
+    lim: 14.3
     penalties:
-      satFat: 6.1
+      satFat: 6.5
       freeSugar: 0
-      sodium: 7.3
+      sodium: 7.7
     coverage: 0.97
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 41
       - name: "sheep's curd cheese"
-        pct: 15
-      - name: "beetroot"
-        pct: 13
+        pct: 16
+      - name: "sunflower oil"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -227,10 +227,10 @@ nutrition:
     phosphorus: 46
     zinc: 46
     magnesium: 43
-    vitE: 42
     vitB6: 42
     thiamin: 41
     iron: 37
+    vitE: 36
     niacin: 35
     vitB12: 34
     pantothenicAcid: 31
@@ -239,7 +239,7 @@ nutrition:
     calcium: 21
     choline: 20
   processing:
-    minimallyProcessedPct: 81.6
+    minimallyProcessedPct: 80.5
     ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -247,9 +247,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.74
+    load: 23.742
     ratios:
-      oligos: 21.706
+      oligos: 21.709
       fructose: 3.895
       polyols: 0.094
       lactose: 0.079
@@ -264,13 +264,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

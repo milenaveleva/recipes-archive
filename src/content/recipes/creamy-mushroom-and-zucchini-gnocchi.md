@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g parmesan, grated
@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 954
-    energyKj: 3992
-    protein_g: 28.8
+    energyKcal: 937
+    energyKj: 3922
+    protein_g: 28.5
     fat_g: 49.4
-    satFat_g: 10.2
-    carbs_g: 103.9
+    satFat_g: 10.6
+    carbs_g: 99.4
     fiber_g: 7.9
-    sugar_g: 13.3
-    sodium_mg: 1050
-    availableCarb_g: 96
+    sugar_g: 14.4
+    sodium_mg: 1049
+    availableCarb_g: 90
   glycemic:
     gi: 56
-    gl: 53
+    gl: 50
     giBand: medium
     glBand: high
     glBasis: meal
@@ -146,26 +146,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.4
-    nr: 29.5
-    lim: 10.1
+    nrf: 19.1
+    nr: 29.6
+    lim: 10.5
     penalties:
-      satFat: 5.3
+      satFat: 5.6
       freeSugar: 0
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "plant-based cooking cream"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 60
     copper: 59
+    vitE: 57
     riboflavin: 45
     vitK: 39
     pantothenicAcid: 37
@@ -174,9 +174,9 @@ nutrition:
     calcium: 29
     selenium: 29
     magnesium: 25
-    potassium: 25
     manganese: 25
     niacin: 24
+    potassium: 24
     vitB6: 22
     zinc: 20
     vitA: 16
@@ -185,27 +185,27 @@ nutrition:
     iron: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 27.1
-    ultraProcessedPct: 15.9
+    minimallyProcessedPct: 27.7
+    ultraProcessedPct: 16.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.937
+    load: 16.308
     ratios:
-      oligos: 13.131
-      fructose: 3.459
-      polyols: 4.117
-      lactose: 0.038
+      oligos: 13.126
+      fructose: 2.632
+      polyols: 3.508
+      lactose: 0.225
     perServing:
-      fructan_g: 2.276
+      fructan_g: 2.275
       gos_g: 0.35
-      excessFructose_g: 0.519
-      lactose_g: 0.038
-      sorbitol_g: 0.086
-      mannitol_g: 1.561
+      excessFructose_g: 0.395
+      lactose_g: 0.225
+      sorbitol_g: 0.084
+      mannitol_g: 1.319
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,7 +213,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

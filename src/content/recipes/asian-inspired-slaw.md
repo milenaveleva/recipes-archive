@@ -84,7 +84,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp toasted sesame oil
@@ -135,10 +135,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 98
-    energyKj: 408
+    energyKj: 410
     protein_g: 1.1
     fat_g: 7.7
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 6.8
     fiber_g: 1.5
     sugar_g: 4.3
@@ -165,11 +165,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.8
-    nr: 77.8
-    lim: 13
+    nrf: 64.6
+    nr: 77.9
+    lim: 13.3
     penalties:
-      satFat: 5.7
+      satFat: 5.9
       freeSugar: 4
       sodium: 3.4
     coverage: 1
@@ -195,25 +195,25 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.563
+    load: 1.69
     ratios:
-      oligos: 0.713
+      oligos: 0.714
       fructose: 0.988
-      polyols: 0.218
+      polyols: 0.345
       lactose: 0
     perServing:
       fructan_g: 0.128
       gos_g: 0.024
       excessFructose_g: 0.148
       lactose_g: 0
-      sorbitol_g: 0.024
-      mannitol_g: 0.02
+      sorbitol_g: 0.034
+      mannitol_g: 0.104
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

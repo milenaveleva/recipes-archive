@@ -44,7 +44,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 14 g garlic
@@ -114,22 +114,22 @@ nutrition:
   perServing:
     energyKcal: 281
     energyKj: 1176
-    protein_g: 4.7
+    protein_g: 4.4
     fat_g: 17
-    satFat_g: 4.9
-    carbs_g: 32.7
-    fiber_g: 5.6
-    sugar_g: 7.9
+    satFat_g: 5.1
+    carbs_g: 30.1
+    fiber_g: 5.2
+    sugar_g: 7.3
     sodium_mg: 480
-    availableCarb_g: 27.1
+    availableCarb_g: 24.9
   glycemic:
     gi: 46
-    gl: 13
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -137,28 +137,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 9
     band: excellent
-    nrf: 93.1
-    nr: 109.5
-    lim: 16.4
+    nrf: 91.6
+    nr: 108.3
+    lim: 16.7
     penalties:
-      satFat: 8.8
+      satFat: 9.1
       freeSugar: 0.2
       sodium: 7.4
     coverage: 1
     energySources:
-      - name: "butternut squash"
-        pct: 32
       - name: "extra virgin olive oil"
         pct: 32
+      - name: "butternut squash"
+        pct: 31
       - name: "cashews"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,7 +166,7 @@ nutrition:
     copper: 43
     vitC: 41
     manganese: 32
-    vitE: 31
+    vitE: 30
     vitB6: 25
     magnesium: 24
     thiamin: 22
@@ -174,11 +174,11 @@ nutrition:
     niacin: 18
     pantothenicAcid: 17
     vitK: 15
-    iron: 15
+    iron: 14
     folate: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 85.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -186,24 +186,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.732
+    load: 10.972
     ratios:
-      oligos: 6.8
-      fructose: 0.082
-      polyols: 13.25
+      oligos: 6.81
+      fructose: 0.057
+      polyols: 7.51
       lactose: 0
     perServing:
-      fructan_g: 1.179
-      gos_g: 0.277
-      excessFructose_g: 0.012
+      fructan_g: 1.18
+      gos_g: 0.278
+      excessFructose_g: 0.009
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 2.65
+      sorbitol_g: 0.04
+      mannitol_g: 2.964
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

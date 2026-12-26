@@ -164,25 +164,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 135.6
-    nr: 214.6
-    lim: 79
+    nrf: 135.4
+    nr: 214
+    lim: 78.6
     penalties:
       satFat: 1.4
       freeSugar: 2.6
-      sodium: 75
+      sodium: 74.7
     coverage: 0.94
     energySources:
       - name: "napa cabbage"
-        pct: 48
+        pct: 46
       - name: "Korean chilli flakes"
-        pct: 28
+        pct: 30
       - name: "honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -196,26 +196,25 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.193
+    load: 0.217
     ratios:
       oligos: 0.111
       fructose: 0.08
-      polyols: 0.057
+      polyols: 0.081
       lactose: 0
     perServing:
       fructan_g: 0.021
       gos_g: 0.002
       excessFructose_g: 0.012
       lactose_g: 0
-      sorbitol_g: 0.01
-      mannitol_g: 0.001
+      sorbitol_g: 0.011
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -224,6 +223,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

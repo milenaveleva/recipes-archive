@@ -52,7 +52,7 @@ ingredients:
     note: for greasing the mug
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: microwaved
@@ -86,15 +86,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1343
+    energyKcal: 317
+    energyKj: 1328
     protein_g: 20.4
     fat_g: 25.2
-    satFat_g: 10.4
+    satFat_g: 10.5
     carbs_g: 2.5
     fiber_g: 0.6
     sugar_g: 0.9
-    sodium_mg: 382
+    sodium_mg: 381
     availableCarb_g: 1.9
   glycemic:
     gi: 10
@@ -118,17 +118,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.7
-    nr: 41.2
-    lim: 21.4
+    nrf: 20
+    nr: 41.8
+    lim: 21.8
     penalties:
-      satFat: 16.3
+      satFat: 16.6
       freeSugar: 0
       sodium: 5.2
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 45
+        pct: 44
       - name: "trappista cheese"
         pct: 37
       - name: "extra virgin olive oil"
@@ -153,8 +153,8 @@ nutrition:
     vitD: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 61.2
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 60.8
+    ultraProcessedPct: 2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -179,6 +179,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

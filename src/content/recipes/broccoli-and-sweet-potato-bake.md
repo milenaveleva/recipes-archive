@@ -67,8 +67,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1370
+    energyKcal: 326
+    energyKj: 1365
     protein_g: 15.8
     fat_g: 15
     satFat_g: 3.3
@@ -99,9 +99,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 87.1
-    nr: 94.8
-    lim: 7.6
+    nrf: 87.5
+    nr: 95.1
+    lim: 7.7
     penalties:
       satFat: 5.1
       freeSugar: 0
@@ -111,9 +111,9 @@ nutrition:
       - name: "sweet potato"
         pct: 33
       - name: "eggs"
-        pct: 33
+        pct: 32
       - name: "plant-based cooking cream"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -138,26 +138,26 @@ nutrition:
     magnesium: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 76.8
-    ultraProcessedPct: 23.2
+    minimallyProcessedPct: 76.5
+    ultraProcessedPct: 23.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.101
+    load: 6.023
     ratios:
       oligos: 4.346
       fructose: 1.299
-      polyols: 2
+      polyols: 1.845
       lactose: 0.21
     perServing:
       fructan_g: 0.543
       gos_g: 0.326
       excessFructose_g: 0.195
       lactose_g: 0.21
-      sorbitol_g: 0.4
+      sorbitol_g: 0.369
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

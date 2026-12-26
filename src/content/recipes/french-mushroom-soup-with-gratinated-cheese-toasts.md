@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -123,15 +123,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 386
-    energyKj: 1614
-    protein_g: 19.3
+    energyKj: 1616
+    protein_g: 18.6
     fat_g: 19.5
-    satFat_g: 8.1
-    carbs_g: 36.1
+    satFat_g: 8.2
+    carbs_g: 36
     fiber_g: 3.7
     sugar_g: 4.9
     sodium_mg: 966
-    availableCarb_g: 32.4
+    availableCarb_g: 32.3
   glycemic:
     gi: 57
     gl: 18
@@ -139,7 +139,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 70
   nutriScore:
     grade: C
     points: 3
@@ -154,11 +154,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.5
-    nr: 40.2
-    lim: 21.7
+    nrf: 17.7
+    nr: 39.5
+    lim: 21.8
     penalties:
-      satFat: 10.5
+      satFat: 10.7
       freeSugar: 0.3
       sodium: 10.9
     coverage: 1
@@ -166,7 +166,7 @@ nutrition:
       - name: "Emmental cheese"
         pct: 37
       - name: "slices whole-wheat baguette"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,10 +187,9 @@ nutrition:
     magnesium: 14
     manganese: 14
     vitA: 13
-    vitE: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 29
+    minimallyProcessedPct: 30.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -198,19 +197,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.295
+    load: 16.48
     ratios:
-      oligos: 13.308
+      oligos: 13.315
       fructose: 0.44
-      polyols: 5.535
+      polyols: 5.891
       lactose: 0
     perServing:
       fructan_g: 2.581
-      gos_g: 0.154
+      gos_g: 0.156
       excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
+      mannitol_g: 2.242
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

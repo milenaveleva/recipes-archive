@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: ripe strawberries
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -60,16 +60,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 723
-    protein_g: 6.8
-    fat_g: 10
+    energyKcal: 183
+    energyKj: 765
+    protein_g: 6.9
+    fat_g: 9.9
     satFat_g: 0.9
     carbs_g: 16.5
-    fiber_g: 2.3
-    sugar_g: 12.9
-    sodium_mg: 6
-    availableCarb_g: 14.2
+    fiber_g: 2.4
+    sugar_g: 13.4
+    sodium_mg: 5
+    availableCarb_g: 14.1
   glycemic:
     gi: 49
     gl: 7
@@ -77,7 +77,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 1
@@ -85,32 +85,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 62.7
-    nr: 76.6
-    lim: 14
+    nrf: 67.3
+    nr: 80.6
+    lim: 13.3
     penalties:
-      satFat: 2.7
-      freeSugar: 11.1
-      sodium: 0.2
+      satFat: 2.5
+      freeSugar: 10.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 64
+        pct: 65
       - name: "honey"
         pct: 19
       - name: "ripe strawberries"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 79
-    vitC: 49
+    vitC: 64
     copper: 42
     magnesium: 37
     phosphorus: 28
@@ -125,19 +125,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.623
+    load: 4.874
     ratios:
       oligos: 1.104
-      fructose: 6.064
-      polyols: 0
+      fructose: 4.314
+      polyols: 0.001
       lactose: 0.014
     perServing:
       fructan_g: 0.15
       gos_g: 0.181
-      excessFructose_g: 0.91
+      excessFructose_g: 0.647
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0

@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 eggplant
@@ -141,16 +141,16 @@ ingredients:
     note: to drizzle
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1466
+    energyKcal: 352
+    energyKj: 1474
     protein_g: 9.1
     fat_g: 18.8
-    satFat_g: 4.9
+    satFat_g: 5.2
     carbs_g: 40.8
     fiber_g: 7.9
     sugar_g: 12.4
@@ -178,11 +178,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 60.5
-    lim: 16.4
+    nrf: 44
+    nr: 60.6
+    lim: 16.7
     penalties:
-      satFat: 7
+      satFat: 7.3
       freeSugar: 0
       sodium: 9.4
     coverage: 1
@@ -190,18 +190,18 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 34
       - name: "potatoes"
-        pct: 25
+        pct: 24
       - name: "feta cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    copper: 50
     vitC: 49
-    copper: 49
     vitK: 45
     vitB6: 36
+    vitE: 29
     manganese: 29
-    vitE: 27
     potassium: 26
     riboflavin: 25
     iron: 24
@@ -215,7 +215,7 @@ nutrition:
     calcium: 14
     zinc: 14
   processing:
-    minimallyProcessedPct: 72
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -223,30 +223,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.698
+    load: 8.492
     ratios:
       oligos: 6.814
       fructose: 3.35
-      polyols: 0.413
+      polyols: 0
       lactose: 0.006
     perServing:
       fructan_g: 1.301
       gos_g: 0.062
       excessFructose_g: 0.502
       lactose_g: 0.006
-      sorbitol_g: 0.083
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

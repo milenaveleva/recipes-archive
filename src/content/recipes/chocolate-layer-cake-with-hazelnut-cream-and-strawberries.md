@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 209.3
     milliliters: 229.1954
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 230 g honey
@@ -154,7 +154,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 400
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 5 g basil, fresh
@@ -174,21 +174,21 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2594
+    energyKcal: 626
+    energyKj: 2619
     protein_g: 11.6
-    fat_g: 44.3
-    satFat_g: 11.4
+    fat_g: 44.2
+    satFat_g: 11.7
     carbs_g: 48.8
-    fiber_g: 6.8
-    sugar_g: 25.4
-    sodium_mg: 159
+    fiber_g: 6.9
+    sugar_g: 25.5
+    sodium_mg: 158
     availableCarb_g: 42
   glycemic:
     gi: 59
@@ -211,12 +211,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 31.7
+    nrf: 15.3
+    nr: 32.8
     lim: 17.4
     penalties:
-      satFat: 9.2
-      freeSugar: 7.1
+      satFat: 9.3
+      freeSugar: 7
       sodium: 1.1
     coverage: 1
     energySources:
@@ -225,19 +225,19 @@ nutrition:
       - name: "hazelnut butter"
         pct: 16
       - name: "whole-wheat flour"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 146
     copper: 80
-    vitE: 49
+    vitE: 51
+    vitC: 30
     magnesium: 26
-    vitC: 24
     phosphorus: 24
     selenium: 21
-    iron: 19
     zinc: 19
+    iron: 18
     thiamin: 16
     vitK: 14
     vitA: 13
@@ -248,24 +248,24 @@ nutrition:
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 75.4
-    ultraProcessedPct: 12.2
+    minimallyProcessedPct: 75.9
+    ultraProcessedPct: 11.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.159
+    load: 10.382
     ratios:
       oligos: 2.251
-      fructose: 9.708
+      fructose: 8.93
       polyols: 0
       lactose: 0.653
     perServing:
       fructan_g: 0.39
       gos_g: 0.233
-      excessFructose_g: 1.456
+      excessFructose_g: 1.339
       lactose_g: 0.653
       sorbitol_g: 0
       mannitol_g: 0
@@ -277,6 +277,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

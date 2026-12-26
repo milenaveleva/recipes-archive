@@ -159,24 +159,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1306
-    protein_g: 15.4
+    energyKcal: 293
+    energyKj: 1227
+    protein_g: 15.2
     fat_g: 4.3
     satFat_g: 0.7
-    carbs_g: 55.2
-    fiber_g: 10.3
-    sugar_g: 17.7
+    carbs_g: 53.8
+    fiber_g: 10
+    sugar_g: 17
     sodium_mg: 2982
-    availableCarb_g: 44.4
+    availableCarb_g: 43.3
   glycemic:
     gi: 34
-    gl: 15
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 10
+    measuredGiPct: 9
   nutriScore:
     grade: C
     points: 3
@@ -191,19 +191,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 87.8
-    lim: 44
+    nrf: 46.2
+    nr: 93
+    lim: 46.8
     penalties:
-      satFat: 1.1
-      freeSugar: 1.3
-      sodium: 41.5
+      satFat: 1.2
+      freeSugar: 1.4
+      sodium: 44.2
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 57
+        pct: 56
       - name: "vegetable broth"
-        pct: 15
+        pct: 17
       - name: "onion"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -227,7 +227,7 @@ nutrition:
     niacin: 18
     calcium: 14
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 82.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,28 +235,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.724
+    load: 31.936
     ratios:
-      oligos: 31.999
+      oligos: 30.234
       fructose: 0.288
-      polyols: 3.161
+      polyols: 3.115
       lactose: 0
     perServing:
-      fructan_g: 5.98
-      gos_g: 0.782
+      fructan_g: 5.44
+      gos_g: 0.789
       excessFructose_g: 0.043
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.63
+      sorbitol_g: 0.072
+      mannitol_g: 1.174
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

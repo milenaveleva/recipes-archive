@@ -24,7 +24,7 @@ ingredients:
     item: white button mushrooms
     note: or any mixed mushrooms
     grams: 300
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: boiled
   - raw: 1 l vegetable broth
@@ -41,7 +41,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 75
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 200 ml plant-based cooking cream
@@ -94,18 +94,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1360
-    protein_g: 9.4
-    fat_g: 29.9
-    satFat_g: 5.7
-    carbs_g: 7.2
-    fiber_g: 1.9
-    sugar_g: 3
-    sodium_mg: 921
-    availableCarb_g: 5.2
+    energyKcal: 329
+    energyKj: 1376
+    protein_g: 8.6
+    fat_g: 29.8
+    satFat_g: 6
+    carbs_g: 7.5
+    fiber_g: 1.1
+    sugar_g: 4.1
+    sodium_mg: 920
+    availableCarb_g: 5.4
   glycemic:
-    gi: 12
+    gi: 11
     gl: 1
     giBand: low
     glBand: low
@@ -126,13 +126,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.6
-    nr: 33
-    lim: 21.4
+    nrf: 10.6
+    nr: 32.2
+    lim: 21.6
     penalties:
-      satFat: 8.7
+      satFat: 9.1
       freeSugar: 0.3
-      sodium: 12.3
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -140,44 +140,44 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 23
       - name: "parmesan cheese"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 41
-    vitE: 36
-    riboflavin: 32
-    selenium: 30
+    vitE: 39
+    copper: 36
+    riboflavin: 29
     pantothenicAcid: 21
-    niacin: 18
+    niacin: 17
+    selenium: 17
     phosphorus: 16
-    vitK: 14
     calcium: 14
+    vitK: 13
     vitA: 10
     thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 57.1
-    ultraProcessedPct: 23.4
+    minimallyProcessedPct: 57.6
+    ultraProcessedPct: 23.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.861
+    load: 7.946
     ratios:
-      oligos: 6.56
+      oligos: 6.568
       fructose: 0.012
-      polyols: 2.571
-      lactose: 0.019
+      polyols: 2.631
+      lactose: 0.113
     perServing:
       fructan_g: 1.088
-      gos_g: 0.224
+      gos_g: 0.226
       excessFructose_g: 0.002
-      lactose_g: 0.019
-      sorbitol_g: 0.053
-      mannitol_g: 0.975
+      lactose_g: 0.113
+      sorbitol_g: 0.063
+      mannitol_g: 0.989
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -185,11 +185,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

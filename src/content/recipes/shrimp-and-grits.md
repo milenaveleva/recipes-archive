@@ -54,7 +54,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 115 g sharp cheddar cheese, finely grated
@@ -82,7 +82,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, chopped
@@ -165,58 +165,58 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1376
-    protein_g: 22
+    energyKcal: 327
+    energyKj: 1369
+    protein_g: 21.2
     fat_g: 15.5
-    satFat_g: 4.5
-    carbs_g: 27.8
+    satFat_g: 4.7
+    carbs_g: 27.3
     fiber_g: 3
     sugar_g: 9.9
     sodium_mg: 385
-    availableCarb_g: 24.7
+    availableCarb_g: 24.1
   glycemic:
     gi: 39
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 20
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 55.7
-    nr: 69.7
-    lim: 14
+    nrf: 56.6
+    nr: 70.8
+    lim: 14.3
     penalties:
-      satFat: 6.9
+      satFat: 7.1
       freeSugar: 2
       sodium: 5.1
     coverage: 1
     energySources:
       - name: "large shrimp"
-        pct: 25
-      - name: "coarse yellow cornmeal"
-        pct: 18
+        pct: 24
       - name: "sharp cheddar cheese"
         pct: 18
+      - name: "coarse yellow cornmeal"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 59
-    vitE: 31
+    vitE: 35
     vitK: 26
     magnesium: 21
     calcium: 20
@@ -233,7 +233,7 @@ nutrition:
     niacin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 69
+    minimallyProcessedPct: 68.4
     ultraProcessedPct: 8.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -260,10 +260,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

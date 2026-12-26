@@ -64,7 +64,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 medium mangoes, pitted and peeled
@@ -204,11 +204,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 601
+    energyKcal: 150
+    energyKj: 628
     protein_g: 5
     fat_g: 6.2
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 19.5
     fiber_g: 1.9
     sugar_g: 8.7
@@ -229,26 +229,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 7
     band: high
-    nrf: 61.7
-    nr: 70.8
-    lim: 9.1
+    nrf: 59
+    nr: 67.8
+    lim: 8.8
     penalties:
-      satFat: 3.9
-      freeSugar: 1.7
-      sodium: 3.5
-    coverage: 1
+      satFat: 3.8
+      freeSugar: 1.6
+      sodium: 3.4
+    coverage: 0.99
     energySources:
       - name: "creamy peanut butter"
-        pct: 22
+        pct: 23
       - name: "sheets rice paper"
-        pct: 22
+        pct: 21
       - name: "mangoes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -263,7 +263,7 @@ nutrition:
     vitB6: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 82.7
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -271,11 +271,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.069
+    load: 8.987
     ratios:
-      oligos: 1.442
-      fructose: 8.234
-      polyols: 0.114
+      oligos: 1.443
+      fructose: 8.233
+      polyols: 0.033
       lactose: 0
     perServing:
       fructan_g: 0.271
@@ -283,7 +283,7 @@ nutrition:
       excessFructose_g: 1.235
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 0.017
+      mannitol_g: 0.001
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -291,7 +291,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

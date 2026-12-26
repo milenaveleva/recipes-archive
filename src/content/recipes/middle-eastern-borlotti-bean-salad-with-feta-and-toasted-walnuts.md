@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 46
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 lemon
@@ -154,16 +154,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 676
-    energyKj: 2828
+    energyKcal: 668
+    energyKj: 2796
     protein_g: 27.4
-    fat_g: 32.2
-    satFat_g: 8.5
-    carbs_g: 75.7
-    fiber_g: 18.5
-    sugar_g: 11.8
-    sodium_mg: 931
-    availableCarb_g: 57.2
+    fat_g: 32.3
+    satFat_g: 8.7
+    carbs_g: 76.3
+    fiber_g: 18.3
+    sugar_g: 12.4
+    sodium_mg: 929
+    availableCarb_g: 57.9
   glycemic:
     gi: 47
     gl: 27
@@ -171,7 +171,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -2
@@ -186,19 +186,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
-    nr: 46
-    lim: 12.9
+    nrf: 35
+    nr: 48.2
+    lim: 13.2
     penalties:
-      satFat: 6.3
+      satFat: 6.5
       freeSugar: 0.7
       sodium: 6
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "whole-wheat pitas"
-        pct: 25
+        pct: 26
       - name: "borlotti beans"
-        pct: 20
+        pct: 17
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -206,26 +206,26 @@ nutrition:
   micronutrients:
     vitK: 123
     manganese: 101
-    copper: 87
+    copper: 88
     selenium: 73
     folate: 51
     thiamin: 49
-    vitC: 41
+    vitC: 45
     riboflavin: 40
     zinc: 39
     phosphorus: 38
     vitB6: 37
-    iron: 36
+    iron: 35
     magnesium: 35
     pantothenicAcid: 33
     vitB12: 26
     calcium: 24
+    vitE: 23
     potassium: 23
     niacin: 21
-    vitE: 18
-    vitA: 12
+    vitA: 16
   processing:
-    minimallyProcessedPct: 59.9
+    minimallyProcessedPct: 59
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -233,11 +233,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.715
+    load: 13.545
     ratios:
-      oligos: 11.034
+      oligos: 11.038
       fructose: 4.966
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0.02
     perServing:
       fructan_g: 1.985
@@ -245,7 +245,7 @@ nutrition:
       excessFructose_g: 0.745
       lactose_g: 0.02
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

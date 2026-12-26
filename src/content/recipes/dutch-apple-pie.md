@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1½ cups gluten-free oat flour
@@ -122,7 +122,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 880 g apples, peeled, cored and sliced
@@ -177,15 +177,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 717
-    energyKj: 3002
+    energyKcal: 733
+    energyKj: 3066
     protein_g: 8.5
     fat_g: 22.6
-    satFat_g: 3.3
+    satFat_g: 3.5
     carbs_g: 128.2
     fiber_g: 8.2
     sugar_g: 72.1
-    sodium_mg: 15
+    sodium_mg: 14
     availableCarb_g: 119
   glycemic:
     gi: 58
@@ -209,19 +209,19 @@ nutrition:
     score: 1
     band: poor
     nrf: 0.1
-    nr: 17.9
-    lim: 17.8
+    nr: 17.8
+    lim: 17.7
     penalties:
-      satFat: 2.3
-      freeSugar: 15.5
+      satFat: 2.4
+      freeSugar: 15.2
       sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "raw honey"
-        pct: 28
-      - name: "gluten-free oat flour"
-        pct: 22
+        pct: 30
       - name: "extra virgin olive oil"
+        pct: 21
+      - name: "gluten-free oat flour"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -231,8 +231,8 @@ nutrition:
     selenium: 34
     thiamin: 28
     magnesium: 25
+    vitE: 24
     phosphorus: 23
-    vitE: 22
     zinc: 20
     vitB6: 16
     iron: 15
@@ -249,18 +249,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 63.137
+    load: 64.138
     ratios:
-      oligos: 1.054
+      oligos: 1.064
       fructose: 60.411
-      polyols: 2.2
+      polyols: 3.195
       lactose: 0
     perServing:
-      fructan_g: 0.163
-      gos_g: 0.151
+      fructan_g: 0.164
+      gos_g: 0.154
       excessFructose_g: 9.062
       lactose_g: 0
-      sorbitol_g: 0.44
+      sorbitol_g: 0.639
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -272,6 +272,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

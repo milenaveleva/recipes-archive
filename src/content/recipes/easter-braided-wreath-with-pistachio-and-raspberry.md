@@ -56,7 +56,7 @@ ingredients:
     note: 5 tbsp for the dough, 3.3 tbsp for the filling
     grams: 112.5
     milliliters: 122.73044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -128,11 +128,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1885
+    energyKcal: 448
+    energyKj: 1873
     protein_g: 11
     fat_g: 17.7
-    satFat_g: 2.6
+    satFat_g: 2.8
     carbs_g: 64.2
     fiber_g: 6.8
     sugar_g: 25.1
@@ -159,34 +159,34 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.4
-    nr: 24.6
-    lim: 13.2
+    nrf: 11.6
+    nr: 25.1
+    lim: 13.5
     penalties:
-      satFat: 2.9
+      satFat: 3.1
       freeSugar: 10.1
       sodium: 0.3
     coverage: 0.99
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 86
-    copper: 39
+    copper: 40
     selenium: 29
     thiamin: 26
     zinc: 20
     magnesium: 19
     phosphorus: 19
     niacin: 18
+    vitE: 17
     vitB6: 16
-    vitE: 15
     iron: 15
     riboflavin: 12
     pantothenicAcid: 10
@@ -200,16 +200,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.647
+    load: 11.592
     ratios:
       oligos: 3.7
-      fructose: 9.788
+      fructose: 9.734
       polyols: 0.008
       lactose: 0
     perServing:
       fructan_g: 0.594
       gos_g: 0.515
-      excessFructose_g: 1.468
+      excessFructose_g: 1.46
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0

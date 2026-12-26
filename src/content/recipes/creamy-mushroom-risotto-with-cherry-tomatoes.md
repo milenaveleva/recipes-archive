@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: mixed fresh mushrooms
     grams: 300
-    fdcId: 84005946
+    fdcId: 169251
     matchConfidence: medium
     cooking: fried
   - raw: 100 g cherry tomatoes
@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
   - raw: 50 g parmesan shavings
@@ -70,29 +70,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2369
-    protein_g: 19.2
-    fat_g: 23.2
+    energyKcal: 536
+    energyKj: 2244
+    protein_g: 19.1
+    fat_g: 22.1
     satFat_g: 6.3
-    carbs_g: 71.5
-    fiber_g: 5.7
-    sugar_g: 4.8
-    sodium_mg: 903
-    availableCarb_g: 63.8
+    carbs_g: 68.3
+    fiber_g: 4.6
+    sugar_g: 6.5
+    sodium_mg: 898
+    availableCarb_g: 61.5
   glycemic:
-    gi: 65
-    gl: 42
+    gi: 64
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -106,47 +106,45 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 35.2
-    lim: 12.6
+    nrf: 24.4
+    nr: 37.7
+    lim: 13.3
     penalties:
-      satFat: 5.6
+      satFat: 5.9
       freeSugar: 0.2
-      sodium: 6.9
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "brown risotto rice"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
       - name: "parmesan shavings"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 138
-    copper: 84
-    pantothenicAcid: 62
-    selenium: 58
-    niacin: 54
-    phosphorus: 44
-    magnesium: 36
-    thiamin: 34
-    vitB6: 28
+    manganese: 137
+    copper: 83
+    pantothenicAcid: 64
+    riboflavin: 56
+    niacin: 55
+    phosphorus: 42
+    thiamin: 37
+    selenium: 36
+    vitB6: 35
+    magnesium: 35
+    zinc: 29
     calcium: 26
-    zinc: 26
-    potassium: 21
     vitE: 20
-    vitD: 18
-    vitC: 15
-    iron: 14
-    folate: 13
-    vitB12: 13
-    riboflavin: 12
-    vitA: 10
-    vitK: 10
+    potassium: 20
+    vitC: 19
+    vitB12: 15
+    vitA: 13
+    iron: 13
+    folate: 10
   processing:
-    minimallyProcessedPct: 80.9
+    minimallyProcessedPct: 80.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -154,19 +152,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.072
+    load: 7.161
     ratios:
-      oligos: 1.762
+      oligos: 1.772
       fructose: 1
-      polyols: 5.177
+      polyols: 5.261
       lactose: 0.028
     perServing:
-      fructan_g: 0.304
-      gos_g: 0.065
+      fructan_g: 0.305
+      gos_g: 0.067
       excessFructose_g: 0.15
       lactose_g: 0.028
-      sorbitol_g: 0.121
-      mannitol_g: 1.95
+      sorbitol_g: 0.126
+      mannitol_g: 1.979
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -174,6 +172,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -104,9 +104,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp ground cumin
@@ -171,19 +171,19 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2321
-    protein_g: 19
-    fat_g: 9.5
+    energyKcal: 510
+    energyKj: 2133
+    protein_g: 18.2
+    fat_g: 8.8
     satFat_g: 1.5
-    carbs_g: 100.8
-    fiber_g: 12
-    sugar_g: 6.8
+    carbs_g: 95.5
+    fiber_g: 11.6
+    sugar_g: 6.2
     sodium_mg: 51
-    availableCarb_g: 88.1
+    availableCarb_g: 83.3
   glycemic:
     gi: 58
-    gl: 51
+    gl: 48
     giBand: medium
     glBand: high
     glBasis: meal
@@ -196,33 +196,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
-    nr: 48.3
-    lim: 1.8
+    score: 7
+    band: high
+    nrf: 50
+    nr: 51.9
+    lim: 1.9
     penalties:
-      satFat: 1.3
-      freeSugar: 0
+      satFat: 1.4
+      freeSugar: 0.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 53
       - name: "red lentils"
-        pct: 24
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 157
-    vitK: 85
+    vitK: 84
     copper: 78
     thiamin: 50
     vitB6: 44
@@ -238,7 +238,7 @@ nutrition:
     pantothenicAcid: 22
     riboflavin: 18
     potassium: 18
-    vitE: 14
+    vitE: 15
     choline: 10
   processing:
     minimallyProcessedPct: 100
@@ -249,19 +249,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.248
+    load: 13.827
     ratios:
-      oligos: 10.987
-      fructose: 1.105
-      polyols: 7.418
+      oligos: 10.994
+      fructose: 1.071
+      polyols: 4.595
       lactose: 0
     perServing:
-      fructan_g: 1.916
+      fructan_g: 1.917
       gos_g: 0.47
-      excessFructose_g: 0.166
+      excessFructose_g: 0.161
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 1.484
+      sorbitol_g: 0.04
+      mannitol_g: 1.797
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

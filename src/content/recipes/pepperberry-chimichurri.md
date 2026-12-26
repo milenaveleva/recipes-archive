@@ -47,15 +47,15 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 3 tbsp red wine vinegar
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: red wine vinegar
-    grams: 44.7
-    milliliters: 44.3604
+    grams: 60.5
+    milliliters: 60
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
@@ -74,20 +74,20 @@ ingredients:
     unit: tsp
     item: lemon zest
     note: optional
-    grams: 5
+    grams: 4
     milliliters: 9.85784
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 106
-    energyKj: 442
+    energyKj: 443
     protein_g: 0.6
     fat_g: 11
-    satFat_g: 1.5
-    carbs_g: 1.6
-    fiber_g: 1
+    satFat_g: 1.7
+    carbs_g: 1.7
+    fiber_g: 1.1
     sugar_g: 0.2
     sodium_mg: 11
     availableCarb_g: 0.6
@@ -101,7 +101,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -113,23 +113,23 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.5
-    nr: 61.2
-    lim: 7.7
+    nrf: 54.8
+    nr: 63.3
+    lim: 8.5
     penalties:
-      satFat: 7.2
+      satFat: 8.1
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 90
+        pct: 92
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 191
     vitC: 23
-    vitE: 13
+    vitE: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -139,16 +139,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.006
+    load: 0.009
     ratios:
-      oligos: 0.006
-      fructose: 0
-      polyols: 0
+      oligos: 0.007
+      fructose: 0.003
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0.001
-      excessFructose_g: 0
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -156,10 +156,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

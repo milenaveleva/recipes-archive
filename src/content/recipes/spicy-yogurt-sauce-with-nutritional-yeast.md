@@ -83,8 +83,8 @@ nutrition:
     score: 3
     band: low
     nrf: 24.9
-    nr: 45.5
-    lim: 20.6
+    nr: 45.6
+    lim: 20.7
     penalties:
       satFat: 10.8
       freeSugar: 1.7
@@ -94,31 +94,31 @@ nutrition:
       - name: "plain Greek yogurt"
         pct: 86
       - name: "hot sauce"
-        pct: 7
+        pct: 6
       - name: "nutritional yeast"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 93.3
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 93.6
+    ultraProcessedPct: 6.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.667
+    load: 0.947
     ratios:
-      oligos: 0.066
-      fructose: 0.222
+      oligos: 0.067
+      fructose: 0.223
       polyols: 0.003
-      lactose: 0.522
+      lactose: 0.8
     perServing:
       fructan_g: 0.013
       gos_g: 0.001
       excessFructose_g: 0.033
-      lactose_g: 0.522
+      lactose_g: 0.8
       sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

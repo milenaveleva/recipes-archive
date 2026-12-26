@@ -104,7 +104,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 l vegetable broth (about 600 ml absorbed)
@@ -154,7 +154,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 92
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -167,21 +167,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 884
-    energyKj: 3699
-    protein_g: 26.8
-    fat_g: 50.9
-    satFat_g: 10
-    carbs_g: 90.5
-    fiber_g: 14
-    sugar_g: 17.3
-    sodium_mg: 801
-    availableCarb_g: 74.8
+    energyKcal: 881
+    energyKj: 3686
+    protein_g: 26.1
+    fat_g: 50.7
+    satFat_g: 10.7
+    carbs_g: 87.5
+    fiber_g: 13.7
+    sugar_g: 17.2
+    sodium_mg: 800
+    availableCarb_g: 72.1
   glycemic:
     gi: 54
-    gl: 40
+    gl: 39
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
@@ -199,30 +199,30 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
-    nr: 54.3
-    lim: 9.7
+    nrf: 44
+    nr: 54.2
+    lim: 10.1
     penalties:
-      satFat: 5.7
+      satFat: 6.1
       freeSugar: 0.1
       sodium: 3.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 43
       - name: "bulgur"
-        pct: 31
+        pct: 30
       - name: "parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 171
-    vitK: 146
+    vitK: 145
     manganese: 92
     copper: 84
+    vitE: 50
     niacin: 50
-    vitE: 49
     phosphorus: 47
     pantothenicAcid: 39
     magnesium: 39
@@ -230,16 +230,16 @@ nutrition:
     zinc: 39
     thiamin: 34
     vitB6: 33
-    iron: 33
     calcium: 32
+    iron: 32
     riboflavin: 31
     folate: 31
     selenium: 23
     choline: 19
-    vitA: 13
+    vitA: 14
     vitB12: 13
   processing:
-    minimallyProcessedPct: 88.1
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -247,18 +247,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.076
+    load: 28.044
     ratios:
-      oligos: 12.755
+      oligos: 12.767
       fructose: 14.057
-      polyols: 7.575
+      polyols: 7.536
       lactose: 0.133
     perServing:
-      fructan_g: 2.485
-      gos_g: 0.444
+      fructan_g: 2.486
+      gos_g: 0.445
       excessFructose_g: 2.109
       lactose_g: 0.133
-      sorbitol_g: 0.213
+      sorbitol_g: 0.198
       mannitol_g: 2.817
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

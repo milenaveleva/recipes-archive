@@ -75,16 +75,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 314
+    energyKcal: 74
+    energyKj: 309
     protein_g: 2.1
-    fat_g: 3.2
+    fat_g: 3.1
     satFat_g: 0.3
-    carbs_g: 10.4
-    fiber_g: 1.5
+    carbs_g: 10.1
+    fiber_g: 1.4
     sugar_g: 3.1
     sodium_mg: 86
-    availableCarb_g: 8.8
+    availableCarb_g: 8.6
   glycemic:
     gi: 50
     gl: 4
@@ -106,19 +106,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52
-    nr: 59.5
+    nrf: 52.6
+    nr: 60.2
     lim: 7.6
     penalties:
       satFat: 2.3
       freeSugar: 0.3
-      sodium: 5
+      sodium: 5.1
     coverage: 0.9
     energySources:
       - name: "gluten-free rolled oats"
-        pct: 42
+        pct: 40
       - name: "ground almonds"
-        pct: 34
+        pct: 35
       - name: "banana"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -128,7 +128,7 @@ nutrition:
     phosphorus: 12
     copper: 12
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -136,19 +136,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.036
+    load: 4.15
     ratios:
-      oligos: 0.58
+      oligos: 0.581
       fructose: 3.501
-      polyols: 0.246
+      polyols: 0.359
       lactose: 0
     perServing:
-      fructan_g: 0.116
+      fructan_g: 0.117
       gos_g: 0.034
       excessFructose_g: 0.525
       lactose_g: 0
-      sorbitol_g: 0.033
-      mannitol_g: 0.017
+      sorbitol_g: 0.057
+      mannitol_g: 0.086
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -156,8 +156,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -39,13 +39,13 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: zest of ½ lemon
     item: zest of ½ lemon
     grams: 3
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 2 sprigs rosemary, fresh
@@ -100,13 +100,13 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2771
+    energyKcal: 655
+    energyKj: 2740
     protein_g: 16.2
     fat_g: 21.8
-    satFat_g: 3.2
-    carbs_g: 105.4
-    fiber_g: 14.3
+    satFat_g: 3.5
+    carbs_g: 105.6
+    fiber_g: 14.5
     sugar_g: 5.6
     sodium_mg: 110
     availableCarb_g: 91.1
@@ -132,19 +132,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 48.2
-    lim: 3.3
+    nrf: 45.9
+    nr: 49.5
+    lim: 3.6
     penalties:
-      satFat: 2.4
+      satFat: 2.7
       freeSugar: 0.2
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "garlic"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,7 +152,7 @@ nutrition:
   micronutrients:
     vitB6: 129
     manganese: 98
-    vitC: 86
+    vitC: 87
     copper: 84
     potassium: 49
     thiamin: 42
@@ -160,33 +160,33 @@ nutrition:
     pantothenicAcid: 35
     magnesium: 32
     phosphorus: 32
+    vitE: 30
+    selenium: 30
     iron: 29
-    selenium: 29
-    vitE: 27
     zinc: 23
     vitK: 21
-    riboflavin: 19
+    riboflavin: 20
     folate: 18
     choline: 14
   processing:
-    minimallyProcessedPct: 93.6
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 63.734
+    load: 63.732
     ratios:
-      oligos: 62.975
-      fructose: 1.476
+      oligos: 62.967
+      fructose: 1.49
       polyols: 0.041
       lactose: 0
     perServing:
-      fructan_g: 12.347
+      fructan_g: 12.345
       gos_g: 0.273
-      excessFructose_g: 0.221
+      excessFructose_g: 0.223
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0
@@ -194,7 +194,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

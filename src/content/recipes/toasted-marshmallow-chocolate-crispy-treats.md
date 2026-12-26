@@ -30,7 +30,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 270 g mini marshmallows
@@ -44,7 +44,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 51
-    energyKj: 213
+    energyKj: 214
     protein_g: 0.9
     fat_g: 1.9
     satFat_g: 0.3
@@ -63,7 +63,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -75,23 +75,23 @@ nutrition:
     score: 2
     band: poor
     nrf: 11.1
-    nr: 23.5
-    lim: 12.4
+    nr: 23.7
+    lim: 12.6
     penalties:
-      satFat: 3.1
+      satFat: 3.4
       freeSugar: 7.5
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "chocolate puffed corn cereal"
-        pct: 72
+        pct: 71
       - name: "olive oil"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 28.2
-    ultraProcessedPct: 71.8
+    minimallyProcessedPct: 28.5
+    ultraProcessedPct: 71.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -115,6 +115,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

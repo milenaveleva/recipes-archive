@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 58
-    energyKj: 243
+    energyKcal: 59
+    energyKj: 245
     protein_g: 9.5
     fat_g: 1.6
     satFat_g: 0.7
@@ -88,7 +88,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -100,11 +100,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 70.2
-    lim: 13.5
+    nrf: 56.3
+    nr: 69.8
+    lim: 13.4
     penalties:
-      satFat: 5.9
+      satFat: 5.8
       freeSugar: 0.1
       sodium: 7.5
     coverage: 1
@@ -112,42 +112,41 @@ nutrition:
       - name: "canned tuna in water"
         pct: 54
       - name: "Greek yogurt"
-        pct: 42
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 51
     vitB12: 47
     niacin: 24
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 45.8
+    minimallyProcessedPct: 45.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.669
+    load: 1.017
     ratios:
       oligos: 0.006
       fructose: 0.009
       polyols: 0.019
-      lactose: 0.652
+      lactose: 1
     perServing:
       fructan_g: 0
       gos_g: 0.001
       excessFructose_g: 0.001
-      lactose_g: 0.652
+      lactose_g: 1
       sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

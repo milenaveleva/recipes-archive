@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g lentils, dry
@@ -118,17 +118,17 @@ nutrition:
   perServing:
     energyKcal: 749
     energyKj: 3133
-    protein_g: 33
+    protein_g: 32.8
     fat_g: 34
-    satFat_g: 6.1
-    carbs_g: 89.2
+    satFat_g: 6.5
+    carbs_g: 88.1
     fiber_g: 17.6
-    sugar_g: 17
-    sodium_mg: 293
-    availableCarb_g: 68.1
+    sugar_g: 16.9
+    sodium_mg: 292
+    availableCarb_g: 67
   glycemic:
-    gi: 43
-    gl: 30
+    gi: 44
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
@@ -148,10 +148,10 @@ nutrition:
     score: 7
     band: high
     nrf: 51.7
-    nr: 58.1
-    lim: 6.4
+    nr: 58.4
+    lim: 6.6
     penalties:
-      satFat: 4.1
+      satFat: 4.3
       freeSugar: 0.6
       sodium: 1.7
     coverage: 1
@@ -161,32 +161,32 @@ nutrition:
       - name: "whole-wheat pitas"
         pct: 23
       - name: "lentils"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 256
+    vitK: 255
     vitC: 148
     manganese: 107
     copper: 93
+    selenium: 74
     folate: 72
-    selenium: 68
     thiamin: 66
     pantothenicAcid: 62
     vitB6: 51
     phosphorus: 45
     riboflavin: 44
-    iron: 38
     zinc: 38
+    iron: 37
     choline: 33
+    vitE: 32
     niacin: 32
     magnesium: 31
     potassium: 30
-    vitE: 29
     vitB12: 23
     calcium: 23
   processing:
-    minimallyProcessedPct: 77.3
+    minimallyProcessedPct: 77
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -194,17 +194,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 45.148
+    load: 45.685
     ratios:
-      oligos: 5.085
-      fructose: 6.409
+      oligos: 5.103
+      fructose: 6.414
       polyols: 35.215
-      lactose: 1.964
+      lactose: 3.008
     perServing:
-      fructan_g: 0.727
+      fructan_g: 0.731
       gos_g: 0.67
-      excessFructose_g: 0.961
-      lactose_g: 1.964
+      excessFructose_g: 0.962
+      lactose_g: 3.008
       sorbitol_g: 0
       mannitol_g: 7.043
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -218,6 +218,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

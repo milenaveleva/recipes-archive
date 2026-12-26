@@ -61,9 +61,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for frying and brushing
-    grams: 23
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 g honey, for drizzling
@@ -86,10 +86,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 492
-    energyKj: 2059
+    energyKcal: 483
+    energyKj: 2021
     protein_g: 15.5
-    fat_g: 9.9
+    fat_g: 9.4
     satFat_g: 2
     carbs_g: 88.2
     fiber_g: 8.4
@@ -118,18 +118,18 @@ nutrition:
     score: 2
     band: poor
     nrf: 12.3
-    nr: 27.8
-    lim: 15.6
+    nr: 28.1
+    lim: 15.9
     penalties:
-      satFat: 2
-      freeSugar: 12.8
+      satFat: 2.1
+      freeSugar: 13
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 48
       - name: "honey"
-        pct: 24
+        pct: 26
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -149,22 +149,22 @@ nutrition:
     choline: 19
     folate: 18
     vitB6: 15
-    vitE: 11
     vitB12: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 92.3
-    ultraProcessedPct: 7.7
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 7.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.966
+    load: 14.967
     ratios:
       oligos: 3.389
       fructose: 13.271
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.75

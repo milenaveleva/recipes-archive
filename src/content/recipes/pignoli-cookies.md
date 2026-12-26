@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ cup raw honey
@@ -73,8 +73,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 679
+    energyKcal: 169
+    energyKj: 706
     protein_g: 3.3
     fat_g: 11.2
     satFat_g: 1
@@ -104,26 +104,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 34.4
-    lim: 17.5
+    nrf: 16.3
+    nr: 33.3
+    lim: 16.9
     penalties:
       satFat: 3.1
-      freeSugar: 14.3
+      freeSugar: 13.8
       sodium: 0
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 44
+        pct: 43
       - name: "raw honey"
-        pct: 27
+        pct: 28
       - name: "pine nuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 25
     manganese: 25
-    vitE: 24
     copper: 20
     magnesium: 11
   processing:
@@ -135,9 +135,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.1
+    load: 5.101
     ratios:
-      oligos: 0.396
+      oligos: 0.398
       fructose: 4.902
       polyols: 0
       lactose: 0
@@ -153,6 +153,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

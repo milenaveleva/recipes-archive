@@ -102,19 +102,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
-    protein_g: 24.6
+    energyKcal: 472
+    energyKj: 1975
+    protein_g: 24.5
     fat_g: 18.4
     satFat_g: 3.9
-    carbs_g: 55.8
+    carbs_g: 53.6
     fiber_g: 3
     sugar_g: 3.1
     sodium_mg: 1254
-    availableCarb_g: 52.8
+    availableCarb_g: 50.6
   glycemic:
-    gi: 48
-    gl: 25
+    gi: 47
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
@@ -122,58 +122,58 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 0.67
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 43.2
-    lim: 16.1
+    nrf: 26.3
+    nr: 42.3
+    lim: 16
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 0.3
-      sodium: 11.7
-    coverage: 0.77
+      sodium: 11.6
+    coverage: 0.67
     energySources:
       - name: "soba noodles"
-        pct: 43
+        pct: 44
       - name: "eggs"
-        pct: 31
+        pct: 29
       - name: "rapeseed oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 59
-    riboflavin: 51
+    riboflavin: 55
     pantothenicAcid: 51
     manganese: 49
     choline: 48
+    vitB6: 37
     copper: 36
+    thiamin: 35
     vitA: 34
     phosphorus: 34
     vitB12: 32
-    thiamin: 31
     niacin: 31
     folate: 28
     zinc: 27
     vitC: 26
-    vitB6: 26
     iron: 23
     magnesium: 21
-    vitE: 17
+    vitE: 15
     potassium: 13
     vitD: 10
   processing:
-    minimallyProcessedPct: 96.9
+    minimallyProcessedPct: 96.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,16 +181,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.549
+    load: 5.54
     ratios:
-      oligos: 5.266
-      fructose: 0.122
+      oligos: 5.273
+      fructose: 0.088
       polyols: 0.446
       lactose: 0
     perServing:
       fructan_g: 1.056
-      gos_g: 0.042
-      excessFructose_g: 0.018
+      gos_g: 0.044
+      excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0.11
@@ -198,7 +198,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

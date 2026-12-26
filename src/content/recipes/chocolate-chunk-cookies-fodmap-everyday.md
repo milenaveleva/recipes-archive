@@ -87,8 +87,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 906
+    energyKcal: 216
+    energyKj: 905
     protein_g: 2
     fat_g: 12.8
     satFat_g: 3.7
@@ -128,9 +128,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "dairy-free dark chocolate (60–65 % cocoa)"
-        pct: 35
+        pct: 33
       - name: "canola oil"
-        pct: 29
+        pct: 30
       - name: "brown rice flour"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,8 +142,8 @@ nutrition:
     vitE: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 65.5
-    ultraProcessedPct: 34.5
+    minimallyProcessedPct: 66.7
+    ultraProcessedPct: 33.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -171,7 +171,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

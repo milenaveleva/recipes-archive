@@ -193,16 +193,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1834
-    protein_g: 13.6
+    energyKcal: 431
+    energyKj: 1802
+    protein_g: 13.5
     fat_g: 1.9
     satFat_g: 0.3
-    carbs_g: 97.3
-    fiber_g: 13.3
-    sugar_g: 10.2
+    carbs_g: 96.9
+    fiber_g: 13.2
+    sugar_g: 10.4
     sodium_mg: 218
-    availableCarb_g: 83.3
+    availableCarb_g: 82.8
   glycemic:
     gi: 72
     gl: 59
@@ -225,9 +225,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 73.3
-    nr: 75.9
-    lim: 2.6
+    nrf: 74.4
+    nr: 77.1
+    lim: 2.7
     penalties:
       satFat: 0.4
       freeSugar: 0.1
@@ -235,9 +235,9 @@ nutrition:
     coverage: 0.81
     energySources:
       - name: "potatoes"
-        pct: 79
+        pct: 78
       - name: "jarred diced tomatoes"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -259,7 +259,7 @@ nutrition:
     choline: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 94.1
+    minimallyProcessedPct: 93.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -267,19 +267,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.581
+    load: 18.401
     ratios:
-      oligos: 13.703
-      fructose: 1.209
-      polyols: 8.547
+      oligos: 13.707
+      fructose: 1.06
+      polyols: 8.328
       lactose: 0
     perServing:
-      fructan_g: 2.615
+      fructan_g: 2.616
       gos_g: 0.125
-      excessFructose_g: 0.181
+      excessFructose_g: 0.159
       lactose_g: 0
       sorbitol_g: 0.02
-      mannitol_g: 1.689
+      mannitol_g: 1.646
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -287,7 +287,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

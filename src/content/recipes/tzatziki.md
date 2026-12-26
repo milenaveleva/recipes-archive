@@ -34,36 +34,36 @@ ingredients:
     cooking: raw
   - raw: 1.5 tbsp garlic-infused olive oil
     quantity: 1.5
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 20.3
-    milliliters: 22.1802
-    fdcId: 171413
+    grams: 27.4
+    milliliters: 30
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp dried mint
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: dried mint
-    grams: 2
-    milliliters: 14.7868
+    grams: 2.7
+    milliliters: 20
     fdcId: 83130837
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 25
-    energyKj: 103
+    energyKcal: 26
+    energyKj: 110
     protein_g: 1.9
-    fat_g: 1.4
-    satFat_g: 0.5
+    fat_g: 1.6
+    satFat_g: 0.6
     carbs_g: 1.2
     fiber_g: 0.1
     sugar_g: 1
     sodium_mg: 7
     availableCarb_g: 1.1
   glycemic:
-    gi: 10
+    gi: 11
     gl: 0
     giBand: low
     glBand: low
@@ -72,7 +72,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -83,21 +83,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 35.6
-    lim: 12.2
+    nrf: 21.2
+    nr: 33.3
+    lim: 12
     penalties:
-      satFat: 10.9
+      satFat: 10.8
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "plain Greek yoghurt"
-        pct: 79
+        pct: 74
       - name: "garlic-infused olive oil"
-        pct: 15
+        pct: 19
       - name: "cucumbers"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -106,29 +106,29 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.586
+    load: 0.84
     ratios:
       oligos: 0
       fructose: 0.077
-      polyols: 0.053
-      lactose: 0.522
+      polyols: 0.004
+      lactose: 0.8
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 0.012
-      lactose_g: 0.522
+      lactose_g: 0.8
       sorbitol_g: 0
-      mannitol_g: 0.011
+      mannitol_g: 0.001
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

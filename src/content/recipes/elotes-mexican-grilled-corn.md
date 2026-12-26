@@ -96,13 +96,13 @@ ingredients:
     item: extra virgin olive oil
     grams: 10
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1094
+    energyKcal: 278
+    energyKj: 1163
     protein_g: 11.6
     fat_g: 11.1
     satFat_g: 3.6
@@ -131,23 +131,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.5
-    nr: 41.3
-    lim: 8.8
+    score: 4
+    band: low
+    nrf: 30.6
+    nr: 39
+    lim: 8.4
     penalties:
-      satFat: 6.9
+      satFat: 6.6
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "sweetcorn"
-        pct: 49
+        pct: 52
       - name: "cheddar cheese"
         pct: 15
       - name: "Greek yogurt"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,25 +167,25 @@ nutrition:
     vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 13.4
+    minimallyProcessedPct: 72.9
+    ultraProcessedPct: 12.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.092
+    load: 5.3
     ratios:
       oligos: 2.304
       fructose: 0.052
       polyols: 3.464
-      lactose: 0.848
+      lactose: 1.266
     perServing:
       fructan_g: 0.359
       gos_g: 0.13
       excessFructose_g: 0.008
-      lactose_g: 0.848
+      lactose_g: 1.266
       sorbitol_g: 0.693
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

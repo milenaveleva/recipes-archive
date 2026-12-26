@@ -71,54 +71,54 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 126
-    energyKj: 529
+    energyKcal: 127
+    energyKj: 532
     protein_g: 1.9
     fat_g: 11.7
-    satFat_g: 1.6
-    carbs_g: 3.9
+    satFat_g: 1.8
+    carbs_g: 4
     fiber_g: 0.9
     sugar_g: 2.1
     sodium_mg: 225
-    availableCarb_g: 3
+    availableCarb_g: 3.1
   glycemic:
-    gi: 48
+    gi: 47
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 63
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: 3.3
-    nr: 20.4
-    lim: 17.2
+    nrf: 3.6
+    nr: 21.4
+    lim: 17.8
     penalties:
-      satFat: 6.4
-      freeSugar: 3.1
+      satFat: 7.1
+      freeSugar: 3
       sodium: 7.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 79
+        pct: 80
       - name: "nutritional yeast"
         pct: 9
       - name: "honey"
@@ -127,9 +127,9 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     thiamin: 33
-    vitE: 11
+    vitE: 13
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -137,16 +137,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.473
+    load: 0.48
     ratios:
-      oligos: 0.08
-      fructose: 0.433
-      polyols: 0
+      oligos: 0.086
+      fructose: 0.436
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.016
-      gos_g: 0.005
-      excessFructose_g: 0.173
+      gos_g: 0.007
+      excessFructose_g: 0.174
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -156,7 +156,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

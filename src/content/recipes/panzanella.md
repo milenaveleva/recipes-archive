@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 300 g cherry tomatoes, halved
@@ -40,7 +40,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g pitted kalamata olives, halved
@@ -63,10 +63,10 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: balsamic vinegar
-    grams: 16
-    milliliters: 14.7868
+    grams: 21.6
+    milliliters: 20
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
@@ -79,64 +79,63 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1583
-    protein_g: 4.7
+    energyKcal: 388
+    energyKj: 1625
+    protein_g: 4.9
     fat_g: 29.6
-    satFat_g: 4
-    carbs_g: 27.2
-    fiber_g: 7
-    sugar_g: 3.8
-    sodium_mg: 1045
-    availableCarb_g: 20.2
+    satFat_g: 4.4
+    carbs_g: 28.9
+    fiber_g: 6.8
+    sugar_g: 4.9
+    sodium_mg: 1044
+    availableCarb_g: 22.2
   glycemic:
-    gi: 52
-    gl: 10
+    gi: 49
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 2
     band: poor
-    nrf: 14.1
-    nr: 31.5
-    lim: 17.4
+    nrf: 17.1
+    nr: 34.4
+    lim: 17.3
     penalties:
-      satFat: 5.3
+      satFat: 5.7
       freeSugar: 0
-      sodium: 12
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 47
       - name: "wholemeal spelt sourdough bread"
-        pct: 24
-      - name: "pitted kalamata olives"
         pct: 23
+      - name: "pitted kalamata olives"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 26
-    vitC: 22
+    vitE: 33
+    vitC: 27
     vitK: 17
     copper: 13
-    iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 53
+    minimallyProcessedPct: 54.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -144,16 +143,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.119
+    load: 2.211
     ratios:
-      oligos: 0.725
-      fructose: 1.756
-      polyols: 0
+      oligos: 0.73
+      fructose: 1.846
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.13
+      fructan_g: 0.131
       gos_g: 0.073
-      excessFructose_g: 0.263
+      excessFructose_g: 0.277
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -161,11 +160,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

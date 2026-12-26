@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -60,9 +60,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp chilli flakes
@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 599
-    energyKj: 2508
+    energyKcal: 590
+    energyKj: 2468
     protein_g: 21
-    fat_g: 26.5
-    satFat_g: 5.8
-    carbs_g: 76.4
+    fat_g: 26
+    satFat_g: 6
+    carbs_g: 73.8
     fiber_g: 11.8
-    sugar_g: 7.6
+    sugar_g: 7.5
     sodium_mg: 367
-    availableCarb_g: 64.5
+    availableCarb_g: 62
   glycemic:
     gi: 50
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -146,11 +146,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
-    nr: 43.1
-    lim: 7.8
+    nrf: 35.1
+    nr: 43.2
+    lim: 8.2
     penalties:
-      satFat: 4.8
+      satFat: 5.1
       freeSugar: 0.3
       sodium: 2.7
     coverage: 1
@@ -175,33 +175,33 @@ nutrition:
     magnesium: 31
     thiamin: 30
     folate: 28
-    vitE: 27
+    vitE: 24
     vitB6: 24
     calcium: 23
     pantothenicAcid: 21
-    iron: 21
     riboflavin: 20
+    iron: 20
     potassium: 11
   processing:
-    minimallyProcessedPct: 81.6
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 81.8
+    ultraProcessedPct: 7.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.028
+    load: 4.084
     ratios:
       oligos: 3.611
       fructose: 0.475
       polyols: 0.336
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 0.721
       gos_g: 0.085
       excessFructose_g: 0.071
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0.067
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -214,6 +214,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

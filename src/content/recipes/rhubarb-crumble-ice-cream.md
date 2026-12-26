@@ -49,7 +49,7 @@ ingredients:
     item: olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 33 g rolled oats
@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 33
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 1½ tsp honey
@@ -109,16 +109,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 981
+    energyKcal: 240
+    energyKj: 1003
     protein_g: 3.4
     fat_g: 11.8
     satFat_g: 1.4
-    carbs_g: 30.9
-    fiber_g: 1.3
-    sugar_g: 25.1
+    carbs_g: 30.3
+    fiber_g: 1.2
+    sugar_g: 24.9
     sodium_mg: 28
-    availableCarb_g: 29.5
+    availableCarb_g: 29.1
   glycemic:
     gi: 57
     gl: 17
@@ -126,7 +126,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 5
@@ -140,47 +140,47 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.3
-    nr: 28
-    lim: 22.7
+    nrf: 4.6
+    nr: 26.9
+    lim: 22.3
     penalties:
       satFat: 3
-      freeSugar: 19.2
+      freeSugar: 18.8
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
-        pct: 44
+        pct: 43
       - name: "honey"
-        pct: 36
+        pct: 38
       - name: "rolled oats"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 27
+    manganese: 17
     vitK: 16
-    manganese: 12
-    copper: 11
+    copper: 13
   processing:
-    minimallyProcessedPct: 51.9
-    ultraProcessedPct: 48.1
+    minimallyProcessedPct: 52.5
+    ultraProcessedPct: 47.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.283
+    load: 10.595
     ratios:
-      oligos: 1.588
-      fructose: 9.489
+      oligos: 1.594
+      fructose: 9.798
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.082
-      gos_g: 0.25
-      excessFructose_g: 1.423
+      fructan_g: 0.084
+      gos_g: 0.249
+      excessFructose_g: 1.47
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -197,8 +197,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic, minced
@@ -156,19 +156,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2070
-    protein_g: 15.4
-    fat_g: 19.6
-    satFat_g: 3.4
-    carbs_g: 69.4
-    fiber_g: 9.6
-    sugar_g: 14.7
+    energyKcal: 476
+    energyKj: 1993
+    protein_g: 14.8
+    fat_g: 19.1
+    satFat_g: 3.5
+    carbs_g: 66.2
+    fiber_g: 9.4
+    sugar_g: 14.6
     sodium_mg: 249
-    availableCarb_g: 59.4
+    availableCarb_g: 56.3
   glycemic:
     gi: 52
-    gl: 31
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
@@ -181,26 +181,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 44.8
-    lim: 7.4
+    nrf: 38.6
+    nr: 46.3
+    lim: 7.8
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 1.8
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 58
+        pct: 56
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
       - name: "walnuts"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,7 +217,7 @@ nutrition:
     vitC: 29
     zinc: 29
     thiamin: 27
-    vitE: 24
+    vitE: 25
     iron: 22
     selenium: 17
     pantothenicAcid: 16
@@ -227,7 +227,7 @@ nutrition:
     calcium: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 94.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,18 +235,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.047
+    load: 17.233
     ratios:
       oligos: 1.954
       fructose: 15.329
-      polyols: 0.739
+      polyols: 0.926
       lactose: 0.003
     perServing:
       fructan_g: 0.273
       gos_g: 0.241
       excessFructose_g: 2.299
       lactose_g: 0.003
-      sorbitol_g: 0.221
+      sorbitol_g: 0.295
       mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 80
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 1 large banana
@@ -148,19 +148,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 492
-    energyKj: 2059
-    protein_g: 20.7
-    fat_g: 4.6
+    energyKcal: 475
+    energyKj: 1989
+    protein_g: 20.1
+    fat_g: 4.4
     satFat_g: 0.8
-    carbs_g: 97.4
-    fiber_g: 12.8
-    sugar_g: 26.5
-    sodium_mg: 404
-    availableCarb_g: 84.6
+    carbs_g: 94.4
+    fiber_g: 12.7
+    sugar_g: 26.4
+    sodium_mg: 405
+    availableCarb_g: 81.7
   glycemic:
-    gi: 46
-    gl: 39
+    gi: 47
+    gl: 38
     giBand: low
     glBand: high
     glBasis: portion
@@ -179,57 +179,58 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37
-    nr: 41.4
-    lim: 4.4
+    nrf: 37.4
+    nr: 41.9
+    lim: 4.5
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 47
+        pct: 45
       - name: "rolled oats"
-        pct: 21
+        pct: 19
       - name: "Medjool dates"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 81
-    manganese: 69
-    phosphorus: 54
-    iron: 34
+    manganese: 100
+    copper: 91
+    phosphorus: 60
+    iron: 33
     calcium: 32
-    magnesium: 24
-    vitB6: 23
-    thiamin: 21
-    zinc: 21
+    thiamin: 28
+    zinc: 27
+    vitB6: 26
+    magnesium: 23
     folate: 17
     potassium: 16
-    pantothenicAcid: 10
+    pantothenicAcid: 15
+    niacin: 10
   processing:
-    minimallyProcessedPct: 90.8
-    ultraProcessedPct: 9.2
+    minimallyProcessedPct: 90.5
+    ultraProcessedPct: 9.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.212
+    load: 6.268
     ratios:
-      oligos: 5.804
+      oligos: 5.843
       fructose: 0.365
-      polyols: 0.451
+      polyols: 0.484
       lactose: 0
     perServing:
-      fructan_g: 0.755
-      gos_g: 0.889
+      fructan_g: 0.768
+      gos_g: 0.887
       excessFructose_g: 0.055
       lactose_g: 0
-      sorbitol_g: 0.09
+      sorbitol_g: 0.097
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -244,8 +245,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

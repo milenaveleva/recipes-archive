@@ -155,16 +155,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1400
-    protein_g: 22.7
+    energyKcal: 324
+    energyKj: 1356
+    protein_g: 22.4
     fat_g: 7.7
     satFat_g: 1.1
-    carbs_g: 48.4
+    carbs_g: 47.2
     fiber_g: 11.5
-    sugar_g: 8.9
+    sugar_g: 8.5
     sodium_mg: 454
-    availableCarb_g: 36.5
+    availableCarb_g: 35.2
   glycemic:
     gi: 37
     gl: 13
@@ -172,7 +172,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -6
@@ -187,19 +187,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 56.9
-    lim: 7.8
+    nrf: 50.5
+    nr: 58.6
+    lim: 8.1
     penalties:
       satFat: 1.6
       freeSugar: 0.3
-      sodium: 5.9
+      sodium: 6.1
     coverage: 0.99
     energySources:
       - name: "chickpeas"
-        pct: 67
+        pct: 64
       - name: "firm tofu"
-        pct: 16
+        pct: 17
       - name: "nutritional yeast"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -225,7 +225,7 @@ nutrition:
     selenium: 15
     niacin: 14
   processing:
-    minimallyProcessedPct: 83.7
+    minimallyProcessedPct: 82
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -233,16 +233,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.605
+    load: 12.626
     ratios:
-      oligos: 11.245
-      fructose: 0.584
-      polyols: 2.134
+      oligos: 11.258
+      fructose: 0.601
+      polyols: 2.135
       lactose: 0
     perServing:
       fructan_g: 1.966
-      gos_g: 0.782
-      excessFructose_g: 0.088
+      gos_g: 0.784
+      excessFructose_g: 0.09
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.427
@@ -252,7 +252,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

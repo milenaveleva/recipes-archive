@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp black pepper
@@ -112,24 +112,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2225
+    energyKcal: 530
+    energyKj: 2219
     protein_g: 24.2
-    fat_g: 20.8
-    satFat_g: 8.1
-    carbs_g: 68.6
+    fat_g: 20.7
+    satFat_g: 8.2
+    carbs_g: 66.1
     fiber_g: 8.7
-    sugar_g: 7.4
+    sugar_g: 7.1
     sodium_mg: 726
-    availableCarb_g: 59.9
+    availableCarb_g: 57.4
   glycemic:
     gi: 45
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 1
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.6
-    nr: 36.2
-    lim: 13.6
+    nrf: 22.7
+    nr: 36.5
+    lim: 13.7
     penalties:
-      satFat: 7.6
+      satFat: 7.7
       freeSugar: 0.1
-      sodium: 5.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 53
+        pct: 52
       - name: "feta"
         pct: 19
       - name: "extra virgin olive oil"
@@ -177,32 +177,32 @@ nutrition:
     vitB6: 27
     calcium: 20
     folate: 19
-    iron: 19
+    iron: 18
     vitC: 15
-    vitE: 11
+    vitE: 12
     potassium: 11
   processing:
     minimallyProcessedPct: 78.9
-    ultraProcessedPct: 2.1
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.003
+    load: 3.95
     ratios:
       oligos: 2.144
       fructose: 1.501
-      polyols: 0.75
-      lactose: 1.36
+      polyols: 0.054
+      lactose: 2.056
     perServing:
       fructan_g: 0.41
       gos_g: 0.098
       excessFructose_g: 0.225
-      lactose_g: 1.36
+      lactose_g: 2.056
       sorbitol_g: 0
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

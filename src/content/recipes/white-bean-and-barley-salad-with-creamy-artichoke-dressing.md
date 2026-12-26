@@ -179,24 +179,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 563
-    energyKj: 2354
-    protein_g: 25.9
-    fat_g: 13.3
+    energyKcal: 547
+    energyKj: 2287
+    protein_g: 25.5
+    fat_g: 13.2
     satFat_g: 2.4
-    carbs_g: 93.8
-    fiber_g: 18.2
-    sugar_g: 10.9
-    sodium_mg: 168
-    availableCarb_g: 75.6
+    carbs_g: 90.4
+    fiber_g: 17.9
+    sugar_g: 10.6
+    sodium_mg: 173
+    availableCarb_g: 72.6
   glycemic:
     gi: 33
-    gl: 25
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -3
@@ -204,26 +204,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 7
     band: high
-    nrf: 51.3
-    nr: 54.8
-    lim: 3.5
+    nrf: 52.4
+    nr: 56
+    lim: 3.6
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.1
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "hulless barley"
-        pct: 46
+        pct: 45
       - name: "pumpkin seeds"
-        pct: 16
+        pct: 17
       - name: "white beans"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -247,7 +247,7 @@ nutrition:
     pantothenicAcid: 19
     vitE: 13
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -255,16 +255,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.221
+    load: 21.192
     ratios:
-      oligos: 19.591
-      fructose: 3.23
-      polyols: 0.03
+      oligos: 19.56
+      fructose: 3.235
+      polyols: 0.031
       lactose: 0
     perServing:
-      fructan_g: 3.596
+      fructan_g: 3.589
       gos_g: 1.114
-      excessFructose_g: 0.484
+      excessFructose_g: 0.485
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0
@@ -272,10 +272,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

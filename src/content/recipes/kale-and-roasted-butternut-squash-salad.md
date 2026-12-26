@@ -204,21 +204,21 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2514
+    energyKcal: 628
+    energyKj: 2629
     protein_g: 34
     fat_g: 29.4
     satFat_g: 4.5
-    carbs_g: 65.9
+    carbs_g: 65.6
     fiber_g: 17.3
     sugar_g: 19.8
     sodium_mg: 348
-    availableCarb_g: 48.6
+    availableCarb_g: 48.3
   glycemic:
     gi: 46
     gl: 22
@@ -234,24 +234,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 9
     band: excellent
-    nrf: 111.3
-    nr: 118.6
-    lim: 7.3
+    nrf: 106.5
+    nr: 113.5
+    lim: 7
     penalties:
-      satFat: 3.7
-      freeSugar: 1.1
-      sodium: 2.5
+      satFat: 3.6
+      freeSugar: 1
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 24
+        pct: 25
       - name: "butternut squash"
         pct: 21
       - name: "tahini"
@@ -259,7 +259,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 255
+    vitK: 254
     vitA: 177
     manganese: 168
     copper: 143
@@ -269,17 +269,17 @@ nutrition:
     magnesium: 73
     vitB6: 61
     phosphorus: 60
+    selenium: 51
     folate: 50
     riboflavin: 47
     zinc: 46
     iron: 45
     niacin: 43
-    selenium: 43
     potassium: 42
     pantothenicAcid: 41
     vitE: 38
   processing:
-    minimallyProcessedPct: 75.6
+    minimallyProcessedPct: 75
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -287,16 +287,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.586
+    load: 27.593
     ratios:
-      oligos: 20.659
-      fructose: 4.844
+      oligos: 20.661
+      fructose: 4.853
       polyols: 9.011
       lactose: 0
     perServing:
       fructan_g: 3.774
       gos_g: 0.643
-      excessFructose_g: 0.727
+      excessFructose_g: 0.728
       lactose_g: 0
       sorbitol_g: 0.064
       mannitol_g: 3.541
@@ -309,7 +309,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -82,7 +82,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -106,59 +106,59 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1422
-    protein_g: 30.1
+    energyKcal: 339
+    energyKj: 1417
+    protein_g: 28.7
     fat_g: 14.8
-    satFat_g: 2.1
-    carbs_g: 24.7
-    fiber_g: 3.6
-    sugar_g: 14.5
+    satFat_g: 2.3
+    carbs_g: 24.4
+    fiber_g: 3.5
+    sugar_g: 14.4
     sodium_mg: 359
-    availableCarb_g: 21.2
+    availableCarb_g: 20.9
   glycemic:
-    gi: 32
+    gi: 33
     gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 59
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 6
     band: moderate
-    nrf: 43
-    nr: 55.9
-    lim: 12.9
+    nrf: 41.4
+    nr: 54.6
+    lim: 13.2
     penalties:
-      satFat: 3.1
+      satFat: 3.5
       freeSugar: 5.2
       sodium: 4.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "cod fillet"
-        pct: 34
+        pct: 32
       - name: "canned chopped tomatoes"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 115
-    vitE: 28
     copper: 28
+    vitE: 26
     manganese: 25
     vitC: 23
     potassium: 20
@@ -168,7 +168,7 @@ nutrition:
     thiamin: 11
     niacin: 11
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 89.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -178,7 +178,7 @@ nutrition:
     lowFodmap: false
     load: 10.811
     ratios:
-      oligos: 7.919
+      oligos: 7.92
       fructose: 5.783
       polyols: 0
       lactose: 0
@@ -199,6 +199,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

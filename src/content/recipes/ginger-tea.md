@@ -55,8 +55,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 27
-    energyKj: 111
+    energyKcal: 29
+    energyKj: 120
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
@@ -87,20 +87,20 @@ nutrition:
     score: 1
     band: poor
     nrf: -0.1
-    nr: 46.9
-    lim: 47
+    nr: 43.4
+    lim: 43.5
     penalties:
       satFat: 0.2
-      freeSugar: 45.3
-      sodium: 1.5
+      freeSugar: 41.9
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 80
-      - name: "ginger tea"
-        pct: 11
+        pct: 81
       - name: "lemon juice"
-        pct: 9
+        pct: 11
+      - name: "ginger tea"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

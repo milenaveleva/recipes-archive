@@ -90,8 +90,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 953
+    energyKcal: 235
+    energyKj: 985
     protein_g: 6.1
     fat_g: 7.6
     satFat_g: 1.8
@@ -121,21 +121,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.2
-    nr: 22.4
-    lim: 29.6
+    nrf: -7
+    nr: 21.7
+    lim: 28.7
     penalties:
-      satFat: 4
-      freeSugar: 24
-      sodium: 1.6
+      satFat: 3.9
+      freeSugar: 23.2
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 44
+        pct: 47
       - name: "eggs"
-        pct: 21
+        pct: 20
       - name: "oat milk"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,8 +149,8 @@ nutrition:
     vitB12: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 70.7
-    ultraProcessedPct: 29.3
+    minimallyProcessedPct: 71.6
+    ultraProcessedPct: 28.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

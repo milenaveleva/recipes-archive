@@ -98,19 +98,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2014
-    protein_g: 17.2
+    energyKcal: 473
+    energyKj: 1980
+    protein_g: 17
     fat_g: 15.6
     satFat_g: 2
-    carbs_g: 74.5
-    fiber_g: 10.6
-    sugar_g: 7.2
+    carbs_g: 71.5
+    fiber_g: 10.5
+    sugar_g: 6.9
     sodium_mg: 41
-    availableCarb_g: 63.9
+    availableCarb_g: 61.1
   glycemic:
     gi: 50
-    gl: 32
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -123,7 +123,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
@@ -134,15 +134,15 @@ nutrition:
     nr: 37.2
     lim: 2.4
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 59
+        pct: 58
       - name: "cashews"
-        pct: 14
+        pct: 15
       - name: "rapeseed oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,27 +162,27 @@ nutrition:
     iron: 22
     pantothenicAcid: 19
     riboflavin: 18
-    vitE: 15
     vitC: 14
+    vitE: 13
   processing:
-    minimallyProcessedPct: 94.1
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.676
+    load: 6.683
     ratios:
-      oligos: 6.104
-      fructose: 1.143
+      oligos: 6.109
+      fructose: 1.149
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.004
-      gos_g: 0.429
-      excessFructose_g: 0.171
+      gos_g: 0.43
+      excessFructose_g: 0.172
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

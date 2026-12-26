@@ -109,24 +109,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 33
-    energyKj: 136
-    protein_g: 0.8
+    energyKcal: 31
+    energyKj: 128
+    protein_g: 0.7
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 7.8
-    fiber_g: 1.3
-    sugar_g: 6
+    carbs_g: 7.2
+    fiber_g: 1.2
+    sugar_g: 5.6
     sodium_mg: 4
-    availableCarb_g: 6.4
+    availableCarb_g: 6
   glycemic:
-    gi: 38
+    gi: 39
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -4
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.3
-    nr: 98.2
-    lim: 17.9
+    nrf: 83.3
+    nr: 102.2
+    lim: 18.9
     penalties:
       satFat: 0.5
-      freeSugar: 16.8
+      freeSugar: 17.8
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "tomatoes"
-        pct: 37
+        pct: 36
       - name: "honey"
-        pct: 31
+        pct: 36
       - name: "apples"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,18 +169,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.117
+    load: 5.185
     ratios:
       oligos: 1.731
       fructose: 4.098
-      polyols: 0.154
+      polyols: 0.222
       lactose: 0
     perServing:
       fructan_g: 0.326
       gos_g: 0.02
       excessFructose_g: 0.615
       lactose_g: 0
-      sorbitol_g: 0.031
+      sorbitol_g: 0.044
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -188,8 +188,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

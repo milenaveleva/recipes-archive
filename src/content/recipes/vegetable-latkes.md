@@ -97,8 +97,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 847
+    energyKcal: 201
+    energyKj: 840
     protein_g: 5.1
     fat_g: 12.2
     satFat_g: 1.4
@@ -122,15 +122,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 5
     band: moderate
-    nrf: 34.9
-    nr: 39.5
+    nrf: 33.7
+    nr: 38.3
     lim: 4.6
     penalties:
       satFat: 3.4
@@ -139,7 +139,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 44
+        pct: 45
       - name: "russet potatoes"
         pct: 26
       - name: "eggs"
@@ -150,35 +150,35 @@ nutrition:
     vitB6: 19
     manganese: 18
     copper: 15
-    vitE: 14
     vitA: 12
+    vitE: 11
     vitK: 10
     pantothenicAcid: 10
     choline: 10
     potassium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.274
+    load: 1.672
     ratios:
-      oligos: 0.918
+      oligos: 0.919
       fructose: 0.565
-      polyols: 0.11
+      polyols: 0.629
       lactose: 0.036
     perServing:
       fructan_g: 0.135
       gos_g: 0.067
       excessFructose_g: 0.085
       lactose_g: 0.036
-      sorbitol_g: 0
-      mannitol_g: 0.022
+      sorbitol_g: 0.012
+      mannitol_g: 0.114
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

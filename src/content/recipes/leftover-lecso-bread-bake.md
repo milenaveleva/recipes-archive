@@ -150,9 +150,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2226
-    protein_g: 27.7
+    energyKcal: 518
+    energyKj: 2167
+    protein_g: 27.2
     fat_g: 26.5
     satFat_g: 11
     carbs_g: 46.3
@@ -182,17 +182,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 55.7
-    lim: 18.4
+    nrf: 37.7
+    nr: 56.6
+    lim: 18.9
     penalties:
-      satFat: 11.3
+      satFat: 11.6
       freeSugar: 1.1
-      sodium: 6
+      sodium: 6.2
     coverage: 0.92
     energySources:
       - name: "stale whole-wheat bread"
-        pct: 36
+        pct: 35
       - name: "trappista cheese"
         pct: 28
       - name: "eggs"
@@ -207,9 +207,9 @@ nutrition:
     phosphorus: 42
     riboflavin: 39
     copper: 37
-    vitE: 36
     calcium: 35
     zinc: 35
+    vitE: 34
     thiamin: 32
     vitB12: 28
     pantothenicAcid: 27
@@ -222,8 +222,8 @@ nutrition:
     folate: 20
     potassium: 14
   processing:
-    minimallyProcessedPct: 29.5
-    ultraProcessedPct: 42.8
+    minimallyProcessedPct: 29.8
+    ultraProcessedPct: 42.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -247,7 +247,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

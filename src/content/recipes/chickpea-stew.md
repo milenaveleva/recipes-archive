@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp paprika
@@ -121,24 +121,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2538
-    protein_g: 27.9
+    energyKcal: 587
+    energyKj: 2458
+    protein_g: 27.2
     fat_g: 22.2
-    satFat_g: 3
-    carbs_g: 84.5
+    satFat_g: 3.2
+    carbs_g: 82.2
     fiber_g: 21.1
-    sugar_g: 20.8
+    sugar_g: 20.3
     sodium_mg: 116
-    availableCarb_g: 58.5
+    availableCarb_g: 56.2
   glycemic:
     gi: 38
-    gl: 22
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -6
@@ -146,26 +146,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 9
     band: excellent
-    nrf: 88.7
-    nr: 92.1
-    lim: 3.4
+    nrf: 90.7
+    nr: 94.5
+    lim: 3.8
     penalties:
-      satFat: 2.5
+      satFat: 2.7
       freeSugar: 0.2
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 56
+        pct: 54
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "cauliflower rice"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,12 +176,12 @@ nutrition:
     folate: 93
     copper: 74
     vitB6: 71
-    vitK: 59
+    vitK: 58
     pantothenicAcid: 58
-    iron: 50
-    vitE: 41
+    iron: 49
     choline: 41
     thiamin: 40
+    vitE: 39
     potassium: 39
     riboflavin: 37
     magnesium: 32
@@ -191,7 +191,7 @@ nutrition:
     vitA: 24
     calcium: 14
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -199,18 +199,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.089
+    load: 32.1
     ratios:
-      oligos: 15.464
+      oligos: 15.485
       fructose: 3.134
-      polyols: 21.223
+      polyols: 21.224
       lactose: 0
     perServing:
-      fructan_g: 2.724
+      fructan_g: 2.728
       gos_g: 1.092
       excessFructose_g: 0.47
       lactose_g: 0
-      sorbitol_g: 0.038
+      sorbitol_g: 0.039
       mannitol_g: 8.451
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

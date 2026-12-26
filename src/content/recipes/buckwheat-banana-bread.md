@@ -150,8 +150,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1579
+    energyKcal: 386
+    energyKj: 1614
     protein_g: 10.2
     fat_g: 8.9
     satFat_g: 1.2
@@ -181,19 +181,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 36.5
-    lim: 9.4
+    nrf: 26.5
+    nr: 35.8
+    lim: 9.2
     penalties:
       satFat: 1.6
-      freeSugar: 4.7
-      sodium: 3.1
+      freeSugar: 4.6
+      sodium: 3
     coverage: 1
     energySources:
       - name: "buckwheat flour"
-        pct: 39
+        pct: 38
       - name: "ripe bananas"
-        pct: 24
+        pct: 25
       - name: "tahini"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -204,35 +204,35 @@ nutrition:
     manganese: 31
     vitB6: 24
     phosphorus: 19
+    selenium: 19
     iron: 16
     thiamin: 15
-    selenium: 15
     potassium: 14
     calcium: 13
     vitC: 11
     riboflavin: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 2.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.489
+    load: 5.397
     ratios:
-      oligos: 2.95
-      fructose: 3.735
-      polyols: 0.28
+      oligos: 2.964
+      fructose: 3.739
+      polyols: 0.176
       lactose: 0
     perServing:
       fructan_g: 0.558
-      gos_g: 0.153
-      excessFructose_g: 0.56
+      gos_g: 0.157
+      excessFructose_g: 0.561
       lactose_g: 0
-      sorbitol_g: 0.016
+      sorbitol_g: 0.03
       mannitol_g: 0.04
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

@@ -186,19 +186,19 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1649
-    protein_g: 18.7
+    energyKcal: 367
+    energyKj: 1535
+    protein_g: 18.1
     fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 80.6
-    fiber_g: 12.4
-    sugar_g: 7.4
+    carbs_g: 77.1
+    fiber_g: 12.1
+    sugar_g: 7.2
     sodium_mg: 524
-    availableCarb_g: 68.1
+    availableCarb_g: 64.9
   glycemic:
     gi: 56
-    gl: 38
+    gl: 36
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -218,13 +218,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.5
-    nr: 60.9
-    lim: 6.4
+    nrf: 58
+    nr: 64.8
+    lim: 6.9
     penalties:
       satFat: 0.3
       freeSugar: 0.3
-      sodium: 5.8
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "gold potatoes"
@@ -252,7 +252,7 @@ nutrition:
     choline: 16
     vitK: 15
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -260,19 +260,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.662
+    load: 11.688
     ratios:
-      oligos: 10.598
+      oligos: 10.606
       fructose: 1.256
-      polyols: 0.87
+      polyols: 0.907
       lactose: 0
     perServing:
-      fructan_g: 1.839
-      gos_g: 0.501
+      fructan_g: 1.84
+      gos_g: 0.502
       excessFructose_g: 0.188
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.173
+      sorbitol_g: 0.022
+      mannitol_g: 0.341
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

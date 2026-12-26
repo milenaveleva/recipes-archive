@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -122,11 +122,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1002
-    protein_g: 26.5
+    energyKcal: 234
+    energyKj: 978
+    protein_g: 25.3
     fat_g: 11.2
-    satFat_g: 1.6
+    satFat_g: 1.8
     carbs_g: 9
     fiber_g: 1.8
     sugar_g: 1.9
@@ -154,31 +154,31 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46
-    nr: 56.5
-    lim: 10.5
+    nrf: 45
+    nr: 56.2
+    lim: 11.1
     penalties:
-      satFat: 3.4
+      satFat: 3.9
       freeSugar: 0.2
-      sodium: 6.8
+      sodium: 7
     coverage: 1
     energySources:
       - name: "hake fillets"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 39
       - name: "whole-wheat flour"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 59
-    vitE: 16
+    vitK: 58
     manganese: 16
+    vitE: 15
     potassium: 15
     magnesium: 12
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -186,15 +186,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.861
+    load: 7.864
     ratios:
-      oligos: 7.665
+      oligos: 7.668
       fructose: 0.371
       polyols: 0.022
       lactose: 0
     perServing:
       fructan_g: 1.47
-      gos_g: 0.086
+      gos_g: 0.087
       excessFructose_g: 0.056
       lactose_g: 0
       sorbitol_g: 0.004
@@ -203,7 +203,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

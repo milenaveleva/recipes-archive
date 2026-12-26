@@ -35,7 +35,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: grilled
   - raw: 15 g mint, fresh
@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 tsp chilli flakes
@@ -99,24 +99,24 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2906
-    protein_g: 29.4
+    energyKcal: 711
+    energyKj: 2974
+    protein_g: 28.4
     fat_g: 51.9
-    satFat_g: 24.5
-    carbs_g: 32.6
-    fiber_g: 4.6
-    sugar_g: 27.5
-    sodium_mg: 1401
-    availableCarb_g: 28
+    satFat_g: 24.8
+    carbs_g: 34.6
+    fiber_g: 4.3
+    sugar_g: 28.7
+    sodium_mg: 1399
+    availableCarb_g: 30.3
   glycemic:
-    gi: 36
-    gl: 10
+    gi: 35
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 58
   nutriScore:
     grade: C
     points: 6
@@ -131,45 +131,45 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.3
-    nr: 47.7
-    lim: 31.5
+    nrf: 17.7
+    nr: 48.7
+    lim: 31
     penalties:
-      satFat: 17.6
-      freeSugar: 5.1
-      sodium: 8.8
-    coverage: 1
+      satFat: 17.5
+      freeSugar: 5
+      sodium: 8.6
+    coverage: 0.98
     energySources:
       - name: "halloumi"
-        pct: 55
+        pct: 53
       - name: "extra virgin olive oil"
         pct: 26
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 74
     calcium: 72
-    vitC: 68
     phosphorus: 63
     selenium: 49
+    vitA: 40
     zinc: 39
     riboflavin: 38
-    vitA: 34
+    vitE: 32
     manganese: 28
     copper: 26
-    vitE: 25
     vitB6: 25
     vitB12: 23
     magnesium: 22
     potassium: 20
     vitK: 18
     folate: 17
-    iron: 15
     pantothenicAcid: 14
     thiamin: 13
+    iron: 13
   processing:
-    minimallyProcessedPct: 44.6
+    minimallyProcessedPct: 46.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -177,11 +177,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.857
+    load: 14.856
     ratios:
-      oligos: 1.412
+      oligos: 1.41
       fructose: 13.508
-      polyols: 0.018
+      polyols: 0.019
       lactose: 1.25
     perServing:
       fructan_g: 0.282
@@ -198,6 +198,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

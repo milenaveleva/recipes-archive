@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 250
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 8 tbsp extra virgin olive oil
@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 6 dates, pitted
@@ -65,15 +65,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 155
-    energyKj: 650
+    energyKj: 647
     protein_g: 2.6
     fat_g: 8.1
-    satFat_g: 1.3
-    carbs_g: 19.6
-    fiber_g: 3
+    satFat_g: 1.4
+    carbs_g: 19.4
+    fiber_g: 2.9
     sugar_g: 6.8
     sodium_mg: 1
-    availableCarb_g: 16.7
+    availableCarb_g: 16.4
   glycemic:
     gi: 55
     gl: 9
@@ -84,7 +84,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -95,23 +95,26 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 28.3
-    lim: 6
+    nrf: 21.4
+    nr: 27.8
+    lim: 6.4
     penalties:
-      satFat: 4.1
+      satFat: 4.4
       freeSugar: 1.9
       sodium: 0
     coverage: 0.95
     energySources:
-      - name: "rolled oats"
-        pct: 38
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 39
+      - name: "rolled oats"
+        pct: 37
       - name: "dates"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 21
+    copper: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -121,16 +124,16 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.642
+    load: 0.627
     ratios:
-      oligos: 0.422
-      fructose: 0.263
+      oligos: 0.445
+      fructose: 0.195
       polyols: 0.169
       lactose: 0
     perServing:
-      fructan_g: 0.066
-      gos_g: 0.053
-      excessFructose_g: 0.039
+      fructan_g: 0.074
+      gos_g: 0.052
+      excessFructose_g: 0.029
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0
@@ -138,10 +141,17 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1271
+    energyKcal: 293
+    energyKj: 1225
     protein_g: 9.9
     fat_g: 11.8
     satFat_g: 3.7
@@ -93,25 +93,25 @@ nutrition:
     version: "2023"
     coverage: 0.68
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.4
-    nr: 60.4
-    lim: 14.9
+    score: 7
+    band: high
+    nrf: 47.2
+    nr: 62.7
+    lim: 15.5
     penalties:
-      satFat: 6.1
+      satFat: 6.3
       freeSugar: 1
-      sodium: 7.8
+      sodium: 8.1
     coverage: 0.68
     energySources:
       - name: "whole-wheat tortilla"
-        pct: 61
+        pct: 60
       - name: "hummus"
-        pct: 26
+        pct: 27
       - name: "beefsteak tomato"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -135,7 +135,7 @@ nutrition:
     calcium: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 13.2
+    minimallyProcessedPct: 13.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -143,25 +143,23 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.819
+    load: 5.355
     ratios:
-      oligos: 3.378
-      fructose: 2.332
-      polyols: 0.55
+      oligos: 3.381
+      fructose: 2.797
+      polyols: 0.867
       lactose: 0
     perServing:
       fructan_g: 0.605
       gos_g: 0.366
-      excessFructose_g: 0.35
+      excessFructose_g: 0.42
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.11
+      sorbitol_g: 0.032
+      mannitol_g: 0.315
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables

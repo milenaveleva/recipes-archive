@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2465
-    protein_g: 28.4
+    energyKcal: 568
+    energyKj: 2378
+    protein_g: 28.2
     fat_g: 27.7
     satFat_g: 5.3
-    carbs_g: 58.1
-    fiber_g: 11.9
-    sugar_g: 15.6
+    carbs_g: 57.5
+    fiber_g: 11.8
+    sugar_g: 15.1
     sodium_mg: 542
-    availableCarb_g: 46.2
+    availableCarb_g: 45.7
   glycemic:
     gi: 50
     gl: 23
@@ -133,10 +133,10 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 65
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 0.81
@@ -148,13 +148,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.4
-    nr: 89
-    lim: 10.6
+    nrf: 79.5
+    nr: 90.5
+    lim: 11
     penalties:
-      satFat: 5.6
-      freeSugar: 1
-      sodium: 4
+      satFat: 5.8
+      freeSugar: 1.1
+      sodium: 4.1
     coverage: 0.81
     energySources:
       - name: "slices whole-grain sourdough bread"
@@ -162,7 +162,7 @@ nutrition:
       - name: "eggs"
         pct: 24
       - name: "sunflower oil"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,7 +170,7 @@ nutrition:
     vitK: 191
     manganese: 97
     selenium: 96
-    vitE: 69
+    vitE: 59
     copper: 52
     riboflavin: 50
     choline: 50
@@ -189,8 +189,8 @@ nutrition:
     calcium: 20
     vitD: 11
   processing:
-    minimallyProcessedPct: 62
-    ultraProcessedPct: 38
+    minimallyProcessedPct: 62.5
+    ultraProcessedPct: 37.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -214,12 +214,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

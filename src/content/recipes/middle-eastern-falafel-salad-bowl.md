@@ -94,7 +94,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -133,9 +133,9 @@ ingredients:
     note: for frying
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.605
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil
     group: Spices and pantry
@@ -144,7 +144,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -180,15 +180,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1751
-    protein_g: 16
-    fat_g: 18.9
-    satFat_g: 2.6
-    carbs_g: 51.1
-    fiber_g: 11.2
-    sugar_g: 10.5
-    sodium_mg: 67
+    energyKcal: 425
+    energyKj: 1779
+    protein_g: 15.8
+    fat_g: 20
+    satFat_g: 2.9
+    carbs_g: 51
+    fiber_g: 11.1
+    sugar_g: 10.9
+    sodium_mg: 66
     availableCarb_g: 39.9
   glycemic:
     gi: 36
@@ -197,7 +197,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: -5
@@ -212,21 +212,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.3
-    nr: 51.2
-    lim: 3.9
+    nrf: 48.1
+    nr: 52.3
+    lim: 4.2
     penalties:
-      satFat: 3.1
+      satFat: 3.4
       freeSugar: 0.1
       sodium: 0.7
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "chickpeas"
-        pct: 41
+        pct: 37
       - name: "tahini"
-        pct: 20
+        pct: 21
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -234,20 +234,21 @@ nutrition:
     vitK: 70
     copper: 69
     folate: 46
+    vitC: 37
     thiamin: 37
-    vitC: 33
-    iron: 26
     magnesium: 26
     phosphorus: 26
+    iron: 25
     zinc: 25
     vitB6: 23
     pantothenicAcid: 20
     riboflavin: 19
     potassium: 19
+    vitE: 16
+    vitA: 14
     niacin: 14
-    calcium: 14
-    vitE: 13
-    vitA: 11
+    calcium: 13
+    selenium: 11
     choline: 10
   processing:
     minimallyProcessedPct: 100
@@ -258,24 +259,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.78
+    load: 18.612
     ratios:
-      oligos: 17.746
-      fructose: 1.693
-      polyols: 0.375
+      oligos: 17.749
+      fructose: 1.699
+      polyols: 0.027
       lactose: 0
     perServing:
-      fructan_g: 3.189
+      fructan_g: 3.19
       gos_g: 0.961
-      excessFructose_g: 0.254
+      excessFructose_g: 0.255
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

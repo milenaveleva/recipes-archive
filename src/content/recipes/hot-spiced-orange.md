@@ -78,50 +78,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 673
-    protein_g: 1.6
+    energyKcal: 151
+    energyKj: 633
+    protein_g: 1.5
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 40.1
-    fiber_g: 1.2
-    sugar_g: 34.7
+    carbs_g: 35.8
+    fiber_g: 1.1
+    sugar_g: 31.2
     sodium_mg: 5
-    availableCarb_g: 39
+    availableCarb_g: 34.8
   glycemic:
-    gi: 54
-    gl: 21
+    gi: 55
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 9
+    points: 7
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.1
-    nr: 89.5
-    lim: 43.4
+    score: 7
+    band: high
+    nrf: 53.3
+    nr: 94.9
+    lim: 41.6
     penalties:
       satFat: 0.2
-      freeSugar: 43.1
-      sodium: 0.1
+      freeSugar: 41.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 58
+        pct: 51
       - name: "honey"
-        pct: 40
+        pct: 46
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,7 +143,7 @@ nutrition:
     ratios:
       oligos: 0.559
       fructose: 12.802
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.112

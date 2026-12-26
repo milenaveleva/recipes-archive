@@ -40,9 +40,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the baking paper
-    grams: 11
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -103,10 +103,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1620
-    protein_g: 27.6
-    fat_g: 27.8
+    energyKcal: 382
+    energyKj: 1597
+    protein_g: 27.2
+    fat_g: 27.7
     satFat_g: 14.9
     carbs_g: 6.6
     fiber_g: 1
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.6
-    nr: 57.7
-    lim: 24.1
+    nrf: 33.9
+    nr: 58.4
+    lim: 24.4
     penalties:
-      satFat: 19.3
+      satFat: 19.5
       freeSugar: 0
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "trappista cheese"
         pct: 38
       - name: "eggs"
-        pct: 28
+        pct: 27
       - name: "quark"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,7 +162,7 @@ nutrition:
     phosphorus: 30
     zinc: 24
     pantothenicAcid: 23
-    vitK: 18
+    vitK: 17
     vitB6: 16
     folate: 15
     copper: 13
@@ -170,7 +170,7 @@ nutrition:
     iron: 12
   processing:
     minimallyProcessedPct: 59
-    ultraProcessedPct: 2.9
+    ultraProcessedPct: 2.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -195,6 +195,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

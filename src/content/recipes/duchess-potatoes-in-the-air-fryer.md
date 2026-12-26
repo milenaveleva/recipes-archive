@@ -44,7 +44,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 473 ml oat milk, unsweetened, heated to boiling
@@ -91,16 +91,16 @@ ingredients:
     item: olive oil spray
     note: a light coating
     grams: 3
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 941
+    energyKcal: 224
+    energyKj: 935
     protein_g: 5.1
     fat_g: 8.5
-    satFat_g: 2.1
+    satFat_g: 2.2
     carbs_g: 32.6
     fiber_g: 1.9
     sugar_g: 5.1
@@ -128,11 +128,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 28.7
-    lim: 6.3
+    nrf: 22.7
+    nr: 29.1
+    lim: 6.5
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0
       sodium: 1.6
     coverage: 1
@@ -142,7 +142,7 @@ nutrition:
       - name: "oat milk"
         pct: 24
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,8 +151,8 @@ nutrition:
     choline: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 28.9
-    ultraProcessedPct: 66.7
+    minimallyProcessedPct: 29.2
+    ultraProcessedPct: 66.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -167,7 +167,7 @@ nutrition:
       lactose: 0.009
     perServing:
       fructan_g: 0.175
-      gos_g: 0.051
+      gos_g: 0.052
       excessFructose_g: 0.002
       lactose_g: 0.009
       sorbitol_g: 0
@@ -176,10 +176,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

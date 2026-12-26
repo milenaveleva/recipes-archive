@@ -128,8 +128,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 322
+    energyKcal: 76
+    energyKj: 319
     protein_g: 0.6
     fat_g: 6.3
     satFat_g: 0.5
@@ -137,7 +137,7 @@ nutrition:
     fiber_g: 1.1
     sugar_g: 3.1
     sodium_mg: 25
-    availableCarb_g: 3.7
+    availableCarb_g: 3.8
   glycemic:
     gi: 36
     gl: 1
@@ -145,7 +145,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: 0
@@ -159,20 +159,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.9
-    nr: 72.2
-    lim: 8.3
+    nrf: 64.6
+    nr: 73
+    lim: 8.4
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 3.9
       sodium: 1.4
     coverage: 0.97
     energySources:
       - name: "canola oil"
-        pct: 71
-      - name: "red cabbage"
-        pct: 7
+        pct: 72
       - name: "honey"
+        pct: 8
+      - name: "red cabbage"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -188,19 +188,19 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.964
+    load: 1.031
     ratios:
-      oligos: 0.102
+      oligos: 0.103
       fructose: 0.738
-      polyols: 0.175
+      polyols: 0.242
       lactose: 0
     perServing:
       fructan_g: 0.015
       gos_g: 0.005
       excessFructose_g: 0.111
       lactose_g: 0
-      sorbitol_g: 0.022
-      mannitol_g: 0.013
+      sorbitol_g: 0.029
+      mannitol_g: 0.068
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

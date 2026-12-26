@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp raw honey
@@ -127,19 +127,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2195
-    protein_g: 8.4
-    fat_g: 17.6
-    satFat_g: 2.7
-    carbs_g: 87.5
-    fiber_g: 6.8
+    energyKcal: 528
+    energyKj: 2208
+    protein_g: 8.2
+    fat_g: 17.5
+    satFat_g: 2.9
+    carbs_g: 86.5
+    fiber_g: 6.7
     sugar_g: 43.4
     sodium_mg: 67
-    availableCarb_g: 80.7
+    availableCarb_g: 79.9
   glycemic:
     gi: 58
-    gl: 47
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: portion
@@ -152,26 +152,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 6.8
+    nrf: 6.7
     nr: 23.1
-    lim: 16.3
+    lim: 16.4
     penalties:
-      satFat: 2.6
-      freeSugar: 13.2
-      sodium: 0.6
+      satFat: 2.7
+      freeSugar: 13.1
+      sodium: 0.5
     coverage: 1
     energySources:
+      - name: "raw honey"
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 23
-      - name: "raw honey"
-        pct: 23
-      - name: "gluten-free rolled oats"
+      - name: "gluten-free oat flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -183,9 +183,9 @@ nutrition:
     vitB6: 23
     magnesium: 23
     thiamin: 21
-    vitE: 16
+    vitE: 18
     zinc: 16
-    iron: 15
+    iron: 14
     pantothenicAcid: 13
     riboflavin: 11
     potassium: 11
@@ -198,26 +198,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.759
+    load: 14.823
     ratios:
       oligos: 2.634
       fructose: 13.442
-      polyols: 0
+      polyols: 0.064
       lactose: 0
     perServing:
       fructan_g: 0.48
       gos_g: 0.16
       excessFructose_g: 2.016
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.013
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -146,7 +146,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3/4 tsp ground cumin
@@ -181,13 +181,13 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1258
+    energyKcal: 306
+    energyKj: 1279
     protein_g: 18.3
     fat_g: 19.5
     satFat_g: 3.1
-    carbs_g: 18.9
-    fiber_g: 10.3
+    carbs_g: 19.8
+    fiber_g: 11.2
     sugar_g: 4.3
     sodium_mg: 24
     availableCarb_g: 8.6
@@ -201,12 +201,12 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -8
+    points: -9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
@@ -214,8 +214,8 @@ nutrition:
     score: 7
     band: high
     nrf: 65.3
-    nr: 71
-    lim: 5.7
+    nr: 70.9
+    lim: 5.6
     penalties:
       satFat: 5.1
       freeSugar: 0.2
@@ -223,7 +223,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "frozen shelled edamame"
-        pct: 49
+        pct: 48
       - name: "avocado"
         pct: 27
       - name: "tahini"
@@ -258,16 +258,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.283
+    load: 7.284
     ratios:
       oligos: 6.108
-      fructose: 2.343
+      fructose: 2.346
       polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 0.824
       gos_g: 0.64
-      excessFructose_g: 0.351
+      excessFructose_g: 0.352
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -275,7 +275,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

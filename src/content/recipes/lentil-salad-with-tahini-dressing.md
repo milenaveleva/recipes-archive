@@ -89,7 +89,7 @@ ingredients:
     quantity: 1
     item: finely grated zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 10 g mint, fresh, chopped
@@ -179,16 +179,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2443
-    protein_g: 26.1
+    energyKcal: 570
+    energyKj: 2386
+    protein_g: 25.6
     fat_g: 19.2
     satFat_g: 3.7
-    carbs_g: 82.5
+    carbs_g: 80.9
     fiber_g: 14.4
     sugar_g: 16.2
     sodium_mg: 1094
-    availableCarb_g: 68.2
+    availableCarb_g: 66.5
   glycemic:
     gi: 34
     gl: 23
@@ -196,7 +196,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -1
@@ -211,27 +211,27 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.8
-    nr: 64.1
-    lim: 11.3
+    nrf: 53.6
+    nr: 65.2
+    lim: 11.6
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0
-      sodium: 8.1
+      sodium: 8.3
     coverage: 0.99
     energySources:
       - name: "lentils"
-        pct: 39
+        pct: 37
       - name: "sweet potato"
         pct: 12
       - name: "tahini"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 96
     copper: 91
-    manganese: 83
+    manganese: 82
     vitK: 72
     thiamin: 57
     folate: 51
@@ -245,9 +245,10 @@ nutrition:
     potassium: 30
     magnesium: 29
     niacin: 24
-    vitE: 19
     choline: 19
     calcium: 18
+    vitE: 16
+    selenium: 10
   processing:
     minimallyProcessedPct: 97.5
     ultraProcessedPct: 2.5
@@ -257,19 +258,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.325
+    load: 20.078
     ratios:
-      oligos: 16.448
-      fructose: 3.178
-      polyols: 0.803
+      oligos: 16.463
+      fructose: 3.167
+      polyols: 2.29
       lactose: 1.773
     perServing:
-      fructan_g: 2.833
-      gos_g: 0.841
-      excessFructose_g: 0.477
+      fructan_g: 2.834
+      gos_g: 0.843
+      excessFructose_g: 0.475
       lactose_g: 1.773
-      sorbitol_g: 0.001
-      mannitol_g: 0.16
+      sorbitol_g: 0.086
+      mannitol_g: 0.83
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

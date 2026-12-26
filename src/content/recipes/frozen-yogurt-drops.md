@@ -32,22 +32,22 @@ ingredients:
     item: fruit
     note: banana, strawberries, blueberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: medium
     cooking: raw
     proxyOk: true
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 743
+    energyKcal: 177
+    energyKj: 739
     protein_g: 14.2
-    fat_g: 7.8
+    fat_g: 7.7
     satFat_g: 3.6
     carbs_g: 13.7
-    fiber_g: 2
-    sugar_g: 10.9
-    sodium_mg: 54
+    fiber_g: 2.1
+    sugar_g: 11.5
+    sodium_mg: 53
     availableCarb_g: 11.6
   glycemic:
     gi: 20
@@ -56,7 +56,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 48
   nutriScore:
     grade: A
     points: 0
@@ -64,18 +64,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 62.1
-    nr: 75
-    lim: 12.8
+    nrf: 73.6
+    nr: 86.6
+    lim: 13
     penalties:
       satFat: 10.2
-      freeSugar: 1.4
+      freeSugar: 1.6
       sodium: 1.3
     coverage: 1
     energySources:
@@ -86,7 +86,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 65
+    vitC: 84
     vitB12: 47
     riboflavin: 34
     selenium: 27
@@ -103,17 +103,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.412
+    load: 6.333
     ratios:
       oligos: 0
-      fructose: 3
+      fructose: 0.667
       polyols: 0
-      lactose: 3.912
+      lactose: 6
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.45
-      lactose_g: 3.912
+      excessFructose_g: 0.1
+      lactose_g: 6
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -90,15 +90,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1158
+    energyKcal: 275
+    energyKj: 1153
     protein_g: 4.2
     fat_g: 20.5
-    satFat_g: 2.9
+    satFat_g: 3.2
     carbs_g: 22
     fiber_g: 7
     sugar_g: 7.7
-    sodium_mg: 114
+    sodium_mg: 113
     availableCarb_g: 15
   glycemic:
     gi: 43
@@ -110,64 +110,64 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
-    nr: 41.8
-    lim: 9.3
+    nrf: 32.9
+    nr: 42.9
+    lim: 10
     penalties:
-      satFat: 5.2
+      satFat: 5.9
       freeSugar: 2.3
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 65
+        pct: 66
       - name: "artichokes"
         pct: 20
       - name: "balsamic glaze"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 33
     vitK: 25
-    vitE: 21
+    vitE: 24
     folate: 18
     magnesium: 18
     manganese: 18
     vitC: 16
     vitB6: 11
-    iron: 11
+    iron: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 87.5
-    ultraProcessedPct: 12.5
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 11.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 73.972
+    load: 73.691
     ratios:
-      oligos: 73.948
+      oligos: 73.666
       fructose: 0.049
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 11.695
-      gos_g: 3.095
+      fructan_g: 11.635
+      gos_g: 3.098
       excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0

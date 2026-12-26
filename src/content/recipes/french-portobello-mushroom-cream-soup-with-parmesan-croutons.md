@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -133,16 +133,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1625
-    protein_g: 13.8
+    energyKcal: 387
+    energyKj: 1621
+    protein_g: 13.5
     fat_g: 19.6
-    satFat_g: 3.8
-    carbs_g: 41.7
+    satFat_g: 4
+    carbs_g: 41.6
     fiber_g: 4.8
     sugar_g: 6.2
     sodium_mg: 1019
-    availableCarb_g: 36.9
+    availableCarb_g: 36.8
   glycemic:
     gi: 60
     gl: 22
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.4
-    nr: 34
-    lim: 16.6
+    nrf: 16.7
+    nr: 33.6
+    lim: 16.9
     penalties:
-      satFat: 4.9
+      satFat: 5.2
       freeSugar: 0.3
       sodium: 11.4
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 23
       - name: "plant-based cooking cream"
@@ -191,7 +191,7 @@ nutrition:
     riboflavin: 30
     folate: 29
     phosphorus: 28
-    vitE: 25
+    vitE: 23
     vitB6: 23
     zinc: 18
     magnesium: 15
@@ -199,34 +199,33 @@ nutrition:
     calcium: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 33.6
-    ultraProcessedPct: 14.7
+    minimallyProcessedPct: 34.8
+    ultraProcessedPct: 14.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.457
+    load: 14.664
     ratios:
-      oligos: 11.752
+      oligos: 11.759
       fructose: 0.352
-      polyols: 5.044
-      lactose: 0.015
+      polyols: 5.367
+      lactose: 0.09
     perServing:
       fructan_g: 2.148
-      gos_g: 0.294
+      gos_g: 0.295
       excessFructose_g: 0.053
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0.105
-      mannitol_g: 1.913
+      mannitol_g: 2.042
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

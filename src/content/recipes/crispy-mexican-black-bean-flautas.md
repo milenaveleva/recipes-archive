@@ -92,7 +92,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.3
+    eatenFraction: 0.124
     cooking: fried
   - raw: 150 g plant-based sour cream
     group: To serve
@@ -133,16 +133,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1484
-    protein_g: 14.1
-    fat_g: 13.9
-    satFat_g: 4
-    carbs_g: 46
+    energyKcal: 309
+    energyKj: 1294
+    protein_g: 14
+    fat_g: 9.8
+    satFat_g: 3.6
+    carbs_g: 45.3
     fiber_g: 8.1
     sugar_g: 2.3
     sodium_mg: 393
-    availableCarb_g: 37.9
+    availableCarb_g: 37.3
   glycemic:
     gi: 43
     gl: 16
@@ -150,36 +150,36 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 56
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.77
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
-    nr: 45.2
-    lim: 10.5
+    nrf: 36.2
+    nr: 47.6
+    lim: 11.4
     penalties:
-      satFat: 5.6
+      satFat: 5.7
       freeSugar: 0.1
-      sodium: 4.8
+      sodium: 5.5
     coverage: 0.77
     energySources:
       - name: "corn tortillas"
-        pct: 31
+        pct: 36
       - name: "black beans"
-        pct: 26
-      - name: "sunflower oil"
-        pct: 17
+        pct: 27
+      - name: "feta cheese"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -187,7 +187,6 @@ nutrition:
     copper: 36
     phosphorus: 29
     manganese: 29
-    vitE: 22
     thiamin: 21
     riboflavin: 20
     vitB6: 19
@@ -195,13 +194,13 @@ nutrition:
     magnesium: 19
     calcium: 17
     zinc: 16
-    vitK: 14
     vitB12: 14
+    vitK: 13
     potassium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 48.8
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 41.6
+    ultraProcessedPct: 5.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

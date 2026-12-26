@@ -54,11 +54,11 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 45 g chickpeas, dry
@@ -73,11 +73,11 @@ ingredients:
   - raw: 1 tbsp olive oil
     group: Spice paste
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ¼ tsp chilli flakes
@@ -133,11 +133,11 @@ ingredients:
   - raw: 1.5 tbsp garlic-infused olive oil
     group: Spice paste
     quantity: 1.5
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 20.3
-    milliliters: 22.1802
-    fdcId: 171413
+    grams: 27.4
+    milliliters: 30
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 22 g spring onion greens, sliced
@@ -177,10 +177,10 @@ ingredients:
     cooking: boiled
   - raw: 1 tbsp low-sodium soy sauce
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: low-sodium soy sauce
-    grams: 13.5
-    milliliters: 14.7868
+    grams: 18.3
+    milliliters: 20
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
@@ -240,62 +240,62 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1640
-    protein_g: 7.9
-    fat_g: 18.4
-    satFat_g: 5.8
-    carbs_g: 54.1
-    fiber_g: 8.5
-    sugar_g: 14
-    sodium_mg: 351
-    availableCarb_g: 45.6
+    energyKcal: 422
+    energyKj: 1765
+    protein_g: 7.7
+    fat_g: 22.5
+    satFat_g: 6.6
+    carbs_g: 51.3
+    fiber_g: 8.2
+    sugar_g: 13.2
+    sodium_mg: 394
+    availableCarb_g: 43.1
   glycemic:
     gi: 54
-    gl: 25
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 7
-    band: high
-    nrf: 50.2
-    nr: 62.5
-    lim: 12.3
+    score: 6
+    band: moderate
+    nrf: 45.7
+    nr: 58.5
+    lim: 12.9
     penalties:
-      satFat: 7.4
+      satFat: 7.9
       freeSugar: 1
-      sodium: 3.9
+      sodium: 4.1
     coverage: 1
     energySources:
-      - name: "brown rice"
-        pct: 22
       - name: "olive oil"
+        pct: 20
+      - name: "brown rice"
+        pct: 19
+      - name: "garlic-infused olive oil"
         pct: 15
-      - name: "kabocha squash"
-        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 76
-    vitA: 66
-    vitE: 36
+    manganese: 77
+    vitA: 67
+    vitE: 40
     vitC: 34
-    copper: 33
-    vitK: 28
+    copper: 34
+    vitK: 30
     magnesium: 21
     niacin: 20
     vitB6: 19
@@ -304,11 +304,11 @@ nutrition:
     potassium: 18
     folate: 14
     phosphorus: 14
-    pantothenicAcid: 12
+    pantothenicAcid: 13
     zinc: 12
-    riboflavin: 10
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 86.5
+    minimallyProcessedPct: 86.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -316,19 +316,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.71
+    load: 8.019
     ratios:
-      oligos: 4.076
-      fructose: 0.875
-      polyols: 3.797
+      oligos: 4.101
+      fructose: 0.869
+      polyols: 5.1
       lactose: 0
     perServing:
-      fructan_g: 0.732
-      gos_g: 0.198
-      excessFructose_g: 0.131
+      fructan_g: 0.737
+      gos_g: 0.2
+      excessFructose_g: 0.13
       lactose_g: 0
-      sorbitol_g: 0.046
-      mannitol_g: 1.473
+      sorbitol_g: 0.065
+      mannitol_g: 1.975
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -340,9 +340,11 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -84,7 +84,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 26
-    energyKj: 111
+    energyKj: 108
     protein_g: 1.7
     fat_g: 0.5
     satFat_g: 0.2
@@ -108,27 +108,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 215.6
-    nr: 241.3
-    lim: 25.7
+    nrf: 210.6
+    nr: 236.9
+    lim: 26.3
     penalties:
-      satFat: 3.2
-      freeSugar: 21.4
-      sodium: 1.1
-    coverage: 1
+      satFat: 3.3
+      freeSugar: 21.9
+      sodium: 1.2
+    coverage: 0.17
     energySources:
-      - name: "blackberries"
-        pct: 30
       - name: "yellow squash"
-        pct: 28
-      - name: "wild blueberries"
-        pct: 11
+        pct: 30
+      - name: "blackberries"
+        pct: 21
+      - name: "sage"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,21 +141,21 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.137
+    load: 5.785
     ratios:
-      oligos: 0.317
+      oligos: 0.315
       fructose: 1.323
-      polyols: 5.656
+      polyols: 4.304
       lactose: 0
     perServing:
       fructan_g: 0.063
       gos_g: 0
       excessFructose_g: 0.198
       lactose_g: 0
-      sorbitol_g: 1.131
+      sorbitol_g: 0.861
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

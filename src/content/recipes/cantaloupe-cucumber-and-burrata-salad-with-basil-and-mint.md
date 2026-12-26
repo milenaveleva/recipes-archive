@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp red wine vinegar
@@ -106,11 +106,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 701
+    energyKcal: 171
+    energyKj: 716
     protein_g: 6.2
     fat_g: 10.6
-    satFat_g: 4.9
+    satFat_g: 5
     carbs_g: 13.6
     fiber_g: 1.7
     sugar_g: 9.9
@@ -131,26 +131,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 65.7
-    nr: 83.2
-    lim: 17.5
+    nrf: 64.6
+    nr: 81.8
+    lim: 17.2
     penalties:
-      satFat: 14.7
+      satFat: 14.6
       freeSugar: 0
       sodium: 2.7
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "burrata"
-        pct: 49
+        pct: 48
       - name: "cantaloupe"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,7 +164,7 @@ nutrition:
     vitE: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 50.8
+    minimallyProcessedPct: 51.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -172,11 +172,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.079
+    load: 3.888
     ratios:
       oligos: 1.455
       fructose: 3.145
-      polyols: 0.206
+      polyols: 0.015
       lactose: 0
     perServing:
       fructan_g: 0.258
@@ -184,16 +184,15 @@ nutrition:
       excessFructose_g: 0.472
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.041
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

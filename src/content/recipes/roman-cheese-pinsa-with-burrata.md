@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g mozzarella cheese
@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1391
-    energyKj: 5821
-    protein_g: 65.2
+    energyKcal: 1351
+    energyKj: 5651
+    protein_g: 63.9
     fat_g: 60.1
-    satFat_g: 29.7
+    satFat_g: 29.9
     carbs_g: 148.7
     fiber_g: 20.3
     sugar_g: 0.9
     sodium_mg: 899
     availableCarb_g: 128.4
   glycemic:
-    gi: 67
-    gl: 86
+    gi: 68
+    gl: 87
     giBand: medium
     glBand: high
     glBasis: meal
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 34.6
-    lim: 13.5
+    nrf: 21.7
+    nr: 35.7
+    lim: 14
     penalties:
-      satFat: 10.7
+      satFat: 11.1
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 45
       - name: "mozzarella cheese"
-        pct: 18
+        pct: 19
       - name: "burrata"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -168,22 +168,22 @@ nutrition:
     thiamin: 91
     phosphorus: 91
     zinc: 90
-    magnesium: 72
+    magnesium: 73
     niacin: 71
     calcium: 64
     riboflavin: 61
     vitA: 52
     vitB12: 45
-    iron: 45
+    iron: 44
     vitB6: 43
     pantothenicAcid: 34
     folate: 34
-    vitE: 27
+    vitE: 29
     vitK: 27
     potassium: 18
     choline: 10
   processing:
-    minimallyProcessedPct: 62.4
+    minimallyProcessedPct: 61.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -191,17 +191,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.414
+    load: 8.489
     ratios:
       oligos: 8.399
       fructose: 0
       polyols: 0
-      lactose: 0.03
+      lactose: 0.18
     perServing:
       fructan_g: 1.88
       gos_g: 0.639
       excessFructose_g: 0
-      lactose_g: 0.03
+      lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -210,6 +210,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

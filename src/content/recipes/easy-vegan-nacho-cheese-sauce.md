@@ -109,16 +109,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 141
-    energyKj: 591
+    energyKcal: 148
+    energyKj: 620
     protein_g: 5.4
     fat_g: 10.4
     satFat_g: 1.8
-    carbs_g: 9.1
+    carbs_g: 9
     fiber_g: 1.5
-    sugar_g: 1.7
+    sugar_g: 1.6
     sodium_mg: 21
-    availableCarb_g: 7.6
+    availableCarb_g: 7.5
   glycemic:
     gi: 26
     gl: 2
@@ -126,32 +126,32 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 4
     band: low
-    nrf: 30.7
-    nr: 38.1
-    lim: 7.4
+    nrf: 29.3
+    nr: 36.3
+    lim: 7
     penalties:
-      satFat: 6.5
+      satFat: 6.2
       freeSugar: 0.2
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 91
+        pct: 92
       - name: "nutritional yeast"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,24 +165,24 @@ nutrition:
     zinc: 14
     iron: 10
   processing:
-    minimallyProcessedPct: 99.6
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 99.7
+    ultraProcessedPct: 0.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.765
+    load: 3.773
     ratios:
-      oligos: 3.626
-      fructose: 0.274
+      oligos: 3.631
+      fructose: 0.28
       polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.326
-      gos_g: 0.664
-      excessFructose_g: 0.041
+      gos_g: 0.665
+      excessFructose_g: 0.042
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -191,7 +191,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 182.3
     milliliters: 199.6218
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 225 g dark chocolate, finely chopped
@@ -113,7 +113,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 151
-    energyKj: 630
+    energyKj: 631
     protein_g: 2
     fat_g: 11.6
     satFat_g: 4
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.1
-    nr: 25.1
-    lim: 23
+    nrf: 2.2
+    nr: 25.4
+    lim: 23.2
     penalties:
-      satFat: 13.1
-      freeSugar: 9.2
+      satFat: 13.4
+      freeSugar: 9.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "dark chocolate"
-        pct: 22
+        pct: 21
       - name: "dark chocolate chips"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,8 +165,8 @@ nutrition:
     manganese: 16
     iron: 10
   processing:
-    minimallyProcessedPct: 63.3
-    ultraProcessedPct: 36.7
+    minimallyProcessedPct: 64.1
+    ultraProcessedPct: 35.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -191,7 +191,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

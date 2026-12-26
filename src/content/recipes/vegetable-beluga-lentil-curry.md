@@ -113,7 +113,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp curry powder
@@ -169,24 +169,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 730
-    energyKj: 3052
-    protein_g: 27.2
-    fat_g: 19.4
-    satFat_g: 9.3
-    carbs_g: 119.6
-    fiber_g: 14.8
-    sugar_g: 11.8
+    energyKcal: 705
+    energyKj: 2951
+    protein_g: 26.4
+    fat_g: 19.1
+    satFat_g: 9.4
+    carbs_g: 114.4
+    fiber_g: 14.6
+    sugar_g: 11.4
     sodium_mg: 239
-    availableCarb_g: 104.4
+    availableCarb_g: 99.5
   glycemic:
     gi: 51
-    gl: 54
+    gl: 51
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: 0
@@ -199,28 +199,28 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.4
-    nr: 54.3
-    lim: 7.8
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 55.6
+    lim: 8.2
     penalties:
-      satFat: 6.4
+      satFat: 6.6
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 39
+        pct: 38
       - name: "beluga lentils"
-        pct: 30
+        pct: 29
       - name: "reduced-fat coconut milk"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 142
-    vitK: 127
+    vitK: 126
     copper: 111
     vitC: 72
     thiamin: 61
@@ -233,13 +233,13 @@ nutrition:
     phosphorus: 41
     pantothenicAcid: 40
     zinc: 39
-    vitE: 33
+    vitE: 32
     selenium: 29
     potassium: 27
     riboflavin: 21
     choline: 17
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 83
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -247,19 +247,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.45
+    load: 12.699
     ratios:
-      oligos: 10.545
-      fructose: 3.443
-      polyols: 0.367
+      oligos: 10.548
+      fructose: 3.41
+      polyols: 0.892
       lactose: 0
     perServing:
-      fructan_g: 1.763
+      fructan_g: 1.764
       gos_g: 0.675
-      excessFructose_g: 0.516
+      excessFructose_g: 0.511
       lactose_g: 0
-      sorbitol_g: 0.013
-      mannitol_g: 0.06
+      sorbitol_g: 0.046
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -267,7 +267,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

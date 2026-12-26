@@ -23,7 +23,7 @@ ingredients:
     note: for the layers
     grams: 104.6
     milliliters: 114.5977
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 105 g honey
@@ -89,7 +89,7 @@ ingredients:
     note: for the chocolate filling
     grams: 337.5
     milliliters: 369.66999999999996
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 35 g cocoa powder, for the chocolate filling
@@ -160,15 +160,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 807
-    energyKj: 3378
+    energyKcal: 811
+    energyKj: 3394
     protein_g: 11.3
     fat_g: 50
-    satFat_g: 9.2
+    satFat_g: 9.8
     carbs_g: 82.9
     fiber_g: 7.6
-    sugar_g: 42.7
-    sodium_mg: 196
+    sugar_g: 42.6
+    sodium_mg: 195
     availableCarb_g: 75.3
   glycemic:
     gi: 63
@@ -180,7 +180,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -191,30 +191,30 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.2
-    nr: 21.3
-    lim: 17.1
+    nrf: 4.3
+    nr: 21.8
+    lim: 17.4
     penalties:
-      satFat: 5.7
-      freeSugar: 10.4
-      sodium: 1.1
+      satFat: 6.1
+      freeSugar: 10.3
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 100
-    copper: 77
-    vitE: 50
+    copper: 78
+    vitE: 55
     selenium: 30
     magnesium: 28
-    iron: 24
+    iron: 23
     zinc: 23
     phosphorus: 22
     vitK: 21
@@ -224,8 +224,8 @@ nutrition:
     vitB6: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 81.7
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 82.1
+    ultraProcessedPct: 10.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -251,7 +251,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

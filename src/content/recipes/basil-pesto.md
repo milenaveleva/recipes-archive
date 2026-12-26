@@ -30,7 +30,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 44 g pine nuts
@@ -52,15 +52,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1980
+    energyKcal: 484
+    energyKj: 2026
     protein_g: 7.6
     fat_g: 49.7
-    satFat_g: 8.7
+    satFat_g: 9.4
     carbs_g: 2.1
     fiber_g: 0.8
     sugar_g: 0.5
-    sodium_mg: 101
+    sodium_mg: 100
     availableCarb_g: 1.3
   glycemic:
     gi: 20
@@ -72,22 +72,22 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 16
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
     nrf: 14.3
-    nr: 24.5
-    lim: 10.2
+    nr: 24.9
+    lim: 10.6
     penalties:
-      satFat: 9.2
+      satFat: 9.7
       freeSugar: 0
       sodium: 0.9
     coverage: 0.81
@@ -101,14 +101,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 107
+    vitK: 106
     manganese: 54
-    vitE: 44
+    vitE: 49
     copper: 27
     calcium: 18
     magnesium: 12
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 86.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -116,11 +116,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.272
+    load: 0.273
     ratios:
       oligos: 0.272
       fructose: 0
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.067
@@ -135,6 +135,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Atkinson 2021 GI tables

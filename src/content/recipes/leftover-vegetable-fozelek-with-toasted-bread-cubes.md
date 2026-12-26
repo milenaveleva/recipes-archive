@@ -99,7 +99,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -133,24 +133,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1618
-    protein_g: 14
-    fat_g: 15.7
-    satFat_g: 2.1
-    carbs_g: 53.3
-    fiber_g: 13.1
-    sugar_g: 12.7
+    energyKcal: 375
+    energyKj: 1569
+    protein_g: 13.6
+    fat_g: 15.6
+    satFat_g: 2.2
+    carbs_g: 51.3
+    fiber_g: 10.5
+    sugar_g: 11.9
     sodium_mg: 843
-    availableCarb_g: 37.7
+    availableCarb_g: 38.4
   glycemic:
-    gi: 49
+    gi: 48
     gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 59
   nutriScore:
     grade: B
     points: 2
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.4
-    nr: 69.8
-    lim: 13.4
+    nrf: 53.9
+    nr: 67.9
+    lim: 13.9
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 1.2
-      sodium: 9.5
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
-        pct: 33
+        pct: 32
       - name: "mixed vegetables"
         pct: 22
       - name: "sunflower oil"
@@ -186,9 +186,9 @@ nutrition:
     vitK: 112
     manganese: 82
     vitA: 50
-    vitE: 49
+    vitE: 44
     copper: 40
-    thiamin: 36
+    thiamin: 37
     niacin: 30
     selenium: 29
     vitC: 28
@@ -203,23 +203,23 @@ nutrition:
     potassium: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 60.7
-    ultraProcessedPct: 36.9
+    minimallyProcessedPct: 61.1
+    ultraProcessedPct: 36.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.415
+    load: 17.448
     ratios:
-      oligos: 11.66
+      oligos: 11.694
       fructose: 4.844
       polyols: 6.592
       lactose: 0.073
     perServing:
-      fructan_g: 2.181
-      gos_g: 0.287
+      fructan_g: 2.186
+      gos_g: 0.289
       excessFructose_g: 0.727
       lactose_g: 0.073
       sorbitol_g: 0.257
@@ -228,12 +228,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

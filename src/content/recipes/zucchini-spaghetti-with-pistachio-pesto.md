@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 100 g sun-dried tomatoes in oil
@@ -95,11 +95,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2393
-    protein_g: 18.6
+    energyKcal: 578
+    energyKj: 2419
+    protein_g: 18.5
     fat_g: 46.8
-    satFat_g: 9.1
+    satFat_g: 9.5
     carbs_g: 23.8
     fiber_g: 6
     sugar_g: 12
@@ -115,7 +115,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -127,13 +127,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
+    nrf: 33.4
     nr: 44.8
-    lim: 11.1
+    lim: 11.3
     penalties:
-      satFat: 8
+      satFat: 8.2
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -141,7 +141,7 @@ nutrition:
       - name: "shelled unsalted pistachios"
         pct: 26
       - name: "Parmesan"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,24 +149,24 @@ nutrition:
     copper: 62
     vitB6: 50
     manganese: 36
+    vitE: 35
     phosphorus: 33
-    vitE: 31
     thiamin: 30
     riboflavin: 30
     calcium: 28
     potassium: 26
-    vitK: 25
     magnesium: 25
+    vitK: 24
     zinc: 19
     selenium: 16
     pantothenicAcid: 15
-    iron: 15
+    iron: 14
     niacin: 13
     folate: 13
     vitB12: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -174,16 +174,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.983
+    load: 12.523
     ratios:
-      oligos: 8.241
-      fructose: 7.431
+      oligos: 8.233
+      fructose: 8.365
       polyols: 0.027
       lactose: 0.028
     perServing:
-      fructan_g: 0.957
+      fructan_g: 0.956
       gos_g: 1.106
-      excessFructose_g: 1.115
+      excessFructose_g: 1.255
       lactose_g: 0.028
       sorbitol_g: 0.006
       mannitol_g: 0

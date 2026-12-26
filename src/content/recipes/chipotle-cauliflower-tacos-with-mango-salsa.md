@@ -175,24 +175,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1180
+    energyKcal: 293
+    energyKj: 1225
     protein_g: 5.6
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 68.8
+    carbs_g: 70.2
     fiber_g: 7.8
     sugar_g: 21.7
     sodium_mg: 22
-    availableCarb_g: 59.4
+    availableCarb_g: 60.8
   glycemic:
-    gi: 64
-    gl: 38
+    gi: 65
+    gl: 39
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 47
   nutriScore:
     grade: B
     points: 1
@@ -200,28 +200,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 8
     band: high
-    nrf: 70
-    nr: 77
-    lim: 7
+    nrf: 67.5
+    nr: 74.2
+    lim: 6.8
     penalties:
-      satFat: 0.4
-      freeSugar: 6.3
+      satFat: 0.3
+      freeSugar: 6.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "cassava flour"
         pct: 38
       - name: "potatoes"
-        pct: 20
+        pct: 19
       - name: "mango"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -249,14 +249,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.508
+    load: 35.512
     ratios:
-      oligos: 8.679
+      oligos: 8.686
       fructose: 15.943
       polyols: 15.226
       lactose: 0
     perServing:
-      fructan_g: 1.658
+      fructan_g: 1.659
       gos_g: 0.078
       excessFructose_g: 2.391
       lactose_g: 0

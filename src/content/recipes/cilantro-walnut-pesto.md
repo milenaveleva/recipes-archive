@@ -55,16 +55,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1838
+    energyKcal: 445
+    energyKj: 1862
     protein_g: 5.1
-    fat_g: 44.2
-    satFat_g: 5.3
+    fat_g: 44.1
+    satFat_g: 5.7
     carbs_g: 8.5
     fiber_g: 3.4
     sugar_g: 1.8
@@ -80,7 +80,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -92,26 +92,26 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.3
-    nr: 31.8
-    lim: 6.5
+    nrf: 25.2
+    nr: 32.1
+    lim: 7
     penalties:
-      satFat: 6
+      satFat: 6.5
       freeSugar: 0.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 54
+        pct: 55
       - name: "walnuts"
         pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 143
-    copper: 59
+    copper: 60
     manganese: 51
-    vitE: 36
+    vitE: 40
     vitC: 26
     vitA: 19
     vitB6: 17
@@ -120,7 +120,6 @@ nutrition:
     thiamin: 11
     riboflavin: 10
     pantothenicAcid: 10
-    iron: 10
     phosphorus: 10
     zinc: 10
   processing:

@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -119,24 +119,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1810
-    protein_g: 18.3
+    energyKcal: 415
+    energyKj: 1737
+    protein_g: 17.9
     fat_g: 14.6
-    satFat_g: 4.5
-    carbs_g: 58.1
-    fiber_g: 8.6
+    satFat_g: 4.7
+    carbs_g: 57.3
+    fiber_g: 8.5
     sugar_g: 4.6
     sodium_mg: 53
-    availableCarb_g: 49.5
+    availableCarb_g: 48.8
   glycemic:
     gi: 66
-    gl: 33
+    gl: 32
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
@@ -144,28 +144,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 4
-    band: low
-    nrf: 31
-    nr: 37
-    lim: 6
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 38.5
+    lim: 6.4
     penalties:
-      satFat: 5.2
+      satFat: 5.6
       freeSugar: 0.2
-      sodium: 0.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 49
+      - name: "extra virgin olive oil"
+        pct: 15
       - name: "quark"
         pct: 15
-      - name: "extra virgin olive oil"
-        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -182,13 +182,13 @@ nutrition:
     riboflavin: 17
     pantothenicAcid: 17
     folate: 17
+    vitE: 13
     potassium: 13
-    vitE: 12
     choline: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 98.3
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -214,6 +214,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -221,7 +222,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

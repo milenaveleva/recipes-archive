@@ -103,7 +103,7 @@ ingredients:
     item: cherry tomatoes
     note: chopped
     grams: 40
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 20 g red onion, finely chopped
@@ -143,7 +143,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 5 ml lemon juice, freshly squeezed
@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 363
-    energyKj: 1520
-    protein_g: 15.2
+    energyKcal: 359
+    energyKj: 1503
+    protein_g: 15.1
     fat_g: 14.9
     satFat_g: 2
-    carbs_g: 47.1
-    fiber_g: 10.2
-    sugar_g: 11.5
-    sodium_mg: 68
-    availableCarb_g: 37
+    carbs_g: 46.2
+    fiber_g: 10.1
+    sugar_g: 11.4
+    sodium_mg: 67
+    availableCarb_g: 36.1
   glycemic:
     gi: 37
     gl: 13
@@ -176,7 +176,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -7
@@ -191,8 +191,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 43.6
+    nrf: 41
+    nr: 44.8
     lim: 3.8
     penalties:
       satFat: 2.7
@@ -201,9 +201,9 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "chickpeas"
-        pct: 52
+        pct: 49
       - name: "tahini"
-        pct: 35
+        pct: 37
       - name: "Medjool date"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -214,7 +214,7 @@ nutrition:
     vitK: 62
     folate: 42
     thiamin: 39
-    vitC: 24
+    vitC: 25
     phosphorus: 24
     zinc: 22
     iron: 19
@@ -235,30 +235,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.348
+    load: 9.308
     ratios:
-      oligos: 8.811
-      fructose: 0.863
-      polyols: 0.211
+      oligos: 8.81
+      fructose: 0.867
+      polyols: 0.13
       lactose: 0
     perServing:
       fructan_g: 1.479
       gos_g: 0.813
-      excessFructose_g: 0.129
+      excessFructose_g: 0.13
       lactose_g: 0
       sorbitol_g: 0.025
-      mannitol_g: 0.017
+      mannitol_g: 0.001
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

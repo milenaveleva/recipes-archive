@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 180 ml lukewarm water
@@ -121,19 +121,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1171
-    energyKj: 4899
-    protein_g: 57.5
+    energyKcal: 1136
+    energyKj: 4754
+    protein_g: 56
     fat_g: 51.2
-    satFat_g: 23.9
+    satFat_g: 24.2
     carbs_g: 122.5
     fiber_g: 19.4
     sugar_g: 1.4
     sodium_mg: 757
     availableCarb_g: 103.1
   glycemic:
-    gi: 62
-    gl: 64
+    gi: 64
+    gl: 66
     giBand: medium
     glBand: high
     glBasis: meal
@@ -153,20 +153,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
-    nr: 48.9
-    lim: 13
+    nrf: 36.8
+    nr: 50.3
+    lim: 13.5
     penalties:
-      satFat: 10.2
+      satFat: 10.6
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
-      - name: "ricotta"
-        pct: 16
+        pct: 46
       - name: "mozzarella"
+        pct: 17
+      - name: "ricotta"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -187,13 +187,13 @@ nutrition:
     niacin: 58
     iron: 52
     vitB6: 47
-    vitE: 36
+    vitE: 38
     pantothenicAcid: 32
     potassium: 32
     vitC: 27
     choline: 15
   processing:
-    minimallyProcessedPct: 60.8
+    minimallyProcessedPct: 60.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -201,15 +201,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.537
+    load: 10.543
     ratios:
-      oligos: 10.199
+      oligos: 10.205
       fructose: 0.315
       polyols: 0
       lactose: 0.36
     perServing:
       fructan_g: 2.21
-      gos_g: 0.54
+      gos_g: 0.541
       excessFructose_g: 0.047
       lactose_g: 0.36
       sorbitol_g: 0

@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1/2 tsp ground caraway
@@ -103,11 +103,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1678
-    protein_g: 27
+    energyKcal: 389
+    energyKj: 1627
+    protein_g: 26.4
     fat_g: 28.4
-    satFat_g: 11.1
+    satFat_g: 11.2
     carbs_g: 9.2
     fiber_g: 4.8
     sugar_g: 3.4
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.3
-    nr: 56.8
-    lim: 28.5
+    nrf: 28.5
+    nr: 58
+    lim: 29.5
     penalties:
-      satFat: 13.9
+      satFat: 14.4
       freeSugar: 0
-      sodium: 14.6
+      sodium: 15.1
     coverage: 1
     energySources:
       - name: "eggs"
@@ -149,7 +149,7 @@ nutrition:
       - name: "Trappista cheese"
         pct: 36
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -174,8 +174,8 @@ nutrition:
     vitD: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 52.6
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 53.5
+    ultraProcessedPct: 5.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -199,6 +199,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

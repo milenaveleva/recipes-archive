@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 450 ml water
@@ -49,27 +49,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 955
-    protein_g: 3.8
-    fat_g: 6.7
-    satFat_g: 1
-    carbs_g: 38.1
-    fiber_g: 1.8
+    energyKcal: 214
+    energyKj: 897
+    protein_g: 3.6
+    fat_g: 6.5
+    satFat_g: 1.1
+    carbs_g: 36.2
+    fiber_g: 1.7
     sugar_g: 0.3
     sodium_mg: 3
-    availableCarb_g: 36.3
+    availableCarb_g: 34.5
   glycemic:
     gi: 70
-    gl: 25
+    gl: 24
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -80,19 +80,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 18
-    lim: 2.2
+    nrf: 16
+    nr: 18.5
+    lim: 2.5
     penalties:
-      satFat: 2.2
+      satFat: 2.5
       freeSugar: 0
-      sodium: 0
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 80
+        pct: 79
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,6 +131,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

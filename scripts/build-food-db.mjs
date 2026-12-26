@@ -107,6 +107,7 @@ const foods = merged.map((m) => {
     }
   }
   const out = { fdcId: m.fdcId, description: m.name, n };
+  if (m.fiberMethod) out.fiberMethod = m.fiberMethod;
   if (m.category) out.category = m.category;
   if (m.source === 'CUSTOM') {
     const own = custom.get(m.fdcId)?.source;

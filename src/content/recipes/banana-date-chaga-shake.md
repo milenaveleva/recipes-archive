@@ -99,8 +99,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2969
+    energyKcal: 743
+    energyKj: 3108
     protein_g: 8.9
     fat_g: 4.9
     satFat_g: 0.6
@@ -130,17 +130,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.5
-    nr: 39.3
-    lim: 10.8
+    nrf: 27.2
+    nr: 37.6
+    lim: 10.3
     penalties:
       satFat: 0.4
-      freeSugar: 8.6
-      sodium: 1.8
+      freeSugar: 8.2
+      sodium: 1.7
     coverage: 0.99
     energySources:
       - name: "Medjool dates"
-        pct: 52
+        pct: 53
       - name: "frozen bananas"
         pct: 34
       - name: "almond milk"
@@ -165,33 +165,34 @@ nutrition:
     thiamin: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 92
+    ultraProcessedPct: 8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.099
+    load: 7.138
     ratios:
       oligos: 6.236
-      fructose: 0.283
-      polyols: 1.443
+      fructose: 0.302
+      polyols: 1.502
       lactose: 0
     perServing:
       fructan_g: 1.169
       gos_g: 0.127
-      excessFructose_g: 0.043
+      excessFructose_g: 0.045
       lactose_g: 0
-      sorbitol_g: 0.51
-      mannitol_g: 0.067
+      sorbitol_g: 0.548
+      mannitol_g: 0.053
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

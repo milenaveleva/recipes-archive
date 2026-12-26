@@ -97,27 +97,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 778
-    energyKj: 3257
-    protein_g: 44
-    fat_g: 33.9
+    energyKcal: 745
+    energyKj: 3118
+    protein_g: 42.1
+    fat_g: 33.7
     satFat_g: 8.4
-    carbs_g: 73.3
-    fiber_g: 3.9
-    sugar_g: 6.9
+    carbs_g: 70.3
+    fiber_g: 3.8
+    sugar_g: 6.3
     sodium_mg: 1682
-    availableCarb_g: 69.4
+    availableCarb_g: 66.4
   glycemic:
-    gi: 57
-    gl: 39
+    gi: 56
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -130,18 +130,18 @@ nutrition:
     score: 3
     band: low
     nrf: 24.7
-    nr: 40
-    lim: 15.2
+    nr: 40.5
+    lim: 15.9
     penalties:
-      satFat: 5.4
+      satFat: 5.6
       freeSugar: 0.4
-      sodium: 9.4
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "salmon fillet"
         pct: 40
       - name: "brown arborio rice"
-        pct: 37
+        pct: 36
       - name: "Grana Padano"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,8 +154,8 @@ nutrition:
     vitD: 66
     selenium: 66
     pantothenicAcid: 64
-    vitE: 55
     thiamin: 55
+    vitE: 50
     phosphorus: 48
     magnesium: 43
     copper: 42
@@ -169,7 +169,7 @@ nutrition:
     folate: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 89.1
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -177,15 +177,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.704
+    load: 13.722
     ratios:
-      oligos: 13.618
+      oligos: 13.636
       fructose: 0.17
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 2.544
-      gos_g: 0.197
+      gos_g: 0.2
       excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0

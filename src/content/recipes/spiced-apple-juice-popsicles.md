@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 83
-    energyKj: 346
+    energyKcal: 87
+    energyKj: 363
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -103,23 +103,23 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -38.5
-    nr: 9.4
-    lim: 48
+    nrf: -36.7
+    nr: 9
+    lim: 45.7
     penalties:
       satFat: 0.2
-      freeSugar: 47.6
+      freeSugar: 45.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 52
+        pct: 54
       - name: "apple juice"
-        pct: 47
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 53.4
+    minimallyProcessedPct: 55.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -127,18 +127,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.317
+    load: 23.457
     ratios:
       oligos: 0
       fructose: 22.224
-      polyols: 1.094
+      polyols: 1.233
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 3.334
       lactose_g: 0
-      sorbitol_g: 0.219
+      sorbitol_g: 0.247
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -146,6 +146,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

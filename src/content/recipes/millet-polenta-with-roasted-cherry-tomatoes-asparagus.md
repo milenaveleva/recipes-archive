@@ -114,19 +114,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1667
-    protein_g: 15.6
-    fat_g: 3.5
+    energyKcal: 387
+    energyKj: 1619
+    protein_g: 15
+    fat_g: 3.3
     satFat_g: 0.7
-    carbs_g: 81.9
-    fiber_g: 8.8
-    sugar_g: 15.4
+    carbs_g: 78.8
+    fiber_g: 8.6
+    sugar_g: 15.3
     sodium_mg: 1122
-    availableCarb_g: 72.9
+    availableCarb_g: 70.1
   glycemic:
-    gi: 66
-    gl: 48
+    gi: 65
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
@@ -146,19 +146,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 60.6
-    lim: 15.1
+    nrf: 46.2
+    nr: 61.8
+    lim: 15.5
     penalties:
       satFat: 0.9
       freeSugar: 2
-      sodium: 12.2
+      sodium: 12.6
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 71
+        pct: 69
       - name: "cherry tomatoes"
-        pct: 10
+        pct: 11
       - name: "asparagus"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,7 +183,7 @@ nutrition:
     vitA: 21
     vitE: 18
   processing:
-    minimallyProcessedPct: 95.3
+    minimallyProcessedPct: 94.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,19 +191,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.787
+    load: 27.736
     ratios:
-      oligos: 24.642
+      oligos: 24.583
       fructose: 5.773
-      polyols: 0.515
+      polyols: 0.532
       lactose: 0
     perServing:
-      fructan_g: 4.956
-      gos_g: 0.129
+      fructan_g: 4.942
+      gos_g: 0.132
       excessFructose_g: 0.866
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.101
+      mannitol_g: 0.105
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

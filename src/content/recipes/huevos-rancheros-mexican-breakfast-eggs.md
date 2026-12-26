@@ -123,24 +123,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1375
-    protein_g: 16
+    energyKcal: 324
+    energyKj: 1357
+    protein_g: 15.9
     fat_g: 20.1
     satFat_g: 5.6
-    carbs_g: 23
+    carbs_g: 22.6
     fiber_g: 5.5
-    sugar_g: 6.6
+    sugar_g: 6.5
     sodium_mg: 633
-    availableCarb_g: 17.5
+    availableCarb_g: 17.1
   glycemic:
-    gi: 25
+    gi: 24
     gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 46
   nutriScore:
     grade: B
     points: 2
@@ -148,35 +148,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 5
     band: moderate
-    nrf: 38.1
-    nr: 55
-    lim: 16.9
+    nrf: 36.4
+    nr: 53.5
+    lim: 17.1
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 0
-      sodium: 8.4
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 27
+        pct: 28
       - name: "eggs"
-        pct: 22
+        pct: 21
       - name: "red kidney beans"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 41
     riboflavin: 37
     copper: 37
     selenium: 36
+    vitE: 34
     vitB12: 30
     choline: 27
     vitB6: 26
@@ -195,7 +195,7 @@ nutrition:
     potassium: 13
     niacin: 11
   processing:
-    minimallyProcessedPct: 73.8
+    minimallyProcessedPct: 72.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,7 +220,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

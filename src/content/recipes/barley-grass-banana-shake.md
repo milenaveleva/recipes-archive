@@ -60,8 +60,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 833
+    energyKcal: 207
+    energyKj: 868
     protein_g: 3
     fat_g: 0.6
     satFat_g: 0.2
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 46.3
-    lim: 8.9
+    nrf: 35.8
+    nr: 44.4
+    lim: 8.6
     penalties:
       satFat: 0.5
-      freeSugar: 7.9
+      freeSugar: 7.6
       sodium: 0.5
     coverage: 0.99
     energySources:
       - name: "frozen bananas"
         pct: 53
       - name: "ripe banana"
-        pct: 26
+        pct: 27
       - name: "Medjool date"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -126,18 +126,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.36
+    load: 3.423
     ratios:
       oligos: 3.243
       fructose: 0.008
-      polyols: 0.225
+      polyols: 0.352
       lactose: 0
     perServing:
       fructan_g: 0.655
       gos_g: 0.008
       excessFructose_g: 0.001
       lactose_g: 0
-      sorbitol_g: 0.045
+      sorbitol_g: 0.07
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -145,6 +145,7 @@ nutrition:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

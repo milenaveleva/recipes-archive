@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 1 long cucumber
@@ -78,8 +78,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: juice of 2 lemons
@@ -147,24 +147,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 699
-    energyKj: 2923
-    protein_g: 32.3
-    fat_g: 28.9
-    satFat_g: 8
-    carbs_g: 85.4
-    fiber_g: 14
-    sugar_g: 8.5
-    sodium_mg: 927
-    availableCarb_g: 71.4
+    energyKcal: 705
+    energyKj: 2950
+    protein_g: 32.1
+    fat_g: 29.3
+    satFat_g: 8.3
+    carbs_g: 85.1
+    fiber_g: 13.9
+    sugar_g: 9.2
+    sodium_mg: 925
+    availableCarb_g: 71.2
   glycemic:
     gi: 40
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: 0
@@ -179,47 +179,47 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
-    nr: 50.5
+    nrf: 39.3
+    nr: 51.6
     lim: 12.2
     penalties:
-      satFat: 5.7
+      satFat: 5.9
       freeSugar: 0.7
-      sodium: 5.8
-    coverage: 1
+      sodium: 5.7
+    coverage: 0.98
     energySources:
       - name: "green lentils"
-        pct: 31
+        pct: 29
       - name: "whole-wheat pita breads"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 323
     manganese: 136
     copper: 84
-    vitC: 66
+    vitC: 70
     folate: 61
     thiamin: 60
     selenium: 60
-    iron: 52
+    iron: 51
     zinc: 46
     riboflavin: 44
     pantothenicAcid: 42
     vitB6: 41
     phosphorus: 40
     magnesium: 31
+    vitE: 30
     niacin: 27
     vitB12: 26
-    vitE: 25
+    vitA: 23
     calcium: 23
-    potassium: 21
-    vitA: 19
+    potassium: 22
     choline: 18
   processing:
-    minimallyProcessedPct: 62.8
+    minimallyProcessedPct: 62.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -227,19 +227,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.379
+    load: 12.209
     ratios:
-      oligos: 9.692
+      oligos: 9.695
       fructose: 4.981
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0.019
     perServing:
-      fructan_g: 1.637
+      fructan_g: 1.638
       gos_g: 0.713
       excessFructose_g: 0.747
       lactose_g: 0.019
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

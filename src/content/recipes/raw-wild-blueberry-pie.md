@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 595
-    energyKj: 2491
+    energyKcal: 607
+    energyKj: 2539
     protein_g: 7
     fat_g: 7.3
     satFat_g: 5.9
@@ -110,21 +110,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 52.7
-    lim: 7.5
+    nrf: 44.2
+    nr: 51.6
+    lim: 7.4
     penalties:
-      satFat: 4.9
-      freeSugar: 2.4
+      satFat: 4.8
+      freeSugar: 2.3
       sodium: 0.2
     coverage: 0.9
     energySources:
       - name: "Medjool dates"
-        pct: 41
+        pct: 43
       - name: "dried mulberries"
         pct: 19
-      - name: "frozen wild blueberries"
-        pct: 13
+      - name: "bananas"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,18 +150,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.387
+    load: 9.521
     ratios:
       oligos: 2.557
-      fructose: 6.465
-      polyols: 1.643
+      fructose: 6.537
+      polyols: 1.706
       lactose: 0
     perServing:
       fructan_g: 0.479
       gos_g: 0.057
-      excessFructose_g: 0.97
+      excessFructose_g: 0.981
       lactose_g: 0
-      sorbitol_g: 0.329
+      sorbitol_g: 0.341
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -170,6 +170,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

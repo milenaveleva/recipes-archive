@@ -77,9 +77,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -123,20 +123,20 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 764
-    energyKj: 3196
-    protein_g: 50.6
-    fat_g: 39.3
-    satFat_g: 5.9
-    carbs_g: 52
+    energyKcal: 732
+    energyKj: 3063
+    protein_g: 48.6
+    fat_g: 38.2
+    satFat_g: 6.2
+    carbs_g: 51.9
     fiber_g: 7
     sugar_g: 8.9
-    sodium_mg: 745
+    sodium_mg: 744
     availableCarb_g: 44.9
   glycemic:
-    gi: 55
+    gi: 56
     gl: 25
-    giBand: low
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -155,13 +155,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.8
-    nr: 47.8
-    lim: 9
+    nrf: 39.1
+    nr: 48.7
+    lim: 9.6
     penalties:
-      satFat: 3.9
+      satFat: 4.2
       freeSugar: 0.9
-      sodium: 4.2
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -169,15 +169,15 @@ nutrition:
       - name: "slices whole-wheat sourdough bread"
         pct: 26
       - name: "sea bass fillets"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 173
-    vitK: 163
+    vitK: 162
     manganese: 105
-    vitE: 73
     vitB6: 70
+    vitE: 69
     phosphorus: 51
     vitD: 50
     thiamin: 49
@@ -186,7 +186,7 @@ nutrition:
     magnesium: 44
     pantothenicAcid: 40
     riboflavin: 32
-    iron: 31
+    iron: 30
     choline: 28
     folate: 27
     vitC: 26
@@ -196,17 +196,17 @@ nutrition:
     potassium: 22
     calcium: 18
   processing:
-    minimallyProcessedPct: 63.2
-    ultraProcessedPct: 36.3
+    minimallyProcessedPct: 62.8
+    ultraProcessedPct: 36.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.513
+    load: 38.515
     ratios:
-      oligos: 34.071
+      oligos: 34.073
       fructose: 8.876
       polyols: 0
       lactose: 0.008
@@ -228,6 +228,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

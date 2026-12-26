@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -99,11 +99,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1108
+    energyKcal: 276
+    energyKj: 1154
     protein_g: 7
     fat_g: 16.3
-    satFat_g: 5.1
+    satFat_g: 5.3
     carbs_g: 26.9
     fiber_g: 2.5
     sugar_g: 19.4
@@ -124,26 +124,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 7
     band: high
-    nrf: 53.6
-    nr: 71.1
-    lim: 17.5
+    nrf: 51.6
+    nr: 68.7
+    lim: 17.1
     penalties:
-      satFat: 9.7
+      satFat: 9.6
       freeSugar: 0.1
-      sodium: 7.7
-    coverage: 1
+      sodium: 7.4
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 33
       - name: "watermelon flesh"
-        pct: 28
+        pct: 30
       - name: "feta cheese"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,9 +155,9 @@ nutrition:
     vitB6: 23
     copper: 20
     vitA: 19
-    vitK: 18
     vitB12: 18
-    vitE: 15
+    vitE: 17
+    vitK: 17
     thiamin: 14
     phosphorus: 12
     potassium: 12
@@ -167,7 +167,7 @@ nutrition:
     calcium: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 74.5
+    minimallyProcessedPct: 75.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -175,11 +175,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.252
+    load: 34.904
     ratios:
       oligos: 8.956
       fructose: 30.328
-      polyols: 3.442
+      polyols: 0.093
       lactose: 0.008
     perServing:
       fructan_g: 1.732
@@ -187,15 +187,17 @@ nutrition:
       excessFructose_g: 4.549
       lactose_g: 0.008
       sorbitol_g: 0.013
-      mannitol_g: 0.675
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

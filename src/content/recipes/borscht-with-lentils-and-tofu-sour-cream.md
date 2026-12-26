@@ -175,24 +175,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1763
-    protein_g: 32.5
-    fat_g: 10.6
-    satFat_g: 1.6
-    carbs_g: 59.5
-    fiber_g: 14.2
-    sugar_g: 25.5
+    energyKcal: 422
+    energyKj: 1765
+    protein_g: 32
+    fat_g: 10.5
+    satFat_g: 1.5
+    carbs_g: 56.7
+    fiber_g: 13.8
+    sugar_g: 24.1
     sodium_mg: 920
-    availableCarb_g: 45.4
+    availableCarb_g: 42.9
   glycemic:
-    gi: 45
-    gl: 20
+    gi: 44
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 29
   nutriScore:
     grade: A
     points: -1
@@ -207,21 +207,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 66.6
-    nr: 82.6
+    nrf: 66
+    nr: 81.9
     lim: 16
     penalties:
       satFat: 1.8
-      freeSugar: 4.7
+      freeSugar: 4.6
       sodium: 9.5
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 34
+        pct: 37
       - name: "French lentils"
-        pct: 28
+        pct: 27
       - name: "beets"
-        pct: 13
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -243,7 +243,7 @@ nutrition:
     niacin: 14
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 59.7
+    minimallyProcessedPct: 57.2
     ultraProcessedPct: 1.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -251,19 +251,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.351
+    load: 21.936
     ratios:
-      oligos: 18.15
-      fructose: 5.793
-      polyols: 0.61
+      oligos: 18.166
+      fructose: 5.795
+      polyols: 1.745
       lactose: 0
     perServing:
-      fructan_g: 3.342
-      gos_g: 0.748
+      fructan_g: 3.343
+      gos_g: 0.75
       excessFructose_g: 0.869
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.122
+      sorbitol_g: 0.066
+      mannitol_g: 0.633
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -271,7 +271,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

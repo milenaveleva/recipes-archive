@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1⅔ tbsp extra virgin olive oil
@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 g Parmesan cheese
@@ -112,27 +112,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2359
+    energyKcal: 558
+    energyKj: 2333
     protein_g: 21.4
     fat_g: 23
-    satFat_g: 5.3
-    carbs_g: 74.8
+    satFat_g: 5.6
+    carbs_g: 72.3
     fiber_g: 11.8
-    sugar_g: 5.7
-    sodium_mg: 373
-    availableCarb_g: 62.9
+    sugar_g: 5.5
+    sodium_mg: 372
+    availableCarb_g: 60.3
   glycemic:
     gi: 50
-    gl: 32
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33
+    nrf: 32.7
     nr: 40.9
-    lim: 7.9
+    lim: 8.2
     penalties:
-      satFat: 4.7
+      satFat: 5
       freeSugar: 0.3
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 25
       - name: "Parmesan cheese"
@@ -164,8 +164,8 @@ nutrition:
   micronutrients:
     manganese: 132
     selenium: 131
-    vitK: 68
-    copper: 53
+    vitK: 67
+    copper: 54
     niacin: 36
     phosphorus: 35
     vitC: 33
@@ -174,32 +174,32 @@ nutrition:
     thiamin: 30
     folate: 29
     vitB6: 27
-    vitE: 22
     calcium: 21
+    vitE: 20
     pantothenicAcid: 20
     riboflavin: 19
     iron: 18
   processing:
-    minimallyProcessedPct: 80.4
-    ultraProcessedPct: 8.6
+    minimallyProcessedPct: 80.7
+    ultraProcessedPct: 8.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.092
+    load: 4.046
     ratios:
       oligos: 3.543
       fructose: 0.424
-      polyols: 0.651
-      lactose: 0.023
+      polyols: 0.446
+      lactose: 0.135
     perServing:
       fructan_g: 0.719
       gos_g: 0.074
       excessFructose_g: 0.064
-      lactose_g: 0.023
-      sorbitol_g: 0.13
+      lactose_g: 0.135
+      sorbitol_g: 0.089
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -211,6 +211,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

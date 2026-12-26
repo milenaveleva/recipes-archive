@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -106,15 +106,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 642
-    energyKj: 2688
+    energyKcal: 635
+    energyKj: 2656
     protein_g: 11.9
-    fat_g: 46.4
-    satFat_g: 10.9
+    fat_g: 46.3
+    satFat_g: 11.2
     carbs_g: 46.2
     fiber_g: 7.4
     sugar_g: 12.9
-    sodium_mg: 51
+    sodium_mg: 50
     availableCarb_g: 38.8
   glycemic:
     gi: 61
@@ -137,11 +137,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.3
-    nr: 30
-    lim: 12.6
+    nrf: 15.6
+    nr: 28.6
+    lim: 13
     penalties:
-      satFat: 8.5
+      satFat: 8.8
       freeSugar: 3.8
       sodium: 0.3
     coverage: 1
@@ -149,7 +149,7 @@ nutrition:
       - name: "dark chocolate"
         pct: 23
       - name: "whole-wheat flour"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,7 +157,7 @@ nutrition:
   micronutrients:
     manganese: 92
     copper: 75
-    vitE: 65
+    vitE: 54
     selenium: 33
     iron: 29
     magnesium: 28
@@ -171,19 +171,19 @@ nutrition:
     vitK: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 31
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 30.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.831
+    load: 3.832
     ratios:
       oligos: 2.46
       fructose: 2.601
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.427
@@ -199,6 +199,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -128,8 +128,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1698
+    energyKcal: 418
+    energyKj: 1750
     protein_g: 7.5
     fat_g: 2.7
     satFat_g: 0.5
@@ -153,24 +153,24 @@ nutrition:
     version: "2023"
     coverage: 0.88
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 9
     band: excellent
-    nrf: 113.3
-    nr: 127.3
-    lim: 14
+    nrf: 109.9
+    nr: 123.5
+    lim: 13.6
     penalties:
       satFat: 0.7
-      freeSugar: 11.2
+      freeSugar: 10.9
       sodium: 2
     coverage: 1
     energySources:
       - name: "mango"
-        pct: 49
+        pct: 50
       - name: "banana"
         pct: 26
       - name: "orange juice"
@@ -206,18 +206,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 67.399
+    load: 67.45
     ratios:
       oligos: 2.513
-      fructose: 63.131
-      polyols: 3.012
+      fructose: 63.097
+      polyols: 3.096
       lactose: 0
     perServing:
       fructan_g: 0.491
       gos_g: 0.011
-      excessFructose_g: 9.47
+      excessFructose_g: 9.465
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0.602
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -227,6 +227,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

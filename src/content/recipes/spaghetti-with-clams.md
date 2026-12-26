@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1/2 tsp red pepper flakes
@@ -78,19 +78,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1848
-    protein_g: 17.1
+    energyKcal: 431
+    energyKj: 1805
+    protein_g: 15.6
     fat_g: 16.6
-    satFat_g: 2.4
-    carbs_g: 61.2
+    satFat_g: 2.6
+    carbs_g: 58.6
     fiber_g: 7.5
-    sugar_g: 2.2
+    sugar_g: 2.1
     sodium_mg: 359
-    availableCarb_g: 53.7
+    availableCarb_g: 51.1
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -103,28 +103,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.8
-    nr: 39
-    lim: 6.2
+    score: 4
+    band: low
+    nrf: 26.7
+    nr: 33.4
+    lim: 6.6
     penalties:
-      satFat: 2.7
+      satFat: 3
       freeSugar: 0
-      sodium: 3.5
-    coverage: 1
+      sodium: 3.6
+    coverage: 0.83
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 64
       - name: "garlic-infused olive oil"
-        pct: 27
+        pct: 28
       - name: "littleneck clams"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -132,16 +132,16 @@ nutrition:
     selenium: 113
     manganese: 107
     copper: 44
-    iron: 37
     vitK: 35
     magnesium: 33
     niacin: 32
     zinc: 27
     phosphorus: 25
-    vitE: 20
     thiamin: 20
+    vitE: 18
     riboflavin: 16
     pantothenicAcid: 14
+    iron: 13
     vitB6: 12
     folate: 12
     calcium: 12
@@ -171,11 +171,11 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -41,7 +41,7 @@ ingredients:
     item: lemon zest
     grams: 0.3
     milliliters: 0.3080575
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp mint, fresh, chopped
@@ -69,24 +69,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 162
     milliliters: 177.4416
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2193
-    protein_g: 6
-    fat_g: 43.1
-    satFat_g: 5.9
-    carbs_g: 31.7
-    fiber_g: 3.1
+    energyKcal: 522
+    energyKj: 2186
+    protein_g: 5.7
+    fat_g: 42.8
+    satFat_g: 6.6
+    carbs_g: 30
+    fiber_g: 3
     sugar_g: 4.6
-    sodium_mg: 2
-    availableCarb_g: 28.6
+    sodium_mg: 1
+    availableCarb_g: 27
   glycemic:
     gi: 52
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
@@ -94,45 +94,45 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.1
-    nr: 22
-    lim: 6.9
+    nrf: 15.2
+    nr: 22.8
+    lim: 7.5
     penalties:
-      satFat: 5.6
+      satFat: 6.3
       freeSugar: 1.3
       sodium: 0
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 68
+        pct: 70
       - name: "quinoa"
-        pct: 29
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 46
+    vitE: 52
     manganese: 38
-    copper: 27
-    vitK: 20
+    copper: 28
     magnesium: 20
+    vitK: 19
     folate: 15
     phosphorus: 15
     vitB6: 12
     zinc: 12
     thiamin: 11
-    iron: 11
     riboflavin: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -161,7 +161,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

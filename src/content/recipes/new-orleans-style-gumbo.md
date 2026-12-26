@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp asafoetida
@@ -269,7 +269,7 @@ ingredients:
     item: butter beans
     note: dry
     grams: 47
-    fdcId: 175202
+    fdcId: 174252
     matchConfidence: medium
     cooking: boiled
   - raw: 10 g flat-leaf parsley, chopped
@@ -295,24 +295,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 893
-    protein_g: 6.8
+    energyKcal: 214
+    energyKj: 895
+    protein_g: 6.6
     fat_g: 10.5
-    satFat_g: 1.6
-    carbs_g: 27.9
-    fiber_g: 8
-    sugar_g: 7.7
-    sodium_mg: 668
-    availableCarb_g: 19.7
+    satFat_g: 1.7
+    carbs_g: 27.4
+    fiber_g: 8.2
+    sugar_g: 7.9
+    sodium_mg: 669
+    availableCarb_g: 19.2
   glycemic:
-    gi: 37
+    gi: 39
     gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 26
   nutriScore:
     grade: B
     points: 1
@@ -320,51 +320,51 @@ nutrition:
     version: "2023"
     coverage: 0.95
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 8
     band: high
-    nrf: 74.5
+    nrf: 74.1
     nr: 92.5
-    lim: 18.1
+    lim: 18.4
     penalties:
-      satFat: 3.6
+      satFat: 4
       freeSugar: 0.8
       sodium: 13.6
     coverage: 0.95
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 37
+        pct: 38
+      - name: "canned fire-roasted diced tomatoes"
+        pct: 11
       - name: "butter beans"
         pct: 11
-      - name: "brown rice flour"
-        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 88
-    manganese: 47
-    copper: 42
+    vitK: 87
+    manganese: 46
     vitC: 40
+    copper: 40
     vitE: 26
     vitB6: 25
     iron: 24
+    magnesium: 20
     vitA: 19
     thiamin: 19
     niacin: 19
-    magnesium: 19
     riboflavin: 18
     folate: 16
     potassium: 16
-    pantothenicAcid: 14
-    zinc: 12
+    pantothenicAcid: 15
     phosphorus: 11
+    zinc: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -372,19 +372,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.739
+    load: 10.679
     ratios:
-      oligos: 7.769
-      fructose: 3.673
-      polyols: 0.267
+      oligos: 8.69
+      fructose: 3.699
+      polyols: 0.28
       lactose: 0
     perServing:
-      fructan_g: 1.491
-      gos_g: 0.125
-      excessFructose_g: 0.551
+      fructan_g: 1.477
+      gos_g: 0.415
+      excessFructose_g: 0.555
       lactose_g: 0
-      sorbitol_g: 0.023
-      mannitol_g: 0.083
+      sorbitol_g: 0.024
+      mannitol_g: 0.088
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

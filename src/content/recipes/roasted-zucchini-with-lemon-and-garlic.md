@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 2 tsp lemon zest, finely grated
@@ -41,7 +41,7 @@ ingredients:
     note: finely grated
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -54,8 +54,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 23
-    energyKj: 98
+    energyKcal: 24
+    energyKj: 101
     protein_g: 0.6
     fat_g: 1.8
     satFat_g: 0.3
@@ -63,15 +63,15 @@ nutrition:
     fiber_g: 0.5
     sugar_g: 1.2
     sodium_mg: 4
-    availableCarb_g: 1.1
+    availableCarb_g: 1
   glycemic:
-    gi: 17
+    gi: 15
     gl: 0
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 5
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -5
@@ -79,26 +79,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 80.8
-    nr: 87.4
-    lim: 6.6
+    nrf: 78.6
+    nr: 85.5
+    lim: 7
     penalties:
-      satFat: 5.8
+      satFat: 6.3
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 64
+        pct: 63
       - name: "zucchini"
-        pct: 34
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -110,10 +110,10 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.147
+    load: 1.144
     ratios:
-      oligos: 0.321
-      fructose: 0.986
+      oligos: 0.318
+      fructose: 0.985
       polyols: 0
       lactose: 0
     perServing:
@@ -127,8 +127,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

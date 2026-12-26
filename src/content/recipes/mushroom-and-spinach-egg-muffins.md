@@ -82,16 +82,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1045
-    protein_g: 14.2
+    energyKcal: 244
+    energyKj: 1022
+    protein_g: 14.1
     fat_g: 19
     satFat_g: 3.8
     carbs_g: 5
     fiber_g: 1.2
-    sugar_g: 1.7
+    sugar_g: 2.2
     sodium_mg: 158
-    availableCarb_g: 3.8
+    availableCarb_g: 3.3
   glycemic:
     gi: 10
     gl: 0
@@ -114,13 +114,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.8
-    nr: 48.3
-    lim: 10.4
+    nrf: 37.5
+    nr: 48.2
+    lim: 10.7
     penalties:
-      satFat: 7.7
+      satFat: 7.9
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "eggs"
@@ -138,8 +138,8 @@ nutrition:
     vitB12: 30
     vitA: 26
     copper: 24
-    vitE: 20
     phosphorus: 19
+    vitE: 17
     folate: 17
     vitB6: 15
     zinc: 15
@@ -154,19 +154,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.477
+    load: 5.237
     ratios:
       oligos: 4.63
-      fructose: 0.32
-      polyols: 1.372
+      fructose: 0.044
+      polyols: 1.169
       lactose: 0
     perServing:
       fructan_g: 0.874
       gos_g: 0.053
-      excessFructose_g: 0.048
+      excessFructose_g: 0.007
       lactose_g: 0
-      sorbitol_g: 0.029
-      mannitol_g: 0.52
+      sorbitol_g: 0.028
+      mannitol_g: 0.44
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -174,9 +174,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

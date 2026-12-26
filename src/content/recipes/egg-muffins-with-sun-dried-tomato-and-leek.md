@@ -72,7 +72,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -86,8 +86,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 966
+    energyKcal: 234
+    energyKj: 977
     protein_g: 12.7
     fat_g: 15.3
     satFat_g: 3.6
@@ -117,8 +117,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.6
-    nr: 71.5
+    nrf: 58.7
+    nr: 70.6
     lim: 11.9
     penalties:
       satFat: 7.8
@@ -127,9 +127,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 52
+        pct: 49
       - name: "sun-dried tomatoes in oil"
-        pct: 32
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,7 +148,7 @@ nutrition:
     iron: 18
     phosphorus: 18
     potassium: 16
-    vitE: 15
+    vitE: 14
     manganese: 14
     folate: 13
     zinc: 13
@@ -162,16 +162,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.793
+    load: 10.447
     ratios:
       oligos: 7.223
-      fructose: 5.132
+      fructose: 6.441
       polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 1.402
       gos_g: 0.042
-      excessFructose_g: 0.77
+      excessFructose_g: 0.966
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -184,6 +184,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

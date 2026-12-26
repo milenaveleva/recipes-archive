@@ -35,11 +35,11 @@ ingredients:
     cooking: boiled
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 50 g baby spinach
@@ -79,24 +79,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 907
-    protein_g: 4.8
-    fat_g: 6.1
-    satFat_g: 0.9
-    carbs_g: 37
-    fiber_g: 1.9
-    sugar_g: 1.2
+    energyKcal: 224
+    energyKj: 935
+    protein_g: 4.6
+    fat_g: 7.5
+    satFat_g: 1.2
+    carbs_g: 35.2
+    fiber_g: 1.8
+    sugar_g: 1.1
     sodium_mg: 311
-    availableCarb_g: 35.1
+    availableCarb_g: 33.4
   glycemic:
-    gi: 68
-    gl: 24
+    gi: 67
+    gl: 23
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 2
@@ -104,29 +104,29 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 22.2
-    nr: 30.9
-    lim: 8.7
+    nrf: 20.9
+    nr: 29.9
+    lim: 9.1
     penalties:
-      satFat: 2.2
+      satFat: 2.8
       freeSugar: 0.3
-      sodium: 6.2
+      sodium: 6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 77
+        pct: 71
       - name: "garlic-infused olive oil"
-        pct: 18
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 46
+    vitK: 47
     manganese: 36
     copper: 23
     niacin: 22
@@ -145,15 +145,15 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.256
+    load: 1.26
     ratios:
-      oligos: 1.208
+      oligos: 1.212
       fructose: 0.095
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.211
-      gos_g: 0.041
+      gos_g: 0.042
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
@@ -163,6 +163,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

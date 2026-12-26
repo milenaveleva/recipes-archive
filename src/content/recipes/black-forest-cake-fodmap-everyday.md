@@ -156,14 +156,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1080
+    energyKcal: 263
+    energyKj: 1098
     protein_g: 3.2
     fat_g: 13.2
     satFat_g: 1.8
     carbs_g: 33.3
     fiber_g: 2.1
-    sugar_g: 15.2
+    sugar_g: 15.1
     sodium_mg: 135
     availableCarb_g: 31.2
   glycemic:
@@ -187,13 +187,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.3
-    nr: 22.5
-    lim: 16.2
+    nrf: 6.2
+    nr: 22.1
+    lim: 15.9
     penalties:
-      satFat: 3.6
-      freeSugar: 10.4
-      sodium: 2.3
+      satFat: 3.5
+      freeSugar: 10.2
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -201,7 +201,7 @@ nutrition:
       - name: "canola oil"
         pct: 27
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -210,15 +210,15 @@ nutrition:
     vitE: 20
     magnesium: 12
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 16.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.577
+    load: 6.578
     ratios:
       oligos: 0.684
       fructose: 5.556
@@ -239,7 +239,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

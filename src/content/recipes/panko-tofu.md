@@ -186,16 +186,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1327
+    energyKcal: 321
+    energyKj: 1344
     protein_g: 22.7
     fat_g: 13.1
     satFat_g: 1.9
-    carbs_g: 30.7
-    fiber_g: 4.4
+    carbs_g: 30.3
+    fiber_g: 4.3
     sugar_g: 9.2
     sodium_mg: 1046
-    availableCarb_g: 26.3
+    availableCarb_g: 25.9
   glycemic:
     gi: 49
     gl: 13
@@ -203,7 +203,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 58
   nutriScore:
     grade: C
     points: 3
@@ -218,20 +218,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.9
-    nr: 56
-    lim: 22.1
+    nrf: 33.5
+    nr: 55.3
+    lim: 21.8
     penalties:
       satFat: 3
       freeSugar: 4.7
-      sodium: 14.3
+      sodium: 14.2
     coverage: 0.93
     energySources:
       - name: "extra-firm tofu"
-        pct: 45
+        pct: 48
       - name: "whole-wheat panko breadcrumbs"
-        pct: 18
-      - name: "cornstarch"
+        pct: 17
+      - name: "sesame oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -250,24 +250,24 @@ nutrition:
     folate: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 31.1
-    ultraProcessedPct: 18.5
+    minimallyProcessedPct: 29.6
+    ultraProcessedPct: 17.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.348
+    load: 4.338
     ratios:
       oligos: 2.909
-      fructose: 2.877
+      fructose: 2.857
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.472
       gos_g: 0.263
-      excessFructose_g: 0.432
+      excessFructose_g: 0.429
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -146,18 +146,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1258
-    protein_g: 24.5
+    energyKcal: 303
+    energyKj: 1266
+    protein_g: 24.3
     fat_g: 5.9
     satFat_g: 0.7
-    carbs_g: 42.7
-    fiber_g: 7.4
-    sugar_g: 11.2
+    carbs_g: 41.6
+    fiber_g: 7.2
+    sugar_g: 11.1
     sodium_mg: 1038
-    availableCarb_g: 35.3
+    availableCarb_g: 34.4
   glycemic:
-    gi: 46
+    gi: 45
     gl: 16
     giBand: low
     glBand: low
@@ -178,26 +178,26 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57
-    nr: 80.3
-    lim: 23.3
+    nrf: 55.4
+    nr: 78.6
+    lim: 23.2
     penalties:
       satFat: 1.2
       freeSugar: 7.1
-      sodium: 15
+      sodium: 14.9
     coverage: 1
     energySources:
       - name: "soy curls"
-        pct: 34
+        pct: 35
       - name: "whole-wheat noodles"
-        pct: 27
+        pct: 25
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 81
-    vitE: 26
+    vitE: 23
     iron: 23
     magnesium: 16
     potassium: 10
@@ -210,16 +210,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.64
+    load: 10.63
     ratios:
-      oligos: 6.771
-      fructose: 5.886
+      oligos: 6.772
+      fructose: 5.876
       polyols: 1.368
       lactose: 0
     perServing:
       fructan_g: 1.123
       gos_g: 0.569
-      excessFructose_g: 0.883
+      excessFructose_g: 0.881
       lactose_g: 0
       sorbitol_g: 0.274
       mannitol_g: 0

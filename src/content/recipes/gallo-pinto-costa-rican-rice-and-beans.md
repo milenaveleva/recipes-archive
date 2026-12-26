@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g black beans, dry
@@ -106,24 +106,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 426
-    energyKj: 1782
-    protein_g: 11.9
-    fat_g: 6.2
+    energyKcal: 394
+    energyKj: 1649
+    protein_g: 11.5
+    fat_g: 6
     satFat_g: 1
-    carbs_g: 81
-    fiber_g: 7.6
+    carbs_g: 77.4
+    fiber_g: 7.4
     sugar_g: 3.3
     sodium_mg: 7
-    availableCarb_g: 73.1
+    availableCarb_g: 69.6
   glycemic:
-    gi: 63
-    gl: 46
+    gi: 62
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: 0
@@ -131,18 +131,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.5
-    nr: 45.8
-    lim: 1.3
+    score: 7
+    band: high
+    nrf: 47.6
+    nr: 49
+    lim: 1.4
     penalties:
-      satFat: 1.2
+      satFat: 1.3
       freeSugar: 0
       sodium: 0.1
     coverage: 1
@@ -150,9 +150,9 @@ nutrition:
       - name: "long-grain brown rice"
         pct: 69
       - name: "black beans"
-        pct: 20
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

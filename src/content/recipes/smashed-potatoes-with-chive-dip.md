@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -92,15 +92,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1608
+    energyKcal: 378
+    energyKj: 1583
     protein_g: 8.8
     fat_g: 15
-    satFat_g: 2.1
+    satFat_g: 2.3
     carbs_g: 55.6
     fiber_g: 7.2
     sugar_g: 3
-    sodium_mg: 40
+    sodium_mg: 39
     availableCarb_g: 48.4
   glycemic:
     gi: 76
@@ -122,21 +122,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.2
-    nr: 49.4
-    lim: 3.2
+    score: 7
+    band: high
+    nrf: 47
+    nr: 50.6
+    lim: 3.5
     penalties:
-      satFat: 2.7
+      satFat: 3.1
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "small potatoes"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "plant-based sour cream"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,14 +152,14 @@ nutrition:
     magnesium: 19
     thiamin: 18
     pantothenicAcid: 18
+    vitE: 17
     phosphorus: 17
     iron: 16
-    vitE: 15
     folate: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 93
-    ultraProcessedPct: 7
+    minimallyProcessedPct: 93.4
+    ultraProcessedPct: 6.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

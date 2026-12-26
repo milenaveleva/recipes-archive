@@ -53,7 +53,7 @@ ingredients:
     item: lemon zest
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch salt
@@ -173,19 +173,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2790
-    protein_g: 28.2
+    energyKcal: 659
+    energyKj: 2756
+    protein_g: 28
     fat_g: 20.3
     satFat_g: 2.2
-    carbs_g: 104.1
+    carbs_g: 100.3
     fiber_g: 18.6
-    sugar_g: 13.6
+    sugar_g: 13.1
     sodium_mg: 621
-    availableCarb_g: 85.5
+    availableCarb_g: 81.7
   glycemic:
     gi: 44
-    gl: 38
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -205,19 +205,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.3
-    nr: 50.7
-    lim: 6.4
+    nrf: 44.8
+    nr: 51.3
+    lim: 6.5
     penalties:
       satFat: 1.7
       freeSugar: 0.7
-      sodium: 4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
         pct: 42
       - name: "chickpeas"
-        pct: 24
+        pct: 23
       - name: "pitted Kalamata olives"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -243,7 +243,7 @@ nutrition:
     calcium: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 91.2
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -251,19 +251,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.698
+    load: 16.651
     ratios:
-      oligos: 15.128
-      fructose: 2.755
-      polyols: 0.377
+      oligos: 15.126
+      fructose: 3.015
+      polyols: 0.028
       lactose: 0.007
     perServing:
       fructan_g: 2.813
       gos_g: 0.69
-      excessFructose_g: 0.413
+      excessFructose_g: 0.452
       lactose_g: 0.007
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -274,8 +274,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

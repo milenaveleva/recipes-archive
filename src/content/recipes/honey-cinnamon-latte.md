@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1133
+    energyKcal: 283
+    energyKj: 1182
     protein_g: 2.9
     fat_g: 5.7
     satFat_g: 0.8
@@ -93,19 +93,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -16
-    nr: 12.4
-    lim: 28.4
+    nrf: -15.3
+    nr: 11.9
+    lim: 27.2
     penalties:
       satFat: 1.4
-      freeSugar: 25.5
-      sodium: 1.5
+      freeSugar: 24.4
+      sodium: 1.4
     coverage: 0.86
     energySources:
       - name: "honey"
-        pct: 47
+        pct: 49
       - name: "oat milk"
-        pct: 40
+        pct: 39
       - name: "plant-based whipping cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -116,8 +116,8 @@ nutrition:
     vitE: 13
     copper: 13
   processing:
-    minimallyProcessedPct: 47.3
-    ultraProcessedPct: 52.7
+    minimallyProcessedPct: 49.3
+    ultraProcessedPct: 50.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -151,6 +151,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -99,24 +99,24 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1233
-    protein_g: 11.5
+    energyKcal: 279
+    energyKj: 1166
+    protein_g: 11
     fat_g: 1.3
-    satFat_g: 0.4
-    carbs_g: 65.4
-    fiber_g: 12.8
-    sugar_g: 8.9
+    satFat_g: 0.3
+    carbs_g: 62.1
+    fiber_g: 12.1
+    sugar_g: 8.4
     sodium_mg: 123
-    availableCarb_g: 51.9
+    availableCarb_g: 49.3
   glycemic:
     gi: 63
-    gl: 32
+    gl: 31
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -1
@@ -131,19 +131,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 149.2
-    nr: 151.9
-    lim: 2.7
+    nrf: 156.7
+    nr: 159.5
+    lim: 2.8
     penalties:
       satFat: 0.6
       freeSugar: 0.3
-      sodium: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 59
+        pct: 57
       - name: "broccoli"
-        pct: 21
+        pct: 22
       - name: "carrot"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,27 +178,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.817
+    load: 18.522
     ratios:
-      oligos: 15.055
+      oligos: 15.062
       fructose: 3.01
-      polyols: 2.136
+      polyols: 3.532
       lactose: 0.378
     perServing:
-      fructan_g: 2.647
+      fructan_g: 2.649
       gos_g: 0.364
       excessFructose_g: 0.452
       lactose_g: 0.378
-      sorbitol_g: 0.725
-      mannitol_g: 0.13
+      sorbitol_g: 0.739
+      mannitol_g: 0.674
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

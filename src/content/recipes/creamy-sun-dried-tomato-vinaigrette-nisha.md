@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 116
-    energyKj: 487
+    energyKcal: 121
+    energyKj: 507
     protein_g: 3.9
     fat_g: 8.4
     satFat_g: 1.2
@@ -123,20 +123,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 65.4
-    nr: 73.9
-    lim: 8.6
+    nrf: 62.8
+    nr: 71
+    lim: 8.2
     penalties:
-      satFat: 5.1
+      satFat: 4.9
       freeSugar: 0.3
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "tahini"
@@ -154,7 +154,7 @@ nutrition:
     phosphorus: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -162,16 +162,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.143
+    load: 2.28
     ratios:
-      oligos: 1.59
-      fructose: 1.07
+      oligos: 1.592
+      fructose: 1.339
       polyols: 0.035
       lactose: 0
     perServing:
       fructan_g: 0.253
       gos_g: 0.153
-      excessFructose_g: 0.16
+      excessFructose_g: 0.201
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0

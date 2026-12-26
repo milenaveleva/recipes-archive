@@ -73,8 +73,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 414
+    energyKcal: 101
+    energyKj: 423
     protein_g: 2.9
     fat_g: 5.4
     satFat_g: 0.9
@@ -104,28 +104,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7
-    nr: 27.8
-    lim: 20.8
+    nrf: 6.9
+    nr: 27.3
+    lim: 20.4
     penalties:
-      satFat: 4.7
-      freeSugar: 14.6
+      satFat: 4.6
+      freeSugar: 14.3
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "plant-based cream"
         pct: 39
       - name: "honey"
-        pct: 27
+        pct: 29
       - name: "eggs"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 11
   processing:
-    minimallyProcessedPct: 48.7
-    ultraProcessedPct: 51.3
+    minimallyProcessedPct: 49.4
+    ultraProcessedPct: 50.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -151,7 +151,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

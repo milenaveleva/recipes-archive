@@ -70,27 +70,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1456
-    protein_g: 3.7
+    energyKcal: 339
+    energyKj: 1419
+    protein_g: 3.6
     fat_g: 19.4
     satFat_g: 9.1
-    carbs_g: 42.3
-    fiber_g: 7.1
-    sugar_g: 32.2
+    carbs_g: 40.6
+    fiber_g: 6.2
+    sugar_g: 31.6
     sodium_mg: 23
-    availableCarb_g: 35.1
+    availableCarb_g: 34.3
   glycemic:
-    gi: 54
+    gi: 55
     gl: 19
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 56
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0
-    nr: 29.9
-    lim: 30
+    nrf: -1.1
+    nr: 29.6
+    lim: 30.7
     penalties:
-      satFat: 13.1
-      freeSugar: 16.6
+      satFat: 13.4
+      freeSugar: 17
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 34
       - name: "white chocolate"
-        pct: 31
+        pct: 32
       - name: "honey"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -129,8 +129,8 @@ nutrition:
     vitK: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 34.7
-    ultraProcessedPct: 65.3
+    minimallyProcessedPct: 33.6
+    ultraProcessedPct: 66.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -157,7 +157,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

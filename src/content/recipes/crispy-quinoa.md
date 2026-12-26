@@ -32,21 +32,21 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 386
-    protein_g: 2.8
-    fat_g: 3.5
+    energyKcal: 88
+    energyKj: 367
+    protein_g: 2.7
+    fat_g: 3.3
     satFat_g: 0.5
-    carbs_g: 13.2
+    carbs_g: 12.4
     fiber_g: 1.4
     sugar_g: 0.6
     sodium_mg: 0
-    availableCarb_g: 11.8
+    availableCarb_g: 11
   glycemic:
     gi: 53
     gl: 6
@@ -68,19 +68,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
-    nr: 35.8
-    lim: 2.5
+    nrf: 34.7
+    nr: 37.4
+    lim: 2.7
     penalties:
-      satFat: 2.5
+      satFat: 2.7
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 79
+        pct: 77
       - name: "olive oil"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -114,7 +114,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

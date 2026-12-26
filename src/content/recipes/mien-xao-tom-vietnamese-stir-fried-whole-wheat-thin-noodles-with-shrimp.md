@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: white button mushrooms
     grams: 150
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -142,76 +142,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2570
-    protein_g: 47
-    fat_g: 19.5
+    energyKcal: 607
+    energyKj: 2541
+    protein_g: 45
+    fat_g: 19.4
     satFat_g: 2.3
-    carbs_g: 70.7
-    fiber_g: 11.3
-    sugar_g: 4.7
-    sodium_mg: 1989
-    availableCarb_g: 59.3
+    carbs_g: 68.8
+    fiber_g: 10.5
+    sugar_g: 6
+    sodium_mg: 1988
+    availableCarb_g: 57.2
   glycemic:
     gi: 44
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 38.1
-    nr: 54
-    lim: 15.9
+    nrf: 36
+    nr: 52.1
+    lim: 16.1
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 0
-      sodium: 14.1
+      sodium: 14.2
     coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
-        pct: 46
+        pct: 45
       - name: "shrimp"
-        pct: 21
+        pct: 20
       - name: "sunflower oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 152
-    selenium: 145
+    copper: 146
     manganese: 132
+    selenium: 131
     vitK: 71
     phosphorus: 55
-    vitE: 54
-    niacin: 52
-    zinc: 47
+    niacin: 51
+    zinc: 48
+    vitE: 45
     magnesium: 45
-    riboflavin: 44
+    riboflavin: 42
     pantothenicAcid: 38
     vitA: 29
-    thiamin: 26
-    vitB6: 26
+    thiamin: 27
+    vitB6: 27
     iron: 24
     potassium: 24
     folate: 21
     calcium: 13
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 1.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -219,29 +219,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.757
+    load: 14.156
     ratios:
-      oligos: 12.1
+      oligos: 12.115
       fructose: 0.595
-      polyols: 2.721
+      polyols: 3.489
       lactose: 0
     perServing:
-      fructan_g: 2.405
-      gos_g: 0.091
+      fructan_g: 2.406
+      gos_g: 0.093
       excessFructose_g: 0.089
       lactose_g: 0
-      sorbitol_g: 0.053
-      mannitol_g: 1.035
+      sorbitol_g: 0.095
+      mannitol_g: 1.3
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

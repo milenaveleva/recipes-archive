@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ⅛ tsp cayenne pepper
@@ -129,18 +129,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 83
-    energyKj: 348
-    protein_g: 2.1
+    energyKcal: 76
+    energyKj: 319
+    protein_g: 2
     fat_g: 2.1
     satFat_g: 0.5
-    carbs_g: 15.1
-    fiber_g: 2.9
-    sugar_g: 4.2
+    carbs_g: 13.8
+    fiber_g: 2.7
+    sugar_g: 3.9
     sodium_mg: 39
-    availableCarb_g: 12
+    availableCarb_g: 11.1
   glycemic:
-    gi: 60
+    gi: 59
     gl: 7
     giBand: medium
     glBand: low
@@ -149,7 +149,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -161,21 +161,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.5
-    nr: 84.5
-    lim: 5
+    nrf: 85.7
+    nr: 91.3
+    lim: 5.6
     penalties:
-      satFat: 3
+      satFat: 3.4
       freeSugar: 0
-      sodium: 2
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "red potatoes"
-        pct: 38
+        pct: 37
       - name: "parsnips"
-        pct: 22
-      - name: "carrots"
-        pct: 15
+        pct: 21
+      - name: "extra virgin olive oil"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -188,22 +188,22 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 1.108
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.435
     ratios:
-      oligos: 0.772
+      oligos: 0.776
       fructose: 0.007
-      polyols: 0.301
+      polyols: 0.859
       lactose: 0.363
     perServing:
-      fructan_g: 0.148
+      fructan_g: 0.149
       gos_g: 0.006
       excessFructose_g: 0.001
       lactose_g: 0.363
-      sorbitol_g: 0
-      mannitol_g: 0.06
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -213,7 +213,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

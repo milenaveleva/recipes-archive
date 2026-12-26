@@ -81,14 +81,14 @@ ingredients:
     note: for frying
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1289
-    protein_g: 16.4
+    energyKcal: 302
+    energyKj: 1262
+    protein_g: 16.1
     fat_g: 10.8
     satFat_g: 2.5
     carbs_g: 35.9
@@ -117,17 +117,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.2
-    nr: 33
-    lim: 10.8
+    nrf: 22.1
+    nr: 33.3
+    lim: 11.2
     penalties:
-      satFat: 4
-      freeSugar: 5.3
-      sodium: 1.5
+      satFat: 4.2
+      freeSugar: 5.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 35
       - name: "egg"
         pct: 23
       - name: "extra virgin olive oil"
@@ -151,8 +151,8 @@ nutrition:
     vitB6: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 92.6
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 92.4
+    ultraProcessedPct: 7.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -178,6 +178,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

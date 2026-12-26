@@ -207,21 +207,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2281
-    protein_g: 20
+    energyKcal: 530
+    energyKj: 2217
+    protein_g: 19.7
     fat_g: 4.4
     satFat_g: 0.3
-    carbs_g: 113.8
+    carbs_g: 109.6
     fiber_g: 12.9
     sugar_g: 14.4
     sodium_mg: 367
-    availableCarb_g: 100.4
+    availableCarb_g: 96.3
   glycemic:
     gi: 41
-    gl: 41
+    gl: 39
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 18
@@ -239,21 +239,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.6
-    nr: 58.8
-    lim: 3.2
+    nrf: 57.1
+    nr: 60.3
+    lim: 3.3
     penalties:
-      satFat: 0.2
+      satFat: 0.3
       freeSugar: 0
-      sodium: 2.9
+      sodium: 3
     coverage: 0.71
     energySources:
       - name: "brown rice spaghetti"
         pct: 54
       - name: "brown lentils"
-        pct: 23
+        pct: 22
       - name: "crushed tomatoes"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -277,7 +277,7 @@ nutrition:
     choline: 13
     calcium: 13
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 88.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -285,11 +285,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.903
+    load: 23.896
     ratios:
       oligos: 21.2
       fructose: 4.623
-      polyols: 0.782
+      polyols: 0.767
       lactose: 0
     perServing:
       fructan_g: 3.862
@@ -297,12 +297,11 @@ nutrition:
       excessFructose_g: 0.694
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.139
+      mannitol_g: 0.136
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -30,7 +30,7 @@ ingredients:
     note: finely grated
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 80 ml lemon juice, freshly squeezed
@@ -106,16 +106,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2081
+    energyKcal: 520
+    energyKj: 2175
     protein_g: 5.9
     fat_g: 3.1
     satFat_g: 0.6
-    carbs_g: 118.1
+    carbs_g: 118
     fiber_g: 3
     sugar_g: 70.7
     sodium_mg: 69
-    availableCarb_g: 115.1
+    availableCarb_g: 115
   glycemic:
     gi: 61
     gl: 70
@@ -131,27 +131,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -14.7
-    nr: 14.8
-    lim: 29.5
+    nrf: -14.1
+    nr: 14.1
+    lim: 28.2
     penalties:
-      satFat: 0.6
-      freeSugar: 28.3
+      satFat: 0.5
+      freeSugar: 27.1
       sodium: 0.6
     coverage: 0.94
     energySources:
       - name: "raw honey"
-        pct: 26
+        pct: 27
       - name: "runny raw honey"
-        pct: 26
+        pct: 27
       - name: "gluten-free oat flour"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -175,10 +175,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.897
+    load: 29.894
     ratios:
-      oligos: 0.657
-      fructose: 29.568
+      oligos: 0.656
+      fructose: 29.566
       polyols: 0
       lactose: 0
     perServing:
@@ -195,7 +195,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

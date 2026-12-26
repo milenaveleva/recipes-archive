@@ -125,24 +125,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1468
-    protein_g: 11.5
-    fat_g: 3
-    satFat_g: 0.6
-    carbs_g: 71.9
-    fiber_g: 4.7
-    sugar_g: 6.6
-    sodium_mg: 671
-    availableCarb_g: 67.2
+    energyKcal: 334
+    energyKj: 1399
+    protein_g: 10.9
+    fat_g: 2.7
+    satFat_g: 0.5
+    carbs_g: 68.9
+    fiber_g: 4.5
+    sugar_g: 6.4
+    sodium_mg: 670
+    availableCarb_g: 64.3
   glycemic:
-    gi: 73
-    gl: 49
+    gi: 72
+    gl: 47
     giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 1
@@ -157,13 +157,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 33.4
-    lim: 9.4
+    nrf: 25.1
+    nr: 35.2
+    lim: 10.1
     penalties:
       satFat: 0.8
-      freeSugar: 0.3
-      sodium: 8.3
+      freeSugar: 0.5
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "millet"
@@ -173,7 +173,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 78
+    copper: 77
     manganese: 67
     niacin: 31
     thiamin: 25
@@ -186,10 +186,10 @@ nutrition:
     vitB6: 17
     iron: 17
     pantothenicAcid: 16
-    vitC: 11
-    potassium: 11
+    vitC: 13
+    potassium: 13
   processing:
-    minimallyProcessedPct: 94.5
+    minimallyProcessedPct: 94.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -197,15 +197,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.079
+    load: 9.119
     ratios:
-      oligos: 7.888
+      oligos: 7.927
       fructose: 2.377
-      polyols: 0.005
+      polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 1.629
-      gos_g: 0.105
+      fructan_g: 1.632
+      gos_g: 0.11
       excessFructose_g: 0.357
       lactose_g: 0
       sorbitol_g: 0.001
@@ -216,10 +216,12 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -114,8 +114,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1196
+    energyKcal: 298
+    energyKj: 1247
     protein_g: 3.9
     fat_g: 15.3
     satFat_g: 4
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.4
-    nr: 20.3
-    lim: 15.8
+    nrf: 4.2
+    nr: 19.4
+    lim: 15.2
     penalties:
-      satFat: 6.9
-      freeSugar: 7.3
-      sodium: 1.6
+      satFat: 6.6
+      freeSugar: 7
+      sodium: 1.5
     coverage: 0.78
     energySources:
       - name: "semisweet chocolate chips"
-        pct: 31
+        pct: 33
       - name: "canola oil"
-        pct: 24
-      - name: "brown rice flour"
         pct: 23
+      - name: "brown rice flour"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -168,8 +168,8 @@ nutrition:
     magnesium: 14
     vitE: 11
   processing:
-    minimallyProcessedPct: 67.6
-    ultraProcessedPct: 32.4
+    minimallyProcessedPct: 65.6
+    ultraProcessedPct: 34.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

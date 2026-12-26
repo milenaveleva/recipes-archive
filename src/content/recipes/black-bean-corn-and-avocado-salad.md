@@ -176,19 +176,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2256
-    protein_g: 24.1
-    fat_g: 22.4
-    satFat_g: 5.1
-    carbs_g: 70.2
-    fiber_g: 19.5
-    sugar_g: 15.8
+    energyKcal: 530
+    energyKj: 2217
+    protein_g: 23.7
+    fat_g: 22.3
+    satFat_g: 5
+    carbs_g: 69
+    fiber_g: 20.5
+    sugar_g: 15.4
     sodium_mg: 62
-    availableCarb_g: 50.1
+    availableCarb_g: 47.9
   glycemic:
     gi: 42
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
@@ -196,7 +196,7 @@ nutrition:
     measuredGiPct: 46
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 0.99
@@ -208,21 +208,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.2
-    nr: 80
-    lim: 5.8
+    nrf: 75.7
+    nr: 81.6
+    lim: 5.9
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0.6
       sodium: 0.5
     coverage: 0.99
     energySources:
       - name: "frozen corn"
         pct: 24
-      - name: "black beans"
-        pct: 22
       - name: "avocados"
-        pct: 22
+        pct: 23
+      - name: "black beans"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -230,15 +230,15 @@ nutrition:
     vitK: 141
     copper: 72
     manganese: 71
-    folate: 62
+    folate: 60
     riboflavin: 48
-    magnesium: 45
     vitB6: 44
+    magnesium: 44
     pantothenicAcid: 42
     phosphorus: 42
     thiamin: 39
-    niacin: 35
-    potassium: 34
+    niacin: 34
+    potassium: 33
     iron: 30
     zinc: 30
     vitA: 23
@@ -255,17 +255,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.234
+    load: 14.661
     ratios:
       oligos: 11.094
       fructose: 1.071
       polyols: 3.612
-      lactose: 1.597
+      lactose: 2.45
     perServing:
       fructan_g: 1.978
       gos_g: 0.575
       excessFructose_g: 0.161
-      lactose_g: 1.597
+      lactose_g: 2.45
       sorbitol_g: 0.722
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

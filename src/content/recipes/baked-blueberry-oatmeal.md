@@ -81,7 +81,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 60
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 148 g blueberries
@@ -126,16 +126,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2222
-    protein_g: 31.3
-    fat_g: 18.6
+    energyKcal: 540
+    energyKj: 2261
+    protein_g: 31
+    fat_g: 18.3
     satFat_g: 2
-    carbs_g: 68.5
-    fiber_g: 8.2
+    carbs_g: 67
+    fiber_g: 8.1
     sugar_g: 31.6
     sodium_mg: 410
-    availableCarb_g: 60.3
+    availableCarb_g: 59
   glycemic:
     gi: 52
     gl: 31
@@ -155,57 +155,58 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.1
-    nr: 46.5
-    lim: 6.4
+    nrf: 38.6
+    nr: 44.8
+    lim: 6.2
     penalties:
-      satFat: 1.9
+      satFat: 1.8
       freeSugar: 1.1
-      sodium: 3.4
+      sodium: 3.3
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 22
       - name: "hemp seeds"
-        pct: 21
+        pct: 22
+      - name: "rolled oats"
+        pct: 19
       - name: "pea protein powder"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 97
-    copper: 67
-    magnesium: 54
-    iron: 51
-    phosphorus: 44
-    thiamin: 33
-    zinc: 24
-    niacin: 19
+    manganese: 132
+    copper: 78
+    magnesium: 53
+    phosphorus: 51
+    iron: 49
+    thiamin: 41
+    zinc: 31
+    niacin: 21
     calcium: 19
-    vitB6: 14
+    vitB6: 17
     potassium: 14
     vitK: 13
+    pantothenicAcid: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 73.4
-    ultraProcessedPct: 26.6
+    minimallyProcessedPct: 73.3
+    ultraProcessedPct: 26.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.897
+    load: 3.943
     ratios:
-      oligos: 2.752
-      fructose: 1.827
+      oligos: 2.796
+      fructose: 1.83
       polyols: 0.451
       lactose: 0.014
     perServing:
-      fructan_g: 0.396
-      gos_g: 0.409
+      fructan_g: 0.411
+      gos_g: 0.406
       excessFructose_g: 0.274
       lactose_g: 0.014
       sorbitol_g: 0.09
@@ -224,8 +225,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

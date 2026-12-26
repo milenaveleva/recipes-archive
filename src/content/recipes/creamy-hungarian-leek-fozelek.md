@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 25 g whole-wheat flour
@@ -148,19 +148,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1189
-    protein_g: 7.6
-    fat_g: 9.2
-    satFat_g: 1.2
-    carbs_g: 45.4
-    fiber_g: 6.2
-    sugar_g: 8.8
+    energyKcal: 267
+    energyKj: 1116
+    protein_g: 7.3
+    fat_g: 9.1
+    satFat_g: 1.3
+    carbs_g: 41.8
+    fiber_g: 5.9
+    sugar_g: 8.2
     sodium_mg: 468
-    availableCarb_g: 39.1
+    availableCarb_g: 35.9
   glycemic:
-    gi: 66
-    gl: 26
+    gi: 65
+    gl: 23
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -173,39 +173,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 55.2
-    nr: 64.7
-    lim: 9.5
+    nrf: 57.6
+    nr: 67.9
+    lim: 10.3
     penalties:
-      satFat: 2.1
+      satFat: 2.4
       freeSugar: 0.2
-      sodium: 7.2
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "leeks"
-        pct: 32
+        pct: 31
       - name: "waxy potatoes"
-        pct: 20
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 119
+    vitK: 118
     manganese: 55
     copper: 41
     vitC: 39
     vitB6: 37
     iron: 26
     folate: 24
-    vitE: 22
+    vitE: 21
     magnesium: 19
     vitA: 16
     thiamin: 16
@@ -214,7 +214,7 @@ nutrition:
     phosphorus: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 7.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -222,15 +222,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 53.389
+    load: 53.394
     ratios:
-      oligos: 51.317
+      oligos: 51.322
       fructose: 4.053
       polyols: 0
       lactose: 0.09
     perServing:
       fructan_g: 9.88
-      gos_g: 0.447
+      gos_g: 0.448
       excessFructose_g: 0.608
       lactose_g: 0.09
       sorbitol_g: 0
@@ -242,10 +242,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

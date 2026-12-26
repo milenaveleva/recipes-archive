@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried oregano
@@ -111,23 +111,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 384
-    energyKj: 1607
-    protein_g: 17.4
+    energyKj: 1605
+    protein_g: 16.9
     fat_g: 19.4
-    satFat_g: 7.1
-    carbs_g: 41.7
+    satFat_g: 7.3
+    carbs_g: 40.9
     fiber_g: 9.9
-    sugar_g: 13.2
+    sugar_g: 12.9
     sodium_mg: 881
-    availableCarb_g: 30.3
+    availableCarb_g: 29.5
   glycemic:
-    gi: 27
+    gi: 26
     gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: -2
@@ -135,28 +135,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 9
     band: excellent
-    nrf: 96.6
-    nr: 115.8
-    lim: 19.2
+    nrf: 95.8
+    nr: 115.3
+    lim: 19.4
     penalties:
-      satFat: 9.2
+      satFat: 9.5
       freeSugar: 0
       sodium: 10
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 27
+        pct: 26
       - name: "feta"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,7 +167,7 @@ nutrition:
     manganese: 48
     riboflavin: 47
     folate: 37
-    vitE: 35
+    vitE: 34
     vitA: 33
     thiamin: 26
     zinc: 26
@@ -181,7 +181,7 @@ nutrition:
     selenium: 20
     vitB12: 15
   processing:
-    minimallyProcessedPct: 65.3
+    minimallyProcessedPct: 64.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -206,7 +206,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

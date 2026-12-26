@@ -34,7 +34,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 49.2844044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 70 g runny honey
@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 50
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
   - raw: 2 tsp baking soda
@@ -90,16 +90,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 251
+    energyKcal: 250
     energyKj: 1048
-    protein_g: 5.1
+    protein_g: 5
     fat_g: 10.7
     satFat_g: 3.6
-    carbs_g: 36
-    fiber_g: 4.4
+    carbs_g: 35.7
+    fiber_g: 4.3
     sugar_g: 14.2
     sodium_mg: 269
-    availableCarb_g: 31.6
+    availableCarb_g: 31.4
   glycemic:
     gi: 55
     gl: 17
@@ -121,50 +121,50 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.5
+    nrf: 11.2
     nr: 29.7
-    lim: 18.3
+    lim: 18.4
     penalties:
-      satFat: 7.1
+      satFat: 7.3
       freeSugar: 6.5
       sodium: 4.7
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 24
+        pct: 23
       - name: "whole-grain spelt flour"
         pct: 21
       - name: "bananas"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 25
-    manganese: 16
+    copper: 27
+    manganese: 22
     magnesium: 14
     iron: 13
-    vitB6: 11
+    vitB6: 12
   processing:
-    minimallyProcessedPct: 76.1
-    ultraProcessedPct: 23.9
+    minimallyProcessedPct: 77
+    ultraProcessedPct: 23
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.242
+    load: 3.28
     ratios:
-      oligos: 1.625
+      oligos: 1.632
       fructose: 2.43
-      polyols: 0
+      polyols: 0.034
       lactose: 0
     perServing:
-      fructan_g: 0.326
+      fructan_g: 0.328
       gos_g: 0.08
       excessFructose_g: 0.364
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.007
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -173,13 +173,15 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

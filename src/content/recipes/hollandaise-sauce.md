@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 148.5
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 3 egg yolks
@@ -90,15 +90,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1559
+    energyKcal: 377
+    energyKj: 1575
     protein_g: 2.1
     fat_g: 40.5
-    satFat_g: 6.4
-    carbs_g: 1
+    satFat_g: 7
+    carbs_g: 0.9
     fiber_g: 0
     sugar_g: 0.3
-    sodium_mg: 48
+    sodium_mg: 47
     availableCarb_g: 0.9
   glycemic:
     gi: 10
@@ -110,35 +110,35 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 5.8
-    nr: 14.9
-    lim: 9.2
+    nrf: 6
+    nr: 15.9
+    lim: 9.9
     penalties:
-      satFat: 8.5
+      satFat: 9.3
       freeSugar: 0.1
-      sodium: 0.6
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 88
+        pct: 89
       - name: "egg yolks"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 38
-    vitK: 19
+    vitE: 43
+    vitK: 18
     choline: 15
     selenium: 13
   processing:
@@ -150,7 +150,7 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.141
+    load: 0.142
     ratios:
       oligos: 0.118
       fructose: 0.037
@@ -168,7 +168,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

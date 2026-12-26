@@ -44,19 +44,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1776
+    energyKcal: 428
+    energyKj: 1792
     protein_g: 28.2
     fat_g: 11
     satFat_g: 1.6
-    carbs_g: 61.5
+    carbs_g: 58.9
     fiber_g: 9.6
-    sugar_g: 3.4
+    sugar_g: 3.3
     sodium_mg: 16
-    availableCarb_g: 51.8
+    availableCarb_g: 49.2
   glycemic:
-    gi: 49
-    gl: 25
+    gi: 48
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
@@ -64,7 +64,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -75,8 +75,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.8
-    nr: 50.9
+    nrf: 48.4
+    nr: 50.4
     lim: 2
     penalties:
       satFat: 1.9
@@ -85,9 +85,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 66
+        pct: 64
       - name: "extra-firm tofu"
-        pct: 34
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -106,7 +106,7 @@ nutrition:
     vitB6: 16
     pantothenicAcid: 15
   processing:
-    minimallyProcessedPct: 66.3
+    minimallyProcessedPct: 64.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -133,6 +133,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

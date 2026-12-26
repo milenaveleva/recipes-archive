@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1729
+    energyKcal: 403
+    energyKj: 1685
     protein_g: 34.7
     fat_g: 4.5
     satFat_g: 1.1
@@ -126,17 +126,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 38.7
-    lim: 19.9
+    nrf: 19.3
+    nr: 39.7
+    lim: 20.4
     penalties:
       satFat: 1.4
       freeSugar: 0.3
-      sodium: 18.2
+      sodium: 18.7
     coverage: 0.85
     energySources:
       - name: "whole-wheat baguette"
-        pct: 58
+        pct: 57
       - name: "sliced smoked salmon"
         pct: 18
       - name: "light cottage cheese"
@@ -159,7 +159,7 @@ nutrition:
     potassium: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 7
+    minimallyProcessedPct: 7.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

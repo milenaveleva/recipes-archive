@@ -31,7 +31,7 @@ ingredients:
     note: divided
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: 1½ tbsp extra virgin olive oil
@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp basil, fresh, finely chopped
@@ -92,11 +92,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 488
+    energyKcal: 125
+    energyKj: 522
     protein_g: 2.4
     fat_g: 7.2
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 13.4
     fiber_g: 1.5
     sugar_g: 4.5
@@ -112,7 +112,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -124,21 +124,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.6
-    nr: 30.7
-    lim: 5.1
+    nrf: 24.1
+    nr: 29.3
+    lim: 5.2
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "sweet corn"
-        pct: 53
+        pct: 55
       - name: "garlic-infused olive oil"
-        pct: 34
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -170,7 +170,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

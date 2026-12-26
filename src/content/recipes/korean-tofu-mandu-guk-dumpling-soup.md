@@ -104,14 +104,14 @@ nutrition:
   perServing:
     energyKcal: 261
     energyKj: 1094
-    protein_g: 13.4
+    protein_g: 13.3
     fat_g: 7.8
     satFat_g: 1.3
-    carbs_g: 36
-    fiber_g: 2.5
-    sugar_g: 4
+    carbs_g: 35.7
+    fiber_g: 2.4
+    sugar_g: 3.9
     sodium_mg: 1411
-    availableCarb_g: 33.5
+    availableCarb_g: 33.3
   glycemic:
     gi: 48
     gl: 16
@@ -134,8 +134,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 42.1
+    nrf: 15
+    nr: 42
     lim: 26.9
     penalties:
       satFat: 2.5
@@ -144,11 +144,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "wonton wrappers"
-        pct: 56
+        pct: 54
       - name: "tofu"
-        pct: 20
+        pct: 22
       - name: "sesame oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,24 +169,24 @@ nutrition:
     zinc: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 17.4
-    ultraProcessedPct: 55.6
+    minimallyProcessedPct: 17.3
+    ultraProcessedPct: 53.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.297
+    load: 8.294
     ratios:
-      oligos: 8.185
-      fructose: 0.15
+      oligos: 8.195
+      fructose: 0.125
       polyols: 0.074
       lactose: 0
     perServing:
       fructan_g: 1.546
-      gos_g: 0.208
-      excessFructose_g: 0.023
+      gos_g: 0.21
+      excessFructose_g: 0.019
       lactose_g: 0
       sorbitol_g: 0.015
       mannitol_g: 0
@@ -194,7 +194,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

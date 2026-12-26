@@ -98,7 +98,7 @@ ingredients:
     note: for the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -114,11 +114,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1997
-    protein_g: 26.5
+    energyKcal: 464
+    energyKj: 1942
+    protein_g: 26.1
     fat_g: 23.9
-    satFat_g: 10.8
+    satFat_g: 10.9
     carbs_g: 38.9
     fiber_g: 5.3
     sugar_g: 5.8
@@ -146,17 +146,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 41.7
-    lim: 19.2
+    nrf: 22.9
+    nr: 42.7
+    lim: 19.8
     penalties:
-      satFat: 11.3
+      satFat: 11.7
       freeSugar: 1.2
-      sodium: 6.7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-grain sourdough bread"
-        pct: 40
+        pct: 39
       - name: "trappista cheese"
         pct: 31
       - name: "eggs"
@@ -184,8 +184,8 @@ nutrition:
     vitB6: 18
     folate: 17
   processing:
-    minimallyProcessedPct: 21.2
-    ultraProcessedPct: 47.9
+    minimallyProcessedPct: 21.5
+    ultraProcessedPct: 47.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

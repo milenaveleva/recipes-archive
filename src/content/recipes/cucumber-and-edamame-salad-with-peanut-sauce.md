@@ -138,51 +138,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2169
-    protein_g: 25.7
-    fat_g: 35.1
+    energyKcal: 532
+    energyKj: 2228
+    protein_g: 24.7
+    fat_g: 34.6
     satFat_g: 6.5
-    carbs_g: 35.5
-    fiber_g: 9.2
-    sugar_g: 19.2
+    carbs_g: 35
+    fiber_g: 8.9
+    sugar_g: 19
     sodium_mg: 437
-    availableCarb_g: 26.3
+    availableCarb_g: 26
   glycemic:
-    gi: 36
+    gi: 37
     gl: 10
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 34
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 47.2
-    lim: 13.4
+    nrf: 32.4
+    nr: 45.4
+    lim: 12.9
     penalties:
-      satFat: 6.3
-      freeSugar: 3.4
-      sodium: 3.7
+      satFat: 6.1
+      freeSugar: 3.3
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 55
+        pct: 57
       - name: "shelled edamame"
-        pct: 19
+        pct: 17
       - name: "salted roasted peanuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,12 +201,12 @@ nutrition:
     vitB6: 27
     pantothenicAcid: 26
     zinc: 26
+    thiamin: 21
     potassium: 21
-    thiamin: 20
     iron: 19
     choline: 17
   processing:
-    minimallyProcessedPct: 85.3
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -214,28 +214,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.269
+    load: 6.904
     ratios:
       oligos: 2.563
-      fructose: 5.517
-      polyols: 0.471
+      fructose: 5.5
+      polyols: 0.122
       lactose: 0
     perServing:
       fructan_g: 0.428
       gos_g: 0.337
-      excessFructose_g: 0.828
+      excessFructose_g: 0.825
       lactose_g: 0
       sorbitol_g: 0.019
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -160,19 +160,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 711
-    energyKj: 2976
-    protein_g: 35
+    energyKcal: 688
+    energyKj: 2881
+    protein_g: 34.9
     fat_g: 20.8
     satFat_g: 2.8
-    carbs_g: 101.3
+    carbs_g: 97.8
     fiber_g: 14.9
     sugar_g: 13.2
     sodium_mg: 1093
-    availableCarb_g: 86.3
+    availableCarb_g: 82.8
   glycemic:
-    gi: 64
-    gl: 55
+    gi: 63
+    gl: 52
     giBand: medium
     glBand: high
     glBasis: meal
@@ -185,28 +185,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
-    nr: 46.5
-    lim: 11.1
+    nrf: 35.9
+    nr: 47.3
+    lim: 11.4
     penalties:
-      satFat: 1.9
-      freeSugar: 2.4
-      sodium: 6.7
+      satFat: 2
+      freeSugar: 2.5
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 49
       - name: "plain firm tofu"
-        pct: 18
+        pct: 20
       - name: "sunflower oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -222,13 +222,13 @@ nutrition:
     iron: 41
     niacin: 38
     vitB6: 30
-    vitE: 27
     riboflavin: 25
     folate: 23
+    vitE: 22
     pantothenicAcid: 19
     potassium: 19
   processing:
-    minimallyProcessedPct: 79.4
+    minimallyProcessedPct: 77.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -236,16 +236,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.731
+    load: 23.723
     ratios:
-      oligos: 21.8
-      fructose: 3.858
+      oligos: 21.801
+      fructose: 3.841
       polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 4.269
       gos_g: 0.691
-      excessFructose_g: 0.579
+      excessFructose_g: 0.576
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0

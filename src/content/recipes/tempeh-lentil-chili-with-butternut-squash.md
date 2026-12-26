@@ -39,7 +39,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 48 g spring onion greens, finely chopped
@@ -168,53 +168,53 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 909
-    protein_g: 15.2
+    energyKcal: 230
+    energyKj: 962
+    protein_g: 15.1
     fat_g: 8.2
-    satFat_g: 1.1
-    carbs_g: 25.4
+    satFat_g: 1.2
+    carbs_g: 28.1
     fiber_g: 8.2
-    sugar_g: 6.6
+    sugar_g: 6.1
     sodium_mg: 201
-    availableCarb_g: 17.2
+    availableCarb_g: 19.9
   glycemic:
-    gi: 28
+    gi: 26
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 38
   nutriScore:
     grade: A
-    points: -7
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 81.7
-    nr: 88.3
-    lim: 6.6
+    nrf: 76.8
+    nr: 83.1
+    lim: 6.3
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 0
-      sodium: 4
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 46
+        pct: 50
       - name: "canned crushed tomatoes"
         pct: 15
       - name: "lentils"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -236,7 +236,7 @@ nutrition:
     folate: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 39
+    minimallyProcessedPct: 35.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -244,25 +244,26 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.182
+    load: 5.714
     ratios:
-      oligos: 1.599
+      oligos: 1.6
       fructose: 2.43
-      polyols: 1.953
+      polyols: 2.484
       lactose: 0
     perServing:
       fructan_g: 0.267
       gos_g: 0.106
       excessFructose_g: 0.364
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.389
+      sorbitol_g: 0.014
+      mannitol_g: 0.483
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

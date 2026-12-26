@@ -91,8 +91,8 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
-    fdcId: 171413
+    grams: 27
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp honey
@@ -129,10 +129,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1901
+    energyKcal: 435
+    energyKj: 1819
     protein_g: 14.6
-    fat_g: 19.6
+    fat_g: 18.1
     satFat_g: 3.8
     carbs_g: 59.6
     fiber_g: 10.6
@@ -161,26 +161,26 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.2
-    nr: 60.9
-    lim: 11.7
+    nrf: 51.5
+    nr: 63.7
+    lim: 12.3
     penalties:
-      satFat: 4.2
-      freeSugar: 3
-      sodium: 4.5
+      satFat: 4.4
+      freeSugar: 3.1
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "plain yogurt"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 101
     manganese: 101
+    vitK: 100
     vitC: 85
     copper: 41
     vitB6: 37
@@ -194,7 +194,7 @@ nutrition:
     riboflavin: 25
     zinc: 25
     niacin: 24
-    iron: 23
+    iron: 22
     potassium: 20
     choline: 17
     vitA: 14
@@ -208,15 +208,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.01
+    load: 34.02
     ratios:
-      oligos: 12.916
+      oligos: 12.937
       fructose: 5.489
       polyols: 21.176
       lactose: 1.773
     perServing:
-      fructan_g: 2.584
-      gos_g: 0.236
+      fructan_g: 2.586
+      gos_g: 0.238
       excessFructose_g: 0.823
       lactose_g: 1.773
       sorbitol_g: 0.01

@@ -54,24 +54,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1174
-    protein_g: 4.4
-    fat_g: 5.9
+    energyKcal: 267
+    energyKj: 1118
+    protein_g: 4.2
+    fat_g: 5.8
     satFat_g: 4
-    carbs_g: 52.7
-    fiber_g: 2.5
-    sugar_g: 10.6
+    carbs_g: 50.8
+    fiber_g: 2.4
+    sugar_g: 10.5
     sodium_mg: 120
-    availableCarb_g: 50.2
+    availableCarb_g: 48.4
   glycemic:
     gi: 62
-    gl: 31
+    gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: 0
@@ -85,21 +85,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.1
-    nr: 18.5
-    lim: 13.4
+    nrf: 5.2
+    nr: 19.2
+    lim: 14
     penalties:
-      satFat: 7.1
-      freeSugar: 4.4
-      sodium: 1.9
+      satFat: 7.4
+      freeSugar: 4.6
+      sodium: 2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 65
+        pct: 63
       - name: "coconut milk drink"
-        pct: 23
+        pct: 24
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -109,13 +109,13 @@ nutrition:
     thiamin: 18
     magnesium: 17
     selenium: 16
-    folate: 15
     vitB6: 14
+    folate: 14
     phosphorus: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 76
+    ultraProcessedPct: 24
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -140,7 +140,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

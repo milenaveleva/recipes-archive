@@ -116,24 +116,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1668
+    energyKcal: 390
+    energyKj: 1633
     protein_g: 23.8
     fat_g: 13.4
     satFat_g: 4
-    carbs_g: 48.9
+    carbs_g: 47.1
     fiber_g: 7
     sugar_g: 5.6
     sodium_mg: 185
-    availableCarb_g: 41.9
+    availableCarb_g: 40.1
   glycemic:
-    gi: 45
-    gl: 19
+    gi: 44
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: 0
@@ -148,13 +148,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 50.1
-    lim: 7
+    nrf: 44.1
+    nr: 51.2
+    lim: 7.1
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0
-      sodium: 2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (elbow macaroni)"
@@ -194,15 +194,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.072
+    load: 6.071
     ratios:
-      oligos: 5.13
+      oligos: 5.129
       fructose: 1.858
       polyols: 0.012
       lactose: 0.014
     perServing:
       fructan_g: 1.021
-      gos_g: 0.084
+      gos_g: 0.085
       excessFructose_g: 0.279
       lactose_g: 0.014
       sorbitol_g: 0.002
@@ -211,7 +211,6 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

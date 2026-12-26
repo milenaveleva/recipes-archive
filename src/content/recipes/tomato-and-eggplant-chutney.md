@@ -62,11 +62,11 @@ ingredients:
     cooking: boiled
   - raw: 3 tbsp garlic-infused olive oil
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 40.5
-    milliliters: 44.3604
-    fdcId: 171413
+    grams: 54.8
+    milliliters: 60
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp dried chilli flakes (optional)
@@ -81,27 +81,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 34
-    energyKj: 143
-    protein_g: 0.4
-    fat_g: 1.2
+    energyKcal: 38
+    energyKj: 158
+    protein_g: 0.3
+    fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 6.2
-    fiber_g: 0.7
-    sugar_g: 5.4
+    carbs_g: 6
+    fiber_g: 0.6
+    sugar_g: 5.3
     sodium_mg: 1
-    availableCarb_g: 5.5
+    availableCarb_g: 5.3
   glycemic:
-    gi: 50
+    gi: 51
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 77
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.2
-    nr: 55.8
-    lim: 26.5
+    nrf: 26.4
+    nr: 51.5
+    lim: 25.1
     penalties:
-      satFat: 2.5
-      freeSugar: 24
+      satFat: 3.2
+      freeSugar: 21.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
         pct: 44
       - name: "garlic-infused olive oil"
-        pct: 26
+        pct: 33
       - name: "roma tomatoes"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -138,18 +138,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.527
+    load: 2.61
     ratios:
       oligos: 0.311
-      fructose: 2.315
-      polyols: 0.056
+      fructose: 2.454
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.059
       gos_g: 0.003
-      excessFructose_g: 0.347
+      excessFructose_g: 0.368
       lactose_g: 0
-      sorbitol_g: 0.011
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -157,6 +157,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

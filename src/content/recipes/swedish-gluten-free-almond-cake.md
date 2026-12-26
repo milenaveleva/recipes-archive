@@ -99,16 +99,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 977
-    protein_g: 10
+    energyKcal: 234
+    energyKj: 979
+    protein_g: 9.9
     fat_g: 15.2
     satFat_g: 2.7
-    carbs_g: 15.4
+    carbs_g: 15.2
     fiber_g: 2.1
     sugar_g: 7.9
     sodium_mg: 51
-    availableCarb_g: 13.2
+    availableCarb_g: 13.1
   glycemic:
     gi: 47
     gl: 6
@@ -116,7 +116,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 62
   nutriScore:
     grade: B
     points: 2
@@ -124,23 +124,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 43.5
+    nrf: 32.5
+    nr: 43.4
     lim: 10.9
     penalties:
-      satFat: 5.9
+      satFat: 5.8
       freeSugar: 4.1
       sodium: 1
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 54
+        pct: 55
       - name: "semi-fat quark"
         pct: 11
       - name: "egg yolks"
@@ -156,8 +156,8 @@ nutrition:
     selenium: 13
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 90.8
-    ultraProcessedPct: 9.2
+    minimallyProcessedPct: 90.9
+    ultraProcessedPct: 9.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp honey, to serve
@@ -89,11 +89,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1392
-    protein_g: 19.5
+    energyKcal: 339
+    energyKj: 1416
+    protein_g: 19.4
     fat_g: 14.2
-    satFat_g: 2.6
+    satFat_g: 2.7
     carbs_g: 34.9
     fiber_g: 5.9
     sugar_g: 14.9
@@ -120,21 +120,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36
-    nr: 50.6
-    lim: 14.6
+    nrf: 35
+    nr: 49.5
+    lim: 14.4
     penalties:
       satFat: 3.9
-      freeSugar: 7.9
+      freeSugar: 7.7
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 30
+        pct: 32
       - name: "slice whole-wheat bread"
-        pct: 30
+        pct: 28
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,30 +149,30 @@ nutrition:
     zinc: 19
     riboflavin: 15
     niacin: 14
-    folate: 13
     vitE: 12
     vitB6: 12
+    folate: 12
   processing:
-    minimallyProcessedPct: 32.2
-    ultraProcessedPct: 37.5
+    minimallyProcessedPct: 32.9
+    ultraProcessedPct: 35.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.169
+    load: 9.171
     ratios:
       oligos: 2.471
       fructose: 7.931
-      polyols: 0.001
+      polyols: 0.003
       lactose: 0.004
     perServing:
       fructan_g: 0.221
       gos_g: 0.52
       excessFructose_g: 1.19
       lactose_g: 0.004
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -180,11 +180,13 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -134,19 +134,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2090
-    protein_g: 15.5
-    fat_g: 17.1
+    energyKcal: 491
+    energyKj: 2053
+    protein_g: 15.2
+    fat_g: 17
     satFat_g: 1.9
-    carbs_g: 79.1
-    fiber_g: 13.3
-    sugar_g: 13.3
+    carbs_g: 75.8
+    fiber_g: 13.2
+    sugar_g: 12.6
     sodium_mg: 24
-    availableCarb_g: 65.7
+    availableCarb_g: 62.6
   glycemic:
     gi: 43
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
@@ -159,15 +159,15 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 7
     band: high
-    nrf: 66
-    nr: 68.4
+    nrf: 65.1
+    nr: 67.5
     lim: 2.4
     penalties:
       satFat: 2.2
@@ -178,7 +178,7 @@ nutrition:
       - name: "whole-wheat tarhonya (egg barley pasta)"
         pct: 56
       - name: "sunflower oil"
-        pct: 24
+        pct: 25
       - name: "onions"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,7 +189,7 @@ nutrition:
     selenium: 115
     vitK: 64
     copper: 60
-    vitE: 46
+    vitE: 37
     niacin: 36
     vitB6: 35
     magnesium: 34
@@ -211,14 +211,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.697
+    load: 18.691
     ratios:
-      oligos: 16.454
+      oligos: 16.448
       fructose: 4.362
-      polyols: 0.124
+      polyols: 0.125
       lactose: 0
     perServing:
-      fructan_g: 3.161
+      fructan_g: 3.16
       gos_g: 0.185
       excessFructose_g: 0.654
       lactose_g: 0
@@ -228,13 +228,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

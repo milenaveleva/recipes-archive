@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 500 g new potatoes
@@ -98,18 +98,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2372
-    protein_g: 46.6
-    fat_g: 27.1
-    satFat_g: 4.4
+    energyKcal: 536
+    energyKj: 2242
+    protein_g: 44.6
+    fat_g: 24.5
+    satFat_g: 4.1
     carbs_g: 35.8
     fiber_g: 2.8
     sugar_g: 1.9
     sodium_mg: 117
     availableCarb_g: 33
   glycemic:
-    gi: 51
+    gi: 52
     gl: 17
     giBand: low
     glBand: low
@@ -123,27 +123,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 40.8
-    nr: 45.7
+    nrf: 43
+    nr: 47.9
     lim: 4.9
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 0.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
-        pct: 50
+        pct: 47
       - name: "new potatoes"
-        pct: 28
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,8 +155,8 @@ nutrition:
     vitC: 40
     thiamin: 28
     magnesium: 28
+    vitE: 26
     vitD: 25
-    vitE: 24
     folate: 17
     riboflavin: 16
     zinc: 15
@@ -191,7 +191,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

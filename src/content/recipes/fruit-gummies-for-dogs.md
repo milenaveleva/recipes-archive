@@ -81,14 +81,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 36.6
-    lim: 23.5
+    nrf: 13
+    nr: 36.4
+    lim: 23.4
     penalties:
       satFat: 0.1
-      freeSugar: 21.3
+      freeSugar: 21.2
       sodium: 2
-    coverage: 1
+    coverage: 0.89
     energySources:
       - name: "fruit juice"
         pct: 51
@@ -97,7 +97,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 49
+    minimallyProcessedPct: 48.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -105,25 +105,24 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.285
+    load: 0.29
     ratios:
       oligos: 0
       fructose: 0.244
-      polyols: 0.041
+      polyols: 0.046
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 0.097
       lactose_g: 0
-      sorbitol_g: 0.008
+      sorbitol_g: 0.009
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

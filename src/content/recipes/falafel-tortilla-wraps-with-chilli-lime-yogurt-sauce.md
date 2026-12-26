@@ -82,7 +82,7 @@ ingredients:
     milliliters: 1000
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.06
+    eatenFraction: 0.016
     cooking: fried
   - raw: 1 tsp cayenne pepper
     group: Falafel
@@ -179,16 +179,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1085
-    protein_g: 9.5
-    fat_g: 10.7
-    satFat_g: 2.5
-    carbs_g: 32.7
+    energyKcal: 212
+    energyKj: 887
+    protein_g: 9.3
+    fat_g: 6.6
+    satFat_g: 2
+    carbs_g: 32
     fiber_g: 6.6
-    sugar_g: 4.7
+    sugar_g: 4.6
     sodium_mg: 220
-    availableCarb_g: 26.1
+    availableCarb_g: 25.4
   glycemic:
     gi: 47
     gl: 12
@@ -196,7 +196,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 47
   nutriScore:
     grade: A
     points: 0
@@ -204,28 +204,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
-    nr: 41.7
-    lim: 8.9
+    nrf: 35.4
+    nr: 45.3
+    lim: 10
     penalties:
-      satFat: 4.7
-      freeSugar: 0.5
-      sodium: 3.7
+      satFat: 4.8
+      freeSugar: 0.6
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 36
+        pct: 41
       - name: "whole-wheat tortillas"
-        pct: 36
+        pct: 41
       - name: "sunflower oil"
-        pct: 19
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -234,7 +234,6 @@ nutrition:
     folate: 28
     copper: 24
     selenium: 23
-    vitE: 20
     phosphorus: 15
     vitB6: 14
     riboflavin: 13
@@ -244,7 +243,7 @@ nutrition:
     niacin: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 63.5
+    minimallyProcessedPct: 58.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -252,17 +251,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.658
+    load: 6.732
     ratios:
-      oligos: 6.496
+      oligos: 6.497
       fructose: 0.046
       polyols: 0.004
-      lactose: 0.274
+      lactose: 0.42
     perServing:
       fructan_g: 1.145
       gos_g: 0.47
       excessFructose_g: 0.007
-      lactose_g: 0.274
+      lactose_g: 0.42
       sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -104,24 +104,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1430
-    protein_g: 24.4
+    energyKcal: 335
+    energyKj: 1403
+    protein_g: 24.3
     fat_g: 13.3
-    satFat_g: 2.8
-    carbs_g: 33.6
-    fiber_g: 4.7
-    sugar_g: 12.6
+    satFat_g: 2.9
+    carbs_g: 31.9
+    fiber_g: 4.5
+    sugar_g: 12.4
     sodium_mg: 450
-    availableCarb_g: 28.9
+    availableCarb_g: 27.5
   glycemic:
-    gi: 54
-    gl: 16
+    gi: 52
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: 0
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 57.2
-    lim: 14.9
+    nrf: 42.9
+    nr: 58.2
+    lim: 15.3
     penalties:
-      satFat: 4.1
-      freeSugar: 5
-      sodium: 5.7
+      satFat: 4.3
+      freeSugar: 5.1
+      sodium: 5.8
     coverage: 1
     energySources:
-      - name: "waxy potatoes"
-        pct: 23
       - name: "eggs"
         pct: 21
+      - name: "waxy potatoes"
+        pct: 20
       - name: "canned tuna in water"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,23 +171,23 @@ nutrition:
     potassium: 19
     vitA: 17
     zinc: 17
+    vitE: 15
     folate: 15
-    vitE: 14
     thiamin: 14
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.718
+    load: 4.544
     ratios:
       oligos: 0.058
       fructose: 4.183
-      polyols: 0.506
+      polyols: 0.332
       lactose: 0
     perServing:
       fructan_g: 0.009
@@ -195,7 +195,7 @@ nutrition:
       excessFructose_g: 0.627
       lactose_g: 0
       sorbitol_g: 0.077
-      mannitol_g: 0.126
+      mannitol_g: 0.056
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -203,9 +203,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

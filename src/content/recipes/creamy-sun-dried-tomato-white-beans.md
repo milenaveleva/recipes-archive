@@ -40,7 +40,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 small yellow onion, diced
@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 985
-    protein_g: 10.6
-    fat_g: 5.8
-    satFat_g: 0.8
-    carbs_g: 39.9
-    fiber_g: 8.4
-    sugar_g: 12.9
+    energyKcal: 230
+    energyKj: 961
+    protein_g: 10.3
+    fat_g: 5.6
+    satFat_g: 0.9
+    carbs_g: 38.7
+    fiber_g: 8.3
+    sugar_g: 12.2
     sodium_mg: 136
-    availableCarb_g: 31.5
+    availableCarb_g: 30.3
   glycemic:
     gi: 42
     gl: 13
@@ -157,17 +157,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.5
-    nr: 60.4
-    lim: 8.9
+    nrf: 52.2
+    nr: 61.3
+    lim: 9.2
     penalties:
-      satFat: 1.8
-      freeSugar: 4.6
-      sodium: 2.5
+      satFat: 1.9
+      freeSugar: 4.7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "cannellini beans"
-        pct: 53
+        pct: 52
       - name: "olive oil"
         pct: 13
       - name: "sun-dried tomatoes in oil"
@@ -188,7 +188,7 @@ nutrition:
     selenium: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 93
+    minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -196,16 +196,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.041
+    load: 15.45
     ratios:
-      oligos: 13.209
-      fructose: 3.664
-      polyols: 0
+      oligos: 13.36
+      fructose: 4.178
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 2.389
-      gos_g: 0.568
-      excessFructose_g: 0.55
+      fructan_g: 2.388
+      gos_g: 0.599
+      excessFructose_g: 0.627
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -216,7 +216,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

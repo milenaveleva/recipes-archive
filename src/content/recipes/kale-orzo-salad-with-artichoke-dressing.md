@@ -62,7 +62,7 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch garlic powder
@@ -176,19 +176,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 654
-    energyKj: 2736
-    protein_g: 34.8
+    energyKcal: 643
+    energyKj: 2690
+    protein_g: 34.7
     fat_g: 16.6
-    satFat_g: 2
-    carbs_g: 103.3
+    satFat_g: 2.1
+    carbs_g: 99.8
     fiber_g: 22.4
-    sugar_g: 16.5
+    sugar_g: 16.3
     sodium_mg: 420
-    availableCarb_g: 80.9
+    availableCarb_g: 77.4
   glycemic:
     gi: 47
-    gl: 38
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -196,7 +196,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -208,9 +208,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.4
-    nr: 66.6
-    lim: 6.1
+    nrf: 61.5
+    nr: 67.7
+    lim: 6.3
     penalties:
       satFat: 1.6
       freeSugar: 1.8
@@ -220,7 +220,7 @@ nutrition:
       - name: "whole-wheat orzo"
         pct: 43
       - name: "chickpeas"
-        pct: 17
+        pct: 16
       - name: "frozen shelled edamame"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -243,7 +243,7 @@ nutrition:
     pantothenicAcid: 34
     potassium: 28
     vitA: 25
-    vitE: 23
+    vitE: 24
     calcium: 20
     choline: 14
   processing:
@@ -255,14 +255,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.666
+    load: 47.537
     ratios:
-      oligos: 45.126
+      oligos: 44.996
       fructose: 4.816
-      polyols: 0.256
+      polyols: 0.257
       lactose: 0.007
     perServing:
-      fructan_g: 7.309
+      fructan_g: 7.283
       gos_g: 2.188
       excessFructose_g: 0.722
       lactose_g: 0.007
@@ -277,7 +277,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

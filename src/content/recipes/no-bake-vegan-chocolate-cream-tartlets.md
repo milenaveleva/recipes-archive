@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 120
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 1½ tbsp extra virgin olive oil
@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp ground cinnamon
@@ -92,7 +92,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: microwaved
   - raw: 400 ml coconut cream
@@ -107,16 +107,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1271
+    energyKcal: 312
+    energyKj: 1305
     protein_g: 4.7
     fat_g: 23.5
-    satFat_g: 13.7
-    carbs_g: 22.5
+    satFat_g: 13.8
+    carbs_g: 22.4
     fiber_g: 3.8
     sugar_g: 10.7
     sodium_mg: 4
-    availableCarb_g: 18.7
+    availableCarb_g: 18.5
   glycemic:
     gi: 47
     gl: 9
@@ -138,48 +138,49 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.6
-    nr: 24.4
-    lim: 25
+    nrf: -1.3
+    nr: 23.2
+    lim: 24.5
     penalties:
-      satFat: 22.6
-      freeSugar: 2.4
+      satFat: 22.1
+      freeSugar: 2.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "coconut cream"
-        pct: 37
+        pct: 38
       - name: "mixed nuts"
         pct: 17
       - name: "dark chocolate"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 65
-    copper: 51
-    manganese: 34
+    selenium: 66
+    copper: 55
+    manganese: 46
     magnesium: 16
     iron: 14
-    vitE: 10
+    zinc: 12
+    phosphorus: 11
   processing:
-    minimallyProcessedPct: 66.7
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 67.3
+    ultraProcessedPct: 15.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.145
+    load: 1.183
     ratios:
-      oligos: 1.05
+      oligos: 1.089
       fructose: 0.001
       polyols: 0.188
       lactose: 0
     perServing:
-      fructan_g: 0.207
-      gos_g: 0.099
+      fructan_g: 0.213
+      gos_g: 0.106
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.038
@@ -188,12 +189,17 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

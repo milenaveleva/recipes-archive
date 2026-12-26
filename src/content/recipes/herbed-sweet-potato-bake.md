@@ -100,8 +100,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1760
+    energyKcal: 422
+    energyKj: 1766
     protein_g: 7.8
     fat_g: 0.8
     satFat_g: 0.1
@@ -132,8 +132,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 95.7
-    nr: 97.7
+    nrf: 95.4
+    nr: 97.4
     lim: 2
     penalties:
       satFat: 0.2
@@ -142,7 +142,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 93
+        pct: 92
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -199,6 +199,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -107,18 +107,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 371
-    protein_g: 4.9
+    energyKcal: 84
+    energyKj: 350
+    protein_g: 4.8
     fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 14.2
+    carbs_g: 13.7
     fiber_g: 2.8
-    sugar_g: 3.1
+    sugar_g: 3
     sodium_mg: 27
-    availableCarb_g: 11.4
+    availableCarb_g: 10.9
   glycemic:
-    gi: 37
+    gi: 36
     gl: 4
     giBand: low
     glBand: low
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.8
-    nr: 52.9
-    lim: 3.1
+    nrf: 52.5
+    nr: 55.8
+    lim: 3.3
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 84
+        pct: 83
       - name: "Greek yogurt"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,27 +168,25 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.145
+    load: 2.343
     ratios:
-      oligos: 1.905
+      oligos: 1.906
       fructose: 0.16
-      polyols: 0.138
-      lactose: 0.183
+      polyols: 0.434
+      lactose: 0.28
     perServing:
       fructan_g: 0.315
       gos_g: 0.223
       excessFructose_g: 0.024
-      lactose_g: 0.183
-      sorbitol_g: 0
-      mannitol_g: 0.028
+      lactose_g: 0.28
+      sorbitol_g: 0.008
+      mannitol_g: 0.079
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

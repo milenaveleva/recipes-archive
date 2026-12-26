@@ -28,7 +28,7 @@ ingredients:
     item: strawberries
     note: sliced
     grams: 250
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 75 g Medjool dates, pitted
@@ -54,16 +54,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1481
+    energyKcal: 370
+    energyKj: 1549
     protein_g: 4.1
-    fat_g: 1.2
+    fat_g: 1.1
     satFat_g: 0.3
     carbs_g: 91.6
-    fiber_g: 11.1
-    sugar_g: 59.9
-    sodium_mg: 4
-    availableCarb_g: 80.5
+    fiber_g: 11.3
+    sugar_g: 60.7
+    sodium_mg: 3
+    availableCarb_g: 80.4
   glycemic:
     gi: 50
     gl: 40
@@ -85,25 +85,25 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.6
-    nr: 62.6
-    lim: 8
+    nrf: 58.9
+    nr: 66.5
+    lim: 7.7
     penalties:
       satFat: 0.4
-      freeSugar: 7.6
+      freeSugar: 7.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "frozen bananas"
-        pct: 59
+        pct: 60
       - name: "Medjool dates"
-        pct: 29
+        pct: 30
       - name: "strawberries"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 104
+    vitC: 128
     vitB6: 61
     manganese: 54
     copper: 43
@@ -120,21 +120,21 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.618
+    load: 5.181
     ratios:
       oligos: 4.329
-      fructose: 3.75
-      polyols: 0.704
+      fructose: 0.833
+      polyols: 0.873
       lactose: 0
     perServing:
       fructan_g: 0.847
       gos_g: 0.019
-      excessFructose_g: 0.563
+      excessFructose_g: 0.125
       lactose_g: 0
-      sorbitol_g: 0.141
+      sorbitol_g: 0.175
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -143,6 +143,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

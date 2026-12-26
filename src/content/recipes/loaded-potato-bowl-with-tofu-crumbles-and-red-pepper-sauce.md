@@ -175,24 +175,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2049
-    protein_g: 30.9
+    energyKcal: 478
+    energyKj: 1999
+    protein_g: 30.6
     fat_g: 11.6
     satFat_g: 1.7
-    carbs_g: 74.1
-    fiber_g: 14.1
-    sugar_g: 13
+    carbs_g: 69.8
+    fiber_g: 13.7
+    sugar_g: 12.6
     sodium_mg: 455
-    availableCarb_g: 60
+    availableCarb_g: 56
   glycemic:
-    gi: 60
-    gl: 36
+    gi: 59
+    gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -1
@@ -207,19 +207,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 93.3
-    nr: 99.6
-    lim: 6.3
+    nrf: 95.3
+    nr: 101.7
+    lim: 6.4
     penalties:
       satFat: 1.8
       freeSugar: 0.5
-      sodium: 4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "baby potatoes"
-        pct: 35
+        pct: 32
       - name: "extra-firm tofu"
-        pct: 29
+        pct: 32
       - name: "white beans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -232,8 +232,8 @@ nutrition:
     vitB6: 62
     calcium: 62
     vitK: 43
+    selenium: 41
     folate: 39
-    selenium: 39
     magnesium: 38
     phosphorus: 38
     iron: 36
@@ -245,7 +245,7 @@ nutrition:
     vitA: 14
     vitE: 10
   processing:
-    minimallyProcessedPct: 61.4
+    minimallyProcessedPct: 58.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -253,16 +253,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.013
+    load: 7.025
     ratios:
-      oligos: 6.011
-      fructose: 1.717
+      oligos: 6.018
+      fructose: 1.729
       polyols: 0.287
       lactose: 0
     perServing:
       fructan_g: 0.999
-      gos_g: 0.471
-      excessFructose_g: 0.258
+      gos_g: 0.473
+      excessFructose_g: 0.259
       lactose_g: 0
       sorbitol_g: 0.057
       mannitol_g: 0
@@ -274,7 +274,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

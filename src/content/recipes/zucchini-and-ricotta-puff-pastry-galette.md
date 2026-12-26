@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 40 g Parmesan, grated
@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, beaten, for brushing
@@ -101,18 +101,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2234
-    protein_g: 14.7
+    energyKcal: 537
+    energyKj: 2245
+    protein_g: 14.4
     fat_g: 40.5
-    satFat_g: 16.2
-    carbs_g: 30.3
-    fiber_g: 4.8
-    sugar_g: 3
+    satFat_g: 16.3
+    carbs_g: 31
+    fiber_g: 4.7
+    sugar_g: 3.4
     sodium_mg: 325
-    availableCarb_g: 25.5
+    availableCarb_g: 26.3
   glycemic:
-    gi: 42
+    gi: 43
     gl: 11
     giBand: low
     glBand: low
@@ -133,8 +133,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.8
-    nr: 30.6
+    nrf: 13.7
+    nr: 31.6
     lim: 17.8
     penalties:
       satFat: 15.2
@@ -145,38 +145,38 @@ nutrition:
       - name: "whole-wheat puff pastry"
         pct: 57
       - name: "ricotta"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 26
     riboflavin: 25
-    vitE: 24
+    vitC: 22
     calcium: 22
-    vitC: 20
     vitK: 19
     vitB12: 19
+    vitA: 18
     phosphorus: 18
     selenium: 18
-    vitA: 15
     magnesium: 15
     pantothenicAcid: 11
     vitB6: 11
-    iron: 11
     potassium: 11
+    iron: 10
     zinc: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 18.2
-    ultraProcessedPct: 56.9
+    minimallyProcessedPct: 19
+    ultraProcessedPct: 56.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.868
+    load: 3.869
     ratios:
       oligos: 2.875
       fructose: 1.808
@@ -193,10 +193,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

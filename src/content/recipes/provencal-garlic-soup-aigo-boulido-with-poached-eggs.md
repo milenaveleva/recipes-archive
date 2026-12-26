@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 4 eggs
@@ -81,16 +81,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1178
-    protein_g: 9.7
+    energyKcal: 278
+    energyKj: 1162
+    protein_g: 9.6
     fat_g: 18.7
-    satFat_g: 3.5
-    carbs_g: 19.2
+    satFat_g: 3.7
+    carbs_g: 18.8
     fiber_g: 2.2
     sugar_g: 0.5
     sodium_mg: 185
-    availableCarb_g: 16.9
+    availableCarb_g: 16.7
   glycemic:
     gi: 66
     gl: 11
@@ -98,7 +98,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 5
@@ -113,17 +113,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.6
-    nr: 28.6
-    lim: 9
+    nrf: 19.9
+    nr: 29.5
+    lim: 9.6
     penalties:
-      satFat: 6.2
+      satFat: 6.7
       freeSugar: 0
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 44
       - name: "eggs"
         pct: 25
       - name: "slices whole-wheat baguette"
@@ -134,7 +134,7 @@ nutrition:
     selenium: 48
     riboflavin: 24
     choline: 22
-    vitE: 17
+    vitE: 19
     vitB6: 17
     thiamin: 16
     vitB12: 16
@@ -145,7 +145,7 @@ nutrition:
     phosphorus: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 74.5
+    minimallyProcessedPct: 75.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

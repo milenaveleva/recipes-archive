@@ -50,9 +50,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1009
-    protein_g: 15
+    energyKcal: 239
+    energyKj: 1001
+    protein_g: 14.3
     fat_g: 16
     satFat_g: 10.6
     carbs_g: 11.2
@@ -81,21 +81,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 117.8
-    nr: 151.7
-    lim: 33.9
+    nrf: 118.1
+    nr: 152.3
+    lim: 34.2
     penalties:
-      satFat: 22
+      satFat: 22.2
       freeSugar: 0
-      sodium: 11.9
-    coverage: 1
+      sodium: 12
+    coverage: 0.99
     energySources:
       - name: "mozzarella"
         pct: 53
       - name: "feta"
         pct: 28
       - name: "red kápia peppers"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -115,7 +115,7 @@ nutrition:
     thiamin: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 18.7
+    minimallyProcessedPct: 19.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

@@ -38,7 +38,7 @@ ingredients:
   - raw: 2 green cardamom pods
     quantity: 2
     item: green cardamom pods
-    fdcId: 95723239
+    fdcId: 170919
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 44
-    energyKj: 184
+    energyKcal: 46
+    energyKj: 194
     protein_g: 0.4
     fat_g: 0.5
     satFat_g: 0.1
@@ -128,26 +128,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -14
-    nr: 15.3
-    lim: 29.3
+    nrf: -13.3
+    nr: 14.6
+    lim: 27.9
     penalties:
       satFat: 0.9
-      freeSugar: 26.3
-      sodium: 2.1
+      freeSugar: 25
+      sodium: 2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 49
+        pct: 50
       - name: "oat milk"
-        pct: 46
+        pct: 44
+      - name: "black tea"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 22
   processing:
-    minimallyProcessedPct: 53.6
-    ultraProcessedPct: 46.4
+    minimallyProcessedPct: 55.9
+    ultraProcessedPct: 44.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -181,6 +183,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

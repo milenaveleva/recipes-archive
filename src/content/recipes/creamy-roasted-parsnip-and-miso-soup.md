@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1250
+    energyKcal: 306
+    energyKj: 1282
     protein_g: 9.9
     fat_g: 19.8
     satFat_g: 2.1
@@ -106,15 +106,15 @@ nutrition:
     fiber_g: 6.6
     sugar_g: 8
     sodium_mg: 442
-    availableCarb_g: 17.9
+    availableCarb_g: 18.8
   glycemic:
-    gi: 49
+    gi: 50
     gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 61
   nutriScore:
     grade: B
     points: 1
@@ -122,26 +122,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 53
-    lim: 10
+    nrf: 42
+    nr: 51.7
+    lim: 9.7
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 37
+        pct: 39
       - name: "parsnips"
-        pct: 23
+        pct: 22
       - name: "avocado oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,7 +163,7 @@ nutrition:
     riboflavin: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 88.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -171,16 +171,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.745
+    load: 3.737
     ratios:
       oligos: 3.537
-      fructose: 0.403
+      fructose: 0.387
       polyols: 0
       lactose: 0.014
     perServing:
       fructan_g: 0.612
       gos_g: 0.206
-      excessFructose_g: 0.061
+      excessFructose_g: 0.058
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
@@ -188,12 +188,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

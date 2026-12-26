@@ -31,8 +31,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 598
+    energyKcal: 139
+    energyKj: 580
     protein_g: 12.6
     fat_g: 9.5
     satFat_g: 3.1
@@ -62,13 +62,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 48.8
-    lim: 15.2
+    nrf: 34.5
+    nr: 50.3
+    lim: 15.7
     penalties:
-      satFat: 10.9
+      satFat: 11.3
       freeSugar: 0
-      sodium: 4.3
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "fresh eggs"
@@ -113,7 +113,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

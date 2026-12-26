@@ -73,7 +73,7 @@ ingredients:
     note: 3¾ tbsp for the dough, 4½ tbsp for the filling
     grams: 112
     milliliters: 121.99109999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp ground cinnamon
@@ -105,10 +105,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 242
-    energyKj: 1010
+    energyKj: 1012
     protein_g: 5.8
     fat_g: 10.4
-    satFat_g: 1.5
+    satFat_g: 1.7
     carbs_g: 33.2
     fiber_g: 3.7
     sugar_g: 8.1
@@ -135,11 +135,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.9
-    nr: 25.3
-    lim: 9.4
+    nrf: 16
+    nr: 25.6
+    lim: 9.6
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 5.9
       sodium: 0.3
     coverage: 1
@@ -147,14 +147,14 @@ nutrition:
       - name: "whole-grain spelt flour"
         pct: 34
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "whole-wheat flour"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 24
-    vitE: 10
+    vitE: 11
     magnesium: 10
     copper: 10
   processing:
@@ -170,14 +170,14 @@ nutrition:
     ratios:
       oligos: 1.878
       fructose: 3.021
-      polyols: 0.002
+      polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.34
       gos_g: 0.223
       excessFructose_g: 0.453
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

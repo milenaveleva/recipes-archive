@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g whole-wheat breadcrumbs
@@ -111,15 +111,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1470
-    protein_g: 46.1
-    fat_g: 12
-    satFat_g: 1.8
+    energyKcal: 340
+    energyKj: 1423
+    protein_g: 43.9
+    fat_g: 11.9
+    satFat_g: 2
     carbs_g: 15.4
     fiber_g: 2.2
     sugar_g: 2.9
-    sodium_mg: 365
+    sodium_mg: 364
     availableCarb_g: 13.1
   glycemic:
     gi: 46
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.9
-    nr: 63.4
-    lim: 7.5
+    nrf: 55.8
+    nr: 63.7
+    lim: 8
     penalties:
-      satFat: 2.6
+      satFat: 2.9
       freeSugar: 0.4
-      sodium: 4.5
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "hake fillets"
-        pct: 40
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 27
       - name: "peeled prawns"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,33 +164,33 @@ nutrition:
     vitK: 95
     copper: 35
     manganese: 31
-    vitE: 25
+    vitE: 23
     magnesium: 23
     potassium: 22
-    iron: 18
+    iron: 17
     calcium: 14
     vitC: 13
     phosphorus: 13
     vitB6: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 88.7
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 10.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.43
+    load: 17.431
     ratios:
-      oligos: 16.731
+      oligos: 16.732
       fructose: 1.398
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 3.246
-      gos_g: 0.123
+      gos_g: 0.124
       excessFructose_g: 0.21
       lactose_g: 0
       sorbitol_g: 0

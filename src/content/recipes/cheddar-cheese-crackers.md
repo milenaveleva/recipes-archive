@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg yolk
@@ -68,18 +68,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 755
-    protein_g: 5.2
+    energyKcal: 181
+    energyKj: 757
+    protein_g: 5
     fat_g: 13.9
-    satFat_g: 4.7
+    satFat_g: 4.8
     carbs_g: 9.2
     fiber_g: 0.5
     sugar_g: 0.1
     sodium_mg: 134
-    availableCarb_g: 8.7
+    availableCarb_g: 8.8
   glycemic:
-    gi: 57
+    gi: 58
     gl: 5
     giBand: medium
     glBand: low
@@ -88,22 +88,22 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: E
-    points: 19
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 8.9
-    nr: 25.2
-    lim: 16.2
+    nrf: 8.8
+    nr: 25.3
+    lim: 16.5
     penalties:
-      satFat: 13
+      satFat: 13.3
       freeSugar: 0
       sodium: 3.2
     coverage: 1
@@ -111,18 +111,19 @@ nutrition:
       - name: "sharp cheddar"
         pct: 42
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "brown rice flour"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 19
     calcium: 11
     selenium: 11
+    vitE: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 57.7
+    minimallyProcessedPct: 58.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -149,7 +150,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

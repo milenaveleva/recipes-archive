@@ -60,8 +60,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 127
+    energyKcal: 31
+    energyKj: 128
     protein_g: 2.6
     fat_g: 1.4
     satFat_g: 0.7
@@ -92,41 +92,41 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.3
-    nr: 33.6
-    lim: 18.3
+    nrf: 15.1
+    nr: 33.3
+    lim: 18.1
     penalties:
-      satFat: 11.2
-      freeSugar: 3.5
+      satFat: 11.1
+      freeSugar: 3.4
       sodium: 3.6
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 91
+        pct: 90
       - name: "sweet pickle relish"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 91.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.779
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.172
     ratios:
       oligos: 0.063
       fructose: 0.021
       polyols: 0
-      lactose: 0.737
+      lactose: 1.13
     perServing:
       fructan_g: 0.012
       gos_g: 0.001
       excessFructose_g: 0.003
-      lactose_g: 0.737
+      lactose_g: 1.13
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

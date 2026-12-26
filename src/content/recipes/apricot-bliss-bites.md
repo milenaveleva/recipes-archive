@@ -85,8 +85,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 772
+    energyKcal: 186
+    energyKj: 778
     protein_g: 4.6
     fat_g: 11.7
     satFat_g: 3.5
@@ -110,26 +110,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 6
     band: moderate
-    nrf: 46.3
-    nr: 56.2
-    lim: 9.8
+    nrf: 46
+    nr: 55.7
+    lim: 9.7
     penalties:
-      satFat: 9.5
+      satFat: 9.4
       freeSugar: 0.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "almonds"
-        pct: 52
+        pct: 53
       - name: "dried apricots"
-        pct: 28
+        pct: 27
       - name: "coconut flakes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -149,10 +149,10 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.999
+    load: 1.998
     ratios:
       oligos: 1.956
-      fructose: 0.086
+      fructose: 0.085
       polyols: 0
       lactose: 0
     perServing:
@@ -173,6 +173,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

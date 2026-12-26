@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g red cabbage, shredded
@@ -87,31 +87,31 @@ ingredients:
   - raw: 1 tbsp spring onion greens, chopped
     group: Bowl
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: spring onion greens
     note: chopped
     grams: 6
-    milliliters: 14.7868
+    milliliters: 20
     fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp peanut butter
     group: Sauce
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: peanut butter
-    grams: 16
-    milliliters: 14.7868
+    grams: 21.8
+    milliliters: 20
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp low-sodium soy sauce
     group: Sauce
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: low-sodium soy sauce
-    grams: 13.5
-    milliliters: 14.7868
+    grams: 18.3
+    milliliters: 20
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
@@ -158,27 +158,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 776
-    energyKj: 3246
-    protein_g: 36.3
-    fat_g: 34.1
-    satFat_g: 5.5
-    carbs_g: 90.5
-    fiber_g: 9.2
-    sugar_g: 15.4
-    sodium_mg: 689
-    availableCarb_g: 81.3
+    energyKcal: 818
+    energyKj: 3423
+    protein_g: 37.5
+    fat_g: 36.9
+    satFat_g: 6.1
+    carbs_g: 88.7
+    fiber_g: 9.4
+    sugar_g: 15.9
+    sodium_mg: 863
+    availableCarb_g: 79.3
   glycemic:
-    gi: 52
-    gl: 42
+    gi: 51
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 88
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -189,72 +189,73 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 46.4
-    lim: 9.1
+    nrf: 35.4
+    nr: 45.4
+    lim: 10
     penalties:
-      satFat: 3.5
-      freeSugar: 1.7
-      sodium: 3.9
+      satFat: 3.8
+      freeSugar: 1.6
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 37
+        pct: 34
       - name: "firm tofu"
         pct: 19
       - name: "peanut butter"
-        pct: 12
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 99
-    copper: 80
+    manganese: 106
+    copper: 83
     calcium: 60
     vitA: 51
-    folate: 45
-    magnesium: 38
-    zinc: 38
+    folate: 47
+    magnesium: 41
+    zinc: 39
+    phosphorus: 37
     vitK: 36
+    niacin: 35
     selenium: 35
-    phosphorus: 34
-    thiamin: 30
-    niacin: 30
-    iron: 30
+    thiamin: 31
+    iron: 31
+    vitE: 30
     vitC: 29
-    vitE: 27
-    riboflavin: 27
-    vitB6: 26
-    pantothenicAcid: 21
-    potassium: 19
+    riboflavin: 28
+    vitB6: 27
+    pantothenicAcid: 23
+    potassium: 20
+    choline: 10
   processing:
-    minimallyProcessedPct: 79.7
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.033
+    load: 7.318
     ratios:
-      oligos: 3.575
+      oligos: 3.785
       fructose: 3.945
-      polyols: 0.3
+      polyols: 1.481
       lactose: 0
     perServing:
-      fructan_g: 0.55
-      gos_g: 0.362
+      fructan_g: 0.601
+      gos_g: 0.373
       excessFructose_g: 0.592
       lactose_g: 0
-      sorbitol_g: 0.02
-      mannitol_g: 0.1
+      sorbitol_g: 0.074
+      mannitol_g: 0.519
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

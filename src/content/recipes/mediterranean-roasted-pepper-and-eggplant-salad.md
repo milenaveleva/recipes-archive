@@ -103,7 +103,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp sweet paprika
@@ -167,16 +167,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1175
-    protein_g: 3.7
+    energyKcal: 283
+    energyKj: 1183
+    protein_g: 3.5
     fat_g: 22.1
-    satFat_g: 2.7
-    carbs_g: 21.2
-    fiber_g: 6.6
-    sugar_g: 11
+    satFat_g: 2.9
+    carbs_g: 21
+    fiber_g: 6.5
+    sugar_g: 10.8
     sodium_mg: 583
-    availableCarb_g: 14
+    availableCarb_g: 13.8
   glycemic:
     gi: 22
     gl: 3
@@ -192,33 +192,33 @@ nutrition:
     version: "2023"
     coverage: 0.86
   inflammation:
-    score: -2
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 9
     band: excellent
-    nrf: 109.1
-    nr: 123.1
-    lim: 14
+    nrf: 104.5
+    nr: 118.7
+    lim: 14.2
     penalties:
-      satFat: 4.8
+      satFat: 5.1
       freeSugar: 0.1
       sodium: 9
     coverage: 0.86
     energySources:
       - name: "sunflower oil, for frying"
-        pct: 35
+        pct: 36
       - name: "olive oil"
         pct: 32
       - name: "eggplant"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 198
-    vitE: 61
+    vitE: 52
     vitB6: 36
     copper: 28
     manganese: 28
@@ -233,7 +233,7 @@ nutrition:
     magnesium: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -241,18 +241,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.19
+    load: 3.881
     ratios:
       oligos: 3.175
       fructose: 1.16
-      polyols: 0.872
+      polyols: 0.253
       lactose: 0
     perServing:
       fructan_g: 0.62
       gos_g: 0.014
       excessFructose_g: 0.174
       lactose_g: 0
-      sorbitol_g: 0.174
+      sorbitol_g: 0.051
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

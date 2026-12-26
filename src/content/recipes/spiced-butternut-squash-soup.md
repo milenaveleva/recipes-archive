@@ -117,24 +117,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1008
-    protein_g: 6.2
-    fat_g: 1.2
+    energyKcal: 231
+    energyKj: 968
+    protein_g: 5.7
+    fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 59.7
-    fiber_g: 10.2
-    sugar_g: 12.9
+    carbs_g: 54.4
+    fiber_g: 9.5
+    sugar_g: 11.7
     sodium_mg: 733
-    availableCarb_g: 49.5
+    availableCarb_g: 44.9
   glycemic:
-    gi: 48
-    gl: 23
+    gi: 47
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -1
@@ -149,19 +149,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 202.9
-    nr: 217.1
-    lim: 14.2
+    nrf: 209.7
+    nr: 224.5
+    lim: 14.8
     penalties:
       satFat: 0.5
-      freeSugar: 0.5
-      sodium: 13.2
+      freeSugar: 0.6
+      sodium: 13.8
     coverage: 1
     energySources:
       - name: "butternut squash"
         pct: 78
       - name: "onion"
-        pct: 7
+        pct: 6
       - name: "vegetable broth"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -185,7 +185,7 @@ nutrition:
     phosphorus: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 95
+    minimallyProcessedPct: 94.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,16 +193,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.426
+    load: 35.401
     ratios:
-      oligos: 16.43
-      fructose: 0.158
+      oligos: 16.438
+      fructose: 0.128
       polyols: 27.054
       lactose: 0
     perServing:
       fructan_g: 3.089
-      gos_g: 0.197
-      excessFructose_g: 0.024
+      gos_g: 0.199
+      excessFructose_g: 0.019
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 5.408
@@ -210,7 +210,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

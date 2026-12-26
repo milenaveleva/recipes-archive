@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -102,14 +102,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 475
+    energyKcal: 113
+    energyKj: 474
     protein_g: 3.1
     fat_g: 1.8
     satFat_g: 0.4
     carbs_g: 22.1
     fiber_g: 2
-    sugar_g: 9.9
+    sugar_g: 9.8
     sodium_mg: 22
     availableCarb_g: 20.1
   glycemic:
@@ -127,25 +127,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 7.3
-    nr: 26.9
-    lim: 19.6
+    nr: 27
+    lim: 19.7
     penalties:
-      satFat: 1.6
-      freeSugar: 17.1
+      satFat: 1.7
+      freeSugar: 17.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 54
+        pct: 51
       - name: "honey"
-        pct: 32
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,7 +180,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

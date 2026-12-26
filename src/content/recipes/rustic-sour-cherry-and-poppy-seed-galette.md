@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 23 g honey
@@ -111,19 +111,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1646
+    energyKcal: 390
+    energyKj: 1633
     protein_g: 9.1
     fat_g: 21.2
-    satFat_g: 2.7
-    carbs_g: 44.5
+    satFat_g: 3
+    carbs_g: 44.4
     fiber_g: 7
     sugar_g: 13.3
     sodium_mg: 12
-    availableCarb_g: 37.5
+    availableCarb_g: 37.4
   glycemic:
     gi: 65
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
@@ -142,19 +142,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 35.2
-    lim: 7.9
+    nrf: 27.6
+    nr: 35.8
+    lim: 8.2
     penalties:
-      satFat: 3.5
-      freeSugar: 4.2
+      satFat: 3.8
+      freeSugar: 4.3
       sodium: 0.1
     coverage: 0.97
     energySources:
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "ground poppy seeds"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,13 +163,13 @@ nutrition:
     manganese: 96
     copper: 50
     magnesium: 25
+    vitE: 23
     thiamin: 22
-    vitE: 21
     phosphorus: 21
     zinc: 21
     selenium: 20
     calcium: 17
-    iron: 17
+    iron: 16
     niacin: 13
   processing:
     minimallyProcessedPct: 100
@@ -180,18 +180,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.44
+    load: 7.973
     ratios:
       oligos: 2.782
       fructose: 3.518
-      polyols: 2.531
+      polyols: 3.064
       lactose: 0
     perServing:
       fructan_g: 0.595
       gos_g: 0.183
       excessFructose_g: 0.528
       lactose_g: 0
-      sorbitol_g: 0.506
+      sorbitol_g: 0.613
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -199,7 +199,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

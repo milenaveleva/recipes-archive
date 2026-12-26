@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -102,27 +102,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 569
-    energyKj: 2379
-    protein_g: 17.3
-    fat_g: 27.8
-    satFat_g: 6.5
-    carbs_g: 69.1
-    fiber_g: 7.9
-    sugar_g: 12.4
+    energyKcal: 563
+    energyKj: 2355
+    protein_g: 16.8
+    fat_g: 27.5
+    satFat_g: 6.7
+    carbs_g: 66.2
+    fiber_g: 7.6
+    sugar_g: 12.1
     sodium_mg: 447
-    availableCarb_g: 60.1
+    availableCarb_g: 57.5
   glycemic:
     gi: 58
-    gl: 35
+    gl: 33
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.5
-    nr: 63.7
-    lim: 9.2
+    nrf: 54.9
+    nr: 64.3
+    lim: 9.4
     penalties:
-      satFat: 5.7
+      satFat: 6
       freeSugar: 0
-      sodium: 3.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "aged pecorino"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,11 +156,11 @@ nutrition:
     manganese: 133
     copper: 59
     vitB6: 40
+    vitE: 38
     niacin: 38
-    vitE: 36
     zinc: 36
     magnesium: 34
-    vitK: 32
+    vitK: 31
     phosphorus: 29
     thiamin: 28
     vitA: 23
@@ -172,7 +172,7 @@ nutrition:
     selenium: 18
     potassium: 14
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 86.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

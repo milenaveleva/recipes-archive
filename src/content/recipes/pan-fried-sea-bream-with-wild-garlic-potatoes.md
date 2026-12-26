@@ -38,7 +38,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 75
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 wild garlic bunch
@@ -104,24 +104,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2445
-    protein_g: 36.8
-    fat_g: 26.9
-    satFat_g: 5.3
-    carbs_g: 52
-    fiber_g: 7
-    sugar_g: 2.8
+    energyKcal: 559
+    energyKj: 2338
+    protein_g: 35
+    fat_g: 26.8
+    satFat_g: 5.7
+    carbs_g: 47.7
+    fiber_g: 6.6
+    sugar_g: 2.5
     sodium_mg: 223
-    availableCarb_g: 45
+    availableCarb_g: 41.1
   glycemic:
-    gi: 67
-    gl: 30
+    gi: 66
+    gl: 27
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -1
@@ -129,33 +129,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 48.3
-    lim: 6.3
+    nrf: 43.1
+    nr: 50
+    lim: 6.9
     penalties:
-      satFat: 4.6
+      satFat: 5.1
       freeSugar: 0.1
       sodium: 1.7
     coverage: 1
     energySources:
-      - name: "new potatoes"
-        pct: 33
       - name: "sea bream fillets"
         pct: 32
+      - name: "new potatoes"
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 137
-    vitK: 104
+    vitK: 103
     vitB6: 96
     vitB12: 94
     vitC: 57
@@ -165,7 +165,7 @@ nutrition:
     manganese: 41
     potassium: 36
     thiamin: 34
-    vitE: 28
+    vitE: 31
     magnesium: 28
     riboflavin: 25
     pantothenicAcid: 24
@@ -181,9 +181,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.629
+    load: 23.63
     ratios:
-      oligos: 23.357
+      oligos: 23.358
       fructose: 0.544
       polyols: 0
       lactose: 0

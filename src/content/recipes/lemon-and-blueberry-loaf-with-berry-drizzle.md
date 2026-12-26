@@ -109,7 +109,7 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -159,8 +159,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1408
+    energyKcal: 343
+    energyKj: 1434
     protein_g: 8.4
     fat_g: 8.1
     satFat_g: 1.4
@@ -190,19 +190,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.6
-    nr: 28.4
-    lim: 23.8
+    nrf: 4.5
+    nr: 27.9
+    lim: 23.4
     penalties:
       satFat: 2
-      freeSugar: 20.2
+      freeSugar: 19.8
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 37
+        pct: 40
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 29
       - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -222,8 +222,8 @@ nutrition:
     niacin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 84.9
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 85.1
+    ultraProcessedPct: 14.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -249,6 +249,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

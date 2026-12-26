@@ -106,9 +106,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 811
-    protein_g: 12.4
+    energyKcal: 174
+    energyKj: 729
+    protein_g: 11.8
     fat_g: 1.2
     satFat_g: 0.2
     carbs_g: 35.6
@@ -138,17 +138,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 123.2
-    nr: 124.8
-    lim: 1.6
+    nrf: 136.4
+    nr: 138.2
+    lim: 1.8
     penalties:
-      satFat: 0.5
-      freeSugar: 0.8
-      sodium: 0.3
+      satFat: 0.6
+      freeSugar: 0.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 91
+        pct: 88
+      - name: "lemon juice"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

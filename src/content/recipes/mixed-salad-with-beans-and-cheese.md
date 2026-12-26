@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 50 g mixed salad leaves (lollo rosso, lollo biondo, lamb's lettuce, rocket)
@@ -110,7 +110,7 @@ ingredients:
     note: for the leaves
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp coriander, fresh, finely chopped
@@ -146,16 +146,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1024
-    energyKj: 4285
-    protein_g: 39.1
+    energyKcal: 1036
+    energyKj: 4334
+    protein_g: 38.8
     fat_g: 51.2
-    satFat_g: 16.9
-    carbs_g: 114.5
+    satFat_g: 17.3
+    carbs_g: 113.3
     fiber_g: 16.6
     sugar_g: 65.6
-    sodium_mg: 745
-    availableCarb_g: 97.9
+    sodium_mg: 744
+    availableCarb_g: 96.7
   glycemic:
     gi: 55
     gl: 53
@@ -178,19 +178,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 43
+    nrf: 23.3
+    nr: 42.8
     lim: 19.4
     penalties:
-      satFat: 8.2
-      freeSugar: 8
-      sodium: 3.2
+      satFat: 8.4
+      freeSugar: 7.9
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 23
-      - name: "red kidney beans"
-        pct: 18
+      - name: "honey"
+        pct: 16
       - name: "cheddar cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -203,7 +203,7 @@ nutrition:
     potassium: 55
     magnesium: 53
     calcium: 52
-    iron: 50
+    iron: 49
     zinc: 49
     folate: 48
     thiamin: 43
@@ -213,12 +213,12 @@ nutrition:
     niacin: 37
     vitB6: 36
     vitA: 35
+    vitE: 35
     pantothenicAcid: 35
-    vitE: 31
     vitC: 27
     choline: 20
   processing:
-    minimallyProcessedPct: 70.5
+    minimallyProcessedPct: 70.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -226,16 +226,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.156
+    load: 46.137
     ratios:
       oligos: 4.454
-      fructose: 43.011
-      polyols: 0.894
+      fructose: 42.991
+      polyols: 0.895
       lactose: 0.048
     perServing:
       fructan_g: 0.701
       gos_g: 0.607
-      excessFructose_g: 6.452
+      excessFructose_g: 6.449
       lactose_g: 0.048
       sorbitol_g: 0.179
       mannitol_g: 0
@@ -244,10 +244,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

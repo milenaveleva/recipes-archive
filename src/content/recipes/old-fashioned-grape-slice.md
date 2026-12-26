@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -121,11 +121,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1570
+    energyKcal: 378
+    energyKj: 1581
     protein_g: 9.3
     fat_g: 12.6
-    satFat_g: 2.1
+    satFat_g: 2.3
     carbs_g: 58.9
     fiber_g: 4.9
     sugar_g: 29.6
@@ -153,41 +153,41 @@ nutrition:
     score: 2
     band: poor
     nrf: 12.3
-    nr: 27.3
-    lim: 15
+    nr: 27.4
+    lim: 15.1
     penalties:
-      satFat: 2.8
-      freeSugar: 10.4
+      satFat: 3
+      freeSugar: 10.3
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 22
       - name: "honey"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 65
-    copper: 31
+    copper: 32
     phosphorus: 27
     selenium: 27
     thiamin: 16
     magnesium: 15
     zinc: 15
+    vitE: 14
     vitK: 14
     riboflavin: 14
-    vitE: 13
     niacin: 13
     iron: 13
     vitB6: 11
     choline: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 97.9
+    ultraProcessedPct: 2.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -214,6 +214,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 ml lemon juice
@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 780
+    energyKcal: 192
+    energyKj: 803
     protein_g: 2.7
-    fat_g: 16.7
-    satFat_g: 2.2
-    carbs_g: 8.8
+    fat_g: 16.6
+    satFat_g: 2.5
+    carbs_g: 9.2
     fiber_g: 2.6
-    sugar_g: 4.1
-    sodium_mg: 227
-    availableCarb_g: 6.2
+    sugar_g: 4
+    sodium_mg: 226
+    availableCarb_g: 6.5
   glycemic:
     gi: 29
     gl: 2
@@ -139,7 +139,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 26
   nutriScore:
     grade: B
     points: 1
@@ -147,26 +147,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 52.5
-    nr: 66
-    lim: 13.4
+    nrf: 51.1
+    nr: 64.8
+    lim: 13.7
     penalties:
-      satFat: 6
-      freeSugar: 2.2
-      sodium: 5.3
-    coverage: 1
+      satFat: 6.4
+      freeSugar: 2.1
+      sodium: 5.1
+    coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
-        pct: 64
+        pct: 63
       - name: "salted sunflower seeds"
-        pct: 12
+        pct: 13
       - name: "Dijon mustard"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,7 +174,7 @@ nutrition:
   micronutrients:
     vitK: 219
     vitC: 40
-    vitE: 22
+    vitE: 24
     copper: 18
     folate: 15
     iron: 14
@@ -182,7 +182,7 @@ nutrition:
     pantothenicAcid: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 87.5
+    minimallyProcessedPct: 87.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,26 +190,26 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.6
+    load: 1.393
     ratios:
       oligos: 0.155
       fructose: 1.172
-      polyols: 0.35
+      polyols: 0.143
       lactose: 0
     perServing:
       fructan_g: 0.037
       gos_g: 0.006
       excessFructose_g: 0.176
       lactose_g: 0
-      sorbitol_g: 0.053
-      mannitol_g: 0.088
+      sorbitol_g: 0.025
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables

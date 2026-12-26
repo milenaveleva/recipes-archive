@@ -202,24 +202,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2064
-    protein_g: 28.2
+    energyKcal: 489
+    energyKj: 2045
+    protein_g: 28
     fat_g: 16.2
     satFat_g: 1.6
-    carbs_g: 67.7
+    carbs_g: 66.1
     fiber_g: 16.3
-    sugar_g: 16.2
+    sugar_g: 16
     sodium_mg: 273
-    availableCarb_g: 50.9
+    availableCarb_g: 49.4
   glycemic:
     gi: 37
-    gl: 19
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -6
@@ -227,28 +227,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 8
     band: high
-    nrf: 79.4
-    nr: 83.6
+    nrf: 80
+    nr: 84.2
     lim: 4.2
     penalties:
-      satFat: 1.6
+      satFat: 1.7
       freeSugar: 0.1
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 31
+        pct: 33
       - name: "kidney beans"
-        pct: 30
+        pct: 27
       - name: "chickpeas"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -280,11 +280,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.848
+    load: 14.757
     ratios:
       oligos: 12.66
       fructose: 2.323
-      polyols: 2.035
+      polyols: 1.852
       lactose: 0.019
     perServing:
       fructan_g: 2.073
@@ -292,12 +292,11 @@ nutrition:
       excessFructose_g: 0.348
       lactose_g: 0.019
       sorbitol_g: 0.26
-      mannitol_g: 0.554
+      mannitol_g: 0.481
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

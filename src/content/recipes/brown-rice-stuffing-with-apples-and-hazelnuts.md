@@ -116,18 +116,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 821
-    protein_g: 3.5
-    fat_g: 8.1
+    energyKcal: 189
+    energyKj: 793
+    protein_g: 3.4
+    fat_g: 8
     satFat_g: 0.7
-    carbs_g: 28.4
+    carbs_g: 27.3
     fiber_g: 2.5
     sugar_g: 4.2
     sodium_mg: 212
-    availableCarb_g: 25.7
+    availableCarb_g: 24.7
   glycemic:
-    gi: 64
+    gi: 63
     gl: 16
     giBand: medium
     glBand: medium
@@ -148,19 +148,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 35
-    lim: 7.6
+    nrf: 27.6
+    nr: 35.4
+    lim: 7.8
     penalties:
       satFat: 1.9
       freeSugar: 1
-      sodium: 4.7
-    coverage: 1
+      sodium: 4.9
+    coverage: 0.99
     energySources:
       - name: "long-grain brown rice"
-        pct: 54
+        pct: 51
       - name: "hazelnuts"
-        pct: 19
+        pct: 20
       - name: "hazelnut oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,11 +172,11 @@ nutrition:
     thiamin: 16
     niacin: 14
     vitC: 13
-    vitE: 12
     magnesium: 12
+    vitE: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,18 +184,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.172
+    load: 6.309
     ratios:
-      oligos: 1.541
+      oligos: 1.544
       fructose: 5.102
-      polyols: 0.3
+      polyols: 0.436
       lactose: 0
     perServing:
       fructan_g: 0.292
-      gos_g: 0.039
+      gos_g: 0.04
       excessFructose_g: 0.765
       lactose_g: 0
-      sorbitol_g: 0.06
+      sorbitol_g: 0.087
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
@@ -206,6 +206,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

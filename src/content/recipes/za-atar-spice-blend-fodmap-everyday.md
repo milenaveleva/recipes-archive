@@ -73,8 +73,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 24
-    energyKj: 102
+    energyKcal: 25
+    energyKj: 105
     protein_g: 0.8
     fat_g: 2
     satFat_g: 0.3
@@ -105,13 +105,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 96.5
-    nr: 115.1
-    lim: 18.6
+    nrf: 93.1
+    nr: 111
+    lim: 17.9
     penalties:
-      satFat: 7.1
+      satFat: 6.8
       freeSugar: 0
-      sodium: 11.5
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "ground sumac"
@@ -137,7 +137,7 @@ nutrition:
     load: 0.174
     ratios:
       oligos: 0.173
-      fructose: 0.001
+      fructose: 0.002
       polyols: 0
       lactose: 0
     perServing:
@@ -151,10 +151,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

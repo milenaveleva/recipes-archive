@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 25 g carrot, very finely chopped
@@ -286,24 +286,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2261
-    protein_g: 18.8
+    energyKcal: 554
+    energyKj: 2317
+    protein_g: 18.3
     fat_g: 33.6
     satFat_g: 9.9
-    carbs_g: 46.9
+    carbs_g: 47.6
     fiber_g: 6.2
-    sugar_g: 3
+    sugar_g: 2.9
     sodium_mg: 346
-    availableCarb_g: 40.7
+    availableCarb_g: 41.4
   glycemic:
     gi: 38
-    gl: 15
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 4
@@ -317,19 +317,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 36.4
-    lim: 12
+    nrf: 23.6
+    nr: 35.3
+    lim: 11.7
     penalties:
-      satFat: 9.1
+      satFat: 8.9
       freeSugar: 0
-      sodium: 2.8
-    coverage: 0.93
+      sodium: 2.7
+    coverage: 0.92
     energySources:
       - name: "tortilla chips"
-        pct: 50
+        pct: 51
       - name: "cheddar"
-        pct: 32
+        pct: 31
       - name: "tempeh"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -351,27 +351,27 @@ nutrition:
     vitB12: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 10.3
-    ultraProcessedPct: 51.9
+    minimallyProcessedPct: 10
+    ultraProcessedPct: 52.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.903
+    load: 2.051
     ratios:
       oligos: 0.766
       fructose: 0.965
-      polyols: 0.517
+      polyols: 0.665
       lactose: 0.078
     perServing:
       fructan_g: 0.111
       gos_g: 0.071
       excessFructose_g: 0.145
       lactose_g: 0.078
-      sorbitol_g: 0.005
-      mannitol_g: 0.098
+      sorbitol_g: 0.009
+      mannitol_g: 0.124
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

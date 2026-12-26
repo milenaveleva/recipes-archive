@@ -90,19 +90,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1961
-    protein_g: 10.6
+    energyKcal: 448
+    energyKj: 1875
+    protein_g: 10.4
     fat_g: 3.4
     satFat_g: 0.1
-    carbs_g: 102.6
-    fiber_g: 8.1
-    sugar_g: 5
+    carbs_g: 97.8
+    fiber_g: 7.8
+    sugar_g: 4.8
     sodium_mg: 63
-    availableCarb_g: 94.5
+    availableCarb_g: 90.1
   glycemic:
     gi: 57
-    gl: 54
+    gl: 51
     giBand: medium
     glBand: high
     glBasis: meal
@@ -115,15 +115,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 43.1
+    nrf: 43.9
+    nr: 44.7
     lim: 0.8
     penalties:
       satFat: 0.1
@@ -134,9 +134,9 @@ nutrition:
       - name: "brown rice elbow pasta"
         pct: 63
       - name: "potato"
-        pct: 25
+        pct: 24
       - name: "carrot"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,19 +162,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.174
+    load: 15.777
     ratios:
-      oligos: 14.396
+      oligos: 14.403
       fructose: 0.87
-      polyols: 0.685
+      polyols: 1.877
       lactose: 0
     perServing:
-      fructan_g: 2.729
+      fructan_g: 2.73
       gos_g: 0.167
       excessFructose_g: 0.131
       lactose_g: 0
-      sorbitol_g: 0.007
-      mannitol_g: 0.13
+      sorbitol_g: 0.077
+      mannitol_g: 0.674
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -182,7 +182,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

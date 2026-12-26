@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp honey
@@ -93,11 +93,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1291
+    energyKcal: 307
+    energyKj: 1286
     protein_g: 9.3
     fat_g: 9.2
-    satFat_g: 1.8
+    satFat_g: 1.9
     carbs_g: 50
     fiber_g: 5.5
     sugar_g: 16.8
@@ -124,11 +124,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.5
-    nr: 30.8
-    lim: 6.3
+    nrf: 24.3
+    nr: 30.7
+    lim: 6.5
     penalties:
-      satFat: 2.9
+      satFat: 3.1
       freeSugar: 2.3
       sodium: 1.1
     coverage: 1
@@ -148,7 +148,7 @@ nutrition:
     choline: 14
     riboflavin: 13
     iron: 12
-    vitE: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 85.7
     ultraProcessedPct: 14.3
@@ -158,18 +158,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.388
+    load: 24.999
     ratios:
       oligos: 1.298
       fructose: 22.302
-      polyols: 1.437
+      polyols: 2.048
       lactose: 0
     perServing:
       fructan_g: 0.266
       gos_g: 0.123
       excessFructose_g: 3.345
       lactose_g: 0
-      sorbitol_g: 0.275
+      sorbitol_g: 0.397
       mannitol_g: 0.013
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -178,7 +178,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

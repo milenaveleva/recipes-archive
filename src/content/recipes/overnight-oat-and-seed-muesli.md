@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 20
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 12 g oat bran
@@ -118,27 +118,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2290
-    protein_g: 28.9
-    fat_g: 26.8
+    energyKcal: 560
+    energyKj: 2344
+    protein_g: 28.8
+    fat_g: 26.7
     satFat_g: 4.5
-    carbs_g: 60.1
-    fiber_g: 14.4
-    sugar_g: 21.3
-    sodium_mg: 111
-    availableCarb_g: 44.8
+    carbs_g: 59.6
+    fiber_g: 16.1
+    sugar_g: 19
+    sodium_mg: 112
+    availableCarb_g: 42.6
   glycemic:
-    gi: 42
-    gl: 18
+    gi: 41
+    gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 57
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -149,11 +149,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 50.5
-    lim: 5
+    nrf: 45.2
+    nr: 50.1
+    lim: 4.9
     penalties:
-      satFat: 4.1
+      satFat: 4
       freeSugar: 0
       sodium: 0.9
     coverage: 1
@@ -161,51 +161,51 @@ nutrition:
       - name: "soy milk"
         pct: 17
       - name: "rolled oats"
-        pct: 14
-      - name: "Greek yogurt"
+        pct: 13
+      - name: "hulled hemp seeds"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 148
-    copper: 110
-    magnesium: 74
-    phosphorus: 62
-    selenium: 51
-    thiamin: 46
-    zinc: 39
+    manganese: 171
+    copper: 117
+    magnesium: 73
+    phosphorus: 67
+    selenium: 53
+    thiamin: 52
+    zinc: 43
     riboflavin: 38
-    iron: 34
-    folate: 23
+    iron: 33
+    pantothenicAcid: 26
+    vitB6: 25
+    niacin: 24
+    folate: 24
     potassium: 23
-    niacin: 22
-    vitB6: 22
-    pantothenicAcid: 21
     calcium: 20
     vitB12: 19
     vitK: 16
     vitE: 10
   processing:
-    minimallyProcessedPct: 82.6
-    ultraProcessedPct: 17.4
+    minimallyProcessedPct: 83.1
+    ultraProcessedPct: 16.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.434
+    load: 33.632
     ratios:
-      oligos: 8.185
+      oligos: 8.234
       fructose: 25.882
-      polyols: 1.673
-      lactose: 1.572
+      polyols: 2.429
+      lactose: 2.407
     perServing:
-      fructan_g: 0.74
-      gos_g: 1.716
+      fructan_g: 0.75
+      gos_g: 1.72
       excessFructose_g: 3.882
-      lactose_g: 1.572
-      sorbitol_g: 0.335
+      lactose_g: 2.407
+      sorbitol_g: 0.486
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -221,8 +221,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

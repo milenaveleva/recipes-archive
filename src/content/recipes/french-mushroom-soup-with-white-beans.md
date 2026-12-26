@@ -97,9 +97,9 @@ ingredients:
     quantity: 1.333
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 18
     milliliters: 19.710804399999997
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -107,9 +107,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 18
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tsp ground black pepper
@@ -143,16 +143,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 339
-    energyKj: 1416
-    protein_g: 13.6
-    fat_g: 10.4
-    satFat_g: 1.4
-    carbs_g: 52.8
+    energyKcal: 343
+    energyKj: 1434
+    protein_g: 13.3
+    fat_g: 10.7
+    satFat_g: 1.6
+    carbs_g: 52.3
     fiber_g: 7.8
-    sugar_g: 7.2
+    sugar_g: 6.9
     sodium_mg: 858
-    availableCarb_g: 45
+    availableCarb_g: 44.5
   glycemic:
     gi: 53
     gl: 24
@@ -175,21 +175,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 43.5
-    lim: 13.5
+    nrf: 28.9
+    nr: 42.5
+    lim: 13.6
     penalties:
-      satFat: 2.1
-      freeSugar: 0.4
-      sodium: 11
+      satFat: 2.4
+      freeSugar: 0.3
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "white beans"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -209,9 +209,9 @@ nutrition:
     magnesium: 18
     iron: 16
     vitC: 12
-    vitE: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 61.4
+    minimallyProcessedPct: 62.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -219,19 +219,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.4
+    load: 28.586
     ratios:
-      oligos: 25.207
+      oligos: 25.215
       fructose: 0.851
-      polyols: 5.535
+      polyols: 5.891
       lactose: 0
     perServing:
       fructan_g: 4.851
-      gos_g: 0.421
+      gos_g: 0.422
       excessFructose_g: 0.128
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
+      mannitol_g: 2.242
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

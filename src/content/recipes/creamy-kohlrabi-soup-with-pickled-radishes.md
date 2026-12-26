@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp extra virgin olive oil
@@ -123,9 +123,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: extra virgin olive oil
-    grams: 3.8
+    grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 ml water, for the pickling liquid
@@ -228,24 +228,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1178
-    protein_g: 10
-    fat_g: 13.9
-    satFat_g: 2
-    carbs_g: 32.1
-    fiber_g: 6.9
-    sugar_g: 12.5
+    energyKcal: 273
+    energyKj: 1142
+    protein_g: 9.6
+    fat_g: 14
+    satFat_g: 2.2
+    carbs_g: 30.7
+    fiber_g: 6.6
+    sugar_g: 11.8
     sodium_mg: 897
-    availableCarb_g: 24.6
+    availableCarb_g: 23.6
   glycemic:
     gi: 40
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 35
   nutriScore:
     grade: A
     points: 0
@@ -260,19 +260,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.3
-    nr: 88.3
-    lim: 19
+    nrf: 70
+    nr: 89.9
+    lim: 19.9
     penalties:
-      satFat: 3.6
-      freeSugar: 1.5
-      sodium: 13.9
+      satFat: 4
+      freeSugar: 1.6
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
       - name: "kohlrabi"
-        pct: 20
+        pct: 18
       - name: "slices whole-wheat sourdough bread"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -281,7 +281,7 @@ nutrition:
     vitC: 108
     copper: 42
     manganese: 36
-    vitE: 26
+    vitE: 25
     vitK: 24
     vitB6: 24
     potassium: 22
@@ -296,27 +296,27 @@ nutrition:
     folate: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 61.5
-    ultraProcessedPct: 34.1
+    minimallyProcessedPct: 60.7
+    ultraProcessedPct: 34.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.742
+    load: 9.703
     ratios:
-      oligos: 7.743
-      fructose: 2.287
-      polyols: 1.513
-      lactose: 0.198
+      oligos: 7.752
+      fructose: 2.087
+      polyols: 1.514
+      lactose: 0.302
     perServing:
       fructan_g: 1.339
-      gos_g: 0.24
-      excessFructose_g: 0.343
-      lactose_g: 0.198
-      sorbitol_g: 0.327
-      mannitol_g: 0.278
+      gos_g: 0.241
+      excessFructose_g: 0.313
+      lactose_g: 0.302
+      sorbitol_g: 0.303
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

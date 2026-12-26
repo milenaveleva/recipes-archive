@@ -75,7 +75,7 @@ ingredients:
     item: strawberries
     note: chopped
     grams: 76
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp honey
@@ -100,24 +100,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2569
-    protein_g: 32.2
-    fat_g: 23.2
-    satFat_g: 6.4
-    carbs_g: 77.6
-    fiber_g: 14.5
-    sugar_g: 27.7
-    sodium_mg: 99
-    availableCarb_g: 63.1
+    energyKcal: 608
+    energyKj: 2543
+    protein_g: 31.8
+    fat_g: 22.8
+    satFat_g: 6.3
+    carbs_g: 75.8
+    fiber_g: 14.3
+    sugar_g: 28.2
+    sodium_mg: 98
+    availableCarb_g: 61.5
   glycemic:
     gi: 51
-    gl: 32
+    gl: 31
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 41
+    measuredGiPct: 42
   nutriScore:
     grade: B
     points: 1
@@ -125,14 +125,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 48
+    nrf: 42.8
+    nr: 50.6
     lim: 7.8
     penalties:
       satFat: 5.2
@@ -141,16 +141,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cooked oat groats"
-        pct: 31
+        pct: 30
       - name: "Greek yogurt"
-        pct: 28
+        pct: 29
       - name: "pumpkin seeds"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 72
     manganese: 71
-    vitC: 58
     vitB12: 56
     copper: 56
     selenium: 49
@@ -167,27 +167,27 @@ nutrition:
     vitK: 14
     vitB6: 14
     folate: 12
-    vitE: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 94.1
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.834
+    load: 10.211
     ratios:
-      oligos: 2.588
-      fructose: 5.193
+      oligos: 2.603
+      fructose: 3.419
       polyols: 0
-      lactose: 4.694
+      lactose: 7.2
     perServing:
       fructan_g: 0.391
-      gos_g: 0.385
-      excessFructose_g: 0.779
-      lactose_g: 4.694
+      gos_g: 0.39
+      excessFructose_g: 0.513
+      lactose_g: 7.2
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

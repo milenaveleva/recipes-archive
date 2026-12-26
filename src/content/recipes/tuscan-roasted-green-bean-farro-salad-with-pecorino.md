@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 organic lemon (juice and zest)
@@ -110,27 +110,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 605
-    energyKj: 2530
-    protein_g: 21
-    fat_g: 27.5
-    satFat_g: 6.1
-    carbs_g: 78
-    fiber_g: 12
-    sugar_g: 16.5
+    energyKcal: 604
+    energyKj: 2525
+    protein_g: 20.3
+    fat_g: 27.2
+    satFat_g: 6.3
+    carbs_g: 75.2
+    fiber_g: 11.7
+    sugar_g: 16.2
     sodium_mg: 416
-    availableCarb_g: 66.1
+    availableCarb_g: 63.5
   glycemic:
     gi: 60
-    gl: 39
+    gl: 38
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.6
-    nr: 46.8
-    lim: 8.1
+    nrf: 38.2
+    nr: 46.5
+    lim: 8.3
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 0.1
       sodium: 3
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 46
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 20
       - name: "aged pecorino"
@@ -163,23 +163,23 @@ nutrition:
     manganese: 128
     copper: 91
     vitK: 57
-    niacin: 46
     magnesium: 46
-    vitE: 38
+    niacin: 45
+    vitE: 40
     zinc: 38
-    thiamin: 35
+    thiamin: 34
     phosphorus: 34
-    iron: 32
+    iron: 31
     riboflavin: 29
     potassium: 28
     pantothenicAcid: 26
-    vitC: 24
+    vitC: 23
     vitB6: 23
     calcium: 22
     selenium: 21
     folate: 18
   processing:
-    minimallyProcessedPct: 88.6
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

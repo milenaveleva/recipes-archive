@@ -51,7 +51,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 34
-    energyKj: 144
+    energyKj: 143
     protein_g: 0.6
     fat_g: 0.3
     satFat_g: 0.1
@@ -81,21 +81,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.8
-    nr: 62.4
-    lim: 43.6
+    nrf: 15.4
+    nr: 59.1
+    lim: 43.7
     penalties:
       satFat: 1.2
-      freeSugar: 39.2
+      freeSugar: 39.3
       sodium: 3.1
-    coverage: 1
+    coverage: 0.05
     energySources:
       - name: "apple"
         pct: 84
-      - name: "celery"
-        pct: 9
       - name: "sage"
-        pct: 5
+        pct: 8
+      - name: "celery"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -107,27 +107,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.103
+    load: 15.282
     ratios:
       oligos: 0.011
       fructose: 13.949
-      polyols: 1.148
+      polyols: 1.327
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.002
       excessFructose_g: 2.092
       lactose_g: 0
-      sorbitol_g: 0.189
-      mannitol_g: 0.27
+      sorbitol_g: 0.267
+      mannitol_g: 0.264
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

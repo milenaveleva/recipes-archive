@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g ricotta
@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1033
-    energyKj: 4320
-    protein_g: 47.6
+    energyKcal: 1004
+    energyKj: 4200
+    protein_g: 46.4
     fat_g: 48.7
-    satFat_g: 20.6
+    satFat_g: 20.8
     carbs_g: 102.7
     fiber_g: 15.3
     sugar_g: 3.8
     sodium_mg: 617
     availableCarb_g: 87.4
   glycemic:
-    gi: 63
-    gl: 55
+    gi: 64
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: meal
@@ -143,17 +143,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 36.5
-    lim: 12.9
+    nrf: 24.1
+    nr: 37.4
+    lim: 13.3
     penalties:
-      satFat: 10
+      satFat: 10.3
       freeSugar: 0.3
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 43
       - name: "mozzarella"
         pct: 16
       - name: "ricotta"
@@ -173,16 +173,16 @@ nutrition:
     vitB12: 49
     niacin: 47
     vitA: 38
-    iron: 36
+    iron: 35
     pantothenicAcid: 29
     folate: 29
     vitB6: 28
-    vitK: 26
-    vitE: 23
+    vitE: 25
+    vitK: 25
     potassium: 20
     choline: 10
   processing:
-    minimallyProcessedPct: 63.9
+    minimallyProcessedPct: 63.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,17 +190,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.95
+    load: 9.006
     ratios:
       oligos: 8.467
       fructose: 0.657
       polyols: 0.016
-      lactose: 0.293
+      lactose: 0.405
     perServing:
       fructan_g: 1.436
       gos_g: 1.104
       excessFructose_g: 0.099
-      lactose_g: 0.293
+      lactose_g: 0.405
       sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -209,7 +209,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

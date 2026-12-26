@@ -104,8 +104,8 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    fdcId: 171413
+    grams: 33.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -130,19 +130,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2208
-    protein_g: 16.7
-    fat_g: 17.6
-    satFat_g: 2.2
-    carbs_g: 84.1
+    energyKcal: 520
+    energyKj: 2177
+    protein_g: 16.6
+    fat_g: 16.9
+    satFat_g: 2.3
+    carbs_g: 81.6
     fiber_g: 12.3
-    sugar_g: 12.2
-    sodium_mg: 190
-    availableCarb_g: 71.8
+    sugar_g: 12.1
+    sodium_mg: 189
+    availableCarb_g: 69.2
   glycemic:
     gi: 49
-    gl: 35
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -163,10 +163,10 @@ nutrition:
     score: 5
     band: moderate
     nrf: 32.6
-    nr: 36.7
-    lim: 4.1
+    nr: 36.8
+    lim: 4.2
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.4
       sodium: 1.6
     coverage: 1
@@ -183,32 +183,32 @@ nutrition:
     manganese: 167
     selenium: 124
     copper: 69
-    vitK: 64
+    vitK: 63
     niacin: 40
     magnesium: 33
     zinc: 32
     phosphorus: 30
     thiamin: 29
-    vitE: 23
     pantothenicAcid: 22
     vitB6: 22
-    iron: 21
+    vitE: 21
+    iron: 20
     folate: 19
     riboflavin: 18
     vitC: 17
     potassium: 14
   processing:
-    minimallyProcessedPct: 90.6
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 90.9
+    ultraProcessedPct: 8.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.362
+    load: 10.363
     ratios:
-      oligos: 8.955
+      oligos: 8.956
       fructose: 2.56
       polyols: 0.255
       lactose: 0

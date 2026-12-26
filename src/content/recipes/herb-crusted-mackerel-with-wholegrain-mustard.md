@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g red chilli
@@ -112,24 +112,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2196
-    protein_g: 25.1
+    energyKcal: 504
+    energyKj: 2108
+    protein_g: 23.9
     fat_g: 29.8
-    satFat_g: 5.3
-    carbs_g: 40.8
-    fiber_g: 4.9
-    sugar_g: 3.9
+    satFat_g: 5.6
+    carbs_g: 37.4
+    fiber_g: 4.6
+    sugar_g: 3.7
     sodium_mg: 432
-    availableCarb_g: 35.8
+    availableCarb_g: 32.8
   glycemic:
-    gi: 64
-    gl: 23
+    gi: 63
+    gl: 20
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 1
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 51
-    lim: 8.9
+    nrf: 42.5
+    nr: 52
+    lim: 9.5
     penalties:
-      satFat: 5.1
+      satFat: 5.5
       freeSugar: 0.2
-      sodium: 3.6
+      sodium: 3.7
     coverage: 0.95
     energySources:
       - name: "mackerel fillets"
         pct: 39
       - name: "potatoes"
-        pct: 29
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -177,8 +177,8 @@ nutrition:
     thiamin: 26
     iron: 25
     pantothenicAcid: 24
-    vitE: 23
     manganese: 22
+    vitE: 21
     choline: 17
     zinc: 14
   processing:
@@ -190,18 +190,18 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.114
+    load: 0.115
     ratios:
       oligos: 0.077
       fructose: 0.033
-      polyols: 0.041
+      polyols: 0.043
       lactose: 0
     perServing:
       fructan_g: 0.015
       gos_g: 0
       excessFructose_g: 0.013
       lactose_g: 0
-      sorbitol_g: 0.008
+      sorbitol_g: 0.009
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -213,7 +213,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1000 g kabocha squash, cut into large pieces
@@ -150,7 +150,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp ground cumin
@@ -183,16 +183,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2439
-    protein_g: 19.1
-    fat_g: 27.7
-    satFat_g: 9
-    carbs_g: 76.5
+    energyKcal: 601
+    energyKj: 2515
+    protein_g: 18.6
+    fat_g: 27.6
+    satFat_g: 9.3
+    carbs_g: 75.7
     fiber_g: 12.4
     sugar_g: 22.5
-    sodium_mg: 429
-    availableCarb_g: 64.1
+    sodium_mg: 428
+    availableCarb_g: 63.3
   glycemic:
     gi: 51
     gl: 32
@@ -200,41 +200,41 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 67.9
-    nr: 79
-    lim: 11.1
+    nrf: 65.8
+    nr: 76.8
+    lim: 11
     penalties:
       satFat: 7.7
       freeSugar: 0.2
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 33
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "halloumi"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 118
-    vitE: 85
+    vitE: 87
     vitA: 70
     vitK: 46
     manganese: 31
@@ -243,14 +243,14 @@ nutrition:
     magnesium: 27
     copper: 27
     phosphorus: 24
-    iron: 20
+    iron: 19
     folate: 18
     zinc: 18
     selenium: 18
     thiamin: 12
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 80.2
+    minimallyProcessedPct: 81.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -262,7 +262,7 @@ nutrition:
     ratios:
       oligos: 5.439
       fructose: 1.308
-      polyols: 28.195
+      polyols: 28.196
       lactose: 0.375
     perServing:
       fructan_g: 0.911
@@ -282,7 +282,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

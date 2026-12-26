@@ -78,10 +78,10 @@ ingredients:
     cooking: boiled
   - raw: 2 tbsp water
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: water
-    grams: 29.6
-    milliliters: 29.5736
+    grams: 40.1
+    milliliters: 40
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -97,52 +97,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 28
-    energyKj: 118
-    protein_g: 0.2
+    energyKcal: 23
+    energyKj: 97
+    protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 7.1
-    fiber_g: 0.5
-    sugar_g: 4.7
+    carbs_g: 6
+    fiber_g: 1.1
+    sugar_g: 3.1
     sodium_mg: 1
-    availableCarb_g: 6.6
+    availableCarb_g: 4.9
   glycemic:
     gi: 54
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 46
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: -2
     category: general
     version: "2023"
-    coverage: 0.61
+    coverage: 0.74
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.6
-    nr: 20.2
-    lim: 12.6
+    nrf: 19
+    nr: 33.8
+    lim: 14.8
     penalties:
       satFat: 0.2
-      freeSugar: 12.3
+      freeSugar: 14.5
       sodium: 0.1
-    coverage: 0.61
+    coverage: 0.74
     energySources:
       - name: "dried cranberries"
-        pct: 55
+        pct: 47
       - name: "honey"
-        pct: 19
+        pct: 25
       - name: "blueberries"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -172,7 +172,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

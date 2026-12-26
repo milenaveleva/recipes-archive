@@ -98,6 +98,13 @@ const DRIED = /\b(dried|dehydrated|dry(?! heat)|freeze[- ]dried|lyophili[sz]ed|s
 // Forms whose name carries a cooking word but which are bought ready as an ingredient.
 const COOKED_EXCEPT = /^(?!.*\b(heated|reheated)\b).*\b(canned|tinned|in brine|in (own )?juice|smoked|baked beans|tofu, fried|fried tofu|abura-?age|atsu-?age|puffed|parboiled rice|cornflakes)\b/i;
 const ROAST_OK = /\b(nuts?|seeds?|peanuts?|almonds?|cashews?|pistachios?|hazelnuts?|chestnuts?|macadamias?|pecans?|walnuts?|coffee|cocoa|sesame|soy ?beans?|soya|chickpeas?|barley|buckwheat|tea|oils?|nori|seaweed|laver|kinako|chicory|wheat germ|coconut|flaxseed|linseed|peppers?, (jar|in oil|marinated|bottled|canned)|red peppers in)\b/i;
+// BLS codes X and Y are dishes the table calculates from a recipe (pasta with sauce, egg fricassee,
+// mayonnaise blends); only its raw fresh pasta doughs are ingredients.
+const BLS_RAW_DOUGH = /\b(pasta|spaetzle)\b.*\braw\b/i;
+// A sauce sold or made as a finished dish (béchamel, hunter-style, cream sauces …); condiment
+// sauces a recipe uses as an ingredient (harissa, fish sauce, curry sauce, pesto, soy, chilli) stay.
+const FINISHED_SAUCE = /\bsauce\b.*\b(prepacked|homemade)\b|\b(prepacked|homemade)\b.*\bsauce\b/i;
+const CONDIMENT_SAUCE = /\b(harissa|nuoc mam|fish sauce|curry sauce|pesto|tartare|yogh?urt sauce|soy|chil+i|hot sauce|worcester|tabasco|sriracha|oyster sauce|hoisin)\b/i;
 const BREAD = /\b(bread|breads|rolls?|buns?|crackers?|crispbreads?|crisp ?bread|flatbread|baguette|loaf|tortillas?|pitta|pita|naan|chapati|bagels?|rusk|matzo|knäckebröd|rye ?bread|wraps?)\b/i;
 
 const SUPPLEMENT = /\b(supplements?|infant formula|follow-on formula|toddler formula|formula, (infant|toddler)|meal replacements?|enteral|tube feed|sports (drink|nutrition)|energy (drink|bar)|protein (bar|shake|drink)|nutrition(al)? (drink|shake)|vitamins? (tablet|pill|capsule)|multivitamin)\b/i;
@@ -179,6 +186,8 @@ export function filterFood(food) {
   // A land-animal meat category drops a food even when its name hits the keep-list ("Beer ham").
   const category = categoryOf(food);
   if (MEAT_CATEGORIES.has(category)) return { keep: false, rule: `category: ${category}` };
+  if (food.source === 'DE-BLS' && /^[XY]/.test(food.code ?? '') && !BLS_RAW_DOUGH.test(name)) return { keep: false, rule: 'dish: a BLS recipe dish (X/Y code)' };
+  if (FINISHED_SAUCE.test(name) && !CONDIMENT_SAUCE.test(name)) return { keep: false, rule: 'dish: a finished sauce' };
   if (KEEP.some((re) => re.test(name))) return { keep: true, rule: 'keep-list' };
 
   // A bread the table computes from a recipe is still a bread.

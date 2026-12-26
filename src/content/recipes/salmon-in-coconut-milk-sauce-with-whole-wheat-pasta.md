@@ -86,7 +86,7 @@ ingredients:
     item: olive oil
     note: 1 tbsp
     grams: 13.7
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp ground black pepper
@@ -100,19 +100,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 917
-    energyKj: 3836
-    protein_g: 56
-    fat_g: 49.9
-    satFat_g: 22.1
-    carbs_g: 67
+    energyKcal: 856
+    energyKj: 3580
+    protein_g: 53.9
+    fat_g: 44.6
+    satFat_g: 20.9
+    carbs_g: 64.5
     fiber_g: 9.5
-    sugar_g: 5.7
-    sodium_mg: 174
-    availableCarb_g: 57.5
+    sugar_g: 5.5
+    sodium_mg: 173
+    availableCarb_g: 55
   glycemic:
     gi: 42
-    gl: 24
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
@@ -130,23 +130,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 4
-    band: low
-    nrf: 29.8
-    nr: 42.7
-    lim: 12.9
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 45.3
+    lim: 13.1
     penalties:
-      satFat: 12
+      satFat: 12.2
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 45
+        pct: 41
       - name: "whole wheat pasta"
-        pct: 31
+        pct: 32
       - name: "reduced-fat coconut milk"
-        pct: 17
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,18 +161,18 @@ nutrition:
     pantothenicAcid: 67
     phosphorus: 67
     thiamin: 57
+    vitE: 53
     magnesium: 53
-    vitE: 52
     folate: 44
     riboflavin: 43
-    iron: 41
+    iron: 40
     vitA: 37
     zinc: 36
     choline: 32
     potassium: 30
     vitC: 23
   processing:
-    minimallyProcessedPct: 82.8
+    minimallyProcessedPct: 80.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

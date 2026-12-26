@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp dried marjoram
@@ -82,24 +82,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 460
-    protein_g: 2.6
+    energyKcal: 104
+    energyKj: 434
+    protein_g: 2.5
     fat_g: 3.7
     satFat_g: 0.6
-    carbs_g: 17.5
-    fiber_g: 1.9
+    carbs_g: 16.1
+    fiber_g: 1.8
     sugar_g: 2.2
     sodium_mg: 834
-    availableCarb_g: 15.5
+    availableCarb_g: 14.2
   glycemic:
-    gi: 67
-    gl: 10
+    gi: 66
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 73
   nutriScore:
     grade: B
     points: 2
@@ -114,21 +114,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.8
-    nr: 48.5
-    lim: 36.7
+    nrf: 11.1
+    nr: 50.2
+    lim: 39.2
     penalties:
-      satFat: 2.6
-      freeSugar: 1.1
-      sodium: 33
+      satFat: 3
+      freeSugar: 1.2
+      sodium: 35
     coverage: 1
     energySources:
       - name: "all-purpose potatoes"
-        pct: 53
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 29
       - name: "vegetable stock"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -138,7 +138,7 @@ nutrition:
     manganese: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 87.2
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -146,15 +146,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.63
+    load: 7.64
     ratios:
-      oligos: 7.582
+      oligos: 7.592
       fructose: 0.097
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.475
-      gos_g: 0.042
+      gos_g: 0.044
       excessFructose_g: 0.015
       lactose_g: 0
       sorbitol_g: 0
@@ -163,7 +163,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

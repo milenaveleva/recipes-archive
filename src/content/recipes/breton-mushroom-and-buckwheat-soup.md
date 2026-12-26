@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: brown button mushrooms
     grams: 400
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: boiled
   - raw: 150 g buckwheat groats, dry
@@ -79,8 +79,8 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
-    fdcId: 171413
+    grams: 27
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tbsp extra virgin olive oil
@@ -88,8 +88,8 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 18.3
-    fdcId: 171413
+    grams: 20.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 5 g fresh thyme
@@ -124,20 +124,20 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1215
-    protein_g: 9
-    fat_g: 13.7
-    satFat_g: 2
-    carbs_g: 38.4
-    fiber_g: 7.2
-    sugar_g: 4.8
-    sodium_mg: 914
-    availableCarb_g: 31.1
+    energyKcal: 293
+    energyKj: 1227
+    protein_g: 8.3
+    fat_g: 13.3
+    satFat_g: 2.2
+    carbs_g: 38.7
+    fiber_g: 6
+    sugar_g: 6.3
+    sodium_mg: 913
+    availableCarb_g: 31.3
   glycemic:
-    gi: 56
+    gi: 55
     gl: 17
-    giBand: medium
+    giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -154,45 +154,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.2
-    nr: 44.8
-    lim: 17.6
+    nrf: 25.6
+    nr: 43.3
+    lim: 17.7
     penalties:
-      satFat: 3.5
+      satFat: 3.8
       freeSugar: 0.4
-      sodium: 13.7
+      sodium: 13.5
     coverage: 1
     energySources:
       - name: "buckwheat groats"
         pct: 45
       - name: "extra virgin olive oil"
-        pct: 37
-      - name: "shallots"
+        pct: 36
+      - name: "brown button mushrooms"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 77
-    copper: 76
-    riboflavin: 46
-    selenium: 39
+    copper: 68
+    riboflavin: 43
     manganese: 38
-    niacin: 37
+    niacin: 35
     pantothenicAcid: 35
     magnesium: 25
-    vitB6: 20
+    selenium: 22
+    vitB6: 21
     thiamin: 19
-    phosphorus: 19
+    phosphorus: 18
+    vitE: 15
     zinc: 15
     vitC: 13
-    vitE: 13
     iron: 13
     potassium: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 94.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,19 +200,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.329
+    load: 17.379
     ratios:
-      oligos: 15.307
+      oligos: 15.318
       fructose: 0.486
-      polyols: 3.556
+      polyols: 3.636
       lactose: 0
     perServing:
       fructan_g: 3.005
-      gos_g: 0.079
+      gos_g: 0.081
       excessFructose_g: 0.073
       lactose_g: 0
-      sorbitol_g: 0.085
-      mannitol_g: 1.337
+      sorbitol_g: 0.098
+      mannitol_g: 1.356
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -225,6 +225,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

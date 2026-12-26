@@ -22,7 +22,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 64 g spring onion greens, chopped
@@ -123,53 +123,53 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2255
-    protein_g: 31
-    fat_g: 27.4
-    satFat_g: 8.2
-    carbs_g: 42.6
-    fiber_g: 6.3
-    sugar_g: 8.4
+    energyKcal: 446
+    energyKj: 1867
+    protein_g: 24.8
+    fat_g: 22.8
+    satFat_g: 7.3
+    carbs_g: 39.3
+    fiber_g: 5.9
+    sugar_g: 7.9
     sodium_mg: 567
-    availableCarb_g: 33.8
+    availableCarb_g: 31.2
   glycemic:
-    gi: 43
+    gi: 44
     gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 60
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 51.5
-    lim: 12.2
+    nrf: 45.2
+    nr: 58.9
+    lim: 13.7
     penalties:
-      satFat: 7.7
+      satFat: 8.2
       freeSugar: 0
-      sodium: 4.6
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "skinless salmon fillet"
-        pct: 44
+        pct: 37
       - name: "yellow potatoes"
-        pct: 16
+        pct: 17
       - name: "extra-virgin olive oil"
-        pct: 11
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -184,11 +184,11 @@ nutrition:
     phosphorus: 40
     pantothenicAcid: 36
     vitC: 34
-    vitE: 32
+    vitE: 31
     potassium: 31
     thiamin: 29
-    folate: 26
     riboflavin: 25
+    folate: 24
     choline: 24
     manganese: 23
     magnesium: 22
@@ -196,37 +196,35 @@ nutrition:
     zinc: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 82.2
+    ultraProcessedPct: 13.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.179
+    load: 12.743
     ratios:
-      oligos: 5.116
-      fructose: 1.51
-      polyols: 7.111
+      oligos: 5.13
+      fructose: 2.269
+      polyols: 7.909
       lactose: 0
     perServing:
-      fructan_g: 0.963
-      gos_g: 0.074
-      excessFructose_g: 0.227
+      fructan_g: 0.964
+      gos_g: 0.076
+      excessFructose_g: 0.34
       lactose_g: 0
-      sorbitol_g: 0.25
-      mannitol_g: 2.594
+      sorbitol_g: 0.187
+      mannitol_g: 2.977
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

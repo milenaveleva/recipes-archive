@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 135 g natural peanut butter
@@ -68,16 +68,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 550
+    energyKcal: 136
+    energyKj: 570
     protein_g: 3.8
     fat_g: 6.7
     satFat_g: 1.3
-    carbs_g: 16
+    carbs_g: 15.9
     fiber_g: 1.6
     sugar_g: 8.7
     sodium_mg: 3
-    availableCarb_g: 14.4
+    availableCarb_g: 14.3
   glycemic:
     gi: 59
     gl: 8
@@ -93,29 +93,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 11
-    nr: 27.2
-    lim: 16.2
+    nrf: 9.9
+    nr: 25.6
+    lim: 15.6
     penalties:
-      satFat: 4.9
-      freeSugar: 11.2
+      satFat: 4.7
+      freeSugar: 10.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 51
+        pct: 52
       - name: "rolled oats"
-        pct: 24
+        pct: 22
       - name: "honey"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 19
+    niacin: 10
+    copper: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -125,14 +129,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.342
+    load: 3.349
     ratios:
-      oligos: 0.484
+      oligos: 0.499
       fructose: 3.1
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.105
+      fructan_g: 0.109
       gos_g: 0.041
       excessFructose_g: 0.465
       lactose_g: 0
@@ -143,8 +147,17 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -218,19 +218,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1948
-    protein_g: 22.1
-    fat_g: 3.3
+    energyKcal: 460
+    energyKj: 1924
+    protein_g: 21.2
+    fat_g: 3.2
     satFat_g: 0.7
-    carbs_g: 100.7
-    fiber_g: 19.9
-    sugar_g: 36.9
-    sodium_mg: 2520
-    availableCarb_g: 80.8
+    carbs_g: 97.2
+    fiber_g: 19.4
+    sugar_g: 37.9
+    sodium_mg: 2519
+    availableCarb_g: 75.7
   glycemic:
     gi: 45
-    gl: 36
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -243,53 +243,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
     score: 8
     band: high
-    nrf: 83.1
-    nr: 108.5
-    lim: 25.4
+    nrf: 83
+    nr: 108.7
+    lim: 25.7
     penalties:
       satFat: 0.8
       freeSugar: 1.1
-      sodium: 23.5
+      sodium: 23.8
     coverage: 1
     energySources:
       - name: "crushed tomatoes"
-        pct: 25
+        pct: 27
       - name: "potatoes"
-        pct: 25
-      - name: "onion"
+        pct: 23
+      - name: "vegetable broth"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 206
-    vitC: 107
+    copper: 205
+    vitC: 106
     vitB6: 105
     manganese: 90
-    niacin: 89
     riboflavin: 88
+    niacin: 88
     pantothenicAcid: 85
-    potassium: 78
+    potassium: 76
     vitK: 72
     thiamin: 70
-    iron: 63
-    magnesium: 52
+    iron: 64
+    magnesium: 51
     vitE: 45
     phosphorus: 42
     selenium: 40
-    zinc: 36
     folate: 35
+    zinc: 35
     choline: 25
     calcium: 24
     vitA: 21
   processing:
-    minimallyProcessedPct: 63
+    minimallyProcessedPct: 59.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -297,19 +297,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 60.3
+    load: 59.312
     ratios:
-      oligos: 48.12
-      fructose: 18.586
-      polyols: 5.773
+      oligos: 48.137
+      fructose: 17.429
+      polyols: 4.921
       lactose: 0
     perServing:
-      fructan_g: 9.225
-      gos_g: 0.399
-      excessFructose_g: 2.788
+      fructan_g: 9.224
+      gos_g: 0.403
+      excessFructose_g: 2.614
       lactose_g: 0
-      sorbitol_g: 0.124
-      mannitol_g: 2.186
+      sorbitol_g: 0.122
+      mannitol_g: 1.847
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

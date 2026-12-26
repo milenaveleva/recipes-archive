@@ -94,7 +94,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -109,15 +109,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1663
-    protein_g: 13.6
+    energyKcal: 397
+    energyKj: 1659
+    protein_g: 13.3
     fat_g: 25
-    satFat_g: 5
-    carbs_g: 33.4
+    satFat_g: 5.2
+    carbs_g: 33.6
     fiber_g: 6.4
     sugar_g: 10.4
-    sodium_mg: 607
+    sodium_mg: 606
     availableCarb_g: 25.2
   glycemic:
     gi: 48
@@ -134,35 +134,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 9
     band: excellent
-    nrf: 108.6
-    nr: 122.2
-    lim: 13.6
+    nrf: 108.8
+    nr: 122.7
+    lim: 13.9
     penalties:
-      satFat: 6.2
+      satFat: 6.5
       freeSugar: 0.7
       sodium: 6.6
     coverage: 0.95
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "whole-wheat breadcrumbs"
-        pct: 24
-      - name: "parmesan"
-        pct: 15
+        pct: 23
+      - name: "red bell peppers"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 274
-    vitK: 91
+    vitK: 90
     manganese: 82
-    vitE: 45
+    vitE: 47
     vitB6: 41
     vitA: 39
     copper: 35
@@ -179,19 +179,19 @@ nutrition:
     zinc: 19
     potassium: 13
   processing:
-    minimallyProcessedPct: 54.1
-    ultraProcessedPct: 24.3
+    minimallyProcessedPct: 55.7
+    ultraProcessedPct: 23.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.291
+    load: 3.292
     ratios:
       oligos: 2.803
       fructose: 0.604
-      polyols: 0.355
+      polyols: 0.356
       lactose: 0.017
     perServing:
       fructan_g: 0.547
@@ -207,7 +207,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -27,6 +27,7 @@ import path from 'node:path';
 import { readCsv } from './csv.mjs';
 import { SOURCES } from './contract.mjs';
 import { worstQuality } from './shared.mjs';
+import { RAW_STARCHY_TUBER, FIBRE_2011_25_NUMBER } from '../fdc.mjs';
 
 const { source } = SOURCES.usda;
 
@@ -44,6 +45,8 @@ const FIELD = {
 // Alternate numbers under which Foundation Foods report the same analyte: total sugars (269.3),
 // total dietary fibre by AOAC 2011.25 (293), and undifferentiated 18:3 for ALA (619). Used only
 // when the primary number is absent.
+// A record whose fibre is the 2011.25 value carries `fiberMethod: 'AOAC 2011.25'`; a raw starchy
+// tuber's 2011.25 value is not read at all (RAW_STARCHY_TUBER, scripts/lib/fdc.mjs).
 const ALT_FIELD = { '269.3': 'sugar_g', 293: 'fiber_g', 619: 'ala_g' };
 
 const ATWATER_SPECIFIC = '958';
@@ -144,9 +147,14 @@ function readDataset(dir, ds, derivationCode, log) {
       const v = m.get(nbr);
       if (v && v.amount >= 0) set(field, v);
     }
+    let fiberMethod = null;
     for (const [nbr, field] of Object.entries(ALT_FIELD)) {
       const v = m.get(nbr);
-      if (per100g[field] == null && v && v.amount >= 0) set(field, v);
+      if (nbr === FIBRE_2011_25_NUMBER && RAW_STARCHY_TUBER.test(r.description.trim())) continue;
+      if (per100g[field] == null && v && v.amount >= 0) {
+        set(field, v);
+        if (nbr === FIBRE_2011_25_NUMBER) fiberMethod = 'AOAC 2011.25';
+      }
     }
     const gos = GOS_PARTS.map((k) => m.get(k)).filter((v) => v && v.amount >= 0);
     if (gos.length) {
@@ -178,6 +186,7 @@ function readDataset(dir, ds, derivationCode, log) {
       per100g,
       quality,
       energyBasis: 'table',
+      ...(fiberMethod ? { fiberMethod } : {}),
       portions: (portions.get(r.fdc_id) ?? [])
         .sort((a, b) => (a.seq || 0) - (b.seq || 0))
         .map(({ label, grams }) => ({ label, grams })),

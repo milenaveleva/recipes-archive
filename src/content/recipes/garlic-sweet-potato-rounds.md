@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -53,8 +53,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1052
+    energyKcal: 252
+    energyKj: 1055
     protein_g: 4.2
     fat_g: 2.6
     satFat_g: 0.4
@@ -85,11 +85,11 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 91.1
-    nr: 93.5
-    lim: 2.4
+    nrf: 90.9
+    nr: 93.3
+    lim: 2.5
     penalties:
-      satFat: 0.7
+      satFat: 0.8
       freeSugar: 0
       sodium: 1.6
     coverage: 1
@@ -101,7 +101,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 108
+    vitK: 107
     vitA: 101
     vitC: 55
     copper: 46
@@ -141,10 +141,12 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

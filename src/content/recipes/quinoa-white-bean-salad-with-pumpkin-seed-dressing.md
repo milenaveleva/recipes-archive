@@ -122,7 +122,7 @@ ingredients:
     group: For the pumpkin seed dressing
     item: zest of 1 medium lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -171,7 +171,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 400 g extra-firm tofu
@@ -225,16 +225,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2250
-    protein_g: 37.9
-    fat_g: 23
+    energyKcal: 547
+    energyKj: 2288
+    protein_g: 37.5
+    fat_g: 22.8
     satFat_g: 3.6
-    carbs_g: 56.8
+    carbs_g: 55
     fiber_g: 14
-    sugar_g: 8.3
+    sugar_g: 7.8
     sodium_mg: 335
-    availableCarb_g: 42.5
+    availableCarb_g: 40.6
   glycemic:
     gi: 34
     gl: 14
@@ -242,7 +242,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -5
@@ -257,9 +257,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.7
-    nr: 81.4
-    lim: 6.7
+    nrf: 73.5
+    nr: 80.1
+    lim: 6.6
     penalties:
       satFat: 3.3
       freeSugar: 0.7
@@ -267,18 +267,18 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "extra-firm tofu"
-        pct: 27
+        pct: 28
       - name: "white beans"
-        pct: 26
+        pct: 25
       - name: "pumpkin seeds"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 151
     vitK: 136
     copper: 124
-    vitC: 80
+    vitC: 81
     magnesium: 68
     calcium: 62
     phosphorus: 54
@@ -296,27 +296,27 @@ nutrition:
     vitA: 12
     choline: 12
   processing:
-    minimallyProcessedPct: 70.3
+    minimallyProcessedPct: 69
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.074
+    load: 12.039
     ratios:
       oligos: 11.353
-      fructose: 1.253
-      polyols: 0.188
+      fructose: 1.26
+      polyols: 0.113
       lactose: 0
     perServing:
-      fructan_g: 1.906
-      gos_g: 0.924
-      excessFructose_g: 0.188
+      fructan_g: 1.905
+      gos_g: 0.925
+      excessFructose_g: 0.189
       lactose_g: 0
       sorbitol_g: 0.022
-      mannitol_g: 0.054
+      mannitol_g: 0.024
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -324,7 +324,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

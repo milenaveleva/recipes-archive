@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 16 g spring onion greens, chopped
@@ -115,27 +115,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
-    protein_g: 20.8
+    energyKcal: 436
+    energyKj: 1825
+    protein_g: 19.3
     fat_g: 13.5
-    satFat_g: 3.3
-    carbs_g: 66.5
+    satFat_g: 3.4
+    carbs_g: 63.9
     fiber_g: 8.8
-    sugar_g: 5.6
+    sugar_g: 5.5
     sodium_mg: 595
-    availableCarb_g: 57.7
+    availableCarb_g: 55.1
   glycemic:
     gi: 46
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -147,21 +147,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 42.4
-    lim: 9.5
+    nrf: 32.8
+    nr: 42.7
+    lim: 9.9
     penalties:
-      satFat: 3.7
+      satFat: 3.9
       freeSugar: 0.1
-      sodium: 5.8
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat linguine"
         pct: 63
       - name: "garlic-infused olive oil"
-        pct: 13
+        pct: 14
       - name: "fresh mussels"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,13 +179,13 @@ nutrition:
     riboflavin: 22
     pantothenicAcid: 21
     vitB6: 19
-    vitE: 17
     folate: 17
+    vitE: 16
     vitC: 14
     calcium: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 86.7
+    minimallyProcessedPct: 86.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,9 +193,9 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.448
+    load: 2.449
     ratios:
-      oligos: 1.214
+      oligos: 1.216
       fructose: 1.84
       polyols: 0
       lactose: 0
@@ -210,11 +210,11 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

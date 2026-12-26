@@ -144,88 +144,88 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 563
-    energyKj: 2356
-    protein_g: 23.3
+    energyKcal: 528
+    energyKj: 2209
+    protein_g: 18.2
     fat_g: 14.9
     satFat_g: 2.2
-    carbs_g: 85
+    carbs_g: 81.5
     fiber_g: 2.2
     sugar_g: 8.2
-    sodium_mg: 1215
-    availableCarb_g: 82.8
+    sodium_mg: 1211
+    availableCarb_g: 79.3
   glycemic:
     gi: 37
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 4
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 2
     band: poor
-    nrf: 19.3
-    nr: 33.2
-    lim: 13.9
+    nrf: 18.3
+    nr: 33.1
+    lim: 14.8
     penalties:
-      satFat: 2
-      freeSugar: 2.6
-      sodium: 9.4
+      satFat: 2.1
+      freeSugar: 2.8
+      sodium: 10
     coverage: 1
     energySources:
       - name: "mung bean glass noodles"
         pct: 50
       - name: "shrimp"
-        pct: 19
+        pct: 16
       - name: "toasted sesame oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 67
-    vitE: 38
-    iron: 29
+    vitE: 39
+    iron: 26
     manganese: 25
-    copper: 22
+    copper: 21
     magnesium: 20
     calcium: 17
-    choline: 16
+    choline: 15
     selenium: 15
-    thiamin: 13
     potassium: 13
-    vitB6: 11
     vitC: 10
+    thiamin: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 97
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.839
+    load: 15.813
     ratios:
-      oligos: 15.055
-      fructose: 1.569
+      oligos: 15.061
+      fructose: 1.503
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.26
-      gos_g: 1.16
-      excessFructose_g: 0.235
+      gos_g: 1.161
+      excessFructose_g: 0.225
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -237,9 +237,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

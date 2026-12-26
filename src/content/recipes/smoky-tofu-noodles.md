@@ -159,24 +159,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 562
-    energyKj: 2350
+    energyKcal: 564
+    energyKj: 2362
     protein_g: 26.2
     fat_g: 15.4
     satFat_g: 2.2
-    carbs_g: 85.9
+    carbs_g: 82.7
     fiber_g: 5.1
     sugar_g: 16
     sodium_mg: 522
-    availableCarb_g: 80.7
+    availableCarb_g: 77.6
   glycemic:
     gi: 55
-    gl: 45
+    gl: 43
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 1
@@ -189,21 +189,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.3
-    nr: 37
-    lim: 10.7
+    nrf: 26
+    nr: 36.6
+    lim: 10.6
     penalties:
       satFat: 2
-      freeSugar: 4.7
+      freeSugar: 4.6
       sodium: 4
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 51
+        pct: 49
       - name: "extra-firm tofu"
-        pct: 26
+        pct: 27
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -226,7 +226,7 @@ nutrition:
     pantothenicAcid: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 73
+    minimallyProcessedPct: 71.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -234,16 +234,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.946
+    load: 10.953
     ratios:
-      oligos: 7.955
-      fructose: 5.902
-      polyols: 0.078
+      oligos: 7.96
+      fructose: 5.909
+      polyols: 0.079
       lactose: 0
     perServing:
       fructan_g: 1.462
-      gos_g: 0.223
-      excessFructose_g: 0.885
+      gos_g: 0.224
+      excessFructose_g: 0.886
       lactose_g: 0
       sorbitol_g: 0.016
       mannitol_g: 0
@@ -254,7 +254,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

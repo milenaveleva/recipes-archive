@@ -174,24 +174,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 716
-    protein_g: 5.2
+    energyKcal: 177
+    energyKj: 741
+    protein_g: 5.1
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 40.6
+    carbs_g: 40.5
     fiber_g: 5.8
-    sugar_g: 28.5
-    sodium_mg: 28
-    availableCarb_g: 34.4
+    sugar_g: 29.2
+    sodium_mg: 27
+    availableCarb_g: 33.6
   glycemic:
     gi: 49
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -3
@@ -199,27 +199,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 9
     band: excellent
-    nrf: 140.4
-    nr: 153
-    lim: 12.5
+    nrf: 135.8
+    nr: 147.9
+    lim: 12.1
     penalties:
       satFat: 0.5
-      freeSugar: 11.4
+      freeSugar: 11
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "pineapple"
-        pct: 32
+        pct: 33
       - name: "raw honey"
-        pct: 12
-      - name: "cherry tomatoes"
+        pct: 13
+      - name: "fresh orange juice"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -238,11 +238,11 @@ nutrition:
     vitK: 15
     magnesium: 14
     vitE: 13
-    iron: 11
+    iron: 12
     phosphorus: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 94.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -250,26 +250,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.938
+    load: 15.411
     ratios:
-      oligos: 10.372
-      fructose: 8.792
-      polyols: 1.96
+      oligos: 10.37
+      fructose: 8.406
+      polyols: 1.676
       lactose: 0
     perServing:
       fructan_g: 1.969
       gos_g: 0.105
-      excessFructose_g: 1.319
+      excessFructose_g: 1.261
       lactose_g: 0
-      sorbitol_g: 0.056
-      mannitol_g: 0.729
+      sorbitol_g: 0.055
+      mannitol_g: 0.616
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

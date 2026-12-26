@@ -67,7 +67,7 @@ ingredients:
     note: for the tin
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -79,7 +79,7 @@ ingredients:
     note: to dot on top
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -104,11 +104,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 2002
+    energyKcal: 463
+    energyKj: 1936
     protein_g: 17.6
     fat_g: 12.8
-    satFat_g: 2.2
+    satFat_g: 2.4
     carbs_g: 74.5
     fiber_g: 10.3
     sugar_g: 3
@@ -136,11 +136,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.9
-    nr: 50.1
-    lim: 3.1
+    nrf: 48.6
+    nr: 51.9
+    lim: 3.3
     penalties:
-      satFat: 2.3
+      satFat: 2.6
       freeSugar: 0
       sodium: 0.8
     coverage: 1
@@ -148,7 +148,7 @@ nutrition:
       - name: "potatoes"
         pct: 40
       - name: "whole-wheat flour"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,7 +156,7 @@ nutrition:
   micronutrients:
     manganese: 89
     vitK: 64
-    copper: 62
+    copper: 63
     vitC: 57
     vitB6: 52
     selenium: 34
@@ -165,16 +165,16 @@ nutrition:
     potassium: 29
     thiamin: 28
     niacin: 28
-    iron: 26
     pantothenicAcid: 25
+    iron: 25
     zinc: 24
     folate: 19
     riboflavin: 18
     choline: 18
-    vitE: 12
+    vitE: 13
   processing:
-    minimallyProcessedPct: 91.8
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 92.1
+    ultraProcessedPct: 7.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -198,12 +198,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

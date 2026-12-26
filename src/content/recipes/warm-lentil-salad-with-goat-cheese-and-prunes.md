@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 lemon
@@ -110,27 +110,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2364
-    protein_g: 22.6
+    energyKcal: 553
+    energyKj: 2314
+    protein_g: 22.3
     fat_g: 28.7
-    satFat_g: 5.7
-    carbs_g: 58.8
+    satFat_g: 6
+    carbs_g: 57.2
     fiber_g: 10.1
     sugar_g: 11.8
     sodium_mg: 142
-    availableCarb_g: 46.9
+    availableCarb_g: 45.3
   glycemic:
     gi: 38
-    gl: 18
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -142,19 +142,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 38.5
-    lim: 6.3
+    nrf: 32.9
+    nr: 39.5
+    lim: 6.6
     penalties:
-      satFat: 5.1
+      satFat: 5.4
       freeSugar: 0.1
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 39
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "walnuts"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,9 +165,9 @@ nutrition:
     copper: 73
     folate: 50
     thiamin: 34
-    iron: 28
+    iron: 27
+    vitE: 25
     vitB6: 25
-    vitE: 23
     zinc: 23
     magnesium: 20
     vitA: 19
@@ -180,7 +180,7 @@ nutrition:
     choline: 14
     niacin: 12
   processing:
-    minimallyProcessedPct: 90.3
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp white wine vinegar
@@ -123,29 +123,29 @@ ingredients:
     note: for browning the potatoes
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1543
-    protein_g: 12.7
-    fat_g: 21.6
-    satFat_g: 7.4
-    carbs_g: 34.6
-    fiber_g: 4.2
-    sugar_g: 9.1
+    energyKcal: 363
+    energyKj: 1519
+    protein_g: 12.4
+    fat_g: 21.5
+    satFat_g: 7.6
+    carbs_g: 32
+    fiber_g: 4
+    sugar_g: 8.8
     sodium_mg: 743
-    availableCarb_g: 30.4
+    availableCarb_g: 28
   glycemic:
     gi: 58
-    gl: 18
+    gl: 16
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 3
@@ -153,32 +153,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 48
-    lim: 19.6
+    nrf: 28.6
+    nr: 48.7
+    lim: 20.1
     penalties:
-      satFat: 10
+      satFat: 10.4
       freeSugar: 0.8
-      sodium: 8.8
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "feta"
-        pct: 27
+        pct: 28
       - name: "new potatoes"
-        pct: 22
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 92
+    vitK: 91
     vitB6: 54
     vitC: 46
     riboflavin: 37
@@ -192,14 +192,14 @@ nutrition:
     pantothenicAcid: 17
     magnesium: 17
     manganese: 16
+    vitE: 15
     calcium: 15
     copper: 14
-    vitE: 13
     iron: 12
     selenium: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 72.6
+    minimallyProcessedPct: 72
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -207,14 +207,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.376
+    load: 7.372
     ratios:
-      oligos: 5.454
+      oligos: 5.45
       fructose: 2.681
       polyols: 1.152
       lactose: 0.011
     perServing:
-      fructan_g: 1.022
+      fructan_g: 1.021
       gos_g: 0.069
       excessFructose_g: 0.402
       lactose_g: 0.011
@@ -229,7 +229,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

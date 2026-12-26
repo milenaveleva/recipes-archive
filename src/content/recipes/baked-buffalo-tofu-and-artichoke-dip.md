@@ -54,7 +54,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 240 g canned artichoke hearts, drained and chopped
@@ -93,9 +93,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 141
-    energyKj: 588
-    protein_g: 9.7
+    energyKcal: 144
+    energyKj: 604
+    protein_g: 9.6
     fat_g: 9.3
     satFat_g: 3.8
     carbs_g: 6.8
@@ -124,21 +124,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.9
-    nr: 56.5
-    lim: 37.7
+    nrf: 18.3
+    nr: 55.1
+    lim: 36.8
     penalties:
-      satFat: 13.3
+      satFat: 13.1
       freeSugar: 0
-      sodium: 24.3
+      sodium: 23.7
     coverage: 0.88
     energySources:
       - name: "medium-firm tofu"
-        pct: 44
+        pct: 45
       - name: "vegan cheese shreds"
-        pct: 26
+        pct: 25
       - name: "Greek yogurt"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -148,25 +148,25 @@ nutrition:
     selenium: 17
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 24.9
-    ultraProcessedPct: 26.1
+    minimallyProcessedPct: 24.1
+    ultraProcessedPct: 25.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.18
+    load: 13.275
     ratios:
-      oligos: 12.736
+      oligos: 12.701
       fructose: 0.148
       polyols: 0.25
-      lactose: 0.489
+      lactose: 0.75
     perServing:
-      fructan_g: 1.984
-      gos_g: 0.594
+      fructan_g: 1.974
+      gos_g: 0.596
       excessFructose_g: 0.022
-      lactose_g: 0.489
+      lactose_g: 0.75
       sorbitol_g: 0
       mannitol_g: 0.05
     method: FODMAP v1 (Varney 2017 cut-offs)

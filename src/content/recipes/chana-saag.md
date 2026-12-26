@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp garlic powder
@@ -279,16 +279,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 256
-    energyKj: 1071
-    protein_g: 11.8
-    fat_g: 6
+    energyKcal: 251
+    energyKj: 1050
+    protein_g: 11.3
+    fat_g: 5.9
     satFat_g: 0.9
-    carbs_g: 43.6
-    fiber_g: 9
-    sugar_g: 18.1
+    carbs_g: 42.4
+    fiber_g: 8.8
+    sugar_g: 17.8
     sodium_mg: 194
-    availableCarb_g: 34.6
+    availableCarb_g: 33.6
   glycemic:
     gi: 39
     gl: 13
@@ -304,26 +304,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 93.6
-    nr: 98.8
-    lim: 5.2
+    nrf: 94.8
+    nr: 100.2
+    lim: 5.4
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.2
-      sodium: 3.3
+      sodium: 3.4
     coverage: 0.93
     energySources:
       - name: "chickpeas"
-        pct: 42
+        pct: 40
       - name: "Medjool dates"
-        pct: 17
+        pct: 19
       - name: "spinach"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -349,24 +349,24 @@ nutrition:
     niacin: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 89.2
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 3.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.305
+    load: 13.306
     ratios:
-      oligos: 12.799
-      fructose: 0.702
-      polyols: 0.308
+      oligos: 12.807
+      fructose: 0.689
+      polyols: 0.309
       lactose: 0
     perServing:
       fructan_g: 2.323
-      gos_g: 0.5
-      excessFructose_g: 0.105
+      gos_g: 0.501
+      excessFructose_g: 0.103
       lactose_g: 0
       sorbitol_g: 0.062
       mannitol_g: 0

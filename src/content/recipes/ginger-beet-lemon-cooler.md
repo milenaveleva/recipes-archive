@@ -59,8 +59,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 76
-    energyKj: 318
+    energyKcal: 84
+    energyKj: 351
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -79,7 +79,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: E
-    points: 13
+    points: 14
     category: beverage
     version: "2023"
     coverage: 1
@@ -90,21 +90,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -24
-    nr: 27.2
-    lim: 51.2
+    nrf: -21.7
+    nr: 24.6
+    lim: 46.3
     penalties:
       satFat: 0.1
-      freeSugar: 50.8
+      freeSugar: 45.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 85
+        pct: 83
       - name: "lemon juice"
-        pct: 9
+        pct: 11
       - name: "beet juice"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -118,14 +118,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.74
+    load: 7.743
     ratios:
-      oligos: 0.346
+      oligos: 0.352
       fructose: 7.567
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.062
+      fructan_g: 0.063
       gos_g: 0.007
       excessFructose_g: 1.135
       lactose_g: 0

@@ -161,16 +161,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 339
-    energyKj: 1419
-    protein_g: 22.1
-    fat_g: 4.4
+    energyKcal: 326
+    energyKj: 1362
+    protein_g: 21.6
+    fat_g: 4.3
     satFat_g: 0.8
-    carbs_g: 60.1
-    fiber_g: 14.6
-    sugar_g: 13.8
-    sodium_mg: 217
-    availableCarb_g: 44.7
+    carbs_g: 57.5
+    fiber_g: 14.4
+    sugar_g: 12.4
+    sodium_mg: 222
+    availableCarb_g: 42.4
   glycemic:
     gi: 32
     gl: 14
@@ -193,13 +193,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 107.1
-    nr: 111.8
-    lim: 4.7
+    nrf: 111.1
+    nr: 116
+    lim: 4.9
     penalties:
-      satFat: 1.1
+      satFat: 1.2
       freeSugar: 0.8
-      sodium: 2.8
+      sodium: 3
     coverage: 1
     energySources:
       - name: "cannellini beans"
@@ -207,7 +207,7 @@ nutrition:
       - name: "silken tofu"
         pct: 16
       - name: "red bell peppers"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -232,7 +232,7 @@ nutrition:
     calcium: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 77.3
+    minimallyProcessedPct: 77.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -240,16 +240,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.569
+    load: 18.744
     ratios:
-      oligos: 17.787
-      fructose: 1.403
+      oligos: 17.957
+      fructose: 1.41
       polyols: 0.163
       lactose: 0
     perServing:
       fructan_g: 3.077
-      gos_g: 1.03
-      excessFructose_g: 0.21
+      gos_g: 1.065
+      excessFructose_g: 0.212
       lactose_g: 0
       sorbitol_g: 0.033
       mannitol_g: 0

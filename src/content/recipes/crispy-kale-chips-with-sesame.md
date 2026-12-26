@@ -26,7 +26,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch black pepper
@@ -49,16 +49,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 767
+    energyKcal: 184
+    energyKj: 770
     protein_g: 4.2
     fat_g: 17.2
-    satFat_g: 2.4
-    carbs_g: 6.2
-    fiber_g: 5.2
+    satFat_g: 2.7
+    carbs_g: 5.6
+    fiber_g: 5.3
     sugar_g: 1.2
-    sodium_mg: 44
-    availableCarb_g: 1.1
+    sodium_mg: 43
+    availableCarb_g: 0.4
   glycemic:
     gi: 10
     gl: 0
@@ -74,7 +74,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -82,20 +82,20 @@ nutrition:
     score: 8
     band: high
     nrf: 84.4
-    nr: 92.1
-    lim: 7.7
+    nr: 92.7
+    lim: 8.3
     penalties:
-      satFat: 6.6
+      satFat: 7.2
       freeSugar: 0
       sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 65
-      - name: "curly kale"
-        pct: 18
+        pct: 66
       - name: "sesame seeds"
-        pct: 17
+        pct: 18
+      - name: "curly kale"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -104,10 +104,10 @@ nutrition:
     manganese: 43
     vitA: 26
     riboflavin: 26
-    vitE: 19
+    vitE: 21
     calcium: 15
+    copper: 14
     folate: 13
-    copper: 13
     thiamin: 11
     vitB6: 10
     magnesium: 10
@@ -139,7 +139,6 @@ nutrition:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

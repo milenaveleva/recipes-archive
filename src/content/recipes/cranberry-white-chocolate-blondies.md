@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 182 g brown rice flour
@@ -86,27 +86,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 471
+    energyKcal: 114
+    energyKj: 478
     protein_g: 1.1
     fat_g: 5.4
     satFat_g: 1.5
     carbs_g: 15.6
-    fiber_g: 0.4
-    sugar_g: 9.1
+    fiber_g: 0.8
+    sugar_g: 8.6
     sodium_mg: 15
-    availableCarb_g: 15.2
+    availableCarb_g: 14.7
   glycemic:
     gi: 63
-    gl: 10
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 73
   nutriScore:
-    grade: E
-    points: 20
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -117,19 +117,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8
-    nr: 13.4
+    nrf: -6.6
+    nr: 14.7
     lim: 21.3
     penalties:
-      satFat: 6.6
-      freeSugar: 14.2
+      satFat: 6.8
+      freeSugar: 13.9
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "brown rice flour"
-        pct: 24
+        pct: 23
       - name: "white chocolate chips"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -137,8 +137,8 @@ nutrition:
   micronutrients:
     manganese: 15
   processing:
-    minimallyProcessedPct: 78
-    ultraProcessedPct: 22
+    minimallyProcessedPct: 77.9
+    ultraProcessedPct: 22.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -163,8 +163,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

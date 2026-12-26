@@ -80,16 +80,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 685
-    protein_g: 7.6
+    energyKcal: 162
+    energyKj: 679
+    protein_g: 7.5
     fat_g: 7.4
     satFat_g: 0.6
-    carbs_g: 19.4
+    carbs_g: 18.8
     fiber_g: 4.6
-    sugar_g: 2.7
+    sugar_g: 2.6
     sodium_mg: 142
-    availableCarb_g: 14.8
+    availableCarb_g: 14.2
   glycemic:
     gi: 33
     gl: 5
@@ -97,7 +97,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -6
@@ -105,28 +105,28 @@ nutrition:
     version: "2023"
     coverage: 0.63
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 51.2
-    nr: 57.1
-    lim: 5.9
+    nrf: 51.5
+    nr: 57.5
+    lim: 6
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0.2
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 50
+        pct: 47
       - name: "marinated artichoke hearts"
-        pct: 31
+        pct: 32
       - name: "hemp seeds"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -139,7 +139,7 @@ nutrition:
     phosphorus: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -147,14 +147,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.207
+    load: 41.047
     ratios:
-      oligos: 41.153
+      oligos: 40.993
       fructose: 0.093
       polyols: 0.01
       lactose: 0.004
     perServing:
-      fructan_g: 6.477
+      fructan_g: 6.444
       gos_g: 1.953
       excessFructose_g: 0.014
       lactose_g: 0.004
@@ -170,6 +170,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

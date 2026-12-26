@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 44
-    energyKj: 185
+    energyKcal: 45
+    energyKj: 187
     protein_g: 3.1
     fat_g: 0.4
     satFat_g: 0.1
@@ -96,19 +96,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 190.5
-    nr: 193.2
+    nrf: 188
+    nr: 190.7
     lim: 2.7
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "red dragon fruit"
-        pct: 47
+        pct: 46
       - name: "asparagus spears"
-        pct: 14
+        pct: 15
       - name: "pea shoots"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,27 +132,28 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.84
+    load: 4.862
     ratios:
-      oligos: 3.232
-      fructose: 2.072
-      polyols: 1.144
+      oligos: 3.211
+      fructose: 2.108
+      polyols: 1.149
       lactose: 0
     perServing:
-      fructan_g: 0.639
+      fructan_g: 0.635
       gos_g: 0.007
-      excessFructose_g: 0.311
+      excessFructose_g: 0.316
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.229
+      mannitol_g: 0.23
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

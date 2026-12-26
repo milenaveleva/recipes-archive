@@ -122,8 +122,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1022
+    energyKcal: 247
+    energyKj: 1033
     protein_g: 3.2
     fat_g: 12.4
     satFat_g: 1.3
@@ -154,13 +154,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.1
-    nr: 31.7
-    lim: 16.6
+    nrf: 15
+    nr: 31.4
+    lim: 16.4
     penalties:
       satFat: 2.7
-      freeSugar: 11.3
-      sodium: 2.6
+      freeSugar: 11.1
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "canola oil"
@@ -168,7 +168,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 27
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,18 +180,18 @@ nutrition:
     pantothenicAcid: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 90.6
+    ultraProcessedPct: 5.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.721
+    load: 5.718
     ratios:
       oligos: 0.25
-      fructose: 4.334
+      fructose: 4.331
       polyols: 1.262
       lactose: 0
     perServing:
@@ -211,8 +211,10 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

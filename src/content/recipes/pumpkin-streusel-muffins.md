@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 27 g brown rice flour
@@ -128,7 +128,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 ml almond milk, unsweetened, at room temperature
@@ -163,15 +163,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1078
+    energyKcal: 263
+    energyKj: 1101
     protein_g: 3
     fat_g: 14
-    satFat_g: 2.2
+    satFat_g: 2.4
     carbs_g: 31.8
     fiber_g: 1.7
     sugar_g: 12.2
-    sodium_mg: 84
+    sodium_mg: 83
     availableCarb_g: 30
   glycemic:
     gi: 63
@@ -194,32 +194,32 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 27.5
-    lim: 14.4
+    nrf: 13
+    nr: 27.4
+    lim: 14.5
     penalties:
-      satFat: 4.2
-      freeSugar: 8.8
+      satFat: 4.5
+      freeSugar: 8.6
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 42
       - name: "brown rice flour"
-        pct: 32
+        pct: 31
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 45
     vitA: 19
-    vitE: 16
+    vitE: 18
     phosphorus: 14
     vitB6: 11
     copper: 10
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 96.8
     ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -245,9 +245,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

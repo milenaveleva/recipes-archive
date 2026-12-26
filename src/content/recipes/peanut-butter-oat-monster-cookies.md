@@ -64,7 +64,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 203
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 80 g hulled hemp seeds
@@ -103,16 +103,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1201
-    protein_g: 9.1
-    fat_g: 18.5
+    energyKcal: 296
+    energyKj: 1239
+    protein_g: 9
+    fat_g: 18.4
     satFat_g: 4.3
-    carbs_g: 26
-    fiber_g: 3.2
+    carbs_g: 25.5
+    fiber_g: 3.1
     sugar_g: 14.8
     sodium_mg: 44
-    availableCarb_g: 21.8
+    availableCarb_g: 21.3
   glycemic:
     gi: 57
     gl: 12
@@ -120,7 +120,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: D
     points: 17
@@ -128,55 +128,56 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.3
-    nr: 31.6
-    lim: 16.4
+    nrf: 14.3
+    nr: 30.2
+    lim: 15.8
     penalties:
-      satFat: 7.4
-      freeSugar: 8.3
+      satFat: 7.2
+      freeSugar: 8
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 54
-      - name: "rolled oats"
-        pct: 14
+        pct: 55
       - name: "honey"
-        pct: 11
+        pct: 12
+      - name: "rolled oats"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 34
+    manganese: 46
+    copper: 27
     niacin: 23
     magnesium: 23
-    copper: 23
     vitE: 17
-    phosphorus: 14
-    zinc: 11
+    phosphorus: 17
+    zinc: 13
+    thiamin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 89.1
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 10.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.313
+    load: 4.322
     ratios:
-      oligos: 1.125
+      oligos: 1.144
       fructose: 3.749
       polyols: 0
       lactose: 0.003
     perServing:
-      fructan_g: 0.237
+      fructan_g: 0.242
       gos_g: 0.101
       excessFructose_g: 0.562
       lactose_g: 0.003
@@ -192,8 +193,13 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 500
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 1 lime, zest and juice
@@ -108,21 +108,21 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
     energyKcal: 302
-    energyKj: 1263
+    energyKj: 1264
     protein_g: 16.9
-    fat_g: 14.2
+    fat_g: 14.1
     satFat_g: 6.2
-    carbs_g: 28.9
-    fiber_g: 3.4
-    sugar_g: 19.3
-    sodium_mg: 67
-    availableCarb_g: 25.5
+    carbs_g: 28.7
+    fiber_g: 3.5
+    sugar_g: 20.1
+    sodium_mg: 66
+    availableCarb_g: 25.2
   glycemic:
     gi: 43
     gl: 11
@@ -142,11 +142,11 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.3
-    nr: 62.3
-    lim: 17.1
+    score: 7
+    band: high
+    nrf: 53.7
+    nr: 70.7
+    lim: 17
     penalties:
       satFat: 10.2
       freeSugar: 5.9
@@ -154,7 +154,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 31
+        pct: 32
       - name: "Greek yogurt"
         pct: 16
       - name: "strawberries"
@@ -162,39 +162,39 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 85
+    vitC: 109
     manganese: 36
     vitB12: 20
     selenium: 20
     riboflavin: 18
     copper: 17
-    vitE: 13
     phosphorus: 13
+    vitE: 12
     pantothenicAcid: 12
     calcium: 12
     folate: 11
     magnesium: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 87.4
-    ultraProcessedPct: 12.6
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 12.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.464
+    load: 6.9
     ratios:
-      oligos: 0.901
-      fructose: 7.423
+      oligos: 0.902
+      fructose: 4.511
       polyols: 0
-      lactose: 3.179
+      lactose: 3.875
     perServing:
-      fructan_g: 0.104
+      fructan_g: 0.105
       gos_g: 0.111
-      excessFructose_g: 1.114
-      lactose_g: 3.179
+      excessFructose_g: 0.677
+      lactose_g: 3.875
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -204,7 +204,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

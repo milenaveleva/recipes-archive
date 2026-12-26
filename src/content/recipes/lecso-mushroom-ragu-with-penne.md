@@ -84,7 +84,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp black pepper
@@ -109,19 +109,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1683
-    protein_g: 14.6
-    fat_g: 9.8
-    satFat_g: 1.4
-    carbs_g: 71.8
-    fiber_g: 10.3
-    sugar_g: 8.2
+    energyKcal: 398
+    energyKj: 1666
+    protein_g: 14.3
+    fat_g: 9.7
+    satFat_g: 1.5
+    carbs_g: 68.4
+    fiber_g: 10.2
+    sugar_g: 7.6
     sodium_mg: 14
-    availableCarb_g: 61.5
+    availableCarb_g: 58.2
   glycemic:
     gi: 45
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -141,19 +141,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.8
-    nr: 53.6
-    lim: 1.9
+    nrf: 51.7
+    nr: 53.7
+    lim: 2
     penalties:
-      satFat: 1.7
+      satFat: 1.9
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 70
+        pct: 69
       - name: "extra virgin olive oil"
         pct: 15
+      - name: "cremini mushrooms"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,8 +174,8 @@ nutrition:
     magnesium: 27
     folate: 21
     iron: 19
-    vitE: 16
     potassium: 16
+    vitE: 15
     vitA: 11
   processing:
     minimallyProcessedPct: 100
@@ -184,11 +186,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.037
+    load: 9.143
     ratios:
       oligos: 6.626
       fructose: 1.436
-      polyols: 3.385
+      polyols: 3.598
       lactose: 0
     perServing:
       fructan_g: 1.294
@@ -196,18 +198,18 @@ nutrition:
       excessFructose_g: 0.215
       lactose_g: 0
       sorbitol_g: 0.094
-      mannitol_g: 1.259
+      mannitol_g: 1.345
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

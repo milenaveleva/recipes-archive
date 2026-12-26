@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
@@ -112,19 +112,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2760
-    protein_g: 18.5
-    fat_g: 33.4
-    satFat_g: 8.1
-    carbs_g: 76.8
-    fiber_g: 9.9
-    sugar_g: 6.7
+    energyKcal: 643
+    energyKj: 2692
+    protein_g: 18.1
+    fat_g: 33.3
+    satFat_g: 8.3
+    carbs_g: 75.9
+    fiber_g: 13.7
+    sugar_g: 6.6
     sodium_mg: 348
-    availableCarb_g: 64.2
+    availableCarb_g: 59.4
   glycemic:
     gi: 54
-    gl: 35
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 2
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.4
-    nr: 30.2
-    lim: 8.9
+    nrf: 24
+    nr: 33.3
+    lim: 9.3
     penalties:
-      satFat: 6.1
-      freeSugar: 0.4
+      satFat: 6.5
+      freeSugar: 0.5
       sodium: 2.3
     coverage: 0.92
     energySources:
       - name: "pearl barley"
-        pct: 40
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,7 +171,7 @@ nutrition:
     magnesium: 28
     selenium: 28
     zinc: 24
-    vitE: 20
+    vitE: 22
     thiamin: 20
     pantothenicAcid: 19
     iron: 19
@@ -182,7 +182,7 @@ nutrition:
     folate: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 85.5
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,18 +190,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.61
+    load: 14.134
     ratios:
       oligos: 8.127
-      fructose: 1.984
-      polyols: 7.563
+      fructose: 2.817
+      polyols: 7.253
       lactose: 0
     perServing:
       fructan_g: 2.159
       gos_g: 0.123
-      excessFructose_g: 0.298
+      excessFructose_g: 0.423
       lactose_g: 0
-      sorbitol_g: 0.275
+      sorbitol_g: 0.151
       mannitol_g: 2.75
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

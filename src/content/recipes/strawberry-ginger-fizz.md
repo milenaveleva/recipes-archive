@@ -21,7 +21,7 @@ ingredients:
     item: strawberries
     note: quartered
     grams: 36
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     eatenFraction: 0.5
     cooking: raw
@@ -71,7 +71,7 @@ ingredients:
     item: strawberry
     note: sliced
     grams: 12
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 1 slice candied ginger
@@ -84,16 +84,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 126
+    energyKcal: 31
+    energyKj: 130
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 7.8
     fiber_g: 0.8
-    sugar_g: 5.7
+    sugar_g: 5.9
     sodium_mg: 96
-    availableCarb_g: 7
+    availableCarb_g: 6.9
   glycemic:
     gi: 50
     gl: 3
@@ -113,46 +113,46 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 76.6
-    nr: 119
-    lim: 42.3
+    score: 9
+    band: excellent
+    nrf: 93.2
+    nr: 133.9
+    lim: 40.8
     penalties:
-      satFat: 0.1
-      freeSugar: 28.3
-      sodium: 13.9
+      satFat: 0
+      freeSugar: 27.3
+      sodium: 13.4
     coverage: 1
     energySources:
       - name: "slice candied ginger"
-        pct: 55
+        pct: 53
       - name: "strawberries"
-        pct: 19
+        pct: 18
       - name: "lime juice"
-        pct: 13
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 25
+    vitC: 30
   processing:
-    minimallyProcessedPct: 44.6
-    ultraProcessedPct: 55.4
+    minimallyProcessedPct: 47.3
+    ultraProcessedPct: 52.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.357
+    load: 0.095
     ratios:
       oligos: 0.032
-      fructose: 0.341
+      fructose: 0.079
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0
-      excessFructose_g: 0.137
+      excessFructose_g: 0.032
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

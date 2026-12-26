@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 160 g honey
@@ -95,8 +95,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 538
+    energyKcal: 130
+    energyKj: 543
     protein_g: 1.5
     fat_g: 7.7
     satFat_g: 2.1
@@ -114,8 +114,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -126,17 +126,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.9
-    nr: 19.7
+    nrf: 1
+    nr: 19.8
     lim: 18.8
     penalties:
-      satFat: 8.1
-      freeSugar: 10.3
+      satFat: 8.3
+      freeSugar: 10.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "dark chocolate (60–70 % cacao)"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 24
       - name: "brown rice flour"
@@ -147,8 +147,8 @@ nutrition:
     manganese: 21
     copper: 16
   processing:
-    minimallyProcessedPct: 74
-    ultraProcessedPct: 26
+    minimallyProcessedPct: 75.1
+    ultraProcessedPct: 24.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

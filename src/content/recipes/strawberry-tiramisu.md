@@ -87,22 +87,22 @@ ingredients:
     unit: g
     item: strawberries
     grams: 350
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 784
-    energyKj: 3282
+    energyKcal: 789
+    energyKj: 3303
     protein_g: 14.7
-    fat_g: 60.7
+    fat_g: 60.6
     satFat_g: 35.1
     carbs_g: 46.7
-    fiber_g: 2.1
-    sugar_g: 25.6
-    sodium_mg: 106
-    availableCarb_g: 44.6
+    fiber_g: 2.2
+    sugar_g: 26.2
+    sodium_mg: 105
+    availableCarb_g: 44.5
   glycemic:
     gi: 48
     gl: 22
@@ -118,23 +118,23 @@ nutrition:
     version: "2023"
     coverage: 0.91
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 2.7
-    nr: 30.5
-    lim: 27.9
+    nrf: 4.8
+    nr: 32.5
+    lim: 27.7
     penalties:
-      satFat: 22.4
+      satFat: 22.2
       freeSugar: 4.9
       sodium: 0.6
     coverage: 0.91
     energySources:
       - name: "mascarpone"
-        pct: 59
+        pct: 58
       - name: "ladyfingers"
         pct: 14
       - name: "plant-based whipping cream"
@@ -142,17 +142,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 74
     vitA: 64
-    vitC: 57
     vitB12: 41
-    vitE: 34
+    vitE: 33
     riboflavin: 30
     pantothenicAcid: 24
     manganese: 24
     phosphorus: 23
     folate: 19
+    calcium: 17
     copper: 17
-    calcium: 16
     zinc: 15
     thiamin: 14
     choline: 14
@@ -161,24 +161,24 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 15.2
-    ultraProcessedPct: 26
+    minimallyProcessedPct: 15.6
+    ultraProcessedPct: 25.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.37
+    load: 10.328
     ratios:
       oligos: 1.906
-      fructose: 9.545
+      fructose: 7.503
       polyols: 0
       lactose: 3.743
     perServing:
       fructan_g: 0.153
       gos_g: 0.287
-      excessFructose_g: 1.432
+      excessFructose_g: 1.125
       lactose_g: 3.743
       sorbitol_g: 0
       mannitol_g: 0

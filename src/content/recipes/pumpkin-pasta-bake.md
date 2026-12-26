@@ -125,24 +125,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1823
+    energyKcal: 427
+    energyKj: 1788
     protein_g: 13
     fat_g: 4.6
     satFat_g: 0.2
-    carbs_g: 90.6
+    carbs_g: 87.5
     fiber_g: 7.9
     sugar_g: 10.3
     sodium_mg: 258
-    availableCarb_g: 82.6
+    availableCarb_g: 79.5
   glycemic:
     gi: 48
-    gl: 40
+    gl: 38
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 6
+    measuredGiPct: 7
   nutriScore:
     grade: A
     points: -1
@@ -157,8 +157,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 45.4
+    nrf: 43.4
+    nr: 46.3
     lim: 2.9
     penalties:
       satFat: 0.2
@@ -167,11 +167,11 @@ nutrition:
     coverage: 0.61
     energySources:
       - name: "brown rice pasta"
-        pct: 68
+        pct: 67
       - name: "chickpea breadcrumbs"
-        pct: 13
+        pct: 12
       - name: "crushed tomatoes"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -189,7 +189,7 @@ nutrition:
     pantothenicAcid: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 88.6
+    minimallyProcessedPct: 87.7
     ultraProcessedPct: 2.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -197,16 +197,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.618
+    load: 12.184
     ratios:
       oligos: 8.717
-      fructose: 2.32
+      fructose: 3.452
       polyols: 3.482
       lactose: 0
     perServing:
       fructan_g: 1.586
       gos_g: 0.203
-      excessFructose_g: 0.348
+      excessFructose_g: 0.518
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.696

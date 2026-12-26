@@ -105,8 +105,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 26
-    energyKj: 109
+    energyKcal: 20
+    energyKj: 82
     protein_g: 0.7
     fat_g: 0.1
     satFat_g: 0
@@ -130,28 +130,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 57.4
-    nr: 67.1
-    lim: 9.6
+    nrf: 76
+    nr: 88.8
+    lim: 12.7
     penalties:
-      satFat: 0.3
-      freeSugar: 8.9
-      sodium: 0.4
+      satFat: 0.4
+      freeSugar: 11.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "small-medium red onions"
-        pct: 51
-      - name: "white vinegar"
-        pct: 25
+        pct: 66
       - name: "honey"
-        pct: 16
+        pct: 24
+      - name: "red chilli pepper"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -163,11 +163,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.358
+    load: 8.359
     ratios:
       oligos: 8.104
       fructose: 0.504
-      polyols: 0.006
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 1.527
@@ -183,7 +183,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

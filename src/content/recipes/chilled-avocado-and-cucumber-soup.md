@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -100,16 +100,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1039
+    energyKcal: 255
+    energyKj: 1065
     protein_g: 6.8
     fat_g: 20.9
-    satFat_g: 4.3
-    carbs_g: 11.3
-    fiber_g: 4
-    sugar_g: 4.4
+    satFat_g: 4.4
+    carbs_g: 12.6
+    fiber_g: 5.4
+    sugar_g: 4.3
     sodium_mg: 245
-    availableCarb_g: 7.2
+    availableCarb_g: 7.3
   glycemic:
     gi: 14
     gl: 1
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.9
-    nr: 40.2
-    lim: 13.3
+    nrf: 28.1
+    nr: 41.3
+    lim: 13.2
     penalties:
       satFat: 8.7
       freeSugar: 0.2
-      sodium: 4.3
-    coverage: 1
+      sodium: 4.2
+    coverage: 0.99
     energySources:
       - name: "ripe avocados"
         pct: 48
       - name: "extra virgin olive oil"
         pct: 24
       - name: "Greek yogurt"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,7 +155,7 @@ nutrition:
     copper: 23
     riboflavin: 22
     folate: 19
-    vitE: 17
+    vitE: 18
     vitB6: 17
     vitC: 16
     vitB12: 16
@@ -166,34 +166,33 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.415
+    load: 2.938
     ratios:
-      oligos: 1.279
+      oligos: 1.281
       fructose: 0.567
-      polyols: 0.375
-      lactose: 1.304
+      polyols: 0.027
+      lactose: 2
     perServing:
       fructan_g: 0.248
-      gos_g: 0.008
+      gos_g: 0.009
       excessFructose_g: 0.085
-      lactose_g: 1.304
+      lactose_g: 2
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

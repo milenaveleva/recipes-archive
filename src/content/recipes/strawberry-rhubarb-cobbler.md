@@ -33,7 +33,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 280
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 74 g honey
@@ -100,7 +100,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 90 ml oat milk, unsweetened
@@ -125,16 +125,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 927
+    energyKcal: 224
+    energyKj: 938
     protein_g: 3.4
     fat_g: 8.3
-    satFat_g: 1.3
-    carbs_g: 35.6
+    satFat_g: 1.4
+    carbs_g: 35.5
     fiber_g: 3
-    sugar_g: 12.5
-    sodium_mg: 86
-    availableCarb_g: 32.6
+    sugar_g: 12.7
+    sodium_mg: 85
+    availableCarb_g: 32.5
   glycemic:
     gi: 59
     gl: 19
@@ -154,14 +154,14 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.3
-    nr: 37.8
-    lim: 13.5
+    nrf: 26.6
+    nr: 40.2
+    lim: 13.6
     penalties:
-      satFat: 3
-      freeSugar: 8.9
+      satFat: 3.2
+      freeSugar: 8.7
       sodium: 1.7
     coverage: 0.97
     energySources:
@@ -170,12 +170,12 @@ nutrition:
       - name: "olive oil"
         pct: 27
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 45
-    vitC: 23
+    vitC: 29
     vitK: 21
     phosphorus: 14
     vitE: 11
@@ -190,16 +190,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.135
+    load: 4.794
     ratios:
       oligos: 0.135
-      fructose: 5.068
+      fructose: 4.726
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.018
       gos_g: 0.019
-      excessFructose_g: 0.76
+      excessFructose_g: 0.709
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

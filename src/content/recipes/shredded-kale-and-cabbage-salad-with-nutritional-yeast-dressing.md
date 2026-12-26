@@ -117,17 +117,17 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1349
+    energyKcal: 326
+    energyKj: 1363
     protein_g: 9.4
     fat_g: 23.2
-    satFat_g: 3
-    carbs_g: 23
+    satFat_g: 3.3
+    carbs_g: 23.1
     fiber_g: 6.6
     sugar_g: 5.9
     sodium_mg: 361
@@ -154,19 +154,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 55.1
-    lim: 11.3
+    nrf: 43.5
+    nr: 55.2
+    lim: 11.7
     penalties:
-      satFat: 4.7
+      satFat: 5.1
       freeSugar: 1.8
-      sodium: 4.9
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 47
       - name: "hemp hearts"
-        pct: 17
+        pct: 18
       - name: "corn nuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,13 +179,13 @@ nutrition:
     magnesium: 29
     folate: 24
     copper: 24
+    vitE: 22
     phosphorus: 22
-    vitE: 20
     riboflavin: 16
     zinc: 16
     niacin: 15
     vitB6: 14
-    iron: 13
+    iron: 12
     pantothenicAcid: 11
     potassium: 11
   processing:
@@ -197,16 +197,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.467
+    load: 2.484
     ratios:
-      oligos: 0.727
-      fructose: 1.805
-      polyols: 0.295
+      oligos: 0.736
+      fructose: 1.817
+      polyols: 0.296
       lactose: 0.007
     perServing:
       fructan_g: 0.1
-      gos_g: 0.11
-      excessFructose_g: 0.271
+      gos_g: 0.112
+      excessFructose_g: 0.273
       lactose_g: 0.007
       sorbitol_g: 0.059
       mannitol_g: 0
@@ -217,14 +217,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

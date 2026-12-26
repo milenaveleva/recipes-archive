@@ -93,7 +93,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 g apricot fruit spread, no added sugar
@@ -117,11 +117,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2886
-    protein_g: 31.9
+    energyKcal: 682
+    energyKj: 2852
+    protein_g: 31.2
     fat_g: 25.6
-    satFat_g: 9.9
+    satFat_g: 10
     carbs_g: 83.1
     fiber_g: 6
     sugar_g: 40.4
@@ -148,17 +148,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 48.3
-    lim: 20.8
+    nrf: 27.3
+    nr: 48.5
+    lim: 21.2
     penalties:
-      satFat: 7.2
-      freeSugar: 10
+      satFat: 7.3
+      freeSugar: 10.1
       sodium: 3.7
     coverage: 0.9
     energySources:
       - name: "whole-wheat braided loaf"
-        pct: 37
+        pct: 35
       - name: "quark"
         pct: 22
       - name: "eggs"
@@ -169,11 +169,11 @@ nutrition:
     vitC: 132
     manganese: 99
     selenium: 75
-    thiamin: 36
+    thiamin: 35
     copper: 32
     riboflavin: 31
-    vitE: 29
     niacin: 29
+    vitE: 28
     pantothenicAcid: 26
     choline: 26
     phosphorus: 26
@@ -188,19 +188,19 @@ nutrition:
     vitA: 10
     vitK: 10
   processing:
-    minimallyProcessedPct: 28.4
-    ultraProcessedPct: 39.8
+    minimallyProcessedPct: 29.3
+    ultraProcessedPct: 38.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.407
+    load: 16.408
     ratios:
       oligos: 1.61
       fructose: 14.097
-      polyols: 0
+      polyols: 0.001
       lactose: 3.01
     perServing:
       fructan_g: 0.278
@@ -215,6 +215,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g feta
@@ -95,15 +95,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 916
-    protein_g: 8.8
+    energyKcal: 228
+    energyKj: 956
+    protein_g: 8.6
     fat_g: 13.3
     satFat_g: 4.6
     carbs_g: 20.1
     fiber_g: 3.4
     sugar_g: 9.8
-    sodium_mg: 468
+    sodium_mg: 467
     availableCarb_g: 16.8
   glycemic:
     gi: 63
@@ -118,28 +118,28 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.37
+    coverage: 0.38
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 1
     band: poor
-    nrf: -2.6
-    nr: 34.8
-    lim: 37.4
+    nrf: -3.3
+    nr: 32.8
+    lim: 36.1
     penalties:
-      satFat: 28
+      satFat: 27.1
       freeSugar: 0.1
-      sodium: 9.3
-    coverage: 0.37
+      sodium: 8.9
+    coverage: 0.38
     energySources:
       - name: "sweet corn kernels"
-        pct: 42
+        pct: 43
       - name: "feta"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,25 +156,25 @@ nutrition:
     copper: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 67.6
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 69
+    ultraProcessedPct: 1.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.977
+    load: 3.029
     ratios:
       oligos: 0.908
       fructose: 0.032
       polyols: 2.383
-      lactose: 0.217
+      lactose: 0.321
     perServing:
       fructan_g: 0.136
       gos_g: 0.052
       excessFructose_g: 0.005
-      lactose_g: 0.217
+      lactose_g: 0.321
       sorbitol_g: 0.477
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

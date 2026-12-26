@@ -153,16 +153,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1985
-    protein_g: 24.1
+    energyKcal: 475
+    energyKj: 1988
+    protein_g: 23.8
     fat_g: 21.1
     satFat_g: 2.5
-    carbs_g: 56.4
-    fiber_g: 15.3
-    sugar_g: 10.1
+    carbs_g: 55.1
+    fiber_g: 15.2
+    sugar_g: 9.9
     sodium_mg: 244
-    availableCarb_g: 41.1
+    availableCarb_g: 39.9
   glycemic:
     gi: 32
     gl: 13
@@ -170,7 +170,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -8
@@ -185,8 +185,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.7
-    nr: 88.7
+    nrf: 83.5
+    nr: 88.5
     lim: 5.1
     penalties:
       satFat: 2.7
@@ -194,12 +194,12 @@ nutrition:
       sodium: 2.2
     coverage: 1
     energySources:
-      - name: "tahini"
-        pct: 24
       - name: "hemp hearts"
-        pct: 23
+        pct: 25
+      - name: "tahini"
+        pct: 25
       - name: "red lentils"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -220,9 +220,10 @@ nutrition:
     vitC: 21
     pantothenicAcid: 18
     calcium: 17
+    selenium: 16
     vitE: 12
   processing:
-    minimallyProcessedPct: 99.8
+    minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -230,29 +231,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.804
+    load: 11.408
     ratios:
-      oligos: 8.618
-      fructose: 0.619
-      polyols: 1.738
+      oligos: 8.643
+      fructose: 0.634
+      polyols: 4.883
       lactose: 0.014
     perServing:
-      fructan_g: 1.371
-      gos_g: 0.868
-      excessFructose_g: 0.093
+      fructan_g: 1.375
+      gos_g: 0.869
+      excessFructose_g: 0.095
       lactose_g: 0.014
-      sorbitol_g: 0.008
-      mannitol_g: 0.34
+      sorbitol_g: 0.19
+      mannitol_g: 1.763
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

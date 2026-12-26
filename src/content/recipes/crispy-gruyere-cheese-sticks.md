@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 189
     milliliters: 207.0152
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g Gruyère cheese, finely grated
@@ -69,11 +69,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 729
-    protein_g: 5.5
+    energyKcal: 171
+    energyKj: 714
+    protein_g: 5.4
     fat_g: 10.5
-    satFat_g: 2.4
+    satFat_g: 2.5
     carbs_g: 14.8
     fiber_g: 2.3
     sugar_g: 0.3
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -100,19 +100,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 28.7
-    lim: 8.2
+    nrf: 21.1
+    nr: 29.8
+    lim: 8.7
     penalties:
-      satFat: 6.9
+      satFat: 7.4
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 40
       - name: "Gruyère cheese"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -121,10 +121,11 @@ nutrition:
     manganese: 31
     selenium: 12
     copper: 11
+    vitE: 10
     thiamin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 84.7
     ultraProcessedPct: 1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -151,7 +152,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

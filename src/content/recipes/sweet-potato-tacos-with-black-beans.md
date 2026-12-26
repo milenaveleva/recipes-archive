@@ -43,7 +43,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: ¾ tsp ground cumin
@@ -218,24 +218,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
+    energyKcal: 467
+    energyKj: 1954
     protein_g: 10.1
     fat_g: 22.7
-    satFat_g: 4.1
-    carbs_g: 59.9
+    satFat_g: 4.4
+    carbs_g: 59.6
     fiber_g: 8
     sugar_g: 7.3
     sodium_mg: 72
-    availableCarb_g: 51.9
+    availableCarb_g: 51.6
   glycemic:
     gi: 50
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 1
@@ -243,24 +243,24 @@ nutrition:
     version: "2023"
     coverage: 0.84
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 48.6
-    lim: 5.1
+    nrf: 43.6
+    nr: 49
+    lim: 5.4
     penalties:
-      satFat: 4.4
+      satFat: 4.7
       freeSugar: 0
       sodium: 0.7
     coverage: 0.75
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 25
+        pct: 26
       - name: "corn tortillas"
         pct: 25
       - name: "avocado flesh"
@@ -280,14 +280,14 @@ nutrition:
     thiamin: 20
     pantothenicAcid: 20
     potassium: 20
-    iron: 18
-    vitE: 17
+    vitE: 19
     calcium: 17
+    iron: 17
     riboflavin: 15
     niacin: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 75.3
+    minimallyProcessedPct: 75.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -314,10 +314,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -58,7 +58,7 @@ ingredients:
     item: lemon zest
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -83,14 +83,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 623
+    energyKcal: 165
+    energyKj: 692
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 40.9
     fiber_g: 0.3
-    sugar_g: 38.3
+    sugar_g: 38.2
     sodium_mg: 2
     availableCarb_g: 40.6
   glycemic:
@@ -103,30 +103,30 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -31.7
-    nr: 19.7
-    lim: 51.4
+    nrf: -28.6
+    nr: 17.7
+    lim: 46.3
     penalties:
       satFat: 0.1
-      freeSugar: 51.2
+      freeSugar: 46.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 92
+        pct: 90
       - name: "lemon juice"
-        pct: 6
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -140,14 +140,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.007
+    load: 6.006
     ratios:
-      oligos: 0.098
-      fructose: 5.958
+      oligos: 0.097
+      fructose: 5.957
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.02
+      fructan_g: 0.019
       gos_g: 0
       excessFructose_g: 2.383
       lactose_g: 0

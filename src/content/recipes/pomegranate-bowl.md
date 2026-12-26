@@ -50,8 +50,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 891
+    energyKcal: 220
+    energyKj: 922
     protein_g: 3
     fat_g: 1.9
     satFat_g: 0.2
@@ -79,21 +79,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.3
-    nr: 46.5
-    lim: 20.2
+    nrf: 25.4
+    nr: 45
+    lim: 19.6
     penalties:
-      satFat: 0.5
-      freeSugar: 19.7
+      satFat: 0.4
+      freeSugar: 19
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pomegranate"
-        pct: 60
+        pct: 59
       - name: "raw honey"
-        pct: 30
+        pct: 32
       - name: "fresh orange juice"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

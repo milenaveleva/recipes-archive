@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp sweet paprika
@@ -100,9 +100,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 10 g parmesan
@@ -136,19 +136,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 927
-    protein_g: 6.8
-    fat_g: 10.1
-    satFat_g: 2
-    carbs_g: 28.6
-    fiber_g: 5.2
-    sugar_g: 5.1
+    energyKcal: 224
+    energyKj: 938
+    protein_g: 6.7
+    fat_g: 11.4
+    satFat_g: 2.4
+    carbs_g: 26.9
+    fiber_g: 5
+    sugar_g: 5
     sodium_mg: 91
-    availableCarb_g: 22
+    availableCarb_g: 20.4
   glycemic:
     gi: 72
-    gl: 15
+    gl: 14
     giBand: high
     glBand: low
     glBasis: meal
@@ -168,21 +168,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.7
-    nr: 72.1
-    lim: 6.4
+    nrf: 64.8
+    nr: 71.9
+    lim: 7
     penalties:
-      satFat: 4.6
+      satFat: 5.3
       freeSugar: 0
       sodium: 1.8
-    coverage: 1
+    coverage: 0.99
     energySources:
-      - name: "floury potatoes"
-        pct: 35
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 36
+      - name: "floury potatoes"
+        pct: 30
       - name: "cauliflower"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -194,7 +194,7 @@ nutrition:
     pantothenicAcid: 18
     folate: 16
     potassium: 16
-    vitE: 12
+    vitE: 14
     thiamin: 12
     phosphorus: 12
     niacin: 11
@@ -203,22 +203,22 @@ nutrition:
     magnesium: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 80.9
-    ultraProcessedPct: 10.3
+    minimallyProcessedPct: 81.4
+    ultraProcessedPct: 10.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.705
+    load: 16.709
     ratios:
-      oligos: 3.28
+      oligos: 3.287
       fructose: 0.955
       polyols: 14.108
       lactose: 0.006
     perServing:
-      fructan_g: 0.628
+      fructan_g: 0.629
       gos_g: 0.04
       excessFructose_g: 0.143
       lactose_g: 0.006

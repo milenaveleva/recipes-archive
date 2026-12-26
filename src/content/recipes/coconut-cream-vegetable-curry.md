@@ -85,7 +85,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 medium red onion, finely chopped
@@ -168,19 +168,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1084
-    protein_g: 6
+    energyKcal: 257
+    energyKj: 1077
+    protein_g: 5.7
     fat_g: 15
     satFat_g: 10.6
-    carbs_g: 29.7
-    fiber_g: 5.5
-    sugar_g: 9.6
+    carbs_g: 27.7
+    fiber_g: 5.2
+    sugar_g: 9
     sodium_mg: 230
-    availableCarb_g: 23.8
+    availableCarb_g: 22.2
   glycemic:
     gi: 41
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
@@ -193,28 +193,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 55.1
-    nr: 80.9
-    lim: 25.8
+    nrf: 55
+    nr: 81
+    lim: 26.1
     penalties:
-      satFat: 20.4
+      satFat: 20.6
       freeSugar: 1.6
       sodium: 3.9
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 41
+        pct: 44
       - name: "sweet potatoes"
-        pct: 14
+        pct: 13
       - name: "chickpeas"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -235,7 +235,7 @@ nutrition:
     thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 56.7
+    minimallyProcessedPct: 53.6
     ultraProcessedPct: 2.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -243,19 +243,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.466
+    load: 8.694
     ratios:
-      oligos: 7.57
-      fructose: 1.314
-      polyols: 0.416
+      oligos: 7.577
+      fructose: 1.307
+      polyols: 0.865
       lactose: 0.062
     perServing:
       fructan_g: 1.406
-      gos_g: 0.221
-      excessFructose_g: 0.197
+      gos_g: 0.222
+      excessFructose_g: 0.196
       lactose_g: 0.062
-      sorbitol_g: 0.126
-      mannitol_g: 0.04
+      sorbitol_g: 0.139
+      mannitol_g: 0.207
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

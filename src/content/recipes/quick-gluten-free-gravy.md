@@ -95,7 +95,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -106,16 +106,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 41
-    energyKj: 172
+    energyKcal: 42
+    energyKj: 175
     protein_g: 0.6
     fat_g: 3
-    satFat_g: 0.4
-    carbs_g: 3.2
+    satFat_g: 0.5
+    carbs_g: 3.1
     fiber_g: 0.3
     sugar_g: 0.4
     sodium_mg: 268
-    availableCarb_g: 3
+    availableCarb_g: 2.9
   glycemic:
     gi: 48
     gl: 1
@@ -138,25 +138,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.1
-    nr: 24.2
-    lim: 34.3
+    nrf: -9.7
+    nr: 24.6
+    lim: 34.4
     penalties:
-      satFat: 5.2
+      satFat: 5.8
       freeSugar: 0.7
-      sodium: 28.4
+      sodium: 27.9
     coverage: 0.97
     energySources:
       - name: "olive oil"
         pct: 62
       - name: "tapioca flour"
-        pct: 19
+        pct: 18
       - name: "vegetable broth"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -164,10 +164,10 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.79
+    load: 0.794
     ratios:
-      oligos: 0.767
-      fructose: 0.046
+      oligos: 0.77
+      fructose: 0.047
       polyols: 0
       lactose: 0
     perServing:
@@ -182,8 +182,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

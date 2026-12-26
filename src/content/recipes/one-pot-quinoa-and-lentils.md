@@ -183,19 +183,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 703
-    energyKj: 2939
-    protein_g: 28.6
-    fat_g: 22.4
-    satFat_g: 3.7
-    carbs_g: 105.4
-    fiber_g: 18.6
-    sugar_g: 12.9
+    energyKcal: 673
+    energyKj: 2817
+    protein_g: 27.6
+    fat_g: 21.8
+    satFat_g: 3.6
+    carbs_g: 101.8
+    fiber_g: 19.9
+    sugar_g: 12.2
     sodium_mg: 796
-    availableCarb_g: 86.6
+    availableCarb_g: 81.6
   glycemic:
-    gi: 45
-    gl: 38
+    gi: 44
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -215,20 +215,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 49.4
-    lim: 8
+    nrf: 43.7
+    nr: 52
+    lim: 8.3
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0.1
-      sodium: 4.9
+      sodium: 5.1
     coverage: 0.9
     energySources:
       - name: "quinoa"
-        pct: 41
-      - name: "green lentils"
-        pct: 24
+        pct: 40
       - name: "avocados"
+        pct: 24
+      - name: "green lentils"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -254,27 +254,27 @@ nutrition:
     selenium: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 95.4
+    ultraProcessedPct: 0.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.055
+    load: 16.349
     ratios:
-      oligos: 14.773
+      oligos: 14.784
       fructose: 1.195
-      polyols: 1.343
+      polyols: 1.91
       lactose: 0.027
     perServing:
-      fructan_g: 2.487
-      gos_g: 0.811
+      fructan_g: 2.488
+      gos_g: 0.813
       excessFructose_g: 0.179
       lactose_g: 0.027
-      sorbitol_g: 0.162
-      mannitol_g: 0.376
+      sorbitol_g: 0.187
+      mannitol_g: 0.576
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

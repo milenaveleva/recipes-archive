@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp paprika (optional)
@@ -62,11 +62,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2358
-    protein_g: 37.9
-    fat_g: 33.2
-    satFat_g: 6.6
+    energyKcal: 506
+    energyKj: 2117
+    protein_g: 36.2
+    fat_g: 28.6
+    satFat_g: 5.8
     carbs_g: 27.6
     fiber_g: 3.4
     sugar_g: 1.7
@@ -87,27 +87,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36
-    nr: 42.9
-    lim: 6.9
+    nrf: 40.5
+    nr: 47.3
+    lim: 6.8
     penalties:
-      satFat: 5.9
-      freeSugar: 0.1
-      sodium: 0.8
+      satFat: 5.7
+      freeSugar: 0.2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "skin-on salmon fillets"
-        pct: 63
+        pct: 59
       - name: "waxy potatoes"
-        pct: 20
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -117,7 +117,7 @@ nutrition:
     vitD: 75
     selenium: 75
     pantothenicAcid: 51
-    vitE: 43
+    vitE: 45
     phosphorus: 40
     vitC: 39
     thiamin: 37
@@ -158,9 +158,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

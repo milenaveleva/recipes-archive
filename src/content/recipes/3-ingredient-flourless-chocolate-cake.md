@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 115 g mini marshmallows (optional)
@@ -57,11 +57,11 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 683
+    energyKcal: 173
+    energyKj: 726
     protein_g: 2.4
     fat_g: 13.3
-    satFat_g: 3.7
+    satFat_g: 3.8
     carbs_g: 11.4
     fiber_g: 0.9
     sugar_g: 0
@@ -77,37 +77,37 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 0.49
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 7.2
-    nr: 19
-    lim: 11.8
+    nrf: 6.9
+    nr: 18.3
+    lim: 11.4
     penalties:
-      satFat: 11.3
+      satFat: 11
       freeSugar: 0
       sodium: 0.5
     coverage: 0.49
     energySources:
       - name: "semisweet chocolate"
-        pct: 53
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 35
       - name: "eggs"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 47.1
-    ultraProcessedPct: 52.9
+    minimallyProcessedPct: 44.6
+    ultraProcessedPct: 55.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -131,7 +131,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 80 g shallots, chopped
@@ -145,16 +145,16 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 792
-    protein_g: 5.1
+    energyKcal: 193
+    energyKj: 808
+    protein_g: 4.8
     fat_g: 12.1
-    satFat_g: 7.4
-    carbs_g: 19.4
-    fiber_g: 4.2
-    sugar_g: 10.2
+    satFat_g: 7.5
+    carbs_g: 18.8
+    fiber_g: 4
+    sugar_g: 9.9
     sodium_mg: 597
-    availableCarb_g: 13.6
+    availableCarb_g: 13.4
   glycemic:
     gi: 43
     gl: 6
@@ -177,21 +177,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 81
-    lim: 35.8
+    nrf: 43.2
+    nr: 78.4
+    lim: 35.2
     penalties:
-      satFat: 19.6
+      satFat: 19.3
       freeSugar: 2.5
-      sodium: 13.7
+      sodium: 13.4
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 37
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 16
       - name: "cauliflower rice"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -210,23 +210,23 @@ nutrition:
     thiamin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 50.1
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 48.8
+    ultraProcessedPct: 7.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.729
+    load: 25.736
     ratios:
-      oligos: 14.005
+      oligos: 14.021
       fructose: 3.584
       polyols: 15.141
       lactose: 0
     perServing:
       fructan_g: 2.745
-      gos_g: 0.084
+      gos_g: 0.086
       excessFructose_g: 0.538
       lactose_g: 0
       sorbitol_g: 0

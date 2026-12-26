@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 4 slices whole-wheat bread
@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp red wine vinegar
@@ -97,24 +97,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1823
-    protein_g: 10.8
-    fat_g: 26
-    satFat_g: 3.7
-    carbs_g: 42.5
-    fiber_g: 8.3
-    sugar_g: 14.2
-    sodium_mg: 428
-    availableCarb_g: 34.2
+    energyKcal: 446
+    energyKj: 1865
+    protein_g: 11.1
+    fat_g: 26.1
+    satFat_g: 4.1
+    carbs_g: 45.5
+    fiber_g: 7.9
+    sugar_g: 15.8
+    sodium_mg: 424
+    availableCarb_g: 37.7
   glycemic:
-    gi: 58
+    gi: 54
     gl: 20
-    giBand: medium
+    giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 59
   nutriScore:
     grade: B
     points: 2
@@ -129,61 +129,62 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 57.1
-    lim: 9.6
+    nrf: 52.1
+    nr: 61.8
+    lim: 9.7
     penalties:
-      satFat: 4.3
+      satFat: 4.6
       freeSugar: 1
-      sodium: 4.3
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 41
       - name: "slices whole-wheat bread"
-        pct: 35
+        pct: 32
       - name: "sun-dried tomatoes in oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 86
     manganese: 78
-    vitC: 76
-    vitK: 49
+    vitK: 48
+    vitE: 46
     copper: 43
-    vitE: 36
     thiamin: 31
     selenium: 30
     niacin: 27
     magnesium: 23
+    potassium: 23
     vitB6: 22
-    potassium: 22
     folate: 20
-    iron: 20
     riboflavin: 19
+    vitA: 18
+    iron: 18
     phosphorus: 18
     pantothenicAcid: 17
     zinc: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 65.3
-    ultraProcessedPct: 34.7
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 32.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.235
+    load: 15.175
     ratios:
-      oligos: 7.064
-      fructose: 10.7
+      oligos: 7.073
+      fructose: 11.634
       polyols: 0.001
       lactose: 0.006
     perServing:
-      fructan_g: 1.33
+      fructan_g: 1.332
       gos_g: 0.172
-      excessFructose_g: 1.605
+      excessFructose_g: 1.745
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
@@ -191,10 +192,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

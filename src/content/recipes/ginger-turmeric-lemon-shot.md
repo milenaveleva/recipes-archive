@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 338
+    energyKcal: 87
+    energyKj: 366
     protein_g: 0.5
     fat_g: 0.2
     satFat_g: 0.1
@@ -95,20 +95,20 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -14.2
-    nr: 30.5
-    lim: 44.6
+    nrf: -13.1
+    nr: 28.2
+    lim: 41.3
     penalties:
       satFat: 0.4
-      freeSugar: 44.1
-      sodium: 0.2
+      freeSugar: 40.8
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
         pct: 80
-      - name: "ground turmeric"
-        pct: 9
       - name: "fresh ginger"
+        pct: 7
+      - name: "ground turmeric"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -123,16 +123,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.831
+    load: 2.813
     ratios:
       oligos: 0.03
-      fructose: 2.816
-      polyols: 0
+      fructose: 2.797
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0.001
-      excessFructose_g: 1.126
+      excessFructose_g: 1.119
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -142,6 +142,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

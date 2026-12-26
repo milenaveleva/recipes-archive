@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 small red cabbage, shredded
@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp raw honey
@@ -120,23 +120,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 522
-    energyKj: 2186
-    protein_g: 10.1
+    energyKj: 2183
+    protein_g: 9.6
     fat_g: 14.5
-    satFat_g: 2
-    carbs_g: 97.6
-    fiber_g: 13.9
-    sugar_g: 36.9
-    sodium_mg: 188
-    availableCarb_g: 83.6
+    satFat_g: 2.3
+    carbs_g: 95
+    fiber_g: 13.4
+    sugar_g: 35.5
+    sodium_mg: 187
+    availableCarb_g: 81.6
   glycemic:
-    gi: 39
-    gl: 33
+    gi: 40
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: -1
@@ -151,11 +151,11 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 92.4
-    nr: 99.4
-    lim: 7
+    nrf: 91.7
+    nr: 98.9
+    lim: 7.2
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 3.5
       sodium: 1.6
     coverage: 1
@@ -165,7 +165,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "red cabbage"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -197,16 +197,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.064
+    load: 19.054
     ratios:
       oligos: 16.528
-      fructose: 3.895
+      fructose: 3.875
       polyols: 1.176
       lactose: 0
     perServing:
       fructan_g: 3.133
       gos_g: 0.172
-      excessFructose_g: 0.584
+      excessFructose_g: 0.581
       lactose_g: 0
       sorbitol_g: 0.235
       mannitol_g: 0
@@ -222,6 +222,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp cumin seeds
@@ -133,24 +133,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2492
-    protein_g: 13.8
-    fat_g: 29.5
-    satFat_g: 4.2
-    carbs_g: 80.7
-    fiber_g: 19
-    sugar_g: 26.1
-    sodium_mg: 168
-    availableCarb_g: 57.4
+    energyKcal: 576
+    energyKj: 2409
+    protein_g: 13.1
+    fat_g: 29.4
+    satFat_g: 4.6
+    carbs_g: 75.5
+    fiber_g: 18.1
+    sugar_g: 24.5
+    sodium_mg: 167
+    availableCarb_g: 53.3
   glycemic:
     gi: 36
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: -2
@@ -158,26 +158,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 90
-    nr: 94.9
-    lim: 4.8
+    nrf: 91.2
+    nr: 96.6
+    lim: 5.4
     penalties:
-      satFat: 3.5
+      satFat: 4
       freeSugar: 0.1
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 42
       - name: "sweet potato"
-        pct: 26
+        pct: 24
       - name: "cauliflower rice"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,12 +188,12 @@ nutrition:
     manganese: 89
     vitA: 75
     vitB6: 73
+    copper: 65
     pantothenicAcid: 64
-    copper: 64
     folate: 57
     potassium: 45
-    vitE: 41
-    iron: 38
+    vitE: 38
+    iron: 37
     thiamin: 35
     riboflavin: 35
     choline: 34
@@ -211,14 +211,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.246
+    load: 35.257
     ratios:
-      oligos: 23.408
+      oligos: 23.429
       fructose: 2.16
-      polyols: 21.382
+      polyols: 21.383
       lactose: 0
     perServing:
-      fructan_g: 4.374
+      fructan_g: 4.378
       gos_g: 0.308
       excessFructose_g: 0.324
       lactose_g: 0

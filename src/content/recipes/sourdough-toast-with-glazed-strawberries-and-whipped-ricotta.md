@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 150 g ricotta
@@ -78,18 +78,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1704
-    protein_g: 11.2
-    fat_g: 19.4
-    satFat_g: 6.5
+    energyKcal: 408
+    energyKj: 1708
+    protein_g: 11.3
+    fat_g: 19.3
+    satFat_g: 6.7
     carbs_g: 49.3
     fiber_g: 4
-    sugar_g: 25.7
-    sodium_mg: 266
+    sugar_g: 26.2
+    sodium_mg: 265
     availableCarb_g: 45.3
   glycemic:
-    gi: 56
+    gi: 57
     gl: 26
     giBand: medium
     glBand: high
@@ -103,17 +103,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
-    nr: 40.2
-    lim: 20.7
+    score: 3
+    band: low
+    nrf: 23.2
+    nr: 44.1
+    lim: 20.8
     penalties:
-      satFat: 8
+      satFat: 8.2
       freeSugar: 9.8
       sodium: 2.8
     coverage: 1
@@ -121,21 +121,21 @@ nutrition:
       - name: "ricotta"
         pct: 28
       - name: "slices whole-grain sourdough bread"
-        pct: 25
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitC: 64
     manganese: 52
-    vitC: 49
     selenium: 28
     vitB12: 27
     riboflavin: 24
-    vitE: 19
+    vitE: 20
     calcium: 18
     phosphorus: 18
-    copper: 17
+    copper: 18
     thiamin: 15
     niacin: 14
     pantothenicAcid: 14
@@ -146,24 +146,24 @@ nutrition:
     vitA: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 43.4
-    ultraProcessedPct: 29
+    minimallyProcessedPct: 44.8
+    ultraProcessedPct: 27.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.833
+    load: 11.086
     ratios:
-      oligos: 0.624
-      fructose: 12.418
+      oligos: 0.631
+      fructose: 10.668
       polyols: 0
       lactose: 0.207
     perServing:
       fructan_g: 0.108
-      gos_g: 0.077
-      excessFructose_g: 1.863
+      gos_g: 0.078
+      excessFructose_g: 1.6
       lactose_g: 0.207
       sorbitol_g: 0
       mannitol_g: 0
@@ -174,6 +174,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

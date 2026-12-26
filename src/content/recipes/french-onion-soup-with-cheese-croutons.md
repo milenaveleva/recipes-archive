@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp honey
@@ -108,16 +108,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1238
-    protein_g: 8.8
+    energyKcal: 294
+    energyKj: 1230
+    protein_g: 8.5
     fat_g: 13.8
-    satFat_g: 3.5
-    carbs_g: 36.1
+    satFat_g: 3.6
+    carbs_g: 36
     fiber_g: 4
     sugar_g: 11
     sodium_mg: 1019
-    availableCarb_g: 32.1
+    availableCarb_g: 32
   glycemic:
     gi: 44
     gl: 14
@@ -140,28 +140,28 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 37.7
-    lim: 23.4
+    nrf: 12.4
+    nr: 36
+    lim: 23.6
     penalties:
-      satFat: 5.9
+      satFat: 6.1
       freeSugar: 2.5
-      sodium: 15
+      sodium: 15.1
     coverage: 1
     energySources:
       - name: "slices whole-wheat baguette"
         pct: 24
-      - name: "onions"
-        pct: 20
       - name: "sunflower oil"
+        pct: 21
+      - name: "onions"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     thiamin: 24
-    vitE: 22
     selenium: 19
-    copper: 17
+    copper: 18
+    vitE: 17
     vitB6: 15
     folate: 15
     calcium: 15
@@ -171,7 +171,7 @@ nutrition:
     niacin: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 54.7
+    minimallyProcessedPct: 55.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,15 +179,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.126
+    load: 29.136
     ratios:
-      oligos: 28.495
+      oligos: 28.505
       fructose: 1.262
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 5.373
-      gos_g: 0.38
+      gos_g: 0.382
       excessFructose_g: 0.189
       lactose_g: 0
       sorbitol_g: 0
@@ -197,6 +197,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

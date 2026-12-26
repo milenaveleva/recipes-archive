@@ -71,7 +71,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -104,27 +104,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 640
-    energyKj: 2677
+    energyKcal: 635
+    energyKj: 2657
     protein_g: 25.4
     fat_g: 33.9
-    satFat_g: 10.1
-    carbs_g: 64
+    satFat_g: 10.2
+    carbs_g: 61.4
     fiber_g: 8.7
-    sugar_g: 3.3
+    sugar_g: 3.1
     sodium_mg: 404
-    availableCarb_g: 55.3
+    availableCarb_g: 52.7
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -136,17 +136,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.1
-    nr: 32.7
-    lim: 10.7
+    nrf: 22
+    nr: 32.8
+    lim: 10.8
     penalties:
-      satFat: 7.9
+      satFat: 8.1
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.8
     coverage: 0.89
     energySources:
       - name: "whole-wheat penne"
-        pct: 44
+        pct: 43
       - name: "gorgonzola"
         pct: 19
       - name: "walnuts"
@@ -156,13 +156,13 @@ nutrition:
   micronutrients:
     manganese: 129
     selenium: 119
-    vitK: 113
+    vitK: 112
     copper: 86
     phosphorus: 39
     zinc: 39
     niacin: 37
     magnesium: 31
-    vitE: 27
+    vitE: 26
     riboflavin: 25
     thiamin: 24
     pantothenicAcid: 24
@@ -173,8 +173,8 @@ nutrition:
     vitA: 16
     vitB12: 11
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 69.1
+    ultraProcessedPct: 6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

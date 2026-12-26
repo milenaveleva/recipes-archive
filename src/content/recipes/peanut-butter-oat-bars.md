@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 95
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 8 g puffed brown rice
@@ -109,27 +109,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 959
-    protein_g: 6.3
+    energyKcal: 234
+    energyKj: 979
+    protein_g: 6.2
     fat_g: 11.4
     satFat_g: 2.1
-    carbs_g: 29.1
-    fiber_g: 3.3
-    sugar_g: 16.3
+    carbs_g: 28.6
+    fiber_g: 3.8
+    sugar_g: 15.6
     sodium_mg: 3
-    availableCarb_g: 25.8
+    availableCarb_g: 24.8
   glycemic:
     gi: 57
-    gl: 15
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 80
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 0.99
@@ -141,28 +141,29 @@ nutrition:
     score: 2
     band: poor
     nrf: 18.2
-    nr: 33.3
-    lim: 15.1
+    nr: 32.9
+    lim: 14.8
     penalties:
-      satFat: 4.5
-      freeSugar: 10.6
+      satFat: 4.4
+      freeSugar: 10.3
       sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "natural peanut butter"
-        pct: 34
+        pct: 35
       - name: "honey"
-        pct: 19
+        pct: 21
       - name: "almonds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 25
+    manganese: 34
+    copper: 24
     vitE: 22
-    copper: 21
     magnesium: 15
-    niacin: 13
+    niacin: 14
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -172,14 +173,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.504
+    load: 5.509
     ratios:
-      oligos: 0.867
+      oligos: 0.879
       fructose: 5.046
       polyols: 0.024
       lactose: 0
     perServing:
-      fructan_g: 0.184
+      fructan_g: 0.188
       gos_g: 0.066
       excessFructose_g: 0.757
       lactose_g: 0
@@ -192,7 +193,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -203,6 +203,7 @@ nutrition:
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

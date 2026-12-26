@@ -31,55 +31,55 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1181
+    energyKcal: 279
+    energyKj: 1168
     protein_g: 5.1
     fat_g: 9.7
-    satFat_g: 1.2
+    satFat_g: 1.4
     carbs_g: 45.2
-    fiber_g: 39.2
+    fiber_g: 4.9
     sugar_g: 1.8
-    sodium_mg: 7
-    availableCarb_g: 6
+    sodium_mg: 6
+    availableCarb_g: 40.4
   glycemic:
     gi: 15
-    gl: 1
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.04
   inflammation:
-    score: -1.5
-    band: anti-inflammatory
+    score: -0.5
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 36.1
-    nr: 94.5
-    lim: 58.4
+    score: 1
+    band: poor
+    nrf: -14.3
+    nr: 52
+    lim: 66.4
     penalties:
-      satFat: 58.3
+      satFat: 66.3
       freeSugar: 0
       sodium: 0.1
     coverage: 0.04
     energySources:
       - name: "Yukon Gold potatoes"
-        pct: 72
+        pct: 71
       - name: "olive oil"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -91,6 +91,7 @@ nutrition:
     manganese: 20
     magnesium: 15
     phosphorus: 13
+    vitE: 10
     thiamin: 10
     zinc: 10
   processing:
@@ -119,6 +120,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

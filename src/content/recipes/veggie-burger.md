@@ -120,19 +120,19 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1922
-    protein_g: 26.8
-    fat_g: 17.9
-    satFat_g: 5.5
-    carbs_g: 50
+    energyKcal: 456
+    energyKj: 1908
+    protein_g: 25.9
+    fat_g: 17.7
+    satFat_g: 5.4
+    carbs_g: 51.2
     fiber_g: 6.2
-    sugar_g: 8.6
+    sugar_g: 9
     sodium_mg: 1067
-    availableCarb_g: 43.8
+    availableCarb_g: 45
   glycemic:
     gi: 46
-    gl: 20
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
@@ -152,13 +152,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.9
-    nr: 42.1
-    lim: 17.1
+    nrf: 25.1
+    nr: 42.4
+    lim: 17.3
     penalties:
       satFat: 6.1
-      freeSugar: 0.9
-      sodium: 10.1
+      freeSugar: 1.1
+      sodium: 10.2
     coverage: 0.93
     energySources:
       - name: "whole-wheat sesame burger buns"
@@ -171,7 +171,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 51
-    vitE: 48
+    vitE: 46
     niacin: 37
     manganese: 30
     copper: 26
@@ -179,11 +179,11 @@ nutrition:
     magnesium: 19
     iron: 18
     calcium: 13
+    potassium: 12
     zinc: 12
     folate: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 85
+    minimallyProcessedPct: 85.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,17 +191,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.607
+    load: 8.739
     ratios:
-      oligos: 8.184
+      oligos: 8.211
       fructose: 0.45
       polyols: 0.005
-      lactose: 0.391
+      lactose: 0.6
     perServing:
-      fructan_g: 1.424
-      gos_g: 0.438
+      fructan_g: 1.427
+      gos_g: 0.442
       excessFructose_g: 0.067
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0
       mannitol_g: 0.001
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -213,7 +213,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

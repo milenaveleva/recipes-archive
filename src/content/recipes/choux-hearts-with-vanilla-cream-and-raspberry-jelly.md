@@ -53,7 +53,7 @@ ingredients:
     note: for the pastry
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 5 eggs
@@ -163,7 +163,7 @@ ingredients:
     note: for the custard
     grams: 37.1
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 300 ml plant-based whipping cream
@@ -217,24 +217,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 928
-    protein_g: 4.8
+    energyKcal: 220
+    energyKj: 921
+    protein_g: 4.7
     fat_g: 10.6
-    satFat_g: 1.8
-    carbs_g: 27.8
-    fiber_g: 2.4
-    sugar_g: 14.4
+    satFat_g: 1.9
+    carbs_g: 27.3
+    fiber_g: 2.2
+    sugar_g: 14.2
     sodium_mg: 36
-    availableCarb_g: 25.4
+    availableCarb_g: 25
   glycemic:
-    gi: 61
-    gl: 16
+    gi: 62
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 5
@@ -242,27 +242,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
     nrf: 10.8
-    nr: 26.4
-    lim: 15.6
+    nr: 26.6
+    lim: 15.9
     penalties:
-      satFat: 4.1
+      satFat: 4.4
       freeSugar: 10.8
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "honey"
-        pct: 20
+        pct: 21
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -272,8 +272,8 @@ nutrition:
     copper: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 83.2
+    ultraProcessedPct: 16.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

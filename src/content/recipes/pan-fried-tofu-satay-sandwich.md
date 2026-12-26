@@ -126,8 +126,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2712
+    energyKcal: 669
+    energyKj: 2800
     protein_g: 44.1
     fat_g: 36.4
     satFat_g: 5.9
@@ -151,28 +151,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    nr: 58.9
-    lim: 10
+    nrf: 46.6
+    nr: 56.3
+    lim: 9.7
     penalties:
-      satFat: 4.6
-      freeSugar: 2.1
-      sodium: 3.4
+      satFat: 4.4
+      freeSugar: 2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 38
+        pct: 39
       - name: "slices whole-wheat bread"
-        pct: 26
+        pct: 24
       - name: "natural peanut butter"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -181,10 +181,10 @@ nutrition:
     calcium: 100
     selenium: 88
     thiamin: 50
-    vitE: 48
     magnesium: 48
     phosphorus: 46
     niacin: 44
+    vitE: 43
     zinc: 42
     iron: 39
     riboflavin: 28
@@ -194,36 +194,37 @@ nutrition:
     pantothenicAcid: 22
     potassium: 18
   processing:
-    minimallyProcessedPct: 35.4
-    ultraProcessedPct: 26.4
+    minimallyProcessedPct: 36.1
+    ultraProcessedPct: 24.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.963
+    load: 8.724
     ratios:
       oligos: 2.87
-      fructose: 7.275
-      polyols: 0.25
+      fructose: 7.268
+      polyols: 0.018
       lactose: 0.007
     perServing:
       fructan_g: 0.414
       gos_g: 0.446
-      excessFructose_g: 1.091
+      excessFructose_g: 1.09
       lactose_g: 0.007
       sorbitol_g: 0
-      mannitol_g: 0.05
+      mannitol_g: 0.004
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

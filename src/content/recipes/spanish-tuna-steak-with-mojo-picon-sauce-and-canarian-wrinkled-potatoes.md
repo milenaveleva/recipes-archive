@@ -67,7 +67,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp white wine vinegar
@@ -140,24 +140,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 661
-    energyKj: 2764
-    protein_g: 44.1
+    energyKcal: 625
+    energyKj: 2613
+    protein_g: 42
     fat_g: 29.1
-    satFat_g: 4.3
-    carbs_g: 57.3
-    fiber_g: 8.1
-    sugar_g: 8.2
-    sodium_mg: 1256
-    availableCarb_g: 48
+    satFat_g: 4.7
+    carbs_g: 53.1
+    fiber_g: 7.8
+    sugar_g: 8
+    sodium_mg: 1255
+    availableCarb_g: 44.2
   glycemic:
-    gi: 58
-    gl: 28
+    gi: 57
+    gl: 25
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: 0
@@ -172,40 +172,40 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.7
-    nr: 86.3
-    lim: 11.7
+    nrf: 78.3
+    nr: 91
+    lim: 12.7
     penalties:
-      satFat: 3.2
+      satFat: 3.8
       freeSugar: 0.2
-      sodium: 8.3
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 39
       - name: "new potatoes"
-        pct: 29
+        pct: 27
       - name: "fresh tuna steak"
-        pct: 25
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 263
     selenium: 250
     niacin: 199
-    vitK: 163
+    vitK: 162
     vitB6: 145
     vitB12: 117
+    copper: 50
+    vitE: 49
     phosphorus: 49
-    copper: 49
-    vitE: 45
     potassium: 44
     manganese: 36
     thiamin: 35
     riboflavin: 35
     magnesium: 33
     vitA: 32
-    iron: 31
+    iron: 30
     pantothenicAcid: 28
     folate: 27
     choline: 25
@@ -220,11 +220,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.539
+    load: 4.54
     ratios:
       oligos: 4.097
       fructose: 0.636
-      polyols: 0.249
+      polyols: 0.25
       lactose: 0
     perServing:
       fructan_g: 0.799
@@ -237,7 +237,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

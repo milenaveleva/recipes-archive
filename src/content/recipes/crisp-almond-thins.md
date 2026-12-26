@@ -53,7 +53,7 @@ ingredients:
     note: for greasing
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.3
     cooking: baked
@@ -69,8 +69,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 565
+    energyKcal: 137
+    energyKj: 572
     protein_g: 5.1
     fat_g: 5.5
     satFat_g: 0.5
@@ -100,21 +100,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 42
-    lim: 14.6
+    nrf: 27.1
+    nr: 41.5
+    lim: 14.4
     penalties:
       satFat: 1.7
-      freeSugar: 12.2
+      freeSugar: 12
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole almonds"
-        pct: 43
+        pct: 44
       - name: "whole-wheat flour"
-        pct: 28
+        pct: 26
       - name: "honey"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,8 +152,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

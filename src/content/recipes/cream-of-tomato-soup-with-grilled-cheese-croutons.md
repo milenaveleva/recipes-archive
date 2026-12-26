@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 64 g spring onion greens, chopped
@@ -70,7 +70,7 @@ ingredients:
     quantity: 4
     item: slices whole-wheat bread
     grams: 128
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: fried
   - raw: 56 g Greek yogurt
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 115 g cheddar cheese, thinly sliced
@@ -104,24 +104,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2393
-    protein_g: 21.1
-    fat_g: 34
-    satFat_g: 10.5
-    carbs_g: 48.6
-    fiber_g: 8.4
-    sugar_g: 19.7
-    sodium_mg: 691
-    availableCarb_g: 40.2
+    energyKcal: 553
+    energyKj: 2315
+    protein_g: 21
+    fat_g: 34.7
+    satFat_g: 10.9
+    carbs_g: 43.3
+    fiber_g: 8.3
+    sugar_g: 19.9
+    sodium_mg: 736
+    availableCarb_g: 35
   glycemic:
-    gi: 36
+    gi: 39
     gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 45
   nutriScore:
     grade: A
     points: 0
@@ -129,70 +129,70 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 57.8
-    lim: 20.4
+    nrf: 38.8
+    nr: 60.7
+    lim: 21.9
     penalties:
-      satFat: 9.2
-      freeSugar: 6
-      sodium: 5.3
+      satFat: 9.8
+      freeSugar: 6.3
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "cheddar cheese"
-        pct: 27
+        pct: 28
       - name: "slices whole-wheat bread"
-        pct: 20
+        pct: 19
       - name: "canned whole peeled tomatoes in juice"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 69
-    vitE: 67
-    selenium: 58
-    manganese: 58
+    vitE: 70
+    copper: 67
+    manganese: 66
+    selenium: 43
+    vitK: 40
     vitA: 38
-    vitK: 38
-    calcium: 35
-    iron: 33
+    calcium: 37
+    phosphorus: 33
     vitC: 32
-    phosphorus: 32
-    potassium: 29
-    zinc: 27
-    magnesium: 25
-    riboflavin: 24
-    thiamin: 18
-    niacin: 18
-    vitB6: 17
-    pantothenicAcid: 16
+    iron: 31
+    potassium: 30
+    zinc: 28
+    riboflavin: 27
+    magnesium: 26
+    niacin: 23
+    thiamin: 20
+    vitB6: 15
+    pantothenicAcid: 14
     vitB12: 14
   processing:
-    minimallyProcessedPct: 28.6
-    ultraProcessedPct: 6.6
+    minimallyProcessedPct: 30
+    ultraProcessedPct: 25.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.243
+    load: 13.33
     ratios:
-      oligos: 3.992
-      fructose: 8.978
+      oligos: 3.898
+      fructose: 10.983
       polyols: 0
-      lactose: 0.538
+      lactose: 0.797
     perServing:
-      fructan_g: 0.665
-      gos_g: 0.207
-      excessFructose_g: 1.347
-      lactose_g: 0.538
+      fructan_g: 0.648
+      gos_g: 0.195
+      excessFructose_g: 1.647
+      lactose_g: 0.797
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -202,7 +202,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

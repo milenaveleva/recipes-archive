@@ -109,8 +109,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 41
-    energyKj: 171
+    energyKcal: 43
+    energyKj: 180
     protein_g: 1.8
     fat_g: 1.8
     satFat_g: 0.2
@@ -134,26 +134,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 46.4
-    lim: 30.9
+    nrf: 14.7
+    nr: 44.1
+    lim: 29.3
     penalties:
-      satFat: 2.2
-      freeSugar: 14.5
-      sodium: 14.1
+      satFat: 2.1
+      freeSugar: 13.8
+      sodium: 13.4
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 45
+        pct: 46
       - name: "honey"
-        pct: 26
+        pct: 27
       - name: "white miso"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,7 +162,7 @@ nutrition:
     manganese: 13
     thiamin: 11
   processing:
-    minimallyProcessedPct: 81.2
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -170,16 +170,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.671
+    load: 1.673
     ratios:
-      oligos: 0.641
-      fructose: 1.349
+      oligos: 0.642
+      fructose: 1.351
       polyols: 0
       lactose: 0.002
     perServing:
       fructan_g: 0.114
       gos_g: 0.032
-      excessFructose_g: 0.202
+      excessFructose_g: 0.203
       lactose_g: 0.002
       sorbitol_g: 0
       mannitol_g: 0
@@ -190,7 +190,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

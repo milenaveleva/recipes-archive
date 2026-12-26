@@ -103,7 +103,7 @@ ingredients:
     item: dried lemon peel
     grams: 0.5
     milliliters: 1.23223
-    fdcId: 169103
+    fdcId: 9000186
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -119,7 +119,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 3
-    energyKj: 13
+    energyKj: 14
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -141,7 +141,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -149,19 +149,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.6
-    nr: 79.4
-    lim: 22.8
+    nrf: 53.4
+    nr: 74.8
+    lim: 21.4
     penalties:
-      satFat: 7
-      freeSugar: 2.3
-      sodium: 13.5
+      satFat: 6.5
+      freeSugar: 2.2
+      sodium: 12.6
     coverage: 0.99
     energySources:
       - name: "buttermilk powder"
-        pct: 82
+        pct: 81
       - name: "dried dill weed"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -176,13 +176,13 @@ nutrition:
     load: 0.355
     ratios:
       oligos: 0.009
-      fructose: 0.016
+      fructose: 0.017
       polyols: 0
       lactose: 0.342
     perServing:
       fructan_g: 0.002
       gos_g: 0
-      excessFructose_g: 0.002
+      excessFructose_g: 0.003
       lactose_g: 0.342
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,7 +196,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

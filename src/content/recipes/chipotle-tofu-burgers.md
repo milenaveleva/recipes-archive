@@ -127,9 +127,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 911
-    protein_g: 18.5
+    energyKcal: 226
+    energyKj: 946
+    protein_g: 18.4
     fat_g: 11
     satFat_g: 1.9
     carbs_g: 16.3
@@ -152,28 +152,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 7
     band: high
-    nrf: 65.5
-    nr: 73.7
-    lim: 8.3
+    nrf: 63
+    nr: 71
+    lim: 7.9
     penalties:
-      satFat: 4.4
+      satFat: 4.3
       freeSugar: 1.2
-      sodium: 2.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 51
+        pct: 53
       - name: "chia seeds"
-        pct: 15
+        pct: 14
       - name: "whole-wheat breadcrumbs"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,25 +193,25 @@ nutrition:
     choline: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 34.5
-    ultraProcessedPct: 11.8
+    minimallyProcessedPct: 33.3
+    ultraProcessedPct: 10.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.879
+    load: 13.989
     ratios:
-      oligos: 13.251
+      oligos: 13.254
       fructose: 0.841
-      polyols: 0.015
-      lactose: 0.4
+      polyols: 0.016
+      lactose: 0.613
     perServing:
       fructan_g: 2.481
-      gos_g: 0.279
+      gos_g: 0.28
       excessFructose_g: 0.126
-      lactose_g: 0.4
+      lactose_g: 0.613
       sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

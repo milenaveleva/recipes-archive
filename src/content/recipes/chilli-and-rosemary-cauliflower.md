@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 clove garlic
@@ -95,11 +95,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 507
-    protein_g: 4.8
+    energyKcal: 123
+    energyKj: 516
+    protein_g: 4.6
     fat_g: 7.8
-    satFat_g: 2.7
+    satFat_g: 2.8
     carbs_g: 12.3
     fiber_g: 4.8
     sugar_g: 5.5
@@ -120,28 +120,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 9
     band: excellent
-    nrf: 129.7
-    nr: 142.1
-    lim: 12.4
+    nrf: 126.2
+    nr: 138.8
+    lim: 12.5
     penalties:
-      satFat: 11.2
+      satFat: 11.4
       freeSugar: 0.4
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "cauliflower"
-        pct: 39
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 37
       - name: "reduced-fat coconut milk"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,7 +156,7 @@ nutrition:
     copper: 15
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 77.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -164,14 +164,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.285
+    load: 30.292
     ratios:
-      oligos: 1.702
+      oligos: 1.716
       fructose: 1.259
       polyols: 28.175
       lactose: 0
     perServing:
-      fructan_g: 0.316
+      fructan_g: 0.318
       gos_g: 0.032
       excessFructose_g: 0.189
       lactose_g: 0
@@ -190,6 +190,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -25,7 +25,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 13
-    energyKj: 54
+    energyKj: 56
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
@@ -49,20 +49,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.6
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 53.5
-    nr: 95.4
-    lim: 41.9
+    score: 5
+    band: moderate
+    nrf: 38.8
+    nr: 79.2
+    lim: 40.5
     penalties:
       satFat: 0.3
-      freeSugar: 41.5
+      freeSugar: 40.1
       sodium: 0.1
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "fresh apricots"
         pct: 100

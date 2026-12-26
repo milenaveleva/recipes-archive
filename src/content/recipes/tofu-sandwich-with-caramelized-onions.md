@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1626
+    energyKcal: 388
+    energyKj: 1623
     protein_g: 27.4
     fat_g: 14.1
     satFat_g: 2.3
@@ -147,7 +147,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
+    nrf: 43.4
     nr: 60.1
     lim: 16.6
     penalties:
@@ -156,12 +156,12 @@ nutrition:
       sodium: 10.7
     coverage: 1
     energySources:
-      - name: "whole-wheat hamburger buns"
-        pct: 39
       - name: "extra-firm tofu"
+        pct: 40
+      - name: "whole-wheat hamburger buns"
         pct: 37
       - name: "coconut aminos"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -183,25 +183,25 @@ nutrition:
     pantothenicAcid: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 13.7
-    ultraProcessedPct: 39.4
+    minimallyProcessedPct: 13.6
+    ultraProcessedPct: 37.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.495
+    load: 8.608
     ratios:
-      oligos: 5.807
-      fructose: 4.972
+      oligos: 5.811
+      fructose: 4.976
       polyols: 0
-      lactose: 0.404
+      lactose: 0.616
     perServing:
       fructan_g: 0.998
-      gos_g: 0.339
+      gos_g: 0.34
       excessFructose_g: 0.746
-      lactose_g: 0.404
+      lactose_g: 0.616
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

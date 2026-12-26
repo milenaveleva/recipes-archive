@@ -35,8 +35,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 996
+    energyKcal: 242
+    energyKj: 1014
     protein_g: 3.7
     fat_g: 1.1
     satFat_g: 0.1
@@ -60,21 +60,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 9
     band: excellent
-    nrf: 90.6
-    nr: 127.6
-    lim: 37
+    nrf: 90.7
+    nr: 127.1
+    lim: 36.4
     penalties:
       satFat: 0.3
-      freeSugar: 36.6
+      freeSugar: 36
       sodium: 0.1
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "oranges"
         pct: 98
@@ -100,16 +100,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.55
+    load: 14.506
     ratios:
       oligos: 1.386
-      fructose: 13.857
+      fructose: 13.813
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.277
       gos_g: 0.001
-      excessFructose_g: 2.079
+      excessFructose_g: 2.072
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -119,6 +119,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -121,19 +121,19 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1841
+    energyKcal: 446
+    energyKj: 1865
     protein_g: 7.9
     fat_g: 25.9
-    satFat_g: 9.1
+    satFat_g: 9.3
     carbs_g: 46.3
     fiber_g: 2.1
-    sugar_g: 13.1
+    sugar_g: 13
     sodium_mg: 345
     availableCarb_g: 44.2
   glycemic:
@@ -151,7 +151,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
@@ -161,8 +161,8 @@ nutrition:
     nr: 23.1
     lim: 18.4
     penalties:
-      satFat: 10.3
-      freeSugar: 4.7
+      satFat: 10.4
+      freeSugar: 4.6
       sodium: 3.4
     coverage: 1
     energySources:
@@ -178,7 +178,7 @@ nutrition:
     manganese: 70
     phosphorus: 38
     copper: 23
-    vitE: 19
+    vitE: 20
     calcium: 18
     vitB6: 17
     pantothenicAcid: 16
@@ -190,7 +190,7 @@ nutrition:
     thiamin: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 70.2
+    minimallyProcessedPct: 70.6
     ultraProcessedPct: 4.4
     band: minimally-processed
     method: NOVA (energy-weighted)

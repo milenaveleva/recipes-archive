@@ -95,9 +95,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp extra virgin olive oil
@@ -106,7 +106,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 13.7
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp thyme
@@ -131,24 +131,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
-    protein_g: 4.5
-    fat_g: 9.5
+    energyKcal: 155
+    energyKj: 649
+    protein_g: 4.2
+    fat_g: 9
     satFat_g: 1.4
-    carbs_g: 16.5
-    fiber_g: 2.8
-    sugar_g: 6.4
+    carbs_g: 15.7
+    fiber_g: 2.7
+    sugar_g: 6.1
     sodium_mg: 813
-    availableCarb_g: 13.5
+    availableCarb_g: 12.8
   glycemic:
-    gi: 39
+    gi: 38
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 14
   nutriScore:
     grade: B
     points: 2
@@ -156,28 +156,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 7
     band: high
-    nrf: 52.5
-    nr: 80
-    lim: 27.5
+    nrf: 52.7
+    nr: 80.8
+    lim: 28.1
     penalties:
-      satFat: 4.3
+      satFat: 4.7
       freeSugar: 0.7
-      sodium: 22.5
+      sodium: 22.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 50
-      - name: "leek"
-        pct: 15
+        pct: 49
       - name: "cremini mushrooms"
-        pct: 14
+        pct: 17
+      - name: "leek"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,13 +193,13 @@ nutrition:
     vitB6: 17
     thiamin: 16
     potassium: 16
+    vitE: 14
     folate: 14
-    vitE: 13
     phosphorus: 13
     zinc: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 91.8
+    minimallyProcessedPct: 91.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -207,19 +207,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.954
+    load: 18.462
     ratios:
-      oligos: 14.898
+      oligos: 14.911
       fructose: 1.032
-      polyols: 5.078
+      polyols: 6.071
       lactose: 0
     perServing:
       fructan_g: 2.886
-      gos_g: 0.094
+      gos_g: 0.096
       excessFructose_g: 0.155
       lactose_g: 0
-      sorbitol_g: 0.092
-      mannitol_g: 1.939
+      sorbitol_g: 0.124
+      mannitol_g: 2.304
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -227,11 +227,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

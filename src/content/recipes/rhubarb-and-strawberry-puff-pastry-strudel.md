@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 600
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 150 g honey
@@ -108,7 +108,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g whole-wheat flour
@@ -132,15 +132,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 996
+    energyKcal: 240
+    energyKj: 1004
     protein_g: 3.7
-    fat_g: 13.6
+    fat_g: 13.5
     satFat_g: 3.6
     carbs_g: 27.3
-    fiber_g: 3.1
-    sugar_g: 12.2
-    sodium_mg: 56
+    fiber_g: 3.2
+    sugar_g: 12.4
+    sodium_mg: 55
     availableCarb_g: 24.1
   glycemic:
     gi: 58
@@ -157,52 +157,52 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 12.1
-    nr: 29.4
+    nrf: 13.8
+    nr: 31
     lim: 17.3
     penalties:
-      satFat: 7.5
-      freeSugar: 8.8
+      satFat: 7.6
+      freeSugar: 8.7
       sodium: 1
     coverage: 0.96
     energySources:
       - name: "whole-wheat puff pastry"
         pct: 35
+      - name: "honey"
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 17
-      - name: "honey"
-        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 20
-    vitC: 15
+    vitC: 19
     vitE: 15
   processing:
-    minimallyProcessedPct: 64.5
-    ultraProcessedPct: 35.5
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 35.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.62
+    load: 5.204
     ratios:
       oligos: 0.805
-      fructose: 5.217
+      fructose: 4.801
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.161
       gos_g: 0.079
-      excessFructose_g: 0.783
+      excessFructose_g: 0.72
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0

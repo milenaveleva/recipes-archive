@@ -76,7 +76,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 g tahini
@@ -144,16 +144,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1789
-    protein_g: 15.3
+    energyKcal: 430
+    energyKj: 1798
+    protein_g: 15.2
     fat_g: 22.8
-    satFat_g: 3.4
-    carbs_g: 47.2
-    fiber_g: 10.3
-    sugar_g: 14.3
+    satFat_g: 3.5
+    carbs_g: 46.4
+    fiber_g: 10.2
+    sugar_g: 14.2
     sodium_mg: 151
-    availableCarb_g: 36.5
+    availableCarb_g: 35.7
   glycemic:
     gi: 38
     gl: 14
@@ -175,21 +175,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 73.1
-    nr: 80.7
+    nrf: 72.7
+    nr: 80.3
     lim: 7.6
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 2
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 23
+        pct: 24
       - name: "tahini"
-        pct: 20
+        pct: 21
       - name: "chickpeas"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -210,6 +210,7 @@ nutrition:
     potassium: 18
     pantothenicAcid: 17
     niacin: 16
+    selenium: 15
     calcium: 11
   processing:
     minimallyProcessedPct: 100
@@ -220,19 +221,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.756
+    load: 8.415
     ratios:
-      oligos: 5.774
-      fructose: 3.159
-      polyols: 0.806
+      oligos: 5.78
+      fructose: 3.164
+      polyols: 2.105
       lactose: 0
     perServing:
-      fructan_g: 0.641
+      fructan_g: 0.642
       gos_g: 0.988
-      excessFructose_g: 0.474
+      excessFructose_g: 0.475
       lactose_g: 0
-      sorbitol_g: 0.202
-      mannitol_g: 0.121
+      sorbitol_g: 0.261
+      mannitol_g: 0.581
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -245,6 +246,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g fresh strawberries, sliced
@@ -82,7 +82,7 @@ ingredients:
     item: fresh strawberries
     note: sliced
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 100 g fresh blueberries
@@ -105,14 +105,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1601
-    protein_g: 11.5
+    energyKcal: 384
+    energyKj: 1607
+    protein_g: 11.4
     fat_g: 13.8
-    satFat_g: 3
+    satFat_g: 3.1
     carbs_g: 56.7
     fiber_g: 6.4
-    sugar_g: 14.3
+    sugar_g: 14.4
     sodium_mg: 236
     availableCarb_g: 50.3
   glycemic:
@@ -136,11 +136,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
-    nr: 37.2
-    lim: 9.8
+    nrf: 28.4
+    nr: 38.3
+    lim: 9.9
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 3.2
       sodium: 2.7
     coverage: 1
@@ -148,7 +148,7 @@ nutrition:
       - name: "wholegrain spelt flour"
         pct: 46
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "eggs"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,12 +156,12 @@ nutrition:
   micronutrients:
     phosphorus: 25
     manganese: 22
+    vitC: 19
     calcium: 19
     magnesium: 17
-    vitC: 16
+    vitE: 16
     iron: 16
     selenium: 16
-    vitE: 15
     riboflavin: 14
     vitB12: 13
     choline: 12
@@ -175,16 +175,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.305
+    load: 4.722
     ratios:
       oligos: 2.455
-      fructose: 3.523
-      polyols: 0
+      fructose: 2.94
+      polyols: 0.001
       lactose: 1.108
     perServing:
       fructan_g: 0.504
       gos_g: 0.232
-      excessFructose_g: 0.529
+      excessFructose_g: 0.441
       lactose_g: 1.108
       sorbitol_g: 0
       mannitol_g: 0

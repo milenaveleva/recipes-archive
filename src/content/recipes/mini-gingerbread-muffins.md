@@ -53,7 +53,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 ml honey
@@ -164,7 +164,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp dried cranberries, chopped
@@ -180,27 +180,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 559
+    energyKcal: 136
+    energyKj: 571
     protein_g: 1.6
     fat_g: 5.5
     satFat_g: 1.3
-    carbs_g: 20.5
-    fiber_g: 0.7
-    sugar_g: 10.7
+    carbs_g: 20.4
+    fiber_g: 0.9
+    sugar_g: 10.4
     sodium_mg: 81
-    availableCarb_g: 19.7
+    availableCarb_g: 19.5
   glycemic:
     gi: 64
-    gl: 13
+    gl: 12
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -212,19 +212,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.4
-    nr: 14.4
-    lim: 21.8
+    nrf: -6.7
+    nr: 14.9
+    lim: 21.6
     penalties:
-      satFat: 4.7
-      freeSugar: 14.4
+      satFat: 4.8
+      freeSugar: 14.1
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 30
+        pct: 29
       - name: "honey"
-        pct: 22
+        pct: 23
       - name: "olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -232,8 +232,8 @@ nutrition:
   micronutrients:
     manganese: 26
   processing:
-    minimallyProcessedPct: 84.3
-    ultraProcessedPct: 15.7
+    minimallyProcessedPct: 84.4
+    ultraProcessedPct: 15.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

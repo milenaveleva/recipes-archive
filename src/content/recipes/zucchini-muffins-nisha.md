@@ -73,8 +73,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 136
-    energyKj: 571
+    energyKcal: 137
+    energyKj: 575
     protein_g: 8.7
     fat_g: 1.5
     satFat_g: 0.1
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 53.7
-    lim: 10.9
+    nrf: 42.4
+    nr: 53.3
+    lim: 10.8
     penalties:
       satFat: 0.4
-      freeSugar: 4.6
+      freeSugar: 4.5
       sodium: 5.9
     coverage: 1
     energySources:
-      - name: "chickpea flour"
-        pct: 43
       - name: "Medjool dates"
-        pct: 38
+        pct: 40
+      - name: "chickpea flour"
+        pct: 39
       - name: "pea protein powder"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -130,22 +130,22 @@ nutrition:
     calcium: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 17
+    minimallyProcessedPct: 82.5
+    ultraProcessedPct: 17.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.2
+    load: 1.414
     ratios:
-      oligos: 1.869
+      oligos: 1.083
       fructose: 0.31
       polyols: 0.352
       lactose: 0
     perServing:
-      fructan_g: 0.304
+      fructan_g: 0.069
       gos_g: 0.23
       excessFructose_g: 0.046
       lactose_g: 0
@@ -155,7 +155,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

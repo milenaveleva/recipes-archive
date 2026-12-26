@@ -64,16 +64,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1486
+    energyKcal: 358
+    energyKj: 1500
     protein_g: 7
     fat_g: 35.6
-    satFat_g: 6.2
+    satFat_g: 6.6
     carbs_g: 3.3
     fiber_g: 1.4
     sugar_g: 0.6
@@ -89,12 +89,12 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: E
-    points: 19
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
@@ -102,10 +102,10 @@ nutrition:
     score: 2
     band: poor
     nrf: 19.5
-    nr: 30.9
-    lim: 11.5
+    nr: 31.4
+    lim: 11.9
     penalties:
-      satFat: 8.8
+      satFat: 9.2
       freeSugar: 0
       sodium: 2.7
     coverage: 1
@@ -115,20 +115,20 @@ nutrition:
       - name: "walnuts or pine nuts"
         pct: 25
       - name: "parmesan"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 217
-    copper: 25
-    vitE: 24
+    vitE: 28
+    copper: 26
     vitC: 22
     manganese: 20
     calcium: 15
     phosphorus: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -136,17 +136,17 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.9
+    load: 0.947
     ratios:
       oligos: 0.884
       fructose: 0.012
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.178
       gos_g: 0.02
       excessFructose_g: 0.002
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -156,7 +156,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

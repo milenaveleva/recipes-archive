@@ -33,8 +33,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 962
+    energyKcal: 228
+    energyKj: 956
     protein_g: 9.3
     fat_g: 7.6
     satFat_g: 3.7
@@ -58,17 +58,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 20.7
-    nr: 34.4
-    lim: 13.6
+    nrf: 20.9
+    nr: 34.6
+    lim: 13.7
     penalties:
-      satFat: 8.1
+      satFat: 8.2
       freeSugar: 1.1
       sodium: 4.4
     coverage: 0.82

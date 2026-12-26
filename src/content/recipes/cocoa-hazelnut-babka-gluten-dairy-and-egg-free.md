@@ -58,7 +58,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 4
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 142.5 g gluten-free all-purpose flour blend
@@ -146,21 +146,21 @@ ingredients:
     note: for brushing
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 831
-    energyKj: 3476
+    energyKcal: 848
+    energyKj: 3548
     protein_g: 13.4
     fat_g: 33.4
     satFat_g: 6.6
-    carbs_g: 128.8
-    fiber_g: 11
-    sugar_g: 34
+    carbs_g: 128.9
+    fiber_g: 11.2
+    sugar_g: 33.9
     sodium_mg: 106
-    availableCarb_g: 117.8
+    availableCarb_g: 117.7
   glycemic:
     gi: 58
     gl: 68
@@ -176,33 +176,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
     nrf: 13.9
-    nr: 26
-    lim: 12
+    nr: 25.8
+    lim: 11.8
     penalties:
       satFat: 3.9
-      freeSugar: 7.5
-      sodium: 0.6
+      freeSugar: 7.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "gluten-free all-purpose flour blend"
-        pct: 30
+        pct: 29
       - name: "hazelnut butter"
         pct: 19
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 228
     copper: 162
-    vitE: 45
+    vitE: 46
     magnesium: 45
     thiamin: 39
     iron: 30
@@ -216,24 +216,24 @@ nutrition:
     niacin: 13
     selenium: 13
   processing:
-    minimallyProcessedPct: 79.9
-    ultraProcessedPct: 20.1
+    minimallyProcessedPct: 80.5
+    ultraProcessedPct: 19.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.662
+    load: 14.682
     ratios:
-      oligos: 4.995
-      fructose: 12.165
+      oligos: 4.997
+      fructose: 12.184
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.198
+      fructan_g: 1.199
       gos_g: 0.298
-      excessFructose_g: 1.825
+      excessFructose_g: 1.828
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -44,7 +44,7 @@ ingredients:
     quantity: 0.5
     item: red chilli
     grams: 8
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 300 g canned peeled tomatoes
@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9.8
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 200 ml passata
@@ -116,16 +116,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1595
-    protein_g: 19.5
-    fat_g: 12.2
-    satFat_g: 4.7
-    carbs_g: 53
+    energyKcal: 357
+    energyKj: 1492
+    protein_g: 19.4
+    fat_g: 10.2
+    satFat_g: 4.5
+    carbs_g: 52.3
     fiber_g: 10.9
-    sugar_g: 9.7
+    sugar_g: 9.4
     sodium_mg: 873
-    availableCarb_g: 42.1
+    availableCarb_g: 41.4
   glycemic:
     gi: 44
     gl: 18
@@ -133,7 +133,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: 0
@@ -148,65 +148,65 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 59.4
-    lim: 17.2
+    nrf: 45.9
+    nr: 63.9
+    lim: 18
     penalties:
-      satFat: 6.2
+      satFat: 6.3
       freeSugar: 1.1
-      sodium: 10
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 28
+        pct: 29
       - name: "slices whole-grain bread"
-        pct: 26
+        pct: 27
       - name: "feta cheese"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 79
+    manganese: 80
     copper: 64
     selenium: 36
     thiamin: 35
-    vitB6: 32
+    vitB6: 33
     riboflavin: 30
     folate: 28
-    vitE: 27
     magnesium: 27
     zinc: 27
     phosphorus: 26
     potassium: 26
+    vitE: 25
+    niacin: 25
     iron: 25
-    niacin: 24
     pantothenicAcid: 21
+    vitC: 20
     vitK: 20
     calcium: 20
     vitB12: 18
-    vitC: 17
     choline: 11
   processing:
-    minimallyProcessedPct: 42.3
-    ultraProcessedPct: 26.4
+    minimallyProcessedPct: 39.4
+    ultraProcessedPct: 26.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.423
+    load: 15.408
     ratios:
       oligos: 12.869
-      fructose: 5.052
-      polyols: 0.044
+      fructose: 5.06
+      polyols: 0.005
       lactose: 0.012
     perServing:
       fructan_g: 2.409
       gos_g: 0.499
-      excessFructose_g: 0.758
+      excessFructose_g: 0.759
       lactose_g: 0.012
-      sorbitol_g: 0.009
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

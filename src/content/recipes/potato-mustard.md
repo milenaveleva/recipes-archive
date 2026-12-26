@@ -81,19 +81,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 32
-    energyKj: 133
+    energyKcal: 33
+    energyKj: 140
     protein_g: 0.4
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 7.7
+    carbs_g: 7.6
     fiber_g: 0.3
     sugar_g: 5.7
     sodium_mg: 1
-    availableCarb_g: 7.4
+    availableCarb_g: 7.3
   glycemic:
     gi: 62
-    gl: 5
+    gl: 4
     giBand: medium
     glBand: low
     glBasis: portion
@@ -113,21 +113,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6
-    nr: 29.5
-    lim: 35.5
+    nrf: -5.9
+    nr: 27.8
+    lim: 33.7
     penalties:
       satFat: 0.2
-      freeSugar: 35.2
+      freeSugar: 33.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 63
+        pct: 65
       - name: "potato"
-        pct: 23
+        pct: 20
       - name: "mustard powder"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:

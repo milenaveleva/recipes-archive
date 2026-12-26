@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 300 g honey
@@ -113,11 +113,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1093
+    energyKcal: 266
+    energyKj: 1115
     protein_g: 4
     fat_g: 12
-    satFat_g: 1.9
+    satFat_g: 2.1
     carbs_g: 36.5
     fiber_g: 2.1
     sugar_g: 25
@@ -132,8 +132,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -144,27 +144,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.2
-    nr: 25.9
-    lim: 21.7
+    nrf: 4.3
+    nr: 25.8
+    lim: 21.6
     penalties:
-      satFat: 3.6
-      freeSugar: 16.1
+      satFat: 3.9
+      freeSugar: 15.8
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 36
       - name: "honey"
-        pct: 29
+        pct: 31
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 24
     vitC: 17
-    vitE: 13
+    vitE: 15
     selenium: 12
     copper: 11
     thiamin: 10
@@ -196,8 +196,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -91,19 +91,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 86
-    energyKj: 358
+    energyKcal: 72
+    energyKj: 302
     protein_g: 0.9
     fat_g: 0.5
     satFat_g: 0
-    carbs_g: 21.7
-    fiber_g: 3.3
-    sugar_g: 15.8
+    carbs_g: 17.5
+    fiber_g: 2.7
+    sugar_g: 12.7
     sodium_mg: 1
-    availableCarb_g: 18.4
+    availableCarb_g: 14.7
   glycemic:
     gi: 52
-    gl: 10
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
@@ -111,31 +111,31 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 51.4
-    nr: 56.3
-    lim: 5
+    nrf: 59.1
+    nr: 63.9
+    lim: 4.8
     penalties:
       satFat: 0.3
-      freeSugar: 4.6
+      freeSugar: 4.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 58
+        pct: 59
       - name: "cranberries"
-        pct: 23
+        pct: 21
       - name: "orange juice"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)

@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp finely grated lemon zest (optional)
@@ -65,30 +65,30 @@ ingredients:
     note: optional
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 769
+    energyKcal: 190
+    energyKj: 795
     protein_g: 2
     fat_g: 13
-    satFat_g: 2.3
-    carbs_g: 16.4
+    satFat_g: 2.5
+    carbs_g: 16.2
     fiber_g: 0.1
-    sugar_g: 15.7
-    sodium_mg: 16
-    availableCarb_g: 16.3
+    sugar_g: 15.6
+    sodium_mg: 15
+    availableCarb_g: 16.2
   glycemic:
-    gi: 58
-    gl: 10
+    gi: 59
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: D
     points: 16
@@ -102,27 +102,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.4
-    nr: 16.1
-    lim: 23.5
+    nrf: -6.9
+    nr: 16.3
+    lim: 23.2
     penalties:
-      satFat: 6.2
-      freeSugar: 17
+      satFat: 6.5
+      freeSugar: 16.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 51
       - name: "honey"
-        pct: 31
+        pct: 32
       - name: "egg yolks"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 12
+    vitE: 13
+    choline: 11
     selenium: 11
-    choline: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -132,7 +132,7 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.463
+    load: 2.462
     ratios:
       oligos: 0.019
       fructose: 2.451
@@ -151,6 +151,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

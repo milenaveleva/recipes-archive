@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp baking powder
@@ -105,11 +105,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2176
-    protein_g: 11.6
+    energyKcal: 514
+    energyKj: 2152
+    protein_g: 11.5
     fat_g: 22.1
-    satFat_g: 3.1
+    satFat_g: 3.2
     carbs_g: 71.7
     fiber_g: 9.3
     sugar_g: 28.1
@@ -130,32 +130,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.9
-    nr: 31.9
-    lim: 8.1
+    nrf: 22.2
+    nr: 30.4
+    lim: 8.2
     penalties:
-      satFat: 3
-      freeSugar: 3.9
+      satFat: 3.1
+      freeSugar: 4
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "sunflower oil, for frying"
-        pct: 21
+        pct: 22
       - name: "apples"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 89
-    vitE: 46
+    vitE: 37
     selenium: 36
     copper: 34
     phosphorus: 28
@@ -178,18 +178,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.532
+    load: 43.55
     ratios:
       oligos: 2.508
       fructose: 39.028
-      polyols: 2.25
+      polyols: 3.268
       lactose: 0
     perServing:
       fructan_g: 0.557
       gos_g: 0.196
       excessFructose_g: 5.854
       lactose_g: 0
-      sorbitol_g: 0.45
+      sorbitol_g: 0.654
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -198,7 +198,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

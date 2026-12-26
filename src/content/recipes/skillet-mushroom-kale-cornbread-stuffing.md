@@ -42,7 +42,7 @@ ingredients:
     note: plus extra as needed
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 340 g oyster mushrooms, trimmed and torn into bite-sized pieces
@@ -159,17 +159,17 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1431
-    protein_g: 6.5
+    energyKcal: 346
+    energyKj: 1448
+    protein_g: 6.4
     fat_g: 20.3
-    satFat_g: 3
-    carbs_g: 37.2
+    satFat_g: 3.3
+    carbs_g: 37
     fiber_g: 5.1
     sugar_g: 6.3
     sodium_mg: 206
@@ -189,36 +189,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 34
-    lim: 8.4
+    nrf: 25
+    nr: 33.7
+    lim: 8.7
     penalties:
-      satFat: 4.4
+      satFat: 4.8
       freeSugar: 1.3
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "yellow cornmeal"
-        pct: 35
+        pct: 34
       - name: "olive oil"
         pct: 27
       - name: "garlic-infused olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 85
+    vitK: 84
     riboflavin: 24
     copper: 23
     manganese: 23
-    vitE: 21
+    vitE: 22
     niacin: 21
     vitC: 17
     thiamin: 17
@@ -230,19 +230,19 @@ nutrition:
     vitB6: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 92
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 7.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.977
+    load: 2.998
     ratios:
       oligos: 2.175
       fructose: 1.345
-      polyols: 0.258
+      polyols: 0.3
       lactose: 0
     perServing:
       fructan_g: 0.41
@@ -250,7 +250,7 @@ nutrition:
       excessFructose_g: 0.202
       lactose_g: 0
       sorbitol_g: 0.035
-      mannitol_g: 0.068
+      mannitol_g: 0.085
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

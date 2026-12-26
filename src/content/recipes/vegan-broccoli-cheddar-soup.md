@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 small sweet onion, chopped
@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1195
-    protein_g: 7.4
+    energyKcal: 284
+    energyKj: 1187
+    protein_g: 7.1
     fat_g: 18
-    satFat_g: 8.2
-    carbs_g: 27.3
-    fiber_g: 5.5
-    sugar_g: 4.1
-    sodium_mg: 317
-    availableCarb_g: 21.6
+    satFat_g: 8.3
+    carbs_g: 26.1
+    fiber_g: 5.3
+    sugar_g: 3.8
+    sodium_mg: 316
+    availableCarb_g: 20.6
   glycemic:
     gi: 43
     gl: 9
@@ -133,7 +133,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 49
   nutriScore:
     grade: C
     points: 5
@@ -148,19 +148,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 63.2
-    lim: 19.2
+    nrf: 43.5
+    nr: 63
+    lim: 19.5
     penalties:
-      satFat: 14.4
+      satFat: 14.6
       freeSugar: 0
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "vegan cheddar, shredded"
         pct: 35
       - name: "cashews"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,7 +168,7 @@ nutrition:
   micronutrients:
     thiamin: 64
     vitC: 57
-    vitK: 56
+    vitK: 55
     copper: 43
     vitA: 29
     vitB6: 23
@@ -181,10 +181,10 @@ nutrition:
     zinc: 14
     niacin: 13
     potassium: 13
-    vitE: 12
+    vitE: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 65.4
+    minimallyProcessedPct: 65.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,19 +192,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.792
+    load: 8.142
     ratios:
-      oligos: 6.797
-      fructose: 1.108
-      polyols: 0.754
+      oligos: 6.809
+      fructose: 1.121
+      polyols: 1.416
       lactose: 0.128
     perServing:
-      fructan_g: 0.779
-      gos_g: 0.713
-      excessFructose_g: 0.166
+      fructan_g: 0.78
+      gos_g: 0.715
+      excessFructose_g: 0.168
       lactose_g: 0.128
-      sorbitol_g: 0.241
-      mannitol_g: 0.06
+      sorbitol_g: 0.255
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -215,7 +215,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

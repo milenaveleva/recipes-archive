@@ -73,7 +73,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -96,16 +96,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 420
-    energyKj: 1756
-    protein_g: 13
+    energyKcal: 424
+    energyKj: 1775
+    protein_g: 12.8
     fat_g: 6
     satFat_g: 2.1
     carbs_g: 81.1
     fiber_g: 3.9
     sugar_g: 17.9
     sodium_mg: 721
-    availableCarb_g: 77.2
+    availableCarb_g: 77.1
   glycemic:
     gi: 65
     gl: 50
@@ -127,13 +127,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.2
-    nr: 31.8
-    lim: 13.7
+    nrf: 17.9
+    nr: 31.4
+    lim: 13.5
     penalties:
       satFat: 2.5
       freeSugar: 3.7
-      sodium: 7.5
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -141,7 +141,7 @@ nutrition:
       - name: "buttermilk"
         pct: 12
       - name: "eggs"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,10 +170,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.525
+    load: 8.524
     ratios:
-      oligos: 0.247
-      fructose: 3.481
+      oligos: 0.246
+      fructose: 3.479
       polyols: 0
       lactose: 6.661
     perServing:
@@ -188,10 +188,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

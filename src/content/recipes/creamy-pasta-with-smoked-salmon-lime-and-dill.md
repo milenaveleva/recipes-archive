@@ -26,11 +26,11 @@ ingredients:
     cooking: boiled
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 150 g oyster mushrooms, thinly sliced
@@ -123,19 +123,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2056
-    protein_g: 31.6
-    fat_g: 11.3
-    satFat_g: 2.5
-    carbs_g: 72.4
-    fiber_g: 9.5
-    sugar_g: 6.5
+    energyKcal: 478
+    energyKj: 2000
+    protein_g: 27.5
+    fat_g: 12.2
+    satFat_g: 2.7
+    carbs_g: 69.4
+    fiber_g: 9.4
+    sugar_g: 6.2
     sodium_mg: 1412
-    availableCarb_g: 62.7
+    availableCarb_g: 59.9
   glycemic:
-    gi: 49
-    gl: 31
+    gi: 50
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -148,31 +148,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 49.6
-    lim: 15.4
+    nrf: 33.3
+    nr: 49.3
+    lim: 16
     penalties:
-      satFat: 2.5
+      satFat: 2.8
       freeSugar: 0.4
-      sodium: 12.5
+      sodium: 12.8
     coverage: 0.9
     energySources:
       - name: "whole-wheat pasta"
-        pct: 57
+        pct: 58
       - name: "smoked salmon pieces"
-        pct: 19
+        pct: 15
       - name: "garlic-infused olive oil"
-        pct: 6
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 204
+    vitK: 205
     manganese: 129
     selenium: 116
     copper: 61
@@ -181,8 +181,8 @@ nutrition:
     folate: 30
     vitA: 29
     riboflavin: 29
-    thiamin: 28
     zinc: 28
+    thiamin: 27
     iron: 26
     phosphorus: 26
     pantothenicAcid: 23
@@ -192,33 +192,33 @@ nutrition:
     vitE: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 70.9
-    ultraProcessedPct: 5.8
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.825
+    load: 1.865
     ratios:
-      oligos: 1.407
+      oligos: 1.409
       fructose: 0.458
-      polyols: 0.377
+      polyols: 0.453
       lactose: 0
     perServing:
       fructan_g: 0.301
       gos_g: 0.054
       excessFructose_g: 0.069
       lactose_g: 0
-      sorbitol_g: 0.015
-      mannitol_g: 0.06
+      sorbitol_g: 0.016
+      mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -226,6 +226,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

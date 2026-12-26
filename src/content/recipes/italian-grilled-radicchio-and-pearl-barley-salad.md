@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -93,27 +93,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2388
-    protein_g: 15.2
-    fat_g: 28.3
-    satFat_g: 6.8
-    carbs_g: 68.3
-    fiber_g: 7.4
+    energyKcal: 560
+    energyKj: 2342
+    protein_g: 14.8
+    fat_g: 28.2
+    satFat_g: 7
+    carbs_g: 67.4
+    fiber_g: 11.2
     sugar_g: 7.3
     sodium_mg: 190
-    availableCarb_g: 61
+    availableCarb_g: 56.1
   glycemic:
     gi: 58
-    gl: 35
+    gl: 32
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 7
+    measuredGiPct: 8
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -125,32 +125,32 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 24.7
-    lim: 8.9
+    nrf: 18.5
+    nr: 27.8
+    lim: 9.3
     penalties:
-      satFat: 6
-      freeSugar: 1.5
-      sodium: 1.4
+      satFat: 6.2
+      freeSugar: 1.6
+      sodium: 1.5
     coverage: 0.92
     energySources:
       - name: "pearl barley"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "walnuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 87
+    vitK: 86
     copper: 72
     manganese: 62
     niacin: 39
     selenium: 27
     vitB6: 24
+    vitE: 22
     phosphorus: 22
-    vitE: 20
     magnesium: 20
     zinc: 19
     thiamin: 14
@@ -160,7 +160,7 @@ nutrition:
     calcium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 86.1
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,7 +172,7 @@ nutrition:
     ratios:
       oligos: 6.9
       fructose: 2.686
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.927
@@ -193,7 +193,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

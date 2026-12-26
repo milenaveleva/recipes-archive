@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g honey
@@ -85,7 +85,7 @@ ingredients:
     item: strawberries
     note: 150 g for the mousse, the rest to decorate
     grams: 200
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 3 g mint leaves, fresh
@@ -99,24 +99,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1190
-    protein_g: 5.2
+    energyKcal: 282
+    energyKj: 1181
+    protein_g: 5.1
     fat_g: 14.5
-    satFat_g: 2
-    carbs_g: 35.7
-    fiber_g: 3.3
-    sugar_g: 19.5
-    sodium_mg: 14
-    availableCarb_g: 32.4
+    satFat_g: 2.1
+    carbs_g: 34.4
+    fiber_g: 3.2
+    sugar_g: 18.5
+    sodium_mg: 13
+    availableCarb_g: 31.3
   glycemic:
-    gi: 60
-    gl: 20
+    gi: 61
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 4
@@ -130,49 +130,49 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 36.6
-    lim: 13.3
+    nrf: 25
+    nr: 38.4
+    lim: 13.4
     penalties:
-      satFat: 3.5
-      freeSugar: 9.6
+      satFat: 3.7
+      freeSugar: 9.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "plant-based whipping cream"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 41
-    vitE: 26
-    vitC: 25
+    vitC: 28
+    vitE: 27
     copper: 22
     magnesium: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 78.6
-    ultraProcessedPct: 21.4
+    minimallyProcessedPct: 78.3
+    ultraProcessedPct: 21.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.805
+    load: 13.339
     ratios:
       oligos: 1.789
-      fructose: 12.91
+      fructose: 12.443
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.246
       gos_g: 0.206
-      excessFructose_g: 1.937
+      excessFructose_g: 1.866
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -183,7 +183,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

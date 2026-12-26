@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 98 g honey
@@ -156,16 +156,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1336
+    energyKcal: 328
+    energyKj: 1372
     protein_g: 4.5
     fat_g: 18.5
     satFat_g: 5.1
-    carbs_g: 36.4
+    carbs_g: 36.3
     fiber_g: 1.8
     sugar_g: 12.8
     sodium_mg: 167
-    availableCarb_g: 34.6
+    availableCarb_g: 34.5
   glycemic:
     gi: 60
     gl: 21
@@ -188,28 +188,28 @@ nutrition:
     score: 1
     band: poor
     nrf: 0.9
-    nr: 18.6
-    lim: 17.7
+    nr: 18.2
+    lim: 17.3
     penalties:
-      satFat: 8
-      freeSugar: 7.5
-      sodium: 2.3
+      satFat: 7.8
+      freeSugar: 7.3
+      sodium: 2.2
     coverage: 0.7
     energySources:
       - name: "crunchy chocolate chip cookies"
-        pct: 37
+        pct: 36
       - name: "semisweet chocolate"
-        pct: 18
+        pct: 20
       - name: "plant-based cooking cream"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 16
+    vitE: 17
     copper: 10
   processing:
-    minimallyProcessedPct: 60.7
-    ultraProcessedPct: 39.3
+    minimallyProcessedPct: 59.7
+    ultraProcessedPct: 40.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -235,6 +235,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

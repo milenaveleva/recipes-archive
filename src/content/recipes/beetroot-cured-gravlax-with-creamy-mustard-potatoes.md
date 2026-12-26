@@ -60,9 +60,9 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp Dijon mustard
@@ -111,9 +111,9 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 9
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 ml orange juice
@@ -150,16 +150,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 853
-    energyKj: 3571
+    energyKcal: 845
+    energyKj: 3534
     protein_g: 47.9
-    fat_g: 55.6
-    satFat_g: 9.8
-    carbs_g: 39.8
+    fat_g: 55.8
+    satFat_g: 10.2
+    carbs_g: 40
     fiber_g: 4.8
-    sugar_g: 5.5
-    sodium_mg: 2408
-    availableCarb_g: 35.1
+    sugar_g: 5
+    sodium_mg: 2407
+    availableCarb_g: 35.3
   glycemic:
     gi: 52
     gl: 18
@@ -182,19 +182,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.5
-    nr: 45.1
-    lim: 18.5
+    nrf: 26.6
+    nr: 45.5
+    lim: 18.9
     penalties:
-      satFat: 5.8
+      satFat: 6
       freeSugar: 0.5
-      sodium: 12.3
+      sodium: 12.4
     coverage: 0.99
     energySources:
       - name: "salmon fillet"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "baby potatoes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -205,7 +205,7 @@ nutrition:
     vitB6: 112
     vitD: 110
     selenium: 90
-    vitE: 86
+    vitE: 87
     pantothenicAcid: 76
     vitC: 65
     phosphorus: 52
@@ -222,26 +222,26 @@ nutrition:
     vitK: 17
     zinc: 16
   processing:
-    minimallyProcessedPct: 91.1
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 90.9
+    ultraProcessedPct: 9.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.477
+    load: 1.479
     ratios:
-      oligos: 1.149
+      oligos: 1.15
       fructose: 0.656
-      polyols: 0.001
+      polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.059
       gos_g: 0.171
       excessFructose_g: 0.098
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -249,10 +249,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

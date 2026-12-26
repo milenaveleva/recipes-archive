@@ -162,24 +162,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 837
+    energyKcal: 199
+    energyKj: 834
     protein_g: 2.6
     fat_g: 11.8
     satFat_g: 4.2
-    carbs_g: 24.5
-    fiber_g: 5
-    sugar_g: 15.8
+    carbs_g: 23.3
+    fiber_g: 4.8
+    sugar_g: 14.9
     sodium_mg: 183
-    availableCarb_g: 19
+    availableCarb_g: 18
   glycemic:
     gi: 47
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 58
   nutriScore:
     grade: C
     points: 4
@@ -187,24 +187,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 38.4
+    nrf: 23.2
+    nr: 38.2
     lim: 15
     penalties:
-      satFat: 10.6
+      satFat: 10.7
       freeSugar: 0.4
       sodium: 4
     coverage: 1
     energySources:
       - name: "pecans"
-        pct: 35
+        pct: 37
       - name: "plant-based feta"
         pct: 22
       - name: "apples"
@@ -218,26 +218,26 @@ nutrition:
     magnesium: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 78.2
-    ultraProcessedPct: 21.8
+    minimallyProcessedPct: 77.6
+    ultraProcessedPct: 22.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.528
+    load: 16.907
     ratios:
       oligos: 1.491
       fructose: 14.834
-      polyols: 0.949
+      polyols: 1.328
       lactose: 0
     perServing:
       fructan_g: 0.176
       gos_g: 0.147
       excessFructose_g: 2.225
       lactose_g: 0
-      sorbitol_g: 0.19
+      sorbitol_g: 0.266
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -251,6 +251,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

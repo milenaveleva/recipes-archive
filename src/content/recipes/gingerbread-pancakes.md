@@ -106,8 +106,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 480
+    energyKcal: 117
+    energyKj: 487
     protein_g: 1.8
     fat_g: 3.4
     satFat_g: 0.4
@@ -126,7 +126,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -138,19 +138,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.2
-    nr: 20
-    lim: 14.9
+    nrf: 4.5
+    nr: 19.1
+    lim: 14.6
     penalties:
-      satFat: 1.9
-      freeSugar: 10.3
+      satFat: 1.8
+      freeSugar: 10.1
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 48
+        pct: 47
       - name: "honey"
-        pct: 19
+        pct: 20
       - name: "canola oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,8 +158,8 @@ nutrition:
   micronutrients:
     manganese: 31
   processing:
-    minimallyProcessedPct: 92.1
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 7.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

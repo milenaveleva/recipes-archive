@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -139,19 +139,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2757
-    protein_g: 24.8
-    fat_g: 24.5
-    satFat_g: 4.5
-    carbs_g: 94.9
-    fiber_g: 14.7
-    sugar_g: 15.3
-    sodium_mg: 538
-    availableCarb_g: 80.1
+    energyKcal: 658
+    energyKj: 2754
+    protein_g: 24.3
+    fat_g: 24.4
+    satFat_g: 4.8
+    carbs_g: 92.4
+    fiber_g: 14.3
+    sugar_g: 15.6
+    sodium_mg: 537
+    availableCarb_g: 78.2
   glycemic:
-    gi: 54
-    gl: 43
+    gi: 53
+    gl: 42
     giBand: low
     glBand: high
     glBasis: meal
@@ -171,46 +171,46 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 47.1
-    lim: 7.2
+    nrf: 40.9
+    nr: 48.3
+    lim: 7.3
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 0.2
-      sodium: 3.6
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 42
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 18
       - name: "sun-dried tomatoes"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 129
     copper: 104
     niacin: 47
-    vitK: 46
+    vitK: 45
     magnesium: 45
     zinc: 43
     phosphorus: 42
-    vitC: 37
-    iron: 37
+    vitC: 40
     potassium: 37
+    iron: 36
     thiamin: 34
     folate: 28
     pantothenicAcid: 25
+    vitE: 24
     calcium: 22
-    vitE: 20
     riboflavin: 20
     selenium: 20
     vitB6: 15
+    vitA: 13
     choline: 13
-    vitA: 10
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 91.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,15 +218,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.525
+    load: 20.532
     ratios:
-      oligos: 13.713
+      oligos: 13.72
       fructose: 13.609
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 2.68
-      gos_g: 0.616
+      fructan_g: 2.681
+      gos_g: 0.617
       excessFructose_g: 2.041
       lactose_g: 0.014
       sorbitol_g: 0

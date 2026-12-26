@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -122,18 +122,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1253
-    protein_g: 26
+    energyKcal: 292
+    energyKj: 1222
+    protein_g: 24.8
     fat_g: 11.1
-    satFat_g: 1.6
+    satFat_g: 1.8
     carbs_g: 25.1
     fiber_g: 3.2
     sugar_g: 17.1
     sodium_mg: 223
     availableCarb_g: 21.2
   glycemic:
-    gi: 29
+    gi: 30
     gl: 6
     giBand: low
     glBand: low
@@ -142,31 +142,31 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 5
     band: moderate
-    nrf: 37
-    nr: 47.2
-    lim: 10.2
+    nrf: 36.2
+    nr: 47
+    lim: 10.8
     penalties:
-      satFat: 2.7
-      freeSugar: 4.3
-      sodium: 3.2
+      satFat: 3.1
+      freeSugar: 4.4
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "hake fillets"
-        pct: 36
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "apples"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,12 +174,12 @@ nutrition:
   micronutrients:
     vitK: 75
     potassium: 17
-    vitE: 15
+    vitE: 14
     vitC: 13
     magnesium: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,27 +187,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.251
+    load: 40.971
     ratios:
-      oligos: 7.096
+      oligos: 7.097
       fructose: 34.498
-      polyols: 2.204
+      polyols: 2.924
       lactose: 0
     perServing:
       fructan_g: 1.357
       gos_g: 0.072
       excessFructose_g: 5.175
       lactose_g: 0
-      sorbitol_g: 0.441
+      sorbitol_g: 0.585
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

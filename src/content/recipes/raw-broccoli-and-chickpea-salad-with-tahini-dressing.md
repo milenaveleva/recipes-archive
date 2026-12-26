@@ -153,24 +153,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1859
-    protein_g: 22.6
+    energyKcal: 455
+    energyKj: 1905
+    protein_g: 22.5
     fat_g: 21
     satFat_g: 2.5
-    carbs_g: 53.5
-    fiber_g: 16.6
-    sugar_g: 17.9
+    carbs_g: 52.8
+    fiber_g: 17.4
+    sugar_g: 16.6
     sodium_mg: 302
-    availableCarb_g: 36.9
+    availableCarb_g: 35.4
   glycemic:
-    gi: 35
-    gl: 13
+    gi: 34
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -6
@@ -178,28 +178,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 9
     band: excellent
-    nrf: 133
-    nr: 141.5
-    lim: 8.5
+    nrf: 130.4
+    nr: 138.7
+    lim: 8.3
     penalties:
       satFat: 2.8
       freeSugar: 2.7
-      sodium: 3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 34
+        pct: 35
       - name: "chickpeas"
-        pct: 24
-      - name: "sliced almonds"
-        pct: 13
+        pct: 22
+      - name: "broccoli florets"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -221,6 +221,7 @@ nutrition:
     niacin: 19
     vitA: 16
     pantothenicAcid: 15
+    selenium: 12
   processing:
     minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
@@ -230,16 +231,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.019
+    load: 16.029
     ratios:
       oligos: 9.075
-      fructose: 7.805
+      fructose: 7.814
       polyols: 3.677
       lactose: 0
     perServing:
       fructan_g: 1.326
       gos_g: 0.906
-      excessFructose_g: 1.171
+      excessFructose_g: 1.172
       lactose_g: 0
       sorbitol_g: 0.735
       mannitol_g: 0
@@ -254,6 +255,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

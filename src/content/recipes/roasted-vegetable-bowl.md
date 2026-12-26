@@ -59,7 +59,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: Pinch of garlic powder
@@ -156,19 +156,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 944
-    energyKj: 3952
-    protein_g: 39.1
-    fat_g: 34.2
+    energyKcal: 925
+    energyKj: 3870
+    protein_g: 38.3
+    fat_g: 33.7
     satFat_g: 4.9
-    carbs_g: 133.6
-    fiber_g: 25
-    sugar_g: 14.2
+    carbs_g: 129.9
+    fiber_g: 25.5
+    sugar_g: 14
     sodium_mg: 81
-    availableCarb_g: 108.6
+    availableCarb_g: 104.3
   glycemic:
     gi: 42
-    gl: 46
+    gl: 44
     giBand: low
     glBand: high
     glBasis: meal
@@ -188,21 +188,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.8
-    nr: 65.8
-    lim: 3
+    nrf: 64.2
+    nr: 67.2
+    lim: 3.1
     penalties:
       satFat: 2.6
-      freeSugar: 0
+      freeSugar: 0.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 30
+        pct: 29
       - name: "tahini"
-        pct: 22
+        pct: 23
       - name: "Puy lentils"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -222,10 +222,10 @@ nutrition:
     iron: 48
     potassium: 46
     niacin: 43
-    vitE: 33
+    vitE: 34
+    selenium: 32
     choline: 27
     calcium: 22
-    selenium: 18
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -235,16 +235,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.826
+    load: 9.832
     ratios:
       oligos: 8.912
-      fructose: 1.024
+      fructose: 1.037
       polyols: 0.8
       lactose: 0.003
     perServing:
       fructan_g: 1.298
       gos_g: 1.052
-      excessFructose_g: 0.154
+      excessFructose_g: 0.156
       lactose_g: 0.003
       sorbitol_g: 0.245
       mannitol_g: 0.075

@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -130,11 +130,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2051
-    protein_g: 21.1
+    energyKcal: 481
+    energyKj: 2011
+    protein_g: 20.7
     fat_g: 23.5
-    satFat_g: 7.9
+    satFat_g: 8
     carbs_g: 50.2
     fiber_g: 7
     sugar_g: 6.9
@@ -162,21 +162,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.5
+    nrf: 28.1
     nr: 39
-    lim: 10.6
+    lim: 10.9
     penalties:
-      satFat: 8.1
+      satFat: 8.4
       freeSugar: 0
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 36
       - name: "trappista cheese"
         pct: 20
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -190,8 +190,8 @@ nutrition:
     niacin: 31
     thiamin: 27
     magnesium: 25
-    vitE: 22
     vitB6: 22
+    vitE: 19
     vitB12: 19
     calcium: 19
     iron: 19
@@ -201,19 +201,19 @@ nutrition:
     folate: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 69.6
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 10.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.222
+    load: 11.309
     ratios:
-      oligos: 9.276
+      oligos: 9.274
       fructose: 1.058
-      polyols: 2.768
+      polyols: 2.945
       lactose: 0.068
     perServing:
       fructan_g: 1.785
@@ -221,7 +221,7 @@ nutrition:
       excessFructose_g: 0.159
       lactose_g: 0.068
       sorbitol_g: 0.057
-      mannitol_g: 1.05
+      mannitol_g: 1.121
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

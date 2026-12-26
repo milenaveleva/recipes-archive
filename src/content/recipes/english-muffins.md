@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 20 g brown rice flour, for dusting
@@ -82,8 +82,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1088
+    energyKcal: 249
+    energyKj: 1043
     protein_g: 8.6
     fat_g: 6.1
     satFat_g: 0.8
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
-    nr: 33.5
-    lim: 2.3
+    nrf: 31.8
+    nr: 34.2
+    lim: 2.4
     penalties:
-      satFat: 1.5
+      satFat: 1.6
       freeSugar: 0.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 76
+        pct: 75
       - name: "sunflower oil"
-        pct: 9
+        pct: 10
       - name: "oat milk"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,11 +139,11 @@ nutrition:
     magnesium: 18
     zinc: 18
     phosphorus: 17
-    vitE: 12
     iron: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 92.9
+    ultraProcessedPct: 7.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -169,6 +169,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

@@ -130,19 +130,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 783
-    protein_g: 13.4
+    energyKcal: 188
+    energyKj: 787
+    protein_g: 13.3
     fat_g: 10.1
     satFat_g: 2
-    carbs_g: 12.9
-    fiber_g: 3
-    sugar_g: 4.2
+    carbs_g: 12.4
+    fiber_g: 2.9
+    sugar_g: 4
     sodium_mg: 1175
-    availableCarb_g: 9.9
+    availableCarb_g: 9.5
   glycemic:
-    gi: 27
-    gl: 3
+    gi: 26
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
@@ -162,19 +162,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 63.6
-    lim: 33.3
+    nrf: 29.9
+    nr: 63
+    lim: 33.1
     penalties:
-      satFat: 5.5
+      satFat: 5.4
       freeSugar: 0.5
-      sodium: 27.3
+      sodium: 27.2
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 33
+        pct: 36
       - name: "eggs"
-        pct: 19
+        pct: 18
       - name: "sesame oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,7 +197,7 @@ nutrition:
     magnesium: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 56.8
+    minimallyProcessedPct: 53.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -205,31 +205,28 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.614
+    load: 4.648
     ratios:
-      oligos: 4.324
-      fructose: 0.084
-      polyols: 0.497
+      oligos: 4.333
+      fructose: 0.059
+      polyols: 0.57
       lactose: 0
     perServing:
-      fructan_g: 0.811
-      gos_g: 0.098
-      excessFructose_g: 0.013
+      fructan_g: 0.812
+      gos_g: 0.1
+      excessFructose_g: 0.009
       lactose_g: 0
-      sorbitol_g: 0.009
-      mannitol_g: 0.09
+      sorbitol_g: 0.025
+      mannitol_g: 0.203
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

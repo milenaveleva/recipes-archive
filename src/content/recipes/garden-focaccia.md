@@ -57,7 +57,7 @@ ingredients:
     note: for the dough and the top
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil, for the tin
@@ -67,7 +67,7 @@ ingredients:
     note: for the tin
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -113,16 +113,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1414
+    energyKcal: 327
+    energyKj: 1369
     protein_g: 11.2
     fat_g: 10.4
-    satFat_g: 1.5
-    carbs_g: 51.4
+    satFat_g: 1.6
+    carbs_g: 51.3
     fiber_g: 8.2
     sugar_g: 3.6
-    sodium_mg: 61
-    availableCarb_g: 43.2
+    sodium_mg: 60
+    availableCarb_g: 43.1
   glycemic:
     gi: 69
     gl: 30
@@ -133,7 +133,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 0.89
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 38.9
-    lim: 3.5
+    nrf: 36.6
+    nr: 40.4
+    lim: 3.8
     penalties:
-      satFat: 2.2
+      satFat: 2.5
       freeSugar: 0.5
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 70
+        pct: 68
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "sun-dried tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,8 +173,8 @@ nutrition:
     iron: 21
     phosphorus: 21
     zinc: 21
-    folate: 15
-    vitE: 12
+    folate: 16
+    vitE: 13
     vitB6: 12
     riboflavin: 11
     potassium: 11
@@ -188,16 +188,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.273
+    load: 6.298
     ratios:
-      oligos: 4.477
-      fructose: 3.591
+      oligos: 4.479
+      fructose: 3.639
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.956
       gos_g: 0.241
-      excessFructose_g: 0.539
+      excessFructose_g: 0.546
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -207,8 +207,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

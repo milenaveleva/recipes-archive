@@ -77,8 +77,8 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    fdcId: 171413
+    grams: 33.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -121,19 +121,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2323
-    protein_g: 22.1
-    fat_g: 20.7
-    satFat_g: 4
-    carbs_g: 78
-    fiber_g: 12.1
-    sugar_g: 7.1
+    energyKcal: 540
+    energyKj: 2261
+    protein_g: 21.9
+    fat_g: 20
+    satFat_g: 4.1
+    carbs_g: 74.9
+    fiber_g: 11.9
+    sugar_g: 6.7
     sodium_mg: 247
-    availableCarb_g: 64.1
+    availableCarb_g: 61.3
   glycemic:
     gi: 50
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -153,21 +153,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 46.9
-    lim: 5.8
+    nrf: 41.6
+    nr: 47.6
+    lim: 6
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 0.3
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 51
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 14
       - name: "pine nuts"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,28 +185,28 @@ nutrition:
     pantothenicAcid: 29
     folate: 27
     riboflavin: 24
-    iron: 22
-    vitE: 20
+    iron: 21
+    vitE: 19
     calcium: 19
     choline: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 82.5
-    ultraProcessedPct: 8.7
+    minimallyProcessedPct: 82.7
+    ultraProcessedPct: 8.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.234
+    load: 23.239
     ratios:
-      oligos: 9.019
+      oligos: 9.028
       fructose: 1.111
       polyols: 17.607
       lactose: 0.014
     perServing:
-      fructan_g: 1.753
+      fructan_g: 1.755
       gos_g: 0.154
       excessFructose_g: 0.167
       lactose_g: 0.014
@@ -223,6 +223,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

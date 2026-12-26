@@ -111,7 +111,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp crushed dried nori
@@ -125,18 +125,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1984
-    protein_g: 10.8
+    energyKcal: 485
+    energyKj: 2028
+    protein_g: 10.6
     fat_g: 28.1
-    satFat_g: 4.4
-    carbs_g: 54
-    fiber_g: 14.5
+    satFat_g: 4.6
+    carbs_g: 55.2
+    fiber_g: 15.7
     sugar_g: 18.8
-    sodium_mg: 332
-    availableCarb_g: 39.2
+    sodium_mg: 331
+    availableCarb_g: 39.4
   glycemic:
-    gi: 53
+    gi: 52
     gl: 20
     giBand: low
     glBand: medium
@@ -144,30 +144,30 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 69
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 62.3
-    nr: 70.8
-    lim: 8.5
+    nrf: 61.1
+    nr: 69.6
+    lim: 8.6
     penalties:
-      satFat: 4.6
-      freeSugar: 0.9
+      satFat: 4.8
+      freeSugar: 0.8
       sodium: 3
     coverage: 1
     energySources:
       - name: "orange sweet potato"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 25
       - name: "avocado"
@@ -186,9 +186,9 @@ nutrition:
     riboflavin: 46
     folate: 38
     potassium: 34
-    vitE: 29
     zinc: 29
     magnesium: 28
+    vitE: 27
     phosphorus: 24
     thiamin: 23
     iron: 23
@@ -196,7 +196,7 @@ nutrition:
     selenium: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -204,11 +204,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.598
+    load: 4.62
     ratios:
       oligos: 4.208
       fructose: 0.169
-      polyols: 0.61
+      polyols: 0.655
       lactose: 0
     perServing:
       fructan_g: 0.78
@@ -216,7 +216,7 @@ nutrition:
       excessFructose_g: 0.025
       lactose_g: 0
       sorbitol_g: 0.052
-      mannitol_g: 0.192
+      mannitol_g: 0.21
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

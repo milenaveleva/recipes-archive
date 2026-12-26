@@ -77,7 +77,7 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
+    energyKcal: 209
     energyKj: 872
     protein_g: 3.2
     fat_g: 12.3
@@ -115,12 +115,12 @@ nutrition:
       satFat: 7.5
       freeSugar: 4.3
       sodium: 1.8
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "puff pastry"
         pct: 81
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -130,8 +130,8 @@ nutrition:
     folate: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 19.2
-    ultraProcessedPct: 80.8
+    minimallyProcessedPct: 19.5
+    ultraProcessedPct: 80.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -156,9 +156,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

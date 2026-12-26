@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 ml low-sodium soy sauce
@@ -108,8 +108,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 640
+    energyKcal: 161
+    energyKj: 673
     protein_g: 13.1
     fat_g: 7.2
     satFat_g: 1.2
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.7
-    nr: 66.1
-    lim: 28.3
+    nrf: 35.6
+    nr: 62.6
+    lim: 27
     penalties:
-      satFat: 4
-      freeSugar: 8.1
-      sodium: 16.2
+      satFat: 3.9
+      freeSugar: 7.7
+      sodium: 15.4
     coverage: 1
     energySources:
       - name: "super-firm tofu"
-        pct: 62
+        pct: 63
       - name: "honey"
-        pct: 14
+        pct: 15
       - name: "olive oil"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,24 +170,24 @@ nutrition:
     zinc: 13
     vitB6: 10
   processing:
-    minimallyProcessedPct: 31.3
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 29.7
+    ultraProcessedPct: 1.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.348
+    load: 7.342
     ratios:
-      oligos: 5.887
-      fructose: 2.922
+      oligos: 5.889
+      fructose: 2.906
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.094
       gos_g: 0.15
-      excessFructose_g: 0.438
+      excessFructose_g: 0.436
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

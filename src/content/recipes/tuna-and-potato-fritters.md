@@ -111,8 +111,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1375
+    energyKcal: 324
+    energyKj: 1356
     protein_g: 16.9
     fat_g: 9.7
     satFat_g: 1.2
@@ -136,7 +136,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
@@ -144,12 +144,12 @@ nutrition:
     score: 7
     band: high
     nrf: 50.4
-    nr: 54.8
-    lim: 4.4
+    nr: 54.9
+    lim: 4.5
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -174,13 +174,13 @@ nutrition:
     phosphorus: 15
     pantothenicAcid: 14
     manganese: 14
-    vitE: 13
     riboflavin: 13
     choline: 12
+    vitE: 11
     thiamin: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 87.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,26 +188,25 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.093
+    load: 6.327
     ratios:
-      oligos: 5.698
+      oligos: 5.699
       fructose: 0.54
-      polyols: 0.25
+      polyols: 0.715
       lactose: 0
     perServing:
       fructan_g: 1.106
       gos_g: 0.147
       excessFructose_g: 0.081
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.05
+      sorbitol_g: 0.027
+      mannitol_g: 0.259
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

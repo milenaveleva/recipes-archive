@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 160
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 120 g protein powder, unsweetened
@@ -178,27 +178,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2444
-    protein_g: 30.8
-    fat_g: 25.2
-    satFat_g: 3.4
-    carbs_g: 68
-    fiber_g: 10.2
-    sugar_g: 32.6
+    energyKcal: 589
+    energyKj: 2466
+    protein_g: 30.5
+    fat_g: 24.9
+    satFat_g: 3.3
+    carbs_g: 66.4
+    fiber_g: 12.6
+    sugar_g: 29.1
     sodium_mg: 424
-    availableCarb_g: 57.9
+    availableCarb_g: 53.8
   glycemic:
-    gi: 48
-    gl: 28
+    gi: 47
+    gl: 25
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 10
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -209,58 +209,59 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
-    nr: 41.4
-    lim: 8.1
+    nrf: 33.9
+    nr: 41.9
+    lim: 8
     penalties:
-      satFat: 2.9
-      freeSugar: 2.1
-      sodium: 3.2
+      satFat: 2.8
+      freeSugar: 2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 20
-      - name: "rolled oats"
-        pct: 17
       - name: "Medjool dates"
-        pct: 17
+        pct: 18
+      - name: "rolled oats"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 95
-    manganese: 91
-    magnesium: 56
-    iron: 49
-    thiamin: 33
-    phosphorus: 32
-    zinc: 29
-    niacin: 21
-    pantothenicAcid: 17
+    manganese: 122
+    copper: 105
+    magnesium: 55
+    iron: 48
+    thiamin: 40
+    phosphorus: 39
+    zinc: 35
+    niacin: 22
+    pantothenicAcid: 22
+    selenium: 20
+    vitB6: 16
     potassium: 15
     riboflavin: 14
-    vitB6: 13
     calcium: 13
     vitE: 10
-    selenium: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 86.9
-    ultraProcessedPct: 13.1
+    minimallyProcessedPct: 86.6
+    ultraProcessedPct: 13.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.849
+    load: 3.899
     ratios:
-      oligos: 3.454
-      fructose: 0.109
-      polyols: 0.676
+      oligos: 3.5
+      fructose: 0.116
+      polyols: 0.677
       lactose: 0.006
     perServing:
-      fructan_g: 0.482
+      fructan_g: 0.496
       gos_g: 0.522
-      excessFructose_g: 0.016
+      excessFructose_g: 0.017
       lactose_g: 0.006
       sorbitol_g: 0.135
       mannitol_g: 0
@@ -278,8 +279,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

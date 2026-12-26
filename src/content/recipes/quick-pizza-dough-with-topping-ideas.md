@@ -45,20 +45,20 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1412
+    energyKcal: 350
+    energyKj: 1465
     protein_g: 6
-    fat_g: 5.7
-    satFat_g: 1
+    fat_g: 6.9
+    satFat_g: 1.2
     carbs_g: 67.7
     fiber_g: 3.4
     sugar_g: 0.1
@@ -85,19 +85,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 27
-    lim: 5
+    nrf: 21.3
+    nr: 26.5
+    lim: 5.2
     penalties:
-      satFat: 1.4
+      satFat: 1.7
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 91
+        pct: 87
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -111,7 +111,7 @@ nutrition:
     pantothenicAcid: 20
     calcium: 20
     zinc: 19
-    vitE: 10
+    vitE: 12
     iron: 10
   processing:
     minimallyProcessedPct: 100
@@ -139,7 +139,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

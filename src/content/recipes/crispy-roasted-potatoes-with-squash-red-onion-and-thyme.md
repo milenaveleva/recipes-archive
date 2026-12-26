@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp ground black pepper
@@ -88,7 +88,7 @@ nutrition:
     energyKj: 1442
     protein_g: 6.3
     fat_g: 13.9
-    satFat_g: 2
+    satFat_g: 2.2
     carbs_g: 52.4
     fiber_g: 7.7
     sugar_g: 5.9
@@ -116,21 +116,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.5
-    nr: 73.6
-    lim: 3.1
+    nrf: 70.6
+    nr: 74.1
+    lim: 3.4
     penalties:
-      satFat: 2.8
+      satFat: 3.2
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 45
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 35
       - name: "winter squash"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -140,7 +140,7 @@ nutrition:
     copper: 39
     manganese: 30
     potassium: 29
-    vitE: 23
+    vitE: 25
     thiamin: 21
     niacin: 21
     magnesium: 21

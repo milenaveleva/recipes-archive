@@ -53,9 +53,9 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g whole-wheat flour
@@ -92,24 +92,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1146
-    protein_g: 6.7
-    fat_g: 19.2
-    satFat_g: 2.5
-    carbs_g: 21
-    fiber_g: 4.2
-    sugar_g: 7.2
+    energyKcal: 276
+    energyKj: 1156
+    protein_g: 6.4
+    fat_g: 19.8
+    satFat_g: 2.8
+    carbs_g: 20.3
+    fiber_g: 4.1
+    sugar_g: 6.8
     sodium_mg: 730
-    availableCarb_g: 16.6
+    availableCarb_g: 16.1
   glycemic:
-    gi: 35
+    gi: 36
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 38
   nutriScore:
     grade: B
     points: 2
@@ -117,34 +117,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 60.3
-    lim: 16.6
+    nrf: 42
+    nr: 58.9
+    lim: 16.9
     penalties:
-      satFat: 4.6
+      satFat: 5.1
       freeSugar: 0.4
-      sodium: 11.6
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 38
       - name: "plant-based cooking cream"
         pct: 28
-      - name: "peeled kohlrabi"
-        pct: 14
+      - name: "whole-wheat flour"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 63
     copper: 33
-    vitE: 30
+    vitE: 29
     manganese: 29
     vitK: 27
     vitB6: 17
@@ -153,23 +153,23 @@ nutrition:
     magnesium: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 68
-    ultraProcessedPct: 27.7
+    minimallyProcessedPct: 67.8
+    ultraProcessedPct: 27.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.109
+    load: 9.117
     ratios:
-      oligos: 8.574
+      oligos: 8.582
       fructose: 0.133
       polyols: 0.938
       lactose: 0
     perServing:
       fructan_g: 1.466
-      gos_g: 0.296
+      gos_g: 0.298
       excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0.188
@@ -178,9 +178,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 96 g brown rice flour
@@ -141,11 +141,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 142
-    energyKj: 594
+    energyKcal: 143
+    energyKj: 599
     protein_g: 2.2
     fat_g: 9.4
-    satFat_g: 3.9
+    satFat_g: 4
     carbs_g: 12.7
     fiber_g: 1
     sugar_g: 7.8
@@ -166,18 +166,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: -4
-    nr: 21.4
+    nr: 21.5
     lim: 25.4
     penalties:
-      satFat: 13.7
-      freeSugar: 10.4
+      satFat: 13.9
+      freeSugar: 10.3
       sodium: 1.3
     coverage: 1
     energySources:
@@ -185,7 +185,7 @@ nutrition:
         pct: 22
       - name: "cream cheese"
         pct: 22
-      - name: "baking chocolate"
+      - name: "honey"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -193,7 +193,7 @@ nutrition:
     copper: 19
     manganese: 16
   processing:
-    minimallyProcessedPct: 77.8
+    minimallyProcessedPct: 78.1
     ultraProcessedPct: 0.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -219,9 +219,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

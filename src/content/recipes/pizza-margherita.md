@@ -62,24 +62,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1389
-    energyKj: 5810
-    protein_g: 48
-    fat_g: 59.5
-    satFat_g: 3.9
-    carbs_g: 172.5
-    fiber_g: 11.2
-    sugar_g: 21.6
+    energyKcal: 1344
+    energyKj: 5623
+    protein_g: 45.8
+    fat_g: 58.1
+    satFat_g: 4
+    carbs_g: 164.8
+    fiber_g: 10.9
+    sugar_g: 21.2
     sodium_mg: 1099
-    availableCarb_g: 161.3
+    availableCarb_g: 154
   glycemic:
     gi: 55
-    gl: 89
+    gl: 85
     giBand: low
     glBand: high
     glBasis: meal
@@ -92,36 +92,36 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 27
-    lim: 5.4
+    nrf: 22.1
+    nr: 27.7
+    lim: 5.6
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 3.8
+      sodium: 4
     coverage: 0.9
     energySources:
       - name: "whole-wheat pizza dough"
-        pct: 58
+        pct: 57
       - name: "buffalo mozzarella"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 49
+    vitE: 51
     copper: 48
     calcium: 46
     vitK: 42
-    iron: 42
     vitC: 41
+    iron: 41
     potassium: 26
     magnesium: 25
     manganese: 24
@@ -132,7 +132,7 @@ nutrition:
     folate: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 68.9
+    minimallyProcessedPct: 67.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -158,7 +158,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Fineli Finnish food composition database Release 20 (THL)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

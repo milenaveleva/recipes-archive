@@ -105,16 +105,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2584
-    protein_g: 11.8
-    fat_g: 6.4
+    energyKcal: 611
+    energyKj: 2556
+    protein_g: 11.6
+    fat_g: 6.3
     satFat_g: 1.2
-    carbs_g: 133.2
-    fiber_g: 11.1
+    carbs_g: 132.5
+    fiber_g: 10.9
     sugar_g: 54.6
     sodium_mg: 16
-    availableCarb_g: 122.1
+    availableCarb_g: 121.6
   glycemic:
     gi: 61
     gl: 75
@@ -137,18 +137,18 @@ nutrition:
     score: 1
     band: poor
     nrf: 7.3
-    nr: 22.9
-    lim: 15.5
+    nr: 23
+    lim: 15.7
     penalties:
       satFat: 1
-      freeSugar: 14.4
+      freeSugar: 14.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 30
+        pct: 29
       - name: "raw honey"
-        pct: 26
+        pct: 29
       - name: "brown rice flour"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -167,7 +167,7 @@ nutrition:
     pantothenicAcid: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 96.9
+    minimallyProcessedPct: 96.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -177,7 +177,7 @@ nutrition:
     lowFodmap: false
     load: 32.239
     ratios:
-      oligos: 1.523
+      oligos: 1.524
       fructose: 31.477
       polyols: 0
       lactose: 0
@@ -198,6 +198,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

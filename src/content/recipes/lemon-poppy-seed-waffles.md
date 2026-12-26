@@ -57,7 +57,7 @@ ingredients:
     item: finely grated lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -90,16 +90,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1589
+    energyKcal: 383
+    energyKj: 1602
     protein_g: 6.4
     fat_g: 19
-    satFat_g: 3
+    satFat_g: 3.3
     carbs_g: 47.8
     fiber_g: 2.4
-    sugar_g: 5.1
-    sodium_mg: 291
-    availableCarb_g: 45.4
+    sugar_g: 5
+    sodium_mg: 290
+    availableCarb_g: 45.3
   glycemic:
     gi: 66
     gl: 30
@@ -110,7 +110,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -121,17 +121,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 25.6
-    lim: 8.7
+    nrf: 16.8
+    nr: 25.8
+    lim: 8.9
     penalties:
-      satFat: 4
+      satFat: 4.3
       freeSugar: 1.4
       sodium: 3.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 34
       - name: "oat milk"
@@ -141,36 +141,35 @@ nutrition:
   micronutrients:
     manganese: 94
     phosphorus: 43
-    vitE: 21
+    vitE: 23
     vitB6: 21
     calcium: 21
-    copper: 19
+    copper: 20
     thiamin: 18
     niacin: 18
     pantothenicAcid: 16
     magnesium: 16
     zinc: 15
-    iron: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 92.8
-    ultraProcessedPct: 7.2
+    minimallyProcessedPct: 92.9
+    ultraProcessedPct: 7.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.305
+    load: 1.3
     ratios:
-      oligos: 0.394
-      fructose: 1.104
+      oligos: 0.392
+      fructose: 1.099
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.05
+      fructan_g: 0.049
       gos_g: 0.068
-      excessFructose_g: 0.166
+      excessFructose_g: 0.165
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -180,6 +179,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 80 g onion
@@ -86,19 +86,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1162
-    energyKj: 4861
+    energyKcal: 1115
+    energyKj: 4665
     protein_g: 64
     fat_g: 58.6
-    satFat_g: 24.9
-    carbs_g: 93.8
+    satFat_g: 25.2
+    carbs_g: 90
     fiber_g: 14
     sugar_g: 2.7
     sodium_mg: 573
-    availableCarb_g: 79.8
+    availableCarb_g: 76
   glycemic:
     gi: 61
-    gl: 49
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
@@ -111,28 +111,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 4
     band: low
-    nrf: 27.5
-    nr: 40.4
-    lim: 12.9
+    nrf: 28.4
+    nr: 41.9
+    lim: 13.5
     penalties:
-      satFat: 10.7
+      satFat: 11.3
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 38
       - name: "Bergkäse"
-        pct: 33
+        pct: 34
       - name: "eggs"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,13 +152,13 @@ nutrition:
     niacin: 40
     vitB12: 39
     vitB6: 33
-    vitE: 31
+    vitE: 29
     folate: 23
     potassium: 17
-    vitK: 14
+    vitK: 13
     vitD: 12
   processing:
-    minimallyProcessedPct: 66.9
+    minimallyProcessedPct: 65.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -184,8 +184,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: juice and zest of 1 lemon
@@ -128,18 +128,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2038
-    protein_g: 19.2
+    energyKcal: 470
+    energyKj: 1967
+    protein_g: 19
     fat_g: 31.1
-    satFat_g: 8.2
-    carbs_g: 36
+    satFat_g: 8.4
+    carbs_g: 35.3
     fiber_g: 12.9
-    sugar_g: 6.5
+    sugar_g: 6.4
     sodium_mg: 699
-    availableCarb_g: 22.4
+    availableCarb_g: 21.7
   glycemic:
-    gi: 31
+    gi: 30
     gl: 7
     giBand: low
     glBand: low
@@ -160,27 +160,27 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.5
-    nr: 65.3
-    lim: 14.8
+    nrf: 52.3
+    nr: 67.9
+    lim: 15.6
     penalties:
-      satFat: 8.4
+      satFat: 9
       freeSugar: 0.1
-      sodium: 6.2
-    coverage: 1
+      sodium: 6.5
+    coverage: 0.99
     energySources:
       - name: "borlotti beans"
-        pct: 28
+        pct: 25
+      - name: "feta"
+        pct: 22
       - name: "walnuts"
         pct: 22
-      - name: "feta"
-        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 116
-    vitK: 79
-    copper: 58
+    vitK: 78
+    copper: 59
     manganese: 50
     folate: 45
     riboflavin: 40
@@ -189,7 +189,7 @@ nutrition:
     zinc: 28
     phosphorus: 27
     vitB12: 26
-    vitE: 22
+    vitE: 24
     magnesium: 22
     selenium: 22
     vitA: 21
@@ -199,7 +199,7 @@ nutrition:
     potassium: 16
     niacin: 11
   processing:
-    minimallyProcessedPct: 79.2
+    minimallyProcessedPct: 78.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -207,11 +207,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.256
+    load: 9.257
     ratios:
       oligos: 9.02
       fructose: 0.329
-      polyols: 0.133
+      polyols: 0.134
       lactose: 0.011
     perServing:
       fructan_g: 1.62

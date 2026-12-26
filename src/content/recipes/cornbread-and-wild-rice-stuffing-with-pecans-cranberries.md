@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 ml canola oil
@@ -179,7 +179,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 182.3
     milliliters: 199.6218
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -203,15 +203,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 232
-    energyKj: 971
+    energyKj: 973
     protein_g: 2.9
     fat_g: 14.7
-    satFat_g: 1.9
-    carbs_g: 23.8
-    fiber_g: 1.8
-    sugar_g: 4.4
-    sodium_mg: 107
-    availableCarb_g: 21.9
+    satFat_g: 2.1
+    carbs_g: 23.4
+    fiber_g: 2.4
+    sugar_g: 3.6
+    sodium_mg: 106
+    availableCarb_g: 21.1
   glycemic:
     gi: 60
     gl: 13
@@ -219,7 +219,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 36
   nutriScore:
     grade: C
     points: 6
@@ -233,11 +233,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.5
-    nr: 21.2
-    lim: 7.6
+    nrf: 14.5
+    nr: 22.4
+    lim: 8
     penalties:
-      satFat: 4.1
+      satFat: 4.5
       freeSugar: 1.5
       sodium: 2
     coverage: 1
@@ -252,9 +252,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
-    vitE: 15
+    vitE: 16
     vitK: 15
     phosphorus: 11
+    copper: 10
   processing:
     minimallyProcessedPct: 96.8
     ultraProcessedPct: 2.9

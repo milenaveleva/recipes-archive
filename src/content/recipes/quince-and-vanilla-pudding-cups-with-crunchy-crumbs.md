@@ -74,7 +74,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 quince, diced
@@ -88,24 +88,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 951
+    energyKcal: 222
+    energyKj: 927
     protein_g: 2.7
     fat_g: 8.8
     satFat_g: 1.6
-    carbs_g: 36.6
-    fiber_g: 4.2
-    sugar_g: 14.9
+    carbs_g: 34.7
+    fiber_g: 3.7
+    sugar_g: 14
     sodium_mg: 57
-    availableCarb_g: 32.4
+    availableCarb_g: 30.9
   glycemic:
-    gi: 62
-    gl: 20
+    gi: 63
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 45
   nutriScore:
     grade: B
     points: 2
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 24
-    lim: 9.5
+    nrf: 13.6
+    nr: 23.5
+    lim: 9.9
     penalties:
-      satFat: 3.5
-      freeSugar: 5
+      satFat: 3.7
+      freeSugar: 5.1
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "oat biscuits"
         pct: 28
       - name: "oat milk"
-        pct: 25
+        pct: 26
       - name: "packet (40 g) vanilla pudding powder"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,8 +141,8 @@ nutrition:
     copper: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 47.5
-    ultraProcessedPct: 25
+    minimallyProcessedPct: 46.6
+    ultraProcessedPct: 25.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

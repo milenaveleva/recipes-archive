@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 112.5
     milliliters: 122.73044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 150 g honey
@@ -104,11 +104,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 897
+    energyKcal: 215
+    energyKj: 900
     protein_g: 3.7
     fat_g: 10.9
-    satFat_g: 2.8
+    satFat_g: 2.9
     carbs_g: 26.1
     fiber_g: 2
     sugar_g: 13.1
@@ -123,31 +123,31 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -1.2
-    nr: 19.7
-    lim: 20.9
+    nrf: -1
+    nr: 20
+    lim: 21.1
     penalties:
-      satFat: 6.5
-      freeSugar: 12.1
+      satFat: 6.7
+      freeSugar: 12
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 31
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 29
       - name: "white chocolate"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,11 +155,12 @@ nutrition:
   micronutrients:
     manganese: 28
     vitK: 11
+    copper: 11
+    vitE: 10
     selenium: 10
-    copper: 10
   processing:
-    minimallyProcessedPct: 79.9
-    ultraProcessedPct: 20.1
+    minimallyProcessedPct: 79.6
+    ultraProcessedPct: 20.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -184,8 +185,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

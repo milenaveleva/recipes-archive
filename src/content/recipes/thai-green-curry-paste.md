@@ -119,16 +119,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 70
-    energyKj: 294
+    energyKcal: 72
+    energyKj: 303
     protein_g: 2.7
     fat_g: 0.6
     satFat_g: 0.1
     carbs_g: 15.3
-    fiber_g: 2.9
-    sugar_g: 3.9
+    fiber_g: 2.6
+    sugar_g: 3.6
     sodium_mg: 140
-    availableCarb_g: 12.4
+    availableCarb_g: 12.7
   glycemic:
     gi: 65
     gl: 8
@@ -136,13 +136,13 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 4
+    measuredGiPct: 3
   nutriScore:
     grade: A
     points: -3
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.84
   inflammation:
     score: -2
     band: anti-inflammatory
@@ -151,19 +151,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 137.9
-    nr: 147.2
-    lim: 9.3
+    nrf: 131.9
+    nr: 141
+    lim: 9
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 8.7
-    coverage: 1
+      sodium: 8.4
+    coverage: 0.84
     energySources:
       - name: "shallot"
         pct: 20
       - name: "lemongrass stalks"
-        pct: 18
+        pct: 19
       - name: "garlic cloves"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,7 +176,7 @@ nutrition:
     vitB6: 16
     iron: 14
   processing:
-    minimallyProcessedPct: 83.9
+    minimallyProcessedPct: 84.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,16 +184,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.967
+    load: 17.947
     ratios:
       oligos: 17.6
-      fructose: 0.692
+      fructose: 0.652
       polyols: 0.041
       lactose: 0
     perServing:
       fructan_g: 3.443
       gos_g: 0.078
-      excessFructose_g: 0.104
+      excessFructose_g: 0.098
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0
@@ -201,7 +201,6 @@ nutrition:
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

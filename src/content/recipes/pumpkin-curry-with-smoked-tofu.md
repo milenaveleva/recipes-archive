@@ -106,7 +106,7 @@ ingredients:
     unit: tbsp
     item: olive oil
     grams: 13.7
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 320 g brown rice, dry
@@ -121,19 +121,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2305
-    protein_g: 20.8
-    fat_g: 17.1
+    energyKcal: 528
+    energyKj: 2208
+    protein_g: 20.4
+    fat_g: 16.8
     satFat_g: 5.3
-    carbs_g: 81.5
-    fiber_g: 8.5
-    sugar_g: 9.4
+    carbs_g: 77.8
+    fiber_g: 8.2
+    sugar_g: 9.1
     sodium_mg: 304
-    availableCarb_g: 73
+    availableCarb_g: 69.6
   glycemic:
     gi: 61
-    gl: 45
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
@@ -153,19 +153,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
-    nr: 42.4
-    lim: 7.3
+    nrf: 36.2
+    nr: 43.8
+    lim: 7.6
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 53
+        pct: 51
       - name: "smoked tofu"
-        pct: 20
+        pct: 21
       - name: "Hokkaido pumpkin"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,15 +182,15 @@ nutrition:
     selenium: 30
     vitC: 23
     pantothenicAcid: 23
-    iron: 23
     vitK: 22
+    iron: 22
     potassium: 21
-    vitE: 19
+    vitE: 18
     riboflavin: 15
     folate: 15
     vitA: 14
   processing:
-    minimallyProcessedPct: 72.1
+    minimallyProcessedPct: 70.4
     ultraProcessedPct: 0.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -198,9 +198,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.779
+    load: 19.78
     ratios:
-      oligos: 16.564
+      oligos: 16.565
       fructose: 0.301
       polyols: 6.128
       lactose: 0

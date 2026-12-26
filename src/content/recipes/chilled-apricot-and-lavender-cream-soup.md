@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1091
+    energyKcal: 268
+    energyKj: 1122
     protein_g: 8.4
     fat_g: 12.2
     satFat_g: 1.9
@@ -119,27 +119,27 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 51.7
-    lim: 14.2
+    nrf: 36.5
+    nr: 50.3
+    lim: 13.8
     penalties:
-      satFat: 3.6
-      freeSugar: 10.1
+      satFat: 3.5
+      freeSugar: 9.8
       sodium: 0.4
     coverage: 0.97
     energySources:
       - name: "apricots"
         pct: 28
       - name: "plant-based whipping cream"
-        pct: 22
+        pct: 21
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,25 +155,25 @@ nutrition:
     magnesium: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 78.1
-    ultraProcessedPct: 21.9
+    minimallyProcessedPct: 78.5
+    ultraProcessedPct: 21.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.478
+    load: 7.739
     ratios:
       oligos: 2.919
       fructose: 5.529
       polyols: 0
-      lactose: 0.978
+      lactose: 1.5
     perServing:
       fructan_g: 0.406
       gos_g: 0.195
       excessFructose_g: 0.829
-      lactose_g: 0.978
+      lactose_g: 1.5
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -183,7 +183,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

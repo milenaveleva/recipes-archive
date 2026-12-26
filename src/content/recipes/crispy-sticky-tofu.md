@@ -122,8 +122,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 362
-    energyKj: 1514
+    energyKcal: 378
+    energyKj: 1580
     protein_g: 21.1
     fat_g: 25.4
     satFat_g: 2.7
@@ -152,21 +152,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.1
-    nr: 51.9
-    lim: 19.8
+    score: 4
+    band: low
+    nrf: 29.7
+    nr: 48.6
+    lim: 18.9
     penalties:
-      satFat: 3.8
-      freeSugar: 5
-      sodium: 11
+      satFat: 3.6
+      freeSugar: 4.7
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 40
+        pct: 41
       - name: "rapeseed oil"
-        pct: 34
+        pct: 32
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,13 +181,13 @@ nutrition:
     vitK: 21
     iron: 20
     zinc: 20
-    vitE: 18
     thiamin: 18
+    vitE: 14
     riboflavin: 14
     vitB6: 13
     folate: 13
   processing:
-    minimallyProcessedPct: 56.3
+    minimallyProcessedPct: 55.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

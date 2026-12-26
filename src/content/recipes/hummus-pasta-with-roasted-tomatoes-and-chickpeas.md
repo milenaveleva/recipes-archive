@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 600
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 86 g chickpeas, dry
@@ -65,7 +65,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 48 g basil leaves, fresh
@@ -96,24 +96,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2245
-    protein_g: 19.8
-    fat_g: 15.8
-    satFat_g: 2.1
-    carbs_g: 86.4
-    fiber_g: 14.8
-    sugar_g: 10
-    sodium_mg: 152
-    availableCarb_g: 71.6
+    energyKcal: 540
+    energyKj: 2259
+    protein_g: 20
+    fat_g: 15.9
+    satFat_g: 2.2
+    carbs_g: 86.3
+    fiber_g: 14.3
+    sugar_g: 11.4
+    sodium_mg: 149
+    availableCarb_g: 72
   glycemic:
-    gi: 44
-    gl: 32
+    gi: 43
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -2
@@ -121,26 +121,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.5
-    nr: 46.7
-    lim: 3.2
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 50.8
+    lim: 3.3
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 52
+        pct: 51
       - name: "chickpeas"
-        pct: 15
+        pct: 14
       - name: "hummus"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -149,22 +149,23 @@ nutrition:
     manganese: 174
     selenium: 123
     copper: 77
+    vitC: 54
     vitK: 52
-    vitC: 45
     niacin: 36
     magnesium: 36
     folate: 35
     thiamin: 34
     zinc: 34
     phosphorus: 31
-    iron: 30
+    iron: 28
     vitB6: 27
+    vitE: 25
     pantothenicAcid: 24
     riboflavin: 19
-    vitE: 17
-    potassium: 16
+    potassium: 17
+    vitA: 16
   processing:
-    minimallyProcessedPct: 86.9
+    minimallyProcessedPct: 86.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,14 +173,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.954
+    load: 9.964
     ratios:
-      oligos: 8.103
+      oligos: 8.112
       fructose: 3.701
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.535
+      fructan_g: 1.536
       gos_g: 0.487
       excessFructose_g: 0.555
       lactose_g: 0
@@ -189,13 +190,13 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -53,8 +53,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 39
-    energyKj: 164
+    energyKcal: 35
+    energyKj: 148
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -78,27 +78,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -43.4
-    nr: 78.1
-    lim: 121.4
+    nrf: -48.1
+    nr: 86.5
+    lim: 134.6
     penalties:
       satFat: 0.1
-      freeSugar: 22.2
-      sodium: 99.1
+      freeSugar: 24.6
+      sodium: 109.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 41
+        pct: 50
       - name: "rice vinegar"
-        pct: 35
+        pct: 26
       - name: "carrots"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -109,28 +109,27 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.199
+    load: 2.619
     ratios:
-      oligos: 0.281
+      oligos: 0.283
       fructose: 1.834
-      polyols: 0.225
+      polyols: 0.644
       lactose: 0
     perServing:
       fructan_g: 0.053
       gos_g: 0.005
       excessFructose_g: 0.275
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.045
+      sorbitol_g: 0.024
+      mannitol_g: 0.233
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

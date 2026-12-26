@@ -55,8 +55,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 32
-    energyKj: 132
+    energyKcal: 33
+    energyKj: 137
     protein_g: 0.1
     fat_g: 0.2
     satFat_g: 0
@@ -86,21 +86,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 62.1
-    lim: 26.4
+    nrf: 34.4
+    nr: 59.9
+    lim: 25.4
     penalties:
       satFat: 1.2
-      freeSugar: 24.4
+      freeSugar: 23.5
       sodium: 0.7
     coverage: 0.12
     energySources:
       - name: "cranberry juice"
         pct: 54
       - name: "honey"
-        pct: 23
+        pct: 24
       - name: "whole psyllium husks"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:

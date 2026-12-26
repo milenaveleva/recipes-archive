@@ -140,27 +140,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1918
-    protein_g: 18.8
+    energyKcal: 449
+    energyKj: 1879
+    protein_g: 18.6
     fat_g: 13.1
     satFat_g: 1.2
-    carbs_g: 74
-    fiber_g: 14.2
-    sugar_g: 8
+    carbs_g: 71.5
+    fiber_g: 14
+    sugar_g: 7.6
     sodium_mg: 393
-    availableCarb_g: 59.3
+    availableCarb_g: 56.9
   glycemic:
     gi: 47
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 90
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -172,21 +172,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.5
-    nr: 60.5
-    lim: 5.1
+    nrf: 56.4
+    nr: 61.6
+    lim: 5.2
     penalties:
-      satFat: 1.3
+      satFat: 1.4
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat elbow macaroni"
         pct: 61
       - name: "almonds"
-        pct: 23
+        pct: 24
       - name: "frozen green peas"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -209,7 +209,7 @@ nutrition:
     potassium: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,11 +217,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.112
+    load: 8.113
     ratios:
       oligos: 6.211
       fructose: 1.075
-      polyols: 2.727
+      polyols: 2.728
       lactose: 0
     perServing:
       fructan_g: 1.224

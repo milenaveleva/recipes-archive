@@ -69,7 +69,7 @@ ingredients:
     unit: tbsp
     item: olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -102,18 +102,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1392
-    protein_g: 16.5
+    energyKcal: 331
+    energyKj: 1384
+    protein_g: 15.8
     fat_g: 21.6
-    satFat_g: 10.2
+    satFat_g: 10.3
     carbs_g: 21.6
     fiber_g: 6.6
     sugar_g: 10
-    sodium_mg: 527
+    sodium_mg: 526
     availableCarb_g: 14.9
   glycemic:
-    gi: 13
+    gi: 15
     gl: 2
     giBand: low
     glBand: low
@@ -134,11 +134,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 55.7
-    lim: 22.3
+    nrf: 33.4
+    nr: 55.9
+    lim: 22.6
     penalties:
-      satFat: 15.4
+      satFat: 15.6
       freeSugar: 0
       sodium: 6.9
     coverage: 1
@@ -148,7 +148,7 @@ nutrition:
       - name: "mozzarella cheese"
         pct: 19
       - name: "olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,8 +161,8 @@ nutrition:
     vitK: 23
     vitA: 21
     vitB6: 21
+    vitE: 20
     pantothenicAcid: 20
-    vitE: 19
     potassium: 17
     zinc: 17
     selenium: 16
@@ -173,26 +173,26 @@ nutrition:
     folate: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 30.4
+    minimallyProcessedPct: 30
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.706
+    load: 2.919
     ratios:
       oligos: 1.397
       fructose: 2.091
-      polyols: 0.825
-      lactose: 0.184
+      polyols: 0
+      lactose: 0.259
     perServing:
       fructan_g: 0.274
       gos_g: 0.005
       excessFructose_g: 0.314
-      lactose_g: 0.184
-      sorbitol_g: 0.165
+      lactose_g: 0.259
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
@@ -201,7 +201,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

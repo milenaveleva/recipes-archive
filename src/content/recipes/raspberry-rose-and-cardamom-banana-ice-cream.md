@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 639
+    energyKcal: 158
+    energyKj: 661
     protein_g: 1.9
     fat_g: 0.7
     satFat_g: 0.2
@@ -94,21 +94,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.1
-    nr: 49.3
-    lim: 12.1
+    nrf: 35.9
+    nr: 47.6
+    lim: 11.7
     penalties:
       satFat: 0.5
-      freeSugar: 11.6
+      freeSugar: 11.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 79
-      - name: "frozen raspberries"
-        pct: 11
+        pct: 80
       - name: "honey"
         pct: 11
+      - name: "frozen raspberries"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,18 +128,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.155
+    load: 4.251
     ratios:
       oligos: 2.288
       fructose: 2.855
-      polyols: 0.156
+      polyols: 0.253
       lactose: 0
     perServing:
       fructan_g: 0.458
       gos_g: 0
       excessFructose_g: 0.428
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.019
       mannitol_g: 0.031
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -148,6 +148,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

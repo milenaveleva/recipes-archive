@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -87,24 +87,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1082
-    protein_g: 7.8
-    fat_g: 15.5
-    satFat_g: 2.1
-    carbs_g: 24.7
+    energyKcal: 254
+    energyKj: 1063
+    protein_g: 7.7
+    fat_g: 15.4
+    satFat_g: 2.3
+    carbs_g: 24.1
     fiber_g: 6.1
-    sugar_g: 7.7
+    sugar_g: 7.6
     sodium_mg: 149
-    availableCarb_g: 18.5
+    availableCarb_g: 18
   glycemic:
-    gi: 44
+    gi: 45
     gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -3
@@ -119,19 +119,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 35.8
-    lim: 6.7
+    nrf: 29.7
+    nr: 36.8
+    lim: 7.1
     penalties:
-      satFat: 4
+      satFat: 4.4
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.6
     coverage: 0.85
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "chickpeas"
-        pct: 33
+        pct: 31
       - name: "tahini"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,14 +141,14 @@ nutrition:
     folate: 33
     copper: 32
     thiamin: 15
+    vitE: 13
     phosphorus: 12
     zinc: 12
-    vitE: 11
     iron: 11
     magnesium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -156,16 +156,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.4
+    load: 6.394
     ratios:
       oligos: 5.85
-      fructose: 1.101
+      fructose: 1.089
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.994
       gos_g: 0.408
-      excessFructose_g: 0.165
+      excessFructose_g: 0.163
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -181,6 +181,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

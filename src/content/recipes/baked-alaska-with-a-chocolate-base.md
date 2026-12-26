@@ -43,7 +43,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 125 g honey
@@ -107,17 +107,17 @@ ingredients:
     note: for greasing the tin
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1904
+    energyKcal: 462
+    energyKj: 1932
     protein_g: 7.9
     fat_g: 25.8
-    satFat_g: 9.6
+    satFat_g: 9.8
     carbs_g: 50.8
     fiber_g: 2.4
     sugar_g: 37.8
@@ -138,27 +138,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -7.4
-    nr: 19.5
-    lim: 26.9
+    nrf: -7.2
+    nr: 19.6
+    lim: 26.8
     penalties:
       satFat: 10.6
-      freeSugar: 15.3
+      freeSugar: 15.1
       sodium: 1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 27
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 24
       - name: "vanilla ice cream"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,17 +166,17 @@ nutrition:
     copper: 23
     riboflavin: 21
     selenium: 20
+    vitE: 17
     phosphorus: 17
-    vitE: 15
     vitB12: 15
     vitA: 11
-    iron: 11
     magnesium: 11
     zinc: 11
     calcium: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 91.8
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 7.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -202,6 +202,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

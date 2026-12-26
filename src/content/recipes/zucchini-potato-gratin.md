@@ -49,7 +49,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried thyme
@@ -96,15 +96,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1301
-    protein_g: 13.2
+    energyKcal: 309
+    energyKj: 1294
+    protein_g: 12.9
     fat_g: 19.6
-    satFat_g: 6.5
+    satFat_g: 6.7
     carbs_g: 22
     fiber_g: 3.3
     sugar_g: 3.8
-    sodium_mg: 180
+    sodium_mg: 179
     availableCarb_g: 18.7
   glycemic:
     gi: 63
@@ -128,11 +128,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39
-    nr: 52
-    lim: 13
+    nrf: 39.1
+    nr: 52.4
+    lim: 13.3
     penalties:
-      satFat: 10.5
+      satFat: 10.8
       freeSugar: 0
       sodium: 2.5
     coverage: 1
@@ -140,9 +140,9 @@ nutrition:
       - name: "mozzarella cheese"
         pct: 26
       - name: "potatoes"
-        pct: 25
+        pct: 24
       - name: "olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,9 +150,9 @@ nutrition:
     vitB6: 32
     riboflavin: 27
     copper: 24
+    vitE: 20
     vitB12: 20
     phosphorus: 20
-    vitE: 19
     selenium: 19
     manganese: 19
     vitA: 17
@@ -160,29 +160,29 @@ nutrition:
     potassium: 17
     zinc: 17
     choline: 15
-    vitK: 14
+    vitK: 13
     folate: 13
     calcium: 13
     magnesium: 13
-    iron: 12
     thiamin: 11
+    iron: 11
   processing:
     minimallyProcessedPct: 62
-    ultraProcessedPct: 12.2
+    ultraProcessedPct: 12.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.038
+    load: 4.034
     ratios:
-      oligos: 2.989
+      oligos: 2.985
       fructose: 2.099
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.506
+      fructan_g: 0.505
       gos_g: 0.092
       excessFructose_g: 0.315
       lactose_g: 0

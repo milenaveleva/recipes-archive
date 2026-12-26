@@ -53,19 +53,19 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp coriander seeds
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: coriander seeds
-    grams: 10.8
-    milliliters: 29.5736
+    grams: 14.6
+    milliliters: 40
     fdcId: 92006194
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp cumin seeds
     quantity: 0.5
-    unit: tbsp
+    unit: AU tbsp
     item: cumin seeds
-    grams: 3.2
-    milliliters: 7.3934
+    grams: 4.3
+    milliliters: 10
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
@@ -80,18 +80,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1093
-    protein_g: 4.9
-    fat_g: 25.5
+    energyKcal: 268
+    energyKj: 1120
+    protein_g: 5
+    fat_g: 25.7
     satFat_g: 3.9
-    carbs_g: 5.8
-    fiber_g: 3.9
+    carbs_g: 6.2
+    fiber_g: 4.1
     sugar_g: 1.3
     sodium_mg: 5
-    availableCarb_g: 2
+    availableCarb_g: 2.1
   glycemic:
-    gi: 18
+    gi: 19
     gl: 0
     giBand: low
     glBand: low
@@ -112,17 +112,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.6
-    nr: 25.2
-    lim: 7.6
+    nrf: 18.7
+    nr: 26.1
+    lim: 7.4
     penalties:
-      satFat: 7.5
+      satFat: 7.4
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "macadamia nuts"
-        pct: 69
+        pct: 68
       - name: "sesame seeds"
         pct: 14
       - name: "pumpkin seeds"
@@ -130,14 +130,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 63
+    manganese: 64
     copper: 32
     magnesium: 22
-    iron: 11
+    iron: 12
+    zinc: 12
     phosphorus: 11
-    zinc: 11
+    selenium: 11
     thiamin: 10
-    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -147,15 +147,15 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.327
+    load: 1.345
     ratios:
-      oligos: 1.322
+      oligos: 1.341
       fructose: 0.008
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.238
-      gos_g: 0.154
+      gos_g: 0.158
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0

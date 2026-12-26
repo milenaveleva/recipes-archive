@@ -112,9 +112,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 363
-    energyKj: 1518
-    protein_g: 17.9
+    energyKcal: 360
+    energyKj: 1507
+    protein_g: 17.7
     fat_g: 6.5
     satFat_g: 3.1
     carbs_g: 64.6
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.3
-    nr: 92.8
-    lim: 27.5
+    nrf: 65.6
+    nr: 93.3
+    lim: 27.7
     penalties:
-      satFat: 4.3
-      freeSugar: 7.7
-      sodium: 15.5
+      satFat: 4.4
+      freeSugar: 7.8
+      sodium: 15.6
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 25
       - name: "plain yogurt"
         pct: 24
+      - name: "whole-wheat flour"
+        pct: 24
       - name: "cauliflower"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -183,7 +183,7 @@ nutrition:
     vitB12: 15
     vitA: 12
   processing:
-    minimallyProcessedPct: 82
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 13.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,16 +191,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 54.104
+    load: 54.111
     ratios:
-      oligos: 7.704
-      fructose: 6.106
+      oligos: 7.75
+      fructose: 6.09
       polyols: 42.299
       lactose: 3.694
     perServing:
-      fructan_g: 1.518
-      gos_g: 0.176
-      excessFructose_g: 0.916
+      fructan_g: 1.522
+      gos_g: 0.181
+      excessFructose_g: 0.913
       lactose_g: 3.694
       sorbitol_g: 0.009
       mannitol_g: 8.451

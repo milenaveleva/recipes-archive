@@ -49,7 +49,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp garlic-infused olive oil
@@ -58,7 +58,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: black pepper, to taste
@@ -115,18 +115,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1471
-    protein_g: 27.6
+    energyKcal: 346
+    energyKj: 1448
+    protein_g: 26.4
     fat_g: 13.4
-    satFat_g: 2.2
-    carbs_g: 31.1
+    satFat_g: 2.4
+    carbs_g: 31
     fiber_g: 2.3
     sugar_g: 5.3
-    sodium_mg: 521
-    availableCarb_g: 28.8
+    sodium_mg: 520
+    availableCarb_g: 28.7
   glycemic:
-    gi: 49
+    gi: 50
     gl: 14
     giBand: low
     glBand: low
@@ -140,37 +140,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 49.9
-    lim: 12.5
+    nrf: 38.3
+    nr: 51.3
+    lim: 13
     penalties:
-      satFat: 3.1
-      freeSugar: 2.9
-      sodium: 6.4
+      satFat: 3.5
+      freeSugar: 3
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "extra-large prawns"
         pct: 34
       - name: "whole-wheat baguette"
-        pct: 34
+        pct: 33
       - name: "garlic-infused olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    vitE: 34
     vitK: 34
-    vitE: 29
     selenium: 29
     thiamin: 23
     magnesium: 23
-    iron: 21
+    iron: 20
     folate: 18
     calcium: 16
     niacin: 13
@@ -178,7 +178,7 @@ nutrition:
     copper: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 65.6
+    minimallyProcessedPct: 66.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -186,9 +186,9 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.897
+    load: 2.898
     ratios:
-      oligos: 2.862
+      oligos: 2.863
       fructose: 0.07
       polyols: 0.001
       lactose: 0
@@ -203,11 +203,12 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

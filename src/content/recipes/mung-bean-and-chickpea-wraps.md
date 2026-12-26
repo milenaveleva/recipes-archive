@@ -109,19 +109,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 537
-    protein_g: 7.8
+    energyKcal: 119
+    energyKj: 498
+    protein_g: 7.6
     fat_g: 1.3
     satFat_g: 0.2
-    carbs_g: 22.6
+    carbs_g: 21.7
     fiber_g: 5.1
-    sugar_g: 3.1
+    sugar_g: 3
     sodium_mg: 69
-    availableCarb_g: 17.5
+    availableCarb_g: 16.6
   glycemic:
     gi: 39
-    gl: 7
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
@@ -134,26 +134,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 7
     band: high
-    nrf: 54.8
-    nr: 58
-    lim: 3.2
+    nrf: 58.9
+    nr: 62.4
+    lim: 3.4
     penalties:
       satFat: 0.7
       freeSugar: 0.2
-      sodium: 2.3
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 49
       - name: "mung beans"
-        pct: 47
+        pct: 46
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,16 +172,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.222
+    load: 6.164
     ratios:
       oligos: 6.104
-      fructose: 0.231
+      fructose: 0.115
       polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 1.122
       gos_g: 0.591
-      excessFructose_g: 0.035
+      excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -189,7 +189,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

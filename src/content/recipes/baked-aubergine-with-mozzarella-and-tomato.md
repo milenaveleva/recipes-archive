@@ -79,7 +79,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -94,18 +94,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2788
-    protein_g: 41.4
+    energyKcal: 655
+    energyKj: 2739
+    protein_g: 39.8
     fat_g: 40.9
-    satFat_g: 22.8
+    satFat_g: 22.9
     carbs_g: 37.6
     fiber_g: 11.5
     sugar_g: 15.9
     sodium_mg: 1252
     availableCarb_g: 25.9
   glycemic:
-    gi: 27
+    gi: 28
     gl: 7
     giBand: low
     glBand: low
@@ -113,8 +113,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 43
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -126,20 +126,20 @@ nutrition:
     score: 4
     band: low
     nrf: 31.3
-    nr: 56.9
-    lim: 25.6
+    nr: 57.5
+    lim: 26.2
     penalties:
-      satFat: 17.1
+      satFat: 17.5
       freeSugar: 0.3
-      sodium: 8.2
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "balls mozzarella"
         pct: 48
       - name: "grated Parmesan"
-        pct: 16
+        pct: 15
       - name: "whole-wheat breadcrumbs"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -154,7 +154,7 @@ nutrition:
     zinc: 51
     selenium: 41
     vitB6: 34
-    vitE: 31
+    vitE: 32
     vitC: 29
     thiamin: 29
     niacin: 29
@@ -164,26 +164,26 @@ nutrition:
     potassium: 25
     iron: 19
   processing:
-    minimallyProcessedPct: 19.8
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 19.7
+    ultraProcessedPct: 11.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.202
+    load: 3.086
     ratios:
       oligos: 0.532
       fructose: 2.707
-      polyols: 1.21
-      lactose: 0.038
+      polyols: 0.001
+      lactose: 0.225
     perServing:
       fructan_g: 0.094
       gos_g: 0.058
       excessFructose_g: 0.406
-      lactose_g: 0.038
-      sorbitol_g: 0.242
+      lactose_g: 0.225
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -191,9 +191,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

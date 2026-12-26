@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 30
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: raw
   - raw: 100 g plain yogurt
@@ -77,16 +77,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1357
-    protein_g: 10.2
-    fat_g: 7.6
+    energyKcal: 326
+    energyKj: 1363
+    protein_g: 10.1
+    fat_g: 7.5
     satFat_g: 3.2
-    carbs_g: 58.4
+    carbs_g: 58
     fiber_g: 6.9
-    sugar_g: 20.9
+    sugar_g: 20.8
     sodium_mg: 70
-    availableCarb_g: 51.5
+    availableCarb_g: 51.1
   glycemic:
     gi: 52
     gl: 27
@@ -102,14 +102,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.1
-    nr: 40.2
+    score: 4
+    band: low
+    nrf: 30.9
+    nr: 39
     lim: 8.1
     penalties:
       satFat: 5
@@ -117,27 +117,30 @@ nutrition:
       sodium: 0.9
     coverage: 1
     energySources:
-      - name: "quick-cooking rolled oats"
-        pct: 35
       - name: "banana"
-        pct: 32
+        pct: 34
+      - name: "quick-cooking rolled oats"
+        pct: 34
       - name: "plain yogurt"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 28
-    copper: 26
-    magnesium: 25
-    manganese: 23
+    manganese: 58
+    copper: 38
+    vitB6: 32
+    pantothenicAcid: 23
+    magnesium: 23
+    phosphorus: 20
     riboflavin: 18
-    potassium: 17
-    pantothenicAcid: 16
+    thiamin: 17
+    potassium: 16
+    zinc: 16
     vitB12: 15
     vitC: 12
     calcium: 12
-    iron: 12
-    phosphorus: 12
+    iron: 11
+    selenium: 10
   processing:
     minimallyProcessedPct: 93.2
     ultraProcessedPct: 6.8
@@ -147,18 +150,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.341
+    load: 4.406
     ratios:
-      oligos: 2.772
+      oligos: 2.816
       fructose: 0.001
-      polyols: 0
+      polyols: 0.084
       lactose: 2.955
     perServing:
-      fructan_g: 0.523
-      gos_g: 0.109
+      fructan_g: 0.538
+      gos_g: 0.107
       excessFructose_g: 0
       lactose_g: 2.955
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -176,6 +179,7 @@ nutrition:
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

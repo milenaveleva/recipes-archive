@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil
@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -122,16 +122,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 840
-    protein_g: 6.2
+    energyKcal: 204
+    energyKj: 854
+    protein_g: 5.9
     fat_g: 15
-    satFat_g: 2
-    carbs_g: 14.1
-    fiber_g: 3.4
-    sugar_g: 6.2
-    sodium_mg: 576
-    availableCarb_g: 9.3
+    satFat_g: 2.1
+    carbs_g: 13.7
+    fiber_g: 3.2
+    sugar_g: 6
+    sodium_mg: 575
+    availableCarb_g: 9.2
   glycemic:
     gi: 29
     gl: 3
@@ -147,20 +147,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 7
     band: high
-    nrf: 49.5
-    nr: 67.4
-    lim: 17.8
+    nrf: 47.1
+    nr: 65
+    lim: 17.9
     penalties:
-      satFat: 5
+      satFat: 5.3
       freeSugar: 0.4
-      sodium: 12.5
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -168,7 +168,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 28
       - name: "cauliflower"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -177,8 +177,8 @@ nutrition:
     selenium: 37
     riboflavin: 35
     pantothenicAcid: 34
-    vitK: 24
-    vitE: 23
+    vitK: 23
+    vitE: 22
     manganese: 22
     niacin: 21
     vitB6: 20
@@ -190,26 +190,26 @@ nutrition:
     choline: 11
   processing:
     minimallyProcessedPct: 67
-    ultraProcessedPct: 28.4
+    ultraProcessedPct: 28.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.879
+    load: 17.099
     ratios:
-      oligos: 11.196
+      oligos: 11.209
       fructose: 0.918
-      polyols: 10.364
+      polyols: 10.577
       lactose: 0
     perServing:
-      fructan_g: 2.05
-      gos_g: 0.19
+      fructan_g: 2.051
+      gos_g: 0.191
       excessFructose_g: 0.138
       lactose_g: 0
       sorbitol_g: 0.069
-      mannitol_g: 4.076
+      mannitol_g: 4.162
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -217,6 +217,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

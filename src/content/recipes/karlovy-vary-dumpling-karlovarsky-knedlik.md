@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 5 eggs
@@ -74,16 +74,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 906
-    energyKj: 3792
+    energyKcal: 900
+    energyKj: 3765
     protein_g: 26.1
     fat_g: 38.5
-    satFat_g: 6.7
+    satFat_g: 7
     carbs_g: 117.6
     fiber_g: 10.5
     sugar_g: 18.3
-    sodium_mg: 962
-    availableCarb_g: 107.1
+    sodium_mg: 961
+    availableCarb_g: 107
   glycemic:
     gi: 62
     gl: 67
@@ -106,11 +106,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 34.5
-    lim: 9.8
+    nrf: 24.9
+    nr: 34.9
+    lim: 10
     penalties:
-      satFat: 3.7
+      satFat: 3.9
       freeSugar: 1.5
       sodium: 4.6
     coverage: 1
@@ -118,16 +118,16 @@ nutrition:
       - name: "stale whole-wheat bread rolls"
         pct: 65
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 88
+    vitE: 91
     vitK: 56
     magnesium: 39
-    iron: 36
+    iron: 35
     selenium: 35
     calcium: 28
     choline: 27
@@ -164,9 +164,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

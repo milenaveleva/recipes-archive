@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 sprigs thyme, fresh
@@ -132,16 +132,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1662
-    protein_g: 11
+    energyKcal: 401
+    energyKj: 1677
+    protein_g: 10.8
     fat_g: 21.8
-    satFat_g: 2.8
+    satFat_g: 3
     carbs_g: 42.4
     fiber_g: 4
     sugar_g: 5.4
-    sodium_mg: 879
-    availableCarb_g: 38.4
+    sodium_mg: 878
+    availableCarb_g: 38.3
   glycemic:
     gi: 59
     gl: 22
@@ -149,32 +149,32 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 2
     band: poor
-    nrf: 18.6
-    nr: 32
-    lim: 13.4
+    nrf: 17.5
+    nr: 31
+    lim: 13.5
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0.3
-      sodium: 9.6
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 30
       - name: "plant-based whipping cream"
@@ -188,7 +188,7 @@ nutrition:
     niacin: 44
     thiamin: 41
     pantothenicAcid: 39
-    vitE: 32
+    vitE: 30
     folate: 29
     phosphorus: 24
     zinc: 22
@@ -197,9 +197,8 @@ nutrition:
     manganese: 16
     magnesium: 14
     vitK: 11
-    iron: 10
   processing:
-    minimallyProcessedPct: 40.6
+    minimallyProcessedPct: 42.1
     ultraProcessedPct: 19.1
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -207,19 +206,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.038
+    load: 15.223
     ratios:
-      oligos: 12.094
+      oligos: 12.101
       fructose: 0.352
-      polyols: 5.535
+      polyols: 5.891
       lactose: 0
     perServing:
       fructan_g: 2.174
-      gos_g: 0.337
+      gos_g: 0.339
       excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
+      mannitol_g: 2.242
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -117,7 +117,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tbsp hemp seeds
@@ -159,11 +159,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1918
-    protein_g: 23.5
+    energyKcal: 467
+    energyKj: 1954
+    protein_g: 22.7
     fat_g: 14
-    satFat_g: 2.2
+    satFat_g: 2.3
     carbs_g: 75.7
     fiber_g: 22.5
     sugar_g: 41.5
@@ -184,26 +184,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 9
     band: excellent
-    nrf: 139.2
-    nr: 149.8
-    lim: 10.6
+    nrf: 135.9
+    nr: 146.4
+    lim: 10.5
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 2.4
-      sodium: 5.8
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "cauliflower rice"
         pct: 15
       - name: "pineapple chunks in juice"
-        pct: 14
+        pct: 15
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -227,10 +227,10 @@ nutrition:
     choline: 36
     selenium: 31
     calcium: 20
-    vitE: 19
+    vitE: 18
     vitA: 12
   processing:
-    minimallyProcessedPct: 83.4
+    minimallyProcessedPct: 82.7
     ultraProcessedPct: 0.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,19 +238,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.628
+    load: 37.462
     ratios:
-      oligos: 17.948
+      oligos: 17.969
       fructose: 5.672
-      polyols: 22.877
+      polyols: 22.7
       lactose: 0.212
     perServing:
-      fructan_g: 3.114
+      fructan_g: 3.118
       gos_g: 0.606
       excessFructose_g: 0.851
       lactose_g: 0.212
-      sorbitol_g: 0.519
-      mannitol_g: 8.632
+      sorbitol_g: 0.488
+      mannitol_g: 8.592
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -105,16 +105,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1237
-    protein_g: 14.1
+    energyKcal: 289
+    energyKj: 1210
+    protein_g: 14
     fat_g: 17.3
     satFat_g: 4.4
-    carbs_g: 22.2
-    fiber_g: 5.7
+    carbs_g: 22.5
+    fiber_g: 6.4
     sugar_g: 1.5
     sodium_mg: 140
-    availableCarb_g: 16.5
+    availableCarb_g: 16.1
   glycemic:
     gi: 36
     gl: 6
@@ -122,13 +122,13 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -3
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 0.86
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 43
-    lim: 9.6
+    nrf: 34.6
+    nr: 44.4
+    lim: 9.8
     penalties:
-      satFat: 7.5
+      satFat: 7.7
       freeSugar: 0
       sodium: 2.1
-    coverage: 0.87
+    coverage: 0.86
     energySources:
       - name: "eggs"
         pct: 24
       - name: "avocado"
-        pct: 22
+        pct: 23
       - name: "red kidney beans"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,15 +166,15 @@ nutrition:
     zinc: 16
     manganese: 16
     vitK: 14
-    vitE: 13
     iron: 13
+    vitE: 12
     thiamin: 12
     magnesium: 12
     potassium: 11
     vitA: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 78.7
+    minimallyProcessedPct: 78.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -199,7 +199,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

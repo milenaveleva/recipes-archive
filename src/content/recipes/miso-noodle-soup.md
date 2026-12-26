@@ -118,18 +118,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 873
-    protein_g: 15.9
+    energyKcal: 211
+    energyKj: 885
+    protein_g: 15.7
     fat_g: 10
     satFat_g: 1.4
-    carbs_g: 19
-    fiber_g: 7.9
-    sugar_g: 7.4
+    carbs_g: 18.7
+    fiber_g: 7.8
+    sugar_g: 7.1
     sodium_mg: 626
-    availableCarb_g: 11.1
+    availableCarb_g: 10.8
   glycemic:
-    gi: 25
+    gi: 26
     gl: 3
     giBand: low
     glBand: low
@@ -149,17 +149,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 66.3
-    nr: 84.1
-    lim: 17.8
+    nrf: 65.1
+    nr: 82.6
+    lim: 17.5
     penalties:
       satFat: 3.4
       freeSugar: 1.3
-      sodium: 13.1
+      sodium: 12.9
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 46
+        pct: 48
       - name: "white miso"
         pct: 17
       - name: "sesame seeds"
@@ -186,7 +186,7 @@ nutrition:
     potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 31.4
+    minimallyProcessedPct: 30.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -194,25 +194,24 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.495
+    load: 8.767
     ratios:
-      oligos: 8.29
+      oligos: 8.584
       fructose: 0.131
-      polyols: 0.279
+      polyols: 0.236
       lactose: 0
     perServing:
-      fructan_g: 1.495
-      gos_g: 0.216
+      fructan_g: 1.494
+      gos_g: 0.276
       excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0.034
-      mannitol_g: 0.078
+      mannitol_g: 0.061
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

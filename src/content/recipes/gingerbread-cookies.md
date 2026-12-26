@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -97,8 +97,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 58
-    energyKj: 241
+    energyKcal: 59
+    energyKj: 249
     protein_g: 0.6
     fat_g: 1.6
     satFat_g: 0.3
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 14.6
-    lim: 20.4
+    nrf: -5.5
+    nr: 14.4
+    lim: 20
     penalties:
-      satFat: 2.2
-      freeSugar: 16.5
+      satFat: 2.4
+      freeSugar: 16.1
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 46
+        pct: 45
       - name: "honey"
-        pct: 31
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -175,9 +175,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

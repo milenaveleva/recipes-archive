@@ -46,7 +46,7 @@ ingredients:
     group: Main ingredients
     item: zest of 1 organic lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice (from the same lemon)
@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch chilli flakes
@@ -101,19 +101,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 891
-    energyKj: 3727
-    protein_g: 30
+    energyKcal: 877
+    energyKj: 3668
+    protein_g: 29.6
     fat_g: 38.3
-    satFat_g: 9
-    carbs_g: 115.6
-    fiber_g: 15.5
-    sugar_g: 15.6
-    sodium_mg: 1022
-    availableCarb_g: 99.9
+    satFat_g: 9.4
+    carbs_g: 111.4
+    fiber_g: 15.6
+    sugar_g: 15.2
+    sodium_mg: 1021
+    availableCarb_g: 95.6
   glycemic:
     gi: 54
-    gl: 54
+    gl: 52
     giBand: low
     glBand: high
     glBasis: meal
@@ -133,28 +133,28 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.7
-    nr: 56.8
-    lim: 10.1
+    nrf: 46.8
+    nr: 57.3
+    lim: 10.6
     penalties:
-      satFat: 5
+      satFat: 5.4
       freeSugar: 0.1
-      sodium: 5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "Parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 310
-    vitC: 243
-    vitE: 39
+    vitK: 309
+    vitC: 244
     manganese: 37
+    vitE: 36
     vitB6: 30
     calcium: 30
     phosphorus: 27
@@ -169,9 +169,9 @@ nutrition:
     pantothenicAcid: 15
     vitB12: 15
     vitA: 14
-    iron: 14
+    iron: 13
   processing:
-    minimallyProcessedPct: 39
+    minimallyProcessedPct: 40.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,24 +179,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.83
+    load: 15.923
     ratios:
-      oligos: 14.882
-      fructose: 0.269
+      oligos: 14.876
+      fructose: 0.278
       polyols: 1.591
-      lactose: 0.038
+      lactose: 0.225
     perServing:
-      fructan_g: 2.956
+      fructan_g: 2.955
       gos_g: 0.021
-      excessFructose_g: 0.04
-      lactose_g: 0.038
+      excessFructose_g: 0.042
+      lactose_g: 0.225
       sorbitol_g: 0.318
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

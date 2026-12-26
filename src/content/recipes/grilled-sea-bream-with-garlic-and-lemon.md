@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 pinch ground black pepper
@@ -62,11 +62,11 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1458
-    protein_g: 41
-    fat_g: 20.1
-    satFat_g: 3.5
+    energyKcal: 319
+    energyKj: 1333
+    protein_g: 38.9
+    fat_g: 17.5
+    satFat_g: 3.1
     carbs_g: 1.5
     fiber_g: 0.1
     sugar_g: 0.4
@@ -92,21 +92,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.7
-    nr: 43.3
+    nrf: 39.8
+    nr: 46.3
     lim: 6.6
     penalties:
-      satFat: 5
+      satFat: 4.8
       freeSugar: 0.2
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
-        pct: 81
+        pct: 79
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -116,7 +116,7 @@ nutrition:
     phosphorus: 40
     vitD: 25
     potassium: 21
-    vitE: 17
+    vitE: 18
     magnesium: 16
     selenium: 14
     thiamin: 13

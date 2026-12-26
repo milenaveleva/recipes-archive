@@ -77,7 +77,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 150 g mozzarella
@@ -106,7 +106,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp dried oregano
@@ -121,24 +121,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2714
-    protein_g: 26.3
+    energyKcal: 635
+    energyKj: 2656
+    protein_g: 25.8
     fat_g: 24.2
-    satFat_g: 9.3
-    carbs_g: 83.4
-    fiber_g: 11
-    sugar_g: 3.5
-    sodium_mg: 433
-    availableCarb_g: 72.4
+    satFat_g: 9.5
+    carbs_g: 83.7
+    fiber_g: 10.8
+    sugar_g: 4
+    sodium_mg: 432
+    availableCarb_g: 73
   glycemic:
-    gi: 65
+    gi: 64
     gl: 47
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 60
   nutriScore:
     grade: B
     points: 2
@@ -146,26 +146,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.5
-    nr: 35.8
-    lim: 10.3
+    nrf: 27.1
+    nr: 37.8
+    lim: 10.7
     penalties:
-      satFat: 7.2
+      satFat: 7.5
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "durum wheat semolina"
-        pct: 20
+        pct: 21
       - name: "mozzarella"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,14 +182,14 @@ nutrition:
     folate: 30
     riboflavin: 26
     calcium: 24
+    vitC: 23
     vitB6: 22
-    iron: 22
-    vitC: 20
+    iron: 21
+    vitE: 20
     vitK: 20
-    vitE: 16
+    vitA: 17
     pantothenicAcid: 16
     vitB12: 15
-    vitA: 14
     potassium: 14
   processing:
     minimallyProcessedPct: 77.6
@@ -200,15 +200,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.354
+    load: 5.36
     ratios:
-      oligos: 4.69
+      oligos: 4.696
       fructose: 1.329
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.057
-      gos_g: 0.347
+      gos_g: 0.348
       excessFructose_g: 0.199
       lactose_g: 0
       sorbitol_g: 0
@@ -221,6 +221,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

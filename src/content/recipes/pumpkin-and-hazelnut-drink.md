@@ -76,16 +76,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 577
+    energyKcal: 142
+    energyKj: 594
     protein_g: 2.8
     fat_g: 6.3
     satFat_g: 0.6
-    carbs_g: 19.4
+    carbs_g: 19
     fiber_g: 1.1
-    sugar_g: 10.7
+    sugar_g: 10.6
     sodium_mg: 45
-    availableCarb_g: 18.3
+    availableCarb_g: 17.9
   glycemic:
     gi: 64
     gl: 12
@@ -107,21 +107,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 54.3
-    lim: 9.5
+    nrf: 43.4
+    nr: 52.6
+    lim: 9.3
     penalties:
-      satFat: 2.2
-      freeSugar: 6
+      satFat: 2.1
+      freeSugar: 5.8
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 41
+        pct: 40
       - name: "plain hazelnut butter"
-        pct: 36
+        pct: 37
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,24 +131,24 @@ nutrition:
     vitE: 15
     thiamin: 10
   processing:
-    minimallyProcessedPct: 58.8
-    ultraProcessedPct: 41.2
+    minimallyProcessedPct: 59.9
+    ultraProcessedPct: 40.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.558
+    load: 5.358
     ratios:
       oligos: 0.881
-      fructose: 1.73
+      fructose: 2.53
       polyols: 2.387
       lactose: 0
     perServing:
       fructan_g: 0.169
       gos_g: 0.06
-      excessFructose_g: 0.259
+      excessFructose_g: 0.379
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.477
@@ -158,6 +158,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

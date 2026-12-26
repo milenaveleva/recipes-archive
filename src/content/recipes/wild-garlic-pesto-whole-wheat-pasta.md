@@ -69,8 +69,8 @@ ingredients:
     quantity: 6.5
     unit: tbsp
     item: olive oil
-    grams: 91.3
-    fdcId: 171413
+    grams: 87.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 320 g dry whole-wheat pasta
@@ -127,7 +127,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -139,19 +139,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1152
-    energyKj: 4821
-    protein_g: 47.8
-    fat_g: 77.4
-    satFat_g: 19.5
-    carbs_g: 75.6
-    fiber_g: 10.3
-    sugar_g: 6.4
-    sodium_mg: 1301
-    availableCarb_g: 65.3
+    energyKcal: 1146
+    energyKj: 4796
+    protein_g: 47.5
+    fat_g: 76.5
+    satFat_g: 19.8
+    carbs_g: 72.1
+    fiber_g: 10.2
+    sugar_g: 6.1
+    sodium_mg: 1300
+    availableCarb_g: 61.9
   glycemic:
     gi: 45
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
@@ -171,11 +171,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 36
-    lim: 13.4
+    nrf: 22.8
+    nr: 36.3
+    lim: 13.6
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 0
       sodium: 4.9
     coverage: 1
@@ -183,26 +183,26 @@ nutrition:
       - name: "whole-wheat pasta"
         pct: 24
       - name: "olive oil"
-        pct: 18
+        pct: 17
       - name: "pine nuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 226
     selenium: 152
-    vitK: 123
+    vitK: 122
     copper: 101
     phosphorus: 82
     calcium: 77
-    vitE: 71
+    vitE: 74
     zinc: 64
     magnesium: 51
     niacin: 38
     riboflavin: 37
     vitB6: 37
     thiamin: 32
-    iron: 31
+    iron: 30
     vitA: 27
     pantothenicAcid: 26
     vitB12: 24
@@ -211,24 +211,24 @@ nutrition:
     vitC: 12
   processing:
     minimallyProcessedPct: 63.1
-    ultraProcessedPct: 9.9
+    ultraProcessedPct: 10
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.581
+    load: 32.862
     ratios:
       oligos: 32.15
       fructose: 0.749
       polyols: 0
-      lactose: 0.112
+      lactose: 0.675
     perServing:
       fructan_g: 6.076
       gos_g: 0.471
       excessFructose_g: 0.112
-      lactose_g: 0.112
+      lactose_g: 0.675
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -242,6 +242,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

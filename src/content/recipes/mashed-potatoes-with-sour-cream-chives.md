@@ -53,19 +53,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 97
-    energyKj: 405
-    protein_g: 3
+    energyKcal: 88
+    energyKj: 368
+    protein_g: 2.9
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 21
-    fiber_g: 1.6
-    sugar_g: 0.8
+    carbs_g: 19
+    fiber_g: 1.5
+    sugar_g: 0.7
     sodium_mg: 11
-    availableCarb_g: 19.4
+    availableCarb_g: 17.5
   glycemic:
     gi: 72
-    gl: 14
+    gl: 13
     giBand: high
     glBand: medium
     glBasis: portion
@@ -85,9 +85,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 43.3
-    lim: 0.8
+    nrf: 46.1
+    nr: 47
+    lim: 0.9
     penalties:
       satFat: 0.3
       freeSugar: 0
@@ -104,8 +104,8 @@ nutrition:
     vitB6: 22
     copper: 14
   processing:
-    minimallyProcessedPct: 93.1
-    ultraProcessedPct: 6.9
+    minimallyProcessedPct: 92.9
+    ultraProcessedPct: 7.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

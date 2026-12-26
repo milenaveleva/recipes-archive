@@ -88,7 +88,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 98
-    energyKj: 412
+    energyKj: 409
     protein_g: 2.7
     fat_g: 0.5
     satFat_g: 0.1
@@ -119,19 +119,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.5
-    nr: 77.4
-    lim: 18.9
+    nrf: 59
+    nr: 78.1
+    lim: 19.1
     penalties:
       satFat: 0.5
-      freeSugar: 18.1
-      sodium: 0.3
+      freeSugar: 18.2
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "eggplant"
-        pct: 57
+        pct: 53
       - name: "raw honey"
-        pct: 32
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,26 +143,26 @@ nutrition:
     folate: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.515
+    load: 5.277
     ratios:
       oligos: 2.727
       fructose: 3.903
-      polyols: 1.248
+      polyols: 0.011
       lactose: 0
     perServing:
       fructan_g: 0.528
       gos_g: 0.017
       excessFructose_g: 0.586
       lactose_g: 0
-      sorbitol_g: 0.25
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

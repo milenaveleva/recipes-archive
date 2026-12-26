@@ -77,8 +77,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 880
+    energyKcal: 223
+    energyKj: 935
     protein_g: 11.4
     fat_g: 16.9
     satFat_g: 2.9
@@ -107,13 +107,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 71.2
-    nr: 78.9
-    lim: 7.7
+    nrf: 67
+    nr: 74.2
+    lim: 7.2
     penalties:
-      satFat: 6.9
+      satFat: 6.5
       freeSugar: 0.3
       sodium: 0.5
     coverage: 1
@@ -121,7 +121,7 @@ nutrition:
       - name: "pumpkin seeds"
         pct: 86
       - name: "marinated artichoke hearts"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -149,14 +149,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.836
+    load: 13.799
     ratios:
-      oligos: 13.605
+      oligos: 13.567
       fructose: 0.463
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.205
+      fructan_g: 2.197
       gos_g: 0.694
       excessFructose_g: 0.069
       lactose_g: 0

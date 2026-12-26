@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp garam masala
@@ -150,24 +150,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2888
-    protein_g: 18.9
-    fat_g: 21.4
-    satFat_g: 9.6
-    carbs_g: 112.8
-    fiber_g: 12.4
-    sugar_g: 13.3
+    energyKcal: 674
+    energyKj: 2822
+    protein_g: 18.3
+    fat_g: 21.1
+    satFat_g: 9.7
+    carbs_g: 109
+    fiber_g: 12.3
+    sugar_g: 13
     sodium_mg: 232
-    availableCarb_g: 100.4
+    availableCarb_g: 96.7
   glycemic:
     gi: 53
-    gl: 53
+    gl: 51
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: B
     points: 1
@@ -182,26 +182,26 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.3
-    nr: 34.7
-    lim: 8.4
+    nrf: 26.5
+    nr: 35.1
+    lim: 8.7
     penalties:
-      satFat: 6.9
+      satFat: 7.2
       freeSugar: 0
       sodium: 1.5
     coverage: 0.92
     energySources:
       - name: "brown basmati rice"
-        pct: 41
+        pct: 40
       - name: "chickpeas"
-        pct: 20
+        pct: 19
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 156
-    copper: 87
+    copper: 88
     niacin: 52
     magnesium: 43
     iron: 42
@@ -213,13 +213,13 @@ nutrition:
     zinc: 28
     selenium: 27
     vitK: 24
-    vitE: 22
     potassium: 22
+    vitE: 21
     vitC: 18
     riboflavin: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 73.3
+    minimallyProcessedPct: 71.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,16 +227,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.91
+    load: 11.95
     ratios:
-      oligos: 10.84
-      fructose: 2.14
-      polyols: 0
+      oligos: 10.896
+      fructose: 2.107
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.942
-      gos_g: 0.628
-      excessFructose_g: 0.321
+      gos_g: 0.645
+      excessFructose_g: 0.316
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

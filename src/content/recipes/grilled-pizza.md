@@ -42,7 +42,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 363 g brown rice flour
@@ -111,7 +111,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 200 g Fontina cheese, shredded
@@ -141,7 +141,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: 15 g basil leaves, fresh
@@ -156,11 +156,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1442
-    protein_g: 11.2
+    energyKcal: 346
+    energyKj: 1446
+    protein_g: 10.8
     fat_g: 17.6
-    satFat_g: 6.2
+    satFat_g: 6.4
     carbs_g: 37.7
     fiber_g: 3.4
     sugar_g: 3.8
@@ -176,30 +176,30 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 21.8
+    nrf: 21.6
     nr: 36.1
-    lim: 14.3
+    lim: 14.5
     penalties:
-      satFat: 9.1
+      satFat: 9.2
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 39
       - name: "Fontina cheese"
-        pct: 24
+        pct: 23
       - name: "garlic-infused olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -211,7 +211,7 @@ nutrition:
     thiamin: 23
     niacin: 22
     calcium: 21
-    vitE: 18
+    vitE: 19
     phosphorus: 18
     zinc: 17
     pantothenicAcid: 16
@@ -221,7 +221,7 @@ nutrition:
     riboflavin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 63.1
+    minimallyProcessedPct: 63.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -229,15 +229,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.796
+    load: 1.797
     ratios:
-      oligos: 0.124
+      oligos: 0.126
       fructose: 1.648
       polyols: 0
       lactose: 0.172
     perServing:
       fructan_g: 0.009
-      gos_g: 0.023
+      gos_g: 0.024
       excessFructose_g: 0.247
       lactose_g: 0.172
       sorbitol_g: 0
@@ -248,8 +248,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -92,8 +92,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1061
+    energyKcal: 271
+    energyKj: 1134
     protein_g: 5.2
     fat_g: 0.9
     satFat_g: 0.2
@@ -117,26 +117,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 9
     band: excellent
-    nrf: 92.6
-    nr: 100.4
-    lim: 7.8
+    nrf: 86.5
+    nr: 93.8
+    lim: 7.3
     penalties:
       satFat: 0.3
-      freeSugar: 7
+      freeSugar: 6.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "Medjool dates"
         pct: 52
       - name: "sun-dried tomatoes"
-        pct: 20
+        pct: 21
       - name: "raw honey"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

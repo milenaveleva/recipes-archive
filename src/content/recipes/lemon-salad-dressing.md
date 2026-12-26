@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 ml fresh lemon juice
@@ -51,15 +51,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 681
+    energyKcal: 167
+    energyKj: 697
     protein_g: 0.1
     fat_g: 18.1
-    satFat_g: 2.5
+    satFat_g: 2.8
     carbs_g: 0.8
     fiber_g: 0.1
     sugar_g: 0.3
-    sodium_mg: 20
+    sodium_mg: 19
     availableCarb_g: 0.7
   glycemic:
     gi: 15
@@ -71,33 +71,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: 6.2
-    nr: 14.8
-    lim: 8.5
+    nrf: 6.5
+    nr: 15.7
+    lim: 9.2
     penalties:
-      satFat: 7.7
+      satFat: 8.4
       freeSugar: 0.3
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 98
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 17
+    vitE: 20
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -107,7 +107,7 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.037
+    load: 0.038
     ratios:
       oligos: 0.018
       fructose: 0.028
@@ -125,6 +125,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

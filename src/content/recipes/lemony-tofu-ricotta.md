@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp nutritional yeast
@@ -55,7 +55,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -71,16 +71,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 664
+    energyKcal: 168
+    energyKj: 705
     protein_g: 15.1
     fat_g: 10.9
-    satFat_g: 1.5
+    satFat_g: 1.6
     carbs_g: 3.7
     fiber_g: 2.3
     sugar_g: 1.4
-    sodium_mg: 14
-    availableCarb_g: 1.5
+    sodium_mg: 13
+    availableCarb_g: 1.4
   glycemic:
     gi: 14
     gl: 0
@@ -91,7 +91,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -9
+    points: -8
     category: general
     version: "2023"
     coverage: 1
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.8
-    nr: 77.4
-    lim: 5.6
+    nrf: 67.6
+    nr: 73.1
+    lim: 5.5
     penalties:
-      satFat: 4.9
-      freeSugar: 0.4
-      sodium: 0.4
+      satFat: 4.8
+      freeSugar: 0.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 77
+        pct: 78
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,7 +128,7 @@ nutrition:
     zinc: 13
     magnesium: 12
   processing:
-    minimallyProcessedPct: 22.8
+    minimallyProcessedPct: 22.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -136,15 +136,15 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.714
+    load: 0.715
     ratios:
-      oligos: 0.637
-      fructose: 0.154
+      oligos: 0.638
+      fructose: 0.155
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.043
-      gos_g: 0.145
+      gos_g: 0.146
       excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0
@@ -154,8 +154,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

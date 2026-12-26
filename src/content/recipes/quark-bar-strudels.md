@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 75
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g honey
@@ -52,11 +52,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1408
+    energyKcal: 336
+    energyKj: 1404
     protein_g: 10.8
     fat_g: 17.4
-    satFat_g: 6.3
+    satFat_g: 6.5
     carbs_g: 34.4
     fiber_g: 0.7
     sugar_g: 18
@@ -84,16 +84,16 @@ nutrition:
     score: 1
     band: poor
     nrf: -9.7
-    nr: 12.5
-    lim: 22.2
+    nr: 12.9
+    lim: 22.5
     penalties:
-      satFat: 9.4
-      freeSugar: 10.5
+      satFat: 9.6
+      freeSugar: 10.6
       sodium: 2.3
     coverage: 0.55
     energySources:
       - name: "poppy seed quark bars"
-        pct: 43
+        pct: 42
       - name: "filo pastry"
         pct: 25
       - name: "extra virgin olive oil"
@@ -102,9 +102,10 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 12
+    vitE: 10
   processing:
-    minimallyProcessedPct: 56.9
-    ultraProcessedPct: 43.1
+    minimallyProcessedPct: 58.4
+    ultraProcessedPct: 41.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -130,6 +131,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

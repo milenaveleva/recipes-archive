@@ -29,7 +29,7 @@ ingredients:
     note: in total
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp smoked paprika
@@ -111,7 +111,7 @@ ingredients:
     note: for the confit
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.05
     cooking: baked
@@ -212,19 +212,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1068
-    energyKj: 4467
-    protein_g: 51.2
+    energyKcal: 1052
+    energyKj: 4403
+    protein_g: 50.2
     fat_g: 52
-    satFat_g: 18.3
+    satFat_g: 18.7
     carbs_g: 103.8
     fiber_g: 15.7
     sugar_g: 17.7
     sodium_mg: 628
-    availableCarb_g: 87.5
+    availableCarb_g: 87.9
   glycemic:
     gi: 60
-    gl: 52
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: meal
@@ -244,17 +244,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.1
+    nrf: 23.8
     nr: 37
-    lim: 12.9
+    lim: 13.2
     penalties:
-      satFat: 8.6
-      freeSugar: 1.7
+      satFat: 8.9
+      freeSugar: 1.8
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 19
       - name: "gouda"
@@ -273,15 +273,15 @@ nutrition:
     calcium: 53
     thiamin: 52
     magnesium: 50
-    iron: 48
+    iron: 47
     vitB12: 46
     choline: 42
     vitB6: 39
-    vitE: 34
+    vitE: 31
     potassium: 30
     folate: 25
     vitA: 20
-    vitK: 20
+    vitK: 19
     vitD: 11
   processing:
     minimallyProcessedPct: 88.4
@@ -292,19 +292,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.528
+    load: 18.162
     ratios:
-      oligos: 13.049
+      oligos: 13.051
       fructose: 4.005
-      polyols: 0.766
-      lactose: 4.186
+      polyols: 0.916
+      lactose: 5.3
     perServing:
       fructan_g: 2.704
       gos_g: 0.41
       excessFructose_g: 0.601
-      lactose_g: 4.186
+      lactose_g: 5.3
       sorbitol_g: 0.066
-      mannitol_g: 0.24
+      mannitol_g: 0.3
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

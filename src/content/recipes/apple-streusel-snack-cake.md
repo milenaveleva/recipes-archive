@@ -42,7 +42,7 @@ ingredients:
     item: olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp brown rice flour
@@ -101,7 +101,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 149 g honey
@@ -155,11 +155,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
+    energyKcal: 162
+    energyKj: 676
     protein_g: 2.1
     fat_g: 8
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 21
     fiber_g: 1.2
     sugar_g: 10.7
@@ -174,8 +174,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -186,46 +186,46 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.6
-    nr: 17.9
-    lim: 17.3
+    nrf: 0.7
+    nr: 17.8
+    lim: 17.1
     penalties:
-      satFat: 3.4
-      freeSugar: 11.7
-      sodium: 2.2
+      satFat: 3.6
+      freeSugar: 11.4
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 27
       - name: "brown rice flour"
-        pct: 27
+        pct: 26
       - name: "honey"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 29
   processing:
-    minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 2.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.863
+    load: 6.942
     ratios:
       oligos: 0.202
       fructose: 6.578
-      polyols: 0.175
+      polyols: 0.254
       lactose: 0.018
     perServing:
       fructan_g: 0.022
       gos_g: 0.039
       excessFructose_g: 0.987
       lactose_g: 0.018
-      sorbitol_g: 0.035
+      sorbitol_g: 0.051
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
@@ -237,6 +237,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

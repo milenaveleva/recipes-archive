@@ -70,7 +70,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove fresh garlic
@@ -92,27 +92,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 759
-    energyKj: 3176
+    energyKcal: 765
+    energyKj: 3200
     protein_g: 29.9
     fat_g: 42.4
-    satFat_g: 12.9
-    carbs_g: 73.2
+    satFat_g: 13.2
+    carbs_g: 70.6
     fiber_g: 9.1
-    sugar_g: 4.8
+    sugar_g: 4.7
     sodium_mg: 466
-    availableCarb_g: 64
+    availableCarb_g: 61.5
   glycemic:
-    gi: 44
-    gl: 28
+    gi: 43
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -124,17 +124,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.6
+    nrf: 26.5
     nr: 37.9
-    lim: 11.3
+    lim: 11.4
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 0.1
-      sodium: 2.7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 37
+        pct: 36
       - name: "ricotta cheese"
         pct: 20
       - name: "extra virgin olive oil"
@@ -145,7 +145,7 @@ nutrition:
     manganese: 176
     selenium: 133
     copper: 72
-    vitK: 63
+    vitK: 62
     phosphorus: 51
     vitB12: 47
     riboflavin: 45
@@ -153,35 +153,35 @@ nutrition:
     zinc: 44
     magnesium: 43
     niacin: 35
+    vitE: 30
     pantothenicAcid: 30
-    vitE: 28
     thiamin: 26
     vitA: 25
     folate: 25
-    iron: 24
     vitB6: 23
+    iron: 23
     vitC: 18
     potassium: 14
   processing:
-    minimallyProcessedPct: 69.3
+    minimallyProcessedPct: 69.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.401
+    load: 3.476
     ratios:
       oligos: 2.992
       fructose: 0.517
       polyols: 0
-      lactose: 0.3
+      lactose: 0.45
     perServing:
       fructan_g: 0.591
       gos_g: 0.1
       excessFructose_g: 0.078
-      lactose_g: 0.3
+      lactose_g: 0.45
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -195,6 +195,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

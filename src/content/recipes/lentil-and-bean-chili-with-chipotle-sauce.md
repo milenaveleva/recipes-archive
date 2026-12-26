@@ -171,29 +171,29 @@ ingredients:
     item: coriander
     note: chopped
     grams: 4
-    fdcId: 92006194
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1793
-    protein_g: 31
-    fat_g: 3.3
-    satFat_g: 0.4
-    carbs_g: 73.5
-    fiber_g: 14.8
-    sugar_g: 9.2
+    energyKcal: 404
+    energyKj: 1690
+    protein_g: 30.5
+    fat_g: 3.2
+    satFat_g: 0.3
+    carbs_g: 70.6
+    fiber_g: 14.4
+    sugar_g: 9.1
     sodium_mg: 824
-    availableCarb_g: 58.7
+    availableCarb_g: 56.2
   glycemic:
     gi: 34
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -3
@@ -201,67 +201,68 @@ nutrition:
     version: "2023"
     coverage: 0.79
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 7
     band: high
-    nrf: 50.2
-    nr: 59.3
-    lim: 9.1
+    nrf: 52.2
+    nr: 61.8
+    lim: 9.6
     penalties:
       satFat: 0.5
       freeSugar: 0.2
-      sodium: 8.4
+      sodium: 8.9
     coverage: 0.79
     energySources:
       - name: "green lentils"
         pct: 39
       - name: "kidney beans"
-        pct: 34
+        pct: 32
       - name: "pea protein powder"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 67
-    copper: 66
+    copper: 65
     thiamin: 60
     folate: 51
-    iron: 48
-    vitK: 43
+    iron: 47
+    vitK: 45
     phosphorus: 28
-    zinc: 28
+    zinc: 27
     vitB6: 26
-    magnesium: 24
     potassium: 24
+    magnesium: 23
     pantothenicAcid: 21
     riboflavin: 20
     niacin: 15
     vitC: 14
     choline: 14
-    calcium: 12
+    calcium: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 82.5
-    ultraProcessedPct: 9.2
+    minimallyProcessedPct: 80.2
+    ultraProcessedPct: 10
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.371
+    load: 14.359
     ratios:
-      oligos: 13.655
-      fructose: 1.337
+      oligos: 13.64
+      fructose: 1.342
       polyols: 0.095
       lactose: 0
     perServing:
       fructan_g: 2.305
-      gos_g: 0.986
-      excessFructose_g: 0.2
+      gos_g: 0.983
+      excessFructose_g: 0.201
       lactose_g: 0
       sorbitol_g: 0.019
       mannitol_g: 0
@@ -269,7 +270,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

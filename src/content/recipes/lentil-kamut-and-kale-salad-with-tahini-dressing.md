@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -187,24 +187,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1930
-    protein_g: 21.8
+    energyKcal: 463
+    energyKj: 1936
+    protein_g: 21.4
     fat_g: 19.1
     satFat_g: 2.6
-    carbs_g: 61.8
-    fiber_g: 17.3
+    carbs_g: 60
+    fiber_g: 17.1
     sugar_g: 8.2
-    sodium_mg: 146
-    availableCarb_g: 44.6
+    sodium_mg: 145
+    availableCarb_g: 42.9
   glycemic:
     gi: 44
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 4
+    measuredGiPct: 5
   nutriScore:
     grade: A
     points: -5
@@ -219,21 +219,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.1
-    nr: 68.6
+    nrf: 61.5
+    nr: 68
     lim: 6.5
     penalties:
       satFat: 3.8
-      freeSugar: 1.4
+      freeSugar: 1.3
       sodium: 1.4
     coverage: 0.74
     energySources:
       - name: "tahini"
         pct: 25
       - name: "khorasan wheat (kamut)"
-        pct: 23
+        pct: 22
       - name: "French green lentils"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -252,6 +252,7 @@ nutrition:
     folate: 22
     potassium: 20
     calcium: 18
+    selenium: 17
     vitA: 14
     pantothenicAcid: 14
   processing:
@@ -263,16 +264,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.414
+    load: 12.418
     ratios:
       oligos: 11.386
-      fructose: 1.664
-      polyols: 0.39
+      fructose: 1.671
+      polyols: 0.391
       lactose: 0.002
     perServing:
       fructan_g: 2.002
       gos_g: 0.732
-      excessFructose_g: 0.25
+      excessFructose_g: 0.251
       lactose_g: 0.002
       sorbitol_g: 0.078
       mannitol_g: 0
@@ -285,7 +286,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

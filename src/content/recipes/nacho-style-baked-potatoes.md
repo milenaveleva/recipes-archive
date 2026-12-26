@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 avocado, diced
@@ -102,7 +102,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -137,13 +137,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 738
-    energyKj: 3087
+    energyKcal: 739
+    energyKj: 3091
     protein_g: 17.2
     fat_g: 26.6
-    satFat_g: 4.6
-    carbs_g: 115.7
-    fiber_g: 17.7
+    satFat_g: 4.7
+    carbs_g: 117.1
+    fiber_g: 19.1
     sugar_g: 12.4
     sodium_mg: 46
     availableCarb_g: 98
@@ -169,21 +169,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.2
-    nr: 57.9
-    lim: 3.6
+    nrf: 54.8
+    nr: 58.5
+    lim: 3.7
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 54
+        pct: 53
       - name: "avocado"
-        pct: 16
+        pct: 17
       - name: "raw cashews"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -201,8 +201,8 @@ nutrition:
     phosphorus: 40
     iron: 35
     zinc: 31
+    vitE: 24
     riboflavin: 24
-    vitE: 23
     choline: 16
     selenium: 12
   processing:
@@ -233,6 +233,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

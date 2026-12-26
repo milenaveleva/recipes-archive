@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 150
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp baking powder
@@ -102,24 +102,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1294
-    protein_g: 9.6
-    fat_g: 10
+    energyKcal: 304
+    energyKj: 1271
+    protein_g: 9.3
+    fat_g: 9.8
     satFat_g: 2.1
-    carbs_g: 48.3
-    fiber_g: 4.9
-    sugar_g: 13.6
+    carbs_g: 47
+    fiber_g: 4.7
+    sugar_g: 13.5
     sodium_mg: 166
-    availableCarb_g: 43.4
+    availableCarb_g: 42.3
   glycemic:
     gi: 58
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: C
     points: 3
@@ -133,31 +133,35 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.5
-    nr: 35.5
-    lim: 12
+    nrf: 22.8
+    nr: 34.9
+    lim: 12.2
     penalties:
       satFat: 3.5
-      freeSugar: 6.2
-      sodium: 2.3
+      freeSugar: 6.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 31
+        pct: 29
       - name: "whole-grain spelt flour"
         pct: 25
-      - name: "sunflower oil"
+      - name: "honey"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    phosphorus: 18
+    manganese: 33
+    phosphorus: 24
     vitE: 17
-    magnesium: 16
+    magnesium: 15
     calcium: 14
-    iron: 14
-    selenium: 11
+    selenium: 14
+    iron: 13
+    copper: 13
+    pantothenicAcid: 11
     riboflavin: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 98.5
     ultraProcessedPct: 1.5
@@ -167,15 +171,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.433
+    load: 5.452
     ratios:
-      oligos: 1.589
+      oligos: 1.625
       fructose: 4.146
       polyols: 0
       lactose: 0.985
     perServing:
-      fructan_g: 0.302
-      gos_g: 0.175
+      fructan_g: 0.315
+      gos_g: 0.173
       excessFructose_g: 0.622
       lactose_g: 0.985
       sorbitol_g: 0
@@ -186,6 +190,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -196,6 +201,7 @@ nutrition:
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

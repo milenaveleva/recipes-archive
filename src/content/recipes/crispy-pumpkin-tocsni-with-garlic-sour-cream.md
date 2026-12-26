@@ -70,7 +70,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.3
+    eatenFraction: 0.823
     cooking: fried
   - raw: 1 tsp salt
     group: Fritters
@@ -123,11 +123,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1218
-    protein_g: 11.7
-    fat_g: 11.5
-    satFat_g: 1.8
+    energyKcal: 398
+    energyKj: 1667
+    protein_g: 11.6
+    fat_g: 23.5
+    satFat_g: 3
     carbs_g: 37.7
     fiber_g: 5.2
     sugar_g: 5.5
@@ -143,42 +143,42 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 73.7
-    nr: 86.4
-    lim: 12.7
+    nrf: 57.3
+    nr: 68.2
+    lim: 10.8
     penalties:
-      satFat: 3.1
+      satFat: 3.8
       freeSugar: 0
-      sodium: 9.6
+      sodium: 7
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 21
+        pct: 43
       - name: "potatoes"
-        pct: 20
+        pct: 14
       - name: "whole-wheat flour"
-        pct: 19
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 67
-    vitK: 62
+    vitK: 63
+    vitE: 53
     manganese: 52
     copper: 51
     vitC: 39
-    vitE: 33
     vitB6: 25
     riboflavin: 24
     selenium: 24
@@ -193,24 +193,24 @@ nutrition:
     niacin: 15
     folate: 15
   processing:
-    minimallyProcessedPct: 88.5
-    ultraProcessedPct: 11.5
+    minimallyProcessedPct: 92.1
+    ultraProcessedPct: 7.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.58
+    load: 10.58
     ratios:
       oligos: 4.991
-      fructose: 0.049
+      fructose: 2.049
       polyols: 5.969
       lactose: 0.135
     perServing:
       fructan_g: 0.857
       gos_g: 0.281
-      excessFructose_g: 0.007
+      excessFructose_g: 0.307
       lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 1.194
@@ -218,12 +218,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

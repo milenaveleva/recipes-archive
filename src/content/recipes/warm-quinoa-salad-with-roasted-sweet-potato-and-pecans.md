@@ -86,7 +86,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 480 g quinoa, dry
@@ -133,7 +133,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 36
     milliliters: 39.4363956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp Dijon mustard
@@ -176,19 +176,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 599
-    energyKj: 2505
-    protein_g: 15.2
-    fat_g: 20.1
-    satFat_g: 2.4
-    carbs_g: 95.3
-    fiber_g: 10.5
-    sugar_g: 14.8
+    energyKcal: 584
+    energyKj: 2443
+    protein_g: 14.7
+    fat_g: 19.7
+    satFat_g: 2.5
+    carbs_g: 92.2
+    fiber_g: 10.3
+    sugar_g: 14.6
     sodium_mg: 524
-    availableCarb_g: 84.8
+    availableCarb_g: 81.9
   glycemic:
     gi: 50
-    gl: 42
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
@@ -196,7 +196,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -208,19 +208,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 49
-    lim: 6.4
+    nrf: 43.5
+    nr: 50.1
+    lim: 6.6
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.6
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 48
+        pct: 46
       - name: "sweet potatoes"
-        pct: 24
+        pct: 25
       - name: "pecans"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -238,14 +238,14 @@ nutrition:
     vitC: 31
     folate: 31
     riboflavin: 29
-    vitE: 25
+    vitE: 26
     potassium: 25
     iron: 24
     selenium: 16
     niacin: 15
     choline: 15
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -253,15 +253,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.743
+    load: 10.748
     ratios:
-      oligos: 10.02
+      oligos: 10.025
       fructose: 1.187
       polyols: 0.26
       lactose: 0
     perServing:
       fructan_g: 1.864
-      gos_g: 0.274
+      gos_g: 0.275
       excessFructose_g: 0.178
       lactose_g: 0
       sorbitol_g: 0.029

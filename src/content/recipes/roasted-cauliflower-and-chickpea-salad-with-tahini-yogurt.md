@@ -39,9 +39,9 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37
+    grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2½ tsp ground cumin
@@ -149,16 +149,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1894
-    protein_g: 18.2
-    fat_g: 25.2
-    satFat_g: 3.6
-    carbs_g: 44.8
+    energyKcal: 457
+    energyKj: 1911
+    protein_g: 18.1
+    fat_g: 26.1
+    satFat_g: 3.9
+    carbs_g: 43.9
     fiber_g: 11
-    sugar_g: 13.8
+    sugar_g: 13.6
     sodium_mg: 46
-    availableCarb_g: 31.6
+    availableCarb_g: 30.7
   glycemic:
     gi: 38
     gl: 12
@@ -166,7 +166,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -5
@@ -181,21 +181,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.6
-    nr: 60.2
-    lim: 4.5
+    nrf: 55.2
+    nr: 60
+    lim: 4.8
     penalties:
-      satFat: 4
+      satFat: 4.2
       freeSugar: 0.1
       sodium: 0.4
     coverage: 0.98
     energySources:
       - name: "chickpeas"
-        pct: 30
+        pct: 28
+      - name: "extra virgin olive oil"
+        pct: 20
       - name: "tahini"
         pct: 19
-      - name: "extra virgin olive oil"
-        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -208,8 +208,8 @@ nutrition:
     pantothenicAcid: 33
     riboflavin: 29
     vitB6: 29
+    vitE: 28
     phosphorus: 28
-    vitE: 26
     zinc: 24
     iron: 22
     magnesium: 22
@@ -217,6 +217,7 @@ nutrition:
     potassium: 20
     niacin: 16
     calcium: 14
+    selenium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -226,17 +227,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.764
+    load: 27.949
     ratios:
-      oligos: 6.099
-      fructose: 3.26
+      oligos: 6.11
+      fructose: 3.266
       polyols: 21.128
-      lactose: 0.652
+      lactose: 1
     perServing:
-      fructan_g: 1.023
+      fructan_g: 1.025
       gos_g: 0.59
-      excessFructose_g: 0.489
-      lactose_g: 0.652
+      excessFructose_g: 0.49
+      lactose_g: 1
       sorbitol_g: 0
       mannitol_g: 4.226
     method: FODMAP v1 (Varney 2017 cut-offs)

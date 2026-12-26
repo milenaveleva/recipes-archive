@@ -46,8 +46,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 921
+    energyKcal: 229
+    energyKj: 959
     protein_g: 2.7
     fat_g: 7
     satFat_g: 4.3
@@ -75,21 +75,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 48.1
-    nr: 66.3
-    lim: 18.2
+    score: 6
+    band: moderate
+    nrf: 46.2
+    nr: 63.6
+    lim: 17.5
     penalties:
-      satFat: 9.9
-      freeSugar: 7.9
+      satFat: 9.5
+      freeSugar: 7.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "ripe pineapple"
-        pct: 51
+        pct: 52
       - name: "vanilla ice cream"
-        pct: 34
+        pct: 33
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

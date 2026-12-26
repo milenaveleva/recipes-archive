@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -105,11 +105,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2773
+    energyKcal: 651
+    energyKj: 2722
     protein_g: 37
     fat_g: 40.2
-    satFat_g: 16.2
+    satFat_g: 16.3
     carbs_g: 38.1
     fiber_g: 5.9
     sugar_g: 4.7
@@ -137,13 +137,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.7
-    nr: 40.3
-    lim: 25.6
+    nrf: 14.6
+    nr: 40.8
+    lim: 26.2
     penalties:
-      satFat: 12.2
+      satFat: 12.6
       freeSugar: 0.9
-      sodium: 12.5
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "sheep's curd cheese"
@@ -151,7 +151,7 @@ nutrition:
       - name: "slices whole-wheat milk bread"
         pct: 30
       - name: "eggs"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -168,7 +168,7 @@ nutrition:
     thiamin: 39
     calcium: 39
     copper: 37
-    vitE: 35
+    vitE: 34
     vitA: 32
     niacin: 29
     folate: 28
@@ -177,8 +177,8 @@ nutrition:
     vitD: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 36.3
-    ultraProcessedPct: 33.1
+    minimallyProcessedPct: 36.7
+    ultraProcessedPct: 32.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -203,6 +203,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

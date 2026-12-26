@@ -83,7 +83,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 15 g mint, fresh
@@ -146,7 +146,7 @@ ingredients:
     milliliters: 500
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.1
+    eatenFraction: 0.025
     cooking: fried
   - raw: 100 ml lukewarm water
     quantity: 100
@@ -160,19 +160,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 753
-    energyKj: 3150
-    protein_g: 27.3
-    fat_g: 24
-    satFat_g: 3
-    carbs_g: 113.5
+    energyKcal: 634
+    energyKj: 2654
+    protein_g: 26.7
+    fat_g: 11.6
+    satFat_g: 1.5
+    carbs_g: 109.4
     fiber_g: 7.2
-    sugar_g: 13.1
-    sodium_mg: 1835
-    availableCarb_g: 106.3
+    sugar_g: 13.3
+    sodium_mg: 1836
+    availableCarb_g: 102.2
   glycemic:
     gi: 49
-    gl: 52
+    gl: 50
     giBand: low
     glBand: high
     glBasis: meal
@@ -192,42 +192,43 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 42.7
-    lim: 14.7
+    nrf: 31.5
+    nr: 47.8
+    lim: 16.2
     penalties:
-      satFat: 2
-      freeSugar: 2.1
-      sodium: 10.6
-    coverage: 1
+      satFat: 1.2
+      freeSugar: 2.5
+      sodium: 12.6
+    coverage: 0.99
     energySources:
       - name: "brown rice noodles"
-        pct: 38
+        pct: 43
       - name: "rice paper wrappers"
-        pct: 16
-      - name: "sunflower oil"
-        pct: 14
+        pct: 18
+      - name: "unsalted roasted peanuts"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 97
-    vitE: 56
     vitA: 50
-    magnesium: 49
-    iron: 32
-    copper: 29
-    manganese: 29
+    magnesium: 50
+    iron: 33
+    vitE: 32
+    copper: 30
+    manganese: 30
     folate: 28
+    vitC: 24
     potassium: 20
-    vitC: 18
+    vitB6: 19
     niacin: 18
-    vitB6: 18
     thiamin: 16
     calcium: 16
     pantothenicAcid: 14
     riboflavin: 11
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,19 +236,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.837
+    load: 7.989
     ratios:
-      oligos: 5.917
-      fructose: 3.008
-      polyols: 0.833
+      oligos: 5.931
+      fructose: 3.024
+      polyols: 1.091
       lactose: 0
     perServing:
       fructan_g: 1.112
-      gos_g: 0.117
-      excessFructose_g: 0.451
+      gos_g: 0.119
+      excessFructose_g: 0.454
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.15
+      sorbitol_g: 0.042
+      mannitol_g: 0.394
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -255,11 +256,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

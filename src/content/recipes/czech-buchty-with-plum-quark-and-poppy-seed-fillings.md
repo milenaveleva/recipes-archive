@@ -40,9 +40,9 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 95 g honey
@@ -79,7 +79,7 @@ ingredients:
     note: for the tin and brushing
     grams: 200
     milliliters: 221.802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil, for brushing after baking
@@ -88,9 +88,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for brushing after baking
-    grams: 23
+    grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 250 g ground poppy seeds
@@ -127,9 +127,9 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 250 g quark (túró)
@@ -181,15 +181,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 687
-    energyKj: 2874
-    protein_g: 14.9
-    fat_g: 39.6
-    satFat_g: 6.6
+    energyKcal: 689
+    energyKj: 2882
+    protein_g: 14.8
+    fat_g: 39.8
+    satFat_g: 7.1
     carbs_g: 72.3
     fiber_g: 8.7
     sugar_g: 33.2
-    sodium_mg: 51
+    sodium_mg: 50
     availableCarb_g: 63.6
   glycemic:
     gi: 65
@@ -201,30 +201,30 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
     nrf: 26.4
-    nr: 40
-    lim: 13.6
+    nr: 40.3
+    lim: 13.9
     penalties:
-      satFat: 4.8
+      satFat: 5.2
       freeSugar: 8.4
       sodium: 0.3
     coverage: 0.89
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "whole-wheat flour"
-        pct: 22
+        pct: 21
       - name: "ground poppy seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -233,24 +233,24 @@ nutrition:
     manganese: 130
     vitC: 88
     copper: 63
+    vitE: 35
     thiamin: 34
     magnesium: 32
-    vitE: 31
     zinc: 31
     selenium: 31
     phosphorus: 30
     calcium: 27
     iron: 23
     niacin: 16
-    vitK: 14
+    vitK: 13
     riboflavin: 12
     folate: 12
     pantothenicAcid: 11
     vitB6: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 89.6
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 3.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -276,6 +276,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

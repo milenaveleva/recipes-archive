@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 36
-    energyKj: 149
+    energyKcal: 40
+    energyKj: 168
     protein_g: 0.6
     fat_g: 0.1
     satFat_g: 0
@@ -104,27 +104,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 24.8
-    nr: 58.6
-    lim: 33.8
+    nrf: 22
+    nr: 52
+    lim: 30
     penalties:
       satFat: 0.4
-      freeSugar: 32.5
-      sodium: 0.9
+      freeSugar: 28.8
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 60
+        pct: 58
       - name: "cucumber"
         pct: 32
       - name: "lime"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,14 +135,14 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.377
+    load: 1.161
     ratios:
       oligos: 0.026
-      fructose: 2.989
-      polyols: 0.375
+      fructose: 1.121
+      polyols: 0.027
       lactose: 0
     perServing:
       fructan_g: 0.005
@@ -150,14 +150,13 @@ nutrition:
       excessFructose_g: 0.448
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

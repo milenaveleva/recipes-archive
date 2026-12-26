@@ -40,7 +40,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 149 g honey
@@ -103,11 +103,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 909
+    energyKcal: 224
+    energyKj: 936
     protein_g: 4.6
     fat_g: 12.3
-    satFat_g: 2.2
+    satFat_g: 2.3
     carbs_g: 24.2
     fiber_g: 1.3
     sugar_g: 12
@@ -134,30 +134,30 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.3
-    nr: 21.4
-    lim: 15.2
+    nrf: 6.2
+    nr: 21.1
+    lim: 14.9
     penalties:
       satFat: 5.1
-      freeSugar: 9.7
+      freeSugar: 9.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 35
-      - name: "brown rice flour"
-        pct: 17
+        pct: 36
       - name: "olive oil"
         pct: 17
+      - name: "brown rice flour"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 29
+    vitE: 15
     niacin: 15
-    vitE: 14
     copper: 13
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 85.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,9 +183,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

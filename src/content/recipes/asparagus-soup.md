@@ -30,7 +30,7 @@ ingredients:
     quantity: 34
     item: green asparagus spears
     grams: 340
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: boiled
   - raw: 100 ml plant-based cooking cream
@@ -46,22 +46,22 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 52
-    fdcId: 171413
+    grams: 54
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 822
-    protein_g: 5.7
-    fat_g: 16.9
-    satFat_g: 2.3
-    carbs_g: 8.4
-    fiber_g: 4.5
-    sugar_g: 3.9
-    sodium_mg: 11
-    availableCarb_g: 3.8
+    energyKcal: 200
+    energyKj: 836
+    protein_g: 5
+    fat_g: 17.4
+    satFat_g: 2.6
+    carbs_g: 8
+    fiber_g: 4.1
+    sugar_g: 4
+    sodium_mg: 10
+    availableCarb_g: 3.7
   glycemic:
     gi: 10
     gl: 0
@@ -72,69 +72,70 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 59
-    nr: 64.9
-    lim: 6
+    nrf: 58
+    nr: 64.7
+    lim: 6.7
     penalties:
-      satFat: 5.7
+      satFat: 6.5
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 58
+        pct: 61
       - name: "plant-based cooking cream"
         pct: 19
       - name: "white asparagus"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 73
-    vitE: 34
-    copper: 34
-    thiamin: 22
-    riboflavin: 20
+    copper: 45
+    vitE: 40
+    iron: 24
+    thiamin: 21
+    riboflavin: 21
     folate: 20
-    iron: 20
-    vitC: 18
-    manganese: 16
+    manganese: 15
     niacin: 12
     vitB6: 11
-    potassium: 11
+    zinc: 11
+    vitA: 10
+    vitC: 10
   processing:
-    minimallyProcessedPct: 80.7
-    ultraProcessedPct: 19.3
+    minimallyProcessedPct: 80.8
+    ultraProcessedPct: 19.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.456
+    load: 22.968
     ratios:
-      oligos: 20.657
-      fructose: 4.617
-      polyols: 0.982
+      oligos: 20.03
+      fructose: 4.9
+      polyols: 0.975
       lactose: 0
     perServing:
-      fructan_g: 4.046
+      fructan_g: 3.921
       gos_g: 0.085
-      excessFructose_g: 0.693
+      excessFructose_g: 0.735
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.196
+      mannitol_g: 0.195
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

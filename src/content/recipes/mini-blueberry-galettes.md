@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 190 g whole-wheat flour
@@ -106,15 +106,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 426
-    energyKj: 1782
+    energyKj: 1781
     protein_g: 6.9
     fat_g: 23.8
-    satFat_g: 3.5
-    carbs_g: 49.1
+    satFat_g: 3.9
+    carbs_g: 49
     fiber_g: 5.8
     sugar_g: 17.7
-    sodium_mg: 5
-    availableCarb_g: 43.3
+    sodium_mg: 4
+    availableCarb_g: 43.2
   glycemic:
     gi: 64
     gl: 28
@@ -130,41 +130,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 23.4
-    lim: 9.1
+    nrf: 14.5
+    nr: 24.1
+    lim: 9.5
     penalties:
-      satFat: 4.1
+      satFat: 4.5
       freeSugar: 5
       sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 31
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 70
-    vitE: 26
+    vitE: 29
     copper: 24
-    vitK: 23
+    vitK: 22
     selenium: 20
     thiamin: 15
     niacin: 14
     magnesium: 13
     phosphorus: 13
     zinc: 13
-    iron: 11
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -193,6 +193,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

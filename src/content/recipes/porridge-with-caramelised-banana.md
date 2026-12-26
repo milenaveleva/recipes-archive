@@ -88,19 +88,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1404
-    protein_g: 8.4
-    fat_g: 7.5
-    satFat_g: 1.2
-    carbs_g: 62.2
-    fiber_g: 7.1
+    energyKcal: 329
+    energyKj: 1378
+    protein_g: 8.1
+    fat_g: 7
+    satFat_g: 1.1
+    carbs_g: 60.6
+    fiber_g: 6.9
     sugar_g: 19.4
     sodium_mg: 39
-    availableCarb_g: 55.1
+    availableCarb_g: 53.7
   glycemic:
     gi: 57
-    gl: 32
+    gl: 31
     giBand: medium
     glBand: high
     glBasis: portion
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 28.7
+    nrf: 21.3
+    nr: 28.8
     lim: 7.5
     penalties:
-      satFat: 1.8
-      freeSugar: 5.2
+      satFat: 1.7
+      freeSugar: 5.3
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 56
+        pct: 54
       - name: "oat milk"
         pct: 14
       - name: "banana"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -148,26 +148,26 @@ nutrition:
     zinc: 14
     iron: 13
   processing:
-    minimallyProcessedPct: 86.5
-    ultraProcessedPct: 13.5
+    minimallyProcessedPct: 86.2
+    ultraProcessedPct: 13.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.992
+    load: 5.028
     ratios:
       oligos: 2.648
       fructose: 3.668
-      polyols: 0
+      polyols: 0.036
       lactose: 0
     perServing:
       fructan_g: 0.486
-      gos_g: 0.223
+      gos_g: 0.224
       excessFructose_g: 0.55
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.007
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

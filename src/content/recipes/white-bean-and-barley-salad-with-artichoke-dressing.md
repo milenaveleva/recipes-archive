@@ -172,16 +172,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1577
-    protein_g: 21.5
-    fat_g: 14.8
+    energyKcal: 379
+    energyKj: 1584
+    protein_g: 20.8
+    fat_g: 14.6
     satFat_g: 2.2
-    carbs_g: 48.5
-    fiber_g: 12.4
-    sugar_g: 10
+    carbs_g: 47.4
+    fiber_g: 12.9
+    sugar_g: 9.5
     sodium_mg: 163
-    availableCarb_g: 36.1
+    availableCarb_g: 34.5
   glycemic:
     gi: 43
     gl: 15
@@ -189,7 +189,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 47
   nutriScore:
     grade: A
     points: -5
@@ -204,21 +204,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.7
-    nr: 59.9
-    lim: 7.2
+    nrf: 52.6
+    nr: 59.7
+    lim: 7.1
     penalties:
-      satFat: 3
+      satFat: 2.9
       freeSugar: 2.3
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 23
+        pct: 22
       - name: "pumpkin seeds"
-        pct: 16
+        pct: 17
       - name: "tahini"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -234,10 +234,10 @@ nutrition:
     riboflavin: 23
     potassium: 22
     vitB6: 20
+    selenium: 18
     vitC: 17
     pantothenicAcid: 16
     vitK: 15
-    selenium: 14
     calcium: 11
     choline: 10
   processing:
@@ -249,16 +249,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.403
+    load: 21.393
     ratios:
-      oligos: 18.521
-      fructose: 5.729
+      oligos: 18.505
+      fructose: 5.741
       polyols: 0.033
       lactose: 0.002
     perServing:
-      fructan_g: 3.276
-      gos_g: 0.935
-      excessFructose_g: 0.859
+      fructan_g: 3.272
+      gos_g: 0.937
+      excessFructose_g: 0.861
       lactose_g: 0.002
       sorbitol_g: 0.007
       mannitol_g: 0

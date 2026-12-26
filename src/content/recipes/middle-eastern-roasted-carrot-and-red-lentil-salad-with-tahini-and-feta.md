@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -170,24 +170,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 805
-    energyKj: 3370
-    protein_g: 34.9
+    energyKcal: 787
+    energyKj: 3291
+    protein_g: 34.5
     fat_g: 44.8
-    satFat_g: 9.7
-    carbs_g: 73.5
+    satFat_g: 9.9
+    carbs_g: 71.5
     fiber_g: 20.2
     sugar_g: 7.8
     sodium_mg: 807
-    availableCarb_g: 53.2
+    availableCarb_g: 51.3
   glycemic:
-    gi: 33
+    gi: 32
     gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -202,17 +202,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 55.6
-    lim: 10.5
+    nrf: 46.2
+    nr: 57
+    lim: 10.8
     penalties:
-      satFat: 6.1
+      satFat: 6.3
       freeSugar: 0.1
-      sodium: 4.4
-    coverage: 1
+      sodium: 4.5
+    coverage: 0.99
     energySources:
       - name: "red lentils"
-        pct: 33
+        pct: 32
       - name: "feta"
         pct: 13
       - name: "pomegranate seeds"
@@ -220,7 +220,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 176
+    vitK: 175
     copper: 162
     manganese: 130
     vitA: 109
@@ -233,15 +233,15 @@ nutrition:
     vitB6: 45
     magnesium: 45
     calcium: 30
+    selenium: 28
     vitC: 26
     vitB12: 26
     potassium: 26
     niacin: 25
     pantothenicAcid: 25
-    selenium: 22
-    vitE: 21
+    vitE: 23
   processing:
-    minimallyProcessedPct: 87.4
+    minimallyProcessedPct: 87.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -249,19 +249,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.942
+    load: 14.943
     ratios:
-      oligos: 13.145
-      fructose: 0.583
-      polyols: 1
+      oligos: 13.212
+      fructose: 0.589
+      polyols: 2.861
       lactose: 0.011
     perServing:
-      fructan_g: 2.165
-      gos_g: 0.996
+      fructan_g: 2.167
+      gos_g: 1.013
       excessFructose_g: 0.088
       lactose_g: 0.011
-      sorbitol_g: 0
-      mannitol_g: 0.2
+      sorbitol_g: 0.107
+      mannitol_g: 1.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

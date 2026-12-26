@@ -104,16 +104,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2157
-    protein_g: 41.6
-    fat_g: 8.4
+    energyKcal: 490
+    energyKj: 2051
+    protein_g: 39.8
+    fat_g: 8.3
     satFat_g: 1.5
-    carbs_g: 70.9
-    fiber_g: 11.8
-    sugar_g: 7.3
+    carbs_g: 69.8
+    fiber_g: 11.4
+    sugar_g: 6.8
     sodium_mg: 150
-    availableCarb_g: 59.1
+    availableCarb_g: 58.3
   glycemic:
     gi: 61
     gl: 36
@@ -124,20 +124,20 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 60.2
-    nr: 63
-    lim: 2.8
+    nrf: 62.3
+    nr: 65.3
+    lim: 2.9
     penalties:
       satFat: 1.5
       freeSugar: 0.1
@@ -145,11 +145,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 30
+        pct: 31
       - name: "cod fillet"
         pct: 22
       - name: "whole-grain corn breadcrumbs"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

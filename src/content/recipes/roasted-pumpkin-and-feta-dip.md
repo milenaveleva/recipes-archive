@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch black pepper
@@ -101,15 +101,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1807
+    energyKcal: 440
+    energyKj: 1839
     protein_g: 17.1
     fat_g: 24.7
-    satFat_g: 9.1
+    satFat_g: 9.2
     carbs_g: 39.4
     fiber_g: 4.3
     sugar_g: 13.3
-    sodium_mg: 1107
+    sodium_mg: 1106
     availableCarb_g: 35.1
   glycemic:
     gi: 63
@@ -126,28 +126,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 7
-    band: high
-    nrf: 46.8
-    nr: 71.2
-    lim: 24.4
+    score: 6
+    band: moderate
+    nrf: 46
+    nr: 70.1
+    lim: 24.1
     penalties:
       satFat: 10.5
-      freeSugar: 2.7
-      sodium: 11.1
+      freeSugar: 2.6
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "feta"
         pct: 31
       - name: "slices whole-grain sourdough bread"
-        pct: 23
+        pct: 22
       - name: "pumpkin"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,7 +157,7 @@ nutrition:
     riboflavin: 59
     vitB12: 35
     selenium: 35
-    vitE: 32
+    vitE: 33
     thiamin: 31
     phosphorus: 31
     pantothenicAcid: 30
@@ -171,24 +171,24 @@ nutrition:
     folate: 18
     magnesium: 18
   processing:
-    minimallyProcessedPct: 45.4
-    ultraProcessedPct: 23.3
+    minimallyProcessedPct: 47.4
+    ultraProcessedPct: 21.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.854
+    load: 20.187
     ratios:
       oligos: 4.016
-      fructose: 4.889
+      fructose: 8.222
       polyols: 9.947
       lactose: 0.019
     perServing:
       fructan_g: 0.748
       gos_g: 0.127
-      excessFructose_g: 0.733
+      excessFructose_g: 1.233
       lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 1.989

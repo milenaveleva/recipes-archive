@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 338
     milliliters: 369.66999999999996
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 250 ml oat milk, unsweetened
@@ -224,11 +224,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1627
+    energyKcal: 387
+    energyKj: 1618
     protein_g: 7.7
-    fat_g: 19.9
-    satFat_g: 5.7
+    fat_g: 19.8
+    satFat_g: 5.9
     carbs_g: 47.2
     fiber_g: 5.7
     sugar_g: 18.4
@@ -255,17 +255,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.3
-    nr: 23.2
-    lim: 12.9
+    nrf: 10.4
+    nr: 23.7
+    lim: 13.2
     penalties:
-      satFat: 7.3
+      satFat: 7.6
       freeSugar: 5.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 26
       - name: "white chocolate"
@@ -277,18 +277,18 @@ nutrition:
     copper: 32
     selenium: 21
     thiamin: 17
+    vitE: 16
     magnesium: 16
-    vitE: 15
     phosphorus: 15
     zinc: 15
     niacin: 14
-    iron: 12
+    iron: 11
     riboflavin: 10
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 85.6
-    ultraProcessedPct: 13.9
+    minimallyProcessedPct: 85.4
+    ultraProcessedPct: 14
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

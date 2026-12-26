@@ -64,9 +64,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -74,7 +74,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp organic lemon juice
@@ -97,19 +97,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 561
-    energyKj: 2348
-    protein_g: 24.3
-    fat_g: 19.2
-    satFat_g: 4.8
-    carbs_g: 80.7
+    energyKcal: 549
+    energyKj: 2298
+    protein_g: 24.2
+    fat_g: 18.8
+    satFat_g: 4.9
+    carbs_g: 77.4
     fiber_g: 12.9
-    sugar_g: 3.5
+    sugar_g: 3
     sodium_mg: 258
-    availableCarb_g: 67.8
+    availableCarb_g: 64.5
   glycemic:
     gi: 46
-    gl: 31
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
@@ -122,18 +122,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 36.4
-    lim: 6.3
+    nrf: 30.2
+    nr: 36.7
+    lim: 6.5
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 0
       sodium: 2
     coverage: 1
@@ -141,7 +141,7 @@ nutrition:
       - name: "whole-wheat penne"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "white beans"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,16 +156,16 @@ nutrition:
     niacin: 29
     thiamin: 27
     folate: 25
-    iron: 24
+    iron: 23
     calcium: 21
     pantothenicAcid: 18
     vitB6: 18
     riboflavin: 17
-    vitE: 15
+    vitE: 13
     potassium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 88.9
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -173,17 +173,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.925
+    load: 6.981
     ratios:
       oligos: 6.724
       fructose: 0.378
       polyols: 0
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 1.216
       gos_g: 0.532
       excessFructose_g: 0.057
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

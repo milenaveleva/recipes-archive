@@ -57,7 +57,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp paprika
@@ -185,51 +185,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2654
-    protein_g: 31.7
-    fat_g: 17.8
-    satFat_g: 2.3
-    carbs_g: 98.9
-    fiber_g: 19
-    sugar_g: 14.2
+    energyKcal: 638
+    energyKj: 2670
+    protein_g: 31.5
+    fat_g: 17.7
+    satFat_g: 2.4
+    carbs_g: 98.2
+    fiber_g: 19.1
+    sugar_g: 15.1
     sodium_mg: 241
-    availableCarb_g: 79.9
+    availableCarb_g: 77.7
   glycemic:
-    gi: 49
-    gl: 39
+    gi: 48
+    gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -3
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 0.87
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 49.3
-    lim: 4.8
+    nrf: 44.2
+    nr: 49
+    lim: 4.9
     penalties:
       satFat: 2.1
       freeSugar: 1.1
-      sodium: 1.7
+      sodium: 1.6
     coverage: 0.86
     energySources:
       - name: "whole-wheat orzo"
-        pct: 44
+        pct: 43
       - name: "tempeh"
-        pct: 13
+        pct: 14
       - name: "tahini"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -238,7 +238,7 @@ nutrition:
     manganese: 195
     vitK: 144
     copper: 141
-    selenium: 130
+    selenium: 135
     riboflavin: 76
     niacin: 71
     thiamin: 52
@@ -253,9 +253,9 @@ nutrition:
     potassium: 24
     calcium: 17
     vitA: 15
-    vitE: 14
+    vitE: 15
   processing:
-    minimallyProcessedPct: 85.7
+    minimallyProcessedPct: 84.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -263,19 +263,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.133
+    load: 10.834
     ratios:
       oligos: 5.955
-      fructose: 4.694
-      polyols: 4.461
+      fructose: 3.948
+      polyols: 3.908
       lactose: 0
     perServing:
       fructan_g: 1.08
       gos_g: 0.388
-      excessFructose_g: 0.704
+      excessFructose_g: 0.592
       lactose_g: 0
-      sorbitol_g: 0.367
-      mannitol_g: 1.417
+      sorbitol_g: 0.366
+      mannitol_g: 1.198
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -85,8 +85,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1476
+    energyKcal: 360
+    energyKj: 1506
     protein_g: 10.1
     fat_g: 19.1
     satFat_g: 1.9
@@ -110,15 +110,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 46
-    nr: 52.4
-    lim: 6.5
+    nrf: 45.1
+    nr: 51.4
+    lim: 6.4
     penalties:
       satFat: 2.7
       freeSugar: 3.7
@@ -128,7 +128,7 @@ nutrition:
       - name: "buckwheat groats"
         pct: 33
       - name: "sunflower seeds"
-        pct: 23
+        pct: 22
       - name: "almonds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,18 +156,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.544
+    load: 3.553
     ratios:
       oligos: 1.085
       fructose: 2.769
-      polyols: 0.233
+      polyols: 0.241
       lactose: 0
     perServing:
       fructan_g: 0.276
       gos_g: 0.029
       excessFructose_g: 0.415
       lactose_g: 0
-      sorbitol_g: 0.013
+      sorbitol_g: 0.015
       mannitol_g: 0.034
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -180,6 +180,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

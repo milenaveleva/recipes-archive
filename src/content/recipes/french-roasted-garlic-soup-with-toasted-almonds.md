@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1⅔ tbsp extra virgin olive oil
@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 ml vegetable broth
@@ -131,16 +131,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2140
+    energyKcal: 510
+    energyKj: 2134
     protein_g: 13
     fat_g: 29.7
-    satFat_g: 3.6
+    satFat_g: 3.8
     carbs_g: 50.6
     fiber_g: 5.7
     sugar_g: 5.3
     sodium_mg: 877
-    availableCarb_g: 45
+    availableCarb_g: 44.9
   glycemic:
     gi: 65
     gl: 29
@@ -163,26 +163,26 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 32.1
-    lim: 11.2
+    nrf: 20.8
+    nr: 32.2
+    lim: 11.4
     penalties:
-      satFat: 3.5
+      satFat: 3.8
       freeSugar: 0.2
       sodium: 7.5
     coverage: 0.98
     energySources:
-      - name: "whole-wheat baguette"
-        pct: 29
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
+      - name: "whole-wheat baguette"
+        pct: 28
       - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 50
-    copper: 50
+    vitE: 51
+    copper: 51
     manganese: 49
     selenium: 47
     vitB6: 43
@@ -193,28 +193,28 @@ nutrition:
     magnesium: 21
     phosphorus: 21
     zinc: 17
-    vitK: 14
+    vitK: 13
     iron: 12
     potassium: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 53.9
-    ultraProcessedPct: 14.9
+    minimallyProcessedPct: 54.5
+    ultraProcessedPct: 15
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 54.578
+    load: 54.585
     ratios:
-      oligos: 53.94
+      oligos: 53.947
       fructose: 1.276
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 10.392
-      gos_g: 0.512
+      gos_g: 0.514
       excessFructose_g: 0.191
       lactose_g: 0
       sorbitol_g: 0

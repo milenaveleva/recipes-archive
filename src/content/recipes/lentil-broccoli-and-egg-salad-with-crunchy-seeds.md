@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -115,27 +115,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1577
-    protein_g: 15.4
-    fat_g: 25.9
-    satFat_g: 4.6
-    carbs_g: 26.6
-    fiber_g: 10.3
-    sugar_g: 6.5
-    sodium_mg: 209
-    availableCarb_g: 16.1
+    energyKcal: 378
+    energyKj: 1583
+    protein_g: 15.2
+    fat_g: 25.8
+    satFat_g: 4.8
+    carbs_g: 26.9
+    fiber_g: 11.1
+    sugar_g: 6.4
+    sodium_mg: 208
+    availableCarb_g: 15.6
   glycemic:
     gi: 35
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 28
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -146,11 +146,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.5
-    nr: 66.5
-    lim: 11
+    nrf: 56.1
+    nr: 67.3
+    lim: 11.2
     penalties:
-      satFat: 6.1
+      satFat: 6.3
       freeSugar: 2.5
       sodium: 2.4
     coverage: 1
@@ -158,16 +158,16 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "ripe avocado"
-        pct: 21
+        pct: 22
       - name: "eggs"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 106
     vitC: 64
     copper: 48
-    vitE: 42
+    vitE: 44
     pantothenicAcid: 35
     manganese: 34
     riboflavin: 32
@@ -177,7 +177,7 @@ nutrition:
     choline: 23
     phosphorus: 22
     zinc: 21
-    iron: 20
+    iron: 19
     magnesium: 19
     thiamin: 18
     potassium: 16
@@ -193,18 +193,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.454
+    load: 4.376
     ratios:
       oligos: 1.574
       fructose: 2.552
-      polyols: 1.062
+      polyols: 0.984
       lactose: 0.105
     perServing:
       fructan_g: 0.167
       gos_g: 0.263
       excessFructose_g: 0.383
       lactose_g: 0.105
-      sorbitol_g: 0.212
+      sorbitol_g: 0.197
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

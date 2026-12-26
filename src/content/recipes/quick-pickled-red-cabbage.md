@@ -109,18 +109,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 126
+    energyKcal: 24
+    energyKj: 101
     protein_g: 0.9
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 5.6
+    carbs_g: 5.5
     fiber_g: 1.4
     sugar_g: 2.5
     sodium_mg: 209
-    availableCarb_g: 4.1
+    availableCarb_g: 4
   glycemic:
-    gi: 17
+    gi: 16
     gl: 1
     giBand: low
     glBand: low
@@ -134,26 +134,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 10
     band: excellent
-    nrf: 151.3
-    nr: 182.4
-    lim: 31.1
+    nrf: 164.2
+    nr: 203
+    lim: 38.8
     penalties:
-      satFat: 0.3
+      satFat: 0.4
       freeSugar: 0.6
-      sodium: 30.2
+      sodium: 37.8
     coverage: 1
     energySources:
       - name: "red cabbage"
-        pct: 60
+        pct: 79
       - name: "apple cider vinegar"
-        pct: 28
+        pct: 6
+      - name: "lime juice"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,11 +171,11 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.093
+    load: 1.094
     ratios:
       oligos: 0.498
       fructose: 0.644
-      polyols: 0.2
+      polyols: 0.201
       lactose: 0
     perServing:
       fructan_g: 0.09

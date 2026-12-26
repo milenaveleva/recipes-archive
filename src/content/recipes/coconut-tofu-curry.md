@@ -39,7 +39,7 @@ ingredients:
     note: divided
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, chopped
@@ -144,16 +144,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1393
-    protein_g: 20.1
+    energyKcal: 347
+    energyKj: 1450
+    protein_g: 20
     fat_g: 24.7
-    satFat_g: 10
-    carbs_g: 14.4
-    fiber_g: 5.5
-    sugar_g: 7.6
+    satFat_g: 10.1
+    carbs_g: 13.7
+    fiber_g: 5.3
+    sugar_g: 7.2
     sodium_mg: 533
-    availableCarb_g: 8.9
+    availableCarb_g: 8.4
   glycemic:
     gi: 22
     gl: 2
@@ -161,7 +161,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 49
   nutriScore:
     grade: A
     points: 0
@@ -169,26 +169,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 7
     band: high
-    nrf: 57.8
-    nr: 80.6
-    lim: 22.8
+    nrf: 54.8
+    nr: 76.9
+    lim: 22
     penalties:
-      satFat: 15
+      satFat: 14.6
       freeSugar: 0.8
-      sodium: 7
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 43
+        pct: 44
       - name: "reduced-fat coconut milk"
-        pct: 24
+        pct: 25
       - name: "garlic-infused olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,48 +200,50 @@ nutrition:
     vitA: 52
     vitK: 35
     selenium: 34
-    iron: 28
+    iron: 27
     magnesium: 26
     phosphorus: 22
+    thiamin: 21
+    vitB6: 21
     zinc: 20
-    thiamin: 18
     vitC: 17
     folate: 17
+    riboflavin: 15
     potassium: 15
-    vitE: 14
-    vitB6: 13
-    riboflavin: 12
+    vitE: 13
   processing:
-    minimallyProcessedPct: 31.5
+    minimallyProcessedPct: 29.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.389
+    load: 3.801
     ratios:
-      oligos: 2.596
-      fructose: 1.062
-      polyols: 0.525
+      oligos: 2.603
+      fructose: 1.052
+      polyols: 1.343
       lactose: 0
     perServing:
-      fructan_g: 0.416
+      fructan_g: 0.418
       gos_g: 0.207
-      excessFructose_g: 0.159
+      excessFructose_g: 0.158
       lactose_g: 0
-      sorbitol_g: 0.013
-      mannitol_g: 0.092
+      sorbitol_g: 0.063
+      mannitol_g: 0.474
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

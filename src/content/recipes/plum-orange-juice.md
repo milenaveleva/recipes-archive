@@ -35,8 +35,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 564
+    energyKcal: 136
+    energyKj: 571
     protein_g: 2.1
     fat_g: 0.7
     satFat_g: 0.1
@@ -60,25 +60,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 67.6
-    nr: 108.7
-    lim: 41.1
+    nrf: 65.1
+    nr: 105.8
+    lim: 40.7
     penalties:
       satFat: 0.2
-      freeSugar: 40.8
+      freeSugar: 40.4
       sodium: 0.1
-    coverage: 1
+    coverage: 0.57
     energySources:
       - name: "oranges"
-        pct: 57
+        pct: 58
       - name: "ripe plums"
-        pct: 43
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

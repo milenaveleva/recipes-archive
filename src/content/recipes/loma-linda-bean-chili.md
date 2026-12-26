@@ -150,7 +150,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch cayenne pepper
@@ -185,16 +185,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1369
-    protein_g: 13.1
+    energyKcal: 323
+    energyKj: 1353
+    protein_g: 12.8
     fat_g: 12
-    satFat_g: 1.7
-    carbs_g: 47.1
+    satFat_g: 1.9
+    carbs_g: 46.1
     fiber_g: 9.9
-    sugar_g: 11.4
+    sugar_g: 11.1
     sodium_mg: 350
-    availableCarb_g: 37.2
+    availableCarb_g: 36.2
   glycemic:
     gi: 36
     gl: 13
@@ -217,21 +217,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.3
+    nrf: 49.9
     nr: 59.7
-    lim: 9.4
+    lim: 9.8
     penalties:
-      satFat: 3.3
+      satFat: 3.7
       freeSugar: 1.4
       sodium: 4.7
     coverage: 0.77
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "red kidney beans"
-        pct: 23
+        pct: 21
       - name: "white beans"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -246,11 +246,11 @@ nutrition:
     thiamin: 18
     phosphorus: 17
     zinc: 16
-    vitE: 15
     vitK: 15
+    vitE: 14
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 84.3
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -258,11 +258,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.906
+    load: 14.908
     ratios:
-      oligos: 13.886
+      oligos: 13.887
       fructose: 1.153
-      polyols: 0.888
+      polyols: 0.889
       lactose: 0
     perServing:
       fructan_g: 2.537

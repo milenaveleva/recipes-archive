@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp low-sodium soy sauce
@@ -135,14 +135,14 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2470
-    protein_g: 44.6
-    fat_g: 33.8
-    satFat_g: 4.9
+    energyKcal: 586
+    energyKj: 2451
+    protein_g: 42.8
+    fat_g: 33.7
+    satFat_g: 5.3
     carbs_g: 31.8
     fiber_g: 7.9
-    sugar_g: 21
+    sugar_g: 21.1
     sodium_mg: 331
     availableCarb_g: 23.9
   glycemic:
@@ -167,21 +167,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.2
-    nr: 61.9
-    lim: 7.6
+    nrf: 54.1
+    nr: 62.1
+    lim: 8
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 1
-      sodium: 2.4
-    coverage: 1
+      sodium: 2.5
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "tuna steaks"
-        pct: 28
+        pct: 25
       - name: "sesame seeds"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -190,12 +190,12 @@ nutrition:
     vitB12: 117
     vitC: 104
     vitB6: 89
-    copper: 58
+    copper: 59
     phosphorus: 50
     magnesium: 39
     thiamin: 36
     vitK: 33
-    vitE: 28
+    vitE: 30
     potassium: 28
     manganese: 28
     pantothenicAcid: 24
@@ -236,10 +236,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

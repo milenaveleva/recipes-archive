@@ -44,9 +44,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 600 ml vegetable broth
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1023
-    protein_g: 7.3
-    fat_g: 7.7
+    energyKcal: 223
+    energyKj: 934
+    protein_g: 6.9
+    fat_g: 7.2
     satFat_g: 1
-    carbs_g: 40.9
-    fiber_g: 10.4
-    sugar_g: 13.8
+    carbs_g: 37.7
+    fiber_g: 9.7
+    sugar_g: 12.5
     sodium_mg: 469
-    availableCarb_g: 28.9
+    availableCarb_g: 28
   glycemic:
     gi: 49
     gl: 14
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.7
-    nr: 63.3
-    lim: 10.7
+    nrf: 56.4
+    nr: 68.1
+    lim: 11.7
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 0.3
-      sodium: 8.3
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "parsnips"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 20
       - name: "whole-wheat flour"
@@ -160,7 +160,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 130
+    vitK: 129
     manganese: 36
     vitC: 33
     folate: 30
@@ -173,26 +173,25 @@ nutrition:
     riboflavin: 14
     phosphorus: 14
     pantothenicAcid: 12
-    iron: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 88
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 9.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.101
+    load: 11.106
     ratios:
-      oligos: 11.025
+      oligos: 11.03
       fructose: 0.06
       polyols: 0
       lactose: 0.09
     perServing:
       fructan_g: 2.054
-      gos_g: 0.222
+      gos_g: 0.223
       excessFructose_g: 0.009
       lactose_g: 0.09
       sorbitol_g: 0
@@ -201,13 +200,13 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

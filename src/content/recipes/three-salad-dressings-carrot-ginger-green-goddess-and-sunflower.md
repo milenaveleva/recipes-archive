@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 1/2 tsp toasted sesame oil
@@ -242,15 +242,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1234
+    energyKcal: 301
+    energyKj: 1260
     protein_g: 5.9
     fat_g: 23
-    satFat_g: 3.2
-    carbs_g: 19.2
+    satFat_g: 3.3
+    carbs_g: 19.1
     fiber_g: 3.1
     sugar_g: 9.2
-    sodium_mg: 189
+    sodium_mg: 188
     availableCarb_g: 16
   glycemic:
     gi: 44
@@ -274,26 +274,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 48
+    nrf: 34.9
+    nr: 47.4
     lim: 12.5
     penalties:
-      satFat: 5.3
+      satFat: 5.6
       freeSugar: 4.3
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 34
       - name: "cashews"
-        pct: 22
+        pct: 23
       - name: "sunflower seed kernels"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 56
-    vitE: 43
+    vitE: 45
     vitK: 25
     vitA: 24
     manganese: 23
@@ -306,7 +306,7 @@ nutrition:
     folate: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 95.4
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -314,19 +314,19 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.775
+    load: 4.995
     ratios:
-      oligos: 3.334
-      fructose: 2.636
-      polyols: 0.246
+      oligos: 3.337
+      fructose: 2.626
+      polyols: 0.69
       lactose: 0
     perServing:
-      fructan_g: 0.485
+      fructan_g: 0.486
       gos_g: 0.345
-      excessFructose_g: 0.395
+      excessFructose_g: 0.394
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.048
+      sorbitol_g: 0.027
+      mannitol_g: 0.249
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

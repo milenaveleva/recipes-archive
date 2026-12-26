@@ -65,9 +65,9 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 10.5
+    grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 160 g whole-wheat penne, dry
@@ -120,19 +120,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2760
-    protein_g: 28.8
-    fat_g: 27.1
-    satFat_g: 9.1
-    carbs_g: 81.7
-    fiber_g: 12.5
-    sugar_g: 5.6
+    energyKcal: 642
+    energyKj: 2687
+    protein_g: 27.9
+    fat_g: 26.8
+    satFat_g: 9.2
+    carbs_g: 78.6
+    fiber_g: 12.3
+    sugar_g: 5.3
     sodium_mg: 426
-    availableCarb_g: 68.8
+    availableCarb_g: 65.9
   glycemic:
     gi: 50
-    gl: 34
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
@@ -140,7 +140,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -152,13 +152,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39.3
-    nr: 49
-    lim: 9.7
+    nrf: 39.4
+    nr: 49.4
+    lim: 10
     penalties:
-      satFat: 6.9
+      satFat: 7.1
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -172,7 +172,7 @@ nutrition:
   micronutrients:
     manganese: 143
     selenium: 139
-    vitK: 86
+    vitK: 85
     vitC: 82
     copper: 58
     phosphorus: 49
@@ -185,8 +185,8 @@ nutrition:
     vitB6: 30
     pantothenicAcid: 26
     folate: 24
-    vitE: 22
     iron: 22
+    vitE: 19
     vitB12: 13
     potassium: 12
     vitA: 11
@@ -199,18 +199,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.381
+    load: 15.304
     ratios:
       oligos: 13.423
       fructose: 1.684
-      polyols: 2
+      polyols: 1.845
       lactose: 0.232
     perServing:
       fructan_g: 2.492
       gos_g: 0.319
       excessFructose_g: 0.253
       lactose_g: 0.232
-      sorbitol_g: 0.4
+      sorbitol_g: 0.369
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -222,6 +222,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 g plain cream cheese
@@ -96,10 +96,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 641
-    energyKj: 2681
+    energyKj: 2680
     protein_g: 19.5
     fat_g: 37.4
-    satFat_g: 15.5
+    satFat_g: 15.7
     carbs_g: 58.4
     fiber_g: 3.9
     sugar_g: 30.4
@@ -120,17 +120,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 1.9
-    nr: 25.6
-    lim: 23.8
+    nrf: 1.5
+    nr: 25.4
+    lim: 23.9
     penalties:
-      satFat: 12.1
+      satFat: 12.2
       freeSugar: 8
       sodium: 3.7
     coverage: 1
@@ -138,7 +138,7 @@ nutrition:
       - name: "plain cream cheese"
         pct: 33
       - name: "slices whole-wheat sandwich bread"
-        pct: 24
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,9 +147,9 @@ nutrition:
     selenium: 66
     manganese: 64
     riboflavin: 37
-    vitE: 29
     choline: 29
     vitA: 28
+    vitE: 28
     copper: 28
     pantothenicAcid: 27
     phosphorus: 25
@@ -164,8 +164,8 @@ nutrition:
     folate: 12
     vitK: 10
   processing:
-    minimallyProcessedPct: 39.1
-    ultraProcessedPct: 28.4
+    minimallyProcessedPct: 40.2
+    ultraProcessedPct: 27.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

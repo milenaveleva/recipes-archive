@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves garlic
@@ -112,65 +112,65 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2494
-    protein_g: 41.6
-    fat_g: 28.8
-    satFat_g: 4.1
-    carbs_g: 45.9
-    fiber_g: 7.2
-    sugar_g: 5.3
+    energyKcal: 541
+    energyKj: 2265
+    protein_g: 32.4
+    fat_g: 28.6
+    satFat_g: 4.5
+    carbs_g: 41.9
+    fiber_g: 6.8
+    sugar_g: 4.8
     sodium_mg: 139
-    availableCarb_g: 38.7
+    availableCarb_g: 35
   glycemic:
-    gi: 55
-    gl: 21
-    giBand: low
+    gi: 58
+    gl: 20
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 6
     band: moderate
-    nrf: 46.1
-    nr: 50.6
-    lim: 4.5
+    nrf: 45.9
+    nr: 51.2
+    lim: 5.3
     penalties:
-      satFat: 3.4
+      satFat: 4.2
       freeSugar: 0
-      sodium: 1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 45
       - name: "potatoes"
-        pct: 26
-      - name: "cod fillet"
         pct: 25
+      - name: "cod fillet"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 122
+    vitK: 121
     vitC: 49
     vitB6: 47
-    vitE: 41
+    vitE: 38
     potassium: 35
-    copper: 32
+    copper: 33
     magnesium: 26
     manganese: 23
-    iron: 21
+    iron: 20
     thiamin: 16
     niacin: 16
     vitA: 14
@@ -204,13 +204,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

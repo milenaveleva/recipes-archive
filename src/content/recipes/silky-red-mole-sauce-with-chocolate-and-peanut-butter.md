@@ -18,19 +18,19 @@ lists:
 ingredients:
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp mild chili powder
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: mild chili powder
-    grams: 8
-    milliliters: 14.7868
+    grams: 10.8
+    milliliters: 20
     fdcId: 171319
     matchConfidence: medium
     cooking: fried
@@ -134,18 +134,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 640
+    energyKcal: 172
+    energyKj: 719
     protein_g: 3.7
-    fat_g: 12.2
-    satFat_g: 3.1
-    carbs_g: 9.3
-    fiber_g: 2.5
+    fat_g: 13.8
+    satFat_g: 3.4
+    carbs_g: 9.5
+    fiber_g: 2.7
     sugar_g: 4.6
-    sodium_mg: 258
-    availableCarb_g: 6.7
+    sodium_mg: 270
+    availableCarb_g: 6.8
   glycemic:
-    gi: 38
+    gi: 39
     gl: 3
     giBand: low
     glBand: low
@@ -164,53 +164,54 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.9
-    nr: 46.8
-    lim: 19.9
+    nrf: 25.1
+    nr: 44.1
+    lim: 18.9
     penalties:
-      satFat: 10.1
-      freeSugar: 2.4
-      sodium: 7.3
+      satFat: 10
+      freeSugar: 2.1
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 36
+        pct: 34
       - name: "garlic-infused olive oil"
-        pct: 26
+        pct: 32
       - name: "dark chocolate (70 %)"
-        pct: 20
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 27
-    manganese: 20
-    vitE: 17
+    copper: 28
+    manganese: 21
+    vitE: 19
     niacin: 12
-    vitK: 10
-    magnesium: 10
+    vitK: 11
+    magnesium: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 73.2
-    ultraProcessedPct: 19.5
+    minimallyProcessedPct: 76.7
+    ultraProcessedPct: 16.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.53
+    load: 1.626
     ratios:
-      oligos: 1.265
-      fructose: 0.497
-      polyols: 0.034
+      oligos: 1.323
+      fructose: 0.564
+      polyols: 0.043
       lactose: 0
     perServing:
-      fructan_g: 0.252
+      fructan_g: 0.263
       gos_g: 0.018
-      excessFructose_g: 0.075
+      excessFructose_g: 0.085
       lactose_g: 0
-      sorbitol_g: 0.007
+      sorbitol_g: 0.009
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -221,7 +222,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

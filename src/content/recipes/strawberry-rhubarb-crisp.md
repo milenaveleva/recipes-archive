@@ -33,7 +33,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 340
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 74 g honey
@@ -82,7 +82,7 @@ ingredients:
     item: olive oil
     grams: 64.1
     milliliters: 70.2373
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g honey
@@ -109,7 +109,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 55
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp ground cinnamon, heaped
@@ -125,16 +125,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 805
+    energyKcal: 195
+    energyKj: 818
     protein_g: 2
-    fat_g: 7.2
-    satFat_g: 1
-    carbs_g: 32.4
+    fat_g: 7.1
+    satFat_g: 1.1
+    carbs_g: 32.1
     fiber_g: 2.5
-    sugar_g: 18.2
-    sodium_mg: 4
-    availableCarb_g: 29.8
+    sugar_g: 18.4
+    sodium_mg: 3
+    availableCarb_g: 29.5
   glycemic:
     gi: 58
     gl: 17
@@ -150,32 +150,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 13.2
-    nr: 32.5
+    nrf: 15.5
+    nr: 34.8
     lim: 19.3
     penalties:
-      satFat: 2.7
-      freeSugar: 16.6
+      satFat: 2.9
+      freeSugar: 16.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 31
+        pct: 33
       - name: "olive oil"
         pct: 29
       - name: "brown rice flour"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 26
-    vitC: 21
+    manganese: 33
+    vitC: 27
     vitK: 15
   processing:
     minimallyProcessedPct: 100
@@ -186,16 +186,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.826
+    load: 7.341
     ratios:
-      oligos: 0.179
-      fructose: 7.737
+      oligos: 0.187
+      fructose: 7.247
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.028
+      fructan_g: 0.031
       gos_g: 0.023
-      excessFructose_g: 1.161
+      excessFructose_g: 1.087
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -204,6 +204,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -211,7 +212,9 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

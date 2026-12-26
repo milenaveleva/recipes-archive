@@ -32,7 +32,7 @@ ingredients:
     note: optional
     grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 cup reduced-fat coconut milk
@@ -99,16 +99,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 979
+    energyKcal: 250
+    energyKj: 1045
     protein_g: 1
     fat_g: 6.5
     satFat_g: 4.7
-    carbs_g: 47
+    carbs_g: 46.7
     fiber_g: 0.3
     sugar_g: 41.7
     sodium_mg: 63
-    availableCarb_g: 46.7
+    availableCarb_g: 46.4
   glycemic:
     gi: 59
     gl: 28
@@ -130,29 +130,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -36
-    nr: 9.8
-    lim: 45.7
+    nrf: -33.7
+    nr: 9.2
+    lim: 42.9
     penalties:
-      satFat: 10
-      freeSugar: 34.6
-      sodium: 1.2
+      satFat: 9.4
+      freeSugar: 32.4
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 64
+        pct: 65
       - name: "reduced-fat coconut milk"
         pct: 20
       - name: "potato starch"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 12
     copper: 11
   processing:
-    minimallyProcessedPct: 74.7
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 74.9
+    ultraProcessedPct: 4.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -181,6 +181,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

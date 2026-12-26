@@ -48,7 +48,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 23 g fresh yeast
@@ -115,7 +115,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 30
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 30 g lettuce
@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 884
+    energyKcal: 206
+    energyKj: 863
     protein_g: 6.8
     fat_g: 7.5
-    satFat_g: 1.3
-    carbs_g: 30
-    fiber_g: 5
+    satFat_g: 1.4
+    carbs_g: 30.5
+    fiber_g: 5.3
     sugar_g: 2
     sodium_mg: 19
-    availableCarb_g: 25.1
+    availableCarb_g: 25.2
   glycemic:
     gi: 67
     gl: 17
@@ -179,7 +179,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 0.99
@@ -190,21 +190,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
-    nr: 36.6
-    lim: 4.1
+    nrf: 33.8
+    nr: 38.1
+    lim: 4.3
     penalties:
-      satFat: 3.1
+      satFat: 3.3
       freeSugar: 0.6
       sodium: 0.4
     coverage: 0.99
     energySources:
       - name: "whole-wheat flour"
-        pct: 58
+        pct: 56
       - name: "avocado"
-        pct: 15
+        pct: 16
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -221,15 +221,15 @@ nutrition:
     riboflavin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 95
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 94.9
+    ultraProcessedPct: 5.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.839
+    load: 1.84
     ratios:
       oligos: 1.666
       fructose: 0.322

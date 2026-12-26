@@ -58,8 +58,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 519
+    energyKcal: 131
+    energyKj: 550
     protein_g: 1.8
     fat_g: 0.5
     satFat_g: 0
@@ -89,19 +89,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.5
-    nr: 50.9
-    lim: 31.4
+    nrf: 18.4
+    nr: 48
+    lim: 29.6
     penalties:
       satFat: 0.1
-      freeSugar: 31.1
+      freeSugar: 29.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 49
+        pct: 50
       - name: "apricots"
-        pct: 48
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -136,7 +136,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

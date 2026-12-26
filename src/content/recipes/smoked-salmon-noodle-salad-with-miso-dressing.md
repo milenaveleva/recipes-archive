@@ -98,30 +98,30 @@ ingredients:
   - raw: 1 tbsp black sesame seeds
     group: Salad
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: black sesame seeds
-    grams: 9.4
-    milliliters: 14.7868
+    grams: 12.7
+    milliliters: 20
     fdcId: 169412
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp miso paste
     group: Dressing
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: miso paste
     grams: 6
-    milliliters: 14.7868
+    milliliters: 20
     fdcId: 84005702
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp rice vinegar
     group: Dressing
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: rice vinegar
     grams: 20
-    milliliters: 14.7868
+    milliliters: 20
     fdcId: 81017016
     matchConfidence: high
     cooking: raw
@@ -148,21 +148,21 @@ ingredients:
   - raw: 2 tbsp toasted sesame oil
     group: Dressing
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: toasted sesame oil
-    grams: 27.2
-    milliliters: 29.5736
+    grams: 36.8
+    milliliters: 40
     fdcId: 171016
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp garlic-infused olive oil
     group: Dressing
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 40 g plain yoghurt
@@ -176,18 +176,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2071
+    energyKcal: 536
+    energyKj: 2243
     protein_g: 24.7
-    fat_g: 36.6
-    satFat_g: 5.2
-    carbs_g: 21.5
-    fiber_g: 7.1
-    sugar_g: 5.8
+    fat_g: 40.6
+    satFat_g: 5.9
+    carbs_g: 21.9
+    fiber_g: 7.8
+    sugar_g: 5.7
     sodium_mg: 501
-    availableCarb_g: 14.4
+    availableCarb_g: 14
   glycemic:
-    gi: 31
+    gi: 30
     gl: 4
     giBand: low
     glBand: low
@@ -201,27 +201,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 7
     band: high
-    nrf: 54.6
-    nr: 64.3
-    lim: 9.7
+    nrf: 50.9
+    nr: 60.4
+    lim: 9.6
     penalties:
-      satFat: 5.3
+      satFat: 5.5
       freeSugar: 0
-      sodium: 4.4
-    coverage: 0.78
+      sodium: 4.1
+    coverage: 0.79
     energySources:
       - name: "hot-smoked salmon"
-        pct: 40
-      - name: "avocado"
-        pct: 13
+        pct: 37
       - name: "toasted sesame oil"
+        pct: 15
+      - name: "avocado"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -230,12 +230,12 @@ nutrition:
     vitC: 70
     vitK: 64
     vitA: 59
-    niacin: 51
+    niacin: 52
     vitB6: 44
+    vitE: 38
     manganese: 38
-    vitE: 36
+    copper: 37
     pantothenicAcid: 36
-    copper: 35
     thiamin: 34
     vitD: 30
     folate: 28
@@ -245,37 +245,36 @@ nutrition:
     potassium: 22
     riboflavin: 21
     calcium: 20
+    iron: 15
     zinc: 15
-    iron: 14
   processing:
-    minimallyProcessedPct: 51.7
+    minimallyProcessedPct: 55
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.24
+    load: 4.147
     ratios:
-      oligos: 1.329
-      fructose: 1.865
-      polyols: 0.563
+      oligos: 1.381
+      fructose: 1.861
+      polyols: 1.448
       lactose: 0.296
     perServing:
-      fructan_g: 0.132
-      gos_g: 0.181
-      excessFructose_g: 0.28
+      fructan_g: 0.139
+      gos_g: 0.189
+      excessFructose_g: 0.279
       lactose_g: 0.296
-      sorbitol_g: 0.15
-      mannitol_g: 0.075
+      sorbitol_g: 0.19
+      mannitol_g: 0.389
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

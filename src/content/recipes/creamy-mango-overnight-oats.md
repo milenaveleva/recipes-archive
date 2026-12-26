@@ -95,8 +95,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1297
+    energyKcal: 318
+    energyKj: 1330
     protein_g: 10.3
     fat_g: 9.9
     satFat_g: 3.7
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 57.5
-    lim: 13.9
+    nrf: 42.5
+    nr: 56.1
+    lim: 13.6
     penalties:
-      satFat: 6
-      freeSugar: 7
+      satFat: 5.8
+      freeSugar: 6.9
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "fine rolled oats"
         pct: 27
       - name: "freeze-dried mango"
-        pct: 21
+        pct: 22
       - name: "Greek yogurt or skyr"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,17 +170,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.422
+    load: 30.77
     ratios:
       oligos: 1.082
       fructose: 29.229
       polyols: 0
-      lactose: 1.304
+      lactose: 2
     perServing:
       fructan_g: 0.188
       gos_g: 0.136
       excessFructose_g: 4.384
-      lactose_g: 1.304
+      lactose_g: 2
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

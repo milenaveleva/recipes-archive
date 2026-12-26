@@ -118,7 +118,7 @@ ingredients:
     milliliters: 200
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.15
+    eatenFraction: 0.274
     cooking: fried
   - raw: 30 ml lemon juice (1 lemon, in wedges)
     group: Frying and serving
@@ -133,11 +133,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 949
-    protein_g: 28.7
-    fat_g: 8.1
-    satFat_g: 0.9
+    energyKcal: 271
+    energyKj: 1133
+    protein_g: 27.4
+    fat_g: 13.8
+    satFat_g: 1.5
     carbs_g: 10
     fiber_g: 1.6
     sugar_g: 0.3
@@ -153,37 +153,37 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 7
-    band: high
-    nrf: 53.4
-    nr: 57.4
-    lim: 4.1
+    score: 6
+    band: moderate
+    nrf: 45.2
+    nr: 49.7
+    lim: 4.5
     penalties:
-      satFat: 2
-      freeSugar: 0.2
-      sodium: 1.9
+      satFat: 2.8
+      freeSugar: 0.1
+      sodium: 1.6
     coverage: 1
     energySources:
-      - name: "cod fillet"
-        pct: 50
       - name: "sunflower oil"
-        pct: 27
+        pct: 42
+      - name: "cod fillet"
+        pct: 40
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 26
+    vitE: 33
     manganese: 21
     magnesium: 14
     potassium: 13
@@ -200,7 +200,7 @@ nutrition:
     ratios:
       oligos: 1.415
       fructose: 0.138
-      polyols: 0.003
+      polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.294

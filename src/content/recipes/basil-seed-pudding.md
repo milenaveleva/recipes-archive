@@ -78,21 +78,21 @@ ingredients:
     item: strawberries
     note: mashed
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2587
-    protein_g: 30.7
-    fat_g: 29.2
+    energyKcal: 615
+    energyKj: 2574
+    protein_g: 30.8
+    fat_g: 29.1
     satFat_g: 7.4
     carbs_g: 60.6
-    fiber_g: 13.6
-    sugar_g: 40.3
-    sodium_mg: 142
-    availableCarb_g: 47
+    fiber_g: 13.7
+    sugar_g: 41.3
+    sodium_mg: 141
+    availableCarb_g: 46.9
   glycemic:
     gi: 44
     gl: 20
@@ -114,25 +114,25 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 53.1
-    lim: 12.6
+    nrf: 45.5
+    nr: 58.2
+    lim: 12.7
     penalties:
       satFat: 6
-      freeSugar: 5.6
+      freeSugar: 5.7
       sodium: 1
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 38
+        pct: 39
       - name: "basil seeds"
-        pct: 31
+        pct: 30
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 98
+    vitC: 127
     manganese: 84
     vitB12: 77
     copper: 69
@@ -141,35 +141,35 @@ nutrition:
     thiamin: 60
     phosphorus: 50
     magnesium: 46
+    calcium: 30
     pantothenicAcid: 29
-    calcium: 29
     zinc: 29
     vitB6: 24
+    potassium: 21
     folate: 20
-    potassium: 20
-    iron: 16
+    iron: 17
     niacin: 15
     choline: 14
   processing:
-    minimallyProcessedPct: 91.2
-    ultraProcessedPct: 8.8
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 8.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.901
+    load: 14.886
     ratios:
-      oligos: 1.727
-      fructose: 11.841
-      polyols: 0.001
-      lactose: 6.39
+      oligos: 1.828
+      fructose: 8.341
+      polyols: 0.002
+      lactose: 9.8
     perServing:
       fructan_g: 0.303
-      gos_g: 0.215
-      excessFructose_g: 1.776
-      lactose_g: 6.39
+      gos_g: 0.245
+      excessFructose_g: 1.251
+      lactose_g: 9.8
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

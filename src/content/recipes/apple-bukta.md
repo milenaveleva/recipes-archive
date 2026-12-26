@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -129,15 +129,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2494
+    energyKcal: 583
+    energyKj: 2438
     protein_g: 16.2
     fat_g: 16.9
-    satFat_g: 2.6
+    satFat_g: 2.8
     carbs_g: 98.5
     fiber_g: 13.3
     sugar_g: 28.5
-    sodium_mg: 74
+    sodium_mg: 73
     availableCarb_g: 84.1
   glycemic:
     gi: 63
@@ -160,19 +160,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 30.4
-    lim: 7
+    nrf: 24
+    nr: 31.3
+    lim: 7.3
     penalties:
-      satFat: 2.2
-      freeSugar: 4.3
+      satFat: 2.4
+      freeSugar: 4.4
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 50
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "apples"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,8 +186,8 @@ nutrition:
     zinc: 32
     magnesium: 31
     phosphorus: 30
+    vitE: 23
     iron: 23
-    vitE: 21
     riboflavin: 20
     vitB6: 19
     pantothenicAcid: 18
@@ -204,18 +204,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.161
+    load: 41.066
     ratios:
       oligos: 4.196
       fructose: 36.063
-      polyols: 2
+      polyols: 2.905
       lactose: 0
     perServing:
       fructan_g: 0.932
       gos_g: 0.326
       excessFructose_g: 5.409
       lactose_g: 0
-      sorbitol_g: 0.4
+      sorbitol_g: 0.581
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

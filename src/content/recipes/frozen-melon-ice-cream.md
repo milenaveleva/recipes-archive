@@ -57,8 +57,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 978
+    energyKcal: 243
+    energyKj: 1018
     protein_g: 3.7
     fat_g: 11.3
     satFat_g: 1.3
@@ -76,8 +76,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -88,21 +88,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
-    nr: 56.5
-    lim: 18.1
+    nrf: 36.8
+    nr: 54.2
+    lim: 17.4
     penalties:
-      satFat: 2.7
-      freeSugar: 14.9
+      satFat: 2.6
+      freeSugar: 14.3
       sodium: 0.5
     coverage: 0.67
     energySources:
       - name: "plant-based whipping cream"
-        pct: 49
+        pct: 47
       - name: "honey"
-        pct: 28
+        pct: 29
       - name: "watermelon, halved"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -113,19 +113,19 @@ nutrition:
     vitB6: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 51.2
-    ultraProcessedPct: 48.8
+    minimallyProcessedPct: 52.7
+    ultraProcessedPct: 47.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.691
+    load: 24.431
     ratios:
       oligos: 3.938
       fructose: 22.462
-      polyols: 1.26
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.533
@@ -133,7 +133,7 @@ nutrition:
       excessFructose_g: 3.369
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.252
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -141,6 +141,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

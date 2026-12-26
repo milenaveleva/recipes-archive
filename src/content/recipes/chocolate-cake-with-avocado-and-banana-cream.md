@@ -118,20 +118,20 @@ ingredients:
     unit: g
     item: strawberries
     grams: 200
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1264
-    protein_g: 8.7
+    energyKcal: 309
+    energyKj: 1292
+    protein_g: 8.6
     fat_g: 10.6
     satFat_g: 2.9
-    carbs_g: 48.1
-    fiber_g: 7.7
+    carbs_g: 48.5
+    fiber_g: 8.2
     sugar_g: 18.4
-    sodium_mg: 171
+    sodium_mg: 170
     availableCarb_g: 40.4
   glycemic:
     gi: 54
@@ -152,21 +152,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
-    nr: 44.5
-    lim: 12.7
+    score: 5
+    band: moderate
+    nrf: 33
+    nr: 45.4
+    lim: 12.4
     penalties:
-      satFat: 4.9
-      freeSugar: 5.3
-      sodium: 2.5
+      satFat: 4.7
+      freeSugar: 5.2
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "ripe bananas, peeled"
         pct: 25
       - name: "whole-grain spelt flour"
-        pct: 25
+        pct: 24
       - name: "ripe avocados"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,9 +174,9 @@ nutrition:
   micronutrients:
     copper: 47
     manganese: 32
+    vitC: 28
     vitB6: 25
     magnesium: 25
-    vitC: 24
     pantothenicAcid: 17
     potassium: 15
     riboflavin: 14
@@ -195,27 +195,25 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.428
+    load: 4.07
     ratios:
       oligos: 2.514
-      fructose: 2.983
-      polyols: 0
-      lactose: 0.377
+      fructose: 2.464
+      polyols: 0.06
+      lactose: 0.578
     perServing:
       fructan_g: 0.519
       gos_g: 0.094
-      excessFructose_g: 0.447
-      lactose_g: 0.377
-      sorbitol_g: 0
+      excessFructose_g: 0.37
+      lactose_g: 0.578
+      sorbitol_g: 0.012
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

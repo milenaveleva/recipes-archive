@@ -67,8 +67,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 69
-    energyKj: 289
+    energyKcal: 70
+    energyKj: 293
     protein_g: 0.2
     fat_g: 0.3
     satFat_g: 0.1
@@ -92,25 +92,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.6
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -8.2
-    nr: 37
-    lim: 45.2
+    nrf: -8.1
+    nr: 36.6
+    lim: 44.7
     penalties:
       satFat: 0.5
-      freeSugar: 44.3
-      sodium: 0.5
+      freeSugar: 43.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 82
+        pct: 88
       - name: "lemons"
-        pct: 18
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -142,7 +142,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - FSANZ Australian Food Composition Database Release 3
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

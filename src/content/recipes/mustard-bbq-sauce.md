@@ -97,8 +97,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 310
+    energyKcal: 76
+    energyKj: 316
     protein_g: 1.3
     fat_g: 1
     satFat_g: 0.1
@@ -129,17 +129,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -29.5
+    nrf: -28.6
     nr: 29.3
-    lim: 58.8
+    lim: 57.9
     penalties:
       satFat: 0.5
-      freeSugar: 36.1
-      sodium: 22.3
+      freeSugar: 35.6
+      sodium: 21.8
     coverage: 0.98
     energySources:
       - name: "honey"
-        pct: 65
+        pct: 69
       - name: "yellow mustard"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,7 +147,7 @@ nutrition:
   micronutrients:
     selenium: 19
   processing:
-    minimallyProcessedPct: 70.7
+    minimallyProcessedPct: 71.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -155,15 +155,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.217
+    load: 6.222
     ratios:
-      oligos: 1.003
+      oligos: 1.008
       fructose: 5.713
-      polyols: 0.003
+      polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.196
-      gos_g: 0.004
+      fructan_g: 0.197
+      gos_g: 0.005
       excessFructose_g: 0.857
       lactose_g: 0
       sorbitol_g: 0.001
@@ -175,7 +175,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

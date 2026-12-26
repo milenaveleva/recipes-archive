@@ -51,16 +51,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 728
-    protein_g: 3
-    fat_g: 11.6
-    satFat_g: 4.3
-    carbs_g: 14.6
+    energyKcal: 161
+    energyKj: 673
+    protein_g: 2.9
+    fat_g: 10.6
+    satFat_g: 3.9
+    carbs_g: 14
     fiber_g: 1
     sugar_g: 0.1
     sodium_mg: 4
-    availableCarb_g: 13.7
+    availableCarb_g: 13.1
   glycemic:
     gi: 60
     gl: 8
@@ -68,7 +68,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 11
+    measuredGiPct: 12
   nutriScore:
     grade: C
     points: 3
@@ -76,23 +76,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 12.1
-    nr: 24.5
-    lim: 12.4
+    nrf: 14.2
+    nr: 26.4
+    lim: 12.2
     penalties:
-      satFat: 12.3
+      satFat: 12.1
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
-        pct: 86
+        pct: 85
       - name: "egg yolks"
         pct: 8
       - name: "whole-wheat flour"
@@ -102,8 +102,8 @@ nutrition:
   micronutrients:
     vitA: 13
   processing:
-    minimallyProcessedPct: 14.2
-    ultraProcessedPct: 85.8
+    minimallyProcessedPct: 14.9
+    ultraProcessedPct: 85.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

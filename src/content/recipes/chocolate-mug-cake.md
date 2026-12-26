@@ -52,7 +52,7 @@ ingredients:
     note: melted, for greasing
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -106,14 +106,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1611
+    energyKcal: 381
+    energyKj: 1595
     protein_g: 13.9
     fat_g: 17.5
-    satFat_g: 8
+    satFat_g: 8.1
     carbs_g: 46.2
     fiber_g: 8.4
-    sugar_g: 22.3
+    sugar_g: 22.2
     sodium_mg: 487
     availableCarb_g: 37.8
   glycemic:
@@ -137,21 +137,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 48.2
-    lim: 25
+    nrf: 23.4
+    nr: 48.8
+    lim: 25.4
     penalties:
-      satFat: 10.4
-      freeSugar: 9.1
-      sodium: 5.5
+      satFat: 10.6
+      freeSugar: 9.2
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 39
+        pct: 38
       - name: "whole-grain spelt flour"
         pct: 14
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,9 +166,10 @@ nutrition:
     zinc: 15
     potassium: 12
     vitC: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 59.4
-    ultraProcessedPct: 40.6
+    minimallyProcessedPct: 60.5
+    ultraProcessedPct: 39.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -194,6 +195,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -50,9 +50,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ¼ cup cauliflower mashed potatoes
@@ -78,19 +78,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 109
-    energyKj: 457
-    protein_g: 7.7
-    fat_g: 1.9
+    energyKcal: 94
+    energyKj: 395
+    protein_g: 6.8
+    fat_g: 1.8
     satFat_g: 0.3
-    carbs_g: 18
-    fiber_g: 4.5
-    sugar_g: 6.2
-    sodium_mg: 21
-    availableCarb_g: 13.2
+    carbs_g: 16.2
+    fiber_g: 4.4
+    sugar_g: 8.5
+    sodium_mg: 20
+    availableCarb_g: 8.7
   glycemic:
-    gi: 28
-    gl: 4
+    gi: 32
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
@@ -103,37 +103,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 9
     band: excellent
-    nrf: 89.3
-    nr: 91.6
-    lim: 2.3
+    nrf: 100.4
+    nr: 103.1
+    lim: 2.6
     penalties:
-      satFat: 1.4
+      satFat: 1.7
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "mushrooms"
-        pct: 44
+        pct: 39
       - name: "onion"
-        pct: 20
+        pct: 21
       - name: "sun-dried tomatoes"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 87
+    copper: 86
     riboflavin: 67
     pantothenicAcid: 50
     niacin: 48
     selenium: 34
-    potassium: 24
+    potassium: 23
     vitB6: 21
     vitC: 20
     thiamin: 18
@@ -143,6 +143,7 @@ nutrition:
     folate: 12
     vitK: 11
     choline: 11
+    iron: 11
     magnesium: 10
   processing:
     minimallyProcessedPct: 100
@@ -153,19 +154,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.162
+    load: 19.148
     ratios:
-      oligos: 12.266
-      fructose: 5.448
-      polyols: 10.581
+      oligos: 12.268
+      fructose: 3.712
+      polyols: 9.303
       lactose: 0
     perServing:
       fructan_g: 2.331
       gos_g: 0.122
-      excessFructose_g: 0.817
+      excessFructose_g: 0.557
       lactose_g: 0
-      sorbitol_g: 0.18
-      mannitol_g: 4.053
+      sorbitol_g: 0.176
+      mannitol_g: 3.545
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -173,7 +174,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

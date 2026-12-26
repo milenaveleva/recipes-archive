@@ -66,7 +66,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp lime zest
@@ -82,16 +82,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 607
+    energyKcal: 146
+    energyKj: 611
     protein_g: 3.4
     fat_g: 12.5
-    satFat_g: 6.1
-    carbs_g: 5.2
+    satFat_g: 6.2
+    carbs_g: 5.1
     fiber_g: 0.1
-    sugar_g: 4.3
+    sugar_g: 4.2
     sodium_mg: 98
-    availableCarb_g: 5.1
+    availableCarb_g: 5
   glycemic:
     gi: 38
     gl: 2
@@ -99,7 +99,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 62
   nutriScore:
     grade: D
     points: 17
@@ -107,15 +107,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -7.3
+    nrf: -7.1
     nr: 21.2
-    lim: 28.4
+    lim: 28.3
     penalties:
       satFat: 21.1
       freeSugar: 4.3
@@ -125,7 +125,7 @@ nutrition:
       - name: "cream cheese"
         pct: 67
       - name: "olive oil"
-        pct: 15
+        pct: 16
       - name: "honey"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,8 +133,8 @@ nutrition:
   micronutrients:
     vitA: 10
   processing:
-    minimallyProcessedPct: 30.3
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 30.9
+    ultraProcessedPct: 2.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

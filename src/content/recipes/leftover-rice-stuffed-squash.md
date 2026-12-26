@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -112,24 +112,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1777
-    protein_g: 15.9
-    fat_g: 17.6
-    satFat_g: 7.9
-    carbs_g: 57.3
-    fiber_g: 14.5
+    energyKcal: 416
+    energyKj: 1740
+    protein_g: 15.4
+    fat_g: 17.5
+    satFat_g: 8
+    carbs_g: 56.3
+    fiber_g: 14.4
     sugar_g: 14.7
     sodium_mg: 252
-    availableCarb_g: 42.7
+    availableCarb_g: 41.8
   glycemic:
     gi: 39
-    gl: 17
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 42
   nutriScore:
     grade: A
     points: -2
@@ -137,18 +137,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 7
     band: high
-    nrf: 56.7
-    nr: 68.6
-    lim: 11.9
+    nrf: 57.4
+    nr: 69.6
+    lim: 12.2
     penalties:
-      satFat: 9.3
+      satFat: 9.6
       freeSugar: 0
       sodium: 2.6
     coverage: 1
@@ -158,7 +158,7 @@ nutrition:
       - name: "Trappista cheese"
         pct: 28
       - name: "brown rice"
-        pct: 22
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,14 +167,14 @@ nutrition:
     manganese: 48
     vitC: 42
     vitB6: 37
-    copper: 33
+    copper: 34
     potassium: 31
     riboflavin: 30
     phosphorus: 30
     zinc: 26
-    vitE: 25
     folate: 25
     calcium: 25
+    vitE: 24
     niacin: 22
     pantothenicAcid: 22
     magnesium: 21
@@ -184,8 +184,8 @@ nutrition:
     vitB12: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 68.3
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 68.2
+    ultraProcessedPct: 3.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -209,7 +209,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

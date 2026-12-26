@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: purple cauliflower florets
     grams: 455
-    fdcId: 81006054
+    fdcId: 169986
     matchConfidence: medium
     cooking: baked
   - raw: 3 2/3 tbsp garlic-infused olive oil, divided
@@ -31,7 +31,7 @@ ingredients:
     note: divided
     grams: 49.5
     milliliters: 54.2231956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -52,16 +52,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 554
-    protein_g: 5.8
-    fat_g: 10.8
-    satFat_g: 2.8
-    carbs_g: 4.3
-    fiber_g: 2.2
-    sugar_g: 2.3
-    sodium_mg: 162
-    availableCarb_g: 2.1
+    energyKcal: 129
+    energyKj: 541
+    protein_g: 4.9
+    fat_g: 10.9
+    satFat_g: 2.9
+    carbs_g: 4.1
+    fiber_g: 1.6
+    sugar_g: 1.6
+    sodium_mg: 161
+    availableCarb_g: 1.4
   glycemic:
     gi: 10
     gl: 0
@@ -77,35 +77,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 70.2
-    nr: 85.9
-    lim: 15.8
+    nrf: 48.2
+    nr: 64.9
+    lim: 16.7
     penalties:
-      satFat: 10.5
+      satFat: 11.3
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 55
+        pct: 57
       - name: "Parmesan"
         pct: 29
       - name: "purple cauliflower florets"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 58
+    vitC: 35
+    vitK: 14
+    vitE: 10
+    pantothenicAcid: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 71.3
+    minimallyProcessedPct: 71.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -113,26 +116,33 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.748
+    load: 11.355
     ratios:
-      oligos: 0.42
-      fructose: 0
-      polyols: 14.531
-      lactose: 0.014
+      oligos: 0.366
+      fructose: 0.45
+      polyols: 10.681
+      lactose: 0.083
     perServing:
-      fructan_g: 0.073
-      gos_g: 0.011
-      excessFructose_g: 0
-      lactose_g: 0.014
+      fructan_g: 0.063
+      gos_g: 0.01
+      excessFructose_g: 0.067
+      lactose_g: 0.083
       sorbitol_g: 0
-      mannitol_g: 2.906
+      mannitol_g: 2.136
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

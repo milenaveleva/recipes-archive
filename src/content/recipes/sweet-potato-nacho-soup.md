@@ -126,24 +126,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1853
-    protein_g: 8.9
+    energyKcal: 427
+    energyKj: 1787
+    protein_g: 8.5
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 106
-    fiber_g: 11
-    sugar_g: 24.2
+    carbs_g: 101.2
+    fiber_g: 10.4
+    sugar_g: 23.2
     sodium_mg: 945
-    availableCarb_g: 95
+    availableCarb_g: 90.8
   glycemic:
     gi: 45
-    gl: 43
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
@@ -151,24 +151,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 8
-    band: high
-    nrf: 83.6
-    nr: 93.7
-    lim: 10
+    score: 9
+    band: excellent
+    nrf: 86.2
+    nr: 96.6
+    lim: 10.4
     penalties:
       satFat: 0.3
       freeSugar: 0.5
-      sodium: 9.3
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 87
+        pct: 86
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -192,7 +192,7 @@ nutrition:
     choline: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 95.5
+    minimallyProcessedPct: 95
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,15 +200,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.664
+    load: 18.674
     ratios:
-      oligos: 18.208
+      oligos: 18.217
       fructose: 0.875
       polyols: 0.038
       lactose: 0
     perServing:
       fructan_g: 3.51
-      gos_g: 0.132
+      gos_g: 0.134
       excessFructose_g: 0.131
       lactose_g: 0
       sorbitol_g: 0.008

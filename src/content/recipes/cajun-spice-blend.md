@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 6
-    energyKj: 27
+    energyKcal: 7
+    energyKj: 29
     protein_g: 0.3
     fat_g: 0.2
     satFat_g: 0
@@ -109,33 +109,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 10
     band: excellent
-    nrf: 174.4
-    nr: 177.7
-    lim: 3.3
+    nrf: 161.1
+    nr: 164.1
+    lim: 3
     penalties:
-      satFat: 2.5
+      satFat: 2.3
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "garlic powder"
-        pct: 28
+        pct: 27
       - name: "paprika"
-        pct: 25
+        pct: 26
       - name: "onion powder"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -167,7 +167,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

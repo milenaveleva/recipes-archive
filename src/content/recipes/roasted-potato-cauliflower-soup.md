@@ -99,23 +99,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 287
-    energyKj: 1202
+    energyKj: 1201
     protein_g: 9.7
     fat_g: 2
     satFat_g: 0.4
     carbs_g: 64.3
-    fiber_g: 13.5
-    sugar_g: 12.8
+    fiber_g: 11.4
+    sugar_g: 12.7
     sodium_mg: 635
-    availableCarb_g: 48.4
+    availableCarb_g: 50.4
   glycemic:
-    gi: 59
-    gl: 28
+    gi: 57
+    gl: 29
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 65
   nutriScore:
     grade: B
     points: 1
@@ -123,15 +123,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 8
     band: high
-    nrf: 80.9
-    nr: 91.5
+    nrf: 78.4
+    nr: 89
     lim: 10.6
     penalties:
       satFat: 0.7
@@ -140,11 +140,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 57
+        pct: 55
       - name: "cauliflower"
-        pct: 29
+        pct: 30
       - name: "onion"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -165,23 +165,23 @@ nutrition:
     vitE: 17
     zinc: 14
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 93.5
+    ultraProcessedPct: 3.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.058
+    load: 18.091
     ratios:
-      oligos: 14.366
+      oligos: 14.398
       fructose: 1.067
       polyols: 6.318
       lactose: 0
     perServing:
-      fructan_g: 2.748
-      gos_g: 0.133
+      fructan_g: 2.753
+      gos_g: 0.134
       excessFructose_g: 0.16
       lactose_g: 0
       sorbitol_g: 0.246

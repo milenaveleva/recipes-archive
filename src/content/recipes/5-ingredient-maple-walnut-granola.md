@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 198
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 64 g walnuts, finely chopped
@@ -62,19 +62,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1369
-    protein_g: 6.1
-    fat_g: 18.8
+    energyKcal: 321
+    energyKj: 1343
+    protein_g: 5.8
+    fat_g: 18.4
     satFat_g: 2
-    carbs_g: 36.7
-    fiber_g: 4.3
-    sugar_g: 12.5
+    carbs_g: 35.1
+    fiber_g: 4.1
+    sugar_g: 12.4
     sodium_mg: 1
-    availableCarb_g: 32.4
+    availableCarb_g: 31
   glycemic:
     gi: 59
-    gl: 19
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -93,29 +93,31 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.4
-    nr: 26.6
-    lim: 10.3
+    nrf: 15.3
+    nr: 25.7
+    lim: 10.4
     penalties:
       satFat: 3.1
-      freeSugar: 7.2
+      freeSugar: 7.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 39
+        pct: 36
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
       - name: "walnuts"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 58
+    copper: 32
     vitE: 28
-    copper: 20
-    manganese: 20
-    magnesium: 15
-    iron: 10
+    magnesium: 13
+    thiamin: 11
+    phosphorus: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -125,15 +127,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.413
+    load: 5.437
     ratios:
-      oligos: 0.903
+      oligos: 0.951
       fructose: 4.961
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.154
-      gos_g: 0.117
+      fructan_g: 0.171
+      gos_g: 0.114
       excessFructose_g: 0.744
       lactose_g: 0
       sorbitol_g: 0
@@ -152,8 +154,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

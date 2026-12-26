@@ -56,7 +56,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1/4 tsp ground sage, divided
@@ -79,23 +79,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 307
-    energyKj: 1285
+    energyKj: 1286
     protein_g: 12.9
     fat_g: 23.4
-    satFat_g: 9.3
-    carbs_g: 11.9
+    satFat_g: 9.4
+    carbs_g: 11.5
     fiber_g: 0.4
     sugar_g: 0.2
     sodium_mg: 198
-    availableCarb_g: 11.5
+    availableCarb_g: 11.1
   glycemic:
-    gi: 35
+    gi: 34
     gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 59
   nutriScore:
     grade: D
     points: 13
@@ -103,18 +103,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 2
     band: poor
-    nrf: 12
-    nr: 29.9
-    lim: 17.9
+    nrf: 11.2
+    nr: 29.3
+    lim: 18.1
     penalties:
-      satFat: 15.1
+      satFat: 15.3
       freeSugar: 0
       sodium: 2.8
     coverage: 0.83
@@ -122,7 +122,7 @@ nutrition:
       - name: "ricotta"
         pct: 30
       - name: "olive oil"
-        pct: 29
+        pct: 30
       - name: "Parmigiano-Reggiano"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,12 +133,12 @@ nutrition:
     manganese: 17
     vitB12: 16
     selenium: 14
-    vitE: 12
     phosphorus: 12
     pantothenicAcid: 11
     vitA: 10
+    vitE: 10
   processing:
-    minimallyProcessedPct: 45.9
+    minimallyProcessedPct: 45.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -164,7 +164,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

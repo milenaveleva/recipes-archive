@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 1 red onion
@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -157,24 +157,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 595
-    energyKj: 2491
-    protein_g: 22.7
-    fat_g: 31.8
-    satFat_g: 8.4
-    carbs_g: 61.5
-    fiber_g: 10.2
-    sugar_g: 10
-    sodium_mg: 926
-    availableCarb_g: 51.3
+    energyKcal: 610
+    energyKj: 2550
+    protein_g: 22.9
+    fat_g: 31.9
+    satFat_g: 8.6
+    carbs_g: 62.8
+    fiber_g: 10
+    sugar_g: 10.6
+    sodium_mg: 925
+    availableCarb_g: 52.7
   glycemic:
-    gi: 46
-    gl: 23
+    gi: 45
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 2
@@ -189,20 +189,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 41.6
-    lim: 14.6
+    nrf: 28.1
+    nr: 42.5
+    lim: 14.4
     penalties:
       satFat: 7.1
       freeSugar: 0.7
-      sodium: 6.8
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "whole-wheat pita breads"
-        pct: 27
+        pct: 26
       - name: "feta cheese"
         pct: 17
-      - name: "chickpeas"
+      - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -210,26 +210,26 @@ nutrition:
     manganese: 134
     copper: 80
     vitK: 73
-    selenium: 59
+    selenium: 64
     folate: 53
     thiamin: 51
     riboflavin: 41
+    vitC: 40
     phosphorus: 38
     zinc: 37
-    vitC: 36
     pantothenicAcid: 35
     vitB6: 34
-    iron: 30
+    iron: 29
     magnesium: 28
     vitB12: 26
+    vitE: 25
     niacin: 24
     calcium: 24
-    vitE: 20
     potassium: 17
-    vitA: 10
+    vitA: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 56.3
+    minimallyProcessedPct: 56.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -237,19 +237,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.969
+    load: 12.801
     ratios:
-      oligos: 10.949
-      fructose: 3.646
-      polyols: 0.375
+      oligos: 10.953
+      fructose: 3.65
+      polyols: 0.027
       lactose: 0.019
     perServing:
-      fructan_g: 1.956
+      fructan_g: 1.957
       gos_g: 0.668
-      excessFructose_g: 0.547
+      excessFructose_g: 0.548
       lactose_g: 0.019
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

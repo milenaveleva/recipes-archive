@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1341
-    protein_g: 22.8
+    energyKcal: 329
+    energyKj: 1375
+    protein_g: 22.3
     fat_g: 18.2
     satFat_g: 2.6
-    carbs_g: 24.5
-    fiber_g: 9
-    sugar_g: 9.8
+    carbs_g: 23.5
+    fiber_g: 8.7
+    sugar_g: 9.2
     sodium_mg: 1766
-    availableCarb_g: 15.2
+    availableCarb_g: 14.4
   glycemic:
     gi: 21
     gl: 3
@@ -120,7 +120,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 21
   nutriScore:
     grade: A
     points: 0
@@ -128,28 +128,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 8
     band: high
-    nrf: 86.1
-    nr: 114.6
-    lim: 28.5
+    nrf: 81.5
+    nr: 109.3
+    lim: 27.8
     penalties:
-      satFat: 4
+      satFat: 3.9
       freeSugar: 0.5
-      sodium: 24
+      sodium: 23.4
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 39
+        pct: 41
       - name: "sunflower oil"
         pct: 25
       - name: "broccoli florets"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -163,10 +163,10 @@ nutrition:
     vitB6: 41
     calcium: 40
     riboflavin: 39
-    vitE: 34
     niacin: 30
     phosphorus: 30
     zinc: 29
+    vitE: 28
     iron: 28
     magnesium: 26
     thiamin: 23
@@ -174,7 +174,7 @@ nutrition:
     potassium: 22
     choline: 15
   processing:
-    minimallyProcessedPct: 52.4
+    minimallyProcessedPct: 49.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -182,27 +182,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.274
+    load: 16.787
     ratios:
-      oligos: 14.593
-      fructose: 1.555
-      polyols: 1.597
+      oligos: 14.612
+      fructose: 1.505
+      polyols: 2.634
       lactose: 0.21
     perServing:
-      fructan_g: 2.617
-      gos_g: 0.386
-      excessFructose_g: 0.233
+      fructan_g: 2.618
+      gos_g: 0.388
+      excessFructose_g: 0.226
       lactose_g: 0.21
-      sorbitol_g: 0.418
-      mannitol_g: 0.221
+      sorbitol_g: 0.441
+      mannitol_g: 0.613
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

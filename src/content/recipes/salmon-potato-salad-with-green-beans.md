@@ -52,7 +52,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
@@ -106,24 +106,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1720
-    protein_g: 24.1
-    fat_g: 24.2
-    satFat_g: 4.7
-    carbs_g: 24
-    fiber_g: 3.3
-    sugar_g: 3.8
-    sodium_mg: 101
-    availableCarb_g: 20.7
+    energyKcal: 367
+    energyKj: 1535
+    protein_g: 22.9
+    fat_g: 21.5
+    satFat_g: 4.2
+    carbs_g: 21.9
+    fiber_g: 3
+    sugar_g: 3.6
+    sodium_mg: 100
+    availableCarb_g: 18.9
   glycemic:
-    gi: 56
-    gl: 12
-    giBand: medium
+    gi: 55
+    gl: 10
+    giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -1
@@ -131,26 +131,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 40.7
-    lim: 6.8
+    nrf: 38.1
+    nr: 45.1
+    lim: 7
     penalties:
-      satFat: 5.7
+      satFat: 5.8
       freeSugar: 0
-      sodium: 1.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 51
+        pct: 48
       - name: "extra-virgin olive oil"
-        pct: 22
+        pct: 25
       - name: "yellow potatoes"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,8 +161,8 @@ nutrition:
     vitB6: 63
     selenium: 46
     vitD: 44
+    vitE: 31
     pantothenicAcid: 31
-    vitE: 30
     vitC: 26
     phosphorus: 26
     thiamin: 25
@@ -183,17 +183,17 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.809
+    load: 0.861
     ratios:
       oligos: 0.031
       fructose: 0.512
-      polyols: 0.183
-      lactose: 0.196
+      polyols: 0.184
+      lactose: 0.3
     perServing:
       fructan_g: 0.005
       gos_g: 0.001
       excessFructose_g: 0.077
-      lactose_g: 0.196
+      lactose_g: 0.3
       sorbitol_g: 0.044
       mannitol_g: 0.029
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -201,10 +201,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

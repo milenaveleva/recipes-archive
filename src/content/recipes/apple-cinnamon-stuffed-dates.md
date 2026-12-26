@@ -39,8 +39,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1037
+    energyKcal: 261
+    energyKj: 1091
     protein_g: 1.6
     fat_g: 0.3
     satFat_g: 0
@@ -59,19 +59,19 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.5
-    nr: 27.6
+    nrf: 26.1
+    nr: 26.2
     lim: 0.1
     penalties:
       satFat: 0.1
@@ -80,9 +80,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 80
+        pct: 81
       - name: "apple"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -101,18 +101,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.84
+    load: 24.451
     ratios:
       oligos: 0.63
       fructose: 20.823
-      polyols: 2.702
+      polyols: 3.313
       lactose: 0
     perServing:
       fructan_g: 0.089
       gos_g: 0.037
       excessFructose_g: 3.123
       lactose_g: 0
-      sorbitol_g: 0.54
+      sorbitol_g: 0.663
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -122,6 +122,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

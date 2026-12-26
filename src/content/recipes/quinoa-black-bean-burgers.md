@@ -125,24 +125,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 727
-    protein_g: 8.4
-    fat_g: 2.8
+    energyKcal: 167
+    energyKj: 699
+    protein_g: 8.3
+    fat_g: 2.7
     satFat_g: 0.4
-    carbs_g: 31.1
+    carbs_g: 30.3
     fiber_g: 6
     sugar_g: 6
     sodium_mg: 186
-    availableCarb_g: 25.1
+    availableCarb_g: 24.3
   glycemic:
-    gi: 53
+    gi: 54
     gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 45
   nutriScore:
     grade: A
     points: -1
@@ -157,19 +157,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.8
-    nr: 72.1
-    lim: 7.3
+    nrf: 67.2
+    nr: 74.8
+    lim: 7.6
     penalties:
       satFat: 1.3
-      freeSugar: 1.4
-      sodium: 4.7
+      freeSugar: 1.5
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 32
+        pct: 30
       - name: "quinoa"
-        pct: 22
+        pct: 21
       - name: "whole-wheat breadcrumbs"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,24 +191,24 @@ nutrition:
     selenium: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 69.1
-    ultraProcessedPct: 20
+    minimallyProcessedPct: 68
+    ultraProcessedPct: 19.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.501
+    load: 4.675
     ratios:
-      oligos: 3.714
-      fructose: 1.493
+      oligos: 3.715
+      fructose: 1.839
       polyols: 0.081
       lactose: 0
     perServing:
       fructan_g: 0.652
       gos_g: 0.255
-      excessFructose_g: 0.224
+      excessFructose_g: 0.276
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0.01
@@ -218,7 +218,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

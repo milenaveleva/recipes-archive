@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 500
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: boiled
   - raw: 11 tbsp extra virgin olive oil
@@ -42,7 +42,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 150
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 3 egg yolks
@@ -104,24 +104,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2402
-    protein_g: 16
-    fat_g: 41.6
-    satFat_g: 6.6
-    carbs_g: 41.8
-    fiber_g: 13.3
-    sugar_g: 10.1
-    sodium_mg: 65
-    availableCarb_g: 28.2
+    energyKcal: 560
+    energyKj: 2342
+    protein_g: 14.4
+    fat_g: 41.5
+    satFat_g: 7.3
+    carbs_g: 38.3
+    fiber_g: 12.2
+    sugar_g: 9.6
+    sodium_mg: 64
+    availableCarb_g: 25.7
   glycemic:
     gi: 54
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -1
@@ -135,44 +135,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.1
-    nr: 61.4
-    lim: 6.3
+    nrf: 56.2
+    nr: 63.2
+    lim: 7
     penalties:
-      satFat: 5.7
+      satFat: 6.5
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 58
+        pct: 60
       - name: "potatoes"
-        pct: 17
+        pct: 15
       - name: "white asparagus"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 177
-    copper: 100
-    vitE: 71
-    thiamin: 59
-    vitC: 58
-    iron: 58
-    riboflavin: 57
+    vitK: 176
+    copper: 117
+    vitE: 81
+    iron: 64
+    riboflavin: 59
+    thiamin: 58
     folate: 53
-    vitB6: 48
-    manganese: 41
+    vitC: 47
+    vitB6: 47
+    manganese: 39
     niacin: 36
     choline: 33
-    potassium: 33
-    pantothenicAcid: 28
-    selenium: 28
-    phosphorus: 27
-    zinc: 26
+    selenium: 33
+    pantothenicAcid: 31
+    potassium: 30
+    zinc: 29
+    phosphorus: 28
+    vitA: 25
     magnesium: 23
-    vitA: 21
-    calcium: 10
+    calcium: 11
   processing:
     minimallyProcessedPct: 99.9
     ultraProcessedPct: 0
@@ -182,29 +182,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 54.393
+    load: 53.567
     ratios:
-      oligos: 47.597
-      fructose: 11.278
-      polyols: 2.304
+      oligos: 46.553
+      fructose: 11.695
+      polyols: 2.323
       lactose: 0.009
     perServing:
-      fructan_g: 9.518
+      fructan_g: 9.31
       gos_g: 0.001
-      excessFructose_g: 1.692
+      excessFructose_g: 1.754
       lactose_g: 0.009
       sorbitol_g: 0
-      mannitol_g: 0.461
+      mannitol_g: 0.464
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

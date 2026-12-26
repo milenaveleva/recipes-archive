@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp raw honey
@@ -75,7 +75,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 1 cup almond flour
@@ -117,11 +117,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 508
+    energyKcal: 125
+    energyKj: 521
     protein_g: 2.2
     fat_g: 8
-    satFat_g: 0.9
+    satFat_g: 1
     carbs_g: 11.5
     fiber_g: 1.1
     sugar_g: 7.9
@@ -142,18 +142,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.1
-    nr: 31.9
-    lim: 16.8
+    nrf: 14.8
+    nr: 31.4
+    lim: 16.6
     penalties:
-      satFat: 3.7
-      freeSugar: 12.4
+      satFat: 3.9
+      freeSugar: 12.1
       sodium: 0.7
     coverage: 1
     energySources:
@@ -162,7 +162,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "raw honey"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,14 +180,14 @@ nutrition:
     lowFodmap: false
     load: 3.307
     ratios:
-      oligos: 0.273
-      fructose: 3.171
+      oligos: 0.274
+      fructose: 3.17
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.059
-      gos_g: 0.022
-      excessFructose_g: 0.476
+      gos_g: 0.023
+      excessFructose_g: 0.475
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,10 +196,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -114,13 +114,13 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 617
-    protein_g: 15.7
+    energyKcal: 136
+    energyKj: 569
+    protein_g: 12.6
     fat_g: 7.4
     satFat_g: 1.6
-    carbs_g: 5.5
-    fiber_g: 2
+    carbs_g: 6.2
+    fiber_g: 2.7
     sugar_g: 2
     sodium_mg: 224
     availableCarb_g: 3.5
@@ -134,30 +134,30 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 51.6
-    nr: 64.2
-    lim: 12.6
+    nrf: 53.6
+    nr: 67.6
+    lim: 14
     penalties:
-      satFat: 5.4
-      freeSugar: 0.6
-      sodium: 6.6
-    coverage: 0.98
+      satFat: 5.9
+      freeSugar: 1
+      sodium: 7.2
+    coverage: 0.96
     energySources:
       - name: "ripe avocado"
-        pct: 41
+        pct: 45
       - name: "peeled raw prawns"
-        pct: 36
+        pct: 30
       - name: "Greek yogurt"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,32 +166,33 @@ nutrition:
     copper: 33
     vitK: 18
     pantothenicAcid: 13
+    vitC: 12
     phosphorus: 12
-    vitC: 11
-    vitE: 11
     folate: 11
     zinc: 11
+    vitE: 10
     riboflavin: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 95.4
+    minimallyProcessedPct: 95.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.563
+    load: 0.816
     ratios:
-      oligos: 0.113
+      oligos: 0.132
       fructose: 0.085
       polyols: 0.015
-      lactose: 0.456
+      lactose: 0.7
     perServing:
-      fructan_g: 0.02
-      gos_g: 0.002
+      fructan_g: 0.022
+      gos_g: 0.005
       excessFructose_g: 0.013
-      lactose_g: 0.456
+      lactose_g: 0.7
       sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

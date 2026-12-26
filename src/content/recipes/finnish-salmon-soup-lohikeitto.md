@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1.2 l fish stock
@@ -94,24 +94,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1765
-    protein_g: 24.4
-    fat_g: 26
-    satFat_g: 4.5
-    carbs_g: 22.6
-    fiber_g: 3.4
-    sugar_g: 5.6
-    sodium_mg: 685
-    availableCarb_g: 19.1
+    energyKcal: 364
+    energyKj: 1524
+    protein_g: 20.4
+    fat_g: 22.9
+    satFat_g: 4
+    carbs_g: 20.6
+    fiber_g: 3.2
+    sugar_g: 5
+    sodium_mg: 684
+    availableCarb_g: 17.4
   glycemic:
-    gi: 46
-    gl: 9
+    gi: 48
+    gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: 0
@@ -119,27 +119,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.8
-    nr: 56.3
-    lim: 12.4
+    score: 7
+    band: high
+    nrf: 48.6
+    nr: 62.3
+    lim: 13.7
     penalties:
-      satFat: 5.4
+      satFat: 5.5
       freeSugar: 0
-      sodium: 7.1
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 37
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 25
       - name: "fish stock"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -147,8 +147,8 @@ nutrition:
     niacin: 67
     vitA: 54
     vitB6: 44
-    vitE: 40
     copper: 39
+    vitE: 38
     selenium: 35
     vitK: 33
     vitD: 29
@@ -161,31 +161,31 @@ nutrition:
     thiamin: 18
     folate: 18
     choline: 18
-    iron: 16
+    iron: 15
     magnesium: 14
     calcium: 12
   processing:
-    minimallyProcessedPct: 79.8
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 77.3
+    ultraProcessedPct: 10.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.697
+    load: 19.19
     ratios:
-      oligos: 17.78
+      oligos: 17.808
       fructose: 1.333
-      polyols: 0.5
+      polyols: 1.431
       lactose: 0
     perServing:
-      fructan_g: 3.358
-      gos_g: 0.198
+      fructan_g: 3.359
+      gos_g: 0.203
       excessFructose_g: 0.2
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.1
+      sorbitol_g: 0.054
+      mannitol_g: 0.519
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -195,8 +195,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

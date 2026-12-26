@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g raisins
@@ -78,15 +78,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1094
-    energyKj: 4578
-    protein_g: 37.2
+    energyKcal: 1080
+    energyKj: 4520
+    protein_g: 37.1
     fat_g: 37.8
-    satFat_g: 7.6
+    satFat_g: 7.9
     carbs_g: 155.1
     fiber_g: 14.4
     sugar_g: 53.9
-    sodium_mg: 261
+    sodium_mg: 260
     availableCarb_g: 140.6
   glycemic:
     gi: 66
@@ -98,7 +98,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -109,48 +109,48 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 28.2
-    lim: 9.9
+    nrf: 18.2
+    nr: 28.3
+    lim: 10.1
     penalties:
-      satFat: 3.5
-      freeSugar: 5.3
+      satFat: 3.7
+      freeSugar: 5.4
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
-      - name: "eggs"
-        pct: 16
+        pct: 40
       - name: "extra virgin olive oil"
+        pct: 17
+      - name: "eggs"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 211
     selenium: 124
-    copper: 87
+    copper: 88
     choline: 64
     phosphorus: 61
     riboflavin: 58
     zinc: 55
     thiamin: 51
     magnesium: 48
-    pantothenicAcid: 46
-    iron: 44
+    pantothenicAcid: 45
+    iron: 43
     niacin: 42
     vitB12: 39
-    vitE: 38
+    vitE: 36
     vitB6: 34
     vitA: 22
     folate: 20
     potassium: 19
-    vitK: 14
+    vitK: 13
     vitD: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 91.6
+    ultraProcessedPct: 8.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -176,6 +176,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 25
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp chia seeds
@@ -131,16 +131,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 700
-    protein_g: 4.7
+    energyKcal: 172
+    energyKj: 718
+    protein_g: 4.6
     fat_g: 6.5
     satFat_g: 1.2
     carbs_g: 24.6
     fiber_g: 2.3
     sugar_g: 8.2
     sodium_mg: 131
-    availableCarb_g: 22.4
+    availableCarb_g: 22.3
   glycemic:
     gi: 61
     gl: 14
@@ -162,29 +162,30 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.4
-    nr: 30
-    lim: 13.6
+    nrf: 15.8
+    nr: 29.1
+    lim: 13.3
     penalties:
-      satFat: 3.6
-      freeSugar: 6.6
-      sodium: 3.4
+      satFat: 3.5
+      freeSugar: 6.4
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 33
+        pct: 32
       - name: "natural peanut butter"
         pct: 27
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 41
+    manganese: 43
     copper: 16
     niacin: 13
     magnesium: 13
     vitB6: 12
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 98.1
     ultraProcessedPct: 1.9
@@ -194,18 +195,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.661
+    load: 2.673
     ratios:
-      oligos: 0.672
+      oligos: 0.678
       fructose: 2.324
-      polyols: 0
+      polyols: 0.009
       lactose: 0.001
     perServing:
       fructan_g: 0.128
-      gos_g: 0.052
+      gos_g: 0.053
       excessFructose_g: 0.349
       lactose_g: 0.001
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -222,8 +223,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -40,7 +40,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 0.3080575
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp coriander seeds
@@ -103,7 +103,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: Chili Crisp, to serve
@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1054
+    energyKcal: 256
+    energyKj: 1070
     protein_g: 7.5
     fat_g: 17.8
-    satFat_g: 2.5
-    carbs_g: 19.3
+    satFat_g: 2.7
+    carbs_g: 18.9
     fiber_g: 5
-    sugar_g: 1.4
-    sodium_mg: 85
-    availableCarb_g: 14.3
+    sugar_g: 1.2
+    sodium_mg: 84
+    availableCarb_g: 13.9
   glycemic:
     gi: 31
     gl: 4
@@ -133,7 +133,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: -1
@@ -141,28 +141,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 35.2
-    lim: 6.8
+    nrf: 28
+    nr: 35
+    lim: 7
     penalties:
-      satFat: 4.9
+      satFat: 5.2
       freeSugar: 0.4
-      sodium: 1.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
         pct: 36
       - name: "tahini"
-        pct: 34
+        pct: 35
       - name: "cannellini beans"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,11 +172,12 @@ nutrition:
     folate: 14
     phosphorus: 14
     zinc: 13
-    vitE: 11
-    iron: 11
+    vitE: 12
     magnesium: 11
+    selenium: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,16 +185,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.26
+    load: 3.262
     ratios:
-      oligos: 3.177
-      fructose: 0.167
+      oligos: 3.176
+      fructose: 0.171
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.5
       gos_g: 0.38
-      excessFructose_g: 0.025
+      excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

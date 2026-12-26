@@ -75,14 +75,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 473
+    energyKcal: 117
+    energyKj: 490
     protein_g: 4.6
     fat_g: 8.2
     satFat_g: 1.5
-    carbs_g: 7.1
+    carbs_g: 7
     fiber_g: 1.6
-    sugar_g: 2.7
+    sugar_g: 2.6
     sodium_mg: 19
     availableCarb_g: 5.5
   glycemic:
@@ -105,19 +105,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.9
-    nr: 37.1
-    lim: 10.2
+    nrf: 25.9
+    nr: 35.7
+    lim: 9.8
     penalties:
-      satFat: 6.5
-      freeSugar: 2.9
+      satFat: 6.3
+      freeSugar: 2.8
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 76
+        pct: 75
       - name: "Greek yogurt"
         pct: 16
       - name: "honey"
@@ -139,17 +139,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.378
+    load: 2.511
     ratios:
       oligos: 1.757
-      fructose: 0.752
+      fructose: 0.757
       polyols: 0
-      lactose: 0.489
+      lactose: 0.75
     perServing:
       fructan_g: 0.29
       gos_g: 0.15
-      excessFructose_g: 0.113
-      lactose_g: 0.489
+      excessFructose_g: 0.114
+      lactose_g: 0.75
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

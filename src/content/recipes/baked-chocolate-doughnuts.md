@@ -146,14 +146,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1172
+    energyKcal: 285
+    energyKj: 1192
     protein_g: 4.1
     fat_g: 12.5
     satFat_g: 1.8
     carbs_g: 39.5
     fiber_g: 2.3
-    sugar_g: 16.3
+    sugar_g: 16.2
     sodium_mg: 140
     availableCarb_g: 37.2
   glycemic:
@@ -177,21 +177,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.3
-    nr: 22.4
-    lim: 16.1
+    nrf: 6.2
+    nr: 22
+    lim: 15.8
     penalties:
-      satFat: 3.3
-      freeSugar: 10.6
-      sodium: 2.2
+      satFat: 3.2
+      freeSugar: 10.4
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 32
+        pct: 31
       - name: "canola oil"
         pct: 30
       - name: "honey"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -204,8 +204,8 @@ nutrition:
     niacin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 94.7
-    ultraProcessedPct: 5.3
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 5.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

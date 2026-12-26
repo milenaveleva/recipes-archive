@@ -145,16 +145,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1095
+    energyKcal: 264
+    energyKj: 1103
     protein_g: 11.5
     fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 56.1
+    carbs_g: 55.9
     fiber_g: 10.5
     sugar_g: 37.1
     sodium_mg: 75
-    availableCarb_g: 45.6
+    availableCarb_g: 45.5
   glycemic:
     gi: 46
     gl: 21
@@ -170,25 +170,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 137.8
-    nr: 161.2
-    lim: 23.4
+    nrf: 136.8
+    nr: 160
+    lim: 23.3
     penalties:
       satFat: 0.5
-      freeSugar: 21.7
+      freeSugar: 21.5
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "green peas"
-        pct: 33
+        pct: 29
       - name: "raw honey"
-        pct: 25
+        pct: 27
       - name: "fresh orange juice"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -222,11 +222,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.632
+    load: 16.272
     ratios:
       oligos: 4.802
       fructose: 13.757
-      polyols: 0.474
+      polyols: 0.114
       lactose: 0
     perServing:
       fructan_g: 0.848
@@ -234,7 +234,7 @@ nutrition:
       excessFructose_g: 2.064
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.078
+      mannitol_g: 0.006
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -244,7 +244,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

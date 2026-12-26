@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp balsamic vinegar
@@ -93,27 +93,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1846
-    protein_g: 12.8
-    fat_g: 21
-    satFat_g: 4.1
-    carbs_g: 54.8
-    fiber_g: 7.4
+    energyKcal: 436
+    energyKj: 1824
+    protein_g: 12.5
+    fat_g: 20.9
+    satFat_g: 4.2
+    carbs_g: 54.2
+    fiber_g: 9.8
     sugar_g: 4.8
     sodium_mg: 161
-    availableCarb_g: 47.4
+    availableCarb_g: 44.4
   glycemic:
     gi: 56
-    gl: 26
+    gl: 25
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 27
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -124,19 +124,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.5
-    nr: 58.8
-    lim: 6.2
+    nrf: 55.1
+    nr: 61.6
+    lim: 6.5
     penalties:
-      satFat: 4.6
+      satFat: 4.9
       freeSugar: 0
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,9 +148,9 @@ nutrition:
     niacin: 31
     vitC: 29
     vitK: 29
+    vitE: 26
     magnesium: 26
     vitB6: 25
-    vitE: 24
     selenium: 23
     calcium: 21
     phosphorus: 21
@@ -161,7 +161,7 @@ nutrition:
     iron: 15
     zinc: 14
   processing:
-    minimallyProcessedPct: 88.9
+    minimallyProcessedPct: 89.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -169,7 +169,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.761
+    load: 10.762
     ratios:
       oligos: 4.903
       fructose: 0.256
@@ -189,13 +189,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

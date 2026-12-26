@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 red onions
@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp dried oregano
@@ -99,18 +99,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 857
-    protein_g: 4
+    energyKcal: 209
+    energyKj: 875
+    protein_g: 4.2
     fat_g: 12.4
-    satFat_g: 1.8
-    carbs_g: 23.4
-    fiber_g: 8.5
-    sugar_g: 12.7
-    sodium_mg: 10
-    availableCarb_g: 14
+    satFat_g: 2
+    carbs_g: 24.7
+    fiber_g: 8.3
+    sugar_g: 13.4
+    sodium_mg: 8
+    availableCarb_g: 15.5
   glycemic:
-    gi: 27
+    gi: 26
     gl: 4
     giBand: low
     glBand: low
@@ -131,11 +131,11 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 118
-    nr: 122.5
-    lim: 4.5
+    nrf: 120.4
+    nr: 125.4
+    lim: 4.9
     penalties:
-      satFat: 4.3
+      satFat: 4.8
       freeSugar: 0
       sodium: 0.2
     coverage: 1
@@ -143,27 +143,27 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 51
       - name: "aubergines"
-        pct: 18
+        pct: 16
       - name: "red pointed peppers"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 124
+    vitC: 128
     manganese: 36
     vitK: 35
+    vitE: 30
     copper: 28
     vitB6: 26
-    vitE: 25
     folate: 20
+    vitA: 19
     potassium: 18
     pantothenicAcid: 16
-    vitA: 15
     riboflavin: 14
     niacin: 13
     thiamin: 12
-    iron: 12
     magnesium: 12
+    iron: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -173,24 +173,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.256
+    load: 14.847
     ratios:
-      oligos: 14.02
+      oligos: 14.024
       fructose: 1.512
-      polyols: 0.959
+      polyols: 0.134
       lactose: 0
     perServing:
       fructan_g: 2.664
       gos_g: 0.14
       excessFructose_g: 0.227
       lactose_g: 0
-      sorbitol_g: 0.192
+      sorbitol_g: 0.027
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 40 g spring onion greens, finely chopped
@@ -62,11 +62,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 30
-    energyKj: 126
+    energyKj: 127
     protein_g: 0.2
     fat_g: 2.4
-    satFat_g: 0.3
-    carbs_g: 2.1
+    satFat_g: 0.4
+    carbs_g: 2
     fiber_g: 0.1
     sugar_g: 0.2
     sodium_mg: 95
@@ -81,36 +81,36 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -0.8
-    nr: 19.1
-    lim: 19.9
+    nrf: -0.6
+    nr: 19.9
+    lim: 20.5
     penalties:
-      satFat: 5.7
+      satFat: 6.3
       freeSugar: 0.5
       sodium: 13.7
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 68
+        pct: 69
       - name: "brown rice flour"
-        pct: 25
+        pct: 24
       - name: "vegetable stock"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -118,15 +118,15 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.413
+    load: 0.414
     ratios:
-      oligos: 0.395
+      oligos: 0.396
       fructose: 0.037
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.074
-      gos_g: 0.005
+      gos_g: 0.006
       excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0
@@ -135,6 +135,7 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

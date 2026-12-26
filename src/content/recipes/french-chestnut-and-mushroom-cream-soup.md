@@ -80,8 +80,8 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
-    fdcId: 171413
+    grams: 27
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp extra virgin olive oil
@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 4 sprigs fresh thyme
@@ -121,24 +121,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1882
-    protein_g: 12
-    fat_g: 18.2
+    energyKcal: 441
+    energyKj: 1845
+    protein_g: 11.6
+    fat_g: 17.4
     satFat_g: 2.5
-    carbs_g: 63.6
+    carbs_g: 62.7
     fiber_g: 6.7
-    sugar_g: 8.1
-    sodium_mg: 909
-    availableCarb_g: 56.9
+    sugar_g: 7.7
+    sodium_mg: 908
+    availableCarb_g: 56.1
   glycemic:
-    gi: 49
+    gi: 50
     gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 50
   nutriScore:
     grade: C
     points: 3
@@ -153,13 +153,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.5
-    nr: 30.2
-    lim: 11.7
+    nrf: 18.7
+    nr: 30.7
+    lim: 12
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 0.2
-      sodium: 8.8
+      sodium: 9
     coverage: 0.88
     energySources:
       - name: "crusty whole-wheat baguette"
@@ -179,34 +179,34 @@ nutrition:
     folate: 38
     pantothenicAcid: 36
     vitB6: 29
-    vitE: 25
+    vitE: 26
     phosphorus: 25
     potassium: 21
     zinc: 21
     magnesium: 17
     manganese: 15
   processing:
-    minimallyProcessedPct: 31.6
-    ultraProcessedPct: 12.7
+    minimallyProcessedPct: 31.4
+    ultraProcessedPct: 13
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.281
+    load: 19.536
     ratios:
-      oligos: 16.276
+      oligos: 16.354
       fructose: 0.474
-      polyols: 5.535
+      polyols: 5.891
       lactose: 0
     perServing:
       fructan_g: 3.005
-      gos_g: 0.432
+      gos_g: 0.454
       excessFructose_g: 0.071
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
+      mannitol_g: 2.242
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

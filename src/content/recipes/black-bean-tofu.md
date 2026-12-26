@@ -38,19 +38,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 459
-    protein_g: 6.9
+    energyKcal: 98
+    energyKj: 411
+    protein_g: 6.7
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 20.5
+    carbs_g: 19.7
     fiber_g: 5
     sugar_g: 0.7
     sodium_mg: 3
-    availableCarb_g: 15.4
+    availableCarb_g: 14.7
   glycemic:
     gi: 37
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
@@ -63,17 +63,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 58.3
-    nr: 58.7
-    lim: 0.4
+    nrf: 64.8
+    nr: 65.3
+    lim: 0.5
     penalties:
-      satFat: 0.3
+      satFat: 0.4
       freeSugar: 0
       sodium: 0.1
     coverage: 1
@@ -115,7 +115,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

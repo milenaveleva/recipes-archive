@@ -53,8 +53,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 344
+    energyKcal: 87
+    energyKj: 363
     protein_g: 1.1
     fat_g: 1.8
     satFat_g: 0.3
@@ -73,30 +73,30 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 9
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.2
-    nr: 24.8
-    lim: 10.5
+    nrf: 13.4
+    nr: 23.4
+    lim: 10
     penalties:
       satFat: 1.5
-      freeSugar: 8.8
+      freeSugar: 8.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "Medjool dates"
         pct: 74
       - name: "tahini"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -110,16 +110,16 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.62
+    load: 0.621
     ratios:
       oligos: 0.412
-      fructose: 0.003
+      fructose: 0.004
       polyols: 0.411
       lactose: 0
     perServing:
       fructan_g: 0.056
       gos_g: 0.049
-      excessFructose_g: 0
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0.082
       mannitol_g: 0

@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1180
+    energyKcal: 284
+    energyKj: 1188
     protein_g: 12.4
     fat_g: 13.5
     satFat_g: 2.7
@@ -113,11 +113,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.6
-    nr: 59.8
+    nrf: 51.3
+    nr: 59.4
     lim: 8.1
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 2.9
       sodium: 0.5
     coverage: 1
@@ -125,9 +125,9 @@ nutrition:
       - name: "chia seeds"
         pct: 29
       - name: "Greek yogurt"
-        pct: 21
+        pct: 20
       - name: "frozen mixed berries"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,17 +156,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.956
+    load: 4.406
     ratios:
       oligos: 1.677
       fructose: 2.11
       polyols: 0.225
-      lactose: 1.565
+      lactose: 2.4
     perServing:
       fructan_g: 0.237
       gos_g: 0.245
       excessFructose_g: 0.317
-      lactose_g: 1.565
+      lactose_g: 2.4
       sorbitol_g: 0.045
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

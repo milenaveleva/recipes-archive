@@ -109,8 +109,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 801
+    energyKcal: 198
+    energyKj: 828
     protein_g: 4.2
     fat_g: 6.3
     satFat_g: 0.6
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12
-    nr: 33.8
-    lim: 21.9
+    nrf: 11.6
+    nr: 32.8
+    lim: 21.2
     penalties:
-      satFat: 1.6
-      freeSugar: 19.2
+      satFat: 1.5
+      freeSugar: 18.6
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 35
+        pct: 37
       - name: "oat flour"
-        pct: 31
-      - name: "almond flour"
         pct: 30
+      - name: "almond flour"
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -192,7 +192,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

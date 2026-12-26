@@ -37,9 +37,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 18
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp sweet paprika
@@ -54,52 +54,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2154
-    protein_g: 65.4
-    fat_g: 10.7
-    satFat_g: 1.8
-    carbs_g: 36.3
-    fiber_g: 3.7
-    sugar_g: 1.4
+    energyKcal: 430
+    energyKj: 1799
+    protein_g: 49.8
+    fat_g: 11.4
+    satFat_g: 2.1
+    carbs_g: 33.8
+    fiber_g: 3.5
+    sugar_g: 1.3
     sodium_mg: 824
-    availableCarb_g: 32.6
+    availableCarb_g: 30.3
   glycemic:
-    gi: 41
-    gl: 13
+    gi: 40
+    gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 80
-    nr: 88.8
-    lim: 8.8
+    score: 9
+    band: excellent
+    nrf: 88.5
+    nr: 99.2
+    lim: 10.7
     penalties:
-      satFat: 1.8
+      satFat: 2.4
       freeSugar: 0
-      sodium: 7
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "raw octopus"
-        pct: 66
+        pct: 61
       - name: "potatoes"
-        pct: 22
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 10
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -112,8 +112,8 @@ nutrition:
     choline: 53
     niacin: 52
     phosphorus: 50
+    vitE: 44
     vitC: 42
-    vitE: 42
     pantothenicAcid: 36
     potassium: 35
     magnesium: 34
@@ -150,8 +150,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

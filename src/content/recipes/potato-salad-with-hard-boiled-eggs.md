@@ -114,52 +114,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 311
-    protein_g: 3.8
+    energyKcal: 68
+    energyKj: 286
+    protein_g: 3.7
     fat_g: 1.8
     satFat_g: 0.7
-    carbs_g: 11
-    fiber_g: 1.4
+    carbs_g: 10
+    fiber_g: 1.3
     sugar_g: 1.2
     sodium_mg: 48
-    availableCarb_g: 9.5
+    availableCarb_g: 8.7
   glycemic:
-    gi: 73
-    gl: 7
+    gi: 72
+    gl: 6
     giBand: high
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 50.4
-    nr: 57.6
-    lim: 7.3
+    nrf: 54.2
+    nr: 62.1
+    lim: 7.9
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0
-      sodium: 2.8
+      sodium: 3
     coverage: 1
     energySources:
       - name: "small waxy potatoes"
-        pct: 59
-      - name: "eggs"
-        pct: 18
+        pct: 56
       - name: "Greek yogurt"
-        pct: 18
+        pct: 20
+      - name: "eggs"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,32 +172,31 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.628
+    load: 0.824
     ratios:
       oligos: 0.185
       fructose: 0.083
       polyols: 0.251
-      lactose: 0.368
+      lactose: 0.565
     perServing:
       fructan_g: 0.034
       gos_g: 0.003
       excessFructose_g: 0.012
-      lactose_g: 0.368
+      lactose_g: 0.565
       sorbitol_g: 0
       mannitol_g: 0.05
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -175,11 +175,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1195
+    energyKcal: 292
+    energyKj: 1221
     protein_g: 4.3
     fat_g: 19.8
-    satFat_g: 3.6
+    satFat_g: 3.7
     carbs_g: 24.2
     fiber_g: 1.5
     sugar_g: 5.2
@@ -192,7 +192,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 70
   nutriScore:
     grade: C
     points: 6
@@ -206,12 +206,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 25.3
+    nrf: 15.4
+    nr: 25.1
     lim: 9.7
     penalties:
-      satFat: 6.3
-      freeSugar: 3.1
+      satFat: 6.4
+      freeSugar: 3
       sodium: 0.4
     coverage: 0.93
     energySources:
@@ -220,17 +220,17 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "brown rice flour"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 35
-    vitE: 30
+    vitE: 31
     copper: 21
     magnesium: 11
   processing:
-    minimallyProcessedPct: 54.5
-    ultraProcessedPct: 45.5
+    minimallyProcessedPct: 54
+    ultraProcessedPct: 46
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -256,7 +256,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

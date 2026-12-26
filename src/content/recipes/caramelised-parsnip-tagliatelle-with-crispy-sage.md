@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 45
     milliliters: 48.0571
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -111,19 +111,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 642
-    energyKj: 2686
-    protein_g: 19.4
+    energyKcal: 636
+    energyKj: 2662
+    protein_g: 19.3
     fat_g: 30.8
-    satFat_g: 5.4
-    carbs_g: 79.9
+    satFat_g: 5.7
+    carbs_g: 77.4
     fiber_g: 13.7
-    sugar_g: 9.6
-    sodium_mg: 172
-    availableCarb_g: 65.2
+    sugar_g: 9.5
+    sodium_mg: 171
+    availableCarb_g: 63.7
   glycemic:
     gi: 50
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -143,17 +143,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 33.1
-    lim: 5.4
+    nrf: 27.2
+    nr: 32.9
+    lim: 5.7
     penalties:
-      satFat: 4.2
+      satFat: 4.4
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 25
       - name: "parsnips"
@@ -173,14 +173,14 @@ nutrition:
     folate: 27
     pantothenicAcid: 23
     vitB6: 23
-    vitE: 22
     riboflavin: 21
+    vitE: 20
     calcium: 18
-    iron: 18
+    iron: 17
     potassium: 17
     vitC: 13
   processing:
-    minimallyProcessedPct: 92.4
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 500 g fresh spinach
@@ -126,7 +126,7 @@ ingredients:
     note: for the filling
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -141,11 +141,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2467
-    protein_g: 27.7
+    energyKcal: 584
+    energyKj: 2445
+    protein_g: 27.6
     fat_g: 30.6
-    satFat_g: 12.3
+    satFat_g: 12.4
     carbs_g: 54.2
     fiber_g: 9.3
     sugar_g: 6.1
@@ -173,25 +173,25 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.6
-    nr: 65.9
-    lim: 18.3
+    nrf: 47.5
+    nr: 66.1
+    lim: 18.6
     penalties:
-      satFat: 10.4
+      satFat: 10.6
       freeSugar: 0
-      sodium: 7.9
-    coverage: 1
+      sodium: 8
+    coverage: 0.87
     energySources:
-      - name: "whole-wheat flour"
-        pct: 31
       - name: "Roquefort"
-        pct: 31
+        pct: 32
+      - name: "whole-wheat flour"
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 510
+    vitK: 509
     manganese: 141
     copper: 81
     vitA: 80
@@ -200,20 +200,20 @@ nutrition:
     folate: 67
     magnesium: 47
     phosphorus: 47
-    pantothenicAcid: 46
+    pantothenicAcid: 45
     zinc: 40
     calcium: 39
-    vitB6: 38
+    vitB6: 37
     iron: 37
     vitC: 36
     niacin: 35
-    vitE: 33
     thiamin: 33
+    vitE: 31
     potassium: 28
     vitB12: 23
     choline: 21
   processing:
-    minimallyProcessedPct: 62.9
+    minimallyProcessedPct: 62.5
     ultraProcessedPct: 5.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -221,11 +221,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.055
+    load: 18.126
     ratios:
       oligos: 16.544
       fructose: 0.806
-      polyols: 2.214
+      polyols: 2.356
       lactose: 0
     perServing:
       fructan_g: 3.307
@@ -233,7 +233,7 @@ nutrition:
       excessFructose_g: 0.121
       lactose_g: 0
       sorbitol_g: 0.046
-      mannitol_g: 0.84
+      mannitol_g: 0.897
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

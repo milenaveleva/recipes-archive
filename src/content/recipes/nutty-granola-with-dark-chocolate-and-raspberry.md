@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -133,11 +133,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1274
+    energyKcal: 304
+    energyKj: 1271
     protein_g: 8.3
     fat_g: 25.3
-    satFat_g: 5.2
+    satFat_g: 5.3
     carbs_g: 13.8
     fiber_g: 6.3
     sugar_g: 4.7
@@ -164,11 +164,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 47.5
-    lim: 10
+    nrf: 37.6
+    nr: 47.7
+    lim: 10.1
     penalties:
-      satFat: 8.6
+      satFat: 8.7
       freeSugar: 1.3
       sodium: 0.1
     coverage: 0.9
@@ -184,7 +184,7 @@ nutrition:
   micronutrients:
     copper: 72
     manganese: 51
-    vitE: 41
+    vitE: 42
     magnesium: 30
     zinc: 17
     iron: 16
@@ -192,24 +192,24 @@ nutrition:
     thiamin: 14
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 83.6
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 84.2
+    ultraProcessedPct: 15.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.44
+    load: 1.349
     ratios:
       oligos: 1.086
-      fructose: 0.708
+      fructose: 0.527
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.216
       gos_g: 0.11
-      excessFructose_g: 0.106
+      excessFructose_g: 0.079
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

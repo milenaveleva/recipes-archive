@@ -56,7 +56,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 75
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 clove garlic
@@ -144,27 +144,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 721
-    energyKj: 3015
-    protein_g: 37
+    energyKcal: 708
+    energyKj: 2961
+    protein_g: 35.9
     fat_g: 38.1
-    satFat_g: 8.2
-    carbs_g: 61.9
-    fiber_g: 8
-    sugar_g: 4
+    satFat_g: 8.5
+    carbs_g: 59.2
+    fiber_g: 7.9
+    sugar_g: 3.7
     sodium_mg: 633
-    availableCarb_g: 54
+    availableCarb_g: 51.3
   glycemic:
     gi: 45
-    gl: 25
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -176,21 +176,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.3
-    nr: 33.9
-    lim: 9.6
+    nrf: 24.5
+    nr: 34.5
+    lim: 10
     penalties:
-      satFat: 5.7
+      satFat: 6
       freeSugar: 0.1
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "whole-wheat garganelli or penne pasta"
         pct: 39
       - name: "salmon fillets"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -202,8 +202,8 @@ nutrition:
     copper: 50
     phosphorus: 47
     vitD: 44
+    vitE: 43
     pantothenicAcid: 41
-    vitE: 40
     thiamin: 36
     magnesium: 31
     riboflavin: 30
@@ -213,28 +213,29 @@ nutrition:
     choline: 16
     iron: 16
     calcium: 15
-    vitK: 13
     potassium: 13
+    vitK: 12
+    vitA: 10
   processing:
     minimallyProcessedPct: 92.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.501
+    load: 2.547
     ratios:
-      oligos: 1.768
+      oligos: 1.766
       fructose: 1.448
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
-      fructan_g: 0.378
-      gos_g: 0.031
+      fructan_g: 0.377
+      gos_g: 0.032
       excessFructose_g: 0.217
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -247,6 +248,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

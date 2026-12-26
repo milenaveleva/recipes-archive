@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 7 cherry tomatoes
@@ -41,7 +41,7 @@ ingredients:
     quantity: 7
     item: cherry tomatoes
     grams: 120
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: ½ long cucumber
@@ -94,7 +94,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -106,19 +106,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2970
-    protein_g: 24.8
-    fat_g: 59.1
-    satFat_g: 21.9
-    carbs_g: 23.7
-    fiber_g: 4.1
-    sugar_g: 5.6
-    sodium_mg: 1125
-    availableCarb_g: 19.5
+    energyKcal: 716
+    energyKj: 2995
+    protein_g: 23.8
+    fat_g: 59
+    satFat_g: 22.5
+    carbs_g: 24.3
+    fiber_g: 3.9
+    sugar_g: 6.2
+    sodium_mg: 1123
+    availableCarb_g: 20.4
   glycemic:
-    gi: 33
-    gl: 6
+    gi: 32
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.9
-    nr: 44.4
-    lim: 22.4
+    nrf: 22.4
+    nr: 45.1
+    lim: 22.6
     penalties:
-      satFat: 15.5
+      satFat: 15.7
       freeSugar: 0.1
-      sodium: 6.9
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "halloumi cheese"
-        pct: 43
+        pct: 42
       - name: "olive oil"
         pct: 42
       - name: "bulgur"
@@ -156,13 +156,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 438
-    vitC: 70
-    calcium: 60
+    vitK: 437
+    vitC: 74
+    calcium: 59
     phosphorus: 52
+    vitA: 41
     selenium: 40
-    vitA: 37
-    vitE: 35
+    vitE: 39
     zinc: 34
     copper: 24
     riboflavin: 22
@@ -170,12 +170,12 @@ nutrition:
     magnesium: 19
     folate: 18
     vitB12: 18
-    iron: 18
+    iron: 16
     potassium: 13
     pantothenicAcid: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 56.7
+    minimallyProcessedPct: 57.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -183,11 +183,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.564
+    load: 5.393
     ratios:
-      oligos: 3.961
+      oligos: 3.965
       fructose: 1.831
-      polyols: 0.375
+      polyols: 0.027
       lactose: 1
     perServing:
       fructan_g: 0.777
@@ -195,18 +195,19 @@ nutrition:
       excessFructose_g: 0.275
       lactose_g: 1
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

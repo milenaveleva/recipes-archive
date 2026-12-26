@@ -84,7 +84,7 @@ ingredients:
     note: plus extra for brushing
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 240 g canned crushed tomatoes
@@ -157,11 +157,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3095
-    protein_g: 22.8
+    energyKcal: 743
+    energyKj: 3110
+    protein_g: 22.1
     fat_g: 31.2
-    satFat_g: 9.3
+    satFat_g: 9.6
     carbs_g: 96.9
     fiber_g: 6.2
     sugar_g: 6
@@ -188,11 +188,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 35.9
-    lim: 9.5
+    nrf: 26.2
+    nr: 35.8
+    lim: 9.6
     penalties:
-      satFat: 6.3
+      satFat: 6.5
       freeSugar: 0.3
       sodium: 2.9
     coverage: 0.97
@@ -215,19 +215,19 @@ nutrition:
     zinc: 44
     copper: 43
     pantothenicAcid: 40
+    vitE: 37
     riboflavin: 35
-    vitE: 34
     calcium: 34
     magnesium: 34
     selenium: 29
     folate: 28
     vitB12: 22
     vitA: 20
-    vitK: 18
-    iron: 16
+    vitK: 17
+    iron: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 75
+    minimallyProcessedPct: 75.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -254,8 +254,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

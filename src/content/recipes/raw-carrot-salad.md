@@ -31,7 +31,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 22 ml lemon juice
@@ -65,14 +65,14 @@ ingredients:
     grams: 43
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 493
+    energyKcal: 121
+    energyKj: 507
     protein_g: 4
     fat_g: 8.8
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 7.7
     fiber_g: 2.5
     sugar_g: 3.2
@@ -93,28 +93,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 9
     band: excellent
-    nrf: 101.9
-    nr: 109.9
+    nrf: 99.2
+    nr: 107.2
     lim: 8
     penalties:
-      satFat: 6
+      satFat: 6.1
       freeSugar: 0.2
-      sodium: 1.7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "roasted pumpkin seeds"
-        pct: 51
+        pct: 53
       - name: "extra-virgin olive oil"
         pct: 25
       - name: "carrots"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -123,38 +123,39 @@ nutrition:
     manganese: 26
     copper: 20
     magnesium: 17
-    phosphorus: 13
     vitC: 12
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.673
+    load: 2.475
     ratios:
-      oligos: 1.34
+      oligos: 1.347
       fructose: 0.056
-      polyols: 0.61
+      polyols: 1.745
       lactose: 0
     perServing:
-      fructan_g: 0.225
+      fructan_g: 0.226
       gos_g: 0.102
       excessFructose_g: 0.008
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.122
+      sorbitol_g: 0.066
+      mannitol_g: 0.633
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

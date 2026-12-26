@@ -148,24 +148,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2371
-    protein_g: 28.8
+    energyKcal: 563
+    energyKj: 2355
+    protein_g: 28.7
     fat_g: 21.7
     satFat_g: 6.6
-    carbs_g: 71.5
-    fiber_g: 12.4
-    sugar_g: 20.3
+    carbs_g: 70.3
+    fiber_g: 13
+    sugar_g: 20.7
     sodium_mg: 1026
-    availableCarb_g: 57.8
+    availableCarb_g: 56
   glycemic:
     gi: 45
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 57
   nutriScore:
     grade: B
     points: 1
@@ -178,23 +178,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 8
-    band: high
-    nrf: 85.7
-    nr: 100.1
-    lim: 14.4
+    score: 9
+    band: excellent
+    nrf: 86.3
+    nr: 100.9
+    lim: 14.6
     penalties:
       satFat: 5.8
-      freeSugar: 0.7
+      freeSugar: 0.9
       sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-grain rye bread"
-        pct: 32
+        pct: 31
       - name: "eggs"
         pct: 25
       - name: "canned peeled tomatoes"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -207,8 +207,8 @@ nutrition:
     vitB6: 62
     vitA: 59
     folate: 59
-    vitE: 56
     iron: 55
+    vitE: 54
     thiamin: 53
     pantothenicAcid: 53
     choline: 51
@@ -221,7 +221,7 @@ nutrition:
     calcium: 28
     vitD: 10
   processing:
-    minimallyProcessedPct: 48.5
+    minimallyProcessedPct: 48.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -229,7 +229,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.185
+    load: 23.186
     ratios:
       oligos: 19.72
       fructose: 5.921
@@ -246,7 +246,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

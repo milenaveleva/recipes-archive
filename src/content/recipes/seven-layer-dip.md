@@ -367,19 +367,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2177
-    protein_g: 19.6
+    energyKcal: 508
+    energyKj: 2127
+    protein_g: 19.3
     fat_g: 22.9
     satFat_g: 4.2
-    carbs_g: 66.3
-    fiber_g: 17
-    sugar_g: 10.2
+    carbs_g: 65.7
+    fiber_g: 18.4
+    sugar_g: 10
     sodium_mg: 111
-    availableCarb_g: 49
+    availableCarb_g: 47
   glycemic:
     gi: 38
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     glBasis: portion
@@ -399,21 +399,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.8
-    nr: 74
-    lim: 5.2
+    nrf: 71.3
+    nr: 76.6
+    lim: 5.3
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0.2
-      sodium: 0.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 34
+        pct: 31
       - name: "avocados"
-        pct: 26
+        pct: 27
       - name: "raw cashews"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -437,7 +437,7 @@ nutrition:
     selenium: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

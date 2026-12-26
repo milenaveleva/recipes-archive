@@ -320,19 +320,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1085
-    energyKj: 4539
-    protein_g: 38.8
-    fat_g: 35
-    satFat_g: 6.6
-    carbs_g: 165.1
-    fiber_g: 33.3
-    sugar_g: 14
+    energyKcal: 1042
+    energyKj: 4361
+    protein_g: 37.8
+    fat_g: 34.7
+    satFat_g: 6.5
+    carbs_g: 162.9
+    fiber_g: 36.6
+    sugar_g: 13.8
     sodium_mg: 51
-    availableCarb_g: 131.8
+    availableCarb_g: 126.3
   glycemic:
     gi: 56
-    gl: 74
+    gl: 70
     giBand: medium
     glBand: high
     glBasis: meal
@@ -345,26 +345,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 7
     band: high
-    nrf: 50.2
-    nr: 53.5
-    lim: 3.3
+    nrf: 53.2
+    nr: 56.7
+    lim: 3.4
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "black beans"
-        pct: 30
       - name: "avocados"
-        pct: 29
+        pct: 31
+      - name: "black beans"
+        pct: 28
       - name: "millet"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
@@ -399,19 +399,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.117
+    load: 31.263
     ratios:
-      oligos: 29.953
+      oligos: 29.954
       fructose: 2.148
-      polyols: 0.181
+      polyols: 0.469
       lactose: 0
     perServing:
       fructan_g: 5.632
       gos_g: 1.256
       excessFructose_g: 0.322
       lactose_g: 0
-      sorbitol_g: 0.004
-      mannitol_g: 0.032
+      sorbitol_g: 0.021
+      mannitol_g: 0.166
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

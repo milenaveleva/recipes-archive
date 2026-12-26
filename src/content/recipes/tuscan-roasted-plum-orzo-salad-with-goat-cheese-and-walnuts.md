@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 20 ml balsamic vinegar
@@ -103,27 +103,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2541
+    energyKcal: 604
+    energyKj: 2527
     protein_g: 19.2
-    fat_g: 28.4
-    satFat_g: 7.2
-    carbs_g: 75.9
+    fat_g: 28.3
+    satFat_g: 7.4
+    carbs_g: 73.3
     fiber_g: 9.7
-    sugar_g: 16.3
+    sugar_g: 16.2
     sodium_mg: 138
-    availableCarb_g: 65.2
+    availableCarb_g: 62.6
   glycemic:
     gi: 52
-    gl: 34
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -135,21 +135,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20.1
-    nr: 28.5
-    lim: 8.4
+    nrf: 20.3
+    nr: 28.8
+    lim: 8.6
     penalties:
-      satFat: 6
+      satFat: 6.1
       freeSugar: 1.4
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
         pct: 46
+      - name: "walnuts"
+        pct: 15
       - name: "extra virgin olive oil"
         pct: 15
-      - name: "soft goat cheese"
-        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,11 +166,11 @@ nutrition:
     riboflavin: 19
     pantothenicAcid: 19
     folate: 18
+    vitE: 17
     iron: 17
-    vitE: 15
     vitA: 13
   processing:
-    minimallyProcessedPct: 85.8
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,7 +182,7 @@ nutrition:
     ratios:
       oligos: 0.859
       fructose: 2.499
-      polyols: 4.875
+      polyols: 4.876
       lactose: 0.462
     perServing:
       fructan_g: 0.186
@@ -204,7 +204,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1883
+    energyKcal: 455
+    energyKj: 1904
     protein_g: 32.2
     fat_g: 17.6
     satFat_g: 2.4
-    carbs_g: 50.7
-    fiber_g: 17.2
-    sugar_g: 25.9
+    carbs_g: 51.6
+    fiber_g: 18.1
+    sugar_g: 25.8
     sodium_mg: 326
-    availableCarb_g: 30.8
+    availableCarb_g: 30.9
   glycemic:
     gi: 44
     gl: 13
@@ -116,7 +116,7 @@ nutrition:
     measuredGiPct: 39
   nutriScore:
     grade: B
-    points: -1
+    points: -2
     category: beverage
     version: "2023"
     coverage: 1
@@ -127,9 +127,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.6
-    nr: 81.3
-    lim: 8.7
+    nrf: 72.5
+    nr: 81.1
+    lim: 8.6
     penalties:
       satFat: 2.7
       freeSugar: 2.8
@@ -139,7 +139,7 @@ nutrition:
       - name: "vanilla plant protein powder"
         pct: 25
       - name: "frozen blackberries"
-        pct: 21
+        pct: 20
       - name: "avocado"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,26 +164,26 @@ nutrition:
     thiamin: 14
     choline: 14
   processing:
-    minimallyProcessedPct: 75.3
-    ultraProcessedPct: 24.7
+    minimallyProcessedPct: 74.7
+    ultraProcessedPct: 25.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.182
+    load: 30.206
     ratios:
-      oligos: 2.02
+      oligos: 2.027
       fructose: 0.88
-      polyols: 28.292
+      polyols: 28.313
       lactose: 0
     perServing:
-      fructan_g: 0.38
+      fructan_g: 0.381
       gos_g: 0.077
       excessFructose_g: 0.132
       lactose_g: 0
-      sorbitol_g: 7.885
+      sorbitol_g: 7.893
       mannitol_g: 3.432
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

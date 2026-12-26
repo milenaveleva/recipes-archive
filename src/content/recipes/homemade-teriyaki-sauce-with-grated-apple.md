@@ -63,8 +63,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1116
+    energyKcal: 284
+    energyKj: 1190
     protein_g: 10.8
     fat_g: 0.5
     satFat_g: 0.1
@@ -94,21 +94,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -70.1
-    nr: 31.3
-    lim: 101.5
+    nrf: -65.8
+    nr: 29.4
+    lim: 95.1
     penalties:
       satFat: 0.1
-      freeSugar: 33.9
-      sodium: 67.5
+      freeSugar: 31.8
+      sodium: 63.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 63
+        pct: 64
       - name: "low-sodium soy sauce"
-        pct: 25
+        pct: 24
       - name: "apple"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -124,7 +124,7 @@ nutrition:
     iron: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 75.4
+    minimallyProcessedPct: 75.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -132,26 +132,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.789
+    load: 36.23
     ratios:
       oligos: 1.495
       fructose: 34.067
-      polyols: 0.975
+      polyols: 1.416
       lactose: 0
     perServing:
       fructan_g: 0.337
       gos_g: 0.111
       excessFructose_g: 5.11
       lactose_g: 0
-      sorbitol_g: 0.195
+      sorbitol_g: 0.283
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

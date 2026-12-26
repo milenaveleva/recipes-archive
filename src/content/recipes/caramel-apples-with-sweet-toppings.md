@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 ml plant-based whipping cream
@@ -102,11 +102,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 494
-    energyKj: 2067
+    energyKcal: 503
+    energyKj: 2104
     protein_g: 6.8
     fat_g: 18.7
-    satFat_g: 4.9
+    satFat_g: 5
     carbs_g: 82.1
     fiber_g: 9.7
     sugar_g: 60.3
@@ -133,20 +133,20 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.2
-    nr: 26.5
-    lim: 21.3
+    nrf: 5.1
+    nr: 26.2
+    lim: 21.1
     penalties:
       satFat: 4.9
-      freeSugar: 15.8
+      freeSugar: 15.5
       sodium: 0.6
     coverage: 0.94
     energySources:
       - name: "honey"
-        pct: 27
+        pct: 28
       - name: "apples"
         pct: 19
-      - name: "dark chocolate"
+      - name: "unsalted roasted peanuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -161,26 +161,26 @@ nutrition:
     thiamin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 82.6
-    ultraProcessedPct: 17.4
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 16.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 60.797
+    load: 61.837
     ratios:
       oligos: 0.735
-      fructose: 57.73
-      polyols: 2.7
+      fructose: 57.548
+      polyols: 3.921
       lactose: 0
     perServing:
       fructan_g: 0.131
       gos_g: 0.074
-      excessFructose_g: 8.659
+      excessFructose_g: 8.632
       lactose_g: 0
-      sorbitol_g: 0.54
+      sorbitol_g: 0.784
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -188,9 +188,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

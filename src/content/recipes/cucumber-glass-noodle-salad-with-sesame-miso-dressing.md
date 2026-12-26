@@ -98,27 +98,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 999
+    energyKcal: 240
+    energyKj: 1002
     protein_g: 6.3
     fat_g: 8.4
     satFat_g: 1.2
-    carbs_g: 37.8
+    carbs_g: 36.8
     fiber_g: 4.4
     sugar_g: 7.2
     sodium_mg: 209
-    availableCarb_g: 33.4
+    availableCarb_g: 32.4
   glycemic:
     gi: 47
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 13
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -129,17 +129,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.6
-    nr: 34.6
+    nrf: 24.5
+    nr: 34.4
     lim: 10
     penalties:
       satFat: 2.5
       freeSugar: 3.6
       sodium: 3.8
-    coverage: 0.71
+    coverage: 0.54
     energySources:
       - name: "sweet potato glass noodles"
-        pct: 37
+        pct: 34
       - name: "frozen shelled edamame"
         pct: 19
       - name: "toasted sesame oil"
@@ -164,11 +164,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.302
+    load: 3.119
     ratios:
       oligos: 0.773
       fructose: 2.711
-      polyols: 0.204
+      polyols: 0.021
       lactose: 0
     perServing:
       fructan_g: 0.045
@@ -176,13 +176,13 @@ nutrition:
       excessFructose_g: 0.407
       lactose_g: 0
       sorbitol_g: 0.001
-      mannitol_g: 0.04
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

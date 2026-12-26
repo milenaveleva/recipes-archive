@@ -31,8 +31,8 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
-    fdcId: 171413
+    grams: 40.5
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 750 ml vegetable broth
@@ -86,19 +86,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1338
-    protein_g: 6.7
-    fat_g: 22.9
-    satFat_g: 2.6
-    carbs_g: 25.9
-    fiber_g: 5.4
-    sugar_g: 11.9
+    energyKcal: 322
+    energyKj: 1348
+    protein_g: 6.4
+    fat_g: 23.5
+    satFat_g: 2.8
+    carbs_g: 23.9
+    fiber_g: 5.1
+    sugar_g: 11
     sodium_mg: 542
-    availableCarb_g: 20.5
+    availableCarb_g: 18.8
   glycemic:
-    gi: 60
-    gl: 12
+    gi: 59
+    gl: 11
     giBand: medium
     glBand: low
     glBasis: meal
@@ -118,19 +118,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.9
-    nr: 39.5
-    lim: 11.6
+    nrf: 27.4
+    nr: 39.3
+    lim: 11.9
     penalties:
-      satFat: 4
+      satFat: 4.4
       freeSugar: 0.2
-      sodium: 7.4
+      sodium: 7.3
     coverage: 1
     energySources:
-      - name: "shallots"
-        pct: 28
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 28
+      - name: "shallots"
+        pct: 25
       - name: "hazelnuts"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,10 +138,10 @@ nutrition:
   micronutrients:
     manganese: 55
     copper: 43
-    vitE: 35
+    vitE: 37
     vitB6: 31
     thiamin: 15
-    iron: 14
+    iron: 13
     magnesium: 13
     folate: 12
     potassium: 12
@@ -150,7 +150,7 @@ nutrition:
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 79.4
+    minimallyProcessedPct: 79.3
     ultraProcessedPct: 17.8
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -158,15 +158,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 63.074
+    load: 63.08
     ratios:
-      oligos: 61.824
+      oligos: 61.83
       fructose: 2.5
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 11.993
-      gos_g: 0.408
+      gos_g: 0.409
       excessFructose_g: 0.375
       lactose_g: 0
       sorbitol_g: 0

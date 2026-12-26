@@ -114,14 +114,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1144
+    energyKcal: 277
+    energyKj: 1159
     protein_g: 8.8
     fat_g: 13.4
     satFat_g: 2.1
     carbs_g: 34.3
     fiber_g: 7.8
-    sugar_g: 19.5
+    sugar_g: 19.4
     sodium_mg: 107
     availableCarb_g: 26.5
   glycemic:
@@ -146,19 +146,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 66.6
-    nr: 76
-    lim: 9.4
+    nrf: 65.8
+    nr: 75
+    lim: 9.3
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 3.9
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 31
+        pct: 32
       - name: "pumpkin seeds"
-        pct: 22
+        pct: 23
       - name: "pomegranate"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,7 +181,7 @@ nutrition:
     pantothenicAcid: 14
     vitB6: 14
   processing:
-    minimallyProcessedPct: 90.4
+    minimallyProcessedPct: 91.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,24 +189,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.643
+    load: 12.154
     ratios:
-      oligos: 8.777
-      fructose: 5.191
-      polyols: 0.54
+      oligos: 8.783
+      fructose: 5.197
+      polyols: 1.545
       lactose: 0
     perServing:
-      fructan_g: 1.553
+      fructan_g: 1.554
       gos_g: 0.35
       excessFructose_g: 0.779
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.108
+      sorbitol_g: 0.058
+      mannitol_g: 0.56
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

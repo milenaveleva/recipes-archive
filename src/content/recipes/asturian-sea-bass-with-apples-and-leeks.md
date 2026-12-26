@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: ½ tsp ground black pepper
@@ -112,18 +112,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1584
-    protein_g: 28.8
-    fat_g: 18.6
-    satFat_g: 2.9
+    energyKcal: 366
+    energyKj: 1533
+    protein_g: 27.4
+    fat_g: 18.4
+    satFat_g: 3.2
     carbs_g: 24.4
     fiber_g: 2.9
     sugar_g: 15.8
     sodium_mg: 219
     availableCarb_g: 20.9
   glycemic:
-    gi: 33
+    gi: 34
     gl: 7
     giBand: low
     glBand: low
@@ -144,26 +144,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 44.1
-    lim: 9.8
+    nrf: 34.1
+    nr: 44.5
+    lim: 10.4
     penalties:
-      satFat: 3.9
-      freeSugar: 3.4
-      sodium: 2.5
+      satFat: 4.3
+      freeSugar: 3.5
+      sodium: 2.6
     coverage: 1
     energySources:
-      - name: "sea bass fillets"
-        pct: 38
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 37
+      - name: "sea bass fillets"
+        pct: 36
       - name: "apples"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 101
-    vitK: 76
+    vitK: 75
     vitB6: 41
     vitD: 38
     vitE: 26
@@ -176,13 +176,12 @@ nutrition:
     vitB12: 17
     niacin: 16
     manganese: 16
+    copper: 14
     vitC: 13
     potassium: 13
-    copper: 13
     vitA: 12
-    iron: 10
   processing:
-    minimallyProcessedPct: 91.6
+    minimallyProcessedPct: 91.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,18 +189,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.41
+    load: 41.028
     ratios:
-      oligos: 13.004
+      oligos: 13.005
       fructose: 31.928
-      polyols: 1.979
+      polyols: 2.597
       lactose: 0
     perServing:
       fructan_g: 2.527
       gos_g: 0.074
       excessFructose_g: 4.789
       lactose_g: 0
-      sorbitol_g: 0.396
+      sorbitol_g: 0.519
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -214,6 +213,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

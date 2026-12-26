@@ -90,10 +90,10 @@ ingredients:
     cooking: raw
   - raw: 1.5 tbsp fish sauce
     quantity: 1.5
-    unit: tbsp
+    unit: AU tbsp
     item: fish sauce
-    grams: 27
-    milliliters: 22.1802
+    grams: 36.5
+    milliliters: 30
     fdcId: 174531
     matchConfidence: high
     cooking: raw
@@ -125,24 +125,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1529
-    protein_g: 13.2
-    fat_g: 7.5
-    satFat_g: 1
-    carbs_g: 65.9
-    fiber_g: 8.5
+    energyKcal: 348
+    energyKj: 1457
+    protein_g: 12.8
+    fat_g: 7.1
+    satFat_g: 0.9
+    carbs_g: 62.8
+    fiber_g: 8.3
     sugar_g: 9.9
-    sodium_mg: 637
-    availableCarb_g: 56.8
+    sodium_mg: 824
+    availableCarb_g: 54
   glycemic:
     gi: 48
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -150,24 +150,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 8
     band: high
-    nrf: 83.2
-    nr: 92.6
-    lim: 9.4
+    nrf: 84.9
+    nr: 97
+    lim: 12.1
     penalties:
       satFat: 1.3
       freeSugar: 0.5
-      sodium: 7.6
-    coverage: 1
+      sodium: 10.3
+    coverage: 0.99
     energySources:
       - name: "tri-colour quinoa"
-        pct: 78
+        pct: 76
       - name: "sesame oil"
         pct: 6
       - name: "carrot"
@@ -177,9 +177,9 @@ nutrition:
   micronutrients:
     vitC: 105
     manganese: 84
-    copper: 62
+    copper: 63
     vitA: 57
-    magnesium: 46
+    magnesium: 47
     vitB6: 41
     folate: 40
     vitK: 32
@@ -191,11 +191,11 @@ nutrition:
     vitE: 23
     potassium: 21
     pantothenicAcid: 20
-    niacin: 16
+    niacin: 17
     selenium: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,32 +203,32 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.837
+    load: 4.427
     ratios:
-      oligos: 3.122
-      fructose: 0.737
-      polyols: 0.694
+      oligos: 3.252
+      fructose: 0.72
+      polyols: 1.631
       lactose: 0
     perServing:
-      fructan_g: 0.475
-      gos_g: 0.26
-      excessFructose_g: 0.11
+      fructan_g: 0.477
+      gos_g: 0.285
+      excessFructose_g: 0.108
       lactose_g: 0
-      sorbitol_g: 0.049
-      mannitol_g: 0.228
+      sorbitol_g: 0.099
+      mannitol_g: 0.554
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

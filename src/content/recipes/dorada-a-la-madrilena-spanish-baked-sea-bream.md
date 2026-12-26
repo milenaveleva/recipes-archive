@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground black pepper
@@ -120,19 +120,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 858
-    energyKj: 3590
-    protein_g: 52.3
-    fat_g: 42.2
-    satFat_g: 6.7
+    energyKcal: 823
+    energyKj: 3444
+    protein_g: 50.3
+    fat_g: 39.5
+    satFat_g: 6.6
     carbs_g: 71.2
     fiber_g: 9.5
     sugar_g: 7.4
     sodium_mg: 456
     availableCarb_g: 61.7
   glycemic:
-    gi: 60
-    gl: 37
+    gi: 61
+    gl: 38
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -145,33 +145,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.1
-    nr: 45.9
-    lim: 6.8
+    nrf: 40.7
+    nr: 47.8
+    lim: 7
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 0.6
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "gilthead sea bream (about 400 g each)"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "potatoes"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 224
-    vitK: 159
+    vitK: 158
     niacin: 121
     vitB6: 102
     vitC: 76
@@ -179,7 +179,7 @@ nutrition:
     phosphorus: 61
     potassium: 50
     copper: 50
-    vitE: 45
+    vitE: 49
     thiamin: 44
     magnesium: 40
     selenium: 35
@@ -192,22 +192,22 @@ nutrition:
     calcium: 12
   processing:
     minimallyProcessedPct: 88.5
-    ultraProcessedPct: 11.3
+    ultraProcessedPct: 11.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.013
+    load: 16.015
     ratios:
-      oligos: 15.826
+      oligos: 15.828
       fructose: 0.373
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 3.017
-      gos_g: 0.205
+      gos_g: 0.206
       excessFructose_g: 0.056
       lactose_g: 0
       sorbitol_g: 0
@@ -216,12 +216,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

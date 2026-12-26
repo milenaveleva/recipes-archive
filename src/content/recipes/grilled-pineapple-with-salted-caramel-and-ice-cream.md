@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 68
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 120 ml plant-based cream
@@ -67,15 +67,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2164
+    energyKcal: 537
+    energyKj: 2248
     protein_g: 3.7
     fat_g: 30
-    satFat_g: 8.3
+    satFat_g: 8.5
     carbs_g: 64.2
     fiber_g: 2.2
     sugar_g: 58.8
-    sodium_mg: 36
+    sodium_mg: 35
     availableCarb_g: 62
   glycemic:
     gi: 58
@@ -99,27 +99,27 @@ nutrition:
     score: 1
     band: poor
     nrf: 3.9
-    nr: 28.1
-    lim: 24.2
+    nr: 27.4
+    lim: 23.5
     penalties:
       satFat: 8
-      freeSugar: 15.9
+      freeSugar: 15.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 29
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "vanilla ice cream"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 65
     manganese: 65
-    vitE: 28
-    copper: 22
+    vitE: 31
+    copper: 23
     riboflavin: 14
     vitB6: 12
     vitA: 11
@@ -127,8 +127,8 @@ nutrition:
     thiamin: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 91.2
-    ultraProcessedPct: 8.8
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 8.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -154,6 +154,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -121,24 +121,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1635
-    protein_g: 11.2
-    fat_g: 13.3
-    satFat_g: 1.8
-    carbs_g: 60.1
-    fiber_g: 10.7
-    sugar_g: 9.7
+    energyKcal: 362
+    energyKj: 1513
+    protein_g: 10.7
+    fat_g: 13.2
+    satFat_g: 1.7
+    carbs_g: 55.5
+    fiber_g: 10.2
+    sugar_g: 8.8
     sodium_mg: 123
-    availableCarb_g: 48.2
+    availableCarb_g: 44.2
   glycemic:
     gi: 56
-    gl: 27
+    gl: 25
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -1
@@ -153,21 +153,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.3
-    nr: 79.9
-    lim: 3.6
+    nrf: 81.8
+    nr: 85.7
+    lim: 3.9
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 24
       - name: "sunflower oil"
+        pct: 25
+      - name: "whole-wheat flour"
         pct: 23
       - name: "potatoes"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -199,31 +199,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.878
+    load: 17.172
     ratios:
-      oligos: 14.249
-      fructose: 1.557
-      polyols: 3.702
+      oligos: 14.258
+      fructose: 1.473
+      polyols: 4.355
       lactose: 0
     perServing:
-      fructan_g: 2.744
+      fructan_g: 2.746
       gos_g: 0.224
-      excessFructose_g: 0.234
+      excessFructose_g: 0.221
       lactose_g: 0
-      sorbitol_g: 0.096
-      mannitol_g: 1.385
+      sorbitol_g: 0.139
+      mannitol_g: 1.603
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp ground cinnamon
@@ -71,8 +71,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 460
+    energyKcal: 111
+    energyKj: 465
     protein_g: 3.1
     fat_g: 7.5
     satFat_g: 0.9
@@ -91,22 +91,22 @@ nutrition:
     measuredGiPct: 28
   nutriScore:
     grade: C
-    points: 9
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 40.8
-    lim: 7.7
+    nrf: 32.9
+    nr: 40.7
+    lim: 7.8
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 3.7
       sodium: 0.1
     coverage: 1
@@ -150,6 +150,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

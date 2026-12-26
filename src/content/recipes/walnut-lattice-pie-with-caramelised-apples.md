@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g walnuts, finely ground
@@ -128,11 +128,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1496
+    energyKcal: 360
+    energyKj: 1508
     protein_g: 4.6
     fat_g: 17.6
-    satFat_g: 2.2
+    satFat_g: 2.4
     carbs_g: 49
     fiber_g: 5.6
     sugar_g: 30.8
@@ -160,16 +160,16 @@ nutrition:
     score: 2
     band: poor
     nrf: 10.6
-    nr: 22.5
-    lim: 11.9
+    nr: 22.6
+    lim: 12
     penalties:
-      satFat: 3.1
+      satFat: 3.3
       freeSugar: 8.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "apples"
         pct: 22
       - name: "walnuts"
@@ -178,7 +178,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 27
-    vitE: 13
+    vitE: 14
     copper: 13
     magnesium: 10
   processing:
@@ -190,18 +190,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.659
+    load: 44.677
     ratios:
       oligos: 0.892
       fructose: 40.962
-      polyols: 2.25
+      polyols: 3.268
       lactose: 0.001
     perServing:
       fructan_g: 0.2
       gos_g: 0.067
       excessFructose_g: 6.144
       lactose_g: 0.001
-      sorbitol_g: 0.45
+      sorbitol_g: 0.654
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -210,9 +210,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 15 ml lemon juice
@@ -80,14 +80,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 175
-    energyKj: 730
+    energyKj: 733
     protein_g: 4.8
-    fat_g: 8.4
-    satFat_g: 1.6
+    fat_g: 8.3
+    satFat_g: 1.7
     carbs_g: 20.8
     fiber_g: 1.2
     sugar_g: 4.4
-    sodium_mg: 48
+    sodium_mg: 47
     availableCarb_g: 19.7
   glycemic:
     gi: 63
@@ -104,17 +104,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
     nrf: 18.8
-    nr: 26.2
-    lim: 7.4
+    nr: 26.4
+    lim: 7.6
     penalties:
-      satFat: 4.7
+      satFat: 4.9
       freeSugar: 1.5
       sodium: 1.2
     coverage: 1
@@ -132,11 +132,12 @@ nutrition:
     selenium: 14
     pantothenicAcid: 11
     choline: 11
+    vitE: 10
     riboflavin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 92.2
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 92.3
+    ultraProcessedPct: 7.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -162,6 +163,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

@@ -42,7 +42,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -83,7 +83,7 @@ ingredients:
     item: olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 186 g honey
@@ -128,8 +128,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 126
-    energyKj: 528
+    energyKcal: 129
+    energyKj: 539
     protein_g: 2
     fat_g: 8.1
     satFat_g: 0.9
@@ -148,7 +148,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -159,21 +159,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.8
+    nrf: -1.7
     nr: 13.5
-    lim: 15.3
+    lim: 15.2
     penalties:
-      satFat: 3.5
-      freeSugar: 10.2
+      satFat: 3.6
+      freeSugar: 10
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 42
+        pct: 41
+      - name: "honey"
+        pct: 20
       - name: "sheets filo dough"
         pct: 20
-      - name: "honey"
-        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 20 g honey
@@ -110,24 +110,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 979
-    energyKj: 4095
-    protein_g: 28.4
-    fat_g: 55.4
-    satFat_g: 14.3
-    carbs_g: 102.6
-    fiber_g: 14.6
+    energyKcal: 978
+    energyKj: 4094
+    protein_g: 28
+    fat_g: 55.2
+    satFat_g: 14.8
+    carbs_g: 99.6
+    fiber_g: 14.3
     sugar_g: 20.7
-    sodium_mg: 300
-    availableCarb_g: 88
+    sodium_mg: 299
+    availableCarb_g: 85.4
   glycemic:
-    gi: 50
-    gl: 44
+    gi: 49
+    gl: 42
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 25
+    measuredGiPct: 26
   nutriScore:
     grade: B
     points: 1
@@ -143,17 +143,17 @@ nutrition:
     score: 6
     band: moderate
     nrf: 45.8
-    nr: 56.3
-    lim: 10.4
+    nr: 56.5
+    lim: 10.7
     penalties:
-      satFat: 7.3
+      satFat: 7.6
       freeSugar: 1.8
       sodium: 1.3
     coverage: 1
     energySources:
-      - name: "bulgur"
-        pct: 28
       - name: "extra virgin olive oil"
+        pct: 28
+      - name: "bulgur"
         pct: 27
       - name: "ricotta"
         pct: 19
@@ -162,27 +162,27 @@ nutrition:
   micronutrients:
     vitA: 200
     manganese: 120
-    vitK: 88
+    vitK: 87
     copper: 81
     magnesium: 63
     phosphorus: 60
+    vitE: 49
     zinc: 49
     niacin: 48
     riboflavin: 45
-    vitE: 44
     vitB12: 44
     calcium: 35
     pantothenicAcid: 34
     potassium: 34
     vitC: 33
-    iron: 33
+    iron: 32
     vitB6: 29
     folate: 29
     thiamin: 28
     selenium: 24
     choline: 15
   processing:
-    minimallyProcessedPct: 80.8
+    minimallyProcessedPct: 80.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,19 +190,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.573
+    load: 13.349
     ratios:
-      oligos: 7.575
+      oligos: 7.598
       fructose: 3.659
-      polyols: 2
+      polyols: 5.722
       lactose: 0.338
     perServing:
-      fructan_g: 1.478
+      fructan_g: 1.483
       gos_g: 0.525
       excessFructose_g: 0.549
       lactose_g: 0.338
-      sorbitol_g: 0
-      mannitol_g: 0.4
+      sorbitol_g: 0.215
+      mannitol_g: 2.074
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,7 +213,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

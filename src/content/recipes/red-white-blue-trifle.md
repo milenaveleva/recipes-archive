@@ -23,7 +23,7 @@ ingredients:
     item: fresh strawberries
     note: hulled and chopped, divided
     grams: 455
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tbsp honey
@@ -174,19 +174,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 772
+    energyKcal: 186
+    energyKj: 777
     protein_g: 7
     fat_g: 5.3
     satFat_g: 1.2
-    carbs_g: 28.7
-    fiber_g: 1.3
-    sugar_g: 20.8
+    carbs_g: 27.8
+    fiber_g: 1.2
+    sugar_g: 20.3
     sodium_mg: 57
-    availableCarb_g: 27.4
+    availableCarb_g: 26.6
   glycemic:
     gi: 57
-    gl: 16
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -205,17 +205,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12
-    nr: 33.7
-    lim: 21.7
+    nrf: 13.7
+    nr: 35.2
+    lim: 21.5
     penalties:
       satFat: 3.2
-      freeSugar: 17.1
+      freeSugar: 17
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 32
+        pct: 34
       - name: "plant-based whipping cream"
         pct: 19
       - name: "plain Greek yogurt"
@@ -224,31 +224,31 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 23
+    vitC: 19
     riboflavin: 16
-    vitC: 15
     selenium: 15
     vitB12: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 81.5
-    ultraProcessedPct: 18.5
+    minimallyProcessedPct: 81.4
+    ultraProcessedPct: 18.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.268
+    load: 7.827
     ratios:
       oligos: 0.497
-      fructose: 7.596
+      fructose: 6.933
       polyols: 0
-      lactose: 0.848
+      lactose: 1.291
     perServing:
       fructan_g: 0.02
       gos_g: 0.082
-      excessFructose_g: 1.139
-      lactose_g: 0.848
+      excessFructose_g: 1.04
+      lactose_g: 1.291
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

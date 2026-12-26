@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g mozzarella
@@ -65,11 +65,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2715
-    protein_g: 22.9
+    energyKcal: 633
+    energyKj: 2647
+    protein_g: 22.3
     fat_g: 37.9
-    satFat_g: 18.5
+    satFat_g: 18.7
     carbs_g: 54.6
     fiber_g: 8
     sugar_g: 1.4
@@ -96,19 +96,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.2
-    nr: 29.9
-    lim: 15.7
+    nrf: 14.4
+    nr: 30.7
+    lim: 16.3
     penalties:
-      satFat: 14.3
+      satFat: 14.8
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 43
+        pct: 41
       - name: "mascarpone"
-        pct: 21
+        pct: 22
       - name: "mozzarella"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -125,13 +125,13 @@ nutrition:
     riboflavin: 26
     niacin: 24
     vitB12: 24
+    vitE: 20
     calcium: 20
-    vitE: 18
-    iron: 17
+    iron: 16
     vitB6: 13
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 58.9
+    minimallyProcessedPct: 58.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -158,6 +158,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

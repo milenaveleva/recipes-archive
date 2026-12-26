@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 20 ml lemon juice
@@ -119,19 +119,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2774
-    protein_g: 23.8
-    fat_g: 32.7
-    satFat_g: 11.8
-    carbs_g: 76
-    fiber_g: 9.8
+    energyKcal: 659
+    energyKj: 2756
+    protein_g: 23.3
+    fat_g: 32.5
+    satFat_g: 12
+    carbs_g: 73.1
+    fiber_g: 9.4
     sugar_g: 9.9
-    sodium_mg: 189
-    availableCarb_g: 65.9
+    sodium_mg: 188
+    availableCarb_g: 63.3
   glycemic:
     gi: 56
-    gl: 37
+    gl: 35
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -144,28 +144,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 5
     band: moderate
-    nrf: 35.5
-    nr: 45.7
-    lim: 10.2
+    nrf: 35.7
+    nr: 46.1
+    lim: 10.4
     penalties:
-      satFat: 8.9
+      satFat: 9.1
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 42
+        pct: 40
       - name: "burrata"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -174,14 +174,14 @@ nutrition:
     copper: 72
     vitK: 46
     niacin: 42
-    magnesium: 34
+    magnesium: 35
     zinc: 32
-    iron: 27
     phosphorus: 27
     vitA: 26
+    iron: 26
     potassium: 24
     thiamin: 23
-    vitE: 21
+    vitE: 22
     folate: 18
     calcium: 17
     pantothenicAcid: 16
@@ -189,7 +189,7 @@ nutrition:
     riboflavin: 15
     choline: 10
   processing:
-    minimallyProcessedPct: 72.4
+    minimallyProcessedPct: 72.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -197,9 +197,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.967
+    load: 10.966
     ratios:
-      oligos: 4.446
+      oligos: 4.444
       fructose: 8.678
       polyols: 0.067
       lactose: 0
@@ -220,7 +220,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

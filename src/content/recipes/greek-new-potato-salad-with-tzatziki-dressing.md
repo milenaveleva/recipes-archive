@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -101,24 +101,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1149
-    protein_g: 11.4
-    fat_g: 10.3
-    satFat_g: 2.5
-    carbs_g: 36.2
-    fiber_g: 3.4
-    sugar_g: 6.2
+    energyKcal: 264
+    energyKj: 1105
+    protein_g: 11.2
+    fat_g: 10.2
+    satFat_g: 2.6
+    carbs_g: 33.4
+    fiber_g: 3.2
+    sugar_g: 5.9
     sodium_mg: 605
-    availableCarb_g: 32.8
+    availableCarb_g: 30.2
   glycemic:
-    gi: 63
-    gl: 21
+    gi: 62
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -133,21 +133,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
-    nr: 49.9
-    lim: 14.2
+    nrf: 36.9
+    nr: 51.8
+    lim: 14.9
     penalties:
-      satFat: 4.5
+      satFat: 4.9
       freeSugar: 0.1
-      sodium: 9.6
+      sodium: 10
     coverage: 1
     energySources:
       - name: "new potatoes"
-        pct: 47
+        pct: 44
       - name: "Greek yogurt"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,26 +176,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.795
+    load: 8.056
     ratios:
       oligos: 6.491
       fructose: 0.603
-      polyols: 0.375
-      lactose: 1.63
+      polyols: 0.027
+      lactose: 2.5
     perServing:
       fructan_g: 1.234
       gos_g: 0.064
       excessFructose_g: 0.09
-      lactose_g: 1.63
+      lactose_g: 2.5
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

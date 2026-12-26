@@ -33,7 +33,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 40 g pitted Kalamata olives, chopped
@@ -114,7 +114,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     eatenFraction: 0.5
     cooking: grilled
@@ -171,11 +171,11 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1247
-    protein_g: 21.4
-    fat_g: 22.4
-    satFat_g: 3.4
+    energyKcal: 296
+    energyKj: 1236
+    protein_g: 20.3
+    fat_g: 22.2
+    satFat_g: 3.6
     carbs_g: 4.5
     fiber_g: 1.9
     sugar_g: 2.1
@@ -196,38 +196,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 39.9
-    lim: 12.4
+    nrf: 27.4
+    nr: 40.2
+    lim: 12.9
     penalties:
-      satFat: 5.7
+      satFat: 6.2
       freeSugar: 0
-      sodium: 6.6
+      sodium: 6.7
     coverage: 0.96
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 47
+        pct: 48
       - name: "swordfish steaks"
-        pct: 37
+        pct: 36
       - name: "pitted Kalamata olives"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 34
-    vitE: 21
+    vitE: 23
     potassium: 13
     vitC: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 88.9
+    minimallyProcessedPct: 88.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -235,11 +235,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.268
+    load: 0.269
     ratios:
       oligos: 0.061
       fructose: 0.238
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.012
@@ -252,9 +252,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

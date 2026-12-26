@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g low-sodium soy sauce
@@ -141,19 +141,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 871
-    protein_g: 5
-    fat_g: 6
+    energyKcal: 203
+    energyKj: 848
+    protein_g: 4.9
+    fat_g: 5.9
     satFat_g: 0.9
-    carbs_g: 35.2
-    fiber_g: 2.8
-    sugar_g: 2.5
+    carbs_g: 33.9
+    fiber_g: 2.7
+    sugar_g: 2.4
     sodium_mg: 406
-    availableCarb_g: 32.4
+    availableCarb_g: 31.1
   glycemic:
-    gi: 66
-    gl: 21
+    gi: 65
+    gl: 20
     giBand: medium
     glBand: high
     glBasis: portion
@@ -172,17 +172,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.6
-    nr: 46.9
-    lim: 11.2
+    nrf: 36.2
+    nr: 47.8
+    lim: 11.5
     penalties:
       satFat: 2.2
       freeSugar: 0.6
-      sodium: 8.5
+      sodium: 8.7
     coverage: 0.46
     energySources:
       - name: "short-grain brown rice"
-        pct: 65
+        pct: 63
       - name: "sesame oil"
         pct: 10
       - name: "extra virgin olive oil"
@@ -190,41 +190,42 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 59
+    vitK: 58
     vitA: 24
     magnesium: 22
     vitB12: 20
     manganese: 14
     phosphorus: 13
-    iron: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.246
+    load: 1.439
     ratios:
-      oligos: 0.562
+      oligos: 0.564
       fructose: 0.577
-      polyols: 0.388
+      polyols: 0.579
       lactose: 0
     perServing:
-      fructan_g: 0.09
+      fructan_g: 0.091
       gos_g: 0.049
       excessFructose_g: 0.087
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.078
+      sorbitol_g: 0.022
+      mannitol_g: 0.21
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

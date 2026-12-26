@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 81 g butter beans, dry
@@ -50,7 +50,7 @@ ingredients:
     item: butter beans
     note: dry
     grams: 81
-    fdcId: 175202
+    fdcId: 174252
     matchConfidence: medium
     cooking: boiled
   - raw: 1 large shallot, thinly sliced
@@ -127,7 +127,7 @@ ingredients:
     group: Creamy Tahini Dressing
     item: zest of ½ lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -152,24 +152,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2158
-    protein_g: 15.7
-    fat_g: 29.7
-    satFat_g: 3.5
-    carbs_g: 53.8
-    fiber_g: 11.4
-    sugar_g: 15.9
-    sodium_mg: 36
-    availableCarb_g: 42.1
+    energyKcal: 515
+    energyKj: 2153
+    protein_g: 15.5
+    fat_g: 29.5
+    satFat_g: 3.6
+    carbs_g: 52.9
+    fiber_g: 12.2
+    sugar_g: 16.8
+    sodium_mg: 39
+    availableCarb_g: 40.4
   glycemic:
-    gi: 44
+    gi: 47
     gl: 19
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: 0
@@ -177,18 +177,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 5
     band: moderate
-    nrf: 37.1
-    nr: 43.7
-    lim: 6.6
+    nrf: 38.2
+    nr: 45
+    lim: 6.7
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 2.9
       sodium: 0.3
     coverage: 1
@@ -196,31 +196,31 @@ nutrition:
       - name: "walnuts"
         pct: 27
       - name: "tahini"
-        pct: 22
+        pct: 23
       - name: "quinoa"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 143
-    copper: 105
-    manganese: 99
+    copper: 102
+    manganese: 98
     vitC: 42
-    thiamin: 41
+    thiamin: 42
     folate: 33
-    magnesium: 31
-    phosphorus: 31
+    magnesium: 33
+    phosphorus: 32
     riboflavin: 30
-    zinc: 28
-    vitB6: 26
-    iron: 20
-    calcium: 18
-    potassium: 17
-    niacin: 15
-    pantothenicAcid: 14
+    vitB6: 27
+    zinc: 27
+    iron: 21
+    potassium: 18
+    calcium: 17
+    selenium: 17
+    niacin: 16
+    pantothenicAcid: 16
     vitE: 13
     vitA: 12
-    selenium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -230,18 +230,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.284
+    load: 22.788
     ratios:
-      oligos: 12.549
-      fructose: 14.014
-      polyols: 0.996
+      oligos: 14.92
+      fructose: 14.023
+      polyols: 1.305
       lactose: 0
     perServing:
-      fructan_g: 2.294
-      gos_g: 0.552
-      excessFructose_g: 2.102
+      fructan_g: 2.257
+      gos_g: 1.301
+      excessFructose_g: 2.103
       lactose_g: 0
-      sorbitol_g: 0.179
+      sorbitol_g: 0.241
       mannitol_g: 0.02
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -257,7 +257,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

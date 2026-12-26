@@ -45,8 +45,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 475
+    energyKcal: 110
+    energyKj: 459
     protein_g: 1.8
     fat_g: 6.2
     satFat_g: 3.5
@@ -70,18 +70,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 7.1
-    nr: 28.9
-    lim: 21.7
+    nrf: 7.4
+    nr: 29.9
+    lim: 22.5
     penalties:
-      satFat: 15.6
-      freeSugar: 6.1
+      satFat: 16.1
+      freeSugar: 6.3
       sodium: 0.1
     coverage: 1
     energySources:
@@ -97,7 +97,7 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 0
-    ultraProcessedPct: 75.7
+    ultraProcessedPct: 75.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -83,24 +83,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 280
+    energyKcal: 66
+    energyKj: 275
     protein_g: 1.5
     fat_g: 2.7
     satFat_g: 0.3
-    carbs_g: 9.4
-    fiber_g: 1.1
-    sugar_g: 7.2
+    carbs_g: 9.5
+    fiber_g: 1
+    sugar_g: 7.1
     sodium_mg: 180
-    availableCarb_g: 8.3
+    availableCarb_g: 8.5
   glycemic:
-    gi: 60
+    gi: 58
     gl: 5
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 34
   nutriScore:
     grade: C
     points: 9
@@ -108,7 +108,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.04
@@ -116,20 +116,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 11
-    nr: 33.9
-    lim: 22.9
+    nr: 34.3
+    lim: 23.3
     penalties:
-      satFat: 2.5
-      freeSugar: 8.6
-      sodium: 11.7
+      satFat: 2.6
+      freeSugar: 8.8
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 32
+        pct: 34
       - name: "balsamic vinegar"
-        pct: 23
+        pct: 20
       - name: "Dijon mustard"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,11 +143,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.204
+    load: 6.205
     ratios:
       oligos: 4.964
-      fructose: 2.471
-      polyols: 0.008
+      fructose: 2.472
+      polyols: 0.009
       lactose: 0
     perServing:
       fructan_g: 0.957
@@ -164,7 +164,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 tsp dried oregano
@@ -84,11 +84,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2577
-    protein_g: 29.4
+    energyKcal: 602
+    energyKj: 2520
+    protein_g: 28.5
     fat_g: 26
-    satFat_g: 12.6
+    satFat_g: 12.7
     carbs_g: 66.5
     fiber_g: 5.9
     sugar_g: 0.6
@@ -117,16 +117,16 @@ nutrition:
     score: 2
     band: poor
     nrf: 16.1
-    nr: 32.9
-    lim: 16.8
+    nr: 33.4
+    lim: 17.3
     penalties:
-      satFat: 10.2
+      satFat: 10.5
       freeSugar: 0
-      sodium: 6.6
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 49
+        pct: 48
       - name: "provolone"
         pct: 40
       - name: "extra virgin olive oil"
@@ -147,10 +147,10 @@ nutrition:
     vitA: 22
     magnesium: 21
     vitB6: 19
-    vitE: 13
-    iron: 11
+    vitE: 14
+    iron: 10
   processing:
-    minimallyProcessedPct: 11.3
+    minimallyProcessedPct: 11.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

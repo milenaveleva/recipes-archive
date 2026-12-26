@@ -60,7 +60,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 100 g onion, finely chopped
@@ -145,24 +145,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2319
-    protein_g: 22.7
+    energyKcal: 539
+    energyKj: 2255
+    protein_g: 22.4
     fat_g: 9.4
-    satFat_g: 1.2
-    carbs_g: 105.5
-    fiber_g: 16.5
-    sugar_g: 22.9
+    satFat_g: 1.3
+    carbs_g: 100.1
+    fiber_g: 16.2
+    sugar_g: 20.8
     sodium_mg: 272
-    availableCarb_g: 86.7
+    availableCarb_g: 82.1
   glycemic:
     gi: 42
-    gl: 36
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -2
@@ -177,21 +177,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 47.9
-    lim: 3.3
+    nrf: 45.4
+    nr: 48.8
+    lim: 3.5
     penalties:
-      satFat: 1.1
+      satFat: 1.2
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat couscous"
         pct: 51
       - name: "chickpeas"
-        pct: 20
+        pct: 19
       - name: "canned chopped tomatoes"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -209,12 +209,12 @@ nutrition:
     magnesium: 37
     phosphorus: 37
     potassium: 27
-    vitE: 25
+    vitE: 24
     vitC: 21
     vitK: 20
     choline: 14
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 91.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -222,11 +222,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.478
+    load: 12.566
     ratios:
       oligos: 9.746
       fructose: 3.082
-      polyols: 2.382
+      polyols: 2.557
       lactose: 0
     perServing:
       fructan_g: 1.785
@@ -234,7 +234,7 @@ nutrition:
       excessFructose_g: 0.462
       lactose_g: 0
       sorbitol_g: 0.06
-      mannitol_g: 0.893
+      mannitol_g: 0.963
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -243,10 +243,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

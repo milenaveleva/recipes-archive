@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves garlic
@@ -114,66 +114,66 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 970
-    protein_g: 25.1
-    fat_g: 11.1
-    satFat_g: 1.6
-    carbs_g: 8.8
-    fiber_g: 2.7
-    sugar_g: 2.7
+    energyKcal: 204
+    energyKj: 853
+    protein_g: 19.3
+    fat_g: 11
+    satFat_g: 1.7
+    carbs_g: 8.2
+    fiber_g: 2.5
+    sugar_g: 2.5
     sodium_mg: 290
-    availableCarb_g: 6.1
+    availableCarb_g: 5.8
   glycemic:
-    gi: 29
+    gi: 30
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 58.2
-    lim: 9.1
+    nrf: 48.7
+    nr: 59.4
+    lim: 10.7
     penalties:
-      satFat: 3.4
+      satFat: 4.3
       freeSugar: 0.2
-      sodium: 5.4
+      sodium: 6.2
     coverage: 1
     energySources:
-      - name: "cod fillet"
-        pct: 41
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 45
+      - name: "cod fillet"
+        pct: 35
       - name: "frozen peas"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 74
     vitC: 21
-    vitE: 15
+    vitE: 14
     manganese: 12
     magnesium: 11
     potassium: 11
     copper: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,15 +181,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.141
+    load: 5.144
     ratios:
-      oligos: 4.766
+      oligos: 4.768
       fructose: 0.752
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.919
-      gos_g: 0.043
+      gos_g: 0.044
       excessFructose_g: 0.113
       lactose_g: 0
       sorbitol_g: 0
@@ -198,12 +198,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

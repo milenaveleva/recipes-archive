@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 80
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 ml white vinegar (10 %)
@@ -72,23 +72,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 287
-    energyKj: 1201
-    protein_g: 4
+    energyKj: 1199
+    protein_g: 3.6
     fat_g: 13.8
-    satFat_g: 1.9
-    carbs_g: 41.5
-    fiber_g: 5.9
-    sugar_g: 31.2
+    satFat_g: 2.1
+    carbs_g: 39.9
+    fiber_g: 5.5
+    sugar_g: 30.2
     sodium_mg: 67
-    availableCarb_g: 35.7
+    availableCarb_g: 34.4
   glycemic:
-    gi: 42
+    gi: 43
     gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -2
@@ -96,27 +96,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 50.8
-    nr: 69.4
-    lim: 18.6
+    nrf: 49
+    nr: 68.1
+    lim: 19
     penalties:
-      satFat: 3.3
+      satFat: 3.7
       freeSugar: 14.3
       sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
-      - name: "red cabbage"
-        pct: 27
+        pct: 42
       - name: "honey"
+        pct: 29
+      - name: "red cabbage"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -126,8 +126,8 @@ nutrition:
     vitB6: 30
     manganese: 27
     vitA: 15
-    vitE: 15
     riboflavin: 14
+    vitE: 13
     potassium: 13
     thiamin: 12
     iron: 12
@@ -145,7 +145,7 @@ nutrition:
     ratios:
       oligos: 4.441
       fructose: 8.65
-      polyols: 0.84
+      polyols: 0.841
       lactose: 0
     perServing:
       fructan_g: 0.807
@@ -160,6 +160,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -99,8 +99,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1477
+    energyKcal: 374
+    energyKj: 1566
     protein_g: 9.2
     fat_g: 2.6
     satFat_g: 0.5
@@ -124,25 +124,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 138.4
-    nr: 150.4
-    lim: 12
+    nrf: 130.6
+    nr: 141.8
+    lim: 11.3
     penalties:
-      satFat: 0.7
-      freeSugar: 10.1
-      sodium: 1.2
+      satFat: 0.6
+      freeSugar: 9.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "mango"
         pct: 56
       - name: "raw honey"
-        pct: 18
+        pct: 19
       - name: "tomatoes"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,19 +177,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 78.13
+    load: 78.044
     ratios:
-      oligos: 4.406
+      oligos: 4.41
       fructose: 68.764
-      polyols: 7.163
+      polyols: 7.076
       lactose: 0
     perServing:
       fructan_g: 0.855
       gos_g: 0.027
       excessFructose_g: 10.315
       lactose_g: 0
-      sorbitol_g: 0.014
-      mannitol_g: 1.419
+      sorbitol_g: 0.007
+      mannitol_g: 1.409
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -197,7 +197,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

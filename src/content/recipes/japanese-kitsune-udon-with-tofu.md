@@ -113,24 +113,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3237
+    energyKcal: 782
+    energyKj: 3274
     protein_g: 46.8
     fat_g: 19.4
     satFat_g: 2.9
-    carbs_g: 114.2
+    carbs_g: 110.2
     fiber_g: 16
-    sugar_g: 16.5
+    sugar_g: 16.4
     sodium_mg: 1969
-    availableCarb_g: 98.2
+    availableCarb_g: 94.2
   glycemic:
     gi: 48
-    gl: 47
+    gl: 45
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 1
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 49.1
-    lim: 15.4
+    nrf: 33.3
+    nr: 48.5
+    lim: 15.2
     penalties:
-      satFat: 1.9
-      freeSugar: 2.5
-      sodium: 11.1
+      satFat: 1.8
+      freeSugar: 2.4
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "whole-wheat udon noodles"
-        pct: 57
+        pct: 55
       - name: "firm tofu"
-        pct: 28
+        pct: 30
       - name: "mirin"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,7 +180,7 @@ nutrition:
     vitB12: 24
     potassium: 16
   processing:
-    minimallyProcessedPct: 62.4
+    minimallyProcessedPct: 60.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -188,15 +188,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.205
+    load: 10.219
     ratios:
-      oligos: 9.082
+      oligos: 9.096
       fructose: 2.244
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.669
-      gos_g: 0.371
+      gos_g: 0.373
       excessFructose_g: 0.337
       lactose_g: 0
       sorbitol_g: 0
@@ -208,6 +208,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

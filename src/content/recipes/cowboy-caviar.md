@@ -178,24 +178,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1264
-    protein_g: 10.7
+    energyKcal: 295
+    energyKj: 1233
+    protein_g: 10.5
     fat_g: 11.7
     satFat_g: 2.2
-    carbs_g: 42.3
-    fiber_g: 10.9
+    carbs_g: 42.8
+    fiber_g: 12.1
     sugar_g: 11.3
     sodium_mg: 80
-    availableCarb_g: 31.4
+    availableCarb_g: 30.7
   glycemic:
     gi: 44
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 34
   nutriScore:
     grade: A
     points: -5
@@ -210,21 +210,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.2
-    nr: 60.4
-    lim: 6.1
+    nrf: 56.9
+    nr: 63.2
+    lim: 6.3
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 1.3
       sodium: 1.2
     coverage: 1
     energySources:
-      - name: "black beans"
-        pct: 37
       - name: "avocados"
-        pct: 35
+        pct: 37
+      - name: "black beans"
+        pct: 34
       - name: "frozen sweet corn"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -253,16 +253,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.441
+    load: 10.593
     ratios:
       oligos: 8.607
-      fructose: 2.738
-      polyols: 0.931
+      fructose: 3.041
+      polyols: 0.932
       lactose: 0
     perServing:
       fructan_g: 1.535
       gos_g: 0.442
-      excessFructose_g: 0.411
+      excessFructose_g: 0.456
       lactose_g: 0
       sorbitol_g: 0.186
       mannitol_g: 0

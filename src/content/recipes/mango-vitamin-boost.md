@@ -66,8 +66,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 682
+    energyKcal: 168
+    energyKj: 701
     protein_g: 2.4
     fat_g: 0.8
     satFat_g: 0.2
@@ -86,32 +86,32 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 105.7
-    nr: 121.7
-    lim: 16
+    nrf: 102.9
+    nr: 118.5
+    lim: 15.6
     penalties:
       satFat: 0.5
-      freeSugar: 14.3
+      freeSugar: 13.9
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 44
+        pct: 45
       - name: "orange juice"
         pct: 22
       - name: "mango"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -136,26 +136,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.805
+    load: 13.973
     ratios:
-      oligos: 2.324
+      oligos: 2.331
       fructose: 11.033
-      polyols: 0.61
+      polyols: 1.774
       lactose: 0
     perServing:
-      fructan_g: 0.46
+      fructan_g: 0.461
       gos_g: 0.005
       excessFructose_g: 1.655
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.122
+      sorbitol_g: 0.077
+      mannitol_g: 0.633
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

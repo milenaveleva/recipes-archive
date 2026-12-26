@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil, for greasing the dish
@@ -88,7 +88,7 @@ ingredients:
     note: for greasing the dish
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
@@ -112,11 +112,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1592
-    protein_g: 21.4
+    energyKcal: 376
+    energyKj: 1573
+    protein_g: 20.9
     fat_g: 28.7
-    satFat_g: 10.7
+    satFat_g: 10.8
     carbs_g: 10
     fiber_g: 1.8
     sugar_g: 5.6
@@ -144,13 +144,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.7
-    nr: 86.9
-    lim: 26.2
+    nrf: 60.9
+    nr: 87.6
+    lim: 26.7
     penalties:
-      satFat: 14.1
+      satFat: 14.4
       freeSugar: 0
-      sodium: 12.1
+      sodium: 12.2
     coverage: 0.95
     energySources:
       - name: "eggs"
@@ -167,22 +167,22 @@ nutrition:
     selenium: 57
     vitA: 40
     vitB12: 40
-    vitE: 34
     vitB6: 34
     choline: 34
+    vitE: 33
     pantothenicAcid: 32
     phosphorus: 32
     calcium: 26
     zinc: 24
     folate: 20
     vitK: 19
-    copper: 18
+    copper: 19
     iron: 13
     manganese: 13
     thiamin: 11
   processing:
     minimallyProcessedPct: 48.6
-    ultraProcessedPct: 10
+    ultraProcessedPct: 10.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

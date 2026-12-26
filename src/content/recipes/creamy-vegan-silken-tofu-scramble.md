@@ -87,15 +87,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 722
+    energyKcal: 167
+    energyKj: 699
     protein_g: 11.9
     fat_g: 8.4
     satFat_g: 1.3
     carbs_g: 12.8
     fiber_g: 3.7
     sugar_g: 4.8
-    sodium_mg: 965
+    sodium_mg: 974
     availableCarb_g: 9.1
   glycemic:
     gi: 16
@@ -119,17 +119,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    nr: 68.9
-    lim: 27.9
+    nrf: 41.2
+    nr: 70.3
+    lim: 29.1
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 0
-      sodium: 24.3
+      sodium: 25.4
     coverage: 0.99
     energySources:
       - name: "silken tofu"
-        pct: 63
+        pct: 62
       - name: "onion"
         pct: 13
       - name: "sunflower oil"
@@ -147,11 +147,11 @@ nutrition:
     iron: 14
     zinc: 14
     potassium: 13
-    vitE: 12
     vitB6: 12
+    vitE: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 37.1
+    minimallyProcessedPct: 38.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -159,16 +159,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.708
+    load: 11.723
     ratios:
-      oligos: 11.548
-      fructose: 0.319
-      polyols: 0
+      oligos: 11.557
+      fructose: 0.331
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.81
-      gos_g: 0.709
-      excessFructose_g: 0.048
+      gos_g: 0.711
+      excessFructose_g: 0.05
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

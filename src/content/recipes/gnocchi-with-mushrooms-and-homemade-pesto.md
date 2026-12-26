@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 40 g walnuts
@@ -113,18 +113,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 579
-    energyKj: 2424
-    protein_g: 16.2
+    energyKj: 2421
+    protein_g: 16.1
     fat_g: 34.6
-    satFat_g: 5.9
-    carbs_g: 55.6
+    satFat_g: 6.2
+    carbs_g: 53.5
     fiber_g: 5.3
-    sugar_g: 6.5
+    sugar_g: 6.3
     sodium_mg: 466
-    availableCarb_g: 50.3
+    availableCarb_g: 48.2
   glycemic:
-    gi: 54
-    gl: 27
+    gi: 53
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 31
-    lim: 8.6
+    nrf: 22.5
+    nr: 31.4
+    lim: 8.9
     penalties:
-      satFat: 5.1
+      satFat: 5.4
       freeSugar: 0
       sodium: 3.5
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 31
       - name: "walnuts"
@@ -163,11 +163,11 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 111
-    copper: 86
+    copper: 87
     selenium: 57
     riboflavin: 50
     manganese: 37
-    vitE: 33
+    vitE: 36
     pantothenicAcid: 32
     niacin: 26
     phosphorus: 23
@@ -183,7 +183,7 @@ nutrition:
     vitB12: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 53.6
+    minimallyProcessedPct: 55.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -191,19 +191,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.196
+    load: 7.45
     ratios:
       oligos: 4.822
       fructose: 0.084
-      polyols: 4.65
+      polyols: 4.948
       lactose: 0.014
     perServing:
       fructan_g: 0.971
       gos_g: 0.022
       excessFructose_g: 0.013
       lactose_g: 0.014
-      sorbitol_g: 0.097
-      mannitol_g: 1.763
+      sorbitol_g: 0.096
+      mannitol_g: 1.883
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -211,7 +211,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

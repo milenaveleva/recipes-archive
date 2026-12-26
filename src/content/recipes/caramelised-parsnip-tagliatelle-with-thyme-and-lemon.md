@@ -44,9 +44,9 @@ ingredients:
     quantity: 1.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 23.6
     milliliters: 25.8769
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan, grated
@@ -101,19 +101,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2473
-    protein_g: 19.2
-    fat_g: 25.1
-    satFat_g: 4.5
-    carbs_g: 79.6
+    energyKcal: 586
+    energyKj: 2453
+    protein_g: 19.1
+    fat_g: 25.4
+    satFat_g: 4.8
+    carbs_g: 77
     fiber_g: 13.5
-    sugar_g: 9.6
+    sugar_g: 9.5
     sodium_mg: 171
-    availableCarb_g: 65.1
+    availableCarb_g: 63.6
   glycemic:
     gi: 50
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -133,17 +133,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.8
+    nrf: 29.5
     nr: 34.9
-    lim: 5.1
+    lim: 5.4
     penalties:
-      satFat: 3.8
+      satFat: 4.1
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
         pct: 19
       - name: "parsnips"
@@ -165,12 +165,12 @@ nutrition:
     riboflavin: 22
     pantothenicAcid: 22
     calcium: 18
-    iron: 18
-    vitE: 16
+    iron: 17
     potassium: 16
     vitC: 15
+    vitE: 15
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

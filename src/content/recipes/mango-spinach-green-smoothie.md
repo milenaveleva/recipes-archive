@@ -167,53 +167,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 921
+    energyKcal: 225
+    energyKj: 943
     protein_g: 7
     fat_g: 7.9
     satFat_g: 0.8
-    carbs_g: 34.9
-    fiber_g: 5.8
-    sugar_g: 24.6
+    carbs_g: 34.8
+    fiber_g: 6.5
+    sugar_g: 23.7
     sodium_mg: 38
-    availableCarb_g: 29.1
+    availableCarb_g: 28.3
   glycemic:
     gi: 49
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 7
     band: high
-    nrf: 65
-    nr: 73
-    lim: 7.9
+    nrf: 64.8
+    nr: 72.3
+    lim: 7.5
     penalties:
       satFat: 1.8
-      freeSugar: 5.4
-      sodium: 0.8
+      freeSugar: 5
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "almond butter"
-        pct: 22
+        pct: 23
       - name: "mango"
-        pct: 19
+        pct: 20
       - name: "Medjool date"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -236,23 +236,23 @@ nutrition:
     pantothenicAcid: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 89.2
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 10.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.004
+    load: 14.012
     ratios:
-      oligos: 2.014
-      fructose: 12.772
-      polyols: 0.225
+      oligos: 2.024
+      fructose: 12.774
+      polyols: 0.226
       lactose: 0
     perServing:
       fructan_g: 0.221
-      gos_g: 0.367
+      gos_g: 0.37
       excessFructose_g: 1.916
       lactose_g: 0
       sorbitol_g: 0.045
@@ -262,7 +262,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

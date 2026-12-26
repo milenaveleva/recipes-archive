@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 ml vegetable broth
@@ -133,16 +133,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1473
-    protein_g: 11
+    energyKcal: 356
+    energyKj: 1491
+    protein_g: 10.8
     fat_g: 14.6
-    satFat_g: 2
+    satFat_g: 2.2
     carbs_g: 48.1
     fiber_g: 5.2
-    sugar_g: 7.3
+    sugar_g: 7.2
     sodium_mg: 1053
-    availableCarb_g: 42.9
+    availableCarb_g: 42.8
   glycemic:
     gi: 59
     gl: 25
@@ -165,26 +165,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.7
-    nr: 36
-    lim: 16.2
+    nrf: 18.5
+    nr: 34.8
+    lim: 16.4
     penalties:
-      satFat: 2.8
+      satFat: 3.1
       freeSugar: 0.4
-      sodium: 13
+      sodium: 12.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 42
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 34
       - name: "cremini mushrooms"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 109
-    copper: 106
+    copper: 107
     riboflavin: 71
     vitK: 61
     niacin: 50
@@ -196,12 +196,12 @@ nutrition:
     zinc: 25
     manganese: 22
     potassium: 21
-    vitE: 15
     magnesium: 14
+    vitE: 13
     vitC: 12
-    iron: 12
+    iron: 11
   processing:
-    minimallyProcessedPct: 53.7
+    minimallyProcessedPct: 55.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -209,29 +209,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.639
+    load: 28.862
     ratios:
-      oligos: 24.886
+      oligos: 24.895
       fructose: 0.865
-      polyols: 6.642
+      polyols: 7.069
       lactose: 0
     perServing:
       fructan_g: 4.842
-      gos_g: 0.228
+      gos_g: 0.23
       excessFructose_g: 0.13
       lactose_g: 0
       sorbitol_g: 0.138
-      mannitol_g: 2.519
+      mannitol_g: 2.69
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

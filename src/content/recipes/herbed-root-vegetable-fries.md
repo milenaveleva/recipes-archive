@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp garlic, finely minced
@@ -108,16 +108,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1719
+    energyKcal: 406
+    energyKj: 1700
     protein_g: 7.7
     fat_g: 9.9
-    satFat_g: 1.4
-    carbs_g: 77.7
+    satFat_g: 1.5
+    carbs_g: 77.6
     fiber_g: 11.9
     sugar_g: 16.1
     sodium_mg: 128
-    availableCarb_g: 65.1
+    availableCarb_g: 65.8
   glycemic:
     gi: 58
     gl: 38
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.7
-    nr: 83.7
-    lim: 3
+    nrf: 81.7
+    nr: 84.9
+    lim: 3.2
     penalties:
-      satFat: 1.7
+      satFat: 1.9
       freeSugar: 0
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 31
+        pct: 32
       - name: "potatoes"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,8 +172,8 @@ nutrition:
     magnesium: 21
     phosphorus: 19
     riboflavin: 18
-    vitE: 16
-    iron: 15
+    vitE: 17
+    iron: 14
     zinc: 13
   processing:
     minimallyProcessedPct: 100
@@ -184,19 +184,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.329
+    load: 9.051
     ratios:
-      oligos: 7.9
+      oligos: 7.909
       fructose: 0.092
-      polyols: 0.767
+      polyols: 2.194
       lactose: 0
     perServing:
-      fructan_g: 1.544
+      fructan_g: 1.546
       gos_g: 0.035
       excessFructose_g: 0.014
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.153
+      sorbitol_g: 0.082
+      mannitol_g: 0.795
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

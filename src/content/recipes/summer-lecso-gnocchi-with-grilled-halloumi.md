@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sweet paprika
@@ -108,19 +108,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2277
-    protein_g: 19.7
-    fat_g: 26.6
-    satFat_g: 11.5
-    carbs_g: 60.7
-    fiber_g: 6.1
-    sugar_g: 11.7
-    sodium_mg: 921
-    availableCarb_g: 54.6
+    energyKcal: 535
+    energyKj: 2239
+    protein_g: 19
+    fat_g: 26.5
+    satFat_g: 11.7
+    carbs_g: 58.1
+    fiber_g: 6
+    sugar_g: 11.2
+    sodium_mg: 920
+    availableCarb_g: 52.1
   glycemic:
     gi: 51
-    gl: 28
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.3
-    nr: 49.2
-    lim: 18
+    nrf: 31
+    nr: 49.4
+    lim: 18.4
     penalties:
-      satFat: 10.6
+      satFat: 10.9
       freeSugar: 0
-      sodium: 7.4
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 40
+        pct: 39
       - name: "halloumi"
         pct: 32
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,7 +166,7 @@ nutrition:
     vitA: 26
     copper: 25
     selenium: 23
-    vitE: 20
+    vitE: 19
     zinc: 19
     riboflavin: 17
     manganese: 17
@@ -177,7 +177,7 @@ nutrition:
     niacin: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 27.8
+    minimallyProcessedPct: 28.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

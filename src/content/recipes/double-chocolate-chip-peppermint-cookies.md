@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 160 g honey
@@ -110,8 +110,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 665
+    energyKcal: 162
+    energyKj: 677
     protein_g: 2
     fat_g: 9.3
     satFat_g: 3.3
@@ -141,13 +141,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.6
-    nr: 23.8
-    lim: 26.3
+    nrf: -2.4
+    nr: 23.7
+    lim: 26.1
     penalties:
       satFat: 10.3
-      freeSugar: 14.8
-      sodium: 1.3
+      freeSugar: 14.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
@@ -155,22 +155,22 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "brown rice flour"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 18
     copper: 13
   processing:
-    minimallyProcessedPct: 69.9
-    ultraProcessedPct: 30.1
-    band: highly-processed
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 29.5
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.124
+    load: 1.125
     ratios:
       oligos: 0.022
       fructose: 1.114
@@ -188,7 +188,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

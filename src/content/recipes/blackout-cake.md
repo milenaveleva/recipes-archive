@@ -177,14 +177,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1369
+    energyKcal: 330
+    energyKj: 1382
     protein_g: 4
     fat_g: 15.5
     satFat_g: 4
     carbs_g: 44.6
     fiber_g: 3
-    sugar_g: 21.2
+    sugar_g: 21.1
     sodium_mg: 143
     availableCarb_g: 41.6
   glycemic:
@@ -208,19 +208,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.7
-    nr: 21.9
-    lim: 20.2
+    nrf: 1.6
+    nr: 21.7
+    lim: 20
     penalties:
-      satFat: 6.2
-      freeSugar: 12.1
+      satFat: 6.1
+      freeSugar: 12
       sodium: 1.9
     coverage: 1
     energySources:
+      - name: "honey"
+        pct: 24
       - name: "brown rice flour"
         pct: 24
-      - name: "honey"
-        pct: 22
       - name: "canola oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -235,8 +235,8 @@ nutrition:
     phosphorus: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 91
+    ultraProcessedPct: 9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

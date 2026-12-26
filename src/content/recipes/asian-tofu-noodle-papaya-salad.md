@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     eatenFraction: 0.75
     cooking: raw
@@ -120,7 +120,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 320 g whole-wheat spaghetti
@@ -222,19 +222,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2655
+    energyKcal: 644
+    energyKj: 2694
     protein_g: 30.8
     fat_g: 27.5
-    satFat_g: 3.9
-    carbs_g: 77.3
+    satFat_g: 4.1
+    carbs_g: 74.7
     fiber_g: 12.7
-    sugar_g: 13.9
+    sugar_g: 13.8
     sodium_mg: 733
-    availableCarb_g: 64.5
+    availableCarb_g: 62
   glycemic:
     gi: 49
-    gl: 31
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -254,19 +254,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.8
-    nr: 57.4
+    nrf: 47.1
+    nr: 56.7
     lim: 9.6
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 1.5
-      sodium: 5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 44
+        pct: 43
       - name: "extra-firm tofu"
-        pct: 23
+        pct: 24
       - name: "garlic-infused olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -274,10 +274,10 @@ nutrition:
   micronutrients:
     manganese: 167
     selenium: 147
-    copper: 93
+    copper: 94
     vitK: 83
     vitC: 60
-    calcium: 60
+    calcium: 59
     magnesium: 46
     zinc: 39
     phosphorus: 38
@@ -289,10 +289,10 @@ nutrition:
     vitA: 25
     riboflavin: 24
     pantothenicAcid: 22
-    vitE: 20
+    vitE: 21
     potassium: 15
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 75.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -300,19 +300,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.908
+    load: 4.222
     ratios:
-      oligos: 2.588
-      fructose: 2.408
-      polyols: 0.206
+      oligos: 2.594
+      fructose: 2.4
+      polyols: 0.525
       lactose: 0
     perServing:
-      fructan_g: 0.423
+      fructan_g: 0.424
       gos_g: 0.225
-      excessFructose_g: 0.361
+      excessFructose_g: 0.36
       lactose_g: 0
       sorbitol_g: 0.052
-      mannitol_g: 0.031
+      mannitol_g: 0.158
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -324,6 +324,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

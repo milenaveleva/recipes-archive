@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 6 eggs
@@ -72,11 +72,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1093
+    energyKcal: 259
+    energyKj: 1086
     protein_g: 15
     fat_g: 18.8
-    satFat_g: 4.5
+    satFat_g: 4.6
     carbs_g: 9
     fiber_g: 2.4
     sugar_g: 3.6
@@ -104,26 +104,26 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.2
-    nr: 96.5
-    lim: 11.3
+    nrf: 85.9
+    nr: 97.6
+    lim: 11.7
     penalties:
-      satFat: 8.6
+      satFat: 8.9
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 55
+        pct: 53
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "fresh broccoli florets"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 123
-    vitK: 64
+    vitK: 63
     selenium: 59
     choline: 46
     riboflavin: 45
@@ -131,12 +131,12 @@ nutrition:
     vitB12: 30
     vitA: 28
     vitB6: 26
-    vitE: 24
+    vitE: 25
     folate: 23
     phosphorus: 21
     zinc: 15
+    copper: 15
     iron: 14
-    copper: 14
     manganese: 12
     potassium: 10
   processing:
@@ -148,18 +148,18 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.669
+    load: 3.566
     ratios:
       oligos: 2.317
       fructose: 1.019
-      polyols: 1.422
+      polyols: 1.319
       lactose: 0.14
     perServing:
       fructan_g: 0.357
       gos_g: 0.106
       excessFructose_g: 0.153
       lactose_g: 0.14
-      sorbitol_g: 0.284
+      sorbitol_g: 0.264
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

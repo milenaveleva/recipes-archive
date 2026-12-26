@@ -160,9 +160,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1888
-    protein_g: 29.2
+    energyKcal: 471
+    energyKj: 1972
+    protein_g: 29.1
     fat_g: 28.2
     satFat_g: 2.9
     carbs_g: 30.1
@@ -185,28 +185,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 8
     band: high
-    nrf: 79
-    nr: 84.2
-    lim: 5.2
+    nrf: 75.6
+    nr: 80.6
+    lim: 5
     penalties:
-      satFat: 3.2
+      satFat: 3
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "almond butter"
-        pct: 44
+        pct: 43
       - name: "firm tofu"
-        pct: 36
+        pct: 37
       - name: "Medjool dates"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -230,7 +230,7 @@ nutrition:
     niacin: 17
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 63.2
+    minimallyProcessedPct: 62.3
     ultraProcessedPct: 0.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -238,24 +238,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.092
+    load: 13.505
     ratios:
-      oligos: 11.754
-      fructose: 2.383
-      polyols: 0.293
+      oligos: 11.755
+      fructose: 2.358
+      polyols: 1.143
       lactose: 0
     perServing:
-      fructan_g: 2.232
+      fructan_g: 2.233
       gos_g: 0.283
-      excessFructose_g: 0.357
+      excessFructose_g: 0.354
       lactose_g: 0
-      sorbitol_g: 0.045
-      mannitol_g: 0.072
+      sorbitol_g: 0.084
+      mannitol_g: 0.373
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

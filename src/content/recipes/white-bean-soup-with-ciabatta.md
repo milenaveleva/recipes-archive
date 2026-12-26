@@ -51,9 +51,9 @@ ingredients:
     quantity: 8
     unit: tbsp
     item: extra virgin olive oil
-    grams: 101
+    grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 sprig rosemary, fresh
@@ -114,24 +114,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2050
-    protein_g: 15.8
-    fat_g: 27.9
-    satFat_g: 4.5
-    carbs_g: 48.7
+    energyKcal: 499
+    energyKj: 2088
+    protein_g: 15.5
+    fat_g: 29.6
+    satFat_g: 5.2
+    carbs_g: 47.7
     fiber_g: 10.4
-    sugar_g: 6.7
+    sugar_g: 6.3
     sodium_mg: 206
-    availableCarb_g: 38.3
+    availableCarb_g: 37.3
   glycemic:
     gi: 41
-    gl: 16
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -2
@@ -139,34 +139,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 4
     band: low
-    nrf: 30.2
-    nr: 37.1
-    lim: 6.9
+    nrf: 28.4
+    nr: 35.9
+    lim: 7.5
     penalties:
-      satFat: 4.6
-      freeSugar: 0.5
+      satFat: 5.2
+      freeSugar: 0.4
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 49
       - name: "white beans"
-        pct: 26
+        pct: 25
       - name: "slices whole-wheat ciabatta"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 76
-    copper: 46
-    vitE: 31
+    copper: 47
+    vitE: 30
     selenium: 28
     folate: 26
     thiamin: 24
@@ -174,8 +174,8 @@ nutrition:
     vitK: 20
     zinc: 20
     vitB6: 19
-    iron: 19
     phosphorus: 19
+    iron: 18
     potassium: 16
     calcium: 14
     riboflavin: 11
@@ -183,25 +183,25 @@ nutrition:
     pantothenicAcid: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 15.4
+    minimallyProcessedPct: 82.5
+    ultraProcessedPct: 14.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.367
+    load: 22.381
     ratios:
       oligos: 21.062
       fructose: 2.601
       polyols: 0
-      lactose: 0.009
+      lactose: 0.037
     perServing:
       fructan_g: 3.897
       gos_g: 0.689
       excessFructose_g: 0.39
-      lactose_g: 0.009
+      lactose_g: 0.037
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

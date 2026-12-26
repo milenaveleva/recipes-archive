@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 340 g semisweet chocolate, finely chopped
@@ -160,11 +160,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1091
-    protein_g: 5.1
+    energyKcal: 270
+    energyKj: 1129
+    protein_g: 5
     fat_g: 18.7
-    satFat_g: 8.6
+    satFat_g: 8.7
     carbs_g: 20.9
     fiber_g: 1.4
     sugar_g: 8.1
@@ -191,21 +191,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.8
-    nr: 21.2
-    lim: 25
+    nrf: -3.7
+    nr: 20.5
+    lim: 24.2
     penalties:
-      satFat: 16.5
-      freeSugar: 6.4
-      sodium: 2
+      satFat: 16.1
+      freeSugar: 6.2
+      sodium: 1.9
     coverage: 0.82
     energySources:
       - name: "cream cheese"
-        pct: 38
+        pct: 36
       - name: "semisweet chocolate"
-        pct: 26
+        pct: 28
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -214,8 +214,8 @@ nutrition:
     vitA: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 31.7
-    ultraProcessedPct: 30.5
+    minimallyProcessedPct: 31.6
+    ultraProcessedPct: 32
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -243,6 +243,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

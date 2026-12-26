@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: quick oats
     grams: 160
-    fdcId: 82032140
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
   - raw: 120 g whole-wheat flour
@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 105 g honey
@@ -88,7 +88,7 @@ ingredients:
     item: strawberries
     note: diced
     grams: 660
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 25 g honey
@@ -121,16 +121,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1444
-    protein_g: 7.3
-    fat_g: 18.3
-    satFat_g: 2.4
-    carbs_g: 41.7
-    fiber_g: 5.3
-    sugar_g: 15.9
-    sodium_mg: 23
-    availableCarb_g: 36.4
+    energyKcal: 347
+    energyKj: 1453
+    protein_g: 7.6
+    fat_g: 17.9
+    satFat_g: 2.5
+    carbs_g: 41.1
+    fiber_g: 5.1
+    sugar_g: 16.4
+    sodium_mg: 22
+    availableCarb_g: 36
   glycemic:
     gi: 59
     gl: 21
@@ -150,13 +150,13 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 29.1
-    nr: 39.7
-    lim: 10.6
+    score: 5
+    band: moderate
+    nrf: 32.8
+    nr: 43.5
+    lim: 10.8
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 6.9
       sodium: 0.3
     coverage: 1
@@ -164,23 +164,22 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 31
       - name: "quick oats"
-        pct: 19
-      - name: "whole-wheat flour"
-        pct: 14
+        pct: 18
+      - name: "hulled hemp seeds"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 84
-    vitC: 39
+    vitC: 50
     copper: 34
-    magnesium: 26
-    phosphorus: 22
-    thiamin: 19
+    magnesium: 27
+    phosphorus: 21
+    thiamin: 18
     zinc: 17
-    vitE: 15
+    vitE: 16
     iron: 13
     niacin: 12
-    vitB6: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -190,16 +189,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.044
+    load: 6.353
     ratios:
-      oligos: 1.531
-      fructose: 7.276
+      oligos: 1.571
+      fructose: 5.564
       polyols: 0
       lactose: 0.006
     perServing:
-      fructan_g: 0.277
+      fructan_g: 0.288
       gos_g: 0.183
-      excessFructose_g: 1.091
+      excessFructose_g: 0.835
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
@@ -211,6 +210,13 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

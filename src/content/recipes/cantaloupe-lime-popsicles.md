@@ -54,8 +54,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 43
-    energyKj: 182
+    energyKcal: 47
+    energyKj: 196
     protein_g: 0.6
     fat_g: 0.1
     satFat_g: 0
@@ -79,23 +79,23 @@ nutrition:
     version: "2023"
     coverage: 0.11
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 78.4
-    nr: 102.3
-    lim: 24
+    nrf: 72.9
+    nr: 95.1
+    lim: 22.3
     penalties:
       satFat: 0
-      freeSugar: 23.3
+      freeSugar: 21.7
       sodium: 0.6
     coverage: 0.11
     energySources:
       - name: "ripe cantaloupe"
-        pct: 56
+        pct: 55
       - name: "honey"
         pct: 43
     version: NRF9.3 (vitamin E, free sugars)

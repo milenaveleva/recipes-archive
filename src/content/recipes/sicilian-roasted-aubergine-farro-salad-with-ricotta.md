@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 150 g ricotta
@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp balsamic vinegar
@@ -120,19 +120,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 742
-    energyKj: 3104
-    protein_g: 22.7
-    fat_g: 40.6
-    satFat_g: 8.7
-    carbs_g: 81.1
-    fiber_g: 15.9
-    sugar_g: 17.2
-    sodium_mg: 108
+    energyKcal: 744
+    energyKj: 3112
+    protein_g: 22.4
+    fat_g: 40.5
+    satFat_g: 9.1
+    carbs_g: 80.2
+    fiber_g: 15.2
+    sugar_g: 18
+    sodium_mg: 105
     availableCarb_g: 64.9
   glycemic:
-    gi: 50
-    gl: 33
+    gi: 49
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -140,29 +140,29 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
-    nr: 43.9
-    lim: 6.5
+    nrf: 39.1
+    nr: 45.8
+    lim: 6.7
     penalties:
-      satFat: 5.9
+      satFat: 6.1
       freeSugar: 0
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "farro (whole spelt grains)"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 24
       - name: "ricotta"
@@ -171,25 +171,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 191
-    copper: 91
+    copper: 92
     vitK: 64
-    magnesium: 51
+    magnesium: 50
     niacin: 48
+    vitE: 47
     phosphorus: 46
+    vitC: 42
     zinc: 42
-    vitE: 39
     vitB6: 37
-    vitC: 36
     pantothenicAcid: 35
     thiamin: 34
     riboflavin: 34
-    iron: 33
+    iron: 31
+    potassium: 28
     vitB12: 27
-    potassium: 27
     selenium: 27
     folate: 26
+    vitA: 23
     calcium: 20
-    vitA: 17
   processing:
     minimallyProcessedPct: 84.8
     ultraProcessedPct: 0
@@ -199,18 +199,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.9
+    load: 10.494
     ratios:
-      oligos: 9.106
+      oligos: 9.112
       fructose: 2.561
-      polyols: 0.825
+      polyols: 0.001
       lactose: 0.203
     perServing:
-      fructan_g: 2.067
+      fructan_g: 2.068
       gos_g: 0.381
       excessFructose_g: 0.384
       lactose_g: 0.203
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

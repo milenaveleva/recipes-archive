@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 bunch radishes
@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 lemon (about 45 ml juice)
@@ -173,24 +173,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 885
-    energyKj: 3703
+    energyKcal: 894
+    energyKj: 3739
     protein_g: 31.6
-    fat_g: 44.1
-    satFat_g: 11.9
-    carbs_g: 101.9
-    fiber_g: 21.2
-    sugar_g: 28.5
-    sodium_mg: 1214
-    availableCarb_g: 80.6
+    fat_g: 44.2
+    satFat_g: 12.3
+    carbs_g: 102.8
+    fiber_g: 20.9
+    sugar_g: 29.5
+    sodium_mg: 1211
+    availableCarb_g: 81.9
   glycemic:
-    gi: 46
+    gi: 45
     gl: 37
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: -3
@@ -198,48 +198,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.1
-    nr: 59.3
-    lim: 13.2
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 60.8
+    lim: 13.4
     penalties:
-      satFat: 6.7
+      satFat: 6.9
       freeSugar: 0.6
-      sodium: 6
-    coverage: 1
+      sodium: 5.9
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "whole-wheat pitas"
         pct: 19
       - name: "chickpeas"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 314
     manganese: 165
     folate: 115
-    vitA: 93
+    vitA: 99
+    vitC: 95
     copper: 90
-    vitC: 88
     selenium: 70
     riboflavin: 63
     thiamin: 60
     vitB6: 58
     pantothenicAcid: 55
-    iron: 53
+    iron: 51
+    vitE: 49
     phosphorus: 46
     zinc: 46
-    vitE: 41
     magnesium: 39
-    potassium: 38
+    potassium: 39
     vitB12: 35
     calcium: 34
     niacin: 29
@@ -253,24 +253,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.56
+    load: 23.329
     ratios:
-      oligos: 16.134
+      oligos: 16.14
       fructose: 14.082
-      polyols: 0.746
+      polyols: 0.274
       lactose: 0.023
     perServing:
-      fructan_g: 2.858
+      fructan_g: 2.859
       gos_g: 0.82
       excessFructose_g: 2.112
       lactose_g: 0.023
-      sorbitol_g: 0.089
-      mannitol_g: 0.21
+      sorbitol_g: 0.044
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

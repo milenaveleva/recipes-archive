@@ -97,7 +97,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp Dijon mustard
@@ -114,7 +114,7 @@ ingredients:
     group: Pantry and seasoning
     item: zest of ½ lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 20 ml lemon juice
@@ -151,24 +151,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 803
-    protein_g: 7.3
-    fat_g: 9.4
-    satFat_g: 1.8
-    carbs_g: 21
-    fiber_g: 3.5
-    sugar_g: 2.4
+    energyKcal: 185
+    energyKj: 773
+    protein_g: 7.2
+    fat_g: 9.3
+    satFat_g: 1.9
+    carbs_g: 19.8
+    fiber_g: 3.4
+    sugar_g: 2.3
     sodium_mg: 98
-    availableCarb_g: 17.5
+    availableCarb_g: 16.4
   glycemic:
-    gi: 62
-    gl: 11
+    gi: 60
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -183,20 +183,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.1
-    nr: 63.1
-    lim: 7
+    nrf: 58.2
+    nr: 65.7
+    lim: 7.5
     penalties:
-      satFat: 4.7
+      satFat: 5.1
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 25
-      - name: "all-purpose potatoes"
-        pct: 24
+        pct: 26
       - name: "eggs"
+        pct: 23
+      - name: "all-purpose potatoes"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -207,16 +207,16 @@ nutrition:
     folate: 24
     copper: 20
     vitC: 19
+    vitB6: 18
     selenium: 18
     riboflavin: 17
-    vitB6: 17
     choline: 15
     pantothenicAcid: 14
     phosphorus: 13
     magnesium: 12
+    vitE: 11
     iron: 11
     potassium: 11
-    vitE: 10
     thiamin: 10
   processing:
     minimallyProcessedPct: 100
@@ -227,11 +227,11 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.64
+    load: 1.549
     ratios:
-      oligos: 0.22
-      fructose: 1.43
-      polyols: 0.1
+      oligos: 0.219
+      fructose: 1.432
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 0.023
@@ -239,18 +239,15 @@ nutrition:
       excessFructose_g: 0.215
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.02
+      mannitol_g: 0.001
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

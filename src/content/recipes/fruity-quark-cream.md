@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: frozen strawberries or other favourite fruit
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -55,7 +55,7 @@ ingredients:
     item: fresh strawberries
     note: to decorate
     grams: 50
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 30 g blueberries, to decorate
@@ -69,15 +69,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 622
+    energyKcal: 151
+    energyKj: 631
     protein_g: 8.4
-    fat_g: 7.7
+    fat_g: 7.6
     satFat_g: 1
     carbs_g: 12.6
-    fiber_g: 0.9
-    sugar_g: 11
-    sodium_mg: 39
+    fiber_g: 1
+    sugar_g: 11.2
+    sodium_mg: 38
     availableCarb_g: 11.7
   glycemic:
     gi: 37
@@ -88,8 +88,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 70
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -100,9 +100,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.2
-    nr: 58.8
-    lim: 11.7
+    nrf: 51.4
+    nr: 62.9
+    lim: 11.5
     penalties:
       satFat: 3.2
       freeSugar: 7.3
@@ -114,32 +114,32 @@ nutrition:
       - name: "low-fat quark"
         pct: 25
       - name: "blossom honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 25
-    vitE: 19
+    vitC: 33
+    vitE: 18
     manganese: 12
   processing:
-    minimallyProcessedPct: 23.7
-    ultraProcessedPct: 51.1
+    minimallyProcessedPct: 24.4
+    ultraProcessedPct: 50.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.109
+    load: 4.255
     ratios:
       oligos: 1.053
-      fructose: 3.332
+      fructose: 2.457
       polyols: 0
       lactose: 2.5
     perServing:
       fructan_g: 0.041
       gos_g: 0.17
-      excessFructose_g: 0.5
+      excessFructose_g: 0.369
       lactose_g: 2.5
       sorbitol_g: 0
       mannitol_g: 0

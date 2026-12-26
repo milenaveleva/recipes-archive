@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp vanilla extract
@@ -74,57 +74,57 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 934
-    protein_g: 5
-    fat_g: 9.3
+    energyKcal: 218
+    energyKj: 911
+    protein_g: 4.8
+    fat_g: 9
     satFat_g: 1.6
-    carbs_g: 31.9
-    fiber_g: 3.2
-    sugar_g: 10.3
+    carbs_g: 30.8
+    fiber_g: 4.3
+    sugar_g: 8.7
     sodium_mg: 2
-    availableCarb_g: 28.7
+    availableCarb_g: 26.5
   glycemic:
     gi: 57
-    gl: 16
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 9
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.9
-    nr: 23.7
-    lim: 8.7
+    nrf: 17.1
+    nr: 26.1
+    lim: 9
     penalties:
-      satFat: 3.5
-      freeSugar: 5.2
+      satFat: 3.6
+      freeSugar: 5.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 51
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 15
       - name: "peanut butter"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 74
-    copper: 25
+    copper: 26
     magnesium: 11
     vitE: 10
     pantothenicAcid: 10
@@ -138,7 +138,7 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.886
+    load: 2.887
     ratios:
       oligos: 0.929
       fructose: 2.422

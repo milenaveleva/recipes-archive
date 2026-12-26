@@ -175,16 +175,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2032
-    protein_g: 18.8
+    energyKcal: 499
+    energyKj: 2088
+    protein_g: 18.7
     fat_g: 29.6
     satFat_g: 4.7
-    carbs_g: 43.3
-    fiber_g: 6.3
-    sugar_g: 21.3
+    carbs_g: 42.6
+    fiber_g: 6.1
+    sugar_g: 21.2
     sodium_mg: 792
-    availableCarb_g: 36.9
+    availableCarb_g: 36.3
   glycemic:
     gi: 51
     gl: 19
@@ -192,7 +192,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 36
   nutriScore:
     grade: B
     points: 1
@@ -200,26 +200,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.48
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
-    nr: 52.3
-    lim: 18.6
+    nrf: 32.3
+    nr: 50.4
+    lim: 18.1
     penalties:
-      satFat: 4.8
-      freeSugar: 6.7
-      sodium: 7.1
+      satFat: 4.7
+      freeSugar: 6.5
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "vegetable oil"
         pct: 25
       - name: "block extra-firm tofu"
-        pct: 19
+        pct: 20
       - name: "sesame seeds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -229,24 +229,24 @@ nutrition:
     manganese: 65
     vitC: 60
     vitK: 53
-    selenium: 36
+    selenium: 39
+    vitB6: 34
     calcium: 34
     magnesium: 28
+    thiamin: 27
     pantothenicAcid: 27
     folate: 26
     phosphorus: 26
     zinc: 26
+    riboflavin: 24
     iron: 24
     vitA: 22
-    thiamin: 20
-    vitB6: 18
-    riboflavin: 17
     potassium: 14
-    vitE: 12
     niacin: 12
+    vitE: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 71.9
+    minimallyProcessedPct: 71.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -254,18 +254,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.304
+    load: 14.28
     ratios:
-      oligos: 10.778
-      fructose: 6.071
-      polyols: 0.903
+      oligos: 10.794
+      fructose: 6.048
+      polyols: 0.845
       lactose: 0.079
     perServing:
       fructan_g: 1.893
-      gos_g: 0.438
-      excessFructose_g: 0.911
+      gos_g: 0.441
+      excessFructose_g: 0.907
       lactose_g: 0.079
-      sorbitol_g: 0.181
+      sorbitol_g: 0.169
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

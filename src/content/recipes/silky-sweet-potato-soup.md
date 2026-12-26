@@ -86,19 +86,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 851
-    protein_g: 3.8
+    energyKcal: 193
+    energyKj: 809
+    protein_g: 3.6
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 48.8
-    fiber_g: 4.9
-    sugar_g: 13
+    carbs_g: 46.3
+    fiber_g: 4.6
+    sugar_g: 12.3
     sodium_mg: 72
-    availableCarb_g: 43.9
+    availableCarb_g: 41.7
   glycemic:
     gi: 47
-    gl: 21
+    gl: 20
     giBand: low
     glBand: medium
     glBasis: meal
@@ -118,17 +118,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.7
-    nr: 83.4
-    lim: 1.7
+    nrf: 85.2
+    nr: 87
+    lim: 1.8
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 85
+        pct: 84
       - name: "sweet onion"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,16 +152,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.201
+    load: 14.193
     ratios:
       oligos: 14.161
-      fructose: 0.066
+      fructose: 0.049
       polyols: 0
       lactose: 0.015
     perServing:
       fructan_g: 2.703
       gos_g: 0.129
-      excessFructose_g: 0.01
+      excessFructose_g: 0.007
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0

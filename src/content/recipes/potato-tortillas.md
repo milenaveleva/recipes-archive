@@ -67,19 +67,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1038
+    energyKcal: 252
+    energyKj: 1054
     protein_g: 4.2
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 56.9
+    carbs_g: 59
     fiber_g: 4.9
     sugar_g: 1.7
     sodium_mg: 13
-    availableCarb_g: 52.1
+    availableCarb_g: 54.1
   glycemic:
     gi: 70
-    gl: 36
+    gl: 38
     giBand: high
     glBand: high
     glBasis: portion
@@ -87,7 +87,7 @@ nutrition:
     measuredGiPct: 16
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -98,8 +98,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.6
-    nr: 29.1
+    nrf: 28.2
+    nr: 28.7
     lim: 0.5
     penalties:
       satFat: 0.3
@@ -108,11 +108,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 65
-      - name: "chickpea flour"
-        pct: 18
+        pct: 67
       - name: "potatoes, peeled and diced"
-        pct: 17
+        pct: 16
+      - name: "chickpea flour"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -132,14 +132,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.556
+    load: 3.954
     ratios:
-      oligos: 4.556
+      oligos: 3.954
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.831
+      fructan_g: 0.65
       gos_g: 0.201
       excessFructose_g: 0
       lactose_g: 0
@@ -150,10 +150,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

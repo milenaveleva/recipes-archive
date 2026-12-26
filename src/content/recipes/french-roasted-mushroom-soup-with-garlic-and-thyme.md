@@ -88,7 +88,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 5 sprigs thyme, fresh
@@ -142,12 +142,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1866
-    protein_g: 13.3
+    energyKcal: 454
+    energyKj: 1899
+    protein_g: 13.2
     fat_g: 23.5
-    satFat_g: 3.1
-    carbs_g: 50.1
+    satFat_g: 3.4
+    carbs_g: 50
     fiber_g: 5.5
     sugar_g: 7.7
     sodium_mg: 943
@@ -174,19 +174,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.8
-    nr: 36.7
-    lim: 12.9
+    nrf: 23.5
+    nr: 36.5
+    lim: 13
     penalties:
-      satFat: 3.4
+      satFat: 3.7
       freeSugar: 0.3
-      sodium: 9.2
+      sodium: 9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 33
       - name: "whole-wheat baguette"
-        pct: 33
+        pct: 32
       - name: "plant-based cooking cream"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -195,13 +195,13 @@ nutrition:
     copper: 132
     selenium: 128
     riboflavin: 85
-    vitK: 81
+    vitK: 80
     niacin: 60
     pantothenicAcid: 58
     thiamin: 49
     folate: 36
+    vitE: 34
     vitB6: 33
-    vitE: 31
     phosphorus: 31
     zinc: 30
     manganese: 27
@@ -211,27 +211,27 @@ nutrition:
     iron: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 51.2
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 52.9
+    ultraProcessedPct: 12.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.265
+    load: 31.54
     ratios:
-      oligos: 26.718
+      oligos: 26.727
       fructose: 0.79
-      polyols: 8.303
+      polyols: 8.836
       lactose: 0
     perServing:
       fructan_g: 5.08
-      gos_g: 0.356
+      gos_g: 0.357
       excessFructose_g: 0.119
       lactose_g: 0
-      sorbitol_g: 0.173
-      mannitol_g: 3.149
+      sorbitol_g: 0.172
+      mannitol_g: 3.362
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -243,6 +243,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

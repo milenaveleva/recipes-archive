@@ -140,19 +140,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 825
-    energyKj: 3453
-    protein_g: 34.2
+    energyKcal: 844
+    energyKj: 3531
+    protein_g: 34.1
     fat_g: 43.2
     satFat_g: 18.6
-    carbs_g: 89.5
+    carbs_g: 86
     fiber_g: 12.5
-    sugar_g: 9.3
+    sugar_g: 9.1
     sodium_mg: 1721
-    availableCarb_g: 77
+    availableCarb_g: 73.5
   glycemic:
-    gi: 47
-    gl: 36
+    gi: 46
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
@@ -165,28 +165,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
     score: 3
     band: low
-    nrf: 23.8
-    nr: 44.4
-    lim: 20.6
+    nrf: 22.2
+    nr: 42.3
+    lim: 20.1
     penalties:
-      satFat: 11.3
+      satFat: 11
       freeSugar: 0.2
-      sodium: 9.1
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
-        pct: 43
+        pct: 41
       - name: "reduced-fat coconut milk"
-        pct: 19
+        pct: 20
       - name: "tofu"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -195,12 +195,12 @@ nutrition:
     copper: 116
     iron: 57
     magnesium: 55
-    vitE: 50
     pantothenicAcid: 50
     zinc: 50
     phosphorus: 48
     vitK: 47
     niacin: 46
+    vitE: 41
     calcium: 39
     thiamin: 38
     vitB6: 34
@@ -210,24 +210,24 @@ nutrition:
     potassium: 17
     choline: 13
   processing:
-    minimallyProcessedPct: 60.8
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 59
+    ultraProcessedPct: 2.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.564
+    load: 16.549
     ratios:
-      oligos: 15.55
-      fructose: 2.008
+      oligos: 15.568
+      fructose: 1.942
       polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 3.022
-      gos_g: 0.296
-      excessFructose_g: 0.301
+      gos_g: 0.3
+      excessFructose_g: 0.291
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
@@ -235,13 +235,13 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

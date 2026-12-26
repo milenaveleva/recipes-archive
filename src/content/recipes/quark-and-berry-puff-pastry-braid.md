@@ -75,16 +75,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1152
-    protein_g: 6.6
+    energyKcal: 274
+    energyKj: 1144
+    protein_g: 6.5
     fat_g: 12.8
     satFat_g: 6.4
-    carbs_g: 34.2
+    carbs_g: 34.1
     fiber_g: 1.9
     sugar_g: 11.3
     sodium_mg: 228
-    availableCarb_g: 32.3
+    availableCarb_g: 32.1
   glycemic:
     gi: 57
     gl: 18
@@ -100,17 +100,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -3.2
+    nrf: -3.3
     nr: 17.7
-    lim: 20.9
+    lim: 21
     penalties:
-      satFat: 11.7
+      satFat: 11.8
       freeSugar: 5.6
       sodium: 3.6
     coverage: 0.63
@@ -118,9 +118,9 @@ nutrition:
       - name: "sheet puff pastry"
         pct: 64
       - name: "quark"
-        pct: 12
+        pct: 11
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

@@ -137,7 +137,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: pinch dried chilli flakes
@@ -152,27 +152,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1400
+    energyKcal: 343
+    energyKj: 1433
     protein_g: 9.4
     fat_g: 14.9
     satFat_g: 1.9
-    carbs_g: 47.2
+    carbs_g: 46.3
     fiber_g: 7.3
     sugar_g: 13.1
     sodium_mg: 20
-    availableCarb_g: 39.9
+    availableCarb_g: 39
   glycemic:
     gi: 42
-    gl: 17
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -184,17 +184,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 46.3
-    lim: 5.6
+    nrf: 39.7
+    nr: 45.3
+    lim: 5.5
     penalties:
       satFat: 2.8
-      freeSugar: 2.6
+      freeSugar: 2.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 31
+        pct: 29
       - name: "tahini"
         pct: 23
       - name: "delicata squash"
@@ -204,9 +204,9 @@ nutrition:
   micronutrients:
     manganese: 64
     copper: 59
-    selenium: 43
+    selenium: 48
     thiamin: 25
-    vitE: 21
+    vitE: 22
     riboflavin: 21
     niacin: 21
     magnesium: 21
@@ -230,16 +230,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.683
+    load: 7.686
     ratios:
       oligos: 5.255
-      fructose: 2.046
+      fructose: 2.051
       polyols: 2.811
       lactose: 0
     perServing:
       fructan_g: 0.965
       gos_g: 0.199
-      excessFructose_g: 0.307
+      excessFructose_g: 0.308
       lactose_g: 0
       sorbitol_g: 0.025
       mannitol_g: 1.099
@@ -253,6 +253,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

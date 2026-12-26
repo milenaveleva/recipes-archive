@@ -87,24 +87,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 464
-    energyKj: 1939
-    protein_g: 17
-    fat_g: 9.6
+    energyKcal: 437
+    energyKj: 1828
+    protein_g: 16.7
+    fat_g: 9.4
     satFat_g: 2.6
-    carbs_g: 77
-    fiber_g: 5
-    sugar_g: 1.3
+    carbs_g: 73.9
+    fiber_g: 4.9
+    sugar_g: 1.2
     sodium_mg: 100
-    availableCarb_g: 71.9
+    availableCarb_g: 69
   glycemic:
     gi: 67
-    gl: 48
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -1
@@ -118,21 +118,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.8
-    nr: 30.6
-    lim: 3.9
+    nrf: 28.2
+    nr: 32.2
+    lim: 4
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0.1
-      sodium: 0.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 63
+        pct: 62
       - name: "eggs"
         pct: 21
       - name: "whole-grain spelt flour"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,11 +179,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

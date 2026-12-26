@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper to taste
@@ -109,19 +109,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2072
-    protein_g: 11.3
+    energyKcal: 526
+    energyKj: 2200
+    protein_g: 11.2
     fat_g: 12.6
     satFat_g: 1.8
-    carbs_g: 100.5
-    fiber_g: 16
+    carbs_g: 99.9
+    fiber_g: 15.9
     sugar_g: 31.5
     sodium_mg: 16
-    availableCarb_g: 84.5
+    availableCarb_g: 84
   glycemic:
     gi: 53
-    gl: 45
+    gl: 44
     giBand: low
     glBand: high
     glBasis: portion
@@ -134,16 +134,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 9
     band: excellent
-    nrf: 106.7
-    nr: 109.5
-    lim: 2.8
+    nrf: 100.5
+    nr: 103.2
+    lim: 2.7
     penalties:
       satFat: 1.8
       freeSugar: 0.8
@@ -151,16 +151,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 63
+        pct: 65
       - name: "tahini"
         pct: 15
       - name: "brown rice"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 168
-    vitE: 109
+    vitE: 110
     vitA: 90
     potassium: 39
     vitK: 37
@@ -172,6 +172,7 @@ nutrition:
     niacin: 12
     calcium: 12
     phosphorus: 12
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -181,16 +182,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 50.007
+    load: 50.012
     ratios:
       oligos: 8.091
-      fructose: 0.868
+      fructose: 0.872
       polyols: 45.094
       lactose: 0
     perServing:
       fructan_g: 1.396
       gos_g: 0.304
-      excessFructose_g: 0.13
+      excessFructose_g: 0.131
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 9.019
@@ -205,6 +206,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -44,10 +44,10 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp canola oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: canola oil
-    grams: 14
-    milliliters: 14.7868
+    grams: 18.9
+    milliliters: 20
     fdcId: 84006159
     matchConfidence: high
     cooking: fried
@@ -129,24 +129,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2444
-    protein_g: 39.2
-    fat_g: 9.2
-    satFat_g: 0.9
-    carbs_g: 89.1
+    energyKcal: 578
+    energyKj: 2420
+    protein_g: 37.6
+    fat_g: 10.4
+    satFat_g: 1
+    carbs_g: 86.1
     fiber_g: 5.1
     sugar_g: 12.9
     sodium_mg: 108
-    availableCarb_g: 84.1
+    availableCarb_g: 81
   glycemic:
     gi: 49
-    gl: 41
+    gl: 40
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 22
   nutriScore:
     grade: A
     points: -3
@@ -161,19 +161,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.2
-    nr: 59.8
-    lim: 1.6
+    nrf: 58.1
+    nr: 59.9
+    lim: 1.7
     penalties:
-      satFat: 0.8
+      satFat: 0.9
       freeSugar: 0.1
       sodium: 0.8
     coverage: 0.53
     energySources:
       - name: "brown rice"
-        pct: 50
+        pct: 49
       - name: "snapper fillets"
-        pct: 26
+        pct: 23
       - name: "fresh pineapple"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,7 +192,7 @@ nutrition:
     choline: 21
     magnesium: 21
     thiamin: 20
-    vitE: 18
+    vitE: 19
     folate: 15
     iron: 15
     niacin: 13
@@ -211,7 +211,7 @@ nutrition:
     ratios:
       oligos: 0.388
       fructose: 2.889
-      polyols: 0.98
+      polyols: 0.981
       lactose: 0
     perServing:
       fructan_g: 0.031

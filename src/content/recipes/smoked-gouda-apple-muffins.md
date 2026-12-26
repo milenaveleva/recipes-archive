@@ -83,7 +83,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 Pink Lady apple, cored and diced, skin on
@@ -115,11 +115,11 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1119
-    protein_g: 6.9
+    energyKcal: 270
+    energyKj: 1130
+    protein_g: 6.7
     fat_g: 14.1
-    satFat_g: 4.1
+    satFat_g: 4.2
     carbs_g: 29.9
     fiber_g: 1.9
     sugar_g: 8.3
@@ -146,11 +146,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.8
-    nr: 26
-    lim: 15.2
+    nrf: 10.7
+    nr: 25.9
+    lim: 15.3
     penalties:
-      satFat: 7.6
+      satFat: 7.7
       freeSugar: 4.1
       sodium: 3.5
     coverage: 1
@@ -167,7 +167,7 @@ nutrition:
     manganese: 55
     phosphorus: 19
     copper: 17
-    vitE: 13
+    vitE: 14
     vitB6: 13
     zinc: 12
     calcium: 11
@@ -176,7 +176,7 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 79.5
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)

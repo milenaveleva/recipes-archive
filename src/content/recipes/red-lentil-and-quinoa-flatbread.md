@@ -103,7 +103,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 ml water
@@ -119,19 +119,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1244
-    protein_g: 15.8
-    fat_g: 5.4
-    satFat_g: 0.7
-    carbs_g: 48.9
-    fiber_g: 7.4
-    sugar_g: 1.5
+    energyKcal: 281
+    energyKj: 1175
+    protein_g: 15.4
+    fat_g: 5.3
+    satFat_g: 0.8
+    carbs_g: 46.6
+    fiber_g: 7.3
+    sugar_g: 1.4
     sodium_mg: 150
-    availableCarb_g: 41.5
+    availableCarb_g: 39.3
   glycemic:
     gi: 39
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
@@ -144,28 +144,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 44.1
-    lim: 3.4
+    nrf: 42.7
+    nr: 46.4
+    lim: 3.7
     penalties:
-      satFat: 1.2
+      satFat: 1.4
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 62
+        pct: 61
       - name: "quinoa"
         pct: 27
       - name: "olive oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -208,7 +208,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

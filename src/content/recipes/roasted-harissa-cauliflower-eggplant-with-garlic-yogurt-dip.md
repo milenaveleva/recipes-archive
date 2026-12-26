@@ -62,7 +62,7 @@ ingredients:
     note: divided
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp ground cumin
@@ -158,24 +158,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1973
-    protein_g: 25.2
+    energyKcal: 457
+    energyKj: 1911
+    protein_g: 25
     fat_g: 14.6
-    satFat_g: 2.1
-    carbs_g: 69
+    satFat_g: 2.2
+    carbs_g: 67.8
     fiber_g: 19.9
     sugar_g: 16.2
     sodium_mg: 162
-    availableCarb_g: 45.3
+    availableCarb_g: 44.1
   glycemic:
     gi: 33
-    gl: 15
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: -3
@@ -188,23 +188,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 8
-    band: high
-    nrf: 84.6
-    nr: 88.7
-    lim: 4
+    score: 9
+    band: excellent
+    nrf: 87.4
+    nr: 91.6
+    lim: 4.3
     penalties:
-      satFat: 2.2
+      satFat: 2.4
       freeSugar: 0.4
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 13
-      - name: "thick soy yogurt"
-        pct: 12
+      - name: "cauliflower"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -224,11 +224,11 @@ nutrition:
     riboflavin: 29
     zinc: 29
     niacin: 25
-    vitE: 20
+    vitE: 21
+    selenium: 15
     calcium: 13
-    selenium: 12
   processing:
-    minimallyProcessedPct: 87.2
+    minimallyProcessedPct: 87.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -236,18 +236,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.539
+    load: 49.524
     ratios:
-      oligos: 22.963
-      fructose: 2.706
-      polyols: 18.225
+      oligos: 22.984
+      fructose: 2.709
+      polyols: 35.213
       lactose: 0.221
     perServing:
-      fructan_g: 4.083
+      fructan_g: 4.087
       gos_g: 0.854
       excessFructose_g: 0.406
       lactose_g: 0.221
-      sorbitol_g: 0.248
+      sorbitol_g: 0
       mannitol_g: 7.043
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

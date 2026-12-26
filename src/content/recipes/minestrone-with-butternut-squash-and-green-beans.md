@@ -113,7 +113,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp dried oregano
@@ -183,27 +183,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1920
-    protein_g: 17.3
-    fat_g: 13.6
-    satFat_g: 2.7
-    carbs_g: 75.4
-    fiber_g: 15.2
-    sugar_g: 16.6
-    sodium_mg: 1035
-    availableCarb_g: 59
+    energyKcal: 443
+    energyKj: 1854
+    protein_g: 16.8
+    fat_g: 13.5
+    satFat_g: 2.8
+    carbs_g: 71.5
+    fiber_g: 14.8
+    sugar_g: 15.8
+    sodium_mg: 1034
+    availableCarb_g: 55.7
   glycemic:
     gi: 39
-    gl: 23
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -215,33 +215,33 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.4
-    nr: 91.5
-    lim: 13
+    nrf: 80.1
+    nr: 93.8
+    lim: 13.7
     penalties:
-      satFat: 2.9
+      satFat: 3.2
       freeSugar: 0.3
-      sodium: 9.8
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "whole-wheat conchiglie"
         pct: 19
       - name: "red kidney beans"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 117
     manganese: 81
     copper: 74
-    vitK: 68
+    vitK: 67
     vitC: 51
     vitB6: 45
     selenium: 44
     thiamin: 41
-    vitE: 39
+    vitE: 38
     niacin: 38
     magnesium: 37
     iron: 34
@@ -254,7 +254,7 @@ nutrition:
     calcium: 20
     choline: 10
   processing:
-    minimallyProcessedPct: 84.6
+    minimallyProcessedPct: 83.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -262,30 +262,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.734
+    load: 18.462
     ratios:
-      oligos: 12.621
-      fructose: 2.602
-      polyols: 7.617
-      lactose: 0.008
+      oligos: 12.635
+      fructose: 2.935
+      polyols: 8.674
+      lactose: 0.045
     perServing:
-      fructan_g: 2.337
-      gos_g: 0.388
-      excessFructose_g: 0.39
-      lactose_g: 0.008
-      sorbitol_g: 0.186
-      mannitol_g: 2.86
+      fructan_g: 2.339
+      gos_g: 0.389
+      excessFructose_g: 0.44
+      lactose_g: 0.045
+      sorbitol_g: 0.191
+      mannitol_g: 3.279
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

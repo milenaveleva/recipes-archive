@@ -152,16 +152,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1357
+    energyKcal: 327
+    energyKj: 1366
     protein_g: 36.2
     fat_g: 6.5
     satFat_g: 0.7
-    carbs_g: 32.8
+    carbs_g: 32.7
     fiber_g: 4.7
     sugar_g: 8.9
     sodium_mg: 1362
-    availableCarb_g: 27.5
+    availableCarb_g: 27.3
   glycemic:
     gi: 31
     gl: 8
@@ -175,7 +175,7 @@ nutrition:
     points: 11
     category: general
     version: "2023"
-    coverage: 0.67
+    coverage: 0.66
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -184,20 +184,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.1
-    nr: 77
-    lim: 23.9
+    nrf: 52.4
+    nr: 76.1
+    lim: 23.7
     penalties:
       satFat: 1.1
       freeSugar: 4.5
-      sodium: 18.3
+      sodium: 18.1
     coverage: 1
     energySources:
       - name: "soy curls"
-        pct: 64
+        pct: 65
       - name: "canola oil"
         pct: 10
-      - name: "cornstarch"
+      - name: "red bell peppers"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -207,10 +207,10 @@ nutrition:
     vitB6: 17
     manganese: 15
     magnesium: 13
-    vitE: 12
+    vitE: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 93.9
+    minimallyProcessedPct: 93.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -218,16 +218,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.296
+    load: 17.294
     ratios:
       oligos: 16.211
-      fructose: 2.06
+      fructose: 2.055
       polyols: 0.11
       lactose: 0
     perServing:
       fructan_g: 2.964
       gos_g: 0.919
-      excessFructose_g: 0.309
+      excessFructose_g: 0.308
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0

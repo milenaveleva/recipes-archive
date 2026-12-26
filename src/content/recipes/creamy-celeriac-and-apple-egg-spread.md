@@ -84,8 +84,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 765
+    energyKcal: 180
+    energyKj: 754
     protein_g: 6
     fat_g: 12.8
     satFat_g: 7.2
@@ -109,25 +109,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 37.5
-    lim: 24.8
+    nrf: 12.8
+    nr: 38
+    lim: 25.2
     penalties:
-      satFat: 19.7
+      satFat: 20
       freeSugar: 0.1
-      sodium: 5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 63
+        pct: 64
       - name: "celeriac"
-        pct: 15
+        pct: 14
       - name: "eggs"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,7 +142,7 @@ nutrition:
     vitB6: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 36.7
+    minimallyProcessedPct: 35.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -150,28 +150,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.11
+    load: 11.474
     ratios:
       oligos: 0.072
-      fructose: 6.259
-      polyols: 4.221
+      fructose: 6.704
+      polyols: 4.141
       lactose: 1.188
     perServing:
       fructan_g: 0.002
       gos_g: 0.013
-      excessFructose_g: 0.939
+      excessFructose_g: 1.006
       lactose_g: 1.188
-      sorbitol_g: 0.222
+      sorbitol_g: 0.19
       mannitol_g: 1.467
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

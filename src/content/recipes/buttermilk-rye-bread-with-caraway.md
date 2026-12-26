@@ -70,8 +70,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 675
+    energyKcal: 156
+    energyKj: 652
     protein_g: 6.6
     fat_g: 1.4
     satFat_g: 0.4
@@ -99,11 +99,11 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.6
-    nr: 41.3
-    lim: 2.7
+    nrf: 39.8
+    nr: 42.6
+    lim: 2.8
     penalties:
       satFat: 1.2
       freeSugar: 0
@@ -111,11 +111,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 57
+        pct: 56
       - name: "whole-grain rye flour"
-        pct: 32
+        pct: 33
       - name: "buttermilk"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

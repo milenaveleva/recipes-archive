@@ -86,24 +86,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1086
-    protein_g: 12
+    energyKcal: 235
+    energyKj: 984
+    protein_g: 11
     fat_g: 8.9
-    satFat_g: 1
-    carbs_g: 35.4
-    fiber_g: 11.7
-    sugar_g: 13.5
+    satFat_g: 0.9
+    carbs_g: 33.3
+    fiber_g: 10.9
+    sugar_g: 12.6
     sodium_mg: 569
-    availableCarb_g: 23.7
+    availableCarb_g: 22.4
   glycemic:
     gi: 37
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -1
@@ -111,28 +111,28 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 8
     band: high
-    nrf: 77
-    nr: 88.7
-    lim: 11.7
+    nrf: 81.7
+    nr: 94.5
+    lim: 12.9
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 0.3
-      sodium: 9.5
+      sodium: 10.5
     coverage: 0.99
     energySources:
       - name: "frozen green peas"
-        pct: 52
+        pct: 46
       - name: "sunflower oil"
-        pct: 15
+        pct: 17
       - name: "almonds"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,9 +141,9 @@ nutrition:
     vitK: 44
     manganese: 43
     thiamin: 39
-    vitE: 27
     riboflavin: 26
     folate: 25
+    vitE: 24
     niacin: 24
     vitB6: 24
     magnesium: 21
@@ -154,7 +154,7 @@ nutrition:
     vitA: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 95.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -162,16 +162,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.702
+    load: 24.703
     ratios:
-      oligos: 22.779
-      fructose: 3.811
+      oligos: 22.785
+      fructose: 3.8
       polyols: 0.035
       lactose: 0
     perServing:
       fructan_g: 4.333
-      gos_g: 0.238
-      excessFructose_g: 0.572
+      gos_g: 0.24
+      excessFructose_g: 0.57
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
@@ -180,11 +180,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

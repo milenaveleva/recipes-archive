@@ -60,7 +60,7 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice (1 lemon)
@@ -98,9 +98,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp dried oregano
@@ -136,13 +136,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2305
-    protein_g: 31.9
-    fat_g: 43
-    satFat_g: 7.3
-    carbs_g: 9.6
-    fiber_g: 1.8
+    energyKcal: 494
+    energyKj: 2065
+    protein_g: 30.4
+    fat_g: 37.4
+    satFat_g: 6.4
+    carbs_g: 9.8
+    fiber_g: 2
     sugar_g: 5.1
     sodium_mg: 104
     availableCarb_g: 7.8
@@ -166,34 +166,34 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.6
-    nr: 45.8
-    lim: 9.1
+    nrf: 42
+    nr: 51.3
+    lim: 9.3
     penalties:
-      satFat: 6.6
-      freeSugar: 1.7
-      sodium: 0.8
+      satFat: 6.5
+      freeSugar: 1.9
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 57
+        pct: 53
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "rapeseed oil"
-        pct: 12
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 362
+    vitK: 361
     vitB12: 172
     niacin: 84
     selenium: 67
     vitD: 66
+    vitC: 57
     vitB6: 57
-    vitC: 55
-    vitE: 55
+    vitE: 56
     pantothenicAcid: 41
     phosphorus: 31
     thiamin: 28
@@ -201,9 +201,9 @@ nutrition:
     riboflavin: 22
     folate: 21
     vitA: 20
-    iron: 16
     potassium: 16
     copper: 16
+    iron: 15
     magnesium: 14
   processing:
     minimallyProcessedPct: 100
@@ -214,16 +214,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.168
+    load: 4.187
     ratios:
-      oligos: 3.189
-      fructose: 1.957
-      polyols: 0
+      oligos: 3.195
+      fructose: 1.985
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.625
+      fructan_g: 0.626
       gos_g: 0.013
-      excessFructose_g: 0.294
+      excessFructose_g: 0.298
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

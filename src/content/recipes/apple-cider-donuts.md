@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp ground flaxseeds
@@ -131,7 +131,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ⅓ cup raw honey
@@ -156,11 +156,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1578
+    energyKcal: 388
+    energyKj: 1622
     protein_g: 5.1
     fat_g: 10.8
-    satFat_g: 2.2
+    satFat_g: 2.3
     carbs_g: 69.2
     fiber_g: 3.1
     sugar_g: 40.5
@@ -187,19 +187,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.8
-    nr: 17.6
-    lim: 24.4
+    nrf: -6.6
+    nr: 17.3
+    lim: 23.9
     penalties:
-      satFat: 2.9
-      freeSugar: 20.8
+      satFat: 3
+      freeSugar: 20.2
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 36
+        pct: 38
       - name: "gluten-free oat flour"
-        pct: 27
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -212,6 +212,7 @@ nutrition:
     thiamin: 17
     magnesium: 14
     zinc: 12
+    vitE: 10
     iron: 10
   processing:
     minimallyProcessedPct: 93.8
@@ -222,18 +223,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.701
+    load: 23.738
     ratios:
-      oligos: 0.675
+      oligos: 0.678
       fructose: 23.09
-      polyols: 0.274
+      polyols: 0.309
       lactose: 0
     perServing:
       fructan_g: 0.107
-      gos_g: 0.094
+      gos_g: 0.095
       excessFructose_g: 3.464
       lactose_g: 0
-      sorbitol_g: 0.055
+      sorbitol_g: 0.062
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -242,6 +243,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

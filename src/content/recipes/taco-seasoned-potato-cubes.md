@@ -71,8 +71,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 742
+    energyKcal: 173
+    energyKj: 722
     protein_g: 4.8
     fat_g: 0.3
     satFat_g: 0.1
@@ -103,8 +103,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.4
-    nr: 65.9
+    nrf: 67.2
+    nr: 67.8
     lim: 0.6
     penalties:
       satFat: 0.2
@@ -113,7 +113,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red potatoes"
-        pct: 98
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,10 +157,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

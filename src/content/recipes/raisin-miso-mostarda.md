@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, finely chopped
@@ -96,30 +96,30 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 43
-    energyKj: 179
+    energyKcal: 40
+    energyKj: 167
     protein_g: 0.6
     fat_g: 0.9
     satFat_g: 0.1
-    carbs_g: 8.9
-    fiber_g: 0.5
-    sugar_g: 7.2
+    carbs_g: 7.6
+    fiber_g: 0.4
+    sugar_g: 6.2
     sodium_mg: 85
-    availableCarb_g: 8.4
+    availableCarb_g: 7.1
   glycemic:
     gi: 55
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
-    grade: D
-    points: 15
+    grade: C
+    points: 5
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 0.97
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory
@@ -127,25 +127,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.5
-    nr: 20.3
-    lim: 17.8
+    nrf: 1.6
+    nr: 20.7
+    lim: 19.2
     penalties:
-      satFat: 1.5
-      freeSugar: 7.7
-      sodium: 8.6
-    coverage: 0.95
+      satFat: 1.7
+      freeSugar: 8.2
+      sodium: 9.2
+    coverage: 0.97
     energySources:
       - name: "raisins"
-        pct: 58
-      - name: "garlic-infused olive oil"
-        pct: 14
+        pct: 54
       - name: "honey"
-        pct: 14
+        pct: 17
+      - name: "garlic-infused olive oil"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 92
+    minimallyProcessedPct: 91.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -171,6 +171,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

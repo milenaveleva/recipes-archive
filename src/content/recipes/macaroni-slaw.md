@@ -130,27 +130,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 510
+    energyKcal: 119
+    energyKj: 499
     protein_g: 5.6
     fat_g: 1.7
     satFat_g: 0.5
-    carbs_g: 22.8
+    carbs_g: 22.1
     fiber_g: 3.5
-    sugar_g: 3.6
+    sugar_g: 3.5
     sodium_mg: 26
-    availableCarb_g: 19.3
+    availableCarb_g: 18.5
   glycemic:
     gi: 45
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 0.94
@@ -161,13 +161,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.4
-    nr: 69.4
-    lim: 4
+    nrf: 66.8
+    nr: 71
+    lim: 4.1
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 1
-      sodium: 0.9
+      sodium: 1
     coverage: 0.94
     energySources:
       - name: "whole-wheat elbow pasta"
@@ -184,27 +184,27 @@ nutrition:
     copper: 15
     niacin: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 1.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.133
+    load: 1.448
     ratios:
-      oligos: 0.473
+      oligos: 0.474
       fructose: 0.442
-      polyols: 0.24
-      lactose: 0.429
+      polyols: 0.443
+      lactose: 0.653
     perServing:
       fructan_g: 0.089
       gos_g: 0.026
       excessFructose_g: 0.066
-      lactose_g: 0.429
-      sorbitol_g: 0.022
-      mannitol_g: 0.074
+      lactose_g: 0.653
+      sorbitol_g: 0.031
+      mannitol_g: 0.146
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -215,6 +215,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -48,7 +48,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
   - raw: ⅓ cup raw honey
@@ -81,19 +81,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 587
-    protein_g: 1.3
+    energyKcal: 131
+    energyKj: 550
+    protein_g: 1.2
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 36.3
-    fiber_g: 2.6
-    sugar_g: 30.1
+    carbs_g: 32.5
+    fiber_g: 2.2
+    sugar_g: 27.2
     sodium_mg: 1
-    availableCarb_g: 31.8
+    availableCarb_g: 28.8
   glycemic:
-    gi: 52
-    gl: 16
+    gi: 53
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
@@ -112,19 +112,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.6
-    nr: 23.9
-    lim: 22.4
+    nrf: 0.3
+    nr: 24.1
+    lim: 23.8
     penalties:
       satFat: 0.2
-      freeSugar: 22.2
+      freeSugar: 23.6
       sodium: 0
     coverage: 1
     energySources:
-      - name: "pitted sweet cherries"
-        pct: 51
       - name: "raw honey"
-        pct: 41
+        pct: 47
+      - name: "pitted sweet cherries"
+        pct: 44
       - name: "arrowroot flour"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,18 +138,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.179
+    load: 16.099
     ratios:
-      oligos: 1.65
-      fructose: 6.542
-      polyols: 11.813
+      oligos: 1.649
+      fructose: 6.541
+      polyols: 8.733
       lactose: 0
     perServing:
       fructan_g: 0.332
       gos_g: 0.002
       excessFructose_g: 0.981
       lactose_g: 0
-      sorbitol_g: 2.363
+      sorbitol_g: 1.747
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -157,7 +157,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice (1 lemon)
@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2191
-    protein_g: 19.4
+    energyKcal: 525
+    energyKj: 2196
+    protein_g: 19.3
     fat_g: 28.9
-    satFat_g: 8.2
-    carbs_g: 53.4
+    satFat_g: 8.4
+    carbs_g: 52.5
     fiber_g: 11
-    sugar_g: 12.8
+    sugar_g: 12.6
     sodium_mg: 739
-    availableCarb_g: 42.5
+    availableCarb_g: 41.6
   glycemic:
-    gi: 44
-    gl: 19
+    gi: 45
+    gl: 18
     giBand: low
     glBand: low
     glBasis: meal
@@ -145,20 +145,20 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55
+    nrf: 54.9
     nr: 69.1
-    lim: 14.1
+    lim: 14.2
     penalties:
-      satFat: 7.8
+      satFat: 8
       freeSugar: 0.1
       sodium: 6.1
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 26
+        pct: 24
       - name: "feta"
         pct: 19
-      - name: "extra virgin olive oil"
+      - name: "tahini"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -172,17 +172,17 @@ nutrition:
     thiamin: 45
     riboflavin: 42
     vitB6: 36
-    vitE: 32
+    vitE: 33
     phosphorus: 32
     pantothenicAcid: 30
     zinc: 29
     magnesium: 28
     vitB12: 26
     calcium: 26
-    iron: 25
+    iron: 24
     niacin: 23
     potassium: 22
-    selenium: 13
+    selenium: 18
   processing:
     minimallyProcessedPct: 80.7
     ultraProcessedPct: 0
@@ -192,16 +192,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.452
+    load: 14.458
     ratios:
       oligos: 4.758
-      fructose: 2.412
-      polyols: 9.656
+      fructose: 2.417
+      polyols: 9.657
       lactose: 0.011
     perServing:
       fructan_g: 0.746
       gos_g: 0.58
-      excessFructose_g: 0.362
+      excessFructose_g: 0.363
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 1.931
@@ -213,7 +213,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

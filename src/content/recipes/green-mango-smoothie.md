@@ -65,8 +65,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1525
+    energyKcal: 379
+    energyKj: 1585
     protein_g: 8.2
     fat_g: 2.2
     satFat_g: 0.5
@@ -90,25 +90,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 121.9
-    nr: 144.5
-    lim: 22.6
+    nrf: 117.3
+    nr: 139.1
+    lim: 21.8
     penalties:
       satFat: 0.6
-      freeSugar: 21
+      freeSugar: 20.2
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "frozen mango"
-        pct: 54
+        pct: 55
       - name: "orange juice"
-        pct: 39
+        pct: 38
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

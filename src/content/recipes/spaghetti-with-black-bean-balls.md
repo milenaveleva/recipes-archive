@@ -229,24 +229,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2724
-    protein_g: 28
-    fat_g: 5.1
-    satFat_g: 0.9
-    carbs_g: 137.7
-    fiber_g: 23.9
-    sugar_g: 35.3
+    energyKcal: 642
+    energyKj: 2687
+    protein_g: 27.7
+    fat_g: 5
+    satFat_g: 0.8
+    carbs_g: 133.5
+    fiber_g: 23.8
+    sugar_g: 34.9
     sodium_mg: 716
-    availableCarb_g: 113.7
+    availableCarb_g: 109.7
   glycemic:
     gi: 44
-    gl: 49
+    gl: 48
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -1
@@ -261,21 +261,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.4
-    nr: 67.9
-    lim: 8.5
+    nrf: 60.1
+    nr: 68.7
+    lim: 8.6
     penalties:
       satFat: 0.7
-      freeSugar: 3
+      freeSugar: 3.1
       sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 43
       - name: "crushed tomatoes"
-        pct: 18
+        pct: 19
       - name: "black beans"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -300,7 +300,7 @@ nutrition:
     choline: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 77.1
+    minimallyProcessedPct: 75
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

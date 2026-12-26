@@ -49,7 +49,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 60 ml lemon juice
@@ -77,24 +77,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 642
+    energyKcal: 155
+    energyKj: 646
     protein_g: 3
     fat_g: 11.4
-    satFat_g: 1.6
-    carbs_g: 12.8
-    fiber_g: 4.9
-    sugar_g: 5.4
+    satFat_g: 1.8
+    carbs_g: 12.5
+    fiber_g: 5
+    sugar_g: 5.3
     sodium_mg: 70
-    availableCarb_g: 7.9
+    availableCarb_g: 7.6
   glycemic:
-    gi: 27
+    gi: 28
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 44
   nutriScore:
     grade: A
     points: -4
@@ -109,21 +109,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 135.9
+    nrf: 135.3
     nr: 143.4
-    lim: 7.6
+    lim: 8.1
     penalties:
-      satFat: 5.2
+      satFat: 5.7
       freeSugar: 0.4
       sodium: 2
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 62
-      - name: "carrots"
-        pct: 13
+        pct: 63
       - name: "red cabbage"
-        pct: 11
+        pct: 12
+      - name: "carrots"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -132,8 +132,8 @@ nutrition:
     vitA: 63
     manganese: 30
     riboflavin: 19
+    vitE: 18
     vitB6: 17
-    vitE: 16
     folate: 13
     thiamin: 11
     calcium: 11
@@ -144,31 +144,29 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.034
+    load: 2.616
     ratios:
-      oligos: 1.758
+      oligos: 1.764
       fructose: 0.11
-      polyols: 0.441
+      polyols: 1.593
       lactose: 0
     perServing:
-      fructan_g: 0.329
+      fructan_g: 0.33
       gos_g: 0.023
       excessFructose_g: 0.017
       lactose_g: 0
-      sorbitol_g: 0.079
-      mannitol_g: 0.098
+      sorbitol_g: 0.131
+      mannitol_g: 0.506
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

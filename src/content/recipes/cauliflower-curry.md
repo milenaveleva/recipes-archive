@@ -129,16 +129,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1367
-    protein_g: 6.5
+    energyKcal: 325
+    energyKj: 1358
+    protein_g: 6.2
     fat_g: 24.7
     satFat_g: 2.3
-    carbs_g: 23.7
-    fiber_g: 6.2
-    sugar_g: 12.5
+    carbs_g: 23
+    fiber_g: 6
+    sugar_g: 12.1
     sodium_mg: 32
-    availableCarb_g: 16.1
+    availableCarb_g: 15.7
   glycemic:
     gi: 30
     gl: 5
@@ -146,7 +146,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 25
   nutriScore:
     grade: A
     points: 0
@@ -161,8 +161,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.3
-    nr: 60.6
+    nrf: 52.9
+    nr: 59.3
     lim: 6.4
     penalties:
       satFat: 3.5
@@ -180,7 +180,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 63
-    vitE: 49
+    vitE: 45
     manganese: 34
     vitK: 31
     copper: 27
@@ -194,24 +194,24 @@ nutrition:
     choline: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 31
+    minimallyProcessedPct: 68.5
+    ultraProcessedPct: 31.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.584
+    load: 26.586
     ratios:
-      oligos: 18.054
-      fructose: 2.974
+      oligos: 18.061
+      fructose: 2.963
       polyols: 14.086
       lactose: 0
     perServing:
-      fructan_g: 3.213
+      fructan_g: 3.214
       gos_g: 0.398
-      excessFructose_g: 0.446
+      excessFructose_g: 0.444
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 2.817

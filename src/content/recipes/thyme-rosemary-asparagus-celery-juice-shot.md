@@ -71,11 +71,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 23
-    energyKj: 98
+    energyKj: 95
     protein_g: 2
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 3.6
+    carbs_g: 3.5
     fiber_g: 1
     sugar_g: 1.7
     sodium_mg: 24
@@ -95,32 +95,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 10
     band: excellent
-    nrf: 229.6
-    nr: 249.8
-    lim: 20.2
+    nrf: 218
+    nr: 238.8
+    lim: 20.8
     penalties:
       satFat: 2.2
-      freeSugar: 13.6
-      sodium: 4.5
-    coverage: 1
+      freeSugar: 14
+      sodium: 4.6
+    coverage: 0.06
     energySources:
       - name: "Brussels sprouts"
-        pct: 42
+        pct: 43
       - name: "thyme"
-        pct: 14
+        pct: 15
       - name: "asparagus spears"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 50
     vitC: 42
     folate: 10
     copper: 10
@@ -134,14 +133,14 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.933
+    load: 3.921
     ratios:
-      oligos: 3.289
+      oligos: 3.276
       fructose: 0.483
-      polyols: 0.804
+      polyols: 0.806
       lactose: 0
     perServing:
-      fructan_g: 0.651
+      fructan_g: 0.649
       gos_g: 0.007
       excessFructose_g: 0.073
       lactose_g: 0

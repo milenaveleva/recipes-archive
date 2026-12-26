@@ -189,30 +189,30 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 738
-    energyKj: 3090
+    energyKcal: 773
+    energyKj: 3235
     protein_g: 47.4
     fat_g: 29.5
     satFat_g: 5.1
-    carbs_g: 86.6
+    carbs_g: 83.6
     fiber_g: 8.3
     sugar_g: 14.1
     sodium_mg: 1066
-    availableCarb_g: 78.3
+    availableCarb_g: 75.3
   glycemic:
     gi: 48
-    gl: 37
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 7
+    measuredGiPct: 8
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.63
+    coverage: 0.51
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -221,14 +221,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 55.1
-    lim: 12.7
+    nrf: 39.8
+    nr: 52.6
+    lim: 12.8
     penalties:
-      satFat: 3.5
-      freeSugar: 3
-      sodium: 6.3
-    coverage: 0.63
+      satFat: 3.3
+      freeSugar: 3.5
+      sodium: 6
+    coverage: 0.51
     energySources:
       - name: "soba noodles"
         pct: 36
@@ -243,38 +243,38 @@ nutrition:
     copper: 107
     calcium: 89
     magnesium: 56
+    thiamin: 53
     selenium: 53
     phosphorus: 51
-    thiamin: 48
     iron: 48
+    vitB6: 47
     zinc: 46
     niacin: 40
     folate: 38
-    vitB6: 31
-    riboflavin: 27
+    riboflavin: 33
     pantothenicAcid: 27
     vitC: 25
     vitE: 25
     vitA: 20
     potassium: 20
   processing:
-    minimallyProcessedPct: 68.2
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 1.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.933
+    load: 9.938
     ratios:
-      oligos: 7.993
+      oligos: 7.998
       fructose: 3.514
-      polyols: 0.366
+      polyols: 0.367
       lactose: 0
     perServing:
       fructan_g: 1.503
-      gos_g: 0.339
+      gos_g: 0.34
       excessFructose_g: 0.527
       lactose_g: 0
       sorbitol_g: 0.066
@@ -287,7 +287,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

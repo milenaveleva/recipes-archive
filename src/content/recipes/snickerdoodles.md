@@ -52,7 +52,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -114,11 +114,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1040
+    energyKcal: 255
+    energyKj: 1065
     protein_g: 2.5
     fat_g: 12.5
-    satFat_g: 1.9
+    satFat_g: 2.1
     carbs_g: 33.3
     fiber_g: 1.4
     sugar_g: 14.2
@@ -139,19 +139,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -1.1
-    nr: 15.8
+    nrf: -0.9
+    nr: 15.9
     lim: 16.8
     penalties:
-      satFat: 3.8
-      freeSugar: 11.3
-      sodium: 1.7
+      satFat: 4.1
+      freeSugar: 11.1
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -159,12 +159,12 @@ nutrition:
       - name: "brown rice flour"
         pct: 33
       - name: "honey"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 46
-    vitE: 13
+    vitE: 15
     vitB6: 10
   processing:
     minimallyProcessedPct: 100
@@ -193,9 +193,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

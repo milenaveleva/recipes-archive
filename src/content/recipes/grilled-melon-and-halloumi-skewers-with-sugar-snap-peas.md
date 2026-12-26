@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 101
     milliliters: 110.901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 pinches ground black pepper
@@ -100,11 +100,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2191
-    protein_g: 16.7
-    fat_g: 41.4
-    satFat_g: 14.3
+    energyKcal: 530
+    energyKj: 2218
+    protein_g: 16.1
+    fat_g: 41.3
+    satFat_g: 14.7
     carbs_g: 25.1
     fiber_g: 3.1
     sugar_g: 19.9
@@ -112,7 +112,7 @@ nutrition:
     availableCarb_g: 21.7
   glycemic:
     gi: 44
-    gl: 9
+    gl: 10
     giBand: low
     glBand: low
     glBasis: portion
@@ -130,32 +130,32 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.4
-    nr: 50.1
-    lim: 23.6
+    nrf: 25.9
+    nr: 49.8
+    lim: 23.9
     penalties:
-      satFat: 17.7
+      satFat: 18
       freeSugar: 0
-      sodium: 5.9
+      sodium: 5.8
     coverage: 0.77
     energySources:
       - name: "extra virgin olive oil"
         pct: 43
       - name: "halloumi cheese"
-        pct: 37
+        pct: 36
       - name: "slices watermelon"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 74
-    vitK: 59
+    vitK: 58
     calcium: 41
     vitA: 33
     phosphorus: 32
-    vitE: 27
+    vitE: 31
     selenium: 26
     zinc: 19
     riboflavin: 18
@@ -170,7 +170,7 @@ nutrition:
     vitB12: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 63.3
+    minimallyProcessedPct: 64.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -178,11 +178,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.521
+    load: 22.721
     ratios:
       oligos: 3.915
       fructose: 20.451
-      polyols: 1.8
+      polyols: 0
       lactose: 0.625
     perServing:
       fructan_g: 0.745
@@ -190,7 +190,7 @@ nutrition:
       excessFructose_g: 3.068
       lactose_g: 0.625
       sorbitol_g: 0
-      mannitol_g: 0.36
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -199,7 +199,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

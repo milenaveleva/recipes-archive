@@ -99,16 +99,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1019
-    energyKj: 4265
-    protein_g: 27
-    fat_g: 36.9
-    satFat_g: 9.5
+    energyKcal: 1045
+    energyKj: 4373
+    protein_g: 26.5
+    fat_g: 36.8
+    satFat_g: 9.8
     carbs_g: 156.5
     fiber_g: 9.7
     sugar_g: 95.2
@@ -136,18 +136,18 @@ nutrition:
     score: 1
     band: poor
     nrf: 1.9
-    nr: 21.3
-    lim: 19.3
+    nr: 20.9
+    lim: 19
     penalties:
-      satFat: 4.6
-      freeSugar: 12.6
-      sodium: 2.1
+      satFat: 4.7
+      freeSugar: 12.3
+      sodium: 2
     coverage: 1
     energySources:
+      - name: "honey"
+        pct: 24
       - name: "whole-wheat braided sweet bread"
         pct: 23
-      - name: "honey"
-        pct: 22
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,44 +156,44 @@ nutrition:
     selenium: 101
     manganese: 91
     copper: 50
-    thiamin: 36
-    vitE: 34
-    pantothenicAcid: 32
+    vitE: 37
+    thiamin: 35
+    pantothenicAcid: 31
     riboflavin: 30
     choline: 27
-    iron: 27
     phosphorus: 27
+    iron: 26
     vitB6: 25
     magnesium: 22
     zinc: 22
     niacin: 19
-    vitK: 16
     calcium: 16
+    vitK: 15
     vitB12: 15
     potassium: 14
     folate: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 58.9
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 59.7
+    ultraProcessedPct: 8.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 64.814
+    load: 65.662
     ratios:
       oligos: 2.097
       fructose: 60.946
-      polyols: 1.875
+      polyols: 2.724
       lactose: 1.887
     perServing:
       fructan_g: 0.354
       gos_g: 0.263
       excessFructose_g: 9.142
       lactose_g: 1.887
-      sorbitol_g: 0.375
+      sorbitol_g: 0.545
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

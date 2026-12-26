@@ -92,7 +92,7 @@ ingredients:
     item: strawberries
     note: quartered
     grams: 50
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 6 mint leaves
@@ -115,15 +115,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1035
+    energyKcal: 246
+    energyKj: 1029
     protein_g: 4.9
     fat_g: 14.6
     satFat_g: 3.7
     carbs_g: 25.5
     fiber_g: 3.5
     sugar_g: 12.9
-    sodium_mg: 45
+    sodium_mg: 44
     availableCarb_g: 21.9
   glycemic:
     gi: 49
@@ -146,12 +146,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.9
-    nr: 40.7
-    lim: 15.8
+    nrf: 25.8
+    nr: 41.7
+    lim: 15.9
     penalties:
       satFat: 7.4
-      freeSugar: 7.6
+      freeSugar: 7.7
       sodium: 0.8
     coverage: 0.94
     energySources:
@@ -167,7 +167,7 @@ nutrition:
     copper: 31
     manganese: 27
     vitE: 25
-    vitC: 16
+    vitC: 17
     iron: 12
     magnesium: 11
   processing:
@@ -179,16 +179,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.218
+    load: 5.023
     ratios:
       oligos: 1.53
-      fructose: 4.277
+      fructose: 4.082
       polyols: 0.175
       lactose: 0.002
     perServing:
       fructan_g: 0.094
       gos_g: 0.239
-      excessFructose_g: 0.641
+      excessFructose_g: 0.612
       lactose_g: 0.002
       sorbitol_g: 0
       mannitol_g: 0.035
@@ -199,7 +199,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

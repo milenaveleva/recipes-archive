@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -123,15 +123,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 345
-    energyKj: 1443
-    protein_g: 11.5
+    energyKj: 1445
+    protein_g: 11.3
     fat_g: 15.3
-    satFat_g: 1.9
-    carbs_g: 44
+    satFat_g: 2.1
+    carbs_g: 43.9
     fiber_g: 6.2
     sugar_g: 4.2
     sodium_mg: 752
-    availableCarb_g: 37.3
+    availableCarb_g: 37.5
   glycemic:
     gi: 60
     gl: 22
@@ -139,7 +139,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: B
     points: 2
@@ -154,17 +154,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
-    nr: 37.6
-    lim: 12.5
+    nrf: 24.3
+    nr: 37
+    lim: 12.7
     penalties:
-      satFat: 2.8
-      freeSugar: 0.3
+      satFat: 3
+      freeSugar: 0.2
       sodium: 9.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 22
       - name: "plant-based cooking cream"
@@ -179,8 +179,8 @@ nutrition:
     selenium: 42
     pantothenicAcid: 33
     folate: 31
-    vitE: 23
     phosphorus: 23
+    vitE: 22
     vitB6: 19
     zinc: 18
     magnesium: 16
@@ -189,27 +189,27 @@ nutrition:
     manganese: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 37.8
-    ultraProcessedPct: 16.5
+    minimallyProcessedPct: 39.1
+    ultraProcessedPct: 16.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.954
+    load: 12.022
     ratios:
-      oligos: 11.463
+      oligos: 11.469
       fructose: 0.352
-      polyols: 0.629
+      polyols: 0.754
       lactose: 0
     perServing:
       fructan_g: 2.093
-      gos_g: 0.291
+      gos_g: 0.292
       excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0.052
-      mannitol_g: 0.2
+      mannitol_g: 0.25
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

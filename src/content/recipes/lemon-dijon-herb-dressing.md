@@ -73,24 +73,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 32
-    energyKj: 134
+    energyKcal: 34
+    energyKj: 143
     protein_g: 1.4
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 5.1
+    carbs_g: 5.4
     fiber_g: 0.9
     sugar_g: 3.4
     sodium_mg: 176
-    availableCarb_g: 4.2
+    availableCarb_g: 4.5
   glycemic:
-    gi: 50
+    gi: 48
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 65
   nutriScore:
     grade: C
     points: 10
@@ -98,28 +98,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 3
-    band: low
-    nrf: 20.7
-    nr: 66.1
-    lim: 45.4
+    score: 2
+    band: poor
+    nrf: 19.3
+    nr: 61.7
+    lim: 42.4
     penalties:
-      satFat: 1.6
-      freeSugar: 19.9
-      sodium: 23.9
+      satFat: 1.5
+      freeSugar: 18.6
+      sodium: 22.3
     coverage: 1
     energySources:
       - name: "Dijon mustard"
-        pct: 35
+        pct: 34
       - name: "honey"
-        pct: 33
+        pct: 34
       - name: "nutritional yeast"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,16 +133,16 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.553
+    load: 0.558
     ratios:
-      oligos: 0.033
-      fructose: 0.536
+      oligos: 0.037
+      fructose: 0.538
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0.001
-      excessFructose_g: 0.214
+      excessFructose_g: 0.215
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

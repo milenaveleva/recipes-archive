@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 45
-    energyKj: 188
+    energyKcal: 47
+    energyKj: 197
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -93,25 +93,25 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.6
-    nr: 49.6
-    lim: 35
+    nrf: 13.9
+    nr: 47.2
+    lim: 33.3
     penalties:
       satFat: 0.1
-      freeSugar: 34.6
+      freeSugar: 32.9
       sodium: 0.3
     coverage: 0.99
     energySources:
       - name: "honey"
-        pct: 63
+        pct: 65
       - name: "fresh cranberries"
-        pct: 29
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -144,7 +144,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -31,8 +31,8 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
-    fdcId: 171413
+    grams: 27
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -41,7 +41,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 40
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp smoked paprika
@@ -161,15 +161,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1409
+    energyKcal: 336
+    energyKj: 1404
     protein_g: 8.8
-    fat_g: 28
-    satFat_g: 4.3
+    fat_g: 27.2
+    satFat_g: 4.5
     carbs_g: 18.1
     fiber_g: 6.4
     sugar_g: 7.1
-    sodium_mg: 46
+    sodium_mg: 45
     availableCarb_g: 9.2
   glycemic:
     gi: 27
@@ -193,33 +193,33 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.5
-    nr: 61.6
-    lim: 7.1
+    nrf: 54.8
+    nr: 62.2
+    lim: 7.4
     penalties:
-      satFat: 6.4
+      satFat: 6.7
       freeSugar: 0.1
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 45
       - name: "tahini"
-        pct: 17
+        pct: 18
       - name: "pistachios"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 89
-    vitK: 70
+    vitK: 69
     copper: 42
     vitB6: 30
     folate: 28
     pantothenicAcid: 27
     manganese: 27
     thiamin: 25
-    vitE: 22
+    vitE: 24
     phosphorus: 19
     riboflavin: 18
     potassium: 16
@@ -228,7 +228,7 @@ nutrition:
     zinc: 13
     niacin: 11
     calcium: 11
-    iron: 11
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -238,16 +238,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.233
+    load: 29.243
     ratios:
-      oligos: 4.576
-      fructose: 1.822
+      oligos: 4.588
+      fructose: 1.825
       polyols: 24.681
       lactose: 0.887
     perServing:
-      fructan_g: 0.64
+      fructan_g: 0.642
       gos_g: 0.458
-      excessFructose_g: 0.273
+      excessFructose_g: 0.274
       lactose_g: 0.887
       sorbitol_g: 0.006
       mannitol_g: 4.93

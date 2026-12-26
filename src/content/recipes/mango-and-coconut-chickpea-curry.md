@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 320 g brown basmati rice, dry
@@ -149,19 +149,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2378
-    protein_g: 14.4
-    fat_g: 19.9
-    satFat_g: 9.3
-    carbs_g: 88.8
-    fiber_g: 8.6
-    sugar_g: 12.3
+    energyKcal: 550
+    energyKj: 2302
+    protein_g: 13.9
+    fat_g: 19.6
+    satFat_g: 9.4
+    carbs_g: 83.7
+    fiber_g: 8.2
+    sugar_g: 10.8
     sodium_mg: 35
-    availableCarb_g: 80.2
+    availableCarb_g: 75.5
   glycemic:
     gi: 61
-    gl: 49
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
@@ -174,27 +174,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 4
     band: low
-    nrf: 29.6
-    nr: 38.1
-    lim: 8.5
+    nrf: 29.9
+    nr: 38.7
+    lim: 8.9
     penalties:
-      satFat: 8.2
+      satFat: 8.5
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 50
-      - name: "chickpeas"
-        pct: 14
+        pct: 48
       - name: "reduced-fat coconut milk"
+        pct: 16
+      - name: "chickpeas"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -212,12 +212,12 @@ nutrition:
     vitC: 25
     zinc: 24
     pantothenicAcid: 22
-    vitE: 21
     vitB6: 21
+    vitE: 20
     vitA: 16
     potassium: 15
   processing:
-    minimallyProcessedPct: 85.9
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -225,16 +225,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.544
+    load: 13.512
     ratios:
       oligos: 8.997
-      fructose: 9.045
+      fructose: 9.012
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.648
       gos_g: 0.367
-      excessFructose_g: 1.357
+      excessFructose_g: 1.352
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -248,6 +248,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

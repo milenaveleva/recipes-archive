@@ -51,8 +51,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 127
-    energyKj: 531
+    energyKcal: 125
+    energyKj: 524
     protein_g: 1.1
     fat_g: 0.6
     satFat_g: 0.1
@@ -76,30 +76,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 1
     band: poor
-    nrf: -4.2
-    nr: 38.4
-    lim: 42.6
+    nrf: -7.4
+    nr: 35.8
+    lim: 43.2
     penalties:
       satFat: 0.4
-      freeSugar: 40.7
+      freeSugar: 41.3
       sodium: 1.6
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "red apples"
-        pct: 91
-      - name: "celery stalks"
-        pct: 5
+        pct: 92
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 18
     manganese: 17
     vitC: 14
     copper: 12
@@ -112,30 +109,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 58.965
+    load: 59.762
     ratios:
       oligos: 0.021
-      fructose: 55.826
-      polyols: 3.129
+      fructose: 55.804
+      polyols: 3.948
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.004
-      excessFructose_g: 8.374
+      excessFructose_g: 8.371
       lactose_g: 0
-      sorbitol_g: 0.724
+      sorbitol_g: 1.051
       mannitol_g: 0.528
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

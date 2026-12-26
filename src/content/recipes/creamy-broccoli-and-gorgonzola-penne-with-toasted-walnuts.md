@@ -69,9 +69,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: ½ tsp ground black pepper
@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 930
-    energyKj: 3891
-    protein_g: 38.1
-    fat_g: 57
-    satFat_g: 16.5
-    carbs_g: 75
-    fiber_g: 13
-    sugar_g: 6.6
+    energyKcal: 928
+    energyKj: 3884
+    protein_g: 37.6
+    fat_g: 57.6
+    satFat_g: 16.7
+    carbs_g: 71.5
+    fiber_g: 12.7
+    sugar_g: 6.2
     sodium_mg: 671
-    availableCarb_g: 61.4
+    availableCarb_g: 58.3
   glycemic:
     gi: 44
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -146,11 +146,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.3
-    nr: 48.3
-    lim: 12
+    nrf: 35.9
+    nr: 48.1
+    lim: 12.2
     penalties:
-      satFat: 8.9
+      satFat: 9
       freeSugar: 0
       sodium: 3.1
     coverage: 0.89
@@ -181,30 +181,30 @@ nutrition:
     folate: 39
     thiamin: 35
     vitA: 33
-    iron: 25
+    iron: 24
     vitB12: 18
     potassium: 17
   processing:
-    minimallyProcessedPct: 60.9
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 60.8
+    ultraProcessedPct: 12.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.044
+    load: 9.928
     ratios:
       oligos: 7.236
       fructose: 2.285
-      polyols: 3
+      polyols: 2.768
       lactose: 0.332
     perServing:
       fructan_g: 0.99
       gos_g: 0.547
       excessFructose_g: 0.343
       lactose_g: 0.332
-      sorbitol_g: 0.6
+      sorbitol_g: 0.554
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"

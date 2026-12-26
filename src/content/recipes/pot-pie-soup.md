@@ -201,24 +201,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1350
-    protein_g: 9.7
+    energyKcal: 294
+    energyKj: 1229
+    protein_g: 9.1
     fat_g: 3.2
     satFat_g: 2.1
-    carbs_g: 67.3
-    fiber_g: 10.9
-    sugar_g: 14.2
+    carbs_g: 62.5
+    fiber_g: 10.2
+    sugar_g: 13.2
     sodium_mg: 1567
-    availableCarb_g: 56.1
+    availableCarb_g: 51.9
   glycemic:
-    gi: 54
-    gl: 30
+    gi: 53
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 55
   nutriScore:
     grade: B
     points: 2
@@ -233,19 +233,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.3
-    nr: 81.4
-    lim: 25.2
+    nrf: 60.6
+    nr: 88.2
+    lim: 27.6
     penalties:
-      satFat: 3.2
-      freeSugar: 0.8
-      sodium: 21.1
+      satFat: 3.5
+      freeSugar: 0.9
+      sodium: 23.2
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 36
+        pct: 35
       - name: "green peas"
-        pct: 12
+        pct: 11
       - name: "arrowroot starch"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -268,27 +268,27 @@ nutrition:
     phosphorus: 18
     zinc: 16
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 9.6
+    minimallyProcessedPct: 80.8
+    ultraProcessedPct: 10.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.527
+    load: 29.72
     ratios:
-      oligos: 27.639
+      oligos: 27.664
       fructose: 1.46
-      polyols: 2.315
+      polyols: 2.653
       lactose: 0
     perServing:
-      fructan_g: 5.293
-      gos_g: 0.256
+      fructan_g: 5.294
+      gos_g: 0.26
       excessFructose_g: 0.219
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.46
+      sorbitol_g: 0.071
+      mannitol_g: 0.99
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

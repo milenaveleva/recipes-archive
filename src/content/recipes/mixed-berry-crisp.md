@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 80
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 70 g almond flour
@@ -82,7 +82,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 560 g frozen mixed berries
@@ -136,16 +136,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1229
-    protein_g: 6.5
-    fat_g: 11.8
+    energyKcal: 291
+    energyKj: 1219
+    protein_g: 6.4
+    fat_g: 11.7
     satFat_g: 1.2
-    carbs_g: 45.7
+    carbs_g: 45.1
     fiber_g: 9.6
     sugar_g: 25.7
     sodium_mg: 3
-    availableCarb_g: 35.8
+    availableCarb_g: 35.2
   glycemic:
     gi: 54
     gl: 19
@@ -153,7 +153,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: 0
@@ -161,15 +161,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 49.1
-    lim: 6
+    nrf: 42.8
+    nr: 48.9
+    lim: 6.1
     penalties:
       satFat: 2
       freeSugar: 4
@@ -177,20 +177,23 @@ nutrition:
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 24
+        pct: 25
       - name: "rolled oats"
-        pct: 17
-      - name: "frozen mixed berries"
         pct: 16
+      - name: "frozen mixed berries"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 57
-    copper: 34
+    manganese: 72
+    copper: 39
     vitE: 30
-    magnesium: 22
+    magnesium: 21
     vitC: 16
-    iron: 12
+    phosphorus: 12
+    iron: 11
+    pantothenicAcid: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -200,24 +203,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.237
+    load: 14.501
     ratios:
-      oligos: 1.071
+      oligos: 1.096
       fructose: 12.918
-      polyols: 0.783
+      polyols: 1.035
       lactose: 0
     perServing:
-      fructan_g: 0.195
+      fructan_g: 0.202
       gos_g: 0.106
       excessFructose_g: 1.938
       lactose_g: 0
-      sorbitol_g: 0.157
+      sorbitol_g: 0.207
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -227,8 +231,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

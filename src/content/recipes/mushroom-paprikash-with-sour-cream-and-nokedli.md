@@ -90,7 +90,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 170 ml cold water, for the nokedli
@@ -147,21 +147,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 598
-    energyKj: 2502
-    protein_g: 23.8
+    energyKcal: 574
+    energyKj: 2400
+    protein_g: 23.3
     fat_g: 21.9
-    satFat_g: 3.1
-    carbs_g: 80.9
+    satFat_g: 3.2
+    carbs_g: 77.7
     fiber_g: 13.5
-    sugar_g: 7.8
+    sugar_g: 7.5
     sodium_mg: 72
-    availableCarb_g: 67.3
+    availableCarb_g: 64.1
   glycemic:
     gi: 59
-    gl: 40
+    gl: 38
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
@@ -172,26 +172,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    nr: 52
-    lim: 3.2
+    nrf: 49.6
+    nr: 53
+    lim: 3.4
     penalties:
-      satFat: 2.6
+      satFat: 2.8
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 54
+        pct: 51
       - name: "sunflower oil"
-        pct: 15
+        pct: 16
       - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -204,10 +204,10 @@ nutrition:
     niacin: 65
     vitK: 64
     pantothenicAcid: 52
-    vitE: 49
     zinc: 48
     phosphorus: 47
     thiamin: 46
+    vitE: 42
     vitB6: 41
     vitC: 40
     magnesium: 39
@@ -226,11 +226,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.3
+    load: 19.513
     ratios:
       oligos: 15.26
       fructose: 1.291
-      polyols: 6.7
+      polyols: 7.126
       lactose: 0.09
     perServing:
       fructan_g: 2.98
@@ -238,17 +238,17 @@ nutrition:
       excessFructose_g: 0.194
       lactose_g: 0.09
       sorbitol_g: 0.161
-      mannitol_g: 2.519
+      mannitol_g: 2.69
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

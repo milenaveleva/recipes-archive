@@ -57,8 +57,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 700
+    energyKcal: 168
+    energyKj: 701
     protein_g: 5.9
     fat_g: 3.2
     satFat_g: 1
@@ -93,13 +93,13 @@ nutrition:
     lim: 23.6
     penalties:
       satFat: 3.1
-      freeSugar: 19.8
+      freeSugar: 19.7
       sodium: 0.8
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 40
       - name: "honey"
+        pct: 40
+      - name: "whole-wheat flour"
         pct: 37
       - name: "egg yolks"
         pct: 19

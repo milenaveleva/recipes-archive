@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 27
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 28 g carrot, grated
@@ -109,19 +109,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1709
-    protein_g: 9.4
-    fat_g: 15.7
+    energyKcal: 416
+    energyKj: 1741
+    protein_g: 9.3
+    fat_g: 15.6
     satFat_g: 1.5
-    carbs_g: 60.7
+    carbs_g: 60.3
     fiber_g: 6.3
-    sugar_g: 30.8
-    sodium_mg: 67
-    availableCarb_g: 54.4
+    sugar_g: 30.7
+    sodium_mg: 68
+    availableCarb_g: 54
   glycemic:
     gi: 59
-    gl: 32
+    gl: 31
     giBand: medium
     glBand: high
     glBasis: portion
@@ -134,61 +134,65 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 27.5
-    nr: 38.6
-    lim: 11.1
+    nrf: 26.3
+    nr: 37.2
+    lim: 10.9
     penalties:
-      satFat: 1.9
-      freeSugar: 8.5
+      satFat: 1.8
+      freeSugar: 8.4
       sodium: 0.7
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 25
       - name: "almond butter"
+        pct: 25
+      - name: "rolled oats"
         pct: 24
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 39
-    copper: 35
+    manganese: 70
+    copper: 46
     vitE: 32
     vitA: 26
-    magnesium: 25
+    magnesium: 23
+    phosphorus: 19
+    thiamin: 17
     riboflavin: 16
-    iron: 14
-    phosphorus: 12
+    zinc: 14
+    iron: 12
+    pantothenicAcid: 11
+    vitB6: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 86.7
-    ultraProcessedPct: 13.3
+    minimallyProcessedPct: 86.9
+    ultraProcessedPct: 13.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.03
+    load: 11.573
     ratios:
-      oligos: 1.775
+      oligos: 1.818
       fructose: 9.862
-      polyols: 0.281
+      polyols: 0.802
       lactose: 0
     perServing:
-      fructan_g: 0.333
-      gos_g: 0.157
+      fructan_g: 0.348
+      gos_g: 0.155
       excessFructose_g: 1.479
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.056
+      sorbitol_g: 0.03
+      mannitol_g: 0.29
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -196,7 +200,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -204,8 +207,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

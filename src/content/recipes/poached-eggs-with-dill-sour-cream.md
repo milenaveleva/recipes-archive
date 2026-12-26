@@ -49,8 +49,8 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
-    fdcId: 171413
+    grams: 27
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 slices whole-wheat sourdough bread
@@ -94,14 +94,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2223
+    energyKcal: 504
+    energyKj: 2108
     protein_g: 24.3
-    fat_g: 27.9
+    fat_g: 26.4
     satFat_g: 5.5
     carbs_g: 44.7
     fiber_g: 4.9
-    sugar_g: 1.7
+    sugar_g: 1.5
     sodium_mg: 489
     availableCarb_g: 39.8
   glycemic:
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.7
-    nr: 35.9
-    lim: 9.2
+    nrf: 27.4
+    nr: 37.1
+    lim: 9.7
     penalties:
-      satFat: 5.2
+      satFat: 5.5
       freeSugar: 0
-      sodium: 4
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
-        pct: 36
+        pct: 37
       - name: "eggs"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,22 +152,22 @@ nutrition:
     thiamin: 38
     vitB12: 32
     phosphorus: 31
-    vitE: 28
     pantothenicAcid: 27
+    vitE: 25
     zinc: 24
     vitA: 23
     niacin: 21
-    iron: 20
     vitB6: 19
+    iron: 19
     magnesium: 19
     manganese: 19
     vitC: 16
     vitD: 14
-    vitK: 14
+    vitK: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 53.5
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 53
+    ultraProcessedPct: 10.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -192,7 +192,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

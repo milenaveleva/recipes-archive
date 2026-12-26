@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 11
-    energyKj: 48
+    energyKcal: 12
+    energyKj: 49
     protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
@@ -94,17 +94,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 219.2
-    nr: 221.7
-    lim: 2.5
+    nrf: 211.6
+    nr: 214.1
+    lim: 2.4
     penalties:
-      satFat: 0.9
+      satFat: 0.8
       freeSugar: 0.4
-      sodium: 1.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "ripe plum tomatoes"
-        pct: 90
+        pct: 89
       - name: "spring onion greens"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

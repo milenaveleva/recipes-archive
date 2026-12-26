@@ -70,7 +70,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -95,19 +95,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 523
+    energyKcal: 522
     energyKj: 2186
     protein_g: 18.8
     fat_g: 20.7
-    satFat_g: 4.7
-    carbs_g: 72.6
+    satFat_g: 4.9
+    carbs_g: 70
     fiber_g: 9.4
-    sugar_g: 6
-    sodium_mg: 354
-    availableCarb_g: 63.1
+    sugar_g: 5.9
+    sodium_mg: 353
+    availableCarb_g: 60.6
   glycemic:
     gi: 50
-    gl: 32
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -127,21 +127,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 30.5
-    lim: 7.4
+    nrf: 22.5
+    nr: 30.1
+    lim: 7.6
     penalties:
-      satFat: 4.5
+      satFat: 4.7
       freeSugar: 0
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 54
+        pct: 53
       - name: "extra virgin olive oil"
         pct: 23
       - name: "canned sweet corn"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,12 +157,12 @@ nutrition:
     riboflavin: 20
     folate: 19
     pantothenicAcid: 18
-    vitE: 17
     vitB6: 16
     calcium: 16
-    iron: 16
+    vitE: 15
+    iron: 15
   processing:
-    minimallyProcessedPct: 77.8
+    minimallyProcessedPct: 77.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,6 +193,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

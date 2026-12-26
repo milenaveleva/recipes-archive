@@ -82,14 +82,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1358
+    energyKcal: 334
+    energyKj: 1397
     protein_g: 5.7
     fat_g: 5.7
     satFat_g: 2
     carbs_g: 65.2
     fiber_g: 5.8
-    sugar_g: 36.5
+    sugar_g: 36.4
     sodium_mg: 101
     availableCarb_g: 59.4
   glycemic:
@@ -113,21 +113,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.5
-    nr: 31.2
-    lim: 13.7
+    nrf: 17
+    nr: 30.4
+    lim: 13.4
     penalties:
-      satFat: 3
-      freeSugar: 9.4
-      sodium: 1.4
+      satFat: 2.9
+      freeSugar: 9.1
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 37
+        pct: 36
       - name: "ripe banana"
-        pct: 32
-      - name: "cocoa powder"
-        pct: 13
+        pct: 33
+      - name: "honey"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -144,26 +144,26 @@ nutrition:
     zinc: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 62.6
-    ultraProcessedPct: 37.4
+    minimallyProcessedPct: 63.6
+    ultraProcessedPct: 36.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.192
+    load: 6.277
     ratios:
       oligos: 2.623
       fructose: 4.88
-      polyols: 0.001
+      polyols: 0.085
       lactose: 0
     perServing:
       fructan_g: 0.499
       gos_g: 0.088
       excessFructose_g: 0.732
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

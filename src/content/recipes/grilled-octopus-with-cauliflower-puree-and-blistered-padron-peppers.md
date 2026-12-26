@@ -57,7 +57,7 @@ ingredients:
     note: for the octopus and the pea oil
     grams: 120
     milliliters: 133.0812
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 medium cauliflower (about 600 g)
@@ -108,7 +108,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 pinch ground nutmeg
@@ -139,16 +139,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2326
-    protein_g: 26.8
+    energyKcal: 551
+    energyKj: 2306
+    protein_g: 25.3
     fat_g: 45.1
-    satFat_g: 6.4
-    carbs_g: 15.6
-    fiber_g: 5.6
-    sugar_g: 7.4
-    sodium_mg: 498
-    availableCarb_g: 7.8
+    satFat_g: 7.1
+    carbs_g: 14.6
+    fiber_g: 5.3
+    sugar_g: 7
+    sodium_mg: 497
+    availableCarb_g: 7.4
   glycemic:
     gi: 14
     gl: 1
@@ -156,7 +156,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 27
   nutriScore:
     grade: A
     points: 0
@@ -164,23 +164,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
     nrf: 50.1
-    nr: 59.9
-    lim: 9.7
+    nr: 60.5
+    lim: 10.4
     penalties:
-      satFat: 5.8
+      satFat: 6.4
       freeSugar: 0.1
       sodium: 3.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 63
+        pct: 64
       - name: "octopus"
         pct: 18
       - name: "plant-based cooking cream"
@@ -189,36 +189,36 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 119
-    vitE: 61
-    vitK: 55
+    vitE: 67
+    vitK: 54
     vitB6: 24
     magnesium: 24
     folate: 21
-    iron: 20
     potassium: 20
     manganese: 20
+    iron: 19
     copper: 19
     pantothenicAcid: 17
     thiamin: 14
     choline: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 93
+    ultraProcessedPct: 7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.731
+    load: 23.736
     ratios:
-      oligos: 2.231
+      oligos: 2.242
       fructose: 1.42
       polyols: 21.195
       lactose: 0
     perServing:
-      fructan_g: 0.327
+      fructan_g: 0.329
       gos_g: 0.119
       excessFructose_g: 0.213
       lactose_g: 0
@@ -231,6 +231,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

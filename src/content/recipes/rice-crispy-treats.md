@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 820
+    energyKcal: 207
+    energyKj: 864
     protein_g: 3.8
     fat_g: 9.3
     satFat_g: 1.8
@@ -77,27 +77,27 @@ nutrition:
     version: "2023"
     coverage: 0.59
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -15.2
-    nr: 16.6
-    lim: 31.7
+    nrf: -14.4
+    nr: 15.7
+    lim: 30.1
     penalties:
-      satFat: 4.7
-      freeSugar: 27
+      satFat: 4.5
+      freeSugar: 25.6
       sodium: 0.1
     coverage: 0.59
     energySources:
       - name: "raw cashew butter"
         pct: 57
       - name: "raw honey"
-        pct: 29
+        pct: 30
       - name: "puffed brown rice cereal"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -112,7 +112,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.967
+    load: 7.968
     ratios:
       oligos: 2.208
       fructose: 6.536

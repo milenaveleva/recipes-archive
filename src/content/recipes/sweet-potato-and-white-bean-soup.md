@@ -159,24 +159,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 582
-    energyKj: 2434
-    protein_g: 18.1
+    energyKcal: 561
+    energyKj: 2349
+    protein_g: 17.7
     fat_g: 18.7
     satFat_g: 8.6
-    carbs_g: 94.5
-    fiber_g: 15.3
-    sugar_g: 21.1
+    carbs_g: 88.1
+    fiber_g: 14.9
+    sugar_g: 19.4
     sodium_mg: 329
-    availableCarb_g: 79.2
+    availableCarb_g: 73.2
   glycemic:
     gi: 39
-    gl: 31
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -191,21 +191,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.7
-    nr: 75.1
-    lim: 10.4
+    nrf: 66.6
+    nr: 77.4
+    lim: 10.7
     penalties:
-      satFat: 7.4
+      satFat: 7.6
       freeSugar: 0.5
-      sodium: 2.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 38
+        pct: 35
       - name: "cannellini beans"
         pct: 21
       - name: "almond butter"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -230,7 +230,7 @@ nutrition:
     choline: 14
     selenium: 14
   processing:
-    minimallyProcessedPct: 83.7
+    minimallyProcessedPct: 82.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,19 +238,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.963
+    load: 20.623
     ratios:
-      oligos: 19.621
-      fructose: 0.305
-      polyols: 0.379
+      oligos: 19.956
+      fructose: 0.295
+      polyols: 1.039
       lactose: 0
     perServing:
       fructan_g: 3.639
-      gos_g: 0.668
-      excessFructose_g: 0.046
+      gos_g: 0.735
+      excessFructose_g: 0.044
       lactose_g: 0
-      sorbitol_g: 0.004
-      mannitol_g: 0.072
+      sorbitol_g: 0.042
+      mannitol_g: 0.373
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

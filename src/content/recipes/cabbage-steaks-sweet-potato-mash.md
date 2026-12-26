@@ -128,32 +128,32 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2187
-    protein_g: 10.9
+    energyKcal: 520
+    energyKj: 2176
+    protein_g: 10.7
     fat_g: 31.1
-    satFat_g: 3.9
-    carbs_g: 58.9
-    fiber_g: 13.5
-    sugar_g: 22.9
-    sodium_mg: 170
-    availableCarb_g: 45.4
+    satFat_g: 4.1
+    carbs_g: 55.9
+    fiber_g: 13.1
+    sugar_g: 21.8
+    sodium_mg: 169
+    availableCarb_g: 42.8
   glycemic:
-    gi: 44
-    gl: 20
+    gi: 43
+    gl: 18
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 57
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -165,11 +165,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.3
-    nr: 80.9
-    lim: 5.5
+    nrf: 75.5
+    nr: 81.3
+    lim: 5.8
     penalties:
-      satFat: 3.7
+      satFat: 3.9
       freeSugar: 0.4
       sodium: 1.4
     coverage: 1
@@ -177,7 +177,7 @@ nutrition:
       - name: "walnuts"
         pct: 27
       - name: "orange sweet potato"
-        pct: 25
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,9 +190,9 @@ nutrition:
     copper: 72
     vitB6: 53
     magnesium: 31
+    vitE: 26
     iron: 26
     potassium: 26
-    vitE: 24
     riboflavin: 23
     pantothenicAcid: 23
     zinc: 23
@@ -215,7 +215,7 @@ nutrition:
     ratios:
       oligos: 3.441
       fructose: 0.718
-      polyols: 0.694
+      polyols: 0.695
       lactose: 0
     perServing:
       fructan_g: 0.638
@@ -231,6 +231,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

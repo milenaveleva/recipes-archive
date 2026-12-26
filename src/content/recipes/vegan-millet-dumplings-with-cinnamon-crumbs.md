@@ -117,24 +117,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1379
-    protein_g: 6.5
-    fat_g: 14.6
+    energyKcal: 328
+    energyKj: 1373
+    protein_g: 6.3
+    fat_g: 14.5
     satFat_g: 8.3
-    carbs_g: 45.4
-    fiber_g: 2.4
-    sugar_g: 7
+    carbs_g: 43.7
+    fiber_g: 2.3
+    sugar_g: 6.9
     sodium_mg: 70
-    availableCarb_g: 43
+    availableCarb_g: 41.4
   glycemic:
-    gi: 71
-    gl: 30
+    gi: 70
+    gl: 29
     giBand: high
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 3
@@ -148,8 +148,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.1
-    nr: 22.1
+    nrf: 4.3
+    nr: 21.3
     lim: 17
     penalties:
       satFat: 12.6
@@ -158,11 +158,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 35
+        pct: 33
       - name: "reduced-fat coconut milk"
-        pct: 24
+        pct: 26
       - name: "brown rice flour"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,13 +172,13 @@ nutrition:
     magnesium: 16
     iron: 14
     zinc: 14
-    vitE: 13
     thiamin: 13
     phosphorus: 13
+    vitE: 11
     vitB6: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 64
+    minimallyProcessedPct: 62.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

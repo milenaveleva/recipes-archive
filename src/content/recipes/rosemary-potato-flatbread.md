@@ -82,16 +82,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2271
+    energyKcal: 538
+    energyKj: 2251
     protein_g: 9.8
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 127.6
+    carbs_g: 128.9
     fiber_g: 11.5
     sugar_g: 3.9
     sodium_mg: 31
-    availableCarb_g: 116.2
+    availableCarb_g: 117.4
   glycemic:
     gi: 73
     gl: 85
@@ -99,7 +99,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 59
   nutriScore:
     grade: B
     points: 1
@@ -114,8 +114,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 45.3
+    nrf: 45.3
+    nr: 45.7
     lim: 0.4
     penalties:
       satFat: 0.2
@@ -124,11 +124,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 64
+        pct: 63
       - name: "cassava flour"
-        pct: 18
+        pct: 19
       - name: "potato starch"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,9 +179,9 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

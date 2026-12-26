@@ -74,8 +74,8 @@ ingredients:
     quantity: 6.5
     unit: tbsp
     item: olive oil
-    grams: 91.3
-    fdcId: 171413
+    grams: 87.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 10 ml lime juice
@@ -107,15 +107,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3095
+    energyKcal: 733
+    energyKj: 3065
     protein_g: 19.6
-    fat_g: 55.5
-    satFat_g: 6.8
+    fat_g: 54.6
+    satFat_g: 7
     carbs_g: 46.5
     fiber_g: 11.5
     sugar_g: 7.3
-    sodium_mg: 35
+    sodium_mg: 34
     availableCarb_g: 35
   glycemic:
     gi: 36
@@ -127,29 +127,29 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 3
     band: low
-    nrf: 21.7
-    nr: 26.7
-    lim: 5
+    nrf: 22
+    nr: 27.2
+    lim: 5.2
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 28
+        pct: 27
       - name: "olive oil"
         pct: 27
       - name: "walnuts"
@@ -162,17 +162,18 @@ nutrition:
     folate: 88
     thiamin: 57
     phosphorus: 34
+    vitE: 32
     zinc: 32
-    vitE: 29
     vitB6: 29
     magnesium: 26
-    iron: 25
     pantothenicAcid: 24
+    iron: 24
     riboflavin: 22
-    vitK: 18
+    vitK: 17
     niacin: 17
     calcium: 14
     potassium: 14
+    selenium: 13
     choline: 12
   processing:
     minimallyProcessedPct: 100
@@ -183,16 +184,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.7
+    load: 8.704
     ratios:
       oligos: 8.578
-      fructose: 0.244
-      polyols: 0
+      fructose: 0.253
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.385
       gos_g: 1.094
-      excessFructose_g: 0.037
+      excessFructose_g: 0.038
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 spring onion greens, sliced
@@ -177,53 +177,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1609
-    protein_g: 23.9
+    energyKcal: 398
+    energyKj: 1664
+    protein_g: 23.8
     fat_g: 19.3
-    satFat_g: 2.7
-    carbs_g: 37.4
+    satFat_g: 2.9
+    carbs_g: 36.5
     fiber_g: 8.6
     sugar_g: 11.1
-    sodium_mg: 724
-    availableCarb_g: 28.8
+    sodium_mg: 723
+    availableCarb_g: 27.9
   glycemic:
-    gi: 39
+    gi: 38
     gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 62.3
-    nr: 75.8
-    lim: 13.5
+    nrf: 59.6
+    nr: 72.8
+    lim: 13.2
     penalties:
-      satFat: 3.6
-      freeSugar: 1.7
-      sodium: 8.2
+      satFat: 3.7
+      freeSugar: 1.6
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 33
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 23
       - name: "whole-wheat lasagna sheets"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -233,10 +233,10 @@ nutrition:
     selenium: 66
     calcium: 54
     thiamin: 47
-    iron: 39
+    iron: 38
     magnesium: 34
-    vitE: 28
     phosphorus: 28
+    vitE: 27
     folate: 27
     zinc: 27
     niacin: 26
@@ -247,7 +247,7 @@ nutrition:
     potassium: 19
     pantothenicAcid: 16
   processing:
-    minimallyProcessedPct: 54.3
+    minimallyProcessedPct: 52.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -255,15 +255,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.105
+    load: 5.112
     ratios:
-      oligos: 2.067
-      fructose: 4.057
+      oligos: 2.071
+      fructose: 4.062
       polyols: 0.014
       lactose: 0
     perServing:
       fructan_g: 0.328
-      gos_g: 0.183
+      gos_g: 0.184
       excessFructose_g: 0.609
       lactose_g: 0
       sorbitol_g: 0.003
@@ -274,10 +274,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

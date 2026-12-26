@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp extra virgin olive oil
@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 100 ml vegetable broth
@@ -134,11 +134,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1810
-    protein_g: 14.4
-    fat_g: 21.5
-    satFat_g: 4.2
+    energyKcal: 428
+    energyKj: 1791
+    protein_g: 14.2
+    fat_g: 21.4
+    satFat_g: 4.4
     carbs_g: 47.1
     fiber_g: 5
     sugar_g: 3.6
@@ -166,19 +166,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 31.2
-    lim: 15.4
+    nrf: 16
+    nr: 31.8
+    lim: 15.8
     penalties:
-      satFat: 4.9
-      freeSugar: 0.3
-      sodium: 10.3
+      satFat: 5.2
+      freeSugar: 0.2
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "plant-based whipping cream"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,7 +189,7 @@ nutrition:
     thiamin: 38
     copper: 36
     manganese: 35
-    vitE: 26
+    vitE: 28
     folate: 24
     phosphorus: 23
     riboflavin: 22
@@ -200,23 +200,23 @@ nutrition:
     vitK: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 38.5
-    ultraProcessedPct: 13.2
+    minimallyProcessedPct: 39.3
+    ultraProcessedPct: 13.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.829
+    load: 46.836
     ratios:
-      oligos: 46.334
+      oligos: 46.341
       fructose: 0.976
       polyols: 0
       lactose: 0.014
     perServing:
       fructan_g: 8.931
-      gos_g: 0.428
+      gos_g: 0.429
       excessFructose_g: 0.146
       lactose_g: 0.014
       sorbitol_g: 0
@@ -227,7 +227,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

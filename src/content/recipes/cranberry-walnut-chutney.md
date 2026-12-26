@@ -188,18 +188,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 52
-    energyKj: 219
-    protein_g: 0.5
+    energyKcal: 50
+    energyKj: 208
+    protein_g: 0.4
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 12.2
-    fiber_g: 0.9
-    sugar_g: 10.1
+    carbs_g: 10.9
+    fiber_g: 0.7
+    sugar_g: 9.1
     sodium_mg: 2
-    availableCarb_g: 11.3
+    availableCarb_g: 10.1
   glycemic:
-    gi: 57
+    gi: 58
     gl: 6
     giBand: medium
     glBand: low
@@ -208,33 +208,33 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 1
     band: poor
-    nrf: 5.6
-    nr: 28.4
-    lim: 22.8
+    nrf: 5.2
+    nr: 28.7
+    lim: 23.6
     penalties:
       satFat: 0.7
-      freeSugar: 21.9
+      freeSugar: 22.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 37
+        pct: 43
       - name: "raisins"
-        pct: 30
+        pct: 27
       - name: "walnuts"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -246,18 +246,18 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.955
+    load: 4.977
     ratios:
       oligos: 0.361
-      fructose: 4.72
-      polyols: 0.054
+      fructose: 4.717
+      polyols: 0.079
       lactose: 0
     perServing:
       fructan_g: 0.067
       gos_g: 0.006
       excessFructose_g: 0.708
       lactose_g: 0
-      sorbitol_g: 0.011
+      sorbitol_g: 0.016
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

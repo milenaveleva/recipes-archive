@@ -49,7 +49,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp Dijon mustard
@@ -107,19 +107,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1179
-    protein_g: 5.7
-    fat_g: 11.5
-    satFat_g: 1.6
-    carbs_g: 40.9
-    fiber_g: 5.7
-    sugar_g: 5.2
+    energyKcal: 263
+    energyKj: 1099
+    protein_g: 5.4
+    fat_g: 11.4
+    satFat_g: 1.8
+    carbs_g: 37.2
+    fiber_g: 5.3
+    sugar_g: 4.7
     sodium_mg: 90
-    availableCarb_g: 35.2
+    availableCarb_g: 31.9
   glycemic:
     gi: 69
-    gl: 24
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
@@ -132,26 +132,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 45.5
-    lim: 4.3
+    nrf: 43.7
+    nr: 48.6
+    lim: 4.9
     penalties:
-      satFat: 2.9
+      satFat: 3.4
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "red baby potatoes"
-        pct: 56
+        pct: 54
       - name: "extra-virgin olive oil"
-        pct: 34
+        pct: 37
       - name: "green beans"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,9 +166,9 @@ nutrition:
     niacin: 18
     thiamin: 15
     magnesium: 15
-    iron: 14
+    vitE: 14
+    iron: 13
     phosphorus: 13
-    vitE: 12
     folate: 12
     pantothenicAcid: 11
   processing:
@@ -184,7 +184,7 @@ nutrition:
     ratios:
       oligos: 4.101
       fructose: 0
-      polyols: 0.289
+      polyols: 0.29
       lactose: 0
     perServing:
       fructan_g: 0.772
@@ -197,9 +197,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

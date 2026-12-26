@@ -41,7 +41,7 @@ ingredients:
     note: plus extra for the moulds
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 30 g whole-wheat flour
@@ -121,16 +121,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 715
-    energyKj: 2994
+    energyKcal: 710
+    energyKj: 2972
     protein_g: 10.6
     fat_g: 43
-    satFat_g: 16
-    carbs_g: 74.9
-    fiber_g: 7.2
-    sugar_g: 53.5
-    sodium_mg: 72
-    availableCarb_g: 67.7
+    satFat_g: 16.3
+    carbs_g: 73.3
+    fiber_g: 7
+    sugar_g: 52.5
+    sodium_mg: 71
+    availableCarb_g: 66.2
   glycemic:
     gi: 57
     gl: 38
@@ -138,10 +138,10 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -153,30 +153,30 @@ nutrition:
     score: 1
     band: poor
     nrf: -0.5
-    nr: 24.6
-    lim: 25.1
+    nr: 24.9
+    lim: 25.5
     penalties:
-      satFat: 11.2
+      satFat: 11.5
       freeSugar: 13.5
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 22
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 113
     manganese: 57
-    iron: 42
+    iron: 41
     magnesium: 32
     selenium: 32
+    vitE: 24
     zinc: 23
-    vitE: 22
     phosphorus: 21
     riboflavin: 20
     vitB12: 18
@@ -186,34 +186,35 @@ nutrition:
     potassium: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 58.2
-    ultraProcessedPct: 41.8
+    minimallyProcessedPct: 59.4
+    ultraProcessedPct: 40.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.729
+    load: 19.369
     ratios:
       oligos: 1.009
       fructose: 15.224
-      polyols: 3
+      polyols: 3.64
       lactose: 0
     perServing:
       fructan_g: 0.212
       gos_g: 0.024
       excessFructose_g: 2.284
       lactose_g: 0
-      sorbitol_g: 0.6
+      sorbitol_g: 0.728
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

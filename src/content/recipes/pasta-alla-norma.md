@@ -71,7 +71,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 54.8
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp fine salt
@@ -103,24 +103,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2364
-    protein_g: 19
+    energyKcal: 562
+    energyKj: 2353
+    protein_g: 18.9
     fat_g: 20.7
-    satFat_g: 4.8
-    carbs_g: 85.7
+    satFat_g: 5
+    carbs_g: 83.1
     fiber_g: 15.9
-    sugar_g: 16.4
+    sugar_g: 16.3
     sodium_mg: 1001
-    availableCarb_g: 69.7
+    availableCarb_g: 67.1
   glycemic:
     gi: 41
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: B
     points: 1
@@ -128,71 +128,71 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 47.6
-    lim: 11.9
+    nrf: 35.2
+    nr: 47.4
+    lim: 12.2
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 0
       sodium: 7.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "canned chopped tomatoes"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 138
     selenium: 121
-    copper: 96
+    copper: 97
     niacin: 50
     vitB6: 39
     magnesium: 38
-    vitE: 36
     thiamin: 36
     pantothenicAcid: 35
+    vitE: 34
     phosphorus: 32
     riboflavin: 31
     zinc: 31
     vitK: 30
-    iron: 30
+    iron: 29
     vitC: 24
     potassium: 24
     folate: 23
     calcium: 14
     vitB12: 13
   processing:
-    minimallyProcessedPct: 78.7
+    minimallyProcessedPct: 77.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.054
+    load: 6.229
     ratios:
       oligos: 3.35
       fructose: 4.503
-      polyols: 0.826
+      polyols: 0.001
       lactose: 0.101
     perServing:
       fructan_g: 0.688
       gos_g: 0.038
       excessFructose_g: 0.675
       lactose_g: 0.101
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
@@ -204,6 +204,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

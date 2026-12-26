@@ -32,7 +32,7 @@ ingredients:
     note: divided
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 25 g Parmesan cheese, grated
@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 70
-    energyKj: 294
+    energyKcal: 73
+    energyKj: 304
     protein_g: 2.2
     fat_g: 5.3
     satFat_g: 1.2
@@ -87,34 +87,34 @@ nutrition:
     version: "2023"
     coverage: 0.24
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: -5
-    nr: 32.7
-    lim: 37.6
+    nrf: -6
+    nr: 32.2
+    lim: 38.2
     penalties:
-      satFat: 33.9
+      satFat: 34.6
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.7
     coverage: 0.24
     energySources:
       - name: "olive oil"
         pct: 48
       - name: "sweet corn kernels"
-        pct: 30
+        pct: 31
       - name: "Parmesan cheese"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 18
   processing:
-    minimallyProcessedPct: 78.9
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -122,27 +122,27 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.563
+    load: 0.576
     ratios:
       oligos: 0.035
       fructose: 0
       polyols: 0.543
-      lactose: 0.005
+      lactose: 0.032
     perServing:
       fructan_g: 0
       gos_g: 0.007
       excessFructose_g: 0
-      lactose_g: 0.005
+      lactose_g: 0.032
       sorbitol_g: 0.109
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

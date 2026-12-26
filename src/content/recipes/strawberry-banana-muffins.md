@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -112,14 +112,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 491
+    energyKcal: 115
+    energyKj: 479
     protein_g: 3.7
     fat_g: 4.3
     satFat_g: 0.6
     carbs_g: 16.3
     fiber_g: 2.2
-    sugar_g: 2.8
+    sugar_g: 2.9
     sodium_mg: 54
     availableCarb_g: 14.1
   glycemic:
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 39
-    lim: 5.2
+    nrf: 35.8
+    nr: 41.1
+    lim: 5.3
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0.8
       sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 51
+        pct: 49
       - name: "rapeseed oil"
-        pct: 22
+        pct: 23
       - name: "banana"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -174,18 +174,18 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.244
+    load: 1.152
     ratios:
       oligos: 1.018
-      fructose: 0.452
-      polyols: 0
+      fructose: 0.257
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.223
       gos_g: 0.06
-      excessFructose_g: 0.068
+      excessFructose_g: 0.039
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

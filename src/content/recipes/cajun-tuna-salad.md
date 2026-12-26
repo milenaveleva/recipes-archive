@@ -89,29 +89,29 @@ ingredients:
     quantity: 4
     item: slices whole-wheat bread
     grams: 160
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 673
-    protein_g: 13
-    fat_g: 1.8
-    satFat_g: 0.6
-    carbs_g: 25.1
-    fiber_g: 3.2
-    sugar_g: 2.8
-    sodium_mg: 243
-    availableCarb_g: 21.9
+    energyKcal: 151
+    energyKj: 631
+    protein_g: 13.4
+    fat_g: 2.5
+    satFat_g: 0.7
+    carbs_g: 20.1
+    fiber_g: 3.1
+    sugar_g: 3.1
+    sodium_mg: 285
+    availableCarb_g: 17
   glycemic:
-    gi: 51
-    gl: 11
-    giBand: low
+    gi: 60
+    gl: 10
+    giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -1
@@ -126,59 +126,61 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.9
-    nr: 66.1
-    lim: 10.2
+    nrf: 62.9
+    nr: 75.8
+    lim: 12.9
     penalties:
-      satFat: 1.9
-      freeSugar: 1.7
-      sodium: 6.6
+      satFat: 2.4
+      freeSugar: 2.3
+      sodium: 8.2
     coverage: 0.88
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 66
+        pct: 64
       - name: "canned light tuna in water"
-        pct: 19
+        pct: 20
       - name: "Greek yogurt"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 80
+    selenium: 67
     vitB12: 42
-    manganese: 33
-    niacin: 31
+    manganese: 40
+    niacin: 35
     vitC: 18
-    vitB6: 18
-    copper: 17
     vitA: 16
-    thiamin: 14
-    phosphorus: 12
-    iron: 11
-    riboflavin: 10
-    pantothenicAcid: 10
+    thiamin: 16
+    vitB6: 16
+    copper: 15
+    riboflavin: 13
+    phosphorus: 13
+    vitE: 10
+    iron: 10
+    magnesium: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 15.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 16
+    ultraProcessedPct: 63.6
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 8
+    band: high
     lowFodmap: false
-    load: 2.069
+    load: 4.272
     ratios:
-      oligos: 0.87
-      fructose: 1.269
-      polyols: 0.179
-      lactose: 0.37
+      oligos: 0.783
+      fructose: 3.149
+      polyols: 0.45
+      lactose: 0.564
     perServing:
-      fructan_g: 0.155
-      gos_g: 0.088
-      excessFructose_g: 0.19
-      lactose_g: 0.37
-      sorbitol_g: 0.005
-      mannitol_g: 0.031
+      fructan_g: 0.14
+      gos_g: 0.077
+      excessFructose_g: 0.472
+      lactose_g: 0.564
+      sorbitol_g: 0.022
+      mannitol_g: 0.158
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -186,7 +188,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables

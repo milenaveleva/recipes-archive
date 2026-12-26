@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g rocket
@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice, plus the zest of 1 organic lemon
@@ -133,27 +133,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 633
-    energyKj: 2648
-    protein_g: 22.6
-    fat_g: 24.1
-    satFat_g: 4.5
-    carbs_g: 91
-    fiber_g: 13.9
-    sugar_g: 13.7
-    sodium_mg: 186
-    availableCarb_g: 77.1
+    energyKcal: 632
+    energyKj: 2646
+    protein_g: 22.2
+    fat_g: 24
+    satFat_g: 4.8
+    carbs_g: 90.6
+    fiber_g: 17.6
+    sugar_g: 14
+    sodium_mg: 185
+    availableCarb_g: 73
   glycemic:
-    gi: 55
-    gl: 42
+    gi: 54
+    gl: 39
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 12
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -165,44 +165,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 46.2
-    lim: 5
+    nrf: 44.7
+    nr: 49.8
+    lim: 5.1
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 0.1
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 42
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 19
-      - name: "white beans"
-        pct: 10
+      - name: "sun-dried tomatoes"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 112
     copper: 106
-    vitK: 52
     niacin: 52
+    vitK: 51
     magnesium: 41
+    vitC: 39
     selenium: 38
-    vitC: 35
-    iron: 35
     phosphorus: 35
     potassium: 35
+    iron: 34
     thiamin: 30
     zinc: 29
+    vitE: 26
     folate: 24
     vitB6: 22
-    vitE: 21
     pantothenicAcid: 21
     calcium: 21
     riboflavin: 20
+    vitA: 13
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,9 +211,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.454
+    load: 18.455
     ratios:
-      oligos: 9.675
+      oligos: 9.678
       fructose: 13.609
       polyols: 0
       lactose: 0.014
@@ -230,7 +231,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

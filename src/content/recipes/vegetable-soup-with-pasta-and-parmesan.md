@@ -133,18 +133,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1098
-    protein_g: 14
+    energyKcal: 259
+    energyKj: 1083
+    protein_g: 13.8
     fat_g: 10.2
     satFat_g: 4
-    carbs_g: 31.6
-    fiber_g: 4.6
-    sugar_g: 5.6
+    carbs_g: 30.3
+    fiber_g: 4.5
+    sugar_g: 5.3
     sodium_mg: 1047
-    availableCarb_g: 27
+    availableCarb_g: 25.8
   glycemic:
-    gi: 42
+    gi: 41
     gl: 11
     giBand: low
     glBand: low
@@ -158,20 +158,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 4
     band: low
-    nrf: 29.8
-    nr: 55.3
-    lim: 25.4
+    nrf: 29.6
+    nr: 55.4
+    lim: 25.7
     penalties:
-      satFat: 7.6
+      satFat: 7.7
       freeSugar: 0.5
-      sodium: 17.3
+      sodium: 17.6
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -202,7 +202,7 @@ nutrition:
     vitB12: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 63.9
+    minimallyProcessedPct: 63.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -210,17 +210,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.391
+    load: 11.472
     ratios:
-      oligos: 10.752
+      oligos: 10.759
       fructose: 1.247
       polyols: 0
-      lactose: 0.03
+      lactose: 0.18
     perServing:
-      fructan_g: 2.061
-      gos_g: 0.11
+      fructan_g: 2.06
+      gos_g: 0.112
       excessFructose_g: 0.187
-      lactose_g: 0.03
+      lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -233,6 +233,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

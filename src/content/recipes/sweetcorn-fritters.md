@@ -101,9 +101,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1132
-    protein_g: 6.3
+    energyKcal: 278
+    energyKj: 1161
+    protein_g: 6.1
     fat_g: 12.5
     satFat_g: 1.7
     carbs_g: 37.1
@@ -126,35 +126,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
-    nr: 43.2
-    lim: 6.8
+    nrf: 33.1
+    nr: 39.8
+    lim: 6.7
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0
       sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-grain corn flour"
-        pct: 38
+        pct: 37
       - name: "sunflower oil"
         pct: 30
       - name: "sweet corn"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 56
     phosphorus: 32
-    vitE: 28
-    thiamin: 16
+    vitE: 22
+    thiamin: 15
     calcium: 15
     selenium: 15
     manganese: 15
@@ -165,8 +165,8 @@ nutrition:
     iron: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 94.6
-    ultraProcessedPct: 5.4
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 5.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -190,7 +190,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

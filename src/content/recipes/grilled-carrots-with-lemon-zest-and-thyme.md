@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -52,7 +52,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp lemon zest
@@ -62,7 +62,7 @@ ingredients:
     item: lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 10 g chives
@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1007
+    energyKcal: 238
+    energyKj: 996
     protein_g: 6.2
     fat_g: 16.2
-    satFat_g: 5.1
-    carbs_g: 19.6
-    fiber_g: 5.8
+    satFat_g: 5.3
+    carbs_g: 19.7
+    fiber_g: 5.9
     sugar_g: 9.6
     sodium_mg: 599
-    availableCarb_g: 13.9
+    availableCarb_g: 13.8
   glycemic:
     gi: 38
     gl: 5
@@ -127,19 +127,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 96.6
-    nr: 118
-    lim: 21.4
+    nrf: 98.6
+    nr: 120.7
+    lim: 22.1
     penalties:
-      satFat: 10.6
+      satFat: 11.1
       freeSugar: 0
-      sodium: 10.8
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "carrots"
-        pct: 34
+        pct: 32
       - name: "feta"
         pct: 28
     version: NRF9.3 (vitamin E, free sugars)
@@ -149,12 +149,12 @@ nutrition:
     vitK: 32
     riboflavin: 25
     vitB6: 22
-    vitE: 19
+    vitE: 20
     vitB12: 18
     pantothenicAcid: 15
+    vitC: 14
     thiamin: 14
     potassium: 14
-    vitC: 13
     niacin: 13
     calcium: 13
     phosphorus: 13
@@ -163,27 +163,27 @@ nutrition:
     zinc: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 72
+    minimallyProcessedPct: 71.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.173
+    load: 7.382
     ratios:
-      oligos: 3.139
-      fructose: 0.06
-      polyols: 2
+      oligos: 3.165
+      fructose: 0.073
+      polyols: 5.722
       lactose: 0.008
     perServing:
-      fructan_g: 0.611
+      fructan_g: 0.616
       gos_g: 0.017
-      excessFructose_g: 0.009
+      excessFructose_g: 0.011
       lactose_g: 0.008
-      sorbitol_g: 0
-      mannitol_g: 0.4
+      sorbitol_g: 0.215
+      mannitol_g: 2.074
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -85,8 +85,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 858
+    energyKcal: 215
+    energyKj: 901
     protein_g: 2
     fat_g: 0.7
     satFat_g: 0.1
@@ -116,17 +116,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 28.2
-    lim: 12.1
+    nrf: 15.3
+    nr: 26.8
+    lim: 11.5
     penalties:
       satFat: 0.1
-      freeSugar: 10.8
+      freeSugar: 10.3
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 90
+        pct: 91
       - name: "almond milk"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,19 +139,19 @@ nutrition:
     vitB6: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 95.2
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 95.4
+    ultraProcessedPct: 4.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.053
+    load: 1.034
     ratios:
       oligos: 0.663
       fructose: 0
-      polyols: 0.721
+      polyols: 0.703
       lactose: 0
     perServing:
       fructan_g: 0.097
@@ -159,7 +159,7 @@ nutrition:
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.255
-      mannitol_g: 0.034
+      mannitol_g: 0.026
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

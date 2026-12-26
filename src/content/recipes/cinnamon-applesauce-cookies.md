@@ -59,7 +59,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp raw honey
@@ -137,11 +137,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 95
-    energyKj: 398
+    energyKcal: 98
+    energyKj: 409
     protein_g: 1.4
     fat_g: 4.1
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 14.1
     fiber_g: 1.2
     sugar_g: 7.2
@@ -157,7 +157,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -168,27 +168,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.2
-    nr: 26.1
-    lim: 17.9
+    nrf: 8.1
+    nr: 25.7
+    lim: 17.6
     penalties:
-      satFat: 2.8
-      freeSugar: 14
+      satFat: 2.9
+      freeSugar: 13.6
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 25
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "oat flour"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 17
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -196,15 +196,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.061
+    load: 4.062
     ratios:
-      oligos: 0.201
+      oligos: 0.202
       fructose: 3.96
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.036
-      gos_g: 0.024
+      gos_g: 0.025
       excessFructose_g: 0.594
       lactose_g: 0
       sorbitol_g: 0

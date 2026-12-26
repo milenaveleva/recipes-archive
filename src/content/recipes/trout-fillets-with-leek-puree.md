@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 leek
@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 416
-    energyKj: 1739
-    protein_g: 34.8
+    energyKcal: 403
+    energyKj: 1685
+    protein_g: 33.2
     fat_g: 23.5
-    satFat_g: 5.7
+    satFat_g: 5.8
     carbs_g: 15.5
     fiber_g: 1.9
     sugar_g: 5.3
     sodium_mg: 185
-    availableCarb_g: 13.6
+    availableCarb_g: 13.7
   glycemic:
     gi: 47
     gl: 6
@@ -127,19 +127,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
-    nr: 50.4
-    lim: 8.8
+    nrf: 41.8
+    nr: 51
+    lim: 9.2
     penalties:
-      satFat: 6.8
+      satFat: 7.2
       freeSugar: 0
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "trout fillets"
-        pct: 51
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
       - name: "leek"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,7 +153,7 @@ nutrition:
     vitB6: 41
     vitE: 39
     phosphorus: 36
-    vitK: 35
+    vitK: 34
     copper: 24
     manganese: 22
     vitA: 21
@@ -168,8 +168,8 @@ nutrition:
     vitC: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 79
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 12
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -200,6 +200,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

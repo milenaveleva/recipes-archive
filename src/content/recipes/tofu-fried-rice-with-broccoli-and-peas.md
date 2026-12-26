@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 350 g extra-firm tofu, crumbled
@@ -134,19 +134,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2399
-    protein_g: 27.6
-    fat_g: 21.1
-    satFat_g: 3.1
-    carbs_g: 74.6
-    fiber_g: 10.8
-    sugar_g: 5.2
+    energyKcal: 560
+    energyKj: 2344
+    protein_g: 27
+    fat_g: 20.8
+    satFat_g: 3.2
+    carbs_g: 71.6
+    fiber_g: 10.7
+    sugar_g: 5.1
     sodium_mg: 452
-    availableCarb_g: 63.8
+    availableCarb_g: 60.9
   glycemic:
     gi: 65
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
@@ -166,21 +166,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.4
-    nr: 64.5
-    lim: 6.1
+    nrf: 59.2
+    nr: 65.6
+    lim: 6.3
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0
-      sodium: 3.4
+      sodium: 3.5
     coverage: 0.99
     energySources:
       - name: "brown rice"
-        pct: 51
+        pct: 48
       - name: "extra-firm tofu"
-        pct: 22
+        pct: 24
       - name: "garlic-infused olive oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -195,15 +195,15 @@ nutrition:
     phosphorus: 36
     zinc: 33
     vitB6: 30
-    iron: 28
-    vitE: 25
+    iron: 27
+    vitE: 24
     vitK: 20
     potassium: 18
     riboflavin: 17
     pantothenicAcid: 16
     folate: 15
   processing:
-    minimallyProcessedPct: 76.9
+    minimallyProcessedPct: 74.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,16 +211,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.569
+    load: 6.56
     ratios:
-      oligos: 3.7
-      fructose: 3.113
+      oligos: 3.703
+      fructose: 3.103
       polyols: 1.606
       lactose: 0
     perServing:
       fructan_g: 0.462
       gos_g: 0.366
-      excessFructose_g: 0.467
+      excessFructose_g: 0.465
       lactose_g: 0
       sorbitol_g: 0.321
       mannitol_g: 0
@@ -228,7 +228,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

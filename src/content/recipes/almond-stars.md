@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: zest of 1 organic orange
@@ -78,11 +78,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 215
-    energyKj: 899
+    energyKcal: 213
+    energyKj: 892
     protein_g: 4.7
-    fat_g: 11.2
-    satFat_g: 1.6
+    fat_g: 11.1
+    satFat_g: 1.8
     carbs_g: 24.9
     fiber_g: 2.9
     sugar_g: 6.8
@@ -103,34 +103,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 26.1
-    lim: 10.7
+    nrf: 15.7
+    nr: 26.8
+    lim: 11.1
     penalties:
-      satFat: 3.7
-      freeSugar: 6.1
+      satFat: 4.1
+      freeSugar: 6.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 43
+        pct: 41
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 40
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 40
     copper: 15
+    vitE: 14
     selenium: 14
-    vitE: 13
     phosphorus: 11
   processing:
     minimallyProcessedPct: 100
@@ -159,9 +159,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 330
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -83,14 +83,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 848
+    energyKcal: 209
+    energyKj: 874
     protein_g: 2.6
-    fat_g: 8
+    fat_g: 7.9
     satFat_g: 0.9
     carbs_g: 33.2
     fiber_g: 2.8
-    sugar_g: 28.3
+    sugar_g: 28.5
     sodium_mg: 23
     availableCarb_g: 30.4
   glycemic:
@@ -108,53 +108,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
-    nr: 44.8
-    lim: 25
+    score: 3
+    band: low
+    nrf: 23.1
+    nr: 47.4
+    lim: 24.3
     penalties:
-      satFat: 2.2
-      freeSugar: 22.4
+      satFat: 2.1
+      freeSugar: 21.8
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 40
+        pct: 43
       - name: "plant-based whipping cream"
         pct: 37
       - name: "fresh strawberries"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 36
+    vitC: 44
     manganese: 22
     vitE: 21
     copper: 14
   processing:
-    minimallyProcessedPct: 56.9
-    ultraProcessedPct: 43.1
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 42.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.152
+    load: 11.189
     ratios:
       oligos: 1.111
-      fructose: 11.471
+      fructose: 10.509
       polyols: 0.125
       lactose: 0
     perServing:
       fructan_g: 0.05
       gos_g: 0.178
-      excessFructose_g: 1.721
+      excessFructose_g: 1.576
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.025

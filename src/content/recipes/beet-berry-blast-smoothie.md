@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1984
+    energyKcal: 476
+    energyKj: 1990
     protein_g: 8
     fat_g: 3.4
     satFat_g: 0.4
@@ -88,15 +88,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 60.6
-    nr: 76
-    lim: 15.4
+    nrf: 60.4
+    nr: 75.7
+    lim: 15.3
     penalties:
       satFat: 0.4
       freeSugar: 14.6
@@ -104,9 +104,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 44
+        pct: 46
       - name: "frozen mixed berries and mango"
-        pct: 30
+        pct: 28
       - name: "orange juice"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -135,18 +135,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.948
+    load: 13.146
     ratios:
-      oligos: 7.891
-      fructose: 9.003
-      polyols: 0
+      oligos: 7.949
+      fructose: 9.004
+      polyols: 0.169
       lactose: 0
     perServing:
-      fructan_g: 1.489
-      gos_g: 0.111
-      excessFructose_g: 1.35
+      fructan_g: 1.499
+      gos_g: 0.112
+      excessFructose_g: 1.351
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.034
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"

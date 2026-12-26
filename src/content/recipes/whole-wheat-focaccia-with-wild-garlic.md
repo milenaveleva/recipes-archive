@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 30 g wild garlic
@@ -97,19 +97,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 316
-    energyKj: 1323
+    energyKcal: 304
+    energyKj: 1273
     protein_g: 11.2
     fat_g: 7.2
-    satFat_g: 1
+    satFat_g: 1.1
     carbs_g: 52.7
-    fiber_g: 8.3
+    fiber_g: 8.2
     sugar_g: 3.6
     sodium_mg: 63
     availableCarb_g: 44.5
   glycemic:
     gi: 69
-    gl: 30
+    gl: 31
     giBand: medium
     glBand: high
     glBasis: portion
@@ -117,7 +117,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -129,39 +129,41 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
-    nr: 38.5
-    lim: 3.1
+    nrf: 36.7
+    nr: 40.1
+    lim: 3.4
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.6
       sodium: 0.9
     coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
-        pct: 78
+        pct: 76
       - name: "extra virgin olive oil"
         pct: 13
+      - name: "sun-dried tomatoes"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 109
     copper: 43
     selenium: 30
-    thiamin: 28
+    thiamin: 27
     niacin: 25
     magnesium: 25
     zinc: 22
     phosphorus: 21
     iron: 18
-    vitK: 15
+    vitK: 14
     vitB6: 12
+    folate: 11
     riboflavin: 10
     pantothenicAcid: 10
-    folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

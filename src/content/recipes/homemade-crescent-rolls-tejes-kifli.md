@@ -72,8 +72,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
+    energyKcal: 154
+    energyKj: 643
     protein_g: 5.1
     fat_g: 4.8
     satFat_g: 0.5
@@ -103,36 +103,36 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 35.7
-    lim: 2.1
+    nrf: 34.8
+    nr: 37.1
+    lim: 2.2
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 72
+        pct: 71
       - name: "sunflower oil"
-        pct: 19
+        pct: 20
       - name: "oat milk"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
     copper: 18
-    thiamin: 14
     selenium: 14
+    thiamin: 13
     vitE: 11
     niacin: 11
     magnesium: 11
     zinc: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 94.7
-    ultraProcessedPct: 5.3
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 5.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

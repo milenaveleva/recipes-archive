@@ -55,7 +55,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.75
     cooking: fried
@@ -90,24 +90,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 464
-    energyKj: 1943
-    protein_g: 37.4
-    fat_g: 31.7
-    satFat_g: 5.3
-    carbs_g: 6.4
+    energyKcal: 450
+    energyKj: 1882
+    protein_g: 35.6
+    fat_g: 31.6
+    satFat_g: 5.7
+    carbs_g: 6.3
     fiber_g: 1.2
-    sugar_g: 0.7
-    sodium_mg: 247
-    availableCarb_g: 5.2
+    sugar_g: 0.6
+    sodium_mg: 246
+    availableCarb_g: 5.1
   glycemic:
-    gi: 39
+    gi: 40
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: -1
@@ -122,19 +122,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
+    nrf: 36.2
     nr: 45.1
-    lim: 8.2
+    lim: 8.8
     penalties:
-      satFat: 5.8
+      satFat: 6.3
       freeSugar: 0.1
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole trout, cleaned"
-        pct: 55
+        pct: 53
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -144,7 +144,7 @@ nutrition:
     selenium: 81
     niacin: 65
     pantothenicAcid: 51
-    vitE: 43
+    vitE: 40
     vitB6: 38
     phosphorus: 35
     vitC: 23
@@ -158,7 +158,7 @@ nutrition:
     magnesium: 14
     zinc: 10
   processing:
-    minimallyProcessedPct: 99.5
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -166,9 +166,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.051
+    load: 6.052
     ratios:
-      oligos: 5.974
+      oligos: 5.976
       fructose: 0.153
       polyols: 0
       lactose: 0
@@ -183,13 +183,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -49,7 +49,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 shallots
@@ -115,24 +115,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1588
-    energyKj: 6642
-    protein_g: 54.2
+    energyKcal: 1564
+    energyKj: 6544
+    protein_g: 53.4
     fat_g: 108.1
-    satFat_g: 24.7
+    satFat_g: 25.4
     carbs_g: 107.9
     fiber_g: 22.6
     sugar_g: 26.8
     sodium_mg: 794
-    availableCarb_g: 81.7
+    availableCarb_g: 79.8
   glycemic:
     gi: 55
-    gl: 45
+    gl: 44
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 2
@@ -147,37 +147,37 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.9
-    nr: 38.8
-    lim: 10
+    nrf: 29.3
+    nr: 39.6
+    lim: 10.3
     penalties:
-      satFat: 7.8
+      satFat: 8.1
       freeSugar: 0
       sodium: 2.2
     coverage: 0.9
     energySources:
+      - name: "walnuts"
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 23
-      - name: "walnuts"
-        pct: 22
       - name: "whole-wheat flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 438
+    vitK: 437
     manganese: 256
-    copper: 180
+    copper: 181
     selenium: 98
     vitA: 90
     riboflavin: 84
     folate: 83
     phosphorus: 79
     magnesium: 77
+    vitE: 76
     zinc: 74
-    vitE: 70
     vitB6: 70
-    iron: 60
+    iron: 58
     choline: 57
     pantothenicAcid: 55
     thiamin: 54
@@ -188,26 +188,26 @@ nutrition:
     potassium: 39
     vitD: 13
   processing:
-    minimallyProcessedPct: 82.9
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 82.8
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 90.182
+    load: 89.62
     ratios:
       oligos: 43.415
       fructose: 47.707
-      polyols: 20.7
+      polyols: 20.138
       lactose: 0.135
     perServing:
       fructan_g: 8.502
       gos_g: 0.689
       excessFructose_g: 7.156
       lactose_g: 0.135
-      sorbitol_g: 4.14
+      sorbitol_g: 4.028
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -216,7 +216,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -51,21 +51,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 152
-    energyKj: 635
-    protein_g: 4.4
+    energyKcal: 146
+    energyKj: 612
+    protein_g: 4.3
     fat_g: 4.6
     satFat_g: 0.7
-    carbs_g: 24.1
-    fiber_g: 3.5
+    carbs_g: 23.6
+    fiber_g: 3.4
     sugar_g: 2.4
     sodium_mg: 1
-    availableCarb_g: 20.7
+    availableCarb_g: 20.3
   glycemic:
     gi: 63
     gl: 13
@@ -73,7 +73,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -2
@@ -81,27 +81,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30.8
-    nr: 33.1
-    lim: 2.2
+    nrf: 31.1
+    nr: 33.6
+    lim: 2.5
     penalties:
-      satFat: 2.2
+      satFat: 2.5
       freeSugar: 0
       sodium: 0
-    coverage: 1
+    coverage: 0.43
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 36
       - name: "whole-grain durum flour"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -121,25 +121,27 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.659
+    load: 1.664
     ratios:
       oligos: 1.659
       fructose: 0
-      polyols: 0
+      polyols: 0.011
       lactose: 0
     perServing:
       fructan_g: 0.368
       gos_g: 0.104
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

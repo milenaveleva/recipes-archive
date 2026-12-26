@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 150 g marinated artichoke hearts, drained
@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 40 ml lemon juice (1 organic lemon)
@@ -99,7 +99,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp black pepper
@@ -142,27 +142,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 637
-    energyKj: 2666
-    protein_g: 24.5
+    energyKcal: 640
+    energyKj: 2679
+    protein_g: 24.6
     fat_g: 33.2
-    satFat_g: 9.6
-    carbs_g: 67.5
-    fiber_g: 10.4
-    sugar_g: 5.2
-    sodium_mg: 541
-    availableCarb_g: 57.1
+    satFat_g: 9.8
+    carbs_g: 65.9
+    fiber_g: 10.3
+    sugar_g: 5.7
+    sodium_mg: 539
+    availableCarb_g: 55.6
   glycemic:
-    gi: 47
-    gl: 27
+    gi: 46
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -174,17 +174,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.4
-    nr: 39.7
-    lim: 11.3
+    nrf: 29.7
+    nr: 41.1
+    lim: 11.4
     penalties:
-      satFat: 7.5
+      satFat: 7.6
       freeSugar: 0.1
       sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 19
       - name: "mini mozzarella"
@@ -200,19 +200,20 @@ nutrition:
     vitK: 34
     niacin: 33
     magnesium: 33
+    vitE: 32
     vitB12: 32
+    vitC: 31
     riboflavin: 28
-    vitC: 27
-    vitE: 27
     calcium: 26
-    iron: 26
+    iron: 25
     thiamin: 24
     folate: 24
+    vitA: 21
     pantothenicAcid: 20
-    vitA: 18
     vitB6: 17
+    potassium: 10
   processing:
-    minimallyProcessedPct: 73.8
+    minimallyProcessedPct: 74.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -220,16 +221,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.608
+    load: 15.555
     ratios:
-      oligos: 14.904
-      fructose: 1.396
+      oligos: 14.85
+      fructose: 1.4
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 2.399
+      fructan_g: 2.388
       gos_g: 0.656
-      excessFructose_g: 0.209
+      excessFructose_g: 0.21
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
@@ -242,7 +243,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

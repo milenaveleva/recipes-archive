@@ -97,8 +97,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1409
+    energyKcal: 357
+    energyKj: 1493
     protein_g: 30.8
     fat_g: 21.6
     satFat_g: 2.9
@@ -128,19 +128,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.6
-    nr: 75.4
-    lim: 18.9
+    nrf: 52
+    nr: 69.8
+    lim: 17.8
     penalties:
-      satFat: 4.4
-      freeSugar: 3.4
-      sodium: 11.1
+      satFat: 4.1
+      freeSugar: 3.2
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
         pct: 73
       - name: "avocado oil"
-        pct: 18
+        pct: 17
       - name: "honey"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,13 +155,13 @@ nutrition:
     magnesium: 26
     zinc: 26
     thiamin: 23
-    vitE: 22
+    vitE: 17
     riboflavin: 16
     folate: 14
     vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 24
+    minimallyProcessedPct: 23.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -188,9 +188,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

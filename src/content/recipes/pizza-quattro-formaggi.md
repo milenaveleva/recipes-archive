@@ -50,7 +50,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 180 ml lukewarm water
@@ -122,11 +122,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1224
-    energyKj: 5120
-    protein_g: 63
+    energyKcal: 1185
+    energyKj: 4959
+    protein_g: 61.1
     fat_g: 58.4
-    satFat_g: 30.3
+    satFat_g: 30.5
     carbs_g: 112.5
     fiber_g: 17.2
     sugar_g: 3.6
@@ -134,7 +134,7 @@ nutrition:
     availableCarb_g: 95.3
   glycemic:
     gi: 66
-    gl: 62
+    gl: 63
     giBand: medium
     glBand: high
     glBasis: meal
@@ -152,22 +152,22 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 37.1
-    lim: 16.9
+    score: 3
+    band: low
+    nrf: 20.5
+    nr: 38.1
+    lim: 17.6
     penalties:
-      satFat: 12.4
+      satFat: 12.8
       freeSugar: 0.5
-      sodium: 4.1
+      sodium: 4.2
     coverage: 0.88
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 44
       - name: "mozzarella"
         pct: 16
-      - name: "gouda"
+      - name: "gorgonzola"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -189,10 +189,10 @@ nutrition:
     vitB6: 32
     pantothenicAcid: 29
     vitK: 26
-    vitE: 20
+    vitE: 21
     potassium: 16
   processing:
-    minimallyProcessedPct: 54.6
+    minimallyProcessedPct: 53.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -200,15 +200,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.754
+    load: 7.76
     ratios:
-      oligos: 7.126
+      oligos: 7.132
       fructose: 1.228
       polyols: 0
       lactose: 0.028
     perServing:
       fructan_g: 1.606
-      gos_g: 0.529
+      gos_g: 0.531
       excessFructose_g: 0.184
       lactose_g: 0.028
       sorbitol_g: 0
@@ -219,6 +219,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

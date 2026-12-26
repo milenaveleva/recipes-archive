@@ -69,8 +69,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 24
-    energyKj: 101
+    energyKcal: 28
+    energyKj: 118
     protein_g: 0.5
     fat_g: 0.2
     satFat_g: 0.1
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 109.8
-    nr: 123.6
-    lim: 13.7
+    nrf: 92.6
+    nr: 104.3
+    lim: 11.7
     penalties:
-      satFat: 1.1
-      freeSugar: 12.1
-      sodium: 0.5
-    coverage: 1
+      satFat: 1
+      freeSugar: 10.3
+      sodium: 0.4
+    coverage: 0.73
     energySources:
       - name: "lemon juice"
-        pct: 42
+        pct: 50
       - name: "fresh ginger"
-        pct: 26
+        pct: 23
       - name: "fresh turmeric root"
-        pct: 26
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -129,16 +129,16 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.208
+    load: 1.153
     ratios:
       oligos: 0.975
-      fructose: 0.466
+      fructose: 0.356
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.19
       gos_g: 0.005
-      excessFructose_g: 0.07
+      excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -146,7 +146,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

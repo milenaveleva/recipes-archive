@@ -92,18 +92,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 13
-    energyKj: 55
-    protein_g: 0.5
+    energyKcal: 12
+    energyKj: 51
+    protein_g: 0.4
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 2.7
+    carbs_g: 2.6
     fiber_g: 0.9
     sugar_g: 0.8
     sodium_mg: 27
-    availableCarb_g: 1.8
+    availableCarb_g: 1.7
   glycemic:
-    gi: 26
+    gi: 25
     gl: 0
     giBand: low
     glBand: low
@@ -122,27 +122,27 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 140.8
-    nr: 155.9
-    lim: 15.2
+    nrf: 150.9
+    nr: 167.3
+    lim: 16.4
     penalties:
       satFat: 1.1
-      freeSugar: 5.2
-      sodium: 8.9
+      freeSugar: 5.6
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "canned tomato purée"
-        pct: 57
+        pct: 58
       - name: "dried chipotle chillies"
-        pct: 28
-      - name: "distilled white vinegar"
+        pct: 31
+      - name: "honey"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 43.1
+    minimallyProcessedPct: 42
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -169,7 +169,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

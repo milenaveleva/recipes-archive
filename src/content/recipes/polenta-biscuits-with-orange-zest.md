@@ -26,7 +26,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -61,7 +61,7 @@ nutrition:
     energyKj: 287
     protein_g: 1
     fat_g: 3.9
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 7.9
     fiber_g: 0.8
     sugar_g: 2.6
@@ -76,8 +76,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -88,21 +88,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.4
-    nr: 20.7
-    lim: 11.3
+    nrf: 9.6
+    nr: 21.3
+    lim: 11.8
     penalties:
-      satFat: 3.9
+      satFat: 4.4
       freeSugar: 7.4
       sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 29
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -132,6 +132,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

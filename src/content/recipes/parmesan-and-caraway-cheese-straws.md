@@ -29,7 +29,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 40 ml oat milk, unsweetened
@@ -88,11 +88,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 619
-    protein_g: 4.6
+    energyKcal: 146
+    energyKj: 611
+    protein_g: 4.5
     fat_g: 10.2
-    satFat_g: 2.3
+    satFat_g: 2.4
     carbs_g: 9.7
     fiber_g: 1.4
     sugar_g: 0.2
@@ -108,7 +108,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 35.7
-    lim: 14.1
+    nrf: 21.9
+    nr: 36.6
+    lim: 14.7
     penalties:
-      satFat: 7.8
+      satFat: 8.3
       freeSugar: 0
       sodium: 6.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 46
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 29
       - name: "Parmesan"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,8 +141,9 @@ nutrition:
     manganese: 19
     calcium: 16
     selenium: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 83.4
     ultraProcessedPct: 1.2
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -168,6 +169,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

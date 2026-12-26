@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 81
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 80 g shredded coconut, unsweetened
@@ -115,7 +115,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp honey
@@ -129,16 +129,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 869
+    energyKcal: 211
+    energyKj: 884
     protein_g: 5
-    fat_g: 14.8
-    satFat_g: 4.7
-    carbs_g: 17
-    fiber_g: 3.4
+    fat_g: 14.7
+    satFat_g: 4.8
+    carbs_g: 16.7
+    fiber_g: 3.3
     sugar_g: 8.6
     sodium_mg: 26
-    availableCarb_g: 12.6
+    availableCarb_g: 12.4
   glycemic:
     gi: 54
     gl: 7
@@ -146,10 +146,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -160,50 +160,51 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.8
-    nr: 37.1
-    lim: 17.3
+    nrf: 19.2
+    nr: 36.4
+    lim: 17.1
     penalties:
-      satFat: 11.4
-      freeSugar: 5.4
-      sodium: 0.6
+      satFat: 11.3
+      freeSugar: 5.3
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "shredded coconut"
         pct: 16
       - name: "almond flour"
         pct: 15
-      - name: "extra virgin olive oil"
+      - name: "hulled hemp seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 35
-    copper: 26
+    manganese: 41
+    copper: 28
     magnesium: 21
-    vitE: 13
-    phosphorus: 12
+    vitE: 14
+    phosphorus: 14
+    zinc: 10
   processing:
-    minimallyProcessedPct: 89.1
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 89.4
+    ultraProcessedPct: 10.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.604
+    load: 1.621
     ratios:
-      oligos: 1.123
+      oligos: 1.134
       fructose: 0.957
-      polyols: 0
+      polyols: 0.013
       lactose: 0.004
     perServing:
-      fructan_g: 0.206
-      gos_g: 0.099
+      fructan_g: 0.209
+      gos_g: 0.1
       excessFructose_g: 0.144
       lactose_g: 0.004
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -218,9 +219,11 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

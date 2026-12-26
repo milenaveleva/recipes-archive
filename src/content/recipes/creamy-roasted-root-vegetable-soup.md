@@ -117,9 +117,9 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 7.5
+    grams: 6.8
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -134,10 +134,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 212
-    energyKj: 889
+    energyKcal: 209
+    energyKj: 876
     protein_g: 4.2
-    fat_g: 13.1
+    fat_g: 12.9
     satFat_g: 1.5
     carbs_g: 21.7
     fiber_g: 3.9
@@ -166,17 +166,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.2
-    nr: 85.7
-    lim: 17.5
+    nrf: 69.2
+    nr: 87
+    lim: 17.8
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 0.5
-      sodium: 13.4
+      sodium: 13.6
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 28
+        pct: 29
       - name: "plant-based cooking cream"
         pct: 18
       - name: "parsley root"
@@ -195,38 +195,35 @@ nutrition:
     magnesium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 76.2
-    ultraProcessedPct: 17.9
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 18.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.483
+    load: 11.511
     ratios:
-      oligos: 8.968
+      oligos: 8.981
       fructose: 0.73
-      polyols: 4.3
+      polyols: 4.332
       lactose: 0
     perServing:
-      fructan_g: 1.621
-      gos_g: 0.173
+      fructan_g: 1.622
+      gos_g: 0.174
       excessFructose_g: 0.109
       lactose_g: 0
-      sorbitol_g: 0.11
-      mannitol_g: 1.61
+      sorbitol_g: 0.114
+      mannitol_g: 1.619
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

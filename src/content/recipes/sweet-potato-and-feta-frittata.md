@@ -88,9 +88,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 927
-    protein_g: 14.8
+    energyKcal: 218
+    energyKj: 912
+    protein_g: 14.6
     fat_g: 13.3
     satFat_g: 6.1
     carbs_g: 10.6
@@ -119,19 +119,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 55.4
-    lim: 25.5
+    nrf: 30.2
+    nr: 56.1
+    lim: 25.9
     penalties:
-      satFat: 13.8
+      satFat: 14
       freeSugar: 0
-      sodium: 11.7
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 48
       - name: "feta"
-        pct: 30
+        pct: 31
       - name: "sweet potato"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,8 +154,8 @@ nutrition:
     manganese: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 63.1
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 62.9
+    ultraProcessedPct: 6.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -164,7 +164,7 @@ nutrition:
     lowFodmap: true
     load: 0.718
     ratios:
-      oligos: 0.382
+      oligos: 0.381
       fructose: 0.512
       polyols: 0.011
       lactose: 0.008

@@ -85,9 +85,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -131,21 +131,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3011
-    protein_g: 25.7
-    fat_g: 25.8
+    energyKcal: 696
+    energyKj: 2913
+    protein_g: 25.5
+    fat_g: 24.3
     satFat_g: 6.4
-    carbs_g: 104.7
+    carbs_g: 101.1
     fiber_g: 14.5
-    sugar_g: 19.8
-    sodium_mg: 482
-    availableCarb_g: 90.2
+    sugar_g: 19.3
+    sodium_mg: 481
+    availableCarb_g: 86.6
   glycemic:
     gi: 45
-    gl: 41
+    gl: 39
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
@@ -163,21 +163,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.6
-    nr: 33.5
-    lim: 9.9
+    nrf: 24.3
+    nr: 34.5
+    lim: 10.2
     penalties:
-      satFat: 4.4
-      freeSugar: 2.5
-      sodium: 2.9
-    coverage: 1
+      satFat: 4.6
+      freeSugar: 2.6
+      sodium: 3
+    coverage: 0.99
     energySources:
       - name: "whole-wheat orzo"
-        pct: 39
+        pct: 40
       - name: "chickpeas"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -194,15 +194,15 @@ nutrition:
     magnesium: 33
     pantothenicAcid: 32
     iron: 29
-    vitK: 22
+    vitE: 21
+    vitK: 21
     vitC: 20
-    vitE: 20
     vitB12: 18
     calcium: 15
     potassium: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 90.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -210,11 +210,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.296
+    load: 17.122
     ratios:
       oligos: 14.767
       fructose: 4.675
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0.008
     perServing:
       fructan_g: 2.732
@@ -222,7 +222,7 @@ nutrition:
       excessFructose_g: 0.701
       lactose_g: 0.008
       sorbitol_g: 0
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

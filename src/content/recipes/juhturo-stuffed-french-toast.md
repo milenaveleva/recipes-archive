@@ -95,16 +95,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2604
-    protein_g: 33.4
+    energyKcal: 609
+    energyKj: 2548
+    protein_g: 32.8
     fat_g: 37.6
-    satFat_g: 15.4
+    satFat_g: 15.5
     carbs_g: 37.8
     fiber_g: 5.9
     sugar_g: 4.5
@@ -132,13 +132,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13
-    nr: 39.3
-    lim: 26.3
+    nrf: 12.7
+    nr: 39.7
+    lim: 27
     penalties:
-      satFat: 12.3
+      satFat: 12.7
       freeSugar: 1
-      sodium: 13
+      sodium: 13.3
     coverage: 1
     energySources:
       - name: "juhtúró"
@@ -163,7 +163,7 @@ nutrition:
     thiamin: 36
     vitB6: 34
     copper: 34
-    vitE: 33
+    vitE: 31
     vitA: 28
     niacin: 28
     iron: 24
@@ -171,8 +171,8 @@ nutrition:
     magnesium: 20
     potassium: 10
   processing:
-    minimallyProcessedPct: 33.3
-    ultraProcessedPct: 34.2
+    minimallyProcessedPct: 33.8
+    ultraProcessedPct: 33.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

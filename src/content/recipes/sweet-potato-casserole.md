@@ -90,8 +90,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1861
+    energyKcal: 461
+    energyKj: 1927
     protein_g: 5.1
     fat_g: 13.6
     satFat_g: 1.2
@@ -110,7 +110,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -121,21 +121,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.5
-    nr: 47.1
-    lim: 16.6
+    nrf: 29.5
+    nr: 45.5
+    lim: 16
     penalties:
-      satFat: 1.4
-      freeSugar: 14.3
-      sodium: 0.9
+      satFat: 1.3
+      freeSugar: 13.8
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 44
+        pct: 42
       - name: "pecan pieces"
-        pct: 28
+        pct: 29
       - name: "raw honey"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -180,6 +180,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

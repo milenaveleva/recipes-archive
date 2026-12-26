@@ -92,21 +92,21 @@ ingredients:
     item: asparagus spears
     note: ends trimmed
     grams: 256
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: medium
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2153
-    protein_g: 29.1
-    fat_g: 16.4
-    satFat_g: 2.3
-    carbs_g: 74.1
-    fiber_g: 5.7
-    sugar_g: 66.8
+    energyKcal: 549
+    energyKj: 2296
+    protein_g: 28.7
+    fat_g: 16.5
+    satFat_g: 2.4
+    carbs_g: 74.3
+    fiber_g: 5.6
+    sugar_g: 67.2
     sodium_mg: 1476
-    availableCarb_g: 68.4
+    availableCarb_g: 68.6
   glycemic:
     gi: 56
     gl: 38
@@ -116,8 +116,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -127,65 +127,65 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9
-    nr: 48.4
-    lim: 39.5
+    nrf: 8.5
+    nr: 45.6
+    lim: 37
     penalties:
-      satFat: 2.3
-      freeSugar: 24.7
-      sodium: 12.5
+      satFat: 2.2
+      freeSugar: 23.2
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 45
+        pct: 46
       - name: "extra-firm tofu"
         pct: 37
       - name: "sesame oil"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 97
-    calcium: 72
-    copper: 70
-    selenium: 44
+    manganese: 96
+    copper: 81
+    calcium: 73
+    selenium: 48
+    iron: 35
     vitK: 31
-    iron: 30
-    thiamin: 29
-    phosphorus: 29
-    riboflavin: 28
+    phosphorus: 30
+    riboflavin: 29
+    thiamin: 28
     magnesium: 28
-    zinc: 25
+    zinc: 28
     folate: 22
-    vitB6: 20
-    potassium: 17
-    vitC: 15
+    vitB6: 19
+    potassium: 15
+    pantothenicAcid: 13
     niacin: 12
-    pantothenicAcid: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 57.5
-    ultraProcessedPct: 1.2
+    ultraProcessedPct: 1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.864
+    load: 35.852
     ratios:
-      oligos: 13.209
-      fructose: 28.839
-      polyols: 0.421
+      oligos: 12.663
+      fructose: 29.124
+      polyols: 0.396
       lactose: 0
     perServing:
-      fructan_g: 2.508
-      gos_g: 0.276
-      excessFructose_g: 4.326
+      fructan_g: 2.398
+      gos_g: 0.277
+      excessFructose_g: 4.369
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.084
+      mannitol_g: 0.079
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

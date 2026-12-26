@@ -42,7 +42,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 red onion
@@ -157,24 +157,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1865
-    protein_g: 18.7
-    fat_g: 15
-    satFat_g: 3.1
-    carbs_g: 65.8
-    fiber_g: 13.5
-    sugar_g: 13.1
-    sodium_mg: 1183
-    availableCarb_g: 52.1
+    energyKcal: 430
+    energyKj: 1799
+    protein_g: 18.3
+    fat_g: 14.9
+    satFat_g: 3.3
+    carbs_g: 62.3
+    fiber_g: 13.2
+    sugar_g: 12.4
+    sodium_mg: 1182
+    availableCarb_g: 49
   glycemic:
     gi: 44
-    gl: 23
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -1
@@ -189,17 +189,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.3
-    nr: 64.6
-    lim: 15.3
+    nrf: 50.7
+    nr: 66.8
+    lim: 16.1
     penalties:
-      satFat: 3.5
+      satFat: 3.8
       freeSugar: 0.3
-      sodium: 11.5
+      sodium: 12
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 20
+        pct: 21
       - name: "chickpeas"
         pct: 17
       - name: "cannellini beans"
@@ -218,9 +218,9 @@ nutrition:
     potassium: 28
     iron: 27
     magnesium: 26
+    vitE: 25
     niacin: 25
     selenium: 25
-    vitE: 24
     riboflavin: 24
     pantothenicAcid: 24
     zinc: 22
@@ -228,7 +228,7 @@ nutrition:
     calcium: 19
     choline: 12
   processing:
-    minimallyProcessedPct: 82.7
+    minimallyProcessedPct: 81.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -236,24 +236,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.881
+    load: 14.841
     ratios:
-      oligos: 13.113
+      oligos: 13.126
       fructose: 2.141
-      polyols: 1.396
+      polyols: 1.288
       lactose: 0
     perServing:
       fructan_g: 2.384
-      gos_g: 0.567
+      gos_g: 0.569
       excessFructose_g: 0.321
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.263
+      sorbitol_g: 0.043
+      mannitol_g: 0.472
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

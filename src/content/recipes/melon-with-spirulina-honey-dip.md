@@ -65,8 +65,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 204
-    energyKj: 855
+    energyKcal: 224
+    energyKj: 935
     protein_g: 3.2
     fat_g: 0.8
     satFat_g: 0.1
@@ -94,21 +94,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 34.4
-    nr: 52.5
-    lim: 18.1
+    score: 4
+    band: low
+    nrf: 31.4
+    nr: 48
+    lim: 16.5
     penalties:
-      satFat: 0.3
-      freeSugar: 17.4
+      satFat: 0.2
+      freeSugar: 15.9
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "watermelon"
         pct: 66
       - name: "raw honey"
-        pct: 32
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,11 +131,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 69.735
+    load: 64.335
     ratios:
       oligos: 6.863
       fructose: 60.904
-      polyols: 5.4
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.373
@@ -143,7 +143,7 @@ nutrition:
       excessFructose_g: 9.136
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 1.08
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -151,7 +151,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

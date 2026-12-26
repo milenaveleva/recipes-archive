@@ -115,9 +115,9 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the soup and the sandwich
-    grams: 31.5
+    grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -145,16 +145,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 529
-    energyKj: 2213
-    protein_g: 18.8
-    fat_g: 27.1
+    energyKcal: 519
+    energyKj: 2173
+    protein_g: 18.4
+    fat_g: 26.9
     satFat_g: 6.4
-    carbs_g: 56.9
+    carbs_g: 56.5
     fiber_g: 10.8
-    sugar_g: 17.2
+    sugar_g: 16.9
     sodium_mg: 1189
-    availableCarb_g: 45.9
+    availableCarb_g: 45.4
   glycemic:
     gi: 35
     gl: 16
@@ -162,10 +162,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 42
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -177,26 +177,26 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.1
-    nr: 70.3
-    lim: 17.2
+    nrf: 53.4
+    nr: 71
+    lim: 17.6
     penalties:
-      satFat: 6
+      satFat: 6.2
       freeSugar: 1.4
-      sodium: 9.8
+      sodium: 10
     coverage: 1
     energySources:
       - name: "passata"
-        pct: 16
-      - name: "slices cheddar cheese"
         pct: 15
       - name: "plant-based cooking cream"
-        pct: 14
+        pct: 15
+      - name: "slices cheddar cheese"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 79
-    vitE: 74
+    vitE: 71
     manganese: 66
     vitA: 58
     potassium: 51
@@ -214,29 +214,29 @@ nutrition:
     iron: 24
     pantothenicAcid: 23
     calcium: 23
-    choline: 14
+    choline: 13
   processing:
-    minimallyProcessedPct: 37.8
-    ultraProcessedPct: 23.9
+    minimallyProcessedPct: 37.5
+    ultraProcessedPct: 24
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.25
+    load: 14.431
     ratios:
-      oligos: 12.611
+      oligos: 12.623
       fructose: 1.802
-      polyols: 1.45
+      polyols: 1.788
       lactose: 0.026
     perServing:
-      fructan_g: 2.194
-      gos_g: 0.515
+      fructan_g: 2.195
+      gos_g: 0.516
       excessFructose_g: 0.27
       lactose_g: 0.026
-      sorbitol_g: 0
-      mannitol_g: 0.29
+      sorbitol_g: 0.048
+      mannitol_g: 0.667
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -244,7 +244,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -65,7 +65,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil, for greasing the tin
@@ -76,7 +76,7 @@ ingredients:
     note: for greasing the tin
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
@@ -131,21 +131,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2080
-    protein_g: 16.6
+    energyKcal: 469
+    energyKj: 1962
+    protein_g: 16.3
     fat_g: 18
-    satFat_g: 3.1
-    carbs_g: 69.6
-    fiber_g: 10.2
-    sugar_g: 6.8
+    satFat_g: 3.3
+    carbs_g: 65.4
+    fiber_g: 9.8
+    sugar_g: 6.6
     sodium_mg: 252
-    availableCarb_g: 59.5
+    availableCarb_g: 55.6
   glycemic:
-    gi: 70
-    gl: 41
-    giBand: high
-    glBand: high
+    gi: 69
+    gl: 38
+    giBand: medium
+    glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
@@ -161,23 +161,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.6
-    nr: 51.4
-    lim: 5.9
+    score: 7
+    band: high
+    nrf: 47.4
+    nr: 53.8
+    lim: 6.4
     penalties:
-      satFat: 3.1
+      satFat: 3.5
       freeSugar: 0.6
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 39
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 24
       - name: "whole-wheat breadcrumbs"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,8 +193,8 @@ nutrition:
     iron: 27
     magnesium: 26
     phosphorus: 26
-    vitE: 25
     pantothenicAcid: 25
+    vitE: 24
     riboflavin: 22
     folate: 20
     zinc: 20
@@ -202,8 +202,8 @@ nutrition:
     vitA: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 75
-    ultraProcessedPct: 25
+    minimallyProcessedPct: 74.8
+    ultraProcessedPct: 25.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -227,12 +227,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

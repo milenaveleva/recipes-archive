@@ -100,13 +100,13 @@ ingredients:
     note: for the tin
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 993
+    energyKcal: 239
+    energyKj: 999
     protein_g: 6.7
     fat_g: 2.7
     satFat_g: 0.6
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.3
-    nr: 31.8
-    lim: 19.5
+    nrf: 12.2
+    nr: 31.7
+    lim: 19.4
     penalties:
       satFat: 1.3
-      freeSugar: 16.2
+      freeSugar: 16.1
       sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 41
       - name: "honey"
-        pct: 30
+        pct: 32
       - name: "cherries"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,18 +172,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.057
+    load: 12.679
     ratios:
       oligos: 2.065
       fructose: 8.108
-      polyols: 2.917
+      polyols: 3.539
       lactose: 0
     perServing:
       fructan_g: 0.445
       gos_g: 0.11
       excessFructose_g: 1.216
       lactose_g: 0
-      sorbitol_g: 0.583
+      sorbitol_g: 0.708
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -191,7 +191,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

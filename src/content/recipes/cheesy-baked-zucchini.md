@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp dried oregano
@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp garlic powder
@@ -106,16 +106,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1205
-    protein_g: 15.1
-    fat_g: 20
-    satFat_g: 9.7
-    carbs_g: 14.5
-    fiber_g: 3.9
-    sugar_g: 8.4
-    sodium_mg: 265
-    availableCarb_g: 10.3
+    energyKcal: 294
+    energyKj: 1232
+    protein_g: 14.6
+    fat_g: 20.1
+    satFat_g: 9.8
+    carbs_g: 15.7
+    fiber_g: 3.7
+    sugar_g: 9
+    sodium_mg: 264
+    availableCarb_g: 11.7
   glycemic:
     gi: 16
     gl: 2
@@ -126,7 +126,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.1
-    nr: 80
-    lim: 20.8
+    nrf: 60.8
+    nr: 81.4
+    lim: 20.6
     penalties:
-      satFat: 16.8
+      satFat: 16.7
       freeSugar: 0
-      sodium: 4
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 56
+        pct: 54
       - name: "extra virgin olive oil"
         pct: 21
       - name: "zucchini"
@@ -156,25 +156,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 85
+    vitC: 89
     riboflavin: 34
-    vitA: 28
+    vitA: 31
     vitB6: 28
     vitB12: 24
-    vitK: 23
     zinc: 23
     manganese: 23
+    vitK: 22
     calcium: 22
     phosphorus: 22
+    vitE: 18
     folate: 18
     copper: 17
     potassium: 16
-    vitE: 14
     thiamin: 13
     pantothenicAcid: 13
     magnesium: 13
   processing:
-    minimallyProcessedPct: 44.2
+    minimallyProcessedPct: 46.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -182,14 +182,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.893
+    load: 12.891
     ratios:
-      oligos: 10.631
+      oligos: 10.628
       fructose: 4.471
-      polyols: 0.053
+      polyols: 0.054
       lactose: 0
     perServing:
-      fructan_g: 2.056
+      fructan_g: 2.055
       gos_g: 0.07
       excessFructose_g: 0.671
       lactose_g: 0
@@ -203,6 +203,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

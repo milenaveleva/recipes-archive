@@ -51,16 +51,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 922
+    energyKcal: 221
+    energyKj: 923
     protein_g: 5.3
     fat_g: 1.6
     satFat_g: 0.3
-    carbs_g: 48.6
+    carbs_g: 48.3
     fiber_g: 1.8
     sugar_g: 39.1
     sodium_mg: 106
-    availableCarb_g: 44.1
+    availableCarb_g: 43.8
   glycemic:
     gi: 34
     gl: 15
@@ -76,20 +76,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 96.3
-    nr: 134.6
-    lim: 38.3
+    score: 8
+    band: high
+    nrf: 83.1
+    nr: 121.3
+    lim: 38.2
     penalties:
       satFat: 0.7
       freeSugar: 35.5
       sodium: 2.1
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "apples"
         pct: 79
@@ -98,14 +98,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 765
     vitC: 90
     vitA: 74
     manganese: 48
     riboflavin: 39
     copper: 34
     folate: 33
-    vitE: 29
     vitB6: 27
     thiamin: 24
     iron: 23
@@ -123,27 +121,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 90.474
+    load: 92.956
     ratios:
       oligos: 0.183
       fructose: 84.732
-      polyols: 5.651
+      polyols: 8.133
       lactose: 0
     perServing:
       fructan_g: 0.031
       gos_g: 0.006
       excessFructose_g: 12.71
       lactose_g: 0
-      sorbitol_g: 1.13
+      sorbitol_g: 1.627
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

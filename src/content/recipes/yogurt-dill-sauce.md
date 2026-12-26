@@ -77,19 +77,19 @@ nutrition:
     protein_g: 1.4
     fat_g: 1.5
     satFat_g: 0.7
-    carbs_g: 2
+    carbs_g: 2.1
     fiber_g: 0.2
-    sugar_g: 1.5
+    sugar_g: 1.4
     sodium_mg: 74
-    availableCarb_g: 1.8
+    availableCarb_g: 1.9
   glycemic:
-    gi: 27
+    gi: 26
     gl: 0
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 3
@@ -97,24 +97,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
-    nr: 62.3
-    lim: 25.5
+    nrf: 36.5
+    nr: 61.8
+    lim: 25.4
     penalties:
-      satFat: 13.5
+      satFat: 13.4
       freeSugar: 0
-      sodium: 12
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "plain yogurt"
-        pct: 81
+        pct: 80
       - name: "plus 1 tsp Dijon mustard"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,7 +148,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

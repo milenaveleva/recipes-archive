@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 73 g brown rice flour
@@ -80,19 +80,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2790
+    energyKcal: 654
+    energyKj: 2736
     protein_g: 21.4
     fat_g: 31
-    satFat_g: 9.6
-    carbs_g: 78.2
+    satFat_g: 9.9
+    carbs_g: 75.1
     fiber_g: 5.3
     sugar_g: 5.1
-    sodium_mg: 290
-    availableCarb_g: 72.9
+    sodium_mg: 289
+    availableCarb_g: 69.8
   glycemic:
     gi: 52
-    gl: 38
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -111,26 +111,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 24.8
-    lim: 9.1
+    nrf: 16
+    nr: 25.5
+    lim: 9.5
     penalties:
-      satFat: 7.2
+      satFat: 7.6
       freeSugar: 0
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat elbow macaroni"
-        pct: 43
+        pct: 41
       - name: "sharp cheddar cheese"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 29
-    vitE: 25
+    vitE: 27
     calcium: 22
     magnesium: 22
     selenium: 21
@@ -140,8 +140,8 @@ nutrition:
     vitA: 14
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 69.2
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 68.4
+    ultraProcessedPct: 8.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:

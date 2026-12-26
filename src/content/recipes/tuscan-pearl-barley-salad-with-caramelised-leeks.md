@@ -79,9 +79,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
@@ -89,7 +89,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 41.1
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 20 ml balsamic vinegar
@@ -121,19 +121,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2592
-    protein_g: 16.8
-    fat_g: 30.2
-    satFat_g: 5.5
-    carbs_g: 75.1
-    fiber_g: 8.9
-    sugar_g: 6.4
+    energyKcal: 610
+    energyKj: 2554
+    protein_g: 16.4
+    fat_g: 30.4
+    satFat_g: 5.8
+    carbs_g: 74.2
+    fiber_g: 12.7
+    sugar_g: 6.3
     sodium_mg: 582
-    availableCarb_g: 66.2
+    availableCarb_g: 61.5
   glycemic:
     gi: 59
-    gl: 39
+    gl: 36
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -153,19 +153,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 31.8
-    lim: 8.6
+    nrf: 25.1
+    nr: 34.1
+    lim: 9
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0.1
       sodium: 4.1
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 43
+        pct: 41
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,8 +179,8 @@ nutrition:
     vitB6: 32
     magnesium: 27
     phosphorus: 26
-    iron: 24
-    vitE: 22
+    iron: 23
+    vitE: 21
     calcium: 20
     thiamin: 19
     zinc: 19
@@ -191,7 +191,7 @@ nutrition:
     riboflavin: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 90.7
+    minimallyProcessedPct: 90.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -199,17 +199,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.544
+    load: 31.595
     ratios:
-      oligos: 30.349
+      oligos: 30.353
       fructose: 2.37
-      polyols: 0
-      lactose: 0.019
+      polyols: 0.001
+      lactose: 0.113
     perServing:
       fructan_g: 6.492
-      gos_g: 0.235
+      gos_g: 0.236
       excessFructose_g: 0.355
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -219,7 +219,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

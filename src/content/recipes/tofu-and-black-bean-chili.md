@@ -52,7 +52,7 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp vegetable broth
@@ -204,19 +204,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1653
-    protein_g: 34.1
+    energyKcal: 404
+    energyKj: 1692
+    protein_g: 33.9
     fat_g: 16
-    satFat_g: 2.2
-    carbs_g: 37.7
+    satFat_g: 2.3
+    carbs_g: 37.2
     fiber_g: 12.1
     sugar_g: 11.8
     sodium_mg: 694
-    availableCarb_g: 25.6
+    availableCarb_g: 25.1
   glycemic:
     gi: 26
-    gl: 7
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
@@ -234,28 +234,28 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 9
-    band: excellent
-    nrf: 86.4
-    nr: 98.4
-    lim: 12
+    score: 8
+    band: high
+    nrf: 84.3
+    nr: 96.1
+    lim: 11.8
     penalties:
       satFat: 4.1
       freeSugar: 0.3
-      sodium: 7.6
+      sodium: 7.5
     coverage: 0.69
     energySources:
       - name: "extra-firm tofu"
-        pct: 49
+        pct: 51
       - name: "black beans"
-        pct: 19
-      - name: "red onion"
-        pct: 6
+        pct: 17
+      - name: "canned diced tomatoes"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    copper: 100
     manganese: 100
-    copper: 99
     calcium: 81
     thiamin: 71
     vitC: 55
@@ -268,13 +268,13 @@ nutrition:
     potassium: 29
     vitB6: 25
     riboflavin: 24
-    vitE: 20
+    vitE: 21
     niacin: 18
     pantothenicAcid: 17
     vitK: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 41.2
+    minimallyProcessedPct: 38
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -282,16 +282,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.04
+    load: 20.054
     ratios:
-      oligos: 19.326
-      fructose: 1.279
-      polyols: 0.148
+      oligos: 19.335
+      fructose: 1.289
+      polyols: 0.149
       lactose: 0
     perServing:
       fructan_g: 3.488
-      gos_g: 0.652
-      excessFructose_g: 0.192
+      gos_g: 0.654
+      excessFructose_g: 0.193
       lactose_g: 0
       sorbitol_g: 0.03
       mannitol_g: 0

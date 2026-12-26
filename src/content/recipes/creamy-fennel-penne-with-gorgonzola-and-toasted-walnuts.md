@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -93,27 +93,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 669
-    energyKj: 2798
-    protein_g: 26.1
+    energyKcal: 662
+    energyKj: 2772
+    protein_g: 25.6
     fat_g: 35.6
-    satFat_g: 10.6
-    carbs_g: 68.1
+    satFat_g: 10.8
+    carbs_g: 65.6
     fiber_g: 11.4
-    sugar_g: 5.6
+    sugar_g: 5.4
     sodium_mg: 472
-    availableCarb_g: 56.7
+    availableCarb_g: 54.1
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -125,11 +125,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.8
-    nr: 33.9
-    lim: 11
+    nrf: 22.6
+    nr: 33.8
+    lim: 11.2
     penalties:
-      satFat: 7.9
+      satFat: 8.1
       freeSugar: 0
       sodium: 3.1
     coverage: 0.9
@@ -157,14 +157,14 @@ nutrition:
     thiamin: 24
     vitB6: 22
     folate: 22
-    iron: 18
-    vitE: 17
+    iron: 17
+    vitE: 16
     vitA: 15
     potassium: 14
     vitB12: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 76
+    minimallyProcessedPct: 75.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -172,17 +172,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.802
+    load: 2.84
     ratios:
       oligos: 2.464
       fructose: 0.344
       polyols: 0.317
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 0.459
       gos_g: 0.115
       excessFructose_g: 0.052
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0.063
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -198,16 +198,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 485
-    energyKj: 2030
+    energyKcal: 499
+    energyKj: 2088
     protein_g: 29.5
     fat_g: 25.9
     satFat_g: 3.6
-    carbs_g: 41.6
+    carbs_g: 40.7
     fiber_g: 7.5
     sugar_g: 12.3
     sodium_mg: 549
-    availableCarb_g: 34.1
+    availableCarb_g: 33.2
   glycemic:
     gi: 42
     gl: 14
@@ -215,43 +215,43 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 7
     band: high
-    nrf: 49.6
-    nr: 60.9
-    lim: 11.4
+    nrf: 48.2
+    nr: 59.2
+    lim: 11
     penalties:
-      satFat: 3.7
-      freeSugar: 2.7
-      sodium: 4.9
+      satFat: 3.6
+      freeSugar: 2.6
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 34
+        pct: 35
       - name: "dry-roasted peanuts"
-        pct: 21
+        pct: 22
       - name: "brown rice vermicelli"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 91
     copper: 90
     calcium: 66
-    selenium: 40
+    selenium: 42
     vitA: 39
     thiamin: 38
     phosphorus: 33
@@ -268,7 +268,7 @@ nutrition:
     potassium: 15
     vitE: 14
   processing:
-    minimallyProcessedPct: 64.7
+    minimallyProcessedPct: 63.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -276,19 +276,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.229
+    load: 7.595
     ratios:
-      oligos: 5.572
-      fructose: 2.807
-      polyols: 0.508
+      oligos: 5.576
+      fructose: 2.81
+      polyols: 1.228
       lactose: 0
     perServing:
-      fructan_g: 0.976
+      fructan_g: 0.977
       gos_g: 0.324
       excessFructose_g: 0.421
       lactose_g: 0
-      sorbitol_g: 0.019
-      mannitol_g: 0.083
+      sorbitol_g: 0.063
+      mannitol_g: 0.428
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -301,7 +301,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

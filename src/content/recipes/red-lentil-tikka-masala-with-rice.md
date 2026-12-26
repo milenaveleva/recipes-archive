@@ -150,19 +150,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2394
-    protein_g: 16.4
-    fat_g: 13.6
-    satFat_g: 1.8
-    carbs_g: 99.8
-    fiber_g: 11.1
-    sugar_g: 14
+    energyKcal: 541
+    energyKj: 2264
+    protein_g: 15.8
+    fat_g: 13.3
+    satFat_g: 1.7
+    carbs_g: 94.8
+    fiber_g: 10.7
+    sugar_g: 13.3
     sodium_mg: 319
-    availableCarb_g: 88.7
+    availableCarb_g: 84
   glycemic:
     gi: 56
-    gl: 50
+    gl: 47
     giBand: medium
     glBand: high
     glBasis: meal
@@ -182,19 +182,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.9
-    nr: 54.9
-    lim: 4
+    nrf: 53.4
+    nr: 57.6
+    lim: 4.1
     penalties:
-      satFat: 1.5
+      satFat: 1.6
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 51
+        pct: 50
       - name: "plant-based cooking cream"
-        pct: 18
+        pct: 19
       - name: "red lentils"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -219,27 +219,27 @@ nutrition:
     folate: 19
     riboflavin: 17
   processing:
-    minimallyProcessedPct: 74.8
-    ultraProcessedPct: 17.7
+    minimallyProcessedPct: 72.6
+    ultraProcessedPct: 18.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.188
+    load: 9.658
     ratios:
-      oligos: 7.259
+      oligos: 7.265
       fructose: 3.352
-      polyols: 0.506
+      polyols: 1.434
       lactose: 0
     perServing:
-      fructan_g: 1.076
+      fructan_g: 1.077
       gos_g: 0.469
       excessFructose_g: 0.503
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.1
+      sorbitol_g: 0.055
+      mannitol_g: 0.519
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

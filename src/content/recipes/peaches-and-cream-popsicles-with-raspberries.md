@@ -74,7 +74,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 58
-    energyKj: 241
+    energyKj: 244
     protein_g: 3.2
     fat_g: 1.7
     satFat_g: 0.7
@@ -104,21 +104,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.4
-    nr: 45
-    lim: 19.6
+    nrf: 25
+    nr: 44.4
+    lim: 19.3
     penalties:
       satFat: 6.4
-      freeSugar: 12.3
+      freeSugar: 12.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "thick plain yogurt"
-        pct: 52
+        pct: 51
       - name: "yellow peaches"
-        pct: 20
+        pct: 21
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -132,17 +132,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.549
+    load: 2.763
     ratios:
       oligos: 0.552
       fructose: 1.533
       polyols: 0.341
-      lactose: 0.799
+      lactose: 1.225
     perServing:
       fructan_g: 0.11
       gos_g: 0
       excessFructose_g: 0.23
-      lactose_g: 0.799
+      lactose_g: 1.225
       sorbitol_g: 0.09
       mannitol_g: 0.046
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -204,19 +204,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 633
-    energyKj: 2648
-    protein_g: 20.2
+    energyKcal: 610
+    energyKj: 2553
+    protein_g: 20
     fat_g: 2.6
     satFat_g: 0.4
-    carbs_g: 137.5
+    carbs_g: 136.1
     fiber_g: 19.1
-    sugar_g: 13
+    sugar_g: 12.8
     sodium_mg: 458
-    availableCarb_g: 118.3
+    availableCarb_g: 117
   glycemic:
     gi: 68
-    gl: 80
+    gl: 79
     giBand: medium
     glBand: high
     glBasis: meal
@@ -236,19 +236,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.5
-    nr: 64.5
-    lim: 4
+    nrf: 62.7
+    nr: 66.8
+    lim: 4.1
     penalties:
       satFat: 0.3
       freeSugar: 0.5
-      sodium: 3.1
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "russet potatoes"
         pct: 67
       - name: "kidney beans"
-        pct: 15
+        pct: 14
       - name: "arrowroot flour"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -269,19 +269,19 @@ nutrition:
     folate: 35
     zinc: 26
     riboflavin: 21
-    choline: 19
+    choline: 18
     vitE: 14
     calcium: 12
   processing:
-    minimallyProcessedPct: 91.3
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 90.9
+    ultraProcessedPct: 3.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.562
+    load: 12.563
     ratios:
       oligos: 11.8
       fructose: 1.502
@@ -298,7 +298,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 32 g spring onion greens, chopped
@@ -124,24 +124,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 176
-    energyKj: 737
-    protein_g: 9.1
-    fat_g: 5.8
-    satFat_g: 1
-    carbs_g: 24.9
-    fiber_g: 3
-    sugar_g: 7.6
+    energyKcal: 167
+    energyKj: 699
+    protein_g: 7.5
+    fat_g: 5.7
+    satFat_g: 1.1
+    carbs_g: 22.8
+    fiber_g: 2.8
+    sugar_g: 7.1
     sodium_mg: 706
-    availableCarb_g: 21.9
+    availableCarb_g: 20.1
   glycemic:
-    gi: 55
-    gl: 12
+    gi: 54
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 2
@@ -149,7 +149,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -157,19 +157,19 @@ nutrition:
     score: 6
     band: moderate
     nrf: 39.7
-    nr: 61.7
-    lim: 22.1
+    nr: 63.2
+    lim: 23.5
     penalties:
-      satFat: 2.9
-      freeSugar: 1.8
-      sodium: 17.4
+      satFat: 3.2
+      freeSugar: 1.9
+      sodium: 18.4
     coverage: 1
     energySources:
-      - name: "waxy potatoes"
-        pct: 25
       - name: "fresh sweet corn"
-        pct: 24
+        pct: 26
       - name: "olive oil"
+        pct: 24
+      - name: "waxy potatoes"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -183,10 +183,10 @@ nutrition:
     potassium: 13
     niacin: 12
     manganese: 12
+    vitE: 11
     pantothenicAcid: 11
-    vitE: 10
   processing:
-    minimallyProcessedPct: 93.8
+    minimallyProcessedPct: 93.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -194,15 +194,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.557
+    load: 3.564
     ratios:
-      oligos: 2.557
+      oligos: 2.564
       fructose: 0.848
       polyols: 1.152
       lactose: 0
     perServing:
       fructan_g: 0.473
-      gos_g: 0.038
+      gos_g: 0.04
       excessFructose_g: 0.127
       lactose_g: 0
       sorbitol_g: 0.23
@@ -212,8 +212,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

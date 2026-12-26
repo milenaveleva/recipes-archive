@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 783
+    energyKcal: 193
+    energyKj: 808
     protein_g: 5.5
     fat_g: 12.6
     satFat_g: 1.6
@@ -90,32 +90,32 @@ nutrition:
     measuredGiPct: 52
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 56.4
-    lim: 14.9
+    nrf: 40.2
+    nr: 54.6
+    lim: 14.4
     penalties:
-      satFat: 4.2
-      freeSugar: 6.1
-      sodium: 4.5
+      satFat: 4.1
+      freeSugar: 6
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "almond butter"
-        pct: 52
+        pct: 53
       - name: "almond milk"
         pct: 21
-      - name: "cocoa powder"
-        pct: 11
+      - name: "honey"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -128,19 +128,19 @@ nutrition:
     iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 78.7
-    ultraProcessedPct: 21.3
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 20.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.789
+    load: 2.79
     ratios:
       oligos: 0.722
       fructose: 2.428
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.157
@@ -159,6 +159,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

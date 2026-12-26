@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 150 g leek, white part, chopped
@@ -49,7 +49,7 @@ ingredients:
     item: strawberries
     note: hulled and chopped
     grams: 455
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 480 ml ketchup
@@ -116,16 +116,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 213
+    energyKcal: 50
+    energyKj: 208
     protein_g: 0.3
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 10.7
+    carbs_g: 10.5
     fiber_g: 0.4
     sugar_g: 8.4
-    sodium_mg: 142
-    availableCarb_g: 10.2
+    sodium_mg: 144
+    availableCarb_g: 10.1
   glycemic:
     gi: 59
     gl: 6
@@ -133,56 +133,58 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 61
   nutriScore:
     grade: C
-    points: 9
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 5.6
-    nr: 44.3
-    lim: 38.7
+    nrf: 12.7
+    nr: 54.2
+    lim: 41.5
     penalties:
-      satFat: 1
-      freeSugar: 25.6
-      sodium: 12.1
+      satFat: 1.1
+      freeSugar: 27.8
+      sodium: 12.6
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 40
+        pct: 44
       - name: "ketchup"
-        pct: 20
+        pct: 16
       - name: "garlic-infused olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 13
   processing:
-    minimallyProcessedPct: 69.5
-    ultraProcessedPct: 8.2
-    band: moderately-processed
+    minimallyProcessedPct: 73
+    ultraProcessedPct: 8.4
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.868
+    load: 3.456
     ratios:
-      oligos: 1.685
-      fructose: 3.026
+      oligos: 1.721
+      fructose: 2.595
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.324
-      gos_g: 0.013
-      excessFructose_g: 0.454
+      fructan_g: 0.327
+      gos_g: 0.018
+      excessFructose_g: 0.389
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,6 +198,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

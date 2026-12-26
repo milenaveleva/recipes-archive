@@ -124,24 +124,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
+    energyKcal: 413
     energyKj: 1726
-    protein_g: 15.9
-    fat_g: 29.2
+    protein_g: 14.8
+    fat_g: 28.8
     satFat_g: 4.5
-    carbs_g: 28.6
-    fiber_g: 9.7
-    sugar_g: 13.8
+    carbs_g: 28.9
+    fiber_g: 10.3
+    sugar_g: 13.5
     sodium_mg: 403
-    availableCarb_g: 18.7
+    availableCarb_g: 18.4
   glycemic:
-    gi: 35
-    gl: 6
+    gi: 36
+    gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -4
@@ -149,7 +149,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
@@ -157,20 +157,20 @@ nutrition:
     score: 6
     band: moderate
     nrf: 45.4
-    nr: 59.6
+    nr: 59.5
     lim: 14.1
     penalties:
-      satFat: 5.5
+      satFat: 5.4
       freeSugar: 4.4
       sodium: 4.2
     coverage: 1
     energySources:
       - name: "toasted sesame oil"
-        pct: 29
+        pct: 30
       - name: "frozen shelled edamame"
-        pct: 27
+        pct: 24
       - name: "avocado"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -193,7 +193,7 @@ nutrition:
     niacin: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -201,31 +201,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.686
+    load: 8.044
     ratios:
-      oligos: 2.739
-      fructose: 5.729
-      polyols: 0.54
+      oligos: 2.741
+      fructose: 5.696
+      polyols: 0.93
       lactose: 0.095
     perServing:
       fructan_g: 0.269
       gos_g: 0.429
-      excessFructose_g: 0.859
+      excessFructose_g: 0.854
       lactose_g: 0.095
-      sorbitol_g: 0.18
-      mannitol_g: 0.036
+      sorbitol_g: 0.185
+      mannitol_g: 0.187
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

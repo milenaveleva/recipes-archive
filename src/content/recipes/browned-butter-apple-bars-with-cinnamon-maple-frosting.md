@@ -23,7 +23,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 182 g brown rice flour
@@ -113,11 +113,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 726
+    energyKcal: 179
+    energyKj: 749
     protein_g: 1.3
     fat_g: 8.7
-    satFat_g: 1.3
+    satFat_g: 1.4
     carbs_g: 24.3
     fiber_g: 0.8
     sugar_g: 14.6
@@ -144,25 +144,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.7
-    nr: 13.7
-    lim: 19.3
+    nrf: -5.4
+    nr: 13.8
+    lim: 19.1
     penalties:
-      satFat: 3.7
-      freeSugar: 15.2
+      satFat: 4
+      freeSugar: 14.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 40
       - name: "honey"
-        pct: 28
+        pct: 30
       - name: "brown rice flour"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -172,29 +173,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.664
+    load: 8.749
     ratios:
       oligos: 0.027
       fructose: 8.463
-      polyols: 0.188
+      polyols: 0.272
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0.008
       excessFructose_g: 1.269
       lactose_g: 0
-      sorbitol_g: 0.038
+      sorbitol_g: 0.054
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

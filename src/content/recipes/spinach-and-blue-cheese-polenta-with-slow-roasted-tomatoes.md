@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 455 g baby plum tomatoes, halved lengthways
@@ -67,7 +67,7 @@ ingredients:
     item: olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 55 g Parmesan, finely grated
@@ -90,18 +90,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 685
-    protein_g: 6.4
+    energyKcal: 162
+    energyKj: 676
+    protein_g: 6.2
     fat_g: 9.6
-    satFat_g: 3.4
-    carbs_g: 14.4
-    fiber_g: 2.3
+    satFat_g: 3.5
+    carbs_g: 13.7
+    fiber_g: 2.2
     sugar_g: 1.6
     sodium_mg: 458
-    availableCarb_g: 12.1
+    availableCarb_g: 11.5
   glycemic:
-    gi: 49
+    gi: 48
     gl: 6
     giBand: low
     glBand: low
@@ -121,17 +121,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 67.2
-    lim: 22.7
+    nrf: 44.8
+    nr: 68.1
+    lim: 23.3
     penalties:
-      satFat: 10.4
+      satFat: 10.8
       freeSugar: 0.2
-      sodium: 12.2
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "polenta"
-        pct: 30
+        pct: 29
       - name: "blue cheese"
         pct: 21
       - name: "garlic-infused olive oil"
@@ -149,7 +149,7 @@ nutrition:
     calcium: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 66.7
+    minimallyProcessedPct: 66.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -157,17 +157,17 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.985
+    load: 1.003
     ratios:
-      oligos: 0.798
+      oligos: 0.801
       fructose: 0.369
       polyols: 0
-      lactose: 0.006
+      lactose: 0.035
     perServing:
       fructan_g: 0.153
-      gos_g: 0.006
+      gos_g: 0.007
       excessFructose_g: 0.055
-      lactose_g: 0.006
+      lactose_g: 0.035
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -175,7 +175,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

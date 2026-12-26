@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 184
     milliliters: 199.6218
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground white pepper
@@ -76,15 +76,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1196
+    energyKcal: 290
+    energyKj: 1215
     protein_g: 0.5
     fat_g: 30.7
-    satFat_g: 4.2
+    satFat_g: 4.8
     carbs_g: 3.3
     fiber_g: 0.6
     sugar_g: 1.3
-    sodium_mg: 3
+    sodium_mg: 2
     availableCarb_g: 2.7
   glycemic:
     gi: 58
@@ -96,23 +96,23 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 1
     band: poor
-    nrf: 8
-    nr: 15.6
-    lim: 7.6
+    nrf: 8.3
+    nr: 16.7
+    lim: 8.4
     penalties:
-      satFat: 7.4
+      satFat: 8.2
       freeSugar: 0.1
       sodium: 0
     coverage: 1
@@ -122,8 +122,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 30
-    vitK: 24
+    vitE: 34
+    vitK: 23
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -152,11 +152,9 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

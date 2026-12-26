@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 512
-    energyKj: 2141
+    energyKcal: 528
+    energyKj: 2209
     protein_g: 5.4
     fat_g: 17.2
     satFat_g: 6.8
@@ -123,27 +123,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 18.3
-    nr: 26.2
-    lim: 8
+    nrf: 17.7
+    nr: 25.4
+    lim: 7.7
     penalties:
-      satFat: 6.6
+      satFat: 6.4
       freeSugar: 1.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 27
+        pct: 26
       - name: "raisins"
-        pct: 23
+        pct: 25
       - name: "walnuts"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,18 +167,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 79.872
+    load: 81.704
     ratios:
       oligos: 1.097
       fructose: 74.823
-      polyols: 4.501
+      polyols: 6.333
       lactose: 0
     perServing:
       fructan_g: 0.202
       gos_g: 0.067
       excessFructose_g: 11.223
       lactose_g: 0
-      sorbitol_g: 0.9
+      sorbitol_g: 1.267
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

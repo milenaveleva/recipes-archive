@@ -28,10 +28,11 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for frying
-    grams: 70
+    grams: 243
     milliliters: 266.1624
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
+    eatenFraction: 0.41
     cooking: fried
   - raw: 100 g whole-wheat flour
     quantity: 100
@@ -86,15 +87,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 530
-    energyKj: 2218
-    protein_g: 15.8
-    fat_g: 23.5
-    satFat_g: 4.2
+    energyKcal: 586
+    energyKj: 2453
+    protein_g: 15.7
+    fat_g: 30.9
+    satFat_g: 5.6
     carbs_g: 65.5
     fiber_g: 8.3
     sugar_g: 3.3
-    sodium_mg: 97
+    sodium_mg: 96
     availableCarb_g: 57.2
   glycemic:
     gi: 75
@@ -105,8 +106,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -118,21 +119,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
-    nr: 41.2
-    lim: 4.8
+    nrf: 32.3
+    nr: 37.8
+    lim: 5.5
     penalties:
-      satFat: 4
+      satFat: 4.8
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
-      - name: "floury potatoes"
-        pct: 36
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 38
+      - name: "floury potatoes"
+        pct: 32
       - name: "whole-wheat flour"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -145,19 +146,19 @@ nutrition:
     pantothenicAcid: 29
     phosphorus: 28
     potassium: 27
+    vitE: 26
     riboflavin: 25
     thiamin: 24
     niacin: 24
     iron: 24
     magnesium: 24
-    vitE: 22
     zinc: 21
-    vitK: 16
+    vitK: 19
     vitB12: 16
     folate: 14
   processing:
-    minimallyProcessedPct: 97.9
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 1.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -181,7 +182,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -79,7 +79,7 @@ ingredients:
     note: soft
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground vanilla
@@ -108,7 +108,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 87.8
     milliliters: 96.1142
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 53 g honey
@@ -161,11 +161,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 617
-    energyKj: 2580
+    energyKcal: 609
+    energyKj: 2546
     protein_g: 13.1
     fat_g: 32.8
-    satFat_g: 8.1
+    satFat_g: 8.5
     carbs_g: 69.6
     fiber_g: 9
     sugar_g: 21.5
@@ -186,37 +186,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 26.1
-    lim: 13.4
+    nrf: 12.9
+    nr: 26.8
+    lim: 13.9
     penalties:
-      satFat: 6.6
+      satFat: 7
       freeSugar: 6.6
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "dark chocolate"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 114
-    copper: 75
+    copper: 76
     selenium: 37
     magnesium: 32
+    vitE: 29
     zinc: 29
     iron: 28
-    vitE: 26
     phosphorus: 26
     thiamin: 25
     niacin: 22
@@ -227,8 +227,8 @@ nutrition:
     folate: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 82.4
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 82.7
+    ultraProcessedPct: 17.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

@@ -47,8 +47,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 765
+    energyKcal: 201
+    energyKj: 841
     protein_g: 2.8
     fat_g: 0.7
     satFat_g: 0.1
@@ -72,20 +72,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9
-    nr: 54.1
-    lim: 45.1
+    nrf: 7.4
+    nr: 48.5
+    lim: 41
     penalties:
       satFat: 0.2
-      freeSugar: 44.8
+      freeSugar: 40.7
       sodium: 0.1
-    coverage: 1
+    coverage: 0.07
     energySources:
       - name: "seedless watermelon flesh"
         pct: 71
@@ -111,11 +111,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 67.126
+    load: 61.78
     ratios:
       oligos: 6.804
       fructose: 58.378
-      polyols: 5.346
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.361
@@ -123,13 +123,14 @@ nutrition:
       excessFructose_g: 8.757
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 1.069
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

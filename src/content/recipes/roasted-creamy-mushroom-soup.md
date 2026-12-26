@@ -74,7 +74,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: freshly ground black pepper to taste
@@ -98,7 +98,7 @@ ingredients:
     item: butter beans
     note: dry
     grams: 81
-    fdcId: 175202
+    fdcId: 174252
     matchConfidence: medium
     cooking: boiled
   - raw: 1 ½ tbsp white miso
@@ -141,75 +141,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1570
+    energyKcal: 395
+    energyKj: 1652
     protein_g: 17.3
     fat_g: 19.1
-    satFat_g: 3.2
-    carbs_g: 42.4
-    fiber_g: 7.2
-    sugar_g: 10.2
-    sodium_mg: 716
-    availableCarb_g: 35.1
+    satFat_g: 3.3
+    carbs_g: 42.5
+    fiber_g: 8
+    sugar_g: 11.2
+    sodium_mg: 719
+    availableCarb_g: 34.5
   glycemic:
-    gi: 32
-    gl: 11
+    gi: 35
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 21
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
     score: 5
     band: moderate
     nrf: 35.2
-    nr: 48
-    lim: 12.9
+    nr: 47.6
+    lim: 12.4
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 0.3
-      sodium: 8.3
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "cashews"
         pct: 39
+      - name: "cremini mushrooms"
+        pct: 15
       - name: "olive oil"
-        pct: 16
-      - name: "butter beans"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 215
-    selenium: 125
+    copper: 211
+    selenium: 123
     riboflavin: 89
-    pantothenicAcid: 72
-    manganese: 61
-    niacin: 56
-    zinc: 45
-    phosphorus: 42
+    pantothenicAcid: 74
+    manganese: 60
+    niacin: 57
+    zinc: 44
+    phosphorus: 43
+    vitB6: 38
     thiamin: 37
-    vitB6: 37
-    potassium: 34
-    magnesium: 32
+    magnesium: 35
+    potassium: 35
     folate: 26
-    iron: 25
+    iron: 26
     vitK: 14
-    choline: 13
+    choline: 14
+    vitE: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 94
+    minimallyProcessedPct: 94.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,19 +218,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.422
+    load: 36.122
     ratios:
-      oligos: 27.98
+      oligos: 30.357
       fructose: 0.843
-      polyols: 10.041
+      polyols: 10.686
       lactose: 0
     perServing:
-      fructan_g: 4.986
-      gos_g: 1.067
+      fructan_g: 4.949
+      gos_g: 1.816
       excessFructose_g: 0.127
       lactose_g: 0
-      sorbitol_g: 0.209
-      mannitol_g: 3.808
+      sorbitol_g: 0.208
+      mannitol_g: 4.066
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -242,7 +243,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

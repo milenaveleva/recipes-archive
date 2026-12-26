@@ -57,24 +57,24 @@ ingredients:
     item: lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1165
+    energyKcal: 307
+    energyKj: 1285
     protein_g: 0.6
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 76.2
+    carbs_g: 76.1
     fiber_g: 0.6
-    sugar_g: 72.2
+    sugar_g: 72
     sodium_mg: 4
-    availableCarb_g: 75.6
+    availableCarb_g: 75.4
   glycemic:
     gi: 58
-    gl: 44
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: portion
@@ -93,19 +93,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -33.3
-    nr: 18.4
-    lim: 51.7
+    nrf: -30.3
+    nr: 16.6
+    lim: 46.9
     penalties:
       satFat: 0.1
-      freeSugar: 51.6
+      freeSugar: 46.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 93
+        pct: 91
       - name: "lemon juice"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -119,16 +119,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.121
+    load: 30.11
     ratios:
-      oligos: 0.157
-      fructose: 30.043
+      oligos: 0.153
+      fructose: 30.034
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.031
       gos_g: 0
-      excessFructose_g: 4.506
+      excessFructose_g: 4.505
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -138,7 +138,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

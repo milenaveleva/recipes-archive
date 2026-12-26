@@ -71,16 +71,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1017
-    protein_g: 11.1
+    energyKcal: 240
+    energyKj: 1004
+    protein_g: 10.9
     fat_g: 18.2
     satFat_g: 6.6
-    carbs_g: 8.6
+    carbs_g: 8.2
     fiber_g: 0.3
     sugar_g: 0.4
     sodium_mg: 572
-    availableCarb_g: 8.3
+    availableCarb_g: 7.9
   glycemic:
     gi: 34
     gl: 3
@@ -96,19 +96,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 12
-    nr: 35.9
-    lim: 23.8
+    nrf: 10
+    nr: 34.2
+    lim: 24.1
     penalties:
-      satFat: 13.6
+      satFat: 13.8
       freeSugar: 0
-      sodium: 10.2
+      sodium: 10.4
     coverage: 0.93
     energySources:
       - name: "grated cheese"
@@ -116,15 +116,15 @@ nutrition:
       - name: "eggs"
         pct: 29
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 33
     vitB12: 24
     choline: 23
-    vitE: 22
     riboflavin: 22
+    vitE: 18
     phosphorus: 17
     vitK: 14
     calcium: 14
@@ -132,7 +132,7 @@ nutrition:
     pantothenicAcid: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 67.7
+    minimallyProcessedPct: 67.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -140,15 +140,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.906
+    load: 1.913
     ratios:
-      oligos: 1.877
+      oligos: 1.884
       fructose: 0.059
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.366
-      gos_g: 0.009
+      gos_g: 0.01
       excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0
@@ -157,7 +157,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

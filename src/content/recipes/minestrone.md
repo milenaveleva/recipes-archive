@@ -40,7 +40,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -158,30 +158,30 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1789
-    protein_g: 17.1
+    energyKcal: 414
+    energyKj: 1734
+    protein_g: 16.7
     fat_g: 14.5
-    satFat_g: 2.6
-    carbs_g: 63.1
-    fiber_g: 11.6
-    sugar_g: 12.1
+    satFat_g: 2.8
+    carbs_g: 60.1
+    fiber_g: 11.4
+    sugar_g: 11.6
     sodium_mg: 1110
-    availableCarb_g: 51.3
+    availableCarb_g: 48.5
   glycemic:
-    gi: 44
-    gl: 22
+    gi: 43
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 0.86
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -190,19 +190,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 57.2
-    lim: 15.2
+    nrf: 42.4
+    nr: 58.3
+    lim: 15.9
     penalties:
-      satFat: 3.6
+      satFat: 3.9
       freeSugar: 0.3
-      sodium: 11.3
-    coverage: 0.87
+      sodium: 11.6
+    coverage: 0.86
     energySources:
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "chickpeas"
-        pct: 19
+        pct: 18
       - name: "cannellini beans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -210,7 +210,7 @@ nutrition:
   micronutrients:
     vitK: 138
     manganese: 95
-    copper: 57
+    copper: 58
     folate: 33
     vitA: 32
     vitC: 32
@@ -226,10 +226,10 @@ nutrition:
     pantothenicAcid: 19
     niacin: 18
     calcium: 16
-    vitE: 15
+    vitE: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 86.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -237,24 +237,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.966
+    load: 12.926
     ratios:
-      oligos: 12.233
+      oligos: 12.246
       fructose: 0.074
-      polyols: 1.391
+      polyols: 1.286
       lactose: 0
     perServing:
-      fructan_g: 2.213
-      gos_g: 0.57
+      fructan_g: 2.214
+      gos_g: 0.572
       excessFructose_g: 0.011
       lactose_g: 0
-      sorbitol_g: 0.012
-      mannitol_g: 0.266
+      sorbitol_g: 0.039
+      mannitol_g: 0.475
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

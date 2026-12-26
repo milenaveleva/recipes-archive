@@ -151,8 +151,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 641
-    energyKj: 2680
+    energyKcal: 640
+    energyKj: 2679
     protein_g: 16.1
     fat_g: 1.2
     satFat_g: 0.3
@@ -193,11 +193,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 73
+        pct: 70
       - name: "raw honey"
-        pct: 13
+        pct: 15
       - name: "tomato paste"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -220,7 +220,7 @@ nutrition:
     choline: 18
     selenium: 14
   processing:
-    minimallyProcessedPct: 90.7
+    minimallyProcessedPct: 90.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -228,18 +228,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.074
+    load: 23.121
     ratios:
       oligos: 12.335
       fructose: 16.522
-      polyols: 0.385
+      polyols: 0.431
       lactose: 0
     perServing:
       fructan_g: 2.383
       gos_g: 0.084
       excessFructose_g: 2.478
       lactose_g: 0
-      sorbitol_g: 0.077
+      sorbitol_g: 0.086
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -248,7 +248,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

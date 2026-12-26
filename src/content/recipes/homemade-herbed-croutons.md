@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic, finely chopped or crushed (optional)
@@ -78,11 +78,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 863
+    energyKcal: 203
+    energyKj: 849
     protein_g: 6.6
     fat_g: 12.7
-    satFat_g: 2.4
+    satFat_g: 2.6
     carbs_g: 16.8
     fiber_g: 2.4
     sugar_g: 1.7
@@ -110,41 +110,41 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.7
-    nr: 31.8
-    lim: 12.1
+    nrf: 20.3
+    nr: 32.9
+    lim: 12.7
     penalties:
-      satFat: 5.9
+      satFat: 6.4
       freeSugar: 1.4
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
-      - name: "slices stale whole-wheat bread"
-        pct: 46
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 45
+      - name: "slices stale whole-wheat bread"
+        pct: 44
       - name: "grated parmesan, for sprinkling"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 37
     selenium: 20
-    vitE: 17
+    vitE: 18
     thiamin: 13
     niacin: 11
+    copper: 11
     calcium: 10
-    copper: 10
   processing:
-    minimallyProcessedPct: 44.7
-    ultraProcessedPct: 45.8
+    minimallyProcessedPct: 46.2
+    ultraProcessedPct: 44.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.83
+    load: 3.831
     ratios:
       oligos: 1.903
       fructose: 2.874
@@ -163,7 +163,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -101,7 +101,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 sprig rosemary, fresh
@@ -138,19 +138,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2585
-    protein_g: 26.5
+    energyKcal: 600
+    energyKj: 2512
+    protein_g: 26.4
     fat_g: 20.4
-    satFat_g: 8.7
-    carbs_g: 88.4
-    fiber_g: 11.8
-    sugar_g: 6.8
+    satFat_g: 8.8
+    carbs_g: 83.7
+    fiber_g: 11.6
+    sugar_g: 6.6
     sodium_mg: 399
-    availableCarb_g: 76.5
+    availableCarb_g: 72
   glycemic:
     gi: 56
-    gl: 43
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
@@ -158,33 +158,33 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
-    nr: 43
-    lim: 9.9
+    nrf: 33.6
+    nr: 43.9
+    lim: 10.3
     penalties:
-      satFat: 7
+      satFat: 7.3
       freeSugar: 0.1
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 46
-      - name: "floury potatoes"
-        pct: 16
       - name: "mozzarella"
         pct: 16
+      - name: "floury potatoes"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -206,10 +206,10 @@ nutrition:
     iron: 21
     folate: 18
     potassium: 18
-    vitE: 14
+    vitE: 13
     vitK: 13
   processing:
-    minimallyProcessedPct: 74.7
+    minimallyProcessedPct: 73.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,19 +217,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.433
+    load: 7.543
     ratios:
-      oligos: 6.868
+      oligos: 6.87
       fructose: 0.411
-      polyols: 0.7
-      lactose: 0.019
+      polyols: 0.822
+      lactose: 0.113
     perServing:
-      fructan_g: 1.34
+      fructan_g: 1.341
       gos_g: 0.089
       excessFructose_g: 0.062
-      lactose_g: 0.019
-      sorbitol_g: 0
-      mannitol_g: 0.14
+      lactose_g: 0.113
+      sorbitol_g: 0.021
+      mannitol_g: 0.307
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -241,6 +241,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

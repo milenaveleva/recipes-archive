@@ -73,7 +73,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g Parmesan
@@ -118,27 +118,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2002
-    protein_g: 17.1
-    fat_g: 19
-    satFat_g: 3.7
-    carbs_g: 65.7
-    fiber_g: 8.9
-    sugar_g: 6
+    energyKcal: 472
+    energyKj: 1976
+    protein_g: 17
+    fat_g: 18.9
+    satFat_g: 3.9
+    carbs_g: 62.9
+    fiber_g: 8.8
+    sugar_g: 5.7
     sodium_mg: 134
-    availableCarb_g: 56.8
+    availableCarb_g: 54
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -150,17 +150,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.6
+    nrf: 31.4
     nr: 36.7
-    lim: 5.1
+    lim: 5.4
     penalties:
-      satFat: 3.9
+      satFat: 4.1
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 59
+        pct: 58
       - name: "extra virgin olive oil"
         pct: 19
       - name: "plant-based cooking cream"
@@ -177,7 +177,7 @@ nutrition:
     zinc: 28
     thiamin: 23
     vitB6: 23
-    vitE: 22
+    vitE: 21
     vitK: 19
     riboflavin: 19
     pantothenicAcid: 18
@@ -186,17 +186,17 @@ nutrition:
     iron: 16
     calcium: 13
   processing:
-    minimallyProcessedPct: 83.9
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 8.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.16
+    load: 10.157
     ratios:
-      oligos: 9.066
+      oligos: 9.063
       fructose: 2.177
       polyols: 0
       lactose: 0.011
@@ -217,6 +217,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

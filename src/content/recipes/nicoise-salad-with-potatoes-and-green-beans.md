@@ -47,7 +47,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 225
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 60 g radishes, thinly sliced
@@ -140,24 +140,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1328
-    protein_g: 8.9
-    fat_g: 3.6
+    energyKcal: 319
+    energyKj: 1335
+    protein_g: 8.8
+    fat_g: 3.7
     satFat_g: 0.5
     carbs_g: 68.1
-    fiber_g: 11.5
-    sugar_g: 21.8
-    sodium_mg: 214
-    availableCarb_g: 56.5
+    fiber_g: 10.8
+    sugar_g: 22.9
+    sodium_mg: 212
+    availableCarb_g: 57.2
   glycemic:
-    gi: 65
-    gl: 37
+    gi: 63
+    gl: 36
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: 0
@@ -165,51 +165,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 8
-    band: high
-    nrf: 82.1
-    nr: 94.3
-    lim: 12.2
+    score: 9
+    band: excellent
+    nrf: 86.8
+    nr: 98.9
+    lim: 12.1
     penalties:
       satFat: 0.8
-      freeSugar: 8.5
+      freeSugar: 8.4
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "baby potatoes"
-        pct: 55
+        pct: 50
       - name: "raw honey"
-        pct: 15
-      - name: "pitted black olives"
-        pct: 10
+        pct: 16
+      - name: "cherry tomatoes"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 95
+    vitC: 102
     vitB6: 51
     copper: 51
     manganese: 42
-    iron: 35
-    potassium: 35
+    potassium: 36
+    iron: 34
     vitK: 32
     magnesium: 32
     folate: 29
+    vitA: 25
     thiamin: 22
     pantothenicAcid: 22
     niacin: 21
-    vitA: 18
+    vitE: 18
     riboflavin: 18
     phosphorus: 18
     zinc: 14
-    vitE: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 90.5
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -217,19 +217,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.131
+    load: 9.004
     ratios:
-      oligos: 1.372
+      oligos: 1.379
       fructose: 7.915
-      polyols: 0.531
+      polyols: 0.4
       lactose: 0
     perServing:
-      fructan_g: 0.263
+      fructan_g: 0.265
       gos_g: 0.011
       excessFructose_g: 1.187
       lactose_g: 0
-      sorbitol_g: 0.126
-      mannitol_g: 0.086
+      sorbitol_g: 0.104
+      mannitol_g: 0.056
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -237,8 +237,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -196,24 +196,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 390
-    energyKj: 1633
-    protein_g: 26.8
-    fat_g: 21.2
+    energyKcal: 405
+    energyKj: 1694
+    protein_g: 26.7
+    fat_g: 21.1
     satFat_g: 2.8
-    carbs_g: 32.2
-    fiber_g: 7.9
-    sugar_g: 9.5
+    carbs_g: 30.8
+    fiber_g: 7.8
+    sugar_g: 9.1
     sodium_mg: 388
-    availableCarb_g: 24.3
+    availableCarb_g: 23
   glycemic:
-    gi: 32
-    gl: 8
+    gi: 31
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -3
@@ -221,28 +221,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 8
     band: high
-    nrf: 76.2
-    nr: 85.7
-    lim: 9.5
+    nrf: 73.2
+    nr: 82.4
+    lim: 9.1
     penalties:
-      satFat: 3.6
-      freeSugar: 1.6
-      sodium: 4.3
+      satFat: 3.4
+      freeSugar: 1.5
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 37
+        pct: 38
       - name: "tahini"
         pct: 22
-      - name: "sweet potatoes"
-        pct: 14
+      - name: "hemp hearts"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -254,9 +254,9 @@ nutrition:
     phosphorus: 42
     magnesium: 41
     vitA: 39
+    selenium: 39
     vitK: 36
     zinc: 33
-    selenium: 33
     iron: 27
     riboflavin: 23
     vitB6: 23
@@ -265,7 +265,7 @@ nutrition:
     niacin: 18
     pantothenicAcid: 15
   processing:
-    minimallyProcessedPct: 61.8
+    minimallyProcessedPct: 60.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -273,19 +273,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.819
+    load: 7.984
     ratios:
-      oligos: 6.543
-      fructose: 2.18
-      polyols: 0.366
+      oligos: 6.544
+      fructose: 2.182
+      polyols: 0.69
       lactose: 0.007
     perServing:
       fructan_g: 1.056
       gos_g: 0.482
       excessFructose_g: 0.327
       lactose_g: 0.007
-      sorbitol_g: 0.119
-      mannitol_g: 0.028
+      sorbitol_g: 0.134
+      mannitol_g: 0.143
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

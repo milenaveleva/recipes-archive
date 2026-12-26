@@ -116,7 +116,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp sunflower oil
@@ -170,19 +170,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2162
-    protein_g: 17.3
+    energyKcal: 518
+    energyKj: 2168
+    protein_g: 17.2
     fat_g: 28.6
-    satFat_g: 8.3
-    carbs_g: 54.2
+    satFat_g: 8.4
+    carbs_g: 52.6
     fiber_g: 8.6
-    sugar_g: 8.7
+    sugar_g: 8.6
     sodium_mg: 710
-    availableCarb_g: 45.1
+    availableCarb_g: 43.5
   glycemic:
-    gi: 53
-    gl: 24
+    gi: 52
+    gl: 23
     giBand: low
     glBand: medium
     glBasis: meal
@@ -195,24 +195,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 7
-    band: high
-    nrf: 47
-    nr: 61
-    lim: 14
+    score: 6
+    band: moderate
+    nrf: 45.9
+    nr: 60
+    lim: 14.1
     penalties:
-      satFat: 8
+      satFat: 8.1
       freeSugar: 0
       sodium: 6
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
-        pct: 33
+        pct: 32
       - name: "bryndza"
         pct: 20
       - name: "extra virgin olive oil"
@@ -227,7 +227,7 @@ nutrition:
     selenium: 51
     manganese: 51
     vitA: 46
-    vitE: 40
+    vitE: 37
     pantothenicAcid: 37
     phosphorus: 37
     vitB6: 35
@@ -241,38 +241,38 @@ nutrition:
     folate: 19
     calcium: 16
   processing:
-    minimallyProcessedPct: 78.2
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 78.4
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.369
+    load: 9.854
     ratios:
       oligos: 7.228
-      fructose: 0.309
-      polyols: 3.917
+      fructose: 1.309
+      polyols: 3.887
       lactose: 0.056
     perServing:
       fructan_g: 1.31
       gos_g: 0.201
-      excessFructose_g: 0.046
+      excessFructose_g: 0.196
       lactose_g: 0.056
-      sorbitol_g: 0.13
-      mannitol_g: 1.437
+      sorbitol_g: 0.061
+      mannitol_g: 1.493
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

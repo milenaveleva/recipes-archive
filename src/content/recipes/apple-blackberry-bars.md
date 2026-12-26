@@ -123,21 +123,21 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1119
+    energyKcal: 268
+    energyKj: 1120
     protein_g: 4.1
     fat_g: 11.3
-    satFat_g: 1.7
-    carbs_g: 39.6
+    satFat_g: 1.8
+    carbs_g: 39.3
     fiber_g: 3.2
     sugar_g: 20.1
     sodium_mg: 5
-    availableCarb_g: 35.7
+    availableCarb_g: 35.5
   glycemic:
     gi: 59
     gl: 21
@@ -148,7 +148,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 7
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -160,28 +160,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.7
-    nr: 20.9
-    lim: 16.2
+    nrf: 4.8
+    nr: 21.2
+    lim: 16.5
     penalties:
-      satFat: 3.1
+      satFat: 3.4
       freeSugar: 13
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "gluten-free oat flour"
-        pct: 30
       - name: "extra virgin olive oil"
         pct: 30
+      - name: "gluten-free oat flour"
+        pct: 29
       - name: "plus 2 tbsp raw honey"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 51
+    copper: 17
     selenium: 16
-    copper: 16
-    vitE: 11
+    vitE: 12
     thiamin: 11
     magnesium: 10
     phosphorus: 10
@@ -194,18 +194,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.095
+    load: 14.532
     ratios:
       oligos: 0.587
       fructose: 11.651
-      polyols: 3.151
+      polyols: 2.588
       lactose: 0
     perServing:
       fructan_g: 0.094
       gos_g: 0.082
       excessFructose_g: 1.748
       lactose_g: 0
-      sorbitol_g: 0.63
+      sorbitol_g: 0.518
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -216,6 +216,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

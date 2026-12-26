@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 426
+    energyKcal: 108
+    energyKj: 453
     protein_g: 11.9
     fat_g: 5.2
     satFat_g: 0.8
@@ -93,26 +93,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 8
     band: high
-    nrf: 84.4
-    nr: 89.1
-    lim: 4.7
+    nrf: 79.5
+    nr: 83.9
+    lim: 4.4
     penalties:
-      satFat: 3.7
+      satFat: 3.5
       freeSugar: 0.3
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "super firm tofu"
-        pct: 80
+        pct: 81
       - name: "nutritional yeast"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -127,7 +127,7 @@ nutrition:
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 20
+    minimallyProcessedPct: 19.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -135,16 +135,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.274
+    load: 2.288
     ratios:
-      oligos: 2.087
-      fructose: 0.374
+      oligos: 2.095
+      fructose: 0.386
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.349
-      gos_g: 0.109
-      excessFructose_g: 0.056
+      gos_g: 0.11
+      excessFructose_g: 0.058
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

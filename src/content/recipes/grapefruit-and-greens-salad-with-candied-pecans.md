@@ -75,7 +75,7 @@ ingredients:
     item: extra-virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp red wine vinegar
@@ -100,8 +100,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 363
+    energyKcal: 90
+    energyKj: 376
     protein_g: 1
     fat_g: 6.9
     satFat_g: 0.8
@@ -109,7 +109,7 @@ nutrition:
     fiber_g: 1
     sugar_g: 5.4
     sodium_mg: 14
-    availableCarb_g: 5.4
+    availableCarb_g: 5.5
   glycemic:
     gi: 59
     gl: 3
@@ -119,8 +119,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 52
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -131,12 +131,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 46
-    lim: 11.7
+    nrf: 33.3
+    nr: 44.9
+    lim: 11.6
     penalties:
-      satFat: 4.5
-      freeSugar: 6.5
+      satFat: 4.6
+      freeSugar: 6.3
       sodium: 0.7
     coverage: 1
     energySources:
@@ -144,14 +144,15 @@ nutrition:
         pct: 38
       - name: "extra-virgin olive oil"
         pct: 34
-      - name: "grapefruit"
-        pct: 12
+      - name: "honey"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 27
+    vitK: 26
     vitC: 15
     manganese: 12
+    copper: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -180,9 +181,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

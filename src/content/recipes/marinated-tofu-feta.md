@@ -46,7 +46,7 @@ ingredients:
     quantity: 2
     item: strips lemon peel
     grams: 4
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
@@ -57,7 +57,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp nutritional yeast
@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 541
+    energyKcal: 135
+    energyKj: 566
     protein_g: 10.4
     fat_g: 9.5
     satFat_g: 1.4
@@ -121,19 +121,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61
-    nr: 66.9
-    lim: 5.8
+    nrf: 58.5
+    nr: 64.4
+    lim: 5.9
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 63
+        pct: 65
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -144,23 +144,23 @@ nutrition:
     selenium: 18
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 36.9
+    minimallyProcessedPct: 35.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.538
+    load: 0.542
     ratios:
-      oligos: 0.425
-      fructose: 0.224
+      oligos: 0.428
+      fructose: 0.227
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.028
-      gos_g: 0.097
+      gos_g: 0.098
       excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0
@@ -170,6 +170,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables

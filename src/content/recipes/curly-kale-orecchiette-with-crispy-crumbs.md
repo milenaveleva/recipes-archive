@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 4 cloves garlic
@@ -104,24 +104,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2267
-    protein_g: 21.8
+    energyKcal: 531
+    energyKj: 2222
+    protein_g: 21.6
     fat_g: 21.2
-    satFat_g: 5.1
-    carbs_g: 72.9
-    fiber_g: 12.2
-    sugar_g: 4.2
+    satFat_g: 5.3
+    carbs_g: 69.6
+    fiber_g: 12
+    sugar_g: 4
     sodium_mg: 374
-    availableCarb_g: 60.7
+    availableCarb_g: 57.6
   glycemic:
     gi: 52
-    gl: 31
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: B
     points: 1
@@ -137,20 +137,20 @@ nutrition:
     score: 6
     band: moderate
     nrf: 40.6
-    nr: 48.6
-    lim: 8
+    nr: 48.9
+    lim: 8.3
     penalties:
-      satFat: 4.7
+      satFat: 5
       freeSugar: 0.3
-      sodium: 3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
         pct: 52
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "Parmesan cheese"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,32 +167,32 @@ nutrition:
     magnesium: 30
     calcium: 29
     vitA: 25
-    vitE: 24
+    vitE: 23
     vitB6: 23
     pantothenicAcid: 21
-    iron: 21
     folate: 20
+    iron: 20
     potassium: 10
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 79.7
+    ultraProcessedPct: 8.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.969
+    load: 4.025
     ratios:
       oligos: 3.593
       fructose: 0.411
       polyols: 0.318
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 0.718
       gos_g: 0.085
       excessFructose_g: 0.062
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0.064
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -203,7 +203,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

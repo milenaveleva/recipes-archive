@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: mixed cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g lamb's lettuce
@@ -107,7 +107,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -121,15 +121,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 360
-    energyKj: 1506
-    protein_g: 20.3
+    energyKj: 1507
+    protein_g: 19.5
     fat_g: 25.7
-    satFat_g: 3.8
-    carbs_g: 13.6
-    fiber_g: 3.5
-    sugar_g: 3.8
-    sodium_mg: 76
-    availableCarb_g: 10.1
+    satFat_g: 4.2
+    carbs_g: 14.4
+    fiber_g: 3.4
+    sugar_g: 4.2
+    sodium_mg: 75
+    availableCarb_g: 11
   glycemic:
     gi: 12
     gl: 1
@@ -145,26 +145,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 7
     band: high
-    nrf: 61
-    nr: 67.4
-    lim: 6.5
+    nrf: 62.3
+    nr: 69.3
+    lim: 7
     penalties:
-      satFat: 5.2
+      satFat: 5.8
       freeSugar: 0.3
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 58
+        pct: 59
       - name: "cleaned squid"
-        pct: 29
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,11 +172,11 @@ nutrition:
     copper: 266
     selenium: 94
     vitB12: 52
-    vitC: 47
-    vitA: 44
+    vitC: 50
+    vitE: 47
+    vitA: 46
     folate: 43
     riboflavin: 42
-    vitE: 41
     phosphorus: 26
     zinc: 22
     niacin: 19
@@ -184,8 +184,8 @@ nutrition:
     pantothenicAcid: 17
     manganese: 17
     choline: 16
-    iron: 16
     magnesium: 16
+    iron: 15
     vitB6: 13
     thiamin: 11
   processing:
@@ -197,9 +197,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.528
+    load: 5.529
     ratios:
-      oligos: 3.622
+      oligos: 3.624
       fructose: 3.717
       polyols: 0
       lactose: 0

@@ -22,7 +22,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ⅓ tsp baking soda
@@ -127,7 +127,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 3 egg yolks (about 50 g)
@@ -159,16 +159,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1135
+    energyKcal: 272
+    energyKj: 1137
     protein_g: 4.7
     fat_g: 18.4
-    satFat_g: 5.6
-    carbs_g: 23.3
+    satFat_g: 5.7
+    carbs_g: 23.1
     fiber_g: 2.7
-    sugar_g: 15.7
+    sugar_g: 15.6
     sodium_mg: 48
-    availableCarb_g: 20.5
+    availableCarb_g: 20.4
   glycemic:
     gi: 55
     gl: 11
@@ -190,35 +190,35 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.3
-    nr: 29.6
-    lim: 22.4
+    nrf: 7.4
+    nr: 29.9
+    lim: 22.5
     penalties:
-      satFat: 10.3
-      freeSugar: 11.3
+      satFat: 10.5
+      freeSugar: 11.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 22
       - name: "honey"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 43
+    copper: 44
     manganese: 24
-    vitE: 18
+    vitE: 19
     iron: 14
     magnesium: 14
     selenium: 12
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 38.7
+    minimallyProcessedPct: 62.4
+    ultraProcessedPct: 37.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -244,10 +244,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

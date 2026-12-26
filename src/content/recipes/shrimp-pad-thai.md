@@ -142,24 +142,24 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 825
-    energyKj: 3451
-    protein_g: 38.2
-    fat_g: 35.6
-    satFat_g: 5.5
-    carbs_g: 95
-    fiber_g: 6.4
-    sugar_g: 25.5
-    sodium_mg: 1926
-    availableCarb_g: 88.5
+    energyKcal: 761
+    energyKj: 3182
+    protein_g: 37.4
+    fat_g: 28.2
+    satFat_g: 4.3
+    carbs_g: 92.6
+    fiber_g: 6.5
+    sugar_g: 25.9
+    sodium_mg: 1927
+    availableCarb_g: 86.1
   glycemic:
     gi: 48
-    gl: 43
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
@@ -167,59 +167,59 @@ nutrition:
     measuredGiPct: 20
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 38.8
-    lim: 18.6
+    score: 3
+    band: low
+    nrf: 23.1
+    nr: 42.5
+    lim: 19.4
     penalties:
-      satFat: 3.3
-      freeSugar: 5.1
-      sodium: 10.2
+      satFat: 2.8
+      freeSugar: 5.5
+      sodium: 11
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 35
+        pct: 36
       - name: "sunflower oil"
-        pct: 15
-      - name: "shrimp"
-        pct: 11
+        pct: 16
+      - name: "unsalted peanuts"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 70
-    vitK: 66
+    vitK: 67
+    vitE: 61
     magnesium: 51
-    copper: 40
+    copper: 41
     iron: 35
     selenium: 35
+    vitC: 31
     riboflavin: 28
     manganese: 28
     choline: 27
-    folate: 25
+    folate: 26
     pantothenicAcid: 24
-    vitC: 19
-    vitB6: 19
+    vitB6: 21
+    niacin: 19
     vitB12: 19
-    niacin: 18
+    potassium: 18
     calcium: 17
     phosphorus: 17
-    potassium: 17
     thiamin: 15
     zinc: 15
     vitA: 13
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,18 +227,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.237
+    load: 13.19
     ratios:
-      oligos: 8.912
-      fructose: 8.485
-      polyols: 0.165
+      oligos: 8.921
+      fructose: 8.517
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 1.736
-      gos_g: 0.106
-      excessFructose_g: 1.273
+      gos_g: 0.108
+      excessFructose_g: 1.278
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -248,9 +248,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

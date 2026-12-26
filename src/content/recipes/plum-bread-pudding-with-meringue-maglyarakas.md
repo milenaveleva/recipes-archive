@@ -29,7 +29,7 @@ ingredients:
     quantity: 6
     item: whole-wheat crescent rolls
     grams: 270
-    fdcId: 89000125
+    fdcId: 172688
     matchConfidence: medium
     cooking: baked
   - raw: 500 ml oat milk, unsweetened
@@ -67,7 +67,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 g apricot jam
@@ -110,27 +110,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 484
-    energyKj: 2023
-    protein_g: 12
-    fat_g: 17.6
-    satFat_g: 2.7
-    carbs_g: 72.4
-    fiber_g: 4.7
-    sugar_g: 32.7
-    sodium_mg: 86
-    availableCarb_g: 66.4
+    energyKcal: 457
+    energyKj: 1913
+    protein_g: 12.5
+    fat_g: 18.4
+    satFat_g: 3.1
+    carbs_g: 62.4
+    fiber_g: 5
+    sugar_g: 34.5
+    sodium_mg: 291
+    availableCarb_g: 56.2
   glycemic:
-    gi: 61
-    gl: 41
+    gi: 65
+    gl: 36
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 60
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -141,56 +141,62 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.7
-    nr: 23.2
-    lim: 11.5
+    nrf: 12.9
+    nr: 28.1
+    lim: 15.2
     penalties:
-      satFat: 2.8
-      freeSugar: 7.8
-      sodium: 0.8
+      satFat: 3.4
+      freeSugar: 9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat crescent rolls"
-        pct: 29
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
       - name: "walnuts"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 29
-    manganese: 24
-    selenium: 20
-    riboflavin: 16
-    vitE: 15
-    choline: 15
-    pantothenicAcid: 13
+    manganese: 67
+    selenium: 41
+    copper: 41
+    vitE: 22
+    thiamin: 22
+    riboflavin: 22
+    pantothenicAcid: 19
+    phosphorus: 18
+    choline: 17
+    niacin: 16
+    zinc: 16
+    magnesium: 15
+    vitB6: 14
     iron: 13
-    magnesium: 12
+    vitK: 12
     vitC: 11
+    folate: 10
     vitB12: 10
-    phosphorus: 10
   processing:
-    minimallyProcessedPct: 53
-    ultraProcessedPct: 7.8
-    band: moderately-processed
+    minimallyProcessedPct: 56.7
+    ultraProcessedPct: 31.9
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.049
+    load: 15.374
     ratios:
-      oligos: 2.443
-      fructose: 4.327
-      polyols: 6.5
-      lactose: 0
+      oligos: 2.247
+      fructose: 7.747
+      polyols: 6.501
+      lactose: 0.005
     perServing:
-      fructan_g: 0.423
-      gos_g: 0.186
-      excessFructose_g: 0.649
-      lactose_g: 0
+      fructan_g: 0.389
+      gos_g: 0.161
+      excessFructose_g: 1.162
+      lactose_g: 0.005
       sorbitol_g: 1.3
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -63,27 +63,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 891
-    energyKj: 3726
+    energyKcal: 828
+    energyKj: 3465
     protein_g: 0.6
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 231.2
-    fiber_g: 26.7
-    sugar_g: 180.7
+    carbs_g: 215.2
+    fiber_g: 21.8
+    sugar_g: 172.8
     sodium_mg: 25
-    availableCarb_g: 204.5
+    availableCarb_g: 193.5
   glycemic:
     gi: 61
-    gl: 126
+    gl: 119
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 72
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -94,19 +94,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.5
-    nr: 19
-    lim: 31.5
+    nrf: -15.5
+    nr: 18.3
+    lim: 33.9
     penalties:
       satFat: 0.1
-      freeSugar: 31.3
+      freeSugar: 33.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 58
+        pct: 68
       - name: "wild blueberries"
-        pct: 36
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

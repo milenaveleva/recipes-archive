@@ -176,19 +176,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1810
-    protein_g: 12.6
-    fat_g: 13.3
+    energyKcal: 424
+    energyKj: 1775
+    protein_g: 12.5
+    fat_g: 13.2
     satFat_g: 7.8
-    carbs_g: 69.4
-    fiber_g: 5.6
-    sugar_g: 9.5
+    carbs_g: 66.6
+    fiber_g: 5.5
+    sugar_g: 9.4
     sodium_mg: 1087
-    availableCarb_g: 63.8
+    availableCarb_g: 61.1
   glycemic:
     gi: 50
-    gl: 32
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
@@ -209,18 +209,18 @@ nutrition:
     score: 1
     band: poor
     nrf: 3.2
-    nr: 25.8
-    lim: 22.5
+    nr: 26.1
+    lim: 23
     penalties:
-      satFat: 9
+      satFat: 9.2
       freeSugar: 2.6
-      sodium: 10.9
-    coverage: 0.71
+      sodium: 11.1
+    coverage: 0.67
     energySources:
       - name: "whole-grain millet ramen noodles"
-        pct: 63
+        pct: 61
       - name: "reduced-fat coconut milk"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -230,7 +230,7 @@ nutrition:
     vitK: 20
     magnesium: 10
   processing:
-    minimallyProcessedPct: 75
+    minimallyProcessedPct: 73.2
     ultraProcessedPct: 2.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -238,19 +238,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.996
+    load: 8.993
     ratios:
-      oligos: 7.813
-      fructose: 1.948
-      polyols: 0.418
+      oligos: 7.828
+      fructose: 1.928
+      polyols: 0.403
       lactose: 0
     perServing:
       fructan_g: 1.465
-      gos_g: 0.154
-      excessFructose_g: 0.292
+      gos_g: 0.157
+      excessFructose_g: 0.289
       lactose_g: 0
-      sorbitol_g: 0.069
-      mannitol_g: 0.014
+      sorbitol_g: 0.07
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

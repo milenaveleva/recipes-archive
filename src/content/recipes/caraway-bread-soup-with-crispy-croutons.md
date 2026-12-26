@@ -75,7 +75,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp whole-wheat flour
@@ -130,16 +130,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 347
-    energyKj: 1451
+    energyKcal: 336
+    energyKj: 1407
     protein_g: 15.8
     fat_g: 13
-    satFat_g: 2.5
-    carbs_g: 42.4
+    satFat_g: 2.6
+    carbs_g: 42.3
     fiber_g: 6.4
     sugar_g: 6.2
-    sodium_mg: 1086
-    availableCarb_g: 36
+    sodium_mg: 1085
+    availableCarb_g: 35.9
   glycemic:
     gi: 62
     gl: 22
@@ -162,19 +162,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28
-    nr: 47.1
-    lim: 19.1
+    nrf: 28.4
+    nr: 48.2
+    lim: 19.8
     penalties:
-      satFat: 3.5
-      freeSugar: 1.9
-      sodium: 13.6
+      satFat: 3.8
+      freeSugar: 2
+      sodium: 14
     coverage: 1
     energySources:
       - name: "stale whole-grain sourdough bread"
-        pct: 55
+        pct: 54
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,8 +186,8 @@ nutrition:
     copper: 33
     thiamin: 32
     niacin: 25
-    vitE: 24
     riboflavin: 24
+    vitE: 23
     pantothenicAcid: 21
     phosphorus: 21
     vitB6: 19
@@ -200,23 +200,23 @@ nutrition:
     calcium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 37.3
-    ultraProcessedPct: 59.3
+    minimallyProcessedPct: 38.1
+    ultraProcessedPct: 58.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.133
+    load: 13.141
     ratios:
-      oligos: 10.143
+      oligos: 10.151
       fructose: 5.893
       polyols: 0.011
       lactose: 0.075
     perServing:
       fructan_g: 1.874
-      gos_g: 0.311
+      gos_g: 0.313
       excessFructose_g: 0.884
       lactose_g: 0.075
       sorbitol_g: 0.002
@@ -225,13 +225,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

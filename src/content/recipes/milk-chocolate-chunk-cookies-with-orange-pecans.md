@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 160 g honey
@@ -114,11 +114,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 971
+    energyKcal: 236
+    energyKj: 987
     protein_g: 2.7
     fat_g: 13.6
-    satFat_g: 3.2
+    satFat_g: 3.3
     carbs_g: 26.2
     fiber_g: 1.6
     sugar_g: 13.5
@@ -139,19 +139,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -1.6
+    nrf: -1.5
     nr: 17.6
-    lim: 19.2
+    lim: 19.1
     penalties:
-      satFat: 6.9
-      freeSugar: 11.1
-      sodium: 1.3
+      satFat: 7
+      freeSugar: 10.9
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -159,15 +159,16 @@ nutrition:
       - name: "brown rice flour"
         pct: 22
       - name: "milk chocolate"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 35
     copper: 15
+    vitE: 10
   processing:
-    minimallyProcessedPct: 78.4
-    ultraProcessedPct: 21.6
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 21
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -192,7 +193,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

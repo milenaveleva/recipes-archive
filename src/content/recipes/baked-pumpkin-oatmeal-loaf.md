@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 120
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 46 g chickpea flour
@@ -114,7 +114,7 @@ ingredients:
   - raw: zest of 1 small lemon
     item: zest of 1 small lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 15 ml lemon juice
@@ -156,17 +156,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 308
-    energyKj: 1287
-    protein_g: 12.2
-    fat_g: 10.4
+    energyKj: 1289
+    protein_g: 11.8
+    fat_g: 10.2
     satFat_g: 1.9
-    carbs_g: 46.3
-    fiber_g: 7
-    sugar_g: 21.5
+    carbs_g: 45.3
+    fiber_g: 6.9
+    sugar_g: 21.4
     sodium_mg: 251
-    availableCarb_g: 39.3
+    availableCarb_g: 38.4
   glycemic:
-    gi: 52
+    gi: 51
     gl: 20
     giBand: low
     glBand: high
@@ -180,14 +180,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 48
-    nr: 54.8
+    nrf: 47.1
+    nr: 53.8
     lim: 6.7
     penalties:
       satFat: 3.1
@@ -196,56 +196,56 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 25
+        pct: 23
       - name: "Medjool dates"
-        pct: 22
+        pct: 23
       - name: "hemp hearts"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 54
-    copper: 46
-    magnesium: 36
-    phosphorus: 32
+    manganese: 77
+    copper: 54
+    phosphorus: 37
+    magnesium: 35
     vitA: 27
-    iron: 19
-    zinc: 16
-    calcium: 15
-    thiamin: 13
+    zinc: 20
+    thiamin: 19
+    iron: 18
+    calcium: 16
+    pantothenicAcid: 14
+    vitB6: 13
     folate: 13
     riboflavin: 12
+    niacin: 12
     potassium: 12
-    niacin: 11
-    vitB6: 11
-    pantothenicAcid: 10
+    selenium: 10
   processing:
     minimallyProcessedPct: 93.7
-    ultraProcessedPct: 3
+    ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.46
+    load: 3.285
     ratios:
-      oligos: 2.541
-      fructose: 0.145
+      oligos: 2.167
+      fructose: 0.148
       polyols: 0.95
-      lactose: 0.744
+      lactose: 1.138
     perServing:
-      fructan_g: 0.39
-      gos_g: 0.329
+      fructan_g: 0.28
+      gos_g: 0.327
       excessFructose_g: 0.022
-      lactose_g: 0.744
+      lactose_g: 1.138
       sorbitol_g: 0.09
       mannitol_g: 0.29
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -256,8 +256,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 172.5
     milliliters: 188.5317
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 whole-wheat baguette, to serve
@@ -52,11 +52,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 323
+    energyKcal: 78
+    energyKj: 328
     protein_g: 0.1
     fat_g: 8.6
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 0.2
     fiber_g: 0
     sugar_g: 0
@@ -77,18 +77,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 1
     band: poor
-    nrf: 4.4
-    nr: 12.2
-    lim: 7.7
+    nrf: 4.7
+    nr: 13.3
+    lim: 8.5
     penalties:
-      satFat: 7.7
+      satFat: 8.5
       freeSugar: 0
       sodium: 0
     coverage: 1
@@ -97,6 +97,8 @@ nutrition:
         pct: 99
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 340 g extra-firm tofu
@@ -155,18 +155,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2539
-    protein_g: 29.2
+    energyKcal: 597
+    energyKj: 2496
+    protein_g: 29.1
     fat_g: 29.9
-    satFat_g: 11.2
-    carbs_g: 60.8
-    fiber_g: 15.9
+    satFat_g: 11.3
+    carbs_g: 61
+    fiber_g: 16.6
     sugar_g: 4.8
     sodium_mg: 960
-    availableCarb_g: 44.9
+    availableCarb_g: 44.4
   glycemic:
-    gi: 49
+    gi: 50
     gl: 22
     giBand: low
     glBand: medium
@@ -187,19 +187,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 59.3
-    lim: 16.7
+    nrf: 43.6
+    nr: 60.6
+    lim: 17
     penalties:
-      satFat: 9.2
+      satFat: 9.4
       freeSugar: 0.6
-      sodium: 6.9
+      sodium: 7
     coverage: 0.94
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 36
+        pct: 34
       - name: "extra-firm tofu"
-        pct: 20
+        pct: 22
       - name: "plant-based cheese"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,32 +217,32 @@ nutrition:
     vitC: 42
     vitB6: 38
     riboflavin: 37
-    iron: 37
     niacin: 36
+    iron: 36
     zinc: 35
     potassium: 24
     vitE: 20
     pantothenicAcid: 20
     vitA: 15
   processing:
-    minimallyProcessedPct: 30.5
-    ultraProcessedPct: 12.5
+    minimallyProcessedPct: 30.1
+    ultraProcessedPct: 12.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.747
+    load: 4.76
     ratios:
-      oligos: 4.184
-      fructose: 0.984
+      oligos: 4.193
+      fructose: 0.991
       polyols: 0.067
       lactose: 0.076
     perServing:
       fructan_g: 0.648
-      gos_g: 0.527
-      excessFructose_g: 0.148
+      gos_g: 0.528
+      excessFructose_g: 0.149
       lactose_g: 0.076
       sorbitol_g: 0.013
       mannitol_g: 0

@@ -62,8 +62,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1133
+    energyKcal: 272
+    energyKj: 1139
     protein_g: 2.2
     fat_g: 1
     satFat_g: 0.3
@@ -93,21 +93,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    nr: 54.9
+    nrf: 40.7
+    nr: 54.6
     lim: 13.9
     penalties:
       satFat: 0.5
-      freeSugar: 13.4
+      freeSugar: 13.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 39
-      - name: "frozen wild blueberries"
-        pct: 25
+        pct: 41
       - name: "mangoes"
-        pct: 22
+        pct: 23
+      - name: "frozen wild blueberries"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,27 +131,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.498
+    load: 25.582
     ratios:
       oligos: 2
       fructose: 24.498
-      polyols: 0
+      polyols: 0.084
       lactose: 0
     perServing:
       fructan_g: 0.4
       gos_g: 0
       excessFructose_g: 3.675
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

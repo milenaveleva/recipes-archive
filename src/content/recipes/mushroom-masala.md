@@ -172,19 +172,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 764
-    protein_g: 4.4
+    energyKcal: 180
+    energyKj: 751
+    protein_g: 4
     fat_g: 12.4
     satFat_g: 2.9
-    carbs_g: 16.2
+    carbs_g: 15.5
     fiber_g: 4.1
-    sugar_g: 5.9
-    sodium_mg: 159
-    availableCarb_g: 12
+    sugar_g: 6.6
+    sodium_mg: 158
+    availableCarb_g: 10.4
   glycemic:
-    gi: 23
-    gl: 3
+    gi: 25
+    gl: 2
     giBand: low
     glBand: low
     glBasis: meal
@@ -204,21 +204,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.8
-    nr: 77.5
-    lim: 11.7
+    nrf: 65.9
+    nr: 77.7
+    lim: 11.9
     penalties:
-      satFat: 7.9
+      satFat: 8
       freeSugar: 0
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "vegetable oil"
-        pct: 49
+        pct: 51
       - name: "onions"
         pct: 12
       - name: "white mushrooms"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -230,15 +230,15 @@ nutrition:
     vitK: 21
     vitB6: 21
     pantothenicAcid: 19
-    vitE: 15
+    vitE: 14
     potassium: 14
     selenium: 14
     vitA: 11
     thiamin: 11
-    iron: 10
+    iron: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 91.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -246,19 +246,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.829
+    load: 16.288
     ratios:
       oligos: 14.491
-      fructose: 1.542
-      polyols: 3.134
+      fructose: 0.917
+      polyols: 2.678
       lactose: 0
     perServing:
       fructan_g: 2.767
       gos_g: 0.135
-      excessFructose_g: 0.231
+      excessFructose_g: 0.137
       lactose_g: 0
-      sorbitol_g: 0.083
-      mannitol_g: 1.171
+      sorbitol_g: 0.082
+      mannitol_g: 0.989
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1½ cups gluten-free oat flour
@@ -112,7 +112,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp ground cinnamon
@@ -148,11 +148,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1138
+    energyKcal: 280
+    energyKj: 1174
     protein_g: 4.2
     fat_g: 13.1
-    satFat_g: 2
+    satFat_g: 2.2
     carbs_g: 37.6
     fiber_g: 2.3
     sugar_g: 20.4
@@ -179,21 +179,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.3
-    nr: 29.1
-    lim: 18.8
+    nrf: 10.1
+    nr: 28.6
+    lim: 18.5
     penalties:
-      satFat: 3.8
-      freeSugar: 14
+      satFat: 3.9
+      freeSugar: 13.6
       sodium: 1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 26
-      - name: "gluten-free oat flour"
-        pct: 19
+        pct: 25
+      - name: "cashews"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -202,14 +202,12 @@ nutrition:
     vitA: 18
     phosphorus: 17
     magnesium: 13
-    vitE: 11
+    vitE: 12
     thiamin: 11
     zinc: 11
     selenium: 11
-    vitK: 10
-    iron: 10
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -219,7 +217,7 @@ nutrition:
     lowFodmap: false
     load: 9.74
     ratios:
-      oligos: 1.445
+      oligos: 1.446
       fructose: 8.047
       polyols: 0.97
       lactose: 0

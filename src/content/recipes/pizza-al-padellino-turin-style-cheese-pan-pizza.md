@@ -61,7 +61,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil, for the pan
@@ -72,7 +72,7 @@ ingredients:
     note: for the pan
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
@@ -136,18 +136,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1299
-    energyKj: 5435
-    protein_g: 62.4
+    energyKcal: 1260
+    energyKj: 5270
+    protein_g: 60.6
     fat_g: 63.9
-    satFat_g: 30.7
+    satFat_g: 31
     carbs_g: 119.5
     fiber_g: 18.1
     sugar_g: 6.1
     sodium_mg: 1149
     availableCarb_g: 101.4
   glycemic:
-    gi: 63
+    gi: 64
     gl: 64
     giBand: medium
     glBand: high
@@ -168,17 +168,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.3
-    nr: 38.5
-    lim: 16.2
+    nrf: 22.7
+    nr: 39.6
+    lim: 16.8
     penalties:
-      satFat: 11.8
-      freeSugar: 0.5
-      sodium: 3.8
+      satFat: 12.3
+      freeSugar: 0.6
+      sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 43
+        pct: 42
       - name: "mozzarella"
         pct: 20
       - name: "gouda"
@@ -198,8 +198,8 @@ nutrition:
     vitB12: 62
     niacin: 61
     vitA: 48
+    vitE: 42
     iron: 41
-    vitE: 39
     vitB6: 39
     folate: 36
     vitK: 34
@@ -207,7 +207,7 @@ nutrition:
     potassium: 28
     choline: 12
   processing:
-    minimallyProcessedPct: 56.3
+    minimallyProcessedPct: 55.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -234,7 +234,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

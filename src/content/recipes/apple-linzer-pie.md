@@ -42,7 +42,7 @@ ingredients:
     note: plus extra for the tin
     grams: 94
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 g cornstarch
@@ -101,16 +101,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1054
+    energyKcal: 247
+    energyKj: 1032
     protein_g: 4.6
     fat_g: 10.7
-    satFat_g: 1.6
-    carbs_g: 35.6
+    satFat_g: 1.7
+    carbs_g: 35.3
     fiber_g: 4.4
     sugar_g: 9.9
     sodium_mg: 57
-    availableCarb_g: 30.7
+    availableCarb_g: 30.4
   glycemic:
     gi: 59
     gl: 18
@@ -118,7 +118,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 2
@@ -132,29 +132,29 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.7
-    nr: 25.8
-    lim: 6.1
+    nrf: 20.2
+    nr: 26.8
+    lim: 6.5
     penalties:
-      satFat: 3.1
+      satFat: 3.5
       freeSugar: 2
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "apples"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 40
-    copper: 15
+    copper: 16
     selenium: 14
+    vitE: 13
     phosphorus: 13
-    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -164,25 +164,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.922
+    load: 19.397
     ratios:
       oligos: 1.282
       fructose: 17.231
-      polyols: 1.05
+      polyols: 1.525
       lactose: 0
     perServing:
       fructan_g: 0.291
       gos_g: 0.094
       excessFructose_g: 2.585
       lactose_g: 0
-      sorbitol_g: 0.21
+      sorbitol_g: 0.305
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

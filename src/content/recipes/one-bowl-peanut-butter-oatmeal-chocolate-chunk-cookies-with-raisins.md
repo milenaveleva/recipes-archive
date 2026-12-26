@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -71,7 +71,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 96 g brown rice flour
@@ -119,16 +119,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 534
-    protein_g: 2.3
-    fat_g: 7.1
-    satFat_g: 1.5
-    carbs_g: 15.7
-    fiber_g: 1.1
+    energyKcal: 133
+    energyKj: 555
+    protein_g: 2.2
+    fat_g: 7
+    satFat_g: 1.6
+    carbs_g: 15.5
+    fiber_g: 1
     sugar_g: 7
     sodium_mg: 34
-    availableCarb_g: 14.7
+    availableCarb_g: 14.5
   glycemic:
     gi: 59
     gl: 9
@@ -150,43 +150,43 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.4
-    nr: 20.9
-    lim: 15.5
+    nrf: 4.9
+    nr: 20
+    lim: 15
     penalties:
       satFat: 6
-      freeSugar: 8.3
-      sodium: 1.2
+      freeSugar: 7.9
+      sodium: 1.1
     coverage: 0.86
     energySources:
-      - name: "olive oil"
-        pct: 21
       - name: "smooth natural peanut butter"
         pct: 21
+      - name: "olive oil"
+        pct: 20
       - name: "semisweet chocolate"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 10
+    manganese: 14
   processing:
-    minimallyProcessedPct: 84.7
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 16.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.837
+    load: 2.839
     ratios:
-      oligos: 0.223
+      oligos: 0.228
       fructose: 2.725
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.045
-      gos_g: 0.02
+      fructan_g: 0.046
+      gos_g: 0.019
       excessFructose_g: 0.409
       lactose_g: 0
       sorbitol_g: 0
@@ -197,8 +197,14 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

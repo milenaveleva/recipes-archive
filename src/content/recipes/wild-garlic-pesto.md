@@ -47,7 +47,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 90
     milliliters: 98.5835956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -70,15 +70,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1435
+    energyKcal: 351
+    energyKj: 1470
     protein_g: 7.2
     fat_g: 34.6
-    satFat_g: 5.9
+    satFat_g: 6.3
     carbs_g: 3.4
-    fiber_g: 1.2
+    fiber_g: 1.1
     sugar_g: 1.1
-    sodium_mg: 214
+    sodium_mg: 213
     availableCarb_g: 2.3
   glycemic:
     gi: 17
@@ -90,7 +90,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -101,13 +101,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.1
-    nr: 30.5
-    lim: 11.4
+    nrf: 18.7
+    nr: 30.4
+    lim: 11.7
     penalties:
-      satFat: 8.6
+      satFat: 9
       freeSugar: 0.1
-      sodium: 2.7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -119,17 +119,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 62
+    vitK: 61
     manganese: 52
-    vitE: 30
-    copper: 23
+    vitE: 33
+    copper: 24
     calcium: 14
     phosphorus: 14
     vitC: 12
     zinc: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 84.9
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -137,17 +137,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.813
+    load: 7.86
     ratios:
       oligos: 7.492
       fructose: 0.623
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 1.513
       gos_g: 0.016
       excessFructose_g: 0.094
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -156,7 +156,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

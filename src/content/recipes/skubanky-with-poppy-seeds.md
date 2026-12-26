@@ -37,7 +37,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 5 tbsp ground poppy seeds
@@ -69,19 +69,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2909
-    protein_g: 20.4
+    energyKcal: 647
+    energyKj: 2705
+    protein_g: 20.1
     fat_g: 17.4
-    satFat_g: 2.3
-    carbs_g: 117.4
-    fiber_g: 16.7
-    sugar_g: 11
+    satFat_g: 2.5
+    carbs_g: 110.6
+    fiber_g: 16.4
+    sugar_g: 10.7
     sodium_mg: 20
-    availableCarb_g: 100.7
+    availableCarb_g: 94.2
   glycemic:
     gi: 72
-    gl: 73
+    gl: 68
     giBand: high
     glBand: high
     glBasis: portion
@@ -94,27 +94,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.6
-    nr: 41.8
-    lim: 4.2
+    nrf: 40.2
+    nr: 44.8
+    lim: 4.6
     penalties:
-      satFat: 1.7
-      freeSugar: 2.4
+      satFat: 1.9
+      freeSugar: 2.5
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 46
       - name: "floury potatoes"
-        pct: 28
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -131,11 +131,11 @@ nutrition:
     iron: 36
     potassium: 29
     pantothenicAcid: 21
+    vitE: 17
     calcium: 17
     folate: 16
-    vitE: 15
     riboflavin: 15
-    vitK: 11
+    vitK: 10
     choline: 10
   processing:
     minimallyProcessedPct: 100
@@ -165,7 +165,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

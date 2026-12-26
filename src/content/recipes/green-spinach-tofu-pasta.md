@@ -121,29 +121,29 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2600
-    protein_g: 39.5
+    energyKcal: 631
+    energyKj: 2640
+    protein_g: 39.4
     fat_g: 23.7
-    satFat_g: 3.4
-    carbs_g: 75.5
-    fiber_g: 15.3
-    sugar_g: 7.5
+    satFat_g: 3.5
+    carbs_g: 72.7
+    fiber_g: 15.2
+    sugar_g: 7.4
     sodium_mg: 409
-    availableCarb_g: 60.3
+    availableCarb_g: 57.5
   glycemic:
     gi: 46
-    gl: 28
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -3
@@ -151,26 +151,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 7
     band: high
-    nrf: 58.3
-    nr: 64.6
+    nrf: 57.4
+    nr: 63.7
     lim: 6.3
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0.7
-      sodium: 2.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 45
+        pct: 44
       - name: "tofu"
-        pct: 31
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,12 +191,12 @@ nutrition:
     riboflavin: 33
     vitB6: 28
     vitC: 27
+    vitE: 25
     vitA: 24
     pantothenicAcid: 24
-    vitE: 23
     potassium: 19
   processing:
-    minimallyProcessedPct: 64.6
+    minimallyProcessedPct: 63.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -204,16 +204,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.101
+    load: 29.012
     ratios:
-      oligos: 28.25
-      fructose: 1.695
+      oligos: 28.155
+      fructose: 1.707
       polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 4.491
-      gos_g: 1.287
-      excessFructose_g: 0.254
+      fructan_g: 4.47
+      gos_g: 1.288
+      excessFructose_g: 0.256
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -228,6 +228,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

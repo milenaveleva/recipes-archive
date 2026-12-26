@@ -28,7 +28,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 ml water
@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 30
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -99,18 +99,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 627
-    protein_g: 5.7
+    energyKcal: 151
+    energyKj: 631
+    protein_g: 5.6
     fat_g: 9.1
-    satFat_g: 2.7
+    satFat_g: 2.8
     carbs_g: 13.4
     fiber_g: 3.9
     sugar_g: 1.2
     sodium_mg: 123
     availableCarb_g: 9.6
   glycemic:
-    gi: 45
+    gi: 46
     gl: 4
     giBand: low
     glBand: low
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.5
-    nr: 95.1
-    lim: 12.6
+    nrf: 81.5
+    nr: 94.3
+    lim: 12.8
     penalties:
-      satFat: 9
+      satFat: 9.2
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -145,7 +145,7 @@ nutrition:
       - name: "whole-grain rye flour"
         pct: 26
       - name: "Gouda cheese"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -162,8 +162,8 @@ nutrition:
     calcium: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 73.7
-    ultraProcessedPct: 4.5
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

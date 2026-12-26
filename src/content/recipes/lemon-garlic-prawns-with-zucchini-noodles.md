@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -101,16 +101,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1737
-    protein_g: 30.9
-    fat_g: 25.6
-    satFat_g: 4.1
-    carbs_g: 19.1
-    fiber_g: 3.8
-    sugar_g: 14.1
-    sodium_mg: 318
-    availableCarb_g: 15.3
+    energyKcal: 424
+    energyKj: 1776
+    protein_g: 29.5
+    fat_g: 25.7
+    satFat_g: 4.5
+    carbs_g: 20.6
+    fiber_g: 3.6
+    sugar_g: 14.9
+    sodium_mg: 316
+    availableCarb_g: 17
   glycemic:
     gi: 13
     gl: 2
@@ -121,48 +121,49 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 65.3
-    nr: 76.6
-    lim: 11.3
+    nrf: 66.2
+    nr: 77.7
+    lim: 11.5
     penalties:
-      satFat: 4.9
+      satFat: 5.3
       freeSugar: 3
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 50
       - name: "peeled raw prawns"
-        pct: 34
+        pct: 32
       - name: "zucchini"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 122
-    vitC: 78
-    vitE: 46
+    vitK: 121
+    vitC: 83
+    vitE: 53
     magnesium: 31
-    iron: 30
-    potassium: 28
+    iron: 29
+    potassium: 29
     vitB6: 24
     manganese: 24
     calcium: 21
     copper: 19
     riboflavin: 16
     folate: 15
+    vitA: 12
     thiamin: 12
     pantothenicAcid: 11
   processing:
@@ -174,14 +175,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.583
+    load: 8.581
     ratios:
-      oligos: 5.44
+      oligos: 5.437
       fructose: 5.862
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.072
+      fructan_g: 1.071
       gos_g: 0.016
       excessFructose_g: 0.879
       lactose_g: 0
@@ -191,14 +192,14 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

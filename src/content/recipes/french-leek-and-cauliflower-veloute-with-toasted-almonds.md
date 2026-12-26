@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 800 ml vegetable stock
@@ -103,19 +103,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1293
-    protein_g: 8.1
-    fat_g: 21.4
-    satFat_g: 2.6
-    carbs_g: 25.9
-    fiber_g: 6
-    sugar_g: 8.6
+    energyKcal: 305
+    energyKj: 1275
+    protein_g: 7.7
+    fat_g: 21.3
+    satFat_g: 2.8
+    carbs_g: 24
+    fiber_g: 5.7
+    sugar_g: 8
     sodium_mg: 590
-    availableCarb_g: 18.1
+    availableCarb_g: 16.8
   glycemic:
-    gi: 53
-    gl: 10
+    gi: 52
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
@@ -128,42 +128,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 7
     band: high
-    nrf: 60.4
-    nr: 73.1
-    lim: 12.8
+    nrf: 59.8
+    nr: 73
+    lim: 13.2
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 0.3
-      sodium: 8.3
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 29
-      - name: "leeks"
-        pct: 20
+        pct: 30
       - name: "flaked almonds"
+        pct: 20
+      - name: "plant-based cooking cream"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 66
     vitK: 62
-    vitE: 47
+    vitE: 46
     manganese: 42
     copper: 38
     vitB6: 29
     folate: 26
     riboflavin: 19
-    iron: 19
     magnesium: 19
     pantothenicAcid: 18
+    iron: 18
     thiamin: 14
     potassium: 14
     vitA: 13
@@ -172,23 +172,23 @@ nutrition:
     niacin: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 18.4
+    minimallyProcessedPct: 77.9
+    ultraProcessedPct: 18.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 44.201
+    load: 44.217
     ratios:
-      oligos: 33.676
+      oligos: 33.691
       fructose: 3.445
-      polyols: 17.606
+      polyols: 17.607
       lactose: 0
     perServing:
-      fructan_g: 6.412
-      gos_g: 0.347
+      fructan_g: 6.414
+      gos_g: 0.348
       excessFructose_g: 0.517
       lactose_g: 0
       sorbitol_g: 0

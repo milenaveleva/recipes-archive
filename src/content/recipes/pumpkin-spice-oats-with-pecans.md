@@ -81,7 +81,7 @@ ingredients:
     unit: g
     item: quick oats
     grams: 28
-    fdcId: 82032140
+    fdcId: 84006143
     matchConfidence: medium
     cooking: boiled
   - raw: 25 g pecan halves
@@ -110,27 +110,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 701
-    energyKj: 2935
-    protein_g: 15.1
-    fat_g: 49.9
-    satFat_g: 17.1
-    carbs_g: 58.3
-    fiber_g: 7.8
+    energyKcal: 722
+    energyKj: 3021
+    protein_g: 15.7
+    fat_g: 49.5
+    satFat_g: 17
+    carbs_g: 57.2
+    fiber_g: 7.3
     sugar_g: 31.9
-    sodium_mg: 7
-    availableCarb_g: 50.5
+    sodium_mg: 6
+    availableCarb_g: 49.9
   glycemic:
     gi: 59
-    gl: 30
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 65
   nutriScore:
-    grade: D
-    points: 16
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -141,19 +141,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 31.2
-    lim: 16.9
+    nrf: 14.1
+    nr: 30.5
+    lim: 16.4
     penalties:
-      satFat: 12.2
-      freeSugar: 4.7
+      satFat: 11.8
+      freeSugar: 4.6
       sodium: 0
     coverage: 1
     energySources:
       - name: "pecan halves"
         pct: 25
       - name: "hulled hemp seeds"
-        pct: 24
+        pct: 25
       - name: "coconut butter"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,20 +161,20 @@ nutrition:
   micronutrients:
     manganese: 191
     copper: 101
-    magnesium: 65
-    thiamin: 54
-    phosphorus: 54
+    magnesium: 67
+    thiamin: 53
+    phosphorus: 53
     zinc: 45
     vitA: 39
     iron: 25
-    niacin: 21
-    vitB6: 19
+    niacin: 22
+    vitB6: 17
     pantothenicAcid: 15
-    folate: 15
     potassium: 15
-    riboflavin: 12
+    folate: 13
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,15 +182,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.757
+    load: 16.789
     ratios:
-      oligos: 4.008
+      oligos: 4.07
       fructose: 7.143
       polyols: 7.6
       lactose: 0.021
     perServing:
-      fructan_g: 0.673
-      gos_g: 0.414
+      fructan_g: 0.691
+      gos_g: 0.415
       excessFructose_g: 1.071
       lactose_g: 0.021
       sorbitol_g: 0
@@ -202,12 +202,15 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

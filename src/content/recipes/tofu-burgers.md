@@ -99,13 +99,13 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1126
+    energyKcal: 276
+    energyKj: 1156
     protein_g: 18.9
     fat_g: 17.6
     satFat_g: 2.4
@@ -124,7 +124,7 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -136,17 +136,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.6
-    nr: 62.4
-    lim: 6.8
+    nrf: 54.2
+    nr: 61
+    lim: 6.9
     penalties:
       satFat: 4.4
-      freeSugar: 0.4
+      freeSugar: 0.5
       sodium: 2
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 45
+        pct: 47
       - name: "tahini"
         pct: 16
       - name: "ground flaxseed"
@@ -156,8 +156,8 @@ nutrition:
   micronutrients:
     manganese: 70
     copper: 65
+    selenium: 52
     calcium: 50
-    selenium: 50
     thiamin: 25
     magnesium: 23
     phosphorus: 22
@@ -167,23 +167,23 @@ nutrition:
     niacin: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 41.9
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 41.2
+    ultraProcessedPct: 10
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.635
+    load: 1.672
     ratios:
-      oligos: 1.592
-      fructose: 0.08
+      oligos: 1.628
+      fructose: 0.082
       polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 0.189
-      gos_g: 0.28
+      fructan_g: 0.19
+      gos_g: 0.287
       excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0.001
@@ -193,10 +193,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

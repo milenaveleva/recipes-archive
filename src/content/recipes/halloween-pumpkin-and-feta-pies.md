@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g feta
@@ -126,7 +126,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 egg yolks
@@ -159,15 +159,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2084
-    protein_g: 14.9
+    energyKcal: 493
+    energyKj: 2061
+    protein_g: 14.6
     fat_g: 31.3
-    satFat_g: 8.7
+    satFat_g: 9.1
     carbs_g: 41.3
     fiber_g: 6.5
     sugar_g: 2.8
-    sodium_mg: 635
+    sodium_mg: 634
     availableCarb_g: 34.9
   glycemic:
     gi: 63
@@ -191,19 +191,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 43.4
-    lim: 14.3
+    nrf: 29.5
+    nr: 44.3
+    lim: 14.8
     penalties:
-      satFat: 8.8
+      satFat: 9.2
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 29
       - name: "feta"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -212,8 +212,8 @@ nutrition:
     manganese: 77
     vitA: 51
     selenium: 39
+    vitE: 34
     riboflavin: 32
-    vitE: 31
     copper: 31
     phosphorus: 27
     thiamin: 25
@@ -224,8 +224,8 @@ nutrition:
     pantothenicAcid: 19
     vitB12: 19
     vitC: 17
-    iron: 17
     calcium: 16
+    iron: 16
     choline: 14
     folate: 13
     vitK: 12

@@ -57,24 +57,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1476
+    energyKcal: 345
+    energyKj: 1444
     protein_g: 9.4
     fat_g: 9.9
     satFat_g: 2.4
-    carbs_g: 58.9
+    carbs_g: 56.9
     fiber_g: 4.8
     sugar_g: 7.9
     sodium_mg: 195
-    availableCarb_g: 54.1
+    availableCarb_g: 52.1
   glycemic:
     gi: 62
-    gl: 33
+    gl: 32
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 29
   nutriScore:
     grade: A
     points: 0
@@ -88,19 +88,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.5
-    nr: 27.3
-    lim: 5.9
+    nrf: 21.9
+    nr: 27.9
+    lim: 6
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-grain polenta"
         pct: 58
       - name: "oat milk"
-        pct: 24
+        pct: 25
       - name: "grated parmesan"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -119,25 +119,25 @@ nutrition:
     vitB6: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 67
-    ultraProcessedPct: 24.2
+    minimallyProcessedPct: 66.4
+    ultraProcessedPct: 24.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.449
+    load: 0.477
     ratios:
       oligos: 0.443
       fructose: 0
       polyols: 0
-      lactose: 0.011
+      lactose: 0.068
     perServing:
       fructan_g: 0.069
       gos_g: 0.064
       excessFructose_g: 0
-      lactose_g: 0.011
+      lactose_g: 0.068
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -145,7 +145,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

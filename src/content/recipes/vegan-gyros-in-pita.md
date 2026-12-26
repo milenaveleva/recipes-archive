@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ red onion
@@ -148,24 +148,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1916
-    protein_g: 34.7
-    fat_g: 12
+    energyKcal: 465
+    energyKj: 1946
+    protein_g: 33.5
+    fat_g: 11.7
     satFat_g: 1.9
-    carbs_g: 58.7
-    fiber_g: 8.8
-    sugar_g: 10.3
+    carbs_g: 60.9
+    fiber_g: 8.7
+    sugar_g: 12.4
     sodium_mg: 761
-    availableCarb_g: 49.9
+    availableCarb_g: 52.2
   glycemic:
-    gi: 42
+    gi: 41
     gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -1
@@ -178,21 +178,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40
-    nr: 50.1
-    lim: 10.2
+    nrf: 38.5
+    nr: 48.6
+    lim: 10.1
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.9
-      sodium: 7.2
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
         pct: 37
       - name: "seitan strips"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,19 +217,19 @@ nutrition:
     riboflavin: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 55.5
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 55.1
+    ultraProcessedPct: 7.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.811
+    load: 10.723
     ratios:
       oligos: 9.052
       fructose: 3.299
-      polyols: 0.21
+      polyols: 0.036
       lactose: 0.008
     perServing:
       fructan_g: 1.737
@@ -237,7 +237,7 @@ nutrition:
       excessFructose_g: 0.495
       lactose_g: 0.008
       sorbitol_g: 0.005
-      mannitol_g: 0.038
+      mannitol_g: 0.003
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -250,7 +250,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

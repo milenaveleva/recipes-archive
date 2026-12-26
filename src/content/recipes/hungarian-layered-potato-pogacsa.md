@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 202.5
     milliliters: 221.802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp honey
@@ -103,16 +103,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 587
-    energyKj: 2458
-    protein_g: 16
-    fat_g: 32.9
-    satFat_g: 6.9
-    carbs_g: 58.2
-    fiber_g: 8.3
+    energyKcal: 571
+    energyKj: 2389
+    protein_g: 15.8
+    fat_g: 32.8
+    satFat_g: 7.4
+    carbs_g: 57.2
+    fiber_g: 8.2
     sugar_g: 2.1
-    sodium_mg: 130
-    availableCarb_g: 49.9
+    sodium_mg: 129
+    availableCarb_g: 49
   glycemic:
     gi: 71
     gl: 35
@@ -134,37 +134,37 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.4
-    nr: 29.5
-    lim: 7.1
+    nrf: 23
+    nr: 30.8
+    lim: 7.7
     penalties:
-      satFat: 5.9
-      freeSugar: 0.2
+      satFat: 6.5
+      freeSugar: 0.3
       sodium: 1
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 39
       - name: "extra virgin olive oil"
+        pct: 40
+      - name: "whole-wheat flour"
         pct: 38
-      - name: "floury potatoes"
-        pct: 8
+      - name: "trappista cheese"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 103
-    copper: 42
+    copper: 43
     selenium: 38
+    vitE: 32
     thiamin: 30
-    vitE: 29
     phosphorus: 29
     zinc: 29
     niacin: 26
     magnesium: 26
     vitB6: 22
-    iron: 20
+    iron: 19
     riboflavin: 17
-    vitK: 16
+    vitK: 15
     pantothenicAcid: 15
     folate: 15
     vitC: 11
@@ -172,7 +172,7 @@ nutrition:
     potassium: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 1.9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -199,13 +199,13 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

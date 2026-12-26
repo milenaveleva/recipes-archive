@@ -39,9 +39,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 ml vegetable broth
@@ -83,16 +83,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 694
-    protein_g: 9.1
-    fat_g: 11.5
+    energyKcal: 163
+    energyKj: 681
+    protein_g: 8.6
+    fat_g: 11
     satFat_g: 2.1
-    carbs_g: 10.2
-    fiber_g: 4.7
-    sugar_g: 2.3
+    carbs_g: 9.6
+    fiber_g: 4.4
+    sugar_g: 2.2
     sodium_mg: 349
-    availableCarb_g: 5.5
+    availableCarb_g: 5.2
   glycemic:
     gi: 12
     gl: 1
@@ -115,21 +115,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 185
-    nr: 200.7
-    lim: 15.7
+    nrf: 186.7
+    nr: 202.7
+    lim: 16
     penalties:
-      satFat: 6.5
+      satFat: 6.6
       freeSugar: 0.1
-      sodium: 9.1
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 34
+        pct: 35
       - name: "frozen leaf spinach"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -137,7 +137,7 @@ nutrition:
     vitA: 103
     manganese: 75
     folate: 65
-    vitE: 44
+    vitE: 43
     vitC: 39
     magnesium: 39
     copper: 34
@@ -150,25 +150,25 @@ nutrition:
     phosphorus: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 52.1
-    ultraProcessedPct: 34.4
+    minimallyProcessedPct: 50.9
+    ultraProcessedPct: 35.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.58
+    load: 5.6
     ratios:
-      oligos: 5.302
+      oligos: 5.303
       fructose: 0.55
       polyols: 0
-      lactose: 0.008
+      lactose: 0.045
     perServing:
       fructan_g: 0.897
       gos_g: 0.163
       excessFructose_g: 0.082
-      lactose_g: 0.008
+      lactose_g: 0.045
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -177,7 +177,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

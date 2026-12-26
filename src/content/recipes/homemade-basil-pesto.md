@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 92
     milliliters: 99.8109
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 70 g Parmigiano Reggiano, finely grated
@@ -61,15 +61,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1281
+    energyKcal: 307
+    energyKj: 1285
     protein_g: 8.5
-    fat_g: 29.9
-    satFat_g: 7.2
+    fat_g: 29.8
+    satFat_g: 7.6
     carbs_g: 1.3
     fiber_g: 0.3
     sugar_g: 0.1
-    sodium_mg: 372
+    sodium_mg: 371
     availableCarb_g: 1
   glycemic:
     gi: 23
@@ -93,30 +93,30 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.8
-    nr: 27.8
-    lim: 17
+    nrf: 11
+    nr: 28.6
+    lim: 17.6
     penalties:
-      satFat: 11.8
+      satFat: 12.4
       freeSugar: 0
       sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 66
+        pct: 67
       - name: "Parmigiano Reggiano"
         pct: 22
       - name: "pecorino"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 55
-    vitE: 23
+    vitE: 27
     calcium: 23
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 68
+    minimallyProcessedPct: 69
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -128,7 +128,7 @@ nutrition:
     ratios:
       oligos: 1.344
       fructose: 0.024
-      polyols: 0
+      polyols: 0.001
       lactose: 0.019
     perServing:
       fructan_g: 0.264
@@ -143,7 +143,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

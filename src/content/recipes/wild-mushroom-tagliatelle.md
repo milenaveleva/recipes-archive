@@ -81,7 +81,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2½ tbsp extra virgin olive oil
@@ -91,7 +91,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground black pepper
@@ -126,24 +126,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 510
-    energyKj: 2135
-    protein_g: 18.9
+    energyKcal: 505
+    energyKj: 2112
+    protein_g: 18.8
     fat_g: 22
-    satFat_g: 4.8
-    carbs_g: 66.2
+    satFat_g: 5.1
+    carbs_g: 63.6
     fiber_g: 11.3
-    sugar_g: 3
+    sugar_g: 2.8
     sodium_mg: 224
-    availableCarb_g: 54.8
+    availableCarb_g: 52.3
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -1
@@ -151,28 +151,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 4
     band: low
-    nrf: 30.7
-    nr: 37.3
-    lim: 6.6
+    nrf: 30.3
+    nr: 37.2
+    lim: 7
     penalties:
-      satFat: 4.7
+      satFat: 5
       freeSugar: 0
       sodium: 1.9
-    coverage: 0.76
+    coverage: 0.75
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 55
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "Parmesan"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -189,14 +189,14 @@ nutrition:
     magnesium: 26
     thiamin: 21
     iron: 21
-    vitE: 18
     calcium: 17
+    vitE: 16
     vitB6: 16
     potassium: 14
     folate: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -204,11 +204,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.207
+    load: 3.146
     ratios:
-      oligos: 2.688
+      oligos: 2.689
       fructose: 0.375
-      polyols: 0.647
+      polyols: 0.524
       lactose: 0.017
     perServing:
       fructan_g: 0.557
@@ -216,7 +216,7 @@ nutrition:
       excessFructose_g: 0.056
       lactose_g: 0.017
       sorbitol_g: 0.034
-      mannitol_g: 0.225
+      mannitol_g: 0.175
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -103,7 +103,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -138,24 +138,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 624
-    energyKj: 2612
+    energyKcal: 625
+    energyKj: 2615
     protein_g: 18
     fat_g: 24
-    satFat_g: 3.3
-    carbs_g: 90.9
-    fiber_g: 15.6
-    sugar_g: 15.4
-    sodium_mg: 51
-    availableCarb_g: 75.2
+    satFat_g: 3.6
+    carbs_g: 91.8
+    fiber_g: 15.3
+    sugar_g: 16.3
+    sodium_mg: 49
+    availableCarb_g: 76.5
   glycemic:
-    gi: 57
+    gi: 56
     gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -2
@@ -170,41 +170,41 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.6
-    nr: 60.7
-    lim: 3.2
+    nrf: 59.3
+    nr: 62.7
+    lim: 3.4
     penalties:
-      satFat: 2.6
+      satFat: 2.9
       freeSugar: 0.2
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 29
       - name: "chickpeas"
-        pct: 26
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 243
+    vitC: 122
     manganese: 122
-    vitC: 115
     copper: 77
     vitB6: 67
     folate: 52
     potassium: 45
     pantothenicAcid: 38
-    iron: 38
     thiamin: 36
-    magnesium: 34
-    vitE: 28
+    iron: 36
+    magnesium: 33
+    vitE: 31
     phosphorus: 28
     niacin: 26
     zinc: 24
+    vitA: 23
     riboflavin: 20
-    vitA: 16
     choline: 16
     calcium: 11
   processing:
@@ -216,24 +216,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.913
+    load: 19.571
     ratios:
-      oligos: 17.842
+      oligos: 17.848
       fructose: 3.374
-      polyols: 0.768
+      polyols: 0.072
       lactose: 0
     perServing:
-      fructan_g: 3.293
+      fructan_g: 3.294
       gos_g: 0.618
       excessFructose_g: 0.506
       lactose_g: 0
       sorbitol_g: 0.004
-      mannitol_g: 0.15
+      mannitol_g: 0.011
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

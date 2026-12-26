@@ -35,9 +35,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg (medium)
@@ -68,10 +68,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 85
-    energyKj: 355
+    energyKcal: 84
+    energyKj: 351
     protein_g: 2.1
-    fat_g: 3.1
+    fat_g: 2.9
     satFat_g: 0.5
     carbs_g: 12.9
     fiber_g: 1.1
@@ -93,27 +93,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 11.5
-    nr: 25.4
-    lim: 13.9
+    nrf: 11.6
+    nr: 25.7
+    lim: 14.1
     penalties:
       satFat: 3.1
-      freeSugar: 9.7
+      freeSugar: 9.8
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "honey"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -143,8 +143,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

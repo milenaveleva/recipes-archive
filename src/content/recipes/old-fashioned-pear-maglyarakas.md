@@ -83,7 +83,7 @@ ingredients:
     quantity: 0.5
     item: zest of lemon
     grams: 1
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: 113 g honey
@@ -102,7 +102,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil, for the pears
@@ -113,7 +113,7 @@ ingredients:
     note: for the pears
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2½ tsp vanilla extract
@@ -138,16 +138,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2372
+    energyKcal: 565
+    energyKj: 2365
     protein_g: 13.6
     fat_g: 22.8
-    satFat_g: 3.3
+    satFat_g: 3.4
     carbs_g: 81.2
     fiber_g: 8.3
     sugar_g: 45.2
     sodium_mg: 294
-    availableCarb_g: 70.2
+    availableCarb_g: 68.8
   glycemic:
     gi: 59
     gl: 41
@@ -158,7 +158,7 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -170,10 +170,10 @@ nutrition:
     score: 2
     band: poor
     nrf: 10.5
-    nr: 25.6
-    lim: 15.1
+    nr: 25.7
+    lim: 15.2
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 9.9
       sodium: 2.3
     coverage: 1
@@ -181,9 +181,9 @@ nutrition:
       - name: "walnuts"
         pct: 21
       - name: "whole-wheat crescent rolls"
-        pct: 20
+        pct: 19
       - name: "pears"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -194,8 +194,8 @@ nutrition:
     riboflavin: 23
     vitE: 20
     phosphorus: 20
-    pantothenicAcid: 19
     choline: 19
+    pantothenicAcid: 18
     magnesium: 18
     zinc: 18
     vitB6: 17
@@ -207,25 +207,25 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 62.6
-    ultraProcessedPct: 26.7
+    ultraProcessedPct: 25.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 60.612
+    load: 60.197
     ratios:
       oligos: 2.705
-      fructose: 43.923
-      polyols: 15.334
+      fructose: 43.925
+      polyols: 14.917
       lactose: 0.005
     perServing:
       fructan_g: 0.474
       gos_g: 0.182
-      excessFructose_g: 6.588
+      excessFructose_g: 6.589
       lactose_g: 0.005
-      sorbitol_g: 3.067
+      sorbitol_g: 2.983
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -234,7 +234,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

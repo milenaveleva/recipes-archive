@@ -52,10 +52,10 @@ ingredients:
     cooking: baked
   - raw: 3 tbsp warm water
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: warm water
-    grams: 44.4
-    milliliters: 44.3604
+    grams: 60.1
+    milliliters: 60
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -78,11 +78,11 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp cocoa powder, unsweetened
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: cocoa powder
     note: unsweetened
-    grams: 5.4
-    milliliters: 14.7868
+    grams: 7.3
+    milliliters: 20
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
@@ -136,13 +136,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 698
-    protein_g: 5.1
-    fat_g: 4.7
+    energyKcal: 170
+    energyKj: 711
+    protein_g: 5.2
+    fat_g: 4.8
     satFat_g: 2
-    carbs_g: 28.4
-    fiber_g: 3.9
+    carbs_g: 28.6
+    fiber_g: 4
     sugar_g: 11.7
     sodium_mg: 80
     availableCarb_g: 24.6
@@ -167,50 +167,50 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 41.2
-    lim: 19.2
+    nrf: 22.1
+    nr: 41
+    lim: 18.9
     penalties:
       satFat: 6
-      freeSugar: 11.1
-      sodium: 2.1
+      freeSugar: 10.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "buckwheat flour"
-        pct: 33
+        pct: 32
       - name: "dark chocolate chips"
-        pct: 24
+        pct: 23
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 27
+    copper: 29
     manganese: 20
-    magnesium: 16
-    iron: 13
+    magnesium: 17
+    iron: 14
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.6
+    minimallyProcessedPct: 73.6
+    ultraProcessedPct: 26.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.633
+    load: 3.646
     ratios:
       oligos: 0.59
       fructose: 3.234
-      polyols: 0.104
+      polyols: 0.117
       lactose: 0
     perServing:
       fructan_g: 0.115
       gos_g: 0.03
       excessFructose_g: 0.485
       lactose_g: 0
-      sorbitol_g: 0.006
+      sorbitol_g: 0.008
       mannitol_g: 0.015
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -45,7 +45,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 500 g whole-wheat bread flour
@@ -76,7 +76,7 @@ ingredients:
     note: for brushing
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 720 g canned whole peeled tomatoes in juice
@@ -130,11 +130,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1439
-    protein_g: 17.3
+    energyKcal: 339
+    energyKj: 1417
+    protein_g: 16.7
     fat_g: 14.8
-    satFat_g: 6.1
+    satFat_g: 6.2
     carbs_g: 36.3
     fiber_g: 3.5
     sugar_g: 2.9
@@ -161,13 +161,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.3
-    nr: 38.7
-    lim: 14.3
+    nrf: 24.4
+    nr: 39.1
+    lim: 14.7
     penalties:
-      satFat: 8.9
-      freeSugar: 1
-      sodium: 4.4
+      satFat: 9.1
+      freeSugar: 1.1
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "low-moisture mozzarella"
@@ -192,7 +192,7 @@ nutrition:
     iron: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 17.9
+    minimallyProcessedPct: 18
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -219,6 +219,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -104,24 +104,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 426
-    energyKj: 1781
-    protein_g: 21.8
+    energyKcal: 404
+    energyKj: 1690
+    protein_g: 21.6
     fat_g: 19.5
     satFat_g: 5.6
-    carbs_g: 41.8
-    fiber_g: 6.2
-    sugar_g: 4.5
+    carbs_g: 38.4
+    fiber_g: 5.9
+    sugar_g: 4.3
     sodium_mg: 228
-    availableCarb_g: 35.6
+    availableCarb_g: 32.5
   glycemic:
-    gi: 69
-    gl: 24
+    gi: 67
+    gl: 22
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: 0
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.6
-    nr: 61.6
-    lim: 9
+    nrf: 53.9
+    nr: 63.4
+    lim: 9.5
     penalties:
-      satFat: 6.6
+      satFat: 6.9
       freeSugar: 0.1
-      sodium: 2.3
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 36
+        pct: 34
       - name: "eggs"
         pct: 34
       - name: "sunflower oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -165,9 +165,9 @@ nutrition:
     vitB12: 32
     vitA: 29
     phosphorus: 28
-    vitE: 27
     iron: 25
     potassium: 25
+    vitE: 22
     folate: 22
     manganese: 22
     magnesium: 20
@@ -176,7 +176,7 @@ nutrition:
     thiamin: 16
     niacin: 15
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,7 +184,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.09
+    load: 15.091
     ratios:
       oligos: 14.914
       fructose: 0.354

@@ -90,7 +90,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 51
-    energyKj: 214
+    energyKj: 213
     protein_g: 1
     fat_g: 1.2
     satFat_g: 0.2
@@ -121,17 +121,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.9
-    nr: 43.8
-    lim: 32.9
+    nrf: 11
+    nr: 44
+    lim: 33
     penalties:
       satFat: 1.7
-      freeSugar: 22.2
-      sodium: 8.9
+      freeSugar: 22.3
+      sodium: 9
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 32
+        pct: 34
       - name: "sesame seeds"
         pct: 19
       - name: "white miso"
@@ -139,7 +139,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 82.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -147,10 +147,10 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.695
+    load: 2.692
     ratios:
       oligos: 0.806
-      fructose: 2.283
+      fructose: 2.28
       polyols: 0.009
       lactose: 0
     perServing:

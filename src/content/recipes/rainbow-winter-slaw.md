@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 304
+    energyKcal: 72
+    energyKj: 302
     protein_g: 0.8
     fat_g: 6.1
     satFat_g: 0.6
@@ -132,7 +132,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 56
   nutriScore:
     grade: B
     points: 1
@@ -140,23 +140,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 51.6
-    nr: 58.9
-    lim: 7.3
+    nrf: 52
+    nr: 59.4
+    lim: 7.4
     penalties:
       satFat: 4
-      freeSugar: 2.1
-      sodium: 1.2
+      freeSugar: 2.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 70
+        pct: 71
       - name: "plain whole-milk yogurt"
         pct: 6
       - name: "carrots"
@@ -176,19 +176,19 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.944
+    load: 1.081
     ratios:
-      oligos: 0.13
+      oligos: 0.132
       fructose: 0.629
-      polyols: 0.159
+      polyols: 0.296
       lactose: 0.182
     perServing:
       fructan_g: 0.023
       gos_g: 0.003
       excessFructose_g: 0.094
       lactose_g: 0.182
-      sorbitol_g: 0.014
-      mannitol_g: 0.018
+      sorbitol_g: 0.023
+      mannitol_g: 0.095
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -196,9 +196,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

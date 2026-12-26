@@ -140,19 +140,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1376
-    protein_g: 11.1
+    energyKcal: 322
+    energyKj: 1346
+    protein_g: 11
     fat_g: 5.9
     satFat_g: 1.3
-    carbs_g: 61.5
+    carbs_g: 60.9
     fiber_g: 7.8
     sugar_g: 14
     sodium_mg: 576
-    availableCarb_g: 51.7
+    availableCarb_g: 51.2
   glycemic:
     gi: 59
-    gl: 31
+    gl: 30
     giBand: medium
     glBand: medium
     glBasis: meal
@@ -172,21 +172,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47
-    nr: 61.5
-    lim: 14.5
+    nrf: 48
+    nr: 62.7
+    lim: 14.8
     penalties:
       satFat: 2
-      freeSugar: 4.9
-      sodium: 7.6
+      freeSugar: 5
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "crackers"
-        pct: 31
+        pct: 32
       - name: "whole-wheat flour"
         pct: 20
       - name: "cornstarch"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -208,25 +208,25 @@ nutrition:
     potassium: 14
     iron: 13
   processing:
-    minimallyProcessedPct: 61.2
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 60.6
+    ultraProcessedPct: 5.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.933
+    load: 26.105
     ratios:
-      oligos: 4.194
+      oligos: 4.203
       fructose: 3.804
       polyols: 19.719
-      lactose: 0.626
+      lactose: 0.96
     perServing:
-      fructan_g: 0.824
+      fructan_g: 0.826
       gos_g: 0.183
       excessFructose_g: 0.571
-      lactose_g: 0.626
+      lactose_g: 0.96
       sorbitol_g: 0
       mannitol_g: 3.944
     method: FODMAP v1 (Varney 2017 cut-offs)

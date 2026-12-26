@@ -110,19 +110,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1937
-    protein_g: 18
-    fat_g: 13.8
-    satFat_g: 2.3
-    carbs_g: 69.3
-    fiber_g: 4.8
-    sugar_g: 2.2
+    energyKcal: 446
+    energyKj: 1864
+    protein_g: 17.4
+    fat_g: 13.4
+    satFat_g: 2.2
+    carbs_g: 66.3
+    fiber_g: 4.9
+    sugar_g: 2.1
     sodium_mg: 447
-    availableCarb_g: 64.5
+    availableCarb_g: 61.3
   glycemic:
     gi: 67
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     glBasis: meal
@@ -141,20 +141,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 35.4
-    lim: 6.7
+    nrf: 29.7
+    nr: 36.6
+    lim: 6.9
     penalties:
       satFat: 2.5
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.4
     coverage: 0.4
     energySources:
       - name: "short-grain brown rice"
-        pct: 63
+        pct: 62
       - name: "plant-based salmon"
-        pct: 16
-      - name: "frozen shelled edamame"
+        pct: 17
+      - name: "avocado"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -170,7 +170,7 @@ nutrition:
     zinc: 13
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -178,25 +178,24 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.467
+    load: 1.601
     ratios:
-      oligos: 1.11
+      oligos: 1.111
       fructose: 0.545
-      polyols: 0.169
+      polyols: 0.436
       lactose: 0
     perServing:
       fructan_g: 0.085
       gos_g: 0.239
       excessFructose_g: 0.082
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.034
+      sorbitol_g: 0.008
+      mannitol_g: 0.079
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

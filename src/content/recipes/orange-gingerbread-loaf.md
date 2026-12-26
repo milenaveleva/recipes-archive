@@ -100,10 +100,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp orange zest
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: orange zest
-    grams: 6
-    milliliters: 14.7868
+    grams: 8.1
+    milliliters: 20
     fdcId: 169103
     matchConfidence: high
     cooking: baked
@@ -118,8 +118,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1164
+    energyKcal: 284
+    energyKj: 1187
     protein_g: 8.7
     fat_g: 15.4
     satFat_g: 1.8
@@ -127,7 +127,7 @@ nutrition:
     fiber_g: 4.1
     sugar_g: 14.9
     sodium_mg: 179
-    availableCarb_g: 25.4
+    availableCarb_g: 25.5
   glycemic:
     gi: 54
     gl: 14
@@ -150,13 +150,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 48.1
-    lim: 15
+    nrf: 32.6
+    nr: 47.3
+    lim: 14.7
     penalties:
       satFat: 3.1
-      freeSugar: 9
-      sodium: 2.8
+      freeSugar: 8.9
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -164,7 +164,7 @@ nutrition:
       - name: "quinoa flour"
         pct: 23
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,16 +185,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.352
+    load: 6.482
     ratios:
-      oligos: 0.646
-      fructose: 5.295
+      oligos: 0.647
+      fructose: 5.425
       polyols: 0.503
       lactose: 0.463
     perServing:
       fructan_g: 0.152
       gos_g: 0.035
-      excessFructose_g: 0.794
+      excessFructose_g: 0.814
       lactose_g: 0.463
       sorbitol_g: 0.007
       mannitol_g: 0.094
@@ -203,8 +203,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

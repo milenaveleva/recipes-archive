@@ -144,7 +144,7 @@ ingredients:
     grams: 20
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
   - raw: 4 tsp reduced-fat coconut milk
     group: To serve
     quantity: 4
@@ -157,18 +157,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1230
-    protein_g: 10.4
-    fat_g: 20.7
+    energyKcal: 295
+    energyKj: 1234
+    protein_g: 9.9
+    fat_g: 20.6
     satFat_g: 8.2
-    carbs_g: 23.7
-    fiber_g: 8.6
-    sugar_g: 8.5
+    carbs_g: 22.7
+    fiber_g: 8.3
+    sugar_g: 8
     sodium_mg: 32
-    availableCarb_g: 11.9
+    availableCarb_g: 11.6
   glycemic:
-    gi: 36
+    gi: 37
     gl: 4
     giBand: low
     glBand: low
@@ -177,7 +177,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -189,9 +189,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.4
-    nr: 78.9
-    lim: 14.5
+    nrf: 63.4
+    nr: 77.9
+    lim: 14.4
     penalties:
       satFat: 14
       freeSugar: 0
@@ -201,9 +201,9 @@ nutrition:
       - name: "sesame oil"
         pct: 31
       - name: "reduced-fat coconut milk"
-        pct: 22
+        pct: 23
       - name: "cauliflower"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -216,7 +216,7 @@ nutrition:
     vitK: 30
     pantothenicAcid: 30
     magnesium: 23
-    phosphorus: 22
+    phosphorus: 21
     potassium: 21
     choline: 20
     iron: 20
@@ -224,7 +224,7 @@ nutrition:
     zinc: 17
     riboflavin: 16
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 76.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -232,16 +232,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.089
+    load: 42.114
     ratios:
-      oligos: 16.189
-      fructose: 2.302
-      polyols: 31.692
+      oligos: 16.214
+      fructose: 2.314
+      polyols: 31.694
       lactose: 0
     perServing:
-      fructan_g: 3.096
-      gos_g: 0.191
-      excessFructose_g: 0.345
+      fructan_g: 3.1
+      gos_g: 0.193
+      excessFructose_g: 0.347
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 6.338

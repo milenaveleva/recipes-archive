@@ -57,16 +57,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 119
-    energyKj: 496
+    energyKcal: 122
+    energyKj: 508
     protein_g: 3.1
     fat_g: 7.4
     satFat_g: 4.1
-    carbs_g: 10.9
+    carbs_g: 10.8
     fiber_g: 0.1
     sugar_g: 7.3
     sodium_mg: 10
-    availableCarb_g: 10.9
+    availableCarb_g: 10.7
   glycemic:
     gi: 56
     gl: 6
@@ -74,7 +74,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 64
   nutriScore:
     grade: D
     points: 11
@@ -82,27 +82,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -6.4
-    nr: 23
-    lim: 29.4
+    nrf: -6.3
+    nr: 22.4
+    lim: 28.7
     penalties:
-      satFat: 17.5
-      freeSugar: 11.5
+      satFat: 17.1
+      freeSugar: 11.3
       sodium: 0.4
     coverage: 0.95
     energySources:
       - name: "egg yolks"
-        pct: 46
+        pct: 44
       - name: "reduced-fat coconut milk"
-        pct: 22
+        pct: 23
       - name: "honey"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -110,7 +110,7 @@ nutrition:
     selenium: 17
     vitB12: 12
   processing:
-    minimallyProcessedPct: 77.8
+    minimallyProcessedPct: 76.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

@@ -108,27 +108,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1732
-    protein_g: 15.2
+    energyKcal: 407
+    energyKj: 1704
+    protein_g: 15.1
     fat_g: 12.4
     satFat_g: 4.9
-    carbs_g: 65.5
+    carbs_g: 62.9
     fiber_g: 8.1
-    sugar_g: 5.7
+    sugar_g: 5.6
     sodium_mg: 128
-    availableCarb_g: 57.4
+    availableCarb_g: 54.8
   glycemic:
     gi: 49
-    gl: 28
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -140,19 +140,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.8
-    nr: 32
-    lim: 7.2
+    nrf: 24.9
+    nr: 32.3
+    lim: 7.3
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 68
       - name: "gouda"
-        pct: 9
+        pct: 10
       - name: "plain cream cheese"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,17 +172,17 @@ nutrition:
     iron: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 77.7
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 77.5
+    ultraProcessedPct: 4.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.522
+    load: 5.521
     ratios:
-      oligos: 4.85
+      oligos: 4.849
       fructose: 0.988
       polyols: 0
       lactose: 0.356

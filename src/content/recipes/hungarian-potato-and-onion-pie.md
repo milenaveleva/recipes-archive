@@ -31,7 +31,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 94
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -77,7 +77,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -151,19 +151,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 876
-    energyKj: 3665
-    protein_g: 26.9
+    energyKcal: 845
+    energyKj: 3536
+    protein_g: 26.2
     fat_g: 46.9
-    satFat_g: 13.2
-    carbs_g: 89.2
-    fiber_g: 13
-    sugar_g: 5.6
-    sodium_mg: 345
-    availableCarb_g: 76.2
+    satFat_g: 13.7
+    carbs_g: 85.9
+    fiber_g: 12.7
+    sugar_g: 5.5
+    sodium_mg: 344
+    availableCarb_g: 73.2
   glycemic:
     gi: 68
-    gl: 52
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
@@ -183,37 +183,37 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 36.9
-    lim: 9.3
+    nrf: 28.3
+    nr: 38.2
+    lim: 9.9
     penalties:
-      satFat: 7.5
+      satFat: 8.1
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "whole-wheat flour"
         pct: 26
-      - name: "floury potatoes"
-        pct: 18
+      - name: "trappista cheese"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 120
-    vitK: 92
-    copper: 67
+    vitK: 91
+    copper: 68
     vitB6: 52
     vitC: 50
     phosphorus: 49
     selenium: 47
     zinc: 42
+    vitE: 38
     magnesium: 38
-    vitE: 36
     thiamin: 36
     niacin: 34
-    iron: 31
+    iron: 30
     calcium: 28
     potassium: 27
     riboflavin: 26
@@ -223,8 +223,8 @@ nutrition:
     choline: 15
     vitA: 13
   processing:
-    minimallyProcessedPct: 80.6
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 80.3
+    ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -248,13 +248,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

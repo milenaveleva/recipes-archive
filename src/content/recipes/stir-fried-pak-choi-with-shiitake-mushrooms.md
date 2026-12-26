@@ -111,24 +111,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1587
-    protein_g: 10.1
-    fat_g: 7.8
+    energyKcal: 358
+    energyKj: 1499
+    protein_g: 9.7
+    fat_g: 7.5
     satFat_g: 1.2
-    carbs_g: 68.8
-    fiber_g: 6
-    sugar_g: 3.4
+    carbs_g: 65.8
+    fiber_g: 5.8
+    sugar_g: 3.3
     sodium_mg: 776
-    availableCarb_g: 62.9
+    availableCarb_g: 60
   glycemic:
     gi: 67
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 2
@@ -141,44 +141,44 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.1
-    nr: 48.6
-    lim: 10.5
+    nrf: 40.1
+    nr: 51.1
+    lim: 11
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 8.9
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 77
+        pct: 75
       - name: "sesame oil"
-        pct: 8
+        pct: 9
       - name: "pak choi"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 123
+    vitB6: 59
+    thiamin: 42
     niacin: 42
     vitC: 40
     copper: 40
     vitA: 33
     magnesium: 33
-    thiamin: 31
-    vitB6: 31
     selenium: 30
     phosphorus: 28
+    riboflavin: 25
     folate: 25
     zinc: 24
     pantothenicAcid: 23
-    riboflavin: 14
     potassium: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -186,24 +186,23 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.057
+    load: 2.037
     ratios:
-      oligos: 1.9
-      fructose: 0.051
-      polyols: 0.261
+      oligos: 1.902
+      fructose: 0.035
+      polyols: 0.235
       lactose: 0
     perServing:
       fructan_g: 0.328
       gos_g: 0.103
-      excessFructose_g: 0.008
+      excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0.056
-      mannitol_g: 0.048
+      mannitol_g: 0.038
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -83,7 +83,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sunflower oil
@@ -127,18 +127,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1226
-    protein_g: 9.4
-    fat_g: 15.7
-    satFat_g: 2.1
-    carbs_g: 31.5
-    fiber_g: 7.3
-    sugar_g: 9.5
+    energyKcal: 283
+    energyKj: 1185
+    protein_g: 9.1
+    fat_g: 15.6
+    satFat_g: 2.3
+    carbs_g: 30.1
+    fiber_g: 7
+    sugar_g: 8.9
     sodium_mg: 562
-    availableCarb_g: 24
+    availableCarb_g: 22.9
   glycemic:
-    gi: 42
+    gi: 43
     gl: 10
     giBand: low
     glBand: low
@@ -152,26 +152,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 8
     band: high
-    nrf: 74.2
-    nr: 86.7
-    lim: 12.5
+    nrf: 74.5
+    nr: 87.8
+    lim: 13.3
     penalties:
-      satFat: 3.6
+      satFat: 4
       freeSugar: 0.6
-      sodium: 8.3
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "kohlrabi"
-        pct: 15
+        pct: 14
       - name: "whole-wheat breadcrumbs"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,8 +182,8 @@ nutrition:
     manganese: 48
     copper: 41
     vitA: 39
-    vitE: 26
     vitB6: 23
+    vitE: 22
     thiamin: 19
     potassium: 18
     magnesium: 17
@@ -191,39 +191,37 @@ nutrition:
     folate: 14
     phosphorus: 14
     selenium: 14
-    iron: 13
+    iron: 12
     pantothenicAcid: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 76.8
-    ultraProcessedPct: 20.8
+    minimallyProcessedPct: 77
+    ultraProcessedPct: 20.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.174
+    load: 9.656
     ratios:
-      oligos: 8.656
+      oligos: 8.665
       fructose: 0.184
-      polyols: 0.763
+      polyols: 1.707
       lactose: 0.09
     perServing:
-      fructan_g: 1.58
-      gos_g: 0.244
+      fructan_g: 1.581
+      gos_g: 0.245
       excessFructose_g: 0.028
       lactose_g: 0.09
-      sorbitol_g: 0.225
-      mannitol_g: 0.08
+      sorbitol_g: 0.268
+      mannitol_g: 0.415
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

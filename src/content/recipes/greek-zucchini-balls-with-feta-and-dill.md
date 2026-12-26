@@ -104,9 +104,9 @@ ingredients:
     note: for frying
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.969
     cooking: fried
   - raw: 1 pinch salt
     group: Zucchini balls
@@ -130,14 +130,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1357
-    protein_g: 15.4
-    fat_g: 17.3
-    satFat_g: 7
+    energyKcal: 368
+    energyKj: 1541
+    protein_g: 15
+    fat_g: 22.8
+    satFat_g: 8
     carbs_g: 28.4
     fiber_g: 5.2
-    sugar_g: 4.7
+    sugar_g: 4.5
     sodium_mg: 851
     availableCarb_g: 23.2
   glycemic:
@@ -160,32 +160,32 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 29.7
-    nr: 52.4
-    lim: 22.7
+    nrf: 25.6
+    nr: 46.9
+    lim: 21.3
     penalties:
       satFat: 10.8
       freeSugar: 0.4
-      sodium: 11.4
-    coverage: 1
+      sodium: 10
+    coverage: 0.98
     energySources:
-      - name: "feta cheese"
-        pct: 31
-      - name: "whole-wheat flour"
-        pct: 23
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 28
+      - name: "feta cheese"
+        pct: 27
+      - name: "whole-wheat flour"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 66
     riboflavin: 43
     selenium: 36
-    vitK: 29
+    vitK: 32
     vitC: 28
-    copper: 27
+    copper: 28
     vitB6: 26
     phosphorus: 26
     zinc: 25
@@ -195,29 +195,29 @@ nutrition:
     pantothenicAcid: 18
     vitB12: 18
     magnesium: 18
+    vitE: 17
     iron: 17
     folate: 16
-    vitE: 13
     vitA: 12
     potassium: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 53.9
-    ultraProcessedPct: 14.9
+    minimallyProcessedPct: 60.3
+    ultraProcessedPct: 12.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.545
+    load: 7.541
     ratios:
-      oligos: 6.192
+      oligos: 6.187
       fructose: 2.696
-      polyols: 0
+      polyols: 0.001
       lactose: 0.011
     perServing:
-      fructan_g: 1.239
+      fructan_g: 1.238
       gos_g: 0.123
       excessFructose_g: 0.404
       lactose_g: 0.011

@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -130,24 +130,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1969
+    energyKcal: 485
+    energyKj: 2028
     protein_g: 20.7
     fat_g: 26.7
     satFat_g: 3.7
-    carbs_g: 44.3
+    carbs_g: 46.4
     fiber_g: 11.8
-    sugar_g: 6.6
+    sugar_g: 6.2
     sodium_mg: 74
-    availableCarb_g: 32.6
+    availableCarb_g: 34.6
   glycemic:
-    gi: 35
-    gl: 11
+    gi: 34
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -3
@@ -155,16 +155,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 7
     band: high
-    nrf: 50.3
-    nr: 55
-    lim: 4.7
+    nrf: 48.9
+    nr: 53.5
+    lim: 4.6
     penalties:
       satFat: 3.9
       freeSugar: 0.1
@@ -174,8 +174,8 @@ nutrition:
       - name: "tahini"
         pct: 44
       - name: "tempeh"
-        pct: 17
-      - name: "chickpeas"
+        pct: 19
+      - name: "sweet potatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -197,9 +197,10 @@ nutrition:
     calcium: 22
     iron: 19
     potassium: 17
-    vitE: 13
+    selenium: 15
+    vitE: 14
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 81.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -207,16 +208,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.891
+    load: 6.897
     ratios:
       oligos: 6.701
-      fructose: 0.246
+      fructose: 0.259
       polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 1.121
       gos_g: 0.582
-      excessFructose_g: 0.037
+      excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0

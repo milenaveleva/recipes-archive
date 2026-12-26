@@ -58,7 +58,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 ml white wine vinegar
@@ -131,24 +131,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2707
-    protein_g: 51.9
+    energyKcal: 621
+    energyKj: 2598
+    protein_g: 49.4
     fat_g: 38.8
-    satFat_g: 5.6
-    carbs_g: 21.5
+    satFat_g: 6.3
+    carbs_g: 21.4
     fiber_g: 5.6
     sugar_g: 8.7
-    sodium_mg: 322
-    availableCarb_g: 15.9
+    sodium_mg: 321
+    availableCarb_g: 15.8
   glycemic:
-    gi: 21
+    gi: 22
     gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 44
   nutriScore:
     grade: A
     points: -2
@@ -164,18 +164,18 @@ nutrition:
     score: 7
     band: high
     nrf: 52.7
-    nr: 59.3
-    lim: 6.6
+    nr: 60
+    lim: 7.4
     penalties:
-      satFat: 4.3
+      satFat: 5
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 54
       - name: "fresh tuna steaks"
-        pct: 34
+        pct: 31
       - name: "carrots"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,12 +183,12 @@ nutrition:
   micronutrients:
     selenium: 332
     niacin: 240
-    vitK: 238
+    vitK: 237
     vitB12: 156
     vitB6: 118
     vitA: 93
     phosphorus: 51
-    vitE: 46
+    vitE: 42
     vitC: 36
     potassium: 32
     thiamin: 28
@@ -197,8 +197,8 @@ nutrition:
     copper: 26
     magnesium: 25
     manganese: 25
-    iron: 21
     pantothenicAcid: 19
+    iron: 19
     vitD: 15
     folate: 13
     zinc: 13
@@ -211,30 +211,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.582
+    load: 21.52
     ratios:
-      oligos: 19.837
+      oligos: 19.85
       fructose: 0.466
-      polyols: 1.023
+      polyols: 2.873
       lactose: 0
     perServing:
-      fructan_g: 3.786
-      gos_g: 0.181
+      fructan_g: 3.788
+      gos_g: 0.182
       excessFructose_g: 0.07
       lactose_g: 0
-      sorbitol_g: 0.005
-      mannitol_g: 0.2
+      sorbitol_g: 0.112
+      mannitol_g: 1.037
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

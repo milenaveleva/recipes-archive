@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 42 g fresh yeast
@@ -114,9 +114,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1463
-    protein_g: 9.7
+    energyKcal: 351
+    energyKj: 1469
+    protein_g: 9.6
     fat_g: 22.6
     satFat_g: 5.7
     carbs_g: 29.9
@@ -145,8 +145,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.5
-    nr: 32.7
+    nrf: 20.4
+    nr: 32.5
     lim: 12.2
     penalties:
       satFat: 8.1
@@ -155,9 +155,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plain hazelnut butter"
-        pct: 37
+        pct: 39
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 25
       - name: "cream cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,7 +178,7 @@ nutrition:
     pantothenicAcid: 12
     vitB6: 12
   processing:
-    minimallyProcessedPct: 77.7
+    minimallyProcessedPct: 77.9
     ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)

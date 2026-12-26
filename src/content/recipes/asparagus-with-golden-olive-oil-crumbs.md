@@ -39,29 +39,29 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     grams: 190
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2781
-    protein_g: 18.1
-    fat_g: 50.1
-    satFat_g: 7.2
-    carbs_g: 43.9
-    fiber_g: 13.9
-    sugar_g: 11.9
-    sodium_mg: 272
-    availableCarb_g: 29.5
+    energyKcal: 660
+    energyKj: 2763
+    protein_g: 17
+    fat_g: 50
+    satFat_g: 8
+    carbs_g: 42.3
+    fiber_g: 13.2
+    sugar_g: 11
+    sodium_mg: 271
+    availableCarb_g: 28.7
   glycemic:
-    gi: 52
+    gi: 54
     gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -4
@@ -69,36 +69,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 53.2
-    lim: 7.8
+    nrf: 43.2
+    nr: 51.7
+    lim: 8.5
     penalties:
-      satFat: 5.4
+      satFat: 6
       freeSugar: 0.6
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 63
+        pct: 65
       - name: "whole-wheat breadcrumbs"
-        pct: 22
+        pct: 21
       - name: "white asparagus"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 184
+    vitK: 182
     copper: 115
-    vitE: 93
+    vitE: 87
     manganese: 86
     thiamin: 68
-    iron: 66
+    iron: 64
     riboflavin: 59
     folate: 52
     selenium: 46
@@ -114,31 +114,32 @@ nutrition:
     choline: 17
     calcium: 16
   processing:
-    minimallyProcessedPct: 78.2
-    ultraProcessedPct: 21.8
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 20.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 54.573
+    load: 54.289
     ratios:
-      oligos: 47.615
+      oligos: 47.295
       fructose: 11.667
-      polyols: 2.25
+      polyols: 2.323
       lactose: 0
     perServing:
-      fructan_g: 9.5
+      fructan_g: 9.436
       gos_g: 0.108
       excessFructose_g: 1.75
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.45
+      mannitol_g: 0.464
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

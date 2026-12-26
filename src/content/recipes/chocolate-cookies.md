@@ -21,7 +21,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -79,10 +79,10 @@ nutrition:
     energyKj: 349
     protein_g: 2.1
     fat_g: 3.7
-    satFat_g: 0.7
+    satFat_g: 0.8
     carbs_g: 11.2
     fiber_g: 1.3
-    sugar_g: 4.7
+    sugar_g: 4.6
     sodium_mg: 45
     availableCarb_g: 9.9
   glycemic:
@@ -100,27 +100,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.6
-    nr: 28.4
-    lim: 17.8
+    nrf: 10.7
+    nr: 28.7
+    lim: 18.1
     penalties:
-      satFat: 4.4
+      satFat: 4.7
       freeSugar: 11
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 29
       - name: "honey"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -153,8 +153,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

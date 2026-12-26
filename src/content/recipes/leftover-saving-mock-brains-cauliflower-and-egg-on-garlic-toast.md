@@ -29,7 +29,7 @@ ingredients:
     quantity: 4
     item: slices whole-wheat bread
     grams: 120
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: fried
   - raw: 3 eggs
@@ -64,7 +64,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -109,24 +109,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1966
-    protein_g: 21.8
-    fat_g: 22.4
-    satFat_g: 4.6
-    carbs_g: 51.9
-    fiber_g: 10.2
+    energyKcal: 449
+    energyKj: 1879
+    protein_g: 22
+    fat_g: 23.4
+    satFat_g: 5
+    carbs_g: 43.5
+    fiber_g: 9.7
     sugar_g: 9.2
-    sodium_mg: 337
-    availableCarb_g: 38.8
+    sodium_mg: 400
+    availableCarb_g: 31.2
   glycemic:
-    gi: 47
-    gl: 18
+    gi: 54
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -1
@@ -141,65 +141,65 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.3
-    nr: 66.2
-    lim: 8.8
+    nrf: 60.5
+    nr: 71
+    lim: 10.5
     penalties:
-      satFat: 4.9
-      freeSugar: 0.8
-      sodium: 3.1
+      satFat: 5.6
+      freeSugar: 1
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 34
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 27
       - name: "eggs"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 138
+    vitK: 140
     vitC: 102
-    selenium: 94
-    manganese: 74
+    manganese: 85
+    selenium: 74
     choline: 54
-    pantothenicAcid: 50
-    vitB6: 45
-    copper: 42
-    riboflavin: 41
-    folate: 37
-    thiamin: 30
-    phosphorus: 30
-    iron: 29
-    vitE: 24
+    pantothenicAcid: 48
+    riboflavin: 45
+    vitB6: 43
+    folate: 38
+    copper: 38
+    thiamin: 32
+    vitE: 31
+    phosphorus: 31
+    iron: 26
+    zinc: 26
+    niacin: 25
     vitB12: 24
-    zinc: 24
-    magnesium: 21
+    magnesium: 23
+    potassium: 21
     vitA: 20
-    potassium: 20
-    niacin: 19
-    calcium: 13
+    calcium: 17
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 67.9
+    ultraProcessedPct: 32.1
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.224
+    load: 41.983
     ratios:
-      oligos: 15.43
-      fructose: 3.312
+      oligos: 15.31
+      fructose: 6.132
       polyols: 28.193
-      lactose: 0.008
+      lactose: 0.006
     perServing:
-      fructan_g: 2.909
-      gos_g: 0.28
-      excessFructose_g: 0.497
-      lactose_g: 0.008
+      fructan_g: 2.889
+      gos_g: 0.263
+      excessFructose_g: 0.92
+      lactose_g: 0.006
       sorbitol_g: 0.005
       mannitol_g: 5.634
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -209,10 +209,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

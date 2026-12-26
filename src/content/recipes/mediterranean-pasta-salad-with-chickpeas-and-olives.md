@@ -122,7 +122,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp Dijon mustard
@@ -165,27 +165,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2036
+    energyKcal: 480
+    energyKj: 2010
     protein_g: 16
     fat_g: 16.1
-    satFat_g: 2.1
-    carbs_g: 77.1
+    satFat_g: 2.2
+    carbs_g: 74.3
     fiber_g: 12.5
-    sugar_g: 7.2
+    sugar_g: 7
     sodium_mg: 657
-    availableCarb_g: 64.4
+    availableCarb_g: 61.6
   glycemic:
     gi: 46
-    gl: 30
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -197,20 +197,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.4
-    nr: 46.9
-    lim: 8.5
+    nrf: 38.9
+    nr: 47.7
+    lim: 8.7
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0.5
       sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
-        pct: 58
-      - name: "kalamata olives"
-        pct: 12
+        pct: 57
       - name: "extra virgin olive oil"
+        pct: 13
+      - name: "kalamata olives"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -226,15 +226,15 @@ nutrition:
     zinc: 29
     thiamin: 27
     phosphorus: 25
-    iron: 23
     vitB6: 22
+    iron: 22
     pantothenicAcid: 20
+    vitE: 19
     riboflavin: 19
-    vitE: 18
     vitA: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 88.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -242,11 +242,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.658
+    load: 2.58
     ratios:
       oligos: 1.899
       fructose: 1.317
-      polyols: 0.202
+      polyols: 0.046
       lactose: 0
     perServing:
       fructan_g: 0.361
@@ -254,7 +254,7 @@ nutrition:
       excessFructose_g: 0.198
       lactose_g: 0
       sorbitol_g: 0.007
-      mannitol_g: 0.034
+      mannitol_g: 0.002
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -264,6 +264,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

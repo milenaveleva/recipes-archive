@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 781
+    energyKcal: 194
+    energyKj: 812
     protein_g: 6.3
     fat_g: 14.8
     satFat_g: 2.1
@@ -102,17 +102,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 42.1
-    lim: 6.4
+    nrf: 34.3
+    nr: 40.5
+    lim: 6.2
     penalties:
-      satFat: 5.6
+      satFat: 5.4
       freeSugar: 0.2
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 92
+        pct: 91
       - name: "zucchini"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -127,6 +127,7 @@ nutrition:
     zinc: 15
     niacin: 13
     folate: 12
+    selenium: 12
     calcium: 11
     vitB6: 10
     magnesium: 10
@@ -139,16 +140,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.573
+    load: 3.576
     ratios:
-      oligos: 2.881
-      fructose: 1.382
+      oligos: 2.879
+      fructose: 1.393
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.448
+      fructan_g: 0.447
       gos_g: 0.305
-      excessFructose_g: 0.207
+      excessFructose_g: 0.209
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

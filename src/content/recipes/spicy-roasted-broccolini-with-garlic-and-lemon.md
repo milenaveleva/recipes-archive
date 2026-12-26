@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -62,7 +62,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 39
-    energyKj: 162
+    energyKj: 163
     protein_g: 1.4
     fat_g: 3
     satFat_g: 0.4
@@ -86,7 +86,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -94,16 +94,16 @@ nutrition:
     score: 7
     band: high
     nrf: 60.4
-    nr: 66.3
-    lim: 5.9
+    nr: 66.9
+    lim: 6.5
     penalties:
-      satFat: 5.1
+      satFat: 5.7
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 64
+        pct: 65
       - name: "broccolini"
         pct: 32
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,7 +134,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

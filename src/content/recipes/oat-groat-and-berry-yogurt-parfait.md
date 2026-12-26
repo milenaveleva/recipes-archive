@@ -66,7 +66,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 2 Medjool dates, pitted
@@ -98,19 +98,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1766
-    protein_g: 21.3
-    fat_g: 18.1
-    satFat_g: 4.4
-    carbs_g: 47.8
-    fiber_g: 7.1
-    sugar_g: 23.4
+    energyKcal: 420
+    energyKj: 1757
+    protein_g: 21.1
+    fat_g: 18
+    satFat_g: 4.3
+    carbs_g: 46.8
+    fiber_g: 7
+    sugar_g: 23.3
     sodium_mg: 44
-    availableCarb_g: 39.5
+    availableCarb_g: 38.6
   glycemic:
     gi: 45
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
@@ -118,7 +118,7 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -129,9 +129,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.9
-    nr: 34.5
-    lim: 5.7
+    nrf: 28.8
+    nr: 34.4
+    lim: 5.6
     penalties:
       satFat: 5.2
       freeSugar: 0
@@ -141,7 +141,7 @@ nutrition:
       - name: "soy yogurt"
         pct: 28
       - name: "oat groats"
-        pct: 25
+        pct: 24
       - name: "pistachios"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,18 +170,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.577
+    load: 10.493
     ratios:
-      oligos: 4.583
-      fructose: 0.127
-      polyols: 7.592
-      lactose: 3.133
+      oligos: 4.582
+      fructose: 0.124
+      polyols: 5.676
+      lactose: 4.804
     perServing:
-      fructan_g: 0.447
-      gos_g: 0.817
+      fructan_g: 0.446
+      gos_g: 0.818
       excessFructose_g: 0.019
-      lactose_g: 3.133
-      sorbitol_g: 1.518
+      lactose_g: 4.804
+      sorbitol_g: 1.135
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"

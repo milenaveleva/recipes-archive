@@ -84,7 +84,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 240
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 16 g chives, chopped
@@ -107,24 +107,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 744
-    protein_g: 10.8
-    fat_g: 11.8
+    energyKcal: 185
+    energyKj: 773
+    protein_g: 10.9
+    fat_g: 11.9
     satFat_g: 7.4
-    carbs_g: 8.5
-    fiber_g: 2.5
-    sugar_g: 5.5
-    sodium_mg: 457
-    availableCarb_g: 5.9
+    carbs_g: 9.7
+    fiber_g: 2.3
+    sugar_g: 6.2
+    sodium_mg: 456
+    availableCarb_g: 7.3
   glycemic:
-    gi: 11
+    gi: 12
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 10
   nutriScore:
     grade: B
     points: 1
@@ -132,59 +132,59 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 72.7
-    lim: 32.2
+    nrf: 44.2
+    nr: 75.2
+    lim: 31
     penalties:
-      satFat: 20.9
+      satFat: 20.1
       freeSugar: 0.1
-      sodium: 11.2
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "blue cheese"
-        pct: 69
-      - name: "head iceberg lettuce"
-        pct: 8
+        pct: 66
       - name: "cherry tomatoes"
-        pct: 8
+        pct: 10
+      - name: "head iceberg lettuce"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 29
+    vitC: 33
+    vitA: 25
     vitB12: 24
-    vitA: 21
-    calcium: 20
+    calcium: 19
     riboflavin: 16
     phosphorus: 14
     zinc: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 27.8
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 30.7
+    ultraProcessedPct: 3.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.972
+    load: 4.038
     ratios:
-      oligos: 1.605
+      oligos: 1.608
       fructose: 2.833
       polyols: 0
-      lactose: 0.672
+      lactose: 0.801
     perServing:
-      fructan_g: 0.238
+      fructan_g: 0.239
       gos_g: 0.096
       excessFructose_g: 0.425
-      lactose_g: 0.672
+      lactose_g: 0.801
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 150 g plant-based sour cream
@@ -113,18 +113,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 805
-    energyKj: 3366
+    energyKcal: 779
+    energyKj: 3258
     protein_g: 41.9
     fat_g: 35.5
-    satFat_g: 14.7
-    carbs_g: 79.3
-    fiber_g: 11.1
-    sugar_g: 8.6
+    satFat_g: 14.8
+    carbs_g: 78.5
+    fiber_g: 11
+    sugar_g: 8.3
     sodium_mg: 2071
-    availableCarb_g: 68.3
+    availableCarb_g: 67.4
   glycemic:
-    gi: 67
+    gi: 66
     gl: 45
     giBand: medium
     glBand: high
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.3
-    nr: 40.8
-    lim: 21.5
+    nrf: 19.7
+    nr: 42
+    lim: 22.3
     penalties:
-      satFat: 9.1
+      satFat: 9.5
       freeSugar: 1.2
-      sodium: 11.2
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
         pct: 39
       - name: "sheep curd cheese"
-        pct: 25
+        pct: 26
       - name: "whole-wheat flour"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,12 +181,12 @@ nutrition:
     folate: 31
     choline: 31
     vitA: 23
-    vitK: 17
+    vitK: 16
     potassium: 15
     vitC: 14
   processing:
-    minimallyProcessedPct: 28.7
-    ultraProcessedPct: 46.1
+    minimallyProcessedPct: 28.4
+    ultraProcessedPct: 45.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -197,7 +197,7 @@ nutrition:
     ratios:
       oligos: 6.543
       fructose: 9.549
-      polyols: 0
+      polyols: 0.001
       lactose: 0.17
     perServing:
       fructan_g: 1.147

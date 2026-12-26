@@ -39,9 +39,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 15 g fresh ginger
@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2101
-    protein_g: 18.8
-    fat_g: 13.7
+    energyKcal: 477
+    energyKj: 1995
+    protein_g: 18.4
+    fat_g: 12.9
     satFat_g: 3.2
-    carbs_g: 78.4
-    fiber_g: 6.2
-    sugar_g: 6.1
+    carbs_g: 74.9
+    fiber_g: 6
+    sugar_g: 5.9
     sodium_mg: 38
-    availableCarb_g: 72.3
+    availableCarb_g: 68.9
   glycemic:
-    gi: 63
-    gl: 45
+    gi: 62
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
@@ -137,11 +137,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.8
-    nr: 30.3
-    lim: 3.5
+    nrf: 27.6
+    nr: 31.3
+    lim: 3.7
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0
       sodium: 0.3
     coverage: 1
@@ -151,7 +151,7 @@ nutrition:
       - name: "chickpeas"
         pct: 16
       - name: "Greek yogurt"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,7 +170,7 @@ nutrition:
     vitB12: 19
     vitK: 15
     vitB6: 13
-    vitE: 11
+    vitE: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 100
@@ -178,20 +178,20 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.926
+    load: 3.958
     ratios:
       oligos: 1.912
-      fructose: 0.028
-      polyols: 0.001
-      lactose: 1.956
+      fructose: 0.004
+      polyols: 0.002
+      lactose: 3
     perServing:
       fructan_g: 0.274
       gos_g: 0.296
-      excessFructose_g: 0.004
-      lactose_g: 1.956
+      excessFructose_g: 0.001
+      lactose_g: 3
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -203,9 +203,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

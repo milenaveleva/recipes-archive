@@ -67,7 +67,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp cornstarch
@@ -81,12 +81,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 204
-    energyKj: 853
+    energyKcal: 215
+    energyKj: 901
     protein_g: 21.2
     fat_g: 12.3
     satFat_g: 1.8
-    carbs_g: 6.7
+    carbs_g: 6.6
     fiber_g: 3.2
     sugar_g: 1.9
     sodium_mg: 314
@@ -101,31 +101,31 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -7
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 68.2
-    nr: 79.5
-    lim: 11.3
+    nrf: 64.6
+    nr: 75.4
+    lim: 10.8
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0.3
-      sodium: 6.7
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 80
+        pct: 81
       - name: "olive oil"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,24 +141,24 @@ nutrition:
     folate: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 16.8
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 15.9
+    ultraProcessedPct: 1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.108
+    load: 3.115
     ratios:
-      oligos: 2.917
-      fructose: 0.381
+      oligos: 2.922
+      fructose: 0.386
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.465
-      gos_g: 0.21
-      excessFructose_g: 0.057
+      gos_g: 0.211
+      excessFructose_g: 0.058
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -167,6 +167,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

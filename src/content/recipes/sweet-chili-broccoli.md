@@ -137,24 +137,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1223
-    protein_g: 9.2
+    energyKcal: 299
+    energyKj: 1250
+    protein_g: 8.8
     fat_g: 1.3
-    satFat_g: 0.4
-    carbs_g: 70.5
-    fiber_g: 8.5
-    sugar_g: 47.5
+    satFat_g: 0.3
+    carbs_g: 67.5
+    fiber_g: 8.1
+    sugar_g: 46.1
     sodium_mg: 103
-    availableCarb_g: 60.9
+    availableCarb_g: 58.5
   glycemic:
     gi: 51
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -2
@@ -162,28 +162,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
     score: 9
     band: excellent
-    nrf: 112.7
-    nr: 143
-    lim: 30.3
+    nrf: 110.3
+    nr: 139.1
+    lim: 28.9
     penalties:
       satFat: 0.6
-      freeSugar: 28.2
+      freeSugar: 26.8
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 44
+        pct: 47
       - name: "broccoli"
-        pct: 29
+        pct: 28
       - name: "orange juice"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -208,7 +208,7 @@ nutrition:
     calcium: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 95.5
+    minimallyProcessedPct: 95.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -216,18 +216,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.31
+    load: 29.909
     ratios:
       oligos: 10.078
-      fructose: 19.988
-      polyols: 5.021
+      fructose: 19.974
+      polyols: 4.633
       lactose: 0.525
     perServing:
       fructan_g: 1.574
       gos_g: 0.445
-      excessFructose_g: 2.998
+      excessFructose_g: 2.996
       lactose_g: 0.525
-      sorbitol_g: 1.004
+      sorbitol_g: 0.927
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -111,24 +111,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1230
-    protein_g: 26.8
+    energyKcal: 304
+    energyKj: 1270
+    protein_g: 26.7
     fat_g: 14
     satFat_g: 2.9
-    carbs_g: 19.2
-    fiber_g: 5.4
-    sugar_g: 12
+    carbs_g: 18.9
+    fiber_g: 5.3
+    sugar_g: 11.6
     sodium_mg: 1331
-    availableCarb_g: 13.9
+    availableCarb_g: 13.6
   glycemic:
     gi: 26
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 23
   nutriScore:
     grade: A
     points: 0
@@ -140,21 +140,21 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 46.9
-    nr: 75.6
-    lim: 28.7
+    score: 6
+    band: moderate
+    nrf: 45.2
+    nr: 72.9
+    lim: 27.7
     penalties:
-      satFat: 5
-      freeSugar: 4
-      sodium: 19.7
+      satFat: 4.8
+      freeSugar: 3.9
+      sodium: 19.1
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 49
+        pct: 51
       - name: "eggs"
-        pct: 24
+        pct: 23
       - name: "mirin"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,7 +181,7 @@ nutrition:
     vitC: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 36.4
+    minimallyProcessedPct: 34.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -189,25 +189,24 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.3
+    load: 5.292
     ratios:
-      oligos: 4.441
+      oligos: 4.449
       fructose: 1.357
-      polyols: 0.361
+      polyols: 0.328
       lactose: 0
     perServing:
       fructan_g: 0.786
-      gos_g: 0.175
+      gos_g: 0.177
       excessFructose_g: 0.203
       lactose_g: 0
       sorbitol_g: 0.084
-      mannitol_g: 0.06
+      mannitol_g: 0.047
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -76,7 +76,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -130,27 +130,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2879
-    protein_g: 30.6
+    energyKcal: 678
+    energyKj: 2835
+    protein_g: 29.8
     fat_g: 28.8
-    satFat_g: 11.2
-    carbs_g: 85.4
+    satFat_g: 11.4
+    carbs_g: 82.8
     fiber_g: 16.1
-    sugar_g: 14.6
-    sodium_mg: 656
-    availableCarb_g: 69.1
+    sugar_g: 14.5
+    sodium_mg: 655
+    availableCarb_g: 66.6
   glycemic:
     gi: 45
-    gl: 31
+    gl: 30
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -160,15 +160,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
-    nr: 44.2
-    lim: 12.4
+    score: 5
+    band: moderate
+    nrf: 32.1
+    nr: 44.9
+    lim: 12.8
     penalties:
-      satFat: 8.2
+      satFat: 8.4
       freeSugar: 0.1
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -176,7 +176,7 @@ nutrition:
       - name: "mozzarella"
         pct: 19
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -191,9 +191,9 @@ nutrition:
     thiamin: 36
     vitB6: 35
     calcium: 34
-    vitK: 33
     pantothenicAcid: 33
-    vitE: 29
+    vitK: 32
+    vitE: 31
     folate: 26
     iron: 26
     vitB12: 23
@@ -201,26 +201,26 @@ nutrition:
     potassium: 20
     vitC: 16
   processing:
-    minimallyProcessedPct: 64.9
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 64.7
+    ultraProcessedPct: 4.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.208
+    load: 8.774
     ratios:
       oligos: 7.506
       fructose: 2.423
-      polyols: 0.963
-      lactose: 0.019
+      polyols: 0
+      lactose: 0.113
     perServing:
       fructan_g: 1.463
       gos_g: 0.111
       excessFructose_g: 0.363
-      lactose_g: 0.019
-      sorbitol_g: 0.193
+      lactose_g: 0.113
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -233,6 +233,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

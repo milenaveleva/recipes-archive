@@ -52,7 +52,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp vanilla extract
@@ -72,7 +72,7 @@ ingredients:
     item: strawberries
     note: hulled
     grams: 38
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 1 1/2 tsp chia seeds
@@ -108,16 +108,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 952
+    energyKcal: 231
+    energyKj: 968
     protein_g: 4.9
     fat_g: 13.1
-    satFat_g: 1.4
-    carbs_g: 24
+    satFat_g: 1.5
+    carbs_g: 23.9
     fiber_g: 1.4
     sugar_g: 13.2
     sodium_mg: 3
-    availableCarb_g: 22.6
+    availableCarb_g: 22.5
   glycemic:
     gi: 58
     gl: 13
@@ -139,20 +139,20 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 32.2
+    nrf: 18.6
+    nr: 32.4
     lim: 13.8
     penalties:
-      satFat: 3
-      freeSugar: 10.7
-      sodium: 0.1
+      satFat: 3.2
+      freeSugar: 10.5
+      sodium: 0
     coverage: 0.78
     energySources:
       - name: "ground almonds"
-        pct: 34
+        pct: 33
       - name: "buckwheat flour"
-        pct: 22
-      - name: "olive oil"
+        pct: 21
+      - name: "honey"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -170,16 +170,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.677
+    load: 5.5
     ratios:
       oligos: 0.443
-      fructose: 5.363
+      fructose: 5.185
       polyols: 0.093
       lactose: 0
     perServing:
       fructan_g: 0.107
       gos_g: 0.026
-      excessFructose_g: 0.804
+      excessFructose_g: 0.778
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0.013

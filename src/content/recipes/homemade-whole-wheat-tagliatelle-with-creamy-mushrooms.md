@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -123,19 +123,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 785
-    energyKj: 3283
-    protein_g: 35.3
+    energyKcal: 752
+    energyKj: 3146
+    protein_g: 35.2
     fat_g: 34.6
-    satFat_g: 8.8
-    carbs_g: 85.5
+    satFat_g: 9
+    carbs_g: 82.5
     fiber_g: 14.9
     sugar_g: 4.8
     sodium_mg: 437
-    availableCarb_g: 70.6
+    availableCarb_g: 67.6
   glycemic:
     gi: 46
-    gl: 32
+    gl: 31
     giBand: low
     glBand: medium
     glBasis: meal
@@ -155,17 +155,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 41.6
-    lim: 8.1
+    nrf: 34.6
+    nr: 43.2
+    lim: 8.5
     penalties:
-      satFat: 5.6
+      satFat: 6
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 45
       - name: "plant-based cooking cream"
         pct: 13
       - name: "Grana Padano cheese"
@@ -177,14 +177,14 @@ nutrition:
     manganese: 173
     copper: 103
     niacin: 81
-    vitK: 80
+    vitK: 79
     selenium: 78
     thiamin: 52
     riboflavin: 51
     phosphorus: 48
     zinc: 48
     magnesium: 44
-    vitE: 42
+    vitE: 41
     choline: 38
     iron: 35
     pantothenicAcid: 33
@@ -196,27 +196,27 @@ nutrition:
     vitB12: 16
     vitC: 11
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 12.6
+    minimallyProcessedPct: 73.1
+    ultraProcessedPct: 13.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.748
+    load: 12.664
     ratios:
-      oligos: 12.032
+      oligos: 12.035
       fructose: 0.097
-      polyols: 0.905
+      polyols: 0.733
       lactose: 0.429
     perServing:
       fructan_g: 2.281
-      gos_g: 0.599
+      gos_g: 0.6
       excessFructose_g: 0.015
       lactose_g: 0.429
       sorbitol_g: 0.048
-      mannitol_g: 0.314
+      mannitol_g: 0.245
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -228,6 +228,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

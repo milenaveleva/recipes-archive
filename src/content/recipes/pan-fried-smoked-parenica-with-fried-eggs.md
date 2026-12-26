@@ -56,7 +56,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -89,11 +89,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 792
-    energyKj: 3312
-    protein_g: 48.2
-    fat_g: 46.5
-    satFat_g: 20.6
+    energyKcal: 771
+    energyKj: 3224
+    protein_g: 46.9
+    fat_g: 46.4
+    satFat_g: 20.8
     carbs_g: 44.7
     fiber_g: 7
     sugar_g: 7
@@ -109,25 +109,25 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 0.83
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 54.9
-    lim: 22.7
+    nrf: 32.4
+    nr: 55.9
+    lim: 23.5
     penalties:
-      satFat: 15.7
+      satFat: 16.3
       freeSugar: 0.8
-      sodium: 6.2
+      sodium: 6.4
     coverage: 0.83
     energySources:
       - name: "smoked parenica cheese"
@@ -151,8 +151,8 @@ nutrition:
     vitA: 48
     pantothenicAcid: 43
     vitK: 39
-    vitE: 35
     copper: 34
+    vitE: 33
     thiamin: 31
     iron: 29
     magnesium: 26
@@ -162,8 +162,8 @@ nutrition:
     potassium: 13
     vitD: 12
   processing:
-    minimallyProcessedPct: 32.8
-    ultraProcessedPct: 25.5
+    minimallyProcessedPct: 33.1
+    ultraProcessedPct: 24.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -187,7 +187,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -83,8 +83,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 966
+    energyKcal: 245
+    energyKj: 1025
     protein_g: 15.1
     fat_g: 7.7
     satFat_g: 1.3
@@ -114,13 +114,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.5
-    nr: 59.6
-    lim: 8.1
+    nrf: 48.5
+    nr: 56.1
+    lim: 7.6
     penalties:
-      satFat: 2.9
-      freeSugar: 4.8
-      sodium: 0.4
+      satFat: 2.7
+      freeSugar: 4.6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "super firm tofu"
@@ -141,11 +141,10 @@ nutrition:
     thiamin: 13
     riboflavin: 11
     pantothenicAcid: 10
-    vitB6: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 46.9
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 46.7
+    ultraProcessedPct: 3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -179,6 +178,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

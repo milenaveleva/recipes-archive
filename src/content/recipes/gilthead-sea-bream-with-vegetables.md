@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 150
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: fried
   - raw: 10 cherry tomatoes
@@ -62,7 +62,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 1 bunch parsley, fresh
@@ -100,110 +100,111 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1807
-    protein_g: 26.7
-    fat_g: 17.5
-    satFat_g: 2.9
-    carbs_g: 44.3
-    fiber_g: 7.4
-    sugar_g: 7.3
-    sodium_mg: 376
-    availableCarb_g: 36.9
+    energyKcal: 398
+    energyKj: 1664
+    protein_g: 22.2
+    fat_g: 15.8
+    satFat_g: 2.7
+    carbs_g: 45.2
+    fiber_g: 7.2
+    sugar_g: 7.9
+    sodium_mg: 375
+    availableCarb_g: 38
   glycemic:
-    gi: 55
-    gl: 20
-    giBand: low
+    gi: 56
+    gl: 21
+    giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 7
     band: high
-    nrf: 55.9
-    nr: 63.8
-    lim: 7.9
+    nrf: 60
+    nr: 68.4
+    lim: 8.4
     penalties:
-      satFat: 3.3
-      freeSugar: 0.8
-      sodium: 3.8
+      satFat: 3.4
+      freeSugar: 0.9
+      sodium: 4.1
     coverage: 0.9
     energySources:
-      - name: "whole gilthead sea bream (about 750 g)"
-        pct: 28
       - name: "slices whole-wheat bread"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
+      - name: "whole gilthead sea bream (about 750 g)"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 95
     vitK: 91
-    vitC: 89
+    vitC: 88
     niacin: 56
-    manganese: 55
+    manganese: 54
     vitB6: 51
-    copper: 33
+    copper: 38
     thiamin: 32
     phosphorus: 31
-    potassium: 27
-    vitE: 25
-    selenium: 25
+    vitE: 27
+    selenium: 27
+    potassium: 26
     magnesium: 24
     riboflavin: 21
-    pantothenicAcid: 20
+    pantothenicAcid: 21
+    iron: 20
     folate: 18
-    iron: 18
-    zinc: 16
+    zinc: 17
     calcium: 10
   processing:
-    minimallyProcessedPct: 76.1
-    ultraProcessedPct: 23.3
+    minimallyProcessedPct: 75.2
+    ultraProcessedPct: 24.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.478
+    load: 17.298
     ratios:
-      oligos: 14.98
-      fructose: 4.743
-      polyols: 0.25
+      oligos: 14.743
+      fructose: 4.868
+      polyols: 0.239
       lactose: 0.004
     perServing:
-      fructan_g: 2.858
-      gos_g: 0.197
-      excessFructose_g: 0.712
+      fructan_g: 2.811
+      gos_g: 0.198
+      excessFructose_g: 0.73
       lactose_g: 0.004
       sorbitol_g: 0.013
-      mannitol_g: 0.037
+      mannitol_g: 0.035
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

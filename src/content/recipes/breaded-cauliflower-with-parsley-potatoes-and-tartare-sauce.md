@@ -68,7 +68,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 20 g parsley, fresh
@@ -109,7 +109,7 @@ ingredients:
     milliliters: 500
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.1
+    eatenFraction: 0.163
     cooking: fried
   - raw: 1 tsp ground black pepper
     group: For frying and seasoning
@@ -123,53 +123,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 705
-    energyKj: 2949
-    protein_g: 27.9
-    fat_g: 30.9
-    satFat_g: 5.3
-    carbs_g: 84.4
-    fiber_g: 14.9
-    sugar_g: 11.1
+    energyKcal: 742
+    energyKj: 3104
+    protein_g: 27.5
+    fat_g: 38.1
+    satFat_g: 6.3
+    carbs_g: 81
+    fiber_g: 14.6
+    sugar_g: 10.9
     sodium_mg: 355
-    availableCarb_g: 66
+    availableCarb_g: 62.9
   glycemic:
-    gi: 69
-    gl: 45
+    gi: 68
+    gl: 43
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 7
     band: high
-    nrf: 59
-    nr: 65.5
-    lim: 6.6
+    nrf: 55.9
+    nr: 62.7
+    lim: 6.8
     penalties:
-      satFat: 3.8
-      freeSugar: 0.6
-      sodium: 2.2
+      satFat: 4.2
+      freeSugar: 0.5
+      sodium: 2.1
     coverage: 1
     energySources:
-      - name: "potatoes"
-        pct: 22
-      - name: "whole-wheat breadcrumbs"
-        pct: 19
       - name: "sunflower oil"
-        pct: 14
+        pct: 23
+      - name: "potatoes"
+        pct: 18
+      - name: "whole-wheat breadcrumbs"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,8 +179,8 @@ nutrition:
     vitB6: 72
     copper: 65
     selenium: 64
+    vitE: 62
     pantothenicAcid: 60
-    vitE: 56
     riboflavin: 45
     folate: 45
     thiamin: 44
@@ -194,25 +194,25 @@ nutrition:
     vitB12: 24
     calcium: 19
   processing:
-    minimallyProcessedPct: 78.4
-    ultraProcessedPct: 21.6
+    minimallyProcessedPct: 80.5
+    ultraProcessedPct: 19.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.741
+    load: 39.011
     ratios:
-      oligos: 3.045
+      oligos: 3.063
       fructose: 1.483
       polyols: 35.213
-      lactose: 1.046
+      lactose: 1.568
     perServing:
-      fructan_g: 0.51
+      fructan_g: 0.514
       gos_g: 0.285
       excessFructose_g: 0.222
-      lactose_g: 1.046
+      lactose_g: 1.568
       sorbitol_g: 0
       mannitol_g: 7.043
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -225,9 +225,9 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

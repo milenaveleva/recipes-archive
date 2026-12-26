@@ -52,11 +52,11 @@ ingredients:
     cooking: raw
   - raw: 1½ tbsp garlic-infused olive oil
     quantity: 1.5
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 20.3
-    milliliters: 22.1802
-    fdcId: 171413
+    grams: 27.4
+    milliliters: 30
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -86,11 +86,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 281
+    energyKcal: 75
+    energyKj: 312
     protein_g: 1.6
-    fat_g: 4.5
-    satFat_g: 0.6
+    fat_g: 5.4
+    satFat_g: 0.8
     carbs_g: 6.4
     fiber_g: 3.1
     sugar_g: 3.2
@@ -106,33 +106,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 7
-    band: high
-    nrf: 47.2
-    nr: 52.5
-    lim: 5.2
+    score: 6
+    band: moderate
+    nrf: 43
+    nr: 49
+    lim: 5.9
     penalties:
-      satFat: 4.7
+      satFat: 5.5
       freeSugar: 0.1
       sodium: 0.3
     coverage: 1
     energySources:
-      - name: "eggplant"
-        pct: 33
       - name: "garlic-infused olive oil"
-        pct: 33
+        pct: 41
       - name: "tahini"
-        pct: 32
+        pct: 30
+      - name: "eggplant"
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -144,30 +144,30 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.615
+    load: 0.238
     ratios:
       oligos: 0.227
-      fructose: 0.019
-      polyols: 0.483
+      fructose: 0.02
+      polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0.029
       gos_g: 0.038
       excessFructose_g: 0.003
       lactose_g: 0
-      sorbitol_g: 0.097
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 124
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 90 g buckwheat groats
@@ -75,10 +75,10 @@ ingredients:
     cooking: baked
   - raw: ½ tbsp ground cinnamon
     quantity: 0.5
-    unit: tbsp
+    unit: AU tbsp
     item: ground cinnamon
-    grams: 3.9
-    milliliters: 7.3934
+    grams: 5.3
+    milliliters: 10
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
@@ -96,16 +96,16 @@ ingredients:
     item: extra virgin olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 30 g natural peanut butter
@@ -127,16 +127,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 638
-    protein_g: 4
-    fat_g: 10
-    satFat_g: 1.3
-    carbs_g: 14
+    energyKcal: 158
+    energyKj: 663
+    protein_g: 3.9
+    fat_g: 10.4
+    satFat_g: 1.5
+    carbs_g: 13.7
     fiber_g: 3.1
     sugar_g: 4
     sodium_mg: 2
-    availableCarb_g: 10.8
+    availableCarb_g: 10.6
   glycemic:
     gi: 58
     gl: 6
@@ -144,7 +144,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
     grade: C
     points: 8
@@ -152,34 +152,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 28.5
-    nr: 37.4
-    lim: 8.8
+    nrf: 27.3
+    nr: 36.3
+    lim: 9
     penalties:
-      satFat: 4.3
-      freeSugar: 4.5
+      satFat: 4.6
+      freeSugar: 4.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 28
       - name: "rolled oats"
-        pct: 16
+        pct: 14
       - name: "almonds"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 17
-    copper: 16
-    magnesium: 14
-    vitE: 13
+    manganese: 25
+    copper: 18
+    vitE: 14
+    magnesium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -189,15 +189,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.784
+    load: 1.789
     ratios:
-      oligos: 0.627
-      fructose: 1.439
+      oligos: 0.637
+      fructose: 1.44
       polyols: 0.031
       lactose: 0
     perServing:
-      fructan_g: 0.108
-      gos_g: 0.081
+      fructan_g: 0.111
+      gos_g: 0.08
       excessFructose_g: 0.216
       lactose_g: 0
       sorbitol_g: 0.002
@@ -207,6 +207,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -216,8 +217,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 95
-    energyKj: 396
+    energyKcal: 102
+    energyKj: 426
     protein_g: 3.3
     fat_g: 3.3
     satFat_g: 0.5
-    carbs_g: 15.7
+    carbs_g: 15.9
     fiber_g: 2.5
-    sugar_g: 11.4
+    sugar_g: 11.3
     sodium_mg: 286
-    availableCarb_g: 13.3
+    availableCarb_g: 13.4
   glycemic:
     gi: 47
     gl: 6
@@ -134,7 +134,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 9
@@ -142,24 +142,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 7
     band: high
-    nrf: 51.8
-    nr: 68.7
-    lim: 16.9
+    nrf: 48.2
+    nr: 63.9
+    lim: 15.7
     penalties:
-      satFat: 2.9
+      satFat: 2.7
       freeSugar: 0.8
-      sodium: 13.1
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 47
+        pct: 46
       - name: "pumpkin seeds"
         pct: 31
       - name: "Dijon mustard"
@@ -174,7 +174,7 @@ nutrition:
     thiamin: 16
     magnesium: 13
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,16 +182,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.531
+    load: 2.535
     ratios:
-      oligos: 2.262
-      fructose: 0.236
-      polyols: 0.301
+      oligos: 2.264
+      fructose: 0.239
+      polyols: 0.302
       lactose: 0
     perServing:
       fructan_g: 0.418
       gos_g: 0.064
-      excessFructose_g: 0.035
+      excessFructose_g: 0.036
       lactose_g: 0
       sorbitol_g: 0.06
       mannitol_g: 0
@@ -199,7 +199,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

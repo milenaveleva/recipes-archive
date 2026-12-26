@@ -43,8 +43,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 24
-    energyKj: 102
+    energyKcal: 25
+    energyKj: 105
     protein_g: 0.7
     fat_g: 0.2
     satFat_g: 0
@@ -68,32 +68,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 10
     band: excellent
-    nrf: 160.7
-    nr: 193.8
-    lim: 33
+    nrf: 151.8
+    nr: 183.9
+    lim: 32.2
     penalties:
       satFat: 0.5
-      freeSugar: 30.5
+      freeSugar: 29.7
       sodium: 2
-    coverage: 1
+    coverage: 0.72
     energySources:
       - name: "orange"
         pct: 79
-      - name: "fresh ginger"
-        pct: 10
       - name: "spinach"
+        pct: 11
+      - name: "fresh ginger"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 53
     vitC: 28
     folate: 10
   processing:
@@ -105,16 +104,16 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.287
+    load: 1.265
     ratios:
       oligos: 0.167
-      fructose: 1.204
+      fructose: 1.182
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.033
       gos_g: 0
-      excessFructose_g: 0.181
+      excessFructose_g: 0.177
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -124,6 +123,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

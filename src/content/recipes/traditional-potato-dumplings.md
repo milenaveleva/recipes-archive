@@ -54,24 +54,24 @@ ingredients:
     note: for the cooked dumplings
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1472
-    protein_g: 11.8
+    energyKcal: 322
+    energyKj: 1348
+    protein_g: 11.6
     fat_g: 7.4
     satFat_g: 1.4
-    carbs_g: 60.3
-    fiber_g: 7.9
-    sugar_g: 1.6
-    sodium_mg: 35
-    availableCarb_g: 52.4
+    carbs_g: 56.2
+    fiber_g: 7.7
+    sugar_g: 1.5
+    sodium_mg: 34
+    availableCarb_g: 48.5
   glycemic:
     gi: 73
-    gl: 39
+    gl: 36
     giBand: high
     glBand: high
     glBasis: portion
@@ -90,21 +90,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 42.9
-    lim: 2.4
+    nrf: 44
+    nr: 46.7
+    lim: 2.7
     penalties:
-      satFat: 1.9
+      satFat: 2.2
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 44
       - name: "floury potatoes"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -154,7 +154,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

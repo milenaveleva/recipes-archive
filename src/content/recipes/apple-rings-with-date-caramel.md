@@ -122,8 +122,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1363
+    energyKcal: 338
+    energyKj: 1412
     protein_g: 3.1
     fat_g: 3.8
     satFat_g: 2.9
@@ -153,19 +153,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.9
-    nr: 42.4
-    lim: 14.4
+    nrf: 26.9
+    nr: 40.8
+    lim: 13.9
     penalties:
-      satFat: 4.5
-      freeSugar: 9.8
+      satFat: 4.3
+      freeSugar: 9.4
       sodium: 0.2
     coverage: 0.96
     energySources:
       - name: "Medjool dates"
-        pct: 36
+        pct: 37
       - name: "red apples"
-        pct: 22
+        pct: 21
       - name: "shredded coconut"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,18 +188,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.756
+    load: 41.236
     ratios:
       oligos: 0.6
-      fructose: 38.957
-      polyols: 1.499
+      fructose: 38.975
+      polyols: 1.961
       lactose: 0
     perServing:
       fructan_g: 0.099
       gos_g: 0.033
-      excessFructose_g: 5.844
+      excessFructose_g: 5.846
       lactose_g: 0
-      sorbitol_g: 0.568
+      sorbitol_g: 0.753
       mannitol_g: 0.031
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -209,6 +209,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

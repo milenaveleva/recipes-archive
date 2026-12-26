@@ -69,8 +69,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 688
+    energyKcal: 160
+    energyKj: 669
     protein_g: 3.6
     fat_g: 11.3
     satFat_g: 5.6
@@ -100,19 +100,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.3
-    nr: 33.7
-    lim: 26.4
+    nrf: 7.5
+    nr: 34.6
+    lim: 27.1
     penalties:
-      satFat: 17.2
-      freeSugar: 8.5
+      satFat: 17.6
+      freeSugar: 8.8
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "dark chocolate (about 60 % cocoa)"
         pct: 77
       - name: "plant-based whipping cream"
-        pct: 9
+        pct: 10
       - name: "egg yolks"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -124,8 +124,8 @@ nutrition:
     magnesium: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 13.4
-    ultraProcessedPct: 86.6
+    minimallyProcessedPct: 13.8
+    ultraProcessedPct: 86.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

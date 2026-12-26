@@ -73,8 +73,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 805
+    energyKcal: 200
+    energyKj: 837
     protein_g: 3.1
     fat_g: 2
     satFat_g: 0.4
@@ -92,8 +92,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 6
+    grade: D
+    points: 7
     category: beverage
     version: "2023"
     coverage: 1
@@ -102,23 +102,23 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 88
-    nr: 97.8
-    lim: 9.8
+    score: 8
+    band: high
+    nrf: 84.7
+    nr: 94.1
+    lim: 9.5
     penalties:
       satFat: 1.1
-      freeSugar: 6.6
-      sodium: 2.1
+      freeSugar: 6.4
+      sodium: 2
     coverage: 1
     energySources:
       - name: "bananas"
         pct: 55
       - name: "Medjool date, pitted"
-        pct: 17
+        pct: 18
       - name: "pumpkin purée"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,26 +135,26 @@ nutrition:
     vitE: 11
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 9.4
+    minimallyProcessedPct: 75.5
+    ultraProcessedPct: 9.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.064
+    load: 4.086
     ratios:
       oligos: 2.914
       fructose: 0.003
-      polyols: 2.298
+      polyols: 2.341
       lactose: 0
     perServing:
       fructan_g: 0.558
       gos_g: 0.04
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.045
+      sorbitol_g: 0.062
       mannitol_g: 0.874
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -164,6 +164,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

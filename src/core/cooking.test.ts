@@ -1,6 +1,9 @@
 import { describe, it, expect } from 'vitest';
 import {
+  absorbedWaterYield,
   applyCooking,
+  fatUptakeFor,
+  retentionVariant,
   cookingApplies,
   cookingGroupOf,
   isPreparedFood,
@@ -8,9 +11,10 @@ import {
   suggestCooking,
   yieldFor,
   COOKING_METHODS,
+  FRYING_OIL_VITAMIN_E,
   type CookingGroup,
 } from './cooking';
-import { scoreRecipe, storedScoringFields, toScored, dataSourcesFor, COOKING_FACTORS_CREDIT, NATIONAL_TABLE_CREDITS, type FoodScoring } from './recipeScore';
+import { cookIngredient, scoreRecipe, storedScoringFields, toScored, dataSourcesFor, COOKING_FACTORS_CREDIT, NATIONAL_TABLE_CREDITS, type FoodScoring } from './recipeScore';
 import type { FoodRecord } from './match';
 import { computeScores } from './score';
 import { foodFII } from './fii';
@@ -53,24 +57,43 @@ describe('applyCooking', () => {
     expect(c.cookedGrams).toBeCloseTo(111, 5); // Bognár 2002 Table 19 "Broccoli, boiled" 1.11
   });
 
-  it('leaves minerals near-unchanged and macronutrients + energy fully retained', () => {
+  it('leaves minerals near-unchanged and takes the Bognár Part 2 macronutrient losses of boiling', () => {
     const b = food(BROCCOLI);
     const c = applyCooking(100, b.n, b, 'boiled');
     for (const k of ['calcium_mg', 'iron_mg', 'magnesium_mg'] as const) {
       expect(c.nutrientsTotal[k]! / b.n[k]!).toBeGreaterThanOrEqual(0.9);
     }
-    for (const k of ['energyKcal', 'protein_g', 'carbs_g', 'fat_g', 'fiber_g', 'sugar_g'] as const) {
-      if (b.n[k] != null) expect(c.nutrientsTotal[k]).toBeCloseTo(b.n[k]!, 10);
+    // Bognár 2002 Part 2 Table 28, boil A: protein, fat, carbohydrate 0.90, fibre 0.93.
+    expect(c.nutrientsTotal.protein_g! / b.n.protein_g!).toBeCloseTo(0.9, 10);
+    expect(c.nutrientsTotal.fat_g! / b.n.fat_g!).toBeCloseTo(0.9, 10);
+    expect(c.nutrientsTotal.sugar_g! / b.n.sugar_g!).toBeCloseTo(0.9, 10);
+    expect(c.nutrientsTotal.fiber_g! / b.n.fiber_g!).toBeCloseTo(0.93, 10);
+    const avail = b.n.carbs_g! - b.n.fiber_g!;
+    expect(c.nutrientsTotal.carbs_g).toBeCloseTo(avail * 0.9 + b.n.fiber_g! * 0.93, 10);
+    // Energy loses exactly what the lost macronutrients carry (EU 1169/2011 factors).
+    const lost = b.n.protein_g! * 0.1 * 4 + b.n.fat_g! * 0.1 * 9 + avail * 0.1 * 4 + b.n.fiber_g! * 0.07 * 2;
+    expect(c.nutrientsTotal.energyKcal).toBeCloseTo(b.n.energyKcal! - lost, 8);
+  });
+
+  it('takes the fat factor for every fat fraction of a baked fatty fish (Bognár Table 22, 0.80)', () => {
+    const salmon = foods.find((f) => cookingGroupOf(f) === 'fish-fatty' && cookingApplies(f, 'baked') && f.n.epa_g && f.n.satFat_g && f.n.cholesterol_mg)!;
+    const c = applyCooking(100, salmon.n, salmon, 'baked');
+    for (const k of ['fat_g', 'satFat_g', 'epa_g', 'dha_g', 'cholesterol_mg'] as const) {
+      if (salmon.n[k]) expect(c.nutrientsTotal[k]! / salmon.n[k]!, k).toBeCloseTo(0.8, 10);
     }
+    // Fried in its own frying fat, the fish keeps its fat (footnote 2 of the table).
+    expect(applyCooking(100, salmon.n, salmon, 'fried').nutrientsTotal.fat_g).toBeCloseTo(salmon.n.fat_g!, 10);
   });
 
   it('books the mass change as water and dilutes the per-100 g composition', () => {
     const p = food(PASTA_DRY);
     const c = applyCooking(100, p.n, p, 'boiled');
     expect(c.cookedGrams).toBeCloseTo(210, 5); // Bognár 2002 Table 30 egg-free pasta 2.10
-    expect(c.cookedPer100.energyKcal!).toBeCloseTo(p.n.energyKcal! / 2.1, 5);
+    expect(c.cookedPer100.protein_g!).toBeCloseTo(p.n.protein_g! / 2.1, 5); // Table 38 pasta boil A: protein 1.00
     expect(c.nutrientsTotal.water_g!).toBeCloseTo(p.n.water_g! + 110, 5);
     expect(c.retainedPer100Raw.protein_g).toBeCloseTo(p.n.protein_g!, 10);
+    const avail = p.n.carbs_g! - (p.n.fiber_g ?? 0);
+    expect(c.retainedPer100Raw.carbs_g).toBeCloseTo(avail * 0.95 + (p.n.fiber_g ?? 0), 8); // carbohydrate 0.95
   });
 
   it('is the identity for an already-cooked record, whatever the method', () => {
@@ -81,10 +104,112 @@ describe('applyCooking', () => {
     expect(c.cookedGrams).toBe(100);
   });
 
-  it('adds no fat uptake to fried foods', () => {
+  it('adds no fat to a fried food and keeps its absorbed fat out of its own mass', () => {
     const b = food(BROCCOLI);
     const c = applyCooking(100, b.n, b, 'fried');
     expect(c.nutrientsTotal.fat_g).toBeCloseTo(b.n.fat_g!, 10);
+    // Bognár Part 2 Table 28: 1 g fat uptake per 100 g, carried by the frying-oil line instead.
+    expect(c.yieldFactor).toBeCloseTo(yieldFor(b, 'other-veg', 'fried') - 0.01, 10);
+  });
+});
+
+describe('the cooking liquid of a line', () => {
+  const lentils = () => food(LENTILS_RAW);
+  it('absorbedWaterYield: drained or unset keeps the full yield, kept takes no absorbed water into the food', () => {
+    for (const g of ['grain', 'oats', 'pasta', 'legume-dry', 'flour', 'dried-fruit', 'dried-veg'] as const) {
+      expect(absorbedWaterYield(g, 2.5, undefined)).toBe(2.5);
+      expect(absorbedWaterYield(g, 2.5, null)).toBe(2.5);
+      expect(absorbedWaterYield(g, 2.5, 'drained')).toBe(2.5);
+      expect(absorbedWaterYield(g, 2.5, 'kept')).toBe(1);
+      // A loss of mass for another reason stays.
+      expect(absorbedWaterYield(g, 0.9, 'kept')).toBe(0.9);
+    }
+    // A food that does not absorb its liquid keeps its yield either way.
+    expect(absorbedWaterYield('leafy-veg', 0.8, 'kept')).toBe(0.8);
+    expect(absorbedWaterYield('other-veg', 1.11, 'kept')).toBe(1.11);
+  });
+
+  it('kept takes the liquid-eaten cell (USDA water used, Bognár B), drained the drained cell', () => {
+    const l = lentils();
+    expect(retentionVariant(l, 'legume-dry', 'boiled', { liquid: 'kept' })).toBe('kept');
+    expect(retentionVariant(l, 'legume-dry', 'boiled', { liquid: 'drained' })).toBe('methods');
+    expect(retentionVariant(l, 'legume-dry', 'boiled', {})).toBe('methods');
+    const kept = applyCooking(100, l.n, l, 'boiled', { liquid: 'kept' });
+    const drained = applyCooking(100, l.n, l, 'boiled', { liquid: 'drained' });
+    const unset = applyCooking(100, l.n, l, 'boiled');
+    expect(unset).toEqual(drained);
+    // Release 6: 0522 water used keeps more folate and potassium than 0521 drained.
+    expect(kept.nutrientsTotal.folate_ug!).toBeGreaterThan(drained.nutrientsTotal.folate_ug!);
+    expect(kept.nutrientsTotal.potassium_mg!).toBeGreaterThanOrEqual(drained.nutrientsTotal.potassium_mg!);
+    // Bognár B: the macronutrients stay in the dish.
+    expect(kept.nutrientsTotal.protein_g).toBeCloseTo(l.n.protein_g!, 10);
+    expect(drained.nutrientsTotal.protein_g!).toBeLessThan(l.n.protein_g!);
+    expect(kept.yieldFactor).toBe(1);
+    expect(drained.yieldFactor).toBeGreaterThan(2);
+  });
+
+  it("a kept recipe's dish mass is the dry food plus its liquid, the absorbed water not added again", () => {
+    const WATER = 175103; // Beverages, water, tap, municipal
+    const lines = [
+      { grams: 100, fdcId: LENTILS_RAW, cooking: 'boiled' as const, liquid: 'kept' as const },
+      { grams: 400, fdcId: WATER },
+    ];
+    const kept = scoreRecipe(lines, { servings: 2 }, foodById, {}, {});
+    expect(kept.macro.totalGrams).toBeCloseTo(500, 6);
+    const drained = scoreRecipe([{ grams: 100, fdcId: LENTILS_RAW, cooking: 'boiled', liquid: 'drained' }], { servings: 2 }, foodById, {}, {});
+    expect(drained.macro.totalGrams).toBeCloseTo(100 * yieldFor(food(LENTILS_RAW), 'legume-dry', 'boiled'), 6);
+  });
+
+  it('a frozen vegetable cooked from frozen takes the USDA cooked-from-frozen cell', () => {
+    const frozen = { description: 'Spinach, frozen, chopped or leaf, unprepared', category: 'Vegetables and Vegetable Products', n: { water_g: 90, vitC_mg: 10, folate_ug: 100 } };
+    expect(retentionVariant(frozen, 'leafy-veg', 'boiled')).toBe('frozen');
+    expect(retentionVariant(frozen, 'leafy-veg', 'boiled', { liquid: 'kept' })).toBe('kept');
+    expect(retentionFor('leafy-veg', 'boiled', 'frozen')).not.toEqual(retentionFor('leafy-veg', 'boiled'));
+  });
+
+  it('a porridge meal takes its USDA yield, the same meal shaped into dough the flour yield', () => {
+    const polenta = { description: 'Cornmeal, whole-grain, yellow', category: 'Cereal Grains and Pasta', n: { water_g: 10, carbs_g: 77, protein_g: 8, fat_g: 3.6 } };
+    expect(cookingGroupOf(polenta)).toBe('flour');
+    expect(yieldFor(polenta, 'flour', 'boiled')).toBeGreaterThan(5);
+    expect(yieldFor(polenta, 'flour', 'boiled', { starchForm: 'dough' })).toBe(yieldFor({ description: 'Wheat flour', category: 'Cereal Grains and Pasta', n: {} }, 'flour', 'boiled'));
+    expect(yieldFor(polenta, 'flour', 'boiled', { liquid: 'kept' })).toBe(1);
+  });
+
+  it('oats take the porridge water when boiled, none when baked, grilled or fried in a dough or granola', () => {
+    const oats = { description: 'Oats, whole grain, rolled, old fashioned', category: 'Cereal Grains and Pasta', n: { water_g: 10 } };
+    expect(cookingGroupOf(oats)).toBe('oats');
+    expect(yieldFor(oats, 'oats', 'boiled')).toBeGreaterThan(5);
+    for (const m of ['baked', 'grilled', 'fried'] as const) expect(yieldFor(oats, 'oats', m)).toBe(1);
+  });
+});
+
+describe('no food loses more water than it holds', () => {
+  it('every bundled food × cooked method keeps water ≥ 0 and a positive mass', () => {
+    for (const f of foods) {
+      for (const m of COOKING_METHODS) {
+        for (const liquid of [undefined, 'kept'] as const) {
+          const c = applyCooking(100, f.n, f, m, { liquid });
+          expect(c.cookedGrams, `${f.fdcId} ${m}`).toBeGreaterThan(0);
+          if (c.retainedPer100Raw.water_g != null) expect(c.retainedPer100Raw.water_g, `${f.fdcId} ${f.description} ${m}`).toBeGreaterThanOrEqual(0);
+          expect(c.nutrientsTotal.energyKcal ?? 0, `${f.fdcId} ${m}`).toBeGreaterThanOrEqual(0);
+        }
+      }
+    }
+  }, 60_000);
+
+  it('dried produce takes its own group, so a fresh-food yield never dries it further', () => {
+    const dried = foods.filter((f) => ['dried-fruit', 'dried-veg'].includes(cookingGroupOf(f)));
+    expect(dried.length).toBeGreaterThan(20);
+    for (const f of dried) for (const m of ['baked', 'fried', 'grilled'] as const) expect(yieldFor(f, cookingGroupOf(f), m), `${f.description} ${m}`).toBeGreaterThanOrEqual(1);
+  });
+});
+
+describe('frying', () => {
+  it('fat uptake is tabulated per category and is 0 for other methods', () => {
+    expect(fatUptakeFor('potato', 'fried')).toBe(4);
+    expect(fatUptakeFor('fish-fatty', 'fried')).toBe(0);
+    expect(fatUptakeFor('potato', 'boiled')).toBe(0);
+    expect(fatUptakeFor('leafy-veg', 'fried')).toBe(0);
   });
 });
 
@@ -111,6 +236,14 @@ describe('cookingGroupOf', () => {
     expect(g('Oil, olive, salad or cooking', 'Fats and Oils')).toBe('none');
     expect(g('Lemons, raw, without peel', 'Fruits and Fruit Juices')).toBe('citrus');
     expect(g('Apples, raw, with skin', 'Fruits and Fruit Juices')).toBe('fruit');
+    const dry = (description: string, category: string, water_g: number) => cookingGroupOf({ description, category, n: { water_g } });
+    expect(dry('Tomatoes, sun-dried', 'Vegetables and Vegetable Products', 14.6)).toBe('dried-veg');
+    expect(dry('Mushrooms, shiitake, dried', 'Vegetables and Vegetable Products', 9.5)).toBe('dried-veg');
+    expect(dry('Apricots, dried, sulfured, uncooked', 'Fruits and Fruit Juices', 30.9 - 1)).toBe('dried-fruit');
+    expect(dry('Mushrooms, shiitake, raw', 'Vegetables and Vegetable Products', 89.7)).toBe('mushroom');
+    expect(g('Milk, oat, unsweetened, unfortified', 'Beverages')).toBe('plant-milk');
+    expect(g('Soymilk (all flavors), unsweetened', 'Legumes and Legume Products')).toBe('plant-milk');
+    expect(g('Milk, coconut, canned, reduced fat', 'Nut and Seed Products')).toBe('nuts-seeds');
   });
 });
 
@@ -134,7 +267,7 @@ describe('factor tables', () => {
         const ye = y.groups[gid].methods[m];
         expect(ye.yield, `${gid}/${m} yield`).toBeGreaterThan(0);
         expect(ye.source.length).toBeGreaterThan(0);
-        expect(['bognar', 'usda-pair', 'assumed']).toContain(ye.basis);
+        expect(['bognar', 'usda-pair', 'mext-pair', 'assumed']).toContain(ye.basis);
       }
     }
     expect(retentionFor('none', 'boiled')).toEqual({});
@@ -150,11 +283,11 @@ describe('scores read the cooked state', () => {
     const asRaw = scoreRecipe([{ grams: 200, fdcId: PASTA_DRY }], opts, foodById, noScoring, {});
     const boiled = scoreRecipe([{ grams: 200, fdcId: PASTA_DRY, cooking: 'boiled' }], opts, foodById, noScoring, {});
     expect(boiled.macro.totalGrams).toBeCloseTo(420, 1);
-    expect(boiled.macro.perServing.energyKcal).toBe(asRaw.macro.perServing.energyKcal);
+    expect(boiled.macro.perServing.energyKcal).toBeLessThan(asRaw.macro.perServing.energyKcal!);
     expect(boiled.macro.perServing.protein_g).toBe(asRaw.macro.perServing.protein_g);
-    // The grade is that of 420 g of a food with the cooked composition (dry ÷ 2.1).
+    // The grade is that of 420 g of a food with the cooked composition (retained ÷ 2.1).
     const p = food(PASTA_DRY);
-    const cookedN = Object.fromEntries(Object.entries(p.n).map(([k, v]) => [k, (v as number) / 2.1]));
+    const cookedN = applyCooking(100, p.n, p, 'boiled').cookedPer100;
     const reference = computeScores([{ grams: 420, nutrients: cookedN }], 2);
     expect(boiled.scores.nutriScore!.points).toBe(reference.nutriScore!.points);
     expect(boiled.scores.nutriScore!.points).not.toBe(asRaw.scores.nutriScore!.points);
@@ -165,10 +298,12 @@ describe('scores read the cooked state', () => {
     const b = food(BROCCOLI);
     expect(s.grams).toBeCloseTo(111, 5);
     expect(s.rawGrams).toBe(100);
+    const c = applyCooking(100, b.n, b, 'boiled');
     const perKcal = (n: { energyKcal?: number }, v: number) => v / n.energyKcal!;
-    expect(perKcal(s.nutrients!, s.nutrients!.fiber_g!)).toBeCloseTo(perKcal(b.n, b.n.fiber_g!), 10);
-    expect(perKcal(s.nutrients!, s.nutrients!.vitC_mg!)).toBeCloseTo(perKcal(b.n, b.n.vitC_mg! * 0.8), 10);
-    expect(s.nutrients!.fiber_g).toBeCloseTo(b.n.fiber_g! / 1.11, 10);
+    // Per kcal the water change cancels; what is left are the losses of each nutrient and of energy.
+    expect(perKcal(s.nutrients!, s.nutrients!.fiber_g!)).toBeCloseTo(perKcal(c.retainedPer100Raw, b.n.fiber_g! * 0.93), 10);
+    expect(perKcal(s.nutrients!, s.nutrients!.vitC_mg!)).toBeCloseTo(perKcal(c.retainedPer100Raw, b.n.vitC_mg! * 0.8), 10);
+    expect(s.nutrients!.fiber_g).toBeCloseTo((b.n.fiber_g! * 0.93) / 1.11, 10);
   });
 
   it('boiling dry pasta leaves its inflammation score at the dry record\'s value up to retention losses', () => {
@@ -270,5 +405,26 @@ describe('polyphenol retention (Phenol-Explorer tiers)', () => {
     expect(polyphenolRetention(123, 'flavonols_mg', 'boiled')).toBe(data.classMethod.flavonols_mg.boiled.rf);
     // Boiling loses more flavonols than steaming (water leaching).
     expect(data.classMethod.flavonols_mg.boiled.rf).toBeLessThan(data.classMethod.flavonols_mg.steamed.rf);
+  });
+});
+
+describe('frying fat vitamin E (Andrikopoulos 2002; Fišnar 2014; Zhou 2019)', () => {
+  const oil = (usdaFoods as FoodRecord[]).find((f) => f.fdcId === 84006189)!; // sunflower oil
+  it('a deep-frying bath keeps 85 % of its vitamin E, a pan fat 75 %, and both keep all their fat', () => {
+    expect(FRYING_OIL_VITAMIN_E).toEqual({ deep: 0.85, pan: 0.75 });
+    const deep = applyCooking(100, oil.n, oil, 'fried', { deepFry: true });
+    expect(deep.nutrientsTotal.vitE_mg).toBeCloseTo(oil.n.vitE_mg! * 0.85, 5);
+    expect(deep.nutrientsTotal.fat_g).toBeCloseTo(oil.n.fat_g!, 5);
+    expect(deep.cookedGrams).toBe(100);
+    expect(applyCooking(100, oil.n, oil, 'fried').nutrientsTotal.vitE_mg).toBeCloseTo(oil.n.vitE_mg! * 0.75, 5);
+  });
+  it('reads deep frying from the line text', () => {
+    const line = (raw: string) => cookIngredient(100, oil.n, oil, 'fried', false, null, raw).nutrients!.vitE_mg! / oil.n.vitE_mg!;
+    expect(line('1 l sunflower oil, for deep-frying')).toBeCloseTo(0.85, 5);
+    expect(line('2 tbsp sunflower oil')).toBeCloseTo(0.75, 5);
+  });
+  it('oven roasting has no measured loss, and a raw dressing oil none either', () => {
+    expect(applyCooking(100, oil.n, oil, 'baked').nutrientsTotal.vitE_mg).toBeCloseTo(oil.n.vitE_mg!, 5);
+    expect(applyCooking(100, oil.n, oil, 'raw').nutrientsTotal.vitE_mg).toBeCloseTo(oil.n.vitE_mg!, 5);
   });
 });

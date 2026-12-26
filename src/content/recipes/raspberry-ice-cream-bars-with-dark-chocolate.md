@@ -90,20 +90,20 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
+    energyKcal: 299
+    energyKj: 1253
     protein_g: 3.5
     fat_g: 20.9
     satFat_g: 14.6
     carbs_g: 25.4
     fiber_g: 5.8
     sugar_g: 14.6
-    sodium_mg: 7
+    sodium_mg: 6
     availableCarb_g: 19.6
   glycemic:
     gi: 44
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.2
-    nr: 31.7
-    lim: 30.5
+    nrf: 0.9
+    nr: 31.2
+    lim: 30.4
     penalties:
-      satFat: 24.6
+      satFat: 24.5
       freeSugar: 5.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
-        pct: 43
+        pct: 41
       - name: "coconut cream"
-        pct: 33
+        pct: 35
       - name: "ripe banana"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,26 +151,26 @@ nutrition:
     vitC: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 57.3
-    ultraProcessedPct: 42.7
+    minimallyProcessedPct: 59.1
+    ultraProcessedPct: 40.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.738
+    load: 2.759
     ratios:
       oligos: 0.852
       fructose: 2.155
-      polyols: 0.157
+      polyols: 0.178
       lactose: 0
     perServing:
       fructan_g: 0.187
       gos_g: 0.018
       excessFructose_g: 0.323
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0.031
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -180,6 +180,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sunflower oil
@@ -105,7 +105,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lime juice
@@ -140,24 +140,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2494
-    protein_g: 39.7
-    fat_g: 18.7
-    satFat_g: 2.6
-    carbs_g: 71.3
-    fiber_g: 6.7
-    sugar_g: 7.4
-    sodium_mg: 120
-    availableCarb_g: 64.6
+    energyKcal: 518
+    energyKj: 2168
+    protein_g: 37.9
+    fat_g: 11.1
+    satFat_g: 1.4
+    carbs_g: 70.1
+    fiber_g: 7
+    sugar_g: 7.7
+    sodium_mg: 121
+    availableCarb_g: 63.1
   glycemic:
     gi: 58
-    gl: 38
+    gl: 37
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
@@ -165,48 +165,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.2
-    nr: 46.3
-    lim: 3.1
+    score: 7
+    band: high
+    nrf: 51.2
+    nr: 53.6
+    lim: 2.4
     penalties:
-      satFat: 2.2
+      satFat: 1.4
       freeSugar: 0
-      sodium: 0.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "couscous"
-        pct: 48
+        pct: 53
       - name: "cod fillet"
-        pct: 19
-      - name: "red chilli"
-        pct: 11
+        pct: 21
+      - name: "sunflower oil"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 179
-    vitC: 45
-    manganese: 41
-    vitE: 36
-    copper: 36
-    magnesium: 27
-    potassium: 27
-    niacin: 23
+    vitK: 180
+    vitC: 57
+    manganese: 42
+    copper: 37
+    magnesium: 28
+    potassium: 28
+    vitE: 27
+    niacin: 24
     pantothenicAcid: 22
+    vitB6: 20
     iron: 19
-    vitB6: 17
+    phosphorus: 17
     thiamin: 16
-    phosphorus: 16
-    folate: 14
+    folate: 15
+    riboflavin: 12
+    zinc: 12
     vitA: 11
-    riboflavin: 11
-    zinc: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -216,18 +216,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.089
+    load: 18.029
     ratios:
-      oligos: 16.977
-      fructose: 2.059
-      polyols: 0.165
+      oligos: 16.974
+      fructose: 2.091
+      polyols: 0.02
       lactose: 0
     perServing:
-      fructan_g: 3.357
+      fructan_g: 3.356
       gos_g: 0.417
-      excessFructose_g: 0.309
+      excessFructose_g: 0.314
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -239,6 +239,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

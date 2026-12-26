@@ -62,7 +62,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g baby spinach
@@ -97,7 +97,7 @@ ingredients:
     group: For the dressing
     item: zest of ½ organic lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 20 ml lemon juice
@@ -153,16 +153,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1584
-    protein_g: 11.5
+    energyKcal: 384
+    energyKj: 1606
+    protein_g: 11.4
     fat_g: 20
-    satFat_g: 3.1
-    carbs_g: 43.2
+    satFat_g: 3.3
+    carbs_g: 42.9
     fiber_g: 6.8
-    sugar_g: 8.7
+    sugar_g: 8.6
     sodium_mg: 165
-    availableCarb_g: 36.4
+    availableCarb_g: 36.1
   glycemic:
     gi: 39
     gl: 14
@@ -170,7 +170,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 2
@@ -178,28 +178,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 7
     band: high
-    nrf: 52.1
-    nr: 58.2
-    lim: 6.1
+    nrf: 51.5
+    nr: 57.7
+    lim: 6.2
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 0.1
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 37
+        pct: 38
       - name: "sweet potato"
-        pct: 23
+        pct: 22
       - name: "chickpeas"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -210,13 +210,13 @@ nutrition:
     thiamin: 33
     magnesium: 30
     folate: 28
+    vitC: 27
     vitB6: 27
-    vitC: 26
     pantothenicAcid: 25
     zinc: 23
     iron: 22
     phosphorus: 22
-    vitE: 18
+    vitE: 19
     potassium: 16
     riboflavin: 14
     selenium: 11
@@ -230,16 +230,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.325
+    load: 5.329
     ratios:
-      oligos: 4.985
-      fructose: 0.645
+      oligos: 4.986
+      fructose: 0.651
       polyols: 0.035
       lactose: 0
     perServing:
-      fructan_g: 0.517
+      fructan_g: 0.516
       gos_g: 0.911
-      excessFructose_g: 0.097
+      excessFructose_g: 0.098
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
@@ -255,6 +255,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

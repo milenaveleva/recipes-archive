@@ -82,14 +82,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1024
+    energyKcal: 247
+    energyKj: 1035
     protein_g: 13.1
     fat_g: 14.4
     satFat_g: 8.8
     carbs_g: 17.5
     fiber_g: 2.4
-    sugar_g: 10.7
+    sugar_g: 10.6
     sodium_mg: 276
     availableCarb_g: 15.1
   glycemic:
@@ -113,17 +113,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.7
-    nr: 38.7
-    lim: 30
+    nrf: 8.6
+    nr: 38.3
+    lim: 29.7
     penalties:
-      satFat: 18
-      freeSugar: 7.1
-      sodium: 4.9
+      satFat: 17.8
+      freeSugar: 7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 29
+        pct: 28
       - name: "semi-fat quark"
         pct: 26
       - name: "desiccated coconut"
@@ -171,7 +171,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

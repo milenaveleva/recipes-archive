@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 40 g oat bran
@@ -90,24 +90,24 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 937
-    protein_g: 7.3
-    fat_g: 6.4
+    energyKcal: 228
+    energyKj: 953
+    protein_g: 7.1
+    fat_g: 6.3
     satFat_g: 1.3
-    carbs_g: 38.6
-    fiber_g: 4.2
-    sugar_g: 4.7
+    carbs_g: 37.8
+    fiber_g: 4.1
+    sugar_g: 4.6
     sodium_mg: 158
-    availableCarb_g: 34.4
+    availableCarb_g: 33.7
   glycemic:
     gi: 61
-    gl: 21
+    gl: 20
     giBand: medium
     glBand: high
     glBasis: portion
@@ -124,57 +124,58 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32
-    nr: 38
+    score: 4
+    band: low
+    nrf: 30.2
+    nr: 36.2
     lim: 6
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 3.1
+      sodium: 3
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 28
       - name: "brown rice flour"
         pct: 27
-      - name: "eggs"
+      - name: "rolled oats"
+        pct: 25
+      - name: "oat bran"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 53
-    phosphorus: 24
+    manganese: 72
+    phosphorus: 28
+    copper: 18
+    selenium: 17
+    thiamin: 16
+    vitB6: 16
     magnesium: 16
-    selenium: 15
-    vitB6: 14
-    thiamin: 12
-    pantothenicAcid: 12
-    copper: 12
+    pantothenicAcid: 15
+    zinc: 12
     calcium: 11
-    iron: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 93.4
+    ultraProcessedPct: 6.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.088
+    load: 1.121
     ratios:
-      oligos: 1.087
+      oligos: 1.111
       fructose: 0.002
-      polyols: 0
+      polyols: 0.018
       lactose: 0
     perServing:
-      fructan_g: 0.185
-      gos_g: 0.099
+      fructan_g: 0.194
+      gos_g: 0.097
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -189,8 +190,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

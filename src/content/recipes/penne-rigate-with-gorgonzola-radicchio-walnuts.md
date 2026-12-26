@@ -40,7 +40,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 455 g radicchio, cut into 2.5 cm ribbons
@@ -98,24 +98,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2604
+    energyKcal: 618
+    energyKj: 2587
     protein_g: 21.7
     fat_g: 33.5
-    satFat_g: 8.4
-    carbs_g: 65
+    satFat_g: 8.5
+    carbs_g: 62.4
     fiber_g: 9.4
-    sugar_g: 3.2
+    sugar_g: 3.1
     sodium_mg: 332
-    availableCarb_g: 55.5
+    availableCarb_g: 52.9
   glycemic:
     gi: 48
-    gl: 27
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 3
@@ -130,21 +130,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
+    nrf: 22.9
     nr: 32.1
-    lim: 9.1
+    lim: 9.2
     penalties:
-      satFat: 6.7
+      satFat: 6.9
       freeSugar: 0
       sodium: 2.3
-    coverage: 0.92
+    coverage: 0.91
     energySources:
       - name: "whole-wheat penne"
         pct: 45
       - name: "walnuts"
         pct: 21
       - name: "Gorgonzola"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,17 +158,17 @@ nutrition:
     phosphorus: 32
     folate: 26
     thiamin: 25
-    vitE: 24
+    vitE: 23
     pantothenicAcid: 23
     riboflavin: 21
     vitB6: 21
-    iron: 19
+    iron: 18
     calcium: 17
     vitA: 11
     vitC: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

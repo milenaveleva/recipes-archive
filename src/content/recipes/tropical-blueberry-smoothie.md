@@ -65,8 +65,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 841
+    energyKcal: 197
+    energyKj: 824
     protein_g: 5
     fat_g: 1.4
     satFat_g: 0.7
@@ -96,21 +96,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 89.4
-    nr: 114.9
-    lim: 25.5
+    nrf: 91.2
+    nr: 117.2
+    lim: 26.1
     penalties:
-      satFat: 1.7
-      freeSugar: 15.1
-      sodium: 8.7
+      satFat: 1.8
+      freeSugar: 15.4
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "blueberries"
-        pct: 43
+        pct: 45
       - name: "coconut water"
-        pct: 34
+        pct: 30
       - name: "pineapple"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

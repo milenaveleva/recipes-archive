@@ -130,19 +130,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1829
-    protein_g: 21.8
+    energyKcal: 408
+    energyKj: 1707
+    protein_g: 21.2
     fat_g: 8.4
-    satFat_g: 1
-    carbs_g: 73.8
-    fiber_g: 13.4
-    sugar_g: 17.3
+    satFat_g: 0.9
+    carbs_g: 68.7
+    fiber_g: 12.9
+    sugar_g: 15
     sodium_mg: 522
-    availableCarb_g: 59.7
+    availableCarb_g: 55.3
   glycemic:
     gi: 30
-    gl: 18
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
@@ -162,21 +162,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.8
-    nr: 54.3
-    lim: 6.4
+    nrf: 49.3
+    nr: 56.2
+    lim: 6.9
     penalties:
-      satFat: 1.1
+      satFat: 1.2
       freeSugar: 0.2
-      sodium: 5.2
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "brown lentils"
         pct: 60
       - name: "sunflower oil"
-        pct: 14
+        pct: 15
       - name: "apples"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -189,16 +189,16 @@ nutrition:
     vitB6: 33
     iron: 29
     pantothenicAcid: 24
-    vitE: 23
     zinc: 23
     phosphorus: 20
     riboflavin: 19
+    vitE: 18
     choline: 17
     potassium: 17
     magnesium: 14
     niacin: 12
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 1.5
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -206,18 +206,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.28
+    load: 30.894
     ratios:
-      oligos: 12.672
+      oligos: 12.678
       fructose: 22.244
-      polyols: 1.686
+      polyols: 2.297
       lactose: 0.027
     perServing:
       fructan_g: 2.091
-      gos_g: 0.799
+      gos_g: 0.8
       excessFructose_g: 3.337
       lactose_g: 0.027
-      sorbitol_g: 0.337
+      sorbitol_g: 0.459
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -229,6 +229,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

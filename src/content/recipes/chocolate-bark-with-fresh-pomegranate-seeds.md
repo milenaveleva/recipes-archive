@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 430
+    energyKcal: 105
+    energyKj: 440
     protein_g: 0.9
     fat_g: 7.2
     satFat_g: 4.3
@@ -83,19 +83,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -17.8
-    nr: 16.9
-    lim: 34.7
+    nrf: -17.4
+    nr: 16.5
+    lim: 34
     penalties:
-      satFat: 20.9
-      freeSugar: 13.7
+      satFat: 20.4
+      freeSugar: 13.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "cacao butter"
-        pct: 55
+        pct: 54
       - name: "honey"
-        pct: 25
+        pct: 27
       - name: "raw cacao powder"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,7 +132,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables

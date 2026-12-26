@@ -78,9 +78,9 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 15 g parsley, fresh
@@ -105,19 +105,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1141
-    protein_g: 7.9
-    fat_g: 12.8
-    satFat_g: 1.7
-    carbs_g: 33.3
-    fiber_g: 6.4
-    sugar_g: 10.1
+    energyKcal: 258
+    energyKj: 1081
+    protein_g: 7.8
+    fat_g: 12.3
+    satFat_g: 1.8
+    carbs_g: 32.2
+    fiber_g: 6.2
+    sugar_g: 9.5
     sodium_mg: 680
-    availableCarb_g: 26.9
+    availableCarb_g: 26
   glycemic:
     gi: 52
-    gl: 14
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
@@ -130,35 +130,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 8
     band: high
-    nrf: 72.6
-    nr: 87.9
-    lim: 15.3
+    nrf: 75.7
+    nr: 91.8
+    lim: 16.2
     penalties:
-      satFat: 3.2
-      freeSugar: 1.2
-      sodium: 10.8
+      satFat: 3.4
+      freeSugar: 1.3
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
         pct: 35
       - name: "plant-based cooking cream"
-        pct: 21
-      - name: "mixed cooked soup vegetables"
-        pct: 19
+        pct: 22
+      - name: "extra virgin olive oil"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 110
     vitK: 73
     manganese: 49
-    vitE: 31
+    vitE: 30
     copper: 25
     thiamin: 23
     vitB6: 20
@@ -174,38 +174,37 @@ nutrition:
     zinc: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 41.9
-    ultraProcessedPct: 55.6
+    minimallyProcessedPct: 40
+    ultraProcessedPct: 57.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.081
+    load: 13.263
     ratios:
-      oligos: 10.017
+      oligos: 10.036
       fructose: 2.874
-      polyols: 1.25
+      polyols: 3.576
       lactose: 0.004
     perServing:
-      fructan_g: 1.781
-      gos_g: 0.279
+      fructan_g: 1.784
+      gos_g: 0.28
       excessFructose_g: 0.431
       lactose_g: 0.004
-      sorbitol_g: 0
-      mannitol_g: 0.25
+      sorbitol_g: 0.134
+      mannitol_g: 1.296
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

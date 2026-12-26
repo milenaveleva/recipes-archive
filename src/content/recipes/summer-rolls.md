@@ -257,16 +257,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 702
+    energyKcal: 170
+    energyKj: 712
     protein_g: 5.8
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 34.8
+    carbs_g: 34.2
     fiber_g: 1.1
     sugar_g: 13.7
     sodium_mg: 490
-    availableCarb_g: 33.7
+    availableCarb_g: 33.2
   glycemic:
     gi: 55
     gl: 18
@@ -277,7 +277,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -288,21 +288,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.9
-    nr: 36.1
-    lim: 28.2
+    nrf: 7.8
+    nr: 35.6
+    lim: 27.8
     penalties:
-      satFat: 0.9
-      freeSugar: 14.7
-      sodium: 12.7
-    coverage: 0.83
+      satFat: 0.8
+      freeSugar: 14.5
+      sodium: 12.5
+    coverage: 0.85
     energySources:
-      - name: "brown rice vermicelli"
-        pct: 30
       - name: "honey"
-        pct: 27
+        pct: 29
+      - name: "brown rice vermicelli"
+        pct: 29
       - name: "rice paper wrappers"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -311,34 +311,33 @@ nutrition:
     vitB12: 16
     selenium: 11
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.014
+    load: 6.436
     ratios:
-      oligos: 0.848
+      oligos: 0.849
       fructose: 5.409
-      polyols: 0.181
+      polyols: 0.603
       lactose: 0
     perServing:
-      fructan_g: 0.159
+      fructan_g: 0.16
       gos_g: 0.019
       excessFructose_g: 0.811
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.033
+      sorbitol_g: 0.014
+      mannitol_g: 0.106
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

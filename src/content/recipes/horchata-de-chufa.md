@@ -52,8 +52,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 645
+    energyKcal: 137
+    energyKj: 572
     protein_g: 1.9
     fat_g: 5.9
     satFat_g: 1.7
@@ -77,25 +77,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 42.8
-    lim: 14.7
+    nrf: 31.7
+    nr: 48.3
+    lim: 16.6
     penalties:
-      satFat: 5.4
-      freeSugar: 9.1
+      satFat: 6.1
+      freeSugar: 10.3
       sodium: 0.2
-    coverage: 0.93
+    coverage: 0.9
     energySources:
       - name: "tiger nuts"
-        pct: 81
+        pct: 77
       - name: "Medjool dates, pitted"
-        pct: 18
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -107,15 +107,15 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.222
+    load: 1.294
     ratios:
-      oligos: 1.122
+      oligos: 1.194
       fructose: 0.002
       polyols: 0.198
       lactose: 0
     perServing:
       fructan_g: 0.197
-      gos_g: 0.13
+      gos_g: 0.152
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.04

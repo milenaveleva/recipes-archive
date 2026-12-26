@@ -83,7 +83,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp orange zest, finely grated
@@ -134,11 +134,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1121
-    protein_g: 6.3
+    energyKcal: 270
+    energyKj: 1130
+    protein_g: 6.2
     fat_g: 13.4
-    satFat_g: 3.4
+    satFat_g: 3.5
     carbs_g: 32.1
     fiber_g: 2.2
     sugar_g: 10.1
@@ -163,14 +163,14 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.6
+    nrf: 8.5
     nr: 24
     lim: 15.4
     penalties:
-      satFat: 6.4
-      freeSugar: 6.2
+      satFat: 6.5
+      freeSugar: 6.1
       sodium: 2.8
     coverage: 1
     energySources:
@@ -178,23 +178,23 @@ nutrition:
         pct: 33
       - name: "extra virgin olive oil"
         pct: 19
-      - name: "soft goat cheese"
-        pct: 13
+      - name: "honey"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 54
+    copper: 18
     phosphorus: 17
-    copper: 17
     vitB6: 13
+    vitE: 11
     pantothenicAcid: 11
-    vitE: 10
     thiamin: 10
     niacin: 10
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 84.1
+    minimallyProcessedPct: 84.3
     ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)

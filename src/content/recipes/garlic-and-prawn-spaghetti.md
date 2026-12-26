@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 15 ml lemon juice
@@ -86,19 +86,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2129
-    protein_g: 29.5
+    energyKcal: 502
+    energyKj: 2100
+    protein_g: 28.6
     fat_g: 17.3
-    satFat_g: 3.1
-    carbs_g: 64.3
+    satFat_g: 3.3
+    carbs_g: 61.7
     fiber_g: 7.7
-    sugar_g: 6.2
+    sugar_g: 6.1
     sodium_mg: 230
-    availableCarb_g: 56.6
+    availableCarb_g: 54
   glycemic:
     gi: 47
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -106,23 +106,23 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
-    nr: 42.9
-    lim: 6.4
+    nrf: 36.9
+    nr: 43.7
+    lim: 6.7
     penalties:
-      satFat: 3
+      satFat: 3.3
       freeSugar: 1.5
       sodium: 2
     coverage: 1
@@ -130,7 +130,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 55
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "prawns"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,9 +141,9 @@ nutrition:
     vitK: 59
     copper: 43
     magnesium: 34
+    vitE: 31
     niacin: 29
-    vitE: 28
-    iron: 27
+    iron: 26
     zinc: 23
     phosphorus: 21
     thiamin: 19
@@ -163,31 +163,31 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.369
+    load: 4.379
     ratios:
       oligos: 4.148
       fructose: 0.429
       polyols: 0.01
-      lactose: 0.004
+      lactose: 0.023
     perServing:
       fructan_g: 0.844
       gos_g: 0.041
       excessFructose_g: 0.064
-      lactose_g: 0.004
+      lactose_g: 0.023
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

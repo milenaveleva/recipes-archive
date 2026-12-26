@@ -88,7 +88,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1.5 tbsp olive oil
@@ -98,7 +98,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 large yellow onion, chopped
@@ -192,11 +192,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 361
-    energyKj: 1509
+    energyKcal: 381
+    energyKj: 1596
     protein_g: 25.4
-    fat_g: 25.8
-    satFat_g: 8
+    fat_g: 25.7
+    satFat_g: 8.1
     carbs_g: 14.9
     fiber_g: 5.7
     sugar_g: 6.7
@@ -217,24 +217,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 60.9
-    nr: 72.8
-    lim: 12
+    nrf: 57.4
+    nr: 68.9
+    lim: 11.5
     penalties:
-      satFat: 11
-      freeSugar: 0.5
-      sodium: 0.5
+      satFat: 10.6
+      freeSugar: 0.4
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 53
+        pct: 54
       - name: "olive oil"
         pct: 19
       - name: "reduced-fat coconut milk"
@@ -246,7 +246,7 @@ nutrition:
     copper: 78
     calcium: 72
     selenium: 46
-    iron: 34
+    iron: 33
     magnesium: 27
     phosphorus: 26
     zinc: 23
@@ -260,7 +260,7 @@ nutrition:
     vitK: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 27
+    minimallyProcessedPct: 26.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -268,16 +268,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.545
+    load: 7.534
     ratios:
       oligos: 7.073
-      fructose: 0.926
+      fructose: 0.902
       polyols: 0.019
       lactose: 0
     perServing:
       fructan_g: 1.236
       gos_g: 0.293
-      excessFructose_g: 0.139
+      excessFructose_g: 0.135
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0

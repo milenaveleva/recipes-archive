@@ -68,8 +68,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 517
+    energyKcal: 122
+    energyKj: 510
     protein_g: 2.3
     fat_g: 0.5
     satFat_g: 0.1
@@ -100,21 +100,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 106.6
-    nr: 121.4
-    lim: 14.8
+    nrf: 108
+    nr: 123
+    lim: 15
     penalties:
       satFat: 0.3
-      freeSugar: 10.8
+      freeSugar: 11
       sodium: 3.6
     coverage: 1
     energySources:
       - name: "apple"
         pct: 38
       - name: "beetroot"
-        pct: 26
+        pct: 25
       - name: "carrots"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -134,26 +134,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.023
+    load: 26.708
     ratios:
-      oligos: 3.002
-      fructose: 22.547
-      polyols: 0.975
+      oligos: 3.009
+      fructose: 22.507
+      polyols: 2.697
       lactose: 0
     perServing:
-      fructan_g: 0.541
+      fructan_g: 0.543
       gos_g: 0.059
-      excessFructose_g: 3.382
+      excessFructose_g: 3.376
       lactose_g: 0
-      sorbitol_g: 0.27
-      mannitol_g: 0.12
+      sorbitol_g: 0.457
+      mannitol_g: 0.622
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

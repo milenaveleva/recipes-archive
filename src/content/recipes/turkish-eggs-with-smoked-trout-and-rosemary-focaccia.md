@@ -54,7 +54,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 37.5
     milliliters: 40.6637
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch turmeric
@@ -98,7 +98,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp vinegar
@@ -132,15 +132,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 989
-    energyKj: 4137
+    energyKcal: 983
+    energyKj: 4115
     protein_g: 43.3
     fat_g: 72.3
-    satFat_g: 13.8
+    satFat_g: 14.7
     carbs_g: 42.6
     fiber_g: 5.5
-    sugar_g: 8.5
-    sodium_mg: 1199
+    sugar_g: 8.1
+    sodium_mg: 1198
     availableCarb_g: 37.2
   glycemic:
     gi: 49
@@ -164,17 +164,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19
-    nr: 31.9
-    lim: 12.9
+    nrf: 18.2
+    nr: 31.6
+    lim: 13.4
     penalties:
-      satFat: 7
+      satFat: 7.5
       freeSugar: 0.6
       sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 47
       - name: "whole-wheat rosemary focaccia"
         pct: 20
       - name: "eggs"
@@ -185,7 +185,7 @@ nutrition:
     selenium: 133
     vitB12: 129
     manganese: 88
-    vitE: 79
+    vitE: 76
     riboflavin: 72
     pantothenicAcid: 63
     choline: 50
@@ -193,38 +193,38 @@ nutrition:
     niacin: 47
     vitB6: 47
     thiamin: 41
-    copper: 34
+    copper: 35
     zinc: 33
-    vitK: 31
-    iron: 28
+    vitK: 30
+    iron: 27
+    vitA: 26
     folate: 26
-    vitA: 25
     magnesium: 25
     calcium: 24
     vitD: 23
     potassium: 17
     vitC: 10
   processing:
-    minimallyProcessedPct: 71
-    ultraProcessedPct: 20.4
+    minimallyProcessedPct: 71.7
+    ultraProcessedPct: 19.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.873
+    load: 10.569
     ratios:
       oligos: 4.779
       fructose: 6.173
-      polyols: 0.002
-      lactose: 2.616
+      polyols: 0.003
+      lactose: 4.008
     perServing:
       fructan_g: 0.91
       gos_g: 0.165
       excessFructose_g: 0.926
-      lactose_g: 2.616
-      sorbitol_g: 0
+      lactose_g: 4.008
+      sorbitol_g: 0.001
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

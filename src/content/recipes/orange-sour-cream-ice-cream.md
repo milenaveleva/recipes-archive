@@ -67,19 +67,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 678
+    energyKcal: 159
+    energyKj: 666
     protein_g: 6.5
     fat_g: 3.2
     satFat_g: 0.4
-    carbs_g: 27.4
+    carbs_g: 26.4
     fiber_g: 1.7
-    sugar_g: 22.7
+    sugar_g: 21.9
     sodium_mg: 57
-    availableCarb_g: 25.6
+    availableCarb_g: 24.7
   glycemic:
     gi: 53
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
@@ -87,7 +87,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -98,21 +98,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
-    nr: 51.9
-    lim: 28.5
+    nrf: 24.4
+    nr: 52.6
+    lim: 28.2
     penalties:
-      satFat: 1.1
-      freeSugar: 25.9
+      satFat: 1.2
+      freeSugar: 25.5
       sodium: 1.5
     coverage: 1
     energySources:
-      - name: "plant-based sour cream"
-        pct: 45
       - name: "honey"
-        pct: 40
+        pct: 44
+      - name: "plant-based sour cream"
+        pct: 43
       - name: "orange juice"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -121,8 +121,8 @@ nutrition:
     manganese: 17
     folate: 10
   processing:
-    minimallyProcessedPct: 55.2
-    ultraProcessedPct: 44.8
+    minimallyProcessedPct: 57.2
+    ultraProcessedPct: 42.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

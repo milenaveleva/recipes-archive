@@ -86,7 +86,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -108,21 +108,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3094
-    protein_g: 55.4
+    energyKcal: 733
+    energyKj: 3066
+    protein_g: 53.2
     fat_g: 21.2
-    satFat_g: 9.1
+    satFat_g: 9.2
     carbs_g: 87
     fiber_g: 9.5
     sugar_g: 27.6
-    sodium_mg: 2043
+    sodium_mg: 2042
     availableCarb_g: 77.5
   glycemic:
-    gi: 51
-    gl: 39
+    gi: 52
+    gl: 40
     giBand: low
-    glBand: medium
+    glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 70
@@ -133,26 +133,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 5
     band: moderate
-    nrf: 36.3
-    nr: 58.8
-    lim: 22.5
+    nrf: 37
+    nr: 59.8
+    lim: 22.8
     penalties:
-      satFat: 6.2
-      freeSugar: 4.3
-      sodium: 12
+      satFat: 6.3
+      freeSugar: 4.4
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 32
+        pct: 31
       - name: "peeled prawns"
-        pct: 24
+        pct: 23
       - name: "feta cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,7 +163,7 @@ nutrition:
     copper: 70
     thiamin: 64
     riboflavin: 61
-    vitE: 51
+    vitE: 59
     iron: 51
     magnesium: 49
     vitB6: 47
@@ -179,7 +179,7 @@ nutrition:
     vitB12: 19
     vitA: 13
   processing:
-    minimallyProcessedPct: 40.8
+    minimallyProcessedPct: 40.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -209,9 +209,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

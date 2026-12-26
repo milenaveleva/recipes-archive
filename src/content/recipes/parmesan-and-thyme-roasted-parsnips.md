@@ -35,11 +35,11 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp thyme leaves, fresh
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: thyme leaves
     note: fresh
-    grams: 2.4
-    milliliters: 14.7868
+    grams: 3.2
+    milliliters: 20
     fdcId: 173470
     matchConfidence: high
     cooking: baked
@@ -54,11 +54,11 @@ ingredients:
     cooking: baked
   - raw: 6 tbsp olive oil
     quantity: 6
-    unit: tbsp
+    unit: AU tbsp
     item: olive oil
-    grams: 81
-    milliliters: 88.7208
-    fdcId: 171413
+    grams: 109.5
+    milliliters: 120
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 10 g parsley, fresh, roughly chopped
@@ -72,24 +72,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1387
-    protein_g: 9.8
-    fat_g: 14.8
-    satFat_g: 3.6
-    carbs_g: 44.8
+    energyKcal: 358
+    energyKj: 1499
+    protein_g: 9.5
+    fat_g: 18.3
+    satFat_g: 4.3
+    carbs_g: 44.4
     fiber_g: 11.1
     sugar_g: 14.2
     sodium_mg: 255
-    availableCarb_g: 31.7
+    availableCarb_g: 33.3
   glycemic:
     gi: 53
-    gl: 17
+    gl: 18
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -1
@@ -102,27 +102,27 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 41.8
-    nr: 50.6
-    lim: 8.8
+    nrf: 39.1
+    nr: 48.2
+    lim: 9.1
     penalties:
-      satFat: 5.4
+      satFat: 6
       freeSugar: 0
-      sodium: 3.4
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "parsnips"
-        pct: 45
+        pct: 41
       - name: "olive oil"
-        pct: 27
+        pct: 34
       - name: "parmesan"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 69
+    vitK: 71
     folate: 34
     potassium: 26
     vitC: 23
@@ -130,34 +130,34 @@ nutrition:
     copper: 22
     calcium: 19
     phosphorus: 19
+    vitE: 18
     magnesium: 18
     manganese: 17
     riboflavin: 16
     pantothenicAcid: 15
     vitB6: 15
     thiamin: 13
-    vitE: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 84.4
+    minimallyProcessedPct: 85.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.402
+    load: 3.449
     ratios:
       oligos: 3.393
       fructose: 0
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.647
       gos_g: 0.031
       excessFructose_g: 0
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -167,9 +167,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

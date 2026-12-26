@@ -72,13 +72,13 @@ ingredients:
     item: strawberries
     note: hulled and cut up
     grams: 240
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 434
+    energyKcal: 102
+    energyKj: 427
     protein_g: 2.7
     fat_g: 4.4
     satFat_g: 2.6
@@ -108,47 +108,47 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
-    nr: 50.2
-    lim: 22.4
+    nrf: 31.1
+    nr: 53.8
+    lim: 22.7
     penalties:
-      satFat: 12.4
-      freeSugar: 8.6
+      satFat: 12.6
+      freeSugar: 8.7
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-milk ricotta"
-        pct: 39
+        pct: 40
       - name: "orange marmalade"
         pct: 20
       - name: "dark chocolate (about 60 % cacao)"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 17
+    vitC: 19
     copper: 12
     manganese: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 21.1
-    ultraProcessedPct: 19.8
+    minimallyProcessedPct: 20.7
+    ultraProcessedPct: 19.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.498
+    load: 0.366
     ratios:
       oligos: 0
-      fructose: 0.386
+      fructose: 0.255
       polyols: 0.075
       lactose: 0.073
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.154
+      excessFructose_g: 0.102
       lactose_g: 0.073
       sorbitol_g: 0
       mannitol_g: 0.015
@@ -156,7 +156,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables

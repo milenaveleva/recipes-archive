@@ -87,7 +87,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp honey
@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 655
-    energyKj: 2742
+    energyKcal: 649
+    energyKj: 2714
     protein_g: 19.9
     fat_g: 31
-    satFat_g: 7.7
-    carbs_g: 81.9
+    satFat_g: 7.9
+    carbs_g: 79.3
     fiber_g: 11.3
-    sugar_g: 18.3
-    sodium_mg: 570
-    availableCarb_g: 68.8
+    sugar_g: 18.2
+    sodium_mg: 569
+    availableCarb_g: 65.2
   glycemic:
-    gi: 48
-    gl: 33
+    gi: 49
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -137,23 +137,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 17.8
+    nrf: 17.5
     nr: 28.9
-    lim: 11.1
+    lim: 11.4
     penalties:
-      satFat: 5.9
+      satFat: 6.1
       freeSugar: 1.4
       sodium: 3.8
     coverage: 0.94
     energySources:
       - name: "whole-wheat orzo"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 16
       - name: "gorgonzola"
@@ -168,18 +168,18 @@ nutrition:
     zinc: 33
     magnesium: 31
     phosphorus: 31
-    vitK: 30
+    vitK: 29
     vitB6: 28
     thiamin: 26
     riboflavin: 24
     pantothenicAcid: 23
     folate: 21
-    iron: 18
-    vitE: 16
+    iron: 17
+    vitE: 15
     calcium: 15
     vitA: 14
   processing:
-    minimallyProcessedPct: 84.6
+    minimallyProcessedPct: 84.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,18 +187,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.826
+    load: 36.547
     ratios:
-      oligos: 1.779
+      oligos: 1.783
       fructose: 25.586
-      polyols: 10.35
+      polyols: 10.07
       lactose: 0
     perServing:
       fructan_g: 0.361
-      gos_g: 0.071
+      gos_g: 0.072
       excessFructose_g: 3.838
       lactose_g: 0
-      sorbitol_g: 2.07
+      sorbitol_g: 2.014
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -213,7 +213,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

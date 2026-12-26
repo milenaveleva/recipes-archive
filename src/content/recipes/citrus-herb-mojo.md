@@ -30,7 +30,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 25 g flat-leaf parsley, fresh, roughly chopped
@@ -92,52 +92,53 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 88
-    energyKj: 369
+    energyKj: 370
     protein_g: 0.2
     fat_g: 9.1
-    satFat_g: 1.3
+    satFat_g: 1.4
     carbs_g: 1.5
     fiber_g: 0.2
-    sugar_g: 1
+    sugar_g: 0.9
     sodium_mg: 3
-    availableCarb_g: 1.3
+    availableCarb_g: 1.4
   glycemic:
-    gi: 33
+    gi: 32
     gl: 0
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 53
   nutriScore:
     grade: C
     points: 4
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.97
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 24.4
-    nr: 33.3
-    lim: 8.8
+    nrf: 22.4
+    nr: 32.4
+    lim: 10
     penalties:
-      satFat: 7.1
+      satFat: 8.2
       freeSugar: 1.6
-      sodium: 0.2
-    coverage: 1
+      sodium: 0.1
+    coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
-        pct: 90
+        pct: 92
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 36
     vitC: 10
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -166,10 +167,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

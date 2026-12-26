@@ -133,16 +133,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2550
-    protein_g: 37.1
+    energyKcal: 637
+    energyKj: 2665
+    protein_g: 37
     fat_g: 38.3
     satFat_g: 5.9
-    carbs_g: 41
+    carbs_g: 40.9
     fiber_g: 9.6
     sugar_g: 15.8
     sodium_mg: 934
-    availableCarb_g: 31.4
+    availableCarb_g: 31.2
   glycemic:
     gi: 28
     gl: 9
@@ -163,19 +163,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 7
-    band: high
-    nrf: 47.2
-    nr: 60.1
-    lim: 12.9
+    score: 6
+    band: moderate
+    nrf: 44.9
+    nr: 57.3
+    lim: 12.4
     penalties:
-      satFat: 4.8
+      satFat: 4.6
       freeSugar: 1.4
-      sodium: 6.7
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 42
+        pct: 43
       - name: "extra-firm tofu"
         pct: 32
       - name: "canola oil"
@@ -199,11 +199,11 @@ nutrition:
     potassium: 26
     pantothenicAcid: 19
     vitC: 17
-    vitE: 15
+    vitE: 13
     niacin: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 62.6
+    minimallyProcessedPct: 62.1
     ultraProcessedPct: 0.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,16 +211,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.269
+    load: 22.274
     ratios:
-      oligos: 20.785
-      fructose: 2.968
+      oligos: 20.797
+      fructose: 2.954
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 3.064
-      gos_g: 1.754
-      excessFructose_g: 0.445
+      gos_g: 1.756
+      excessFructose_g: 0.443
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

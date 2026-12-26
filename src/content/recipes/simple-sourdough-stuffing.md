@@ -40,7 +40,7 @@ ingredients:
     item: olive oil
     grams: 128.3
     milliliters: 140.4746
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 54 g leek greens, finely chopped
@@ -124,11 +124,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 127
-    energyKj: 530
+    energyKcal: 125
+    energyKj: 521
     protein_g: 3.7
     fat_g: 7.8
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 10.8
     fiber_g: 1.7
     sugar_g: 1.6
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20.3
-    nr: 35.2
-    lim: 14.9
+    nrf: 19.3
+    nr: 34.9
+    lim: 15.6
     penalties:
-      satFat: 4.9
+      satFat: 5.4
       freeSugar: 1.5
-      sodium: 8.6
+      sodium: 8.7
     coverage: 1
     energySources:
-      - name: "whole-wheat sourdough bread"
-        pct: 45
       - name: "olive oil"
-        pct: 45
+        pct: 46
+      - name: "whole-wheat sourdough bread"
+        pct: 44
       - name: "eggs"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,25 +177,25 @@ nutrition:
     manganese: 23
     vitK: 22
     selenium: 14
-    vitE: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 52.9
-    ultraProcessedPct: 45.3
+    minimallyProcessedPct: 54.3
+    ultraProcessedPct: 43.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.88
+    load: 2.881
     ratios:
-      oligos: 1.402
+      oligos: 1.404
       fructose: 1.878
       polyols: 0.3
       lactose: 0.002
     perServing:
       fructan_g: 0.262
-      gos_g: 0.052
+      gos_g: 0.053
       excessFructose_g: 0.282
       lactose_g: 0.002
       sorbitol_g: 0
@@ -211,7 +211,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

@@ -41,7 +41,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp sweet paprika
@@ -131,12 +131,12 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 787
-    energyKj: 3291
-    protein_g: 34.5
+    energyKcal: 776
+    energyKj: 3245
+    protein_g: 33.8
     fat_g: 51.7
-    satFat_g: 13.1
-    carbs_g: 47.4
+    satFat_g: 13.3
+    carbs_g: 47.3
     fiber_g: 7
     sugar_g: 10.6
     sodium_mg: 529
@@ -156,39 +156,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 3
     band: low
-    nrf: 25.4
-    nr: 37.5
-    lim: 12
+    nrf: 23.5
+    nr: 35.8
+    lim: 12.3
     penalties:
-      satFat: 8.4
+      satFat: 8.6
       freeSugar: 0.8
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
-        pct: 26
+        pct: 25
       - name: "sunflower oil"
-        pct: 23
+        pct: 24
       - name: "quark"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 88
     manganese: 87
     selenium: 81
+    vitE: 73
     riboflavin: 39
     choline: 39
     copper: 36
     thiamin: 32
-    pantothenicAcid: 32
+    pantothenicAcid: 31
     phosphorus: 29
     vitK: 27
     zinc: 25
@@ -202,8 +202,8 @@ nutrition:
     vitA: 19
     potassium: 14
   processing:
-    minimallyProcessedPct: 71.5
-    ultraProcessedPct: 28.5
+    minimallyProcessedPct: 72.5
+    ultraProcessedPct: 27.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:

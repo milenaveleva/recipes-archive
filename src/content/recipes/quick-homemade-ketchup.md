@@ -88,8 +88,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 29
-    energyKj: 122
+    energyKcal: 32
+    energyKj: 132
     protein_g: 1
     fat_g: 0.1
     satFat_g: 0
@@ -108,25 +108,25 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 86.1
-    nr: 110.5
-    lim: 24.4
+    nrf: 79.7
+    nr: 102.2
+    lim: 22.5
     penalties:
-      satFat: 0.5
-      freeSugar: 21.9
-      sodium: 2
+      satFat: 0.4
+      freeSugar: 20.3
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "tomato paste"
@@ -134,11 +134,11 @@ nutrition:
       - name: "raw honey"
         pct: 18
       - name: "apple juice"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 23.8
+    minimallyProcessedPct: 24.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -146,18 +146,18 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.283
+    load: 3.3
     ratios:
       oligos: 0.383
       fructose: 2.954
-      polyols: 0.137
+      polyols: 0.155
       lactose: 0
     perServing:
       fructan_g: 0.074
       gos_g: 0.002
       excessFructose_g: 0.443
       lactose_g: 0
-      sorbitol_g: 0.027
+      sorbitol_g: 0.031
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

@@ -166,16 +166,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1468
+    energyKcal: 353
+    energyKj: 1476
     protein_g: 6.7
     fat_g: 21.3
     satFat_g: 5.6
-    carbs_g: 34.6
+    carbs_g: 34.5
     fiber_g: 2.3
     sugar_g: 21.4
     sodium_mg: 90
-    availableCarb_g: 32.4
+    availableCarb_g: 32.2
   glycemic:
     gi: 58
     gl: 19
@@ -198,8 +198,8 @@ nutrition:
     score: 1
     band: poor
     nrf: 5
-    nr: 24.7
-    lim: 19.7
+    nr: 24.6
+    lim: 19.6
     penalties:
       satFat: 8
       freeSugar: 10.5
@@ -211,7 +211,7 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 16
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -223,8 +223,8 @@ nutrition:
     phosphorus: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 51.7
-    ultraProcessedPct: 36.3
+    minimallyProcessedPct: 52.2
+    ultraProcessedPct: 35.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:

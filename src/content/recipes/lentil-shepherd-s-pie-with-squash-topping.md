@@ -196,19 +196,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1919
-    protein_g: 26.4
+    energyKcal: 434
+    energyKj: 1816
+    protein_g: 25.9
     fat_g: 4
     satFat_g: 0.6
-    carbs_g: 85.4
-    fiber_g: 17.6
-    sugar_g: 14.8
+    carbs_g: 82.3
+    fiber_g: 17.4
+    sugar_g: 14.5
     sodium_mg: 455
-    availableCarb_g: 67.8
+    availableCarb_g: 64.9
   glycemic:
     gi: 38
-    gl: 26
+    gl: 25
     giBand: low
     glBand: medium
     glBasis: meal
@@ -228,21 +228,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.1
-    nr: 85.3
-    lim: 5.2
+    nrf: 84.2
+    nr: 89.7
+    lim: 5.4
     penalties:
       satFat: 0.7
-      freeSugar: 0.1
-      sodium: 4.3
+      freeSugar: 0.2
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 37
+        pct: 36
       - name: "red lentils"
-        pct: 19
-      - name: "frozen peas"
-        pct: 12
+        pct: 18
+      - name: "butternut squash"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -263,30 +263,30 @@ nutrition:
     pantothenicAcid: 27
     riboflavin: 24
     vitE: 19
-    choline: 14
+    choline: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 1.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.467
+    load: 18.946
     ratios:
-      oligos: 14.167
-      fructose: 5.041
-      polyols: 7.559
+      oligos: 14.174
+      fructose: 5.045
+      polyols: 4.5
       lactose: 0
     perServing:
-      fructan_g: 2.393
-      gos_g: 0.797
-      excessFructose_g: 0.756
+      fructan_g: 2.394
+      gos_g: 0.798
+      excessFructose_g: 0.757
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 1.509
+      sorbitol_g: 0.035
+      mannitol_g: 1.765
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

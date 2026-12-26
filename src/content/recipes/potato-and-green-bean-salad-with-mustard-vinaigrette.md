@@ -60,19 +60,19 @@ ingredients:
     cooking: raw
   - raw: 4 tbsp garlic-infused olive oil
     quantity: 4
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 54
-    milliliters: 59.1472
-    fdcId: 171413
+    grams: 73
+    milliliters: 80
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: balsamic vinegar
-    grams: 32
-    milliliters: 29.5736
+    grams: 43.3
+    milliliters: 40
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
@@ -103,27 +103,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1298
-    protein_g: 5.7
-    fat_g: 19
-    satFat_g: 2.4
-    carbs_g: 31.8
-    fiber_g: 6
-    sugar_g: 6.2
+    energyKcal: 342
+    energyKj: 1433
+    protein_g: 5.4
+    fat_g: 23.7
+    satFat_g: 3.4
+    carbs_g: 29.6
+    fiber_g: 5.6
+    sugar_g: 6.3
     sodium_mg: 36
-    availableCarb_g: 25.8
+    availableCarb_g: 24
   glycemic:
     gi: 66
-    gl: 17
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 73
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -133,35 +133,35 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.4
-    nr: 44.8
-    lim: 4.4
+    nrf: 36.7
+    nr: 42
+    lim: 5.4
     penalties:
-      satFat: 3.9
+      satFat: 4.9
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 38
+        pct: 48
       - name: "baby potatoes"
-        pct: 31
+        pct: 25
       - name: "roasted walnuts"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 72
-    vitB6: 39
-    copper: 36
+    vitK: 74
+    vitB6: 42
+    copper: 37
     vitC: 35
     manganese: 29
-    vitE: 16
+    vitE: 24
     magnesium: 16
+    potassium: 16
     thiamin: 15
-    potassium: 15
     niacin: 13
     folate: 13
     iron: 13
@@ -177,16 +177,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.602
+    load: 1.783
     ratios:
       oligos: 0.81
-      fructose: 0.56
-      polyols: 0.637
+      fructose: 0.74
+      polyols: 0.638
       lactose: 0
     perServing:
       fructan_g: 0.161
       gos_g: 0.014
-      excessFructose_g: 0.084
+      excessFructose_g: 0.111
       lactose_g: 0
       sorbitol_g: 0.153
       mannitol_g: 0.102
@@ -204,7 +204,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

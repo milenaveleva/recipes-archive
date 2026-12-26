@@ -86,27 +86,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 370
-    energyKj: 1547
+    energyKcal: 368
+    energyKj: 1542
     protein_g: 6
     fat_g: 19.8
     satFat_g: 2.3
-    carbs_g: 50.4
-    fiber_g: 12.4
-    sugar_g: 30.7
+    carbs_g: 50.2
+    fiber_g: 16.6
+    sugar_g: 26.1
     sodium_mg: 40
-    availableCarb_g: 36.9
+    availableCarb_g: 32.5
   glycemic:
-    gi: 45
-    gl: 16
+    gi: 44
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 57
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -118,8 +118,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.5
-    nr: 68
+    nrf: 66.8
+    nr: 72.3
     lim: 5.5
     penalties:
       satFat: 3.2
@@ -128,11 +128,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "pecans"
-        pct: 34
+        pct: 36
       - name: "red apples"
         pct: 21
-      - name: "dried cranberries"
-        pct: 17
+      - name: "avocado"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -163,18 +163,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.15
+    load: 39.145
     ratios:
       oligos: 0.551
       fructose: 35.303
-      polyols: 2.571
+      polyols: 3.566
       lactose: 0
     perServing:
       fructan_g: 0.118
       gos_g: 0.037
       excessFructose_g: 5.295
       lactose_g: 0
-      sorbitol_g: 0.514
+      sorbitol_g: 0.713
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -182,7 +182,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

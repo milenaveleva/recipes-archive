@@ -69,7 +69,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp sunflower oil, for frying the sage
@@ -82,7 +82,7 @@ ingredients:
     milliliters: 29.5736
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.1
+    eatenFraction: 0.013
     cooking: fried
   - raw: 1 tsp chilli flakes
     group: Pantry
@@ -106,15 +106,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 558
-    energyKj: 2337
+    energyKcal: 562
+    energyKj: 2349
     protein_g: 20.9
-    fat_g: 41.5
-    satFat_g: 15
+    fat_g: 40.8
+    satFat_g: 15.2
     carbs_g: 31.6
     fiber_g: 8
     sugar_g: 22.8
-    sodium_mg: 258
+    sodium_mg: 257
     availableCarb_g: 23.6
   glycemic:
     gi: 36
@@ -137,9 +137,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.6
-    nr: 53.7
-    lim: 20.1
+    nrf: 33.2
+    nr: 53.4
+    lim: 20.2
     penalties:
       satFat: 13.5
       freeSugar: 4.7
@@ -149,7 +149,7 @@ nutrition:
       - name: "hard goat cheese"
         pct: 40
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "hazelnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,13 +157,13 @@ nutrition:
   micronutrients:
     vitK: 169
     vitC: 73
-    copper: 70
+    copper: 71
     manganese: 66
     riboflavin: 55
     calcium: 44
     phosphorus: 37
-    vitE: 34
-    vitA: 29
+    vitE: 35
+    vitA: 30
     vitB6: 25
     folate: 25
     thiamin: 24
@@ -174,7 +174,7 @@ nutrition:
     niacin: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 59.5
+    minimallyProcessedPct: 59.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -201,6 +201,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

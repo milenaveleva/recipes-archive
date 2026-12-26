@@ -21,7 +21,7 @@ ingredients:
     unit: medium
     item: strawberries
     grams: 48
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp honey
@@ -72,13 +72,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 114
-    energyKj: 476
+    energyKj: 479
     protein_g: 2.7
     fat_g: 2.3
     satFat_g: 0.3
-    carbs_g: 21.8
-    fiber_g: 2.1
-    sugar_g: 11.6
+    carbs_g: 21.9
+    fiber_g: 2.2
+    sugar_g: 11.9
     sodium_mg: 68
     availableCarb_g: 19.7
   glycemic:
@@ -96,55 +96,55 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 64.9
-    nr: 73.5
-    lim: 8.6
+    nrf: 72.9
+    nr: 81.3
+    lim: 8.5
     penalties:
       satFat: 1.4
-      freeSugar: 4.6
+      freeSugar: 4.5
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 72
+        pct: 71
       - name: "strawberries"
-        pct: 14
+        pct: 13
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 74
-    vitC: 33
+    vitC: 43
     manganese: 19
     copper: 13
     folate: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 28.1
-    ultraProcessedPct: 71.9
+    minimallyProcessedPct: 28.5
+    ultraProcessedPct: 71.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 2.764
+    load: 1.644
     ratios:
       oligos: 0.503
-      fructose: 2.513
+      fructose: 1.393
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.08
       gos_g: 0.063
-      excessFructose_g: 0.377
+      excessFructose_g: 0.209
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

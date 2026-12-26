@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 302
-    protein_g: 5.3
+    energyKcal: 66
+    energyKj: 278
+    protein_g: 5
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 14.2
-    fiber_g: 6.2
-    sugar_g: 5
+    carbs_g: 13.5
+    fiber_g: 5.9
+    sugar_g: 4.8
     sodium_mg: 20
-    availableCarb_g: 5.8
+    availableCarb_g: 5.6
   glycemic:
     gi: 26
     gl: 1
@@ -148,19 +148,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 206.7
-    nr: 208.8
-    lim: 2.2
+    nrf: 214
+    nr: 216.3
+    lim: 2.3
     penalties:
       satFat: 1
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "head cauliflower"
-        pct: 48
+        pct: 49
       - name: "green peas"
-        pct: 31
+        pct: 28
       - name: "curry powder"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,14 +188,14 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.403
+    load: 25.406
     ratios:
-      oligos: 6.202
-      fructose: 1.523
-      polyols: 20.779
+      oligos: 6.212
+      fructose: 1.52
+      polyols: 20.78
       lactose: 0
     perServing:
-      fructan_g: 1.186
+      fructan_g: 1.188
       gos_g: 0.054
       excessFructose_g: 0.228
       lactose_g: 0

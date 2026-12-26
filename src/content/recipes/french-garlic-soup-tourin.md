@@ -39,7 +39,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp whole-wheat flour
@@ -105,7 +105,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -120,11 +120,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1397
-    protein_g: 8.7
+    energyKcal: 329
+    energyKj: 1375
+    protein_g: 8.6
     fat_g: 15.1
-    satFat_g: 2.6
+    satFat_g: 2.8
     carbs_g: 41.7
     fiber_g: 4.1
     sugar_g: 3
@@ -140,7 +140,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -152,19 +152,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 26.3
-    lim: 16.3
+    nrf: 9.3
+    nr: 26.1
+    lim: 16.8
     penalties:
-      satFat: 3.8
+      satFat: 4.2
       freeSugar: 0.3
-      sodium: 12.1
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "egg yolks"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,13 +178,13 @@ nutrition:
     niacin: 19
     vitB6: 17
     manganese: 16
-    vitE: 14
     phosphorus: 14
+    vitE: 13
     choline: 12
     zinc: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 51.8
+    minimallyProcessedPct: 52.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,15 +192,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.152
+    load: 16.16
     ratios:
-      oligos: 16.088
+      oligos: 16.096
       fructose: 0.122
       polyols: 0
       lactose: 0.006
     perServing:
       fructan_g: 3.081
-      gos_g: 0.247
+      gos_g: 0.249
       excessFructose_g: 0.018
       lactose_g: 0.006
       sorbitol_g: 0
@@ -212,7 +212,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

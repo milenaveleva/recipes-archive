@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 bay leaves
@@ -122,11 +122,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1583
-    protein_g: 36.3
+    energyKcal: 362
+    energyKj: 1514
+    protein_g: 34.5
     fat_g: 21
-    satFat_g: 3.8
+    satFat_g: 4
     carbs_g: 9.6
     fiber_g: 1.8
     sugar_g: 3.9
@@ -142,31 +142,31 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 60.5
-    nr: 67.6
-    lim: 7.1
+    nrf: 61.4
+    nr: 69.1
+    lim: 7.7
     penalties:
-      satFat: 5
+      satFat: 5.6
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "fresh bluefin tuna"
-        pct: 57
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 34
       - name: "onions"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,19 +177,19 @@ nutrition:
     vitA: 94
     niacin: 82
     vitB6: 45
-    vitK: 43
+    vitK: 42
     vitD: 38
     phosphorus: 33
     thiamin: 30
     riboflavin: 30
     pantothenicAcid: 28
-    vitE: 24
+    vitE: 22
     magnesium: 21
     copper: 21
     choline: 19
     vitC: 12
-    iron: 12
     potassium: 12
+    iron: 11
     zinc: 10
   processing:
     minimallyProcessedPct: 99.5
@@ -200,9 +200,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.146
+    load: 17.147
     ratios:
-      oligos: 17.1
+      oligos: 17.102
       fructose: 0.091
       polyols: 0
       lactose: 0
@@ -217,13 +217,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -53,7 +53,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 g shallot
@@ -78,7 +78,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch freshly ground black pepper
@@ -102,19 +102,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 794
-    energyKj: 3320
-    protein_g: 15.3
-    fat_g: 52.6
-    satFat_g: 9.4
-    carbs_g: 66.8
-    fiber_g: 4.8
-    sugar_g: 2.6
-    sodium_mg: 287
-    availableCarb_g: 61.6
+    energyKcal: 773
+    energyKj: 3236
+    protein_g: 14.7
+    fat_g: 52.3
+    satFat_g: 10.2
+    carbs_g: 63.6
+    fiber_g: 4.7
+    sugar_g: 2.3
+    sodium_mg: 286
+    availableCarb_g: 58.5
   glycemic:
     gi: 68
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: meal
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
-    nr: 23.3
-    lim: 7.6
+    nrf: 15.2
+    nr: 23.4
+    lim: 8.2
     penalties:
-      satFat: 5.9
+      satFat: 6.6
       freeSugar: 0
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 53
       - name: "brown risotto rice"
-        pct: 36
+        pct: 34
       - name: "grated Parmesan"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,7 +154,7 @@ nutrition:
   micronutrients:
     manganese: 137
     pantothenicAcid: 53
-    vitE: 50
+    vitE: 49
     copper: 47
     niacin: 44
     thiamin: 36
@@ -162,11 +162,11 @@ nutrition:
     phosphorus: 34
     magnesium: 32
     riboflavin: 28
-    vitK: 25
+    vitK: 24
     zinc: 22
     calcium: 20
-    iron: 15
     vitD: 14
+    iron: 14
     potassium: 11
     folate: 10
   processing:
@@ -178,11 +178,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.295
+    load: 4.237
     ratios:
       oligos: 3.89
       fructose: 0.178
-      polyols: 0.614
+      polyols: 0.497
       lactose: 0.019
     perServing:
       fructan_g: 0.728
@@ -190,12 +190,13 @@ nutrition:
       excessFructose_g: 0.027
       lactose_g: 0.019
       sorbitol_g: 0.032
-      mannitol_g: 0.213
+      mannitol_g: 0.166
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

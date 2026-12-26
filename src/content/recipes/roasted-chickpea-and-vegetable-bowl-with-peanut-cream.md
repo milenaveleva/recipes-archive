@@ -141,7 +141,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp black pepper
@@ -194,24 +194,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 2002
-    protein_g: 21.8
-    fat_g: 26.5
+    energyKcal: 481
+    energyKj: 2012
+    protein_g: 21.6
+    fat_g: 26.3
     satFat_g: 3.4
-    carbs_g: 46.5
+    carbs_g: 44.9
     fiber_g: 11
-    sugar_g: 9.7
+    sugar_g: 9.5
     sodium_mg: 544
-    availableCarb_g: 35.3
+    availableCarb_g: 33.8
   glycemic:
     gi: 43
-    gl: 15
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: 0
@@ -226,8 +226,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.8
-    nr: 64
+    nrf: 54.4
+    nr: 63.5
     lim: 9.1
     penalties:
       satFat: 3.6
@@ -236,11 +236,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "raw peanuts"
-        pct: 46
+        pct: 48
       - name: "quinoa"
-        pct: 23
+        pct: 21
       - name: "chickpeas"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -264,27 +264,27 @@ nutrition:
     choline: 13
     selenium: 13
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.501
+    load: 4.869
     ratios:
-      oligos: 3.485
-      fructose: 1.318
-      polyols: 0.714
+      oligos: 3.489
+      fructose: 1.308
+      polyols: 1.451
       lactose: 0
     perServing:
-      fructan_g: 0.609
+      fructan_g: 0.61
       gos_g: 0.375
-      excessFructose_g: 0.198
+      excessFructose_g: 0.196
       lactose_g: 0
-      sorbitol_g: 0.159
-      mannitol_g: 0.127
+      sorbitol_g: 0.192
+      mannitol_g: 0.388
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -292,13 +292,14 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

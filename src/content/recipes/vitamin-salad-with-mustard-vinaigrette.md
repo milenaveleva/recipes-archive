@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 100 g arugula
@@ -66,8 +66,8 @@ ingredients:
     quantity: 6.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 91.3
-    fdcId: 171413
+    grams: 87.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp mustard
@@ -97,24 +97,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1112
-    protein_g: 4.4
-    fat_g: 23.3
-    satFat_g: 3.2
-    carbs_g: 12.1
-    fiber_g: 5.1
-    sugar_g: 5.3
-    sodium_mg: 134
-    availableCarb_g: 7
+    energyKcal: 263
+    energyKj: 1099
+    protein_g: 4.5
+    fat_g: 22.5
+    satFat_g: 3.5
+    carbs_g: 13.1
+    fiber_g: 5
+    sugar_g: 5.9
+    sodium_mg: 132
+    availableCarb_g: 8.1
   glycemic:
-    gi: 28
+    gi: 27
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 53
   nutriScore:
     grade: A
     points: -3
@@ -122,42 +122,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63.7
-    nr: 71.9
-    lim: 8.2
+    nrf: 67.7
+    nr: 76.5
+    lim: 8.8
     penalties:
-      satFat: 6
+      satFat: 6.6
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 76
+        pct: 75
       - name: "blanched green peas"
-        pct: 8
-      - name: "carrots"
-        pct: 5
+        pct: 7
+      - name: "cherry tomatoes"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 56
-    vitA: 45
-    vitC: 35
-    vitE: 27
+    vitK: 55
+    vitA: 49
+    vitC: 38
+    vitE: 32
     manganese: 26
     folate: 23
     magnesium: 19
     copper: 18
-    iron: 14
     potassium: 14
     thiamin: 12
+    iron: 12
     riboflavin: 11
     vitB6: 10
     calcium: 10
@@ -170,19 +170,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.207
+    load: 4.492
     ratios:
-      oligos: 3.302
+      oligos: 3.309
       fructose: 1.509
-      polyols: 0.3
+      polyols: 0.859
       lactose: 0
     perServing:
-      fructan_g: 0.612
+      fructan_g: 0.613
       gos_g: 0.049
       excessFructose_g: 0.226
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.06
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -190,9 +190,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

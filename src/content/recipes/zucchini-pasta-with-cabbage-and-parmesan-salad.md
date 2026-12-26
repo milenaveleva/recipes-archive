@@ -33,7 +33,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ garlic clove, sliced
@@ -102,7 +102,7 @@ ingredients:
     note: for the dressing
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp apple cider vinegar
@@ -125,11 +125,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 704
-    protein_g: 7.3
+    energyKcal: 169
+    energyKj: 705
+    protein_g: 7.2
     fat_g: 13.4
-    satFat_g: 3.9
+    satFat_g: 4.1
     carbs_g: 5.7
     fiber_g: 1.9
     sugar_g: 3.2
@@ -150,28 +150,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 61.5
-    lim: 19.7
+    nrf: 41.2
+    nr: 61.3
+    lim: 20.1
     penalties:
-      satFat: 11.7
+      satFat: 12.1
       freeSugar: 0
       sodium: 8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
       - name: "parmesan"
         pct: 37
       - name: "cabbage"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -182,7 +182,7 @@ nutrition:
     phosphorus: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 61.8
+    minimallyProcessedPct: 62.2
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,25 +190,25 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.516
+    load: 1.669
     ratios:
-      oligos: 0.46
+      oligos: 0.459
       fructose: 1.067
-      polyols: 0.208
-      lactose: 0.023
+      polyols: 0.305
+      lactose: 0.135
     perServing:
       fructan_g: 0.087
       gos_g: 0.005
       excessFructose_g: 0.16
-      lactose_g: 0.023
-      sorbitol_g: 0.025
-      mannitol_g: 0.017
+      lactose_g: 0.135
+      sorbitol_g: 0.034
+      mannitol_g: 0.088
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

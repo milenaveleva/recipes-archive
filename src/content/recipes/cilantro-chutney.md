@@ -89,14 +89,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 50
-    energyKj: 210
+    energyKcal: 54
+    energyKj: 227
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0
     carbs_g: 12.4
     fiber_g: 1.1
-    sugar_g: 9.2
+    sugar_g: 9.3
     sodium_mg: 14
     availableCarb_g: 11.3
   glycemic:
@@ -114,28 +114,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 7
     band: high
-    nrf: 54.9
-    nr: 91.8
-    lim: 36.9
+    nrf: 50.9
+    nr: 85.2
+    lim: 34.2
     penalties:
       satFat: 0.3
-      freeSugar: 35.4
-      sodium: 1.2
+      freeSugar: 32.9
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 64
+        pct: 65
       - name: "cilantro leaves"
-        pct: 11
-      - name: "piece fresh ginger"
-        pct: 8
+        pct: 10
+      - name: "fresh lime juice"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -152,16 +152,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.779
+    load: 4.746
     ratios:
       oligos: 2.057
-      fructose: 3.748
+      fructose: 3.715
       polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0.4
       gos_g: 0.011
-      excessFructose_g: 0.562
+      excessFructose_g: 0.557
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

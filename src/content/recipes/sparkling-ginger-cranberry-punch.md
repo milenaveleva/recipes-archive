@@ -110,8 +110,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 312
+    energyKcal: 78
+    energyKj: 328
     protein_g: 0.2
     fat_g: 0.5
     satFat_g: 0
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -11.7
-    nr: 13.6
-    lim: 25.3
+    nrf: -11.1
+    nr: 12.9
+    lim: 24
     penalties:
       satFat: 0.2
-      freeSugar: 24.5
-      sodium: 0.6
+      freeSugar: 23.3
+      sodium: 0.5
     coverage: 0.43
     energySources:
       - name: "cranberry juice"
-        pct: 58
+        pct: 56
       - name: "honey"
-        pct: 22
+        pct: 23
       - name: "red seedless grapes"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:

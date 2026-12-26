@@ -75,27 +75,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 331
+    energyKcal: 74
+    energyKj: 311
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 20.8
-    fiber_g: 2.2
-    sugar_g: 16.9
+    carbs_g: 19
+    fiber_g: 1.7
+    sugar_g: 15.8
     sodium_mg: 2
-    availableCarb_g: 18.5
+    availableCarb_g: 17.1
   glycemic:
-    gi: 57
-    gl: 11
+    gi: 58
+    gl: 10
     giBand: medium
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -106,21 +106,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.7
+    nrf: -0.9
     nr: 32.3
-    lim: 31.6
+    lim: 33.2
     penalties:
       satFat: 0.1
-      freeSugar: 31.4
+      freeSugar: 33
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 54
-      - name: "cranberries"
-        pct: 15
+        pct: 63
       - name: "red apple"
-        pct: 15
+        pct: 13
+      - name: "cranberries"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -134,18 +134,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.081
+    load: 11.234
     ratios:
       oligos: 0.028
       fructose: 10.73
-      polyols: 0.338
+      polyols: 0.49
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0
       excessFructose_g: 1.609
       lactose_g: 0
-      sorbitol_g: 0.068
+      sorbitol_g: 0.098
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -155,7 +155,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

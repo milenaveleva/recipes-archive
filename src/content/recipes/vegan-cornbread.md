@@ -103,16 +103,16 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 447
+    energyKcal: 108
+    energyKj: 453
     protein_g: 1.6
     fat_g: 3.4
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 18.4
     fiber_g: 1.3
     sugar_g: 2.9
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.4
-    nr: 24.7
-    lim: 11.2
+    nrf: 13.3
+    nr: 24.6
+    lim: 11.3
     penalties:
-      satFat: 2.4
-      freeSugar: 4.8
-      sodium: 4.1
+      satFat: 2.5
+      freeSugar: 4.7
+      sodium: 4
     coverage: 1
     energySources:
       - name: "fine yellow cornmeal"
-        pct: 35
+        pct: 34
       - name: "brown rice flour"
         pct: 31
       - name: "olive oil"
@@ -190,6 +190,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

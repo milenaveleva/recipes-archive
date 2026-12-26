@@ -118,8 +118,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1122
+    energyKcal: 274
+    energyKj: 1146
     protein_g: 5.1
     fat_g: 3.3
     satFat_g: 0.5
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.7
-    nr: 28.7
-    lim: 9
+    nrf: 19.3
+    nr: 28.1
+    lim: 8.8
     penalties:
       satFat: 0.9
-      freeSugar: 5.4
+      freeSugar: 5.3
       sodium: 2.7
     coverage: 0.79
     energySources:
       - name: "oat flour"
-        pct: 40
+        pct: 39
       - name: "tapioca starch"
-        pct: 22
+        pct: 23
       - name: "millet flour"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -177,7 +177,7 @@ nutrition:
     thiamin: 13
     zinc: 10
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -185,15 +185,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.287
+    load: 8.29
     ratios:
-      oligos: 0.991
+      oligos: 0.997
       fructose: 7.791
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.184
-      gos_g: 0.106
+      gos_g: 0.108
       excessFructose_g: 1.169
       lactose_g: 0
       sorbitol_g: 0

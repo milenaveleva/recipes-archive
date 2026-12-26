@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 egg yolks
@@ -97,15 +97,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 993
+    energyKcal: 248
+    energyKj: 1038
     protein_g: 3.1
     fat_g: 9.1
-    satFat_g: 1.5
+    satFat_g: 1.6
     carbs_g: 39.3
     fiber_g: 1.6
     sugar_g: 28.3
-    sodium_mg: 122
+    sodium_mg: 121
     availableCarb_g: 37.7
   glycemic:
     gi: 58
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10
-    nr: 18.9
-    lim: 28.9
+    nrf: -9.5
+    nr: 18.3
+    lim: 27.8
     penalties:
-      satFat: 3.3
-      freeSugar: 23.4
-      sodium: 2.2
+      satFat: 3.2
+      freeSugar: 22.4
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 43
+        pct: 45
       - name: "honey graham crackers"
-        pct: 25
+        pct: 24
       - name: "olive oil"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,8 +150,8 @@ nutrition:
     vitE: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 64.9
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 66.3
+    ultraProcessedPct: 9.3
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -177,6 +177,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

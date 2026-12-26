@@ -80,48 +80,48 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1730
+    energyKcal: 439
+    energyKj: 1836
     protein_g: 14.2
     fat_g: 12.3
     satFat_g: 1.9
-    carbs_g: 69
+    carbs_g: 72.3
     fiber_g: 8.8
-    sugar_g: 41.3
+    sugar_g: 49.6
     sodium_mg: 34
-    availableCarb_g: 60.2
+    availableCarb_g: 63.6
   glycemic:
     gi: 47
-    gl: 28
+    gl: 30
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 52
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 32
-    nr: 38.5
-    lim: 6.5
+    score: 4
+    band: low
+    nrf: 30.1
+    nr: 36.2
+    lim: 6.1
     penalties:
-      satFat: 2.2
-      freeSugar: 3.9
-      sodium: 0.4
+      satFat: 2.1
+      freeSugar: 3.6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "plant-based Greek-style yogurt"
-        pct: 40
+        pct: 41
       - name: "Medjool dates"
         pct: 32
       - name: "hemp hearts"
@@ -141,23 +141,23 @@ nutrition:
     calcium: 14
     vitB6: 13
   processing:
-    minimallyProcessedPct: 97.1
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 2.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.469
+    load: 2.476
     ratios:
-      oligos: 1.978
+      oligos: 1.985
       fructose: 0.073
       polyols: 0.901
       lactose: 0.007
     perServing:
       fructan_g: 0.225
-      gos_g: 0.326
+      gos_g: 0.328
       excessFructose_g: 0.011
       lactose_g: 0.007
       sorbitol_g: 0.18

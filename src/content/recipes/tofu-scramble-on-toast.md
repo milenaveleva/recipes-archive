@@ -25,7 +25,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp oat milk, unsweetened
@@ -74,11 +74,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1978
+    energyKcal: 481
+    energyKj: 2013
     protein_g: 30.2
     fat_g: 26.7
-    satFat_g: 4.2
+    satFat_g: 4.5
     carbs_g: 33.7
     fiber_g: 7.2
     sugar_g: 4.9
@@ -94,7 +94,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -106,19 +106,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 50.8
-    lim: 8.4
+    nrf: 41
+    nr: 49.5
+    lim: 8.5
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 1
-      sodium: 2.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 35
+        pct: 37
       - name: "slices whole-wheat bread"
-        pct: 34
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -135,7 +135,7 @@ nutrition:
     zinc: 34
     magnesium: 31
     niacin: 27
-    vitE: 25
+    vitE: 23
     riboflavin: 20
     vitB6: 20
     folate: 20
@@ -143,24 +143,24 @@ nutrition:
     choline: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 29.4
-    ultraProcessedPct: 35.5
+    minimallyProcessedPct: 29.3
+    ultraProcessedPct: 33.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.112
+    load: 6.129
     ratios:
-      oligos: 1.859
-      fructose: 5.179
+      oligos: 1.867
+      fructose: 5.192
       polyols: 0
       lactose: 0.006
     perServing:
       fructan_g: 0.227
-      gos_g: 0.327
-      excessFructose_g: 0.777
+      gos_g: 0.329
+      excessFructose_g: 0.779
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
@@ -169,12 +169,14 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

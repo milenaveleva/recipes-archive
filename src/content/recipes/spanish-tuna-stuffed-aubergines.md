@@ -66,7 +66,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -110,15 +110,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1169
-    protein_g: 18.2
+    energyKcal: 278
+    energyKj: 1163
+    protein_g: 17.9
     fat_g: 17.2
-    satFat_g: 5.7
+    satFat_g: 5.9
     carbs_g: 16.2
     fiber_g: 6.4
     sugar_g: 8.7
-    sodium_mg: 342
+    sodium_mg: 341
     availableCarb_g: 9.7
   glycemic:
     gi: 12
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 56.9
-    lim: 15.6
+    nrf: 41.5
+    nr: 57.4
+    lim: 16
     penalties:
-      satFat: 10.3
+      satFat: 10.6
       freeSugar: 0
       sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "mozzarella"
-        pct: 28
+        pct: 27
       - name: "canned tuna"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -164,11 +164,11 @@ nutrition:
     vitK: 65
     vitB12: 65
     niacin: 42
-    copper: 29
+    copper: 30
     manganese: 26
     vitB6: 25
+    vitE: 21
     riboflavin: 20
-    vitE: 19
     phosphorus: 17
     vitC: 16
     zinc: 15
@@ -181,7 +181,7 @@ nutrition:
     magnesium: 13
     thiamin: 11
   processing:
-    minimallyProcessedPct: 51.3
+    minimallyProcessedPct: 50.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -189,18 +189,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.021
+    load: 6.609
     ratios:
       oligos: 6.08
       fructose: 1.058
-      polyols: 0.825
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.156
       gos_g: 0.06
       excessFructose_g: 0.159
       lactose_g: 0
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -212,6 +212,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -180,16 +180,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1852
+    energyKcal: 462
+    energyKj: 1934
     protein_g: 16.7
     fat_g: 26.1
     satFat_g: 4.8
-    carbs_g: 43.1
-    fiber_g: 6.5
+    carbs_g: 43.7
+    fiber_g: 7.2
     sugar_g: 13
     sodium_mg: 700
-    availableCarb_g: 36.5
+    availableCarb_g: 36.6
   glycemic:
     gi: 44
     gl: 16
@@ -205,20 +205,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.5
-    nr: 51.9
-    lim: 12.4
+    nrf: 38.3
+    nr: 50.2
+    lim: 11.9
     penalties:
-      satFat: 5.4
+      satFat: 5.2
       freeSugar: 0.1
-      sodium: 6.9
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -226,7 +226,7 @@ nutrition:
       - name: "rice paper rounds"
         pct: 17
       - name: "firm tofu"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -251,7 +251,7 @@ nutrition:
     potassium: 17
     choline: 11
   processing:
-    minimallyProcessedPct: 83.9
+    minimallyProcessedPct: 83.3
     ultraProcessedPct: 0.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -259,25 +259,23 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.94
+    load: 11.83
     ratios:
-      oligos: 3.422
+      oligos: 3.425
       fructose: 9.645
-      polyols: 0.584
+      polyols: 0.472
       lactose: 0
     perServing:
       fructan_g: 0.646
-      gos_g: 0.164
+      gos_g: 0.165
       excessFructose_g: 1.447
       lactose_g: 0
-      sorbitol_g: 0.012
-      mannitol_g: 0.105
+      sorbitol_g: 0.028
+      mannitol_g: 0.161
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

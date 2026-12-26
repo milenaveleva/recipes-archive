@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 large shallots, thinly sliced
@@ -123,19 +123,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2187
-    protein_g: 21.6
+    energyKcal: 508
+    energyKj: 2127
+    protein_g: 21.3
     fat_g: 14.8
-    satFat_g: 1.9
-    carbs_g: 82.8
+    satFat_g: 2
+    carbs_g: 80.3
     fiber_g: 15.3
-    sugar_g: 11.1
+    sugar_g: 11
     sodium_mg: 69
-    availableCarb_g: 67.5
+    availableCarb_g: 64.9
   glycemic:
     gi: 49
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
@@ -155,27 +155,27 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.6
-    nr: 50.2
-    lim: 2.6
+    nrf: 48.3
+    nr: 51.1
+    lim: 2.7
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 0.2
       sodium: 0.6
-    coverage: 1
+    coverage: 0.95
     energySources:
       - name: "whole-wheat pasta"
         pct: 54
       - name: "frozen green peas"
-        pct: 16
+        pct: 14
       - name: "olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 165
     selenium: 118
-    copper: 85
+    copper: 86
     thiamin: 60
     vitC: 49
     niacin: 48
@@ -189,7 +189,7 @@ nutrition:
     riboflavin: 25
     pantothenicAcid: 19
     potassium: 14
-    vitE: 12
+    vitE: 10
   processing:
     minimallyProcessedPct: 99.1
     ultraProcessedPct: 0
@@ -199,15 +199,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.372
+    load: 25.375
     ratios:
-      oligos: 23.888
-      fructose: 2.957
+      oligos: 23.889
+      fructose: 2.96
       polyols: 0.005
       lactose: 0.007
     perServing:
       fructan_g: 4.636
-      gos_g: 0.252
+      gos_g: 0.253
       excessFructose_g: 0.444
       lactose_g: 0.007
       sorbitol_g: 0.001
@@ -216,7 +216,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

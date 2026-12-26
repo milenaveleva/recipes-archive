@@ -42,7 +42,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 168.8
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 ml plant-based cooking cream
@@ -67,11 +67,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 195
-    energyKj: 817
+    energyKcal: 208
+    energyKj: 871
     protein_g: 2.8
     fat_g: 15.6
-    satFat_g: 4.5
+    satFat_g: 4.6
     carbs_g: 14.8
     fiber_g: 1.2
     sugar_g: 0.1
@@ -87,37 +87,39 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 0.48
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 7.8
-    nr: 19.7
-    lim: 11.9
+    nrf: 7.4
+    nr: 18.8
+    lim: 11.4
     penalties:
-      satFat: 11.4
+      satFat: 11
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.4
     coverage: 0.48
     energySources:
       - name: "semisweet chocolate (50 to 60 %)"
-        pct: 44
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 29
       - name: "semisweet chocolate (50 to 65 %)"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 10
   processing:
-    minimallyProcessedPct: 39.4
-    ultraProcessedPct: 60.6
+    minimallyProcessedPct: 37.1
+    ultraProcessedPct: 62.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -142,6 +144,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

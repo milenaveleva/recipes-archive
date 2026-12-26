@@ -32,7 +32,7 @@ ingredients:
     note: 1½ tbsp for the base, 1½ tbsp for the sauce
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 125 g cream cheese
@@ -84,11 +84,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 941
-    energyKj: 3937
+    energyKcal: 951
+    energyKj: 3979
     protein_g: 16.5
     fat_g: 73.4
-    satFat_g: 22.2
+    satFat_g: 22.5
     carbs_g: 58.6
     fiber_g: 5.1
     sugar_g: 42
@@ -109,23 +109,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 0.4
+    nrf: 0.5
     nr: 21.8
     lim: 21.4
     penalties:
       satFat: 11.8
-      freeSugar: 8
+      freeSugar: 7.9
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "oat biscuits"
-        pct: 27
+        pct: 26
       - name: "cream cheese"
         pct: 23
       - name: "extra virgin olive oil"
@@ -133,7 +133,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 59
+    vitE: 62
     vitA: 29
     magnesium: 23
     vitK: 16
@@ -145,7 +145,7 @@ nutrition:
     phosphorus: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 31.1
+    minimallyProcessedPct: 32.2
     ultraProcessedPct: 15.3
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -174,6 +174,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

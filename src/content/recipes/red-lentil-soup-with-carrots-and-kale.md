@@ -116,19 +116,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1298
-    protein_g: 19.2
+    energyKcal: 291
+    energyKj: 1217
+    protein_g: 18.8
     fat_g: 2.1
     satFat_g: 0.4
-    carbs_g: 56.6
-    fiber_g: 9.9
-    sugar_g: 6.7
+    carbs_g: 54
+    fiber_g: 9.8
+    sugar_g: 6.3
     sodium_mg: 1022
-    availableCarb_g: 46.7
+    availableCarb_g: 44.2
   glycemic:
-    gi: 33
-    gl: 15
+    gi: 32
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
@@ -141,26 +141,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 58.4
-    lim: 15.7
+    nrf: 45.1
+    nr: 61.8
+    lim: 16.8
     penalties:
       satFat: 0.7
-      freeSugar: 0.7
-      sodium: 14.3
+      freeSugar: 0.8
+      sodium: 15.3
     coverage: 1
     energySources:
       - name: "red lentils"
         pct: 83
       - name: "vegetable broth"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -179,7 +179,7 @@ nutrition:
     potassium: 13
     magnesium: 11
   processing:
-    minimallyProcessedPct: 94.6
+    minimallyProcessedPct: 93.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -187,19 +187,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.837
+    load: 14.073
     ratios:
-      oligos: 13.42
+      oligos: 13.434
       fructose: 0.539
-      polyols: 0.296
+      polyols: 0.738
       lactose: 0
     perServing:
       fructan_g: 2.287
-      gos_g: 0.726
+      gos_g: 0.728
       excessFructose_g: 0.081
       lactose_g: 0
-      sorbitol_g: 0.009
-      mannitol_g: 0.05
+      sorbitol_g: 0.036
+      mannitol_g: 0.259
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -208,7 +208,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

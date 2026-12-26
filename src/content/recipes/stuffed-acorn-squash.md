@@ -46,7 +46,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 g dried cranberries, unsweetened
@@ -97,27 +97,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1201
+    energyKcal: 290
+    energyKj: 1215
     protein_g: 4.4
     fat_g: 9.9
     satFat_g: 1
-    carbs_g: 50.4
-    fiber_g: 5.7
-    sugar_g: 22.5
+    carbs_g: 50.1
+    fiber_g: 8.3
+    sugar_g: 22.6
     sodium_mg: 8
-    availableCarb_g: 44.7
+    availableCarb_g: 41.8
   glycemic:
-    gi: 40
-    gl: 18
+    gi: 39
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 28
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -129,20 +129,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.1
-    nr: 43.9
+    nrf: 36.6
+    nr: 46.4
     lim: 9.8
     penalties:
       satFat: 1.7
-      freeSugar: 8
+      freeSugar: 7.9
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "walnuts"
-        pct: 31
       - name: "acorn squash"
+        pct: 32
+      - name: "walnuts"
         pct: 30
-      - name: "dried cranberries"
+      - name: "raw honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -168,16 +168,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.854
+    load: 22.554
     ratios:
       oligos: 10.432
-      fructose: 9.193
+      fructose: 4.893
       polyols: 12.445
       lactose: 0
     perServing:
       fructan_g: 1.971
       gos_g: 0.136
-      excessFructose_g: 1.379
+      excessFructose_g: 0.734
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 2.489
@@ -188,7 +188,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

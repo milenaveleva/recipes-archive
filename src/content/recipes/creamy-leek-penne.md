@@ -77,9 +77,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -89,7 +89,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -104,24 +104,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 576
-    energyKj: 2411
-    protein_g: 19.1
-    fat_g: 26.1
-    satFat_g: 5.2
-    carbs_g: 72.4
+    energyKcal: 566
+    energyKj: 2367
+    protein_g: 19
+    fat_g: 25.4
+    satFat_g: 5.3
+    carbs_g: 69.8
     fiber_g: 8.9
-    sugar_g: 6.2
-    sodium_mg: 204
-    availableCarb_g: 63.4
+    sugar_g: 6
+    sodium_mg: 203
+    availableCarb_g: 60.9
   glycemic:
     gi: 52
-    gl: 33
+    gl: 32
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 1
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.1
-    nr: 36.3
-    lim: 6.2
+    nrf: 30
+    nr: 36.4
+    lim: 6.4
     penalties:
-      satFat: 4.5
+      satFat: 4.7
       freeSugar: 0.1
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 49
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
       - name: "plant-based cooking cream"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,9 +156,9 @@ nutrition:
   micronutrients:
     manganese: 125
     selenium: 121
-    copper: 56
-    vitK: 40
-    vitE: 34
+    copper: 57
+    vitK: 39
+    vitE: 32
     phosphorus: 31
     niacin: 30
     magnesium: 29
@@ -173,8 +173,8 @@ nutrition:
     vitC: 14
     vitA: 12
   processing:
-    minimallyProcessedPct: 79.9
-    ultraProcessedPct: 9.9
+    minimallyProcessedPct: 79.7
+    ultraProcessedPct: 10.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -205,6 +205,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

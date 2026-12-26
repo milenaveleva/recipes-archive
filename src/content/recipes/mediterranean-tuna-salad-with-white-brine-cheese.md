@@ -32,7 +32,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 789
+    energyKcal: 193
+    energyKj: 807
     protein_g: 13.8
     fat_g: 10.7
-    satFat_g: 3
-    carbs_g: 11.4
+    satFat_g: 3.1
+    carbs_g: 11.6
     fiber_g: 2.2
     sugar_g: 6.1
     sodium_mg: 445
-    availableCarb_g: 8.7
+    availableCarb_g: 8.9
   glycemic:
     gi: 10
     gl: 1
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.1
-    nr: 103.6
-    lim: 18.5
+    nrf: 83.4
+    nr: 101.8
+    lim: 18.4
     penalties:
-      satFat: 7.9
+      satFat: 8.1
       freeSugar: 0.3
-      sodium: 10.3
+      sodium: 10
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 31
       - name: "canned tuna in water"
-        pct: 23
+        pct: 22
       - name: "white brine cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,7 +170,7 @@ nutrition:
     vitB6: 28
     riboflavin: 20
     vitK: 19
-    vitE: 15
+    vitE: 16
     vitA: 14
     copper: 14
     pantothenicAcid: 13
@@ -182,7 +182,7 @@ nutrition:
     potassium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 59.3
+    minimallyProcessedPct: 60
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,11 +190,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.544
+    load: 5.37
     ratios:
       oligos: 4.742
       fructose: 1.137
-      polyols: 0.464
+      polyols: 0.116
       lactose: 0.004
     perServing:
       fructan_g: 0.894
@@ -202,12 +202,13 @@ nutrition:
       excessFructose_g: 0.171
       lactose_g: 0.004
       sorbitol_g: 0.018
-      mannitol_g: 0.075
+      mannitol_g: 0.005
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -38,7 +38,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 150
     milliliters: 162.6548
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g brown rice flour
@@ -107,11 +107,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1274
+    energyKcal: 309
+    energyKj: 1291
     protein_g: 5.7
     fat_g: 16.1
-    satFat_g: 2.7
+    satFat_g: 2.9
     carbs_g: 36.1
     fiber_g: 1.7
     sugar_g: 14
@@ -138,12 +138,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.4
-    nr: 21.5
-    lim: 15
+    nrf: 6.5
+    nr: 21.7
+    lim: 15.2
     penalties:
-      satFat: 4.4
-      freeSugar: 9
+      satFat: 4.7
+      freeSugar: 8.9
       sodium: 1.6
     coverage: 1
     energySources:
@@ -151,15 +151,15 @@ nutrition:
         pct: 36
       - name: "brown rice flour"
         pct: 20
-      - name: "gluten-free oat flour"
-        pct: 17
+      - name: "honey"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 56
     phosphorus: 20
     selenium: 20
-    vitE: 15
+    vitE: 17
     copper: 13
     thiamin: 11
     riboflavin: 10
@@ -195,9 +195,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

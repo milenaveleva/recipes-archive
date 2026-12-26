@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 50
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
   - raw: 1⅔ tbsp extra virgin olive oil
@@ -51,7 +51,7 @@ ingredients:
     item: extra virgin olive oil
     grams: 22.5
     milliliters: 24.6495956
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp honey
@@ -86,16 +86,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 462
-    protein_g: 1.4
-    fat_g: 4.5
-    satFat_g: 0.6
-    carbs_g: 17.4
-    fiber_g: 1.9
+    energyKcal: 111
+    energyKj: 463
+    protein_g: 1.3
+    fat_g: 4.4
+    satFat_g: 0.7
+    carbs_g: 16.9
+    fiber_g: 1.8
     sugar_g: 9.3
     sodium_mg: 1
-    availableCarb_g: 15.5
+    availableCarb_g: 15.1
   glycemic:
     gi: 58
     gl: 9
@@ -117,11 +117,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.8
-    nr: 24.2
-    lim: 13.4
+    nrf: 9.8
+    nr: 23.5
+    lim: 13.6
     penalties:
-      satFat: 2.9
+      satFat: 3.1
       freeSugar: 10.5
       sodium: 0
     coverage: 1
@@ -129,11 +129,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 30
       - name: "quick-cooking rolled oats"
-        pct: 29
+        pct: 26
       - name: "honey"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 18
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -143,14 +145,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.742
+    load: 2.749
     ratios:
-      oligos: 0.19
+      oligos: 0.202
       fructose: 2.647
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.031
+      fructan_g: 0.035
       gos_g: 0.026
       excessFructose_g: 0.397
       lactose_g: 0
@@ -169,7 +171,9 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
