@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 340 g aubergine, cut into 5 cm pieces
     quantity: 340
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 169228
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 384 g red lentils, dry
     quantity: 384
     unit: g
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 large yellow onion, finely diced
     quantity: 1
     unit: large
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 91000344
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic, minced
     quantity: 4
     unit: cloves
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 960 ml vegetable broth, low sodium
     quantity: 960
     unit: ml
@@ -72,6 +77,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 110 g sun-dried tomatoes in oil, drained
     group: For the sauce
     quantity: 110
@@ -82,6 +88,7 @@ ingredients:
     fdcId: 169384
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp tomato paste
     group: For the sauce
     quantity: 3
@@ -92,6 +99,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp harissa
     group: For the sauce
     quantity: 2
@@ -102,6 +110,7 @@ ingredients:
     fdcId: 82011112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 35 g kalamata olives, pitted and rinsed
     group: For the sauce
     quantity: 35
@@ -112,6 +121,7 @@ ingredients:
     fdcId: 82013131
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic
     group: For the sauce
     quantity: 4
@@ -121,6 +131,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lemon juice
     group: For the sauce
     quantity: 45
@@ -131,6 +142,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp crushed red pepper
     group: For the sauce
     quantity: 0.5
@@ -141,6 +153,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp honey
     group: For the sauce
     quantity: 1
@@ -151,6 +164,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 117 g walnuts, finely chopped
     group: Other ingredients
     quantity: 117
@@ -172,6 +186,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     group: Other ingredients
     item: black pepper
@@ -212,7 +227,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1

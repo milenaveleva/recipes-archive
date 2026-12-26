@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 720 ml low-sodium vegetable broth
     quantity: 720
     unit: ml
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp white miso
     quantity: 1
     unit: tbsp
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 81017044
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp olive oil
     quantity: 1
     unit: tbsp
@@ -81,6 +84,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp crushed red pepper flakes
     quantity: 0.5
     unit: tsp
@@ -127,6 +131,7 @@ ingredients:
     fdcId: 81006263
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper to taste
     item: black pepper to taste
     grams: 0.5
@@ -175,7 +180,7 @@ nutrition:
     aromaticAdjustment: -0.023
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.8
     nr: 59.1
     lim: 6.2

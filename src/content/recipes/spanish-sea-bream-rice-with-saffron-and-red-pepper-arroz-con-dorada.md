@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2½ tbsp extra virgin olive oil
     quantity: 2.5
     unit: tbsp

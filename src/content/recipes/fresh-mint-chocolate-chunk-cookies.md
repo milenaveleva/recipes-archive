@@ -95,14 +95,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 914
+    energyKcal: 239
+    energyKj: 1000
     protein_g: 2.3
     fat_g: 12
     satFat_g: 3.1
-    carbs_g: 28.3
-    fiber_g: 1.4
-    sugar_g: 14.8
+    carbs_g: 33.2
+    fiber_g: 1.3
+    sugar_g: 19.7
     sodium_mg: 61
     availableCarb_g: 31.8
   glycemic:
@@ -114,25 +114,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 53
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 24
     category: general
     version: "2023"
-    coverage: 0.73
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -0.4
-    nr: 18
-    lim: 18.3
+    nrf: -7.4
+    nr: 16.4
+    lim: 23.9
     penalties:
-      satFat: 7
-      freeSugar: 10.1
-      sodium: 1.2
+      satFat: 6.4
+      freeSugar: 16.4
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "semisweet chocolate chunks"
@@ -145,11 +145,14 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 25
-    vitE: 12
+    vitE: 13
   processing:
-    minimallyProcessedPct: 71.8
-    ultraProcessedPct: 28.2
-    band: minimally-processed
+    minimallyProcessedPct: 71.9
+    ultraProcessedPct: 28.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate chunks"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

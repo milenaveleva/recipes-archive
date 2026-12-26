@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 80 g shelled, unsalted pistachios
     group: Main ingredients
     quantity: 80
@@ -125,8 +126,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.3
     nr: 29.7
     lim: 12.4
@@ -157,7 +158,6 @@ nutrition:
     calcium: 39
     magnesium: 37
     zinc: 36
-    niacin: 32
     vitA: 27
     iron: 25
     riboflavin: 21

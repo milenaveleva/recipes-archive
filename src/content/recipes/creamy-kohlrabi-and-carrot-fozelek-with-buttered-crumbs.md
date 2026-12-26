@@ -183,6 +183,7 @@ nutrition:
     copper: 41
     vitA: 39
     vitE: 31
+    niacin: 24
     vitB6: 23
     thiamin: 19
     potassium: 18

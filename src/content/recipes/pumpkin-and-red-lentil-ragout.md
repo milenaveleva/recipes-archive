@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g pumpkin
     group: Main ingredients
     quantity: 400
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 168448
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 carrots
     group: Main ingredients
     quantity: 2
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 onions
     group: Main ingredients
     quantity: 2
@@ -69,6 +72,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Spices
     quantity: 2
@@ -89,6 +93,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground caraway
     group: Spices
     quantity: 1
@@ -118,6 +123,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g plant-based sour cream
     group: To serve
     quantity: 150
@@ -219,21 +225,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.264
-    estimatedShare: 0.358
+    load: 18.406
+    estimatedShare: 0.41
     ratios:
-      oligos: 17.264
+      oligos: 18.406
       fructose: 0.336
       polyols: 4.329
       lactose: 0.068
     perServing:
-      fructan_g: 2.938
-      gos_g: 0.888
+      fructan_g: 3.062
+      gos_g: 1.107
       excessFructose_g: 0.05
       lactose_g: 0.068
       sorbitol_g: 0.004
       mannitol_g: 0.866
-      total_g: 4.814
+      total_g: 5.157
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

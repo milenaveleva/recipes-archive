@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 zucchini
     group: Vegetable rice fritters
     quantity: 1

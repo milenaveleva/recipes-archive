@@ -163,6 +163,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: drained
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -224,6 +225,7 @@ nutrition:
     selenium: 148
     vitK: 98
     vitE: 83
+    niacin: 78
     vitB6: 75
     vitD: 55
     vitC: 50

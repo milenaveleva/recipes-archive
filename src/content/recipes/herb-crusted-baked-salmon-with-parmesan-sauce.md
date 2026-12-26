@@ -132,6 +132,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: drained
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1

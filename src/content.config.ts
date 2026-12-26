@@ -101,10 +101,17 @@ const ingredient = z.object({
    */
   prep: z.enum(PREPS as unknown as [Prep, ...Prep[]]).optional(),
   /**
-   * Whether the water the ingredient boiled in stays in the dish (soup, stew, grains that
-   * absorb it) or is poured off. Absent: pasta and pulses are taken as drained, everything
-   * else as kept. Drained pasta and pulses lose part of their fructans and GOS to the water
-   * (FODMAP estimate, src/core/fodmap.ts).
+   * Whether the line's cooking liquid is eaten with it or poured off.
+   *   - `kept`: the liquid is served in the dish — every ingredient of a soup, stew, curry or
+   *     braise whose liquid is eaten, and a grain, pasta or pulse cooked in the recipe's own
+   *     listed liquid (that liquid is the water line, so the food's own yield adds no water);
+   *     a water line marked `kept` counts in the Nutri-Score dish mass.
+   *   - `drained`: the liquid is poured off — soaking, blanching or pasta water, a steamer or
+   *     bain-marie; a water line marked `drained` is not part of the dish.
+   * Absent on a water line: kept. Absent on any other line: pasta and pulses are taken as
+   * drained for FODMAP, everything else as kept. Drained pasta and pulses lose part of their
+   * fructans and GOS to the water (src/core/fodmap.ts); the Nutri-Score dish mass reads the
+   * water lines (src/core/nutriscoreDish.ts).
    */
   liquid: z.enum(['kept', 'drained']).optional(),
   /**
@@ -154,21 +161,25 @@ const nutrition = z.object({
     .optional(),
   nutriScore: z
     .object({
-      grade: nutriGrade,
-      points: z.number(),
+      /** Absent when `withheld`. */
+      grade: nutriGrade.optional(),
+      points: z.number().optional(),
+      /** No grade: under 80 % of the dish's food mass reports the profiling nutrients. */
+      withheld: z.boolean().optional(),
       version: z.string().default('2023'),
+      /** The 2023 algorithm used: derived from the course and ingredients, or the recipe's `nutriCategory`. */
       category: z
         .enum(['general', 'beverage', 'fat-oil-nut-seed'])
         .default('general'),
-      /** Beverage non-nutritive-sweetener flag — a scoring input retained so an edit recomputes the same grade. */
+      /** Derived: a beverage holds a non-nutritive sweetener (polyols excluded). */
       nnsPresent: z.boolean().optional(),
-      /** Plain-water flag (beverages graded A) — retained scoring input. */
+      /** Derived: the beverage is plain water (the only beverage graded A). */
       isWater: z.boolean().optional(),
-      /** Cheese flag (protein kept past the negative cap) — retained scoring input. */
+      /** Derived: the dish is a cheese preparation (protein kept past the negative cap). */
       isCheese: z.boolean().optional(),
-      /** Red-meat flag (protein capped at 2 points, 2023 rule) — retained scoring input. */
+      /** Derived: red meat is the dish's main component (protein capped at 2 points). */
       redMeat: z.boolean().optional(),
-      /** Least-reported share (0–1) of the profiling basis behind the grade. */
+      /** Least-reported share (0–1) of the dish's food mass behind the grade. */
       coverage: z.number().optional(),
     })
     .optional(),
@@ -285,6 +296,13 @@ const recipes = defineCollection({
       course: z.string().optional(),
 
       category: z.string().optional(),
+      /**
+       * Nutri-Score 2023 category override. Absent: derived from the course and the
+       * ingredients (src/core/nutriscoreDish.ts) — a Drink is a beverage; a dish more than half
+       * nuts or seeds, or at least 80 % fats and oils without an egg emulsifier, is a fat;
+       * everything else is a general food.
+       */
+      nutriCategory: z.enum(['general', 'beverage', 'fat-oil-nut-seed']).optional(),
       /** Curated user lists this recipe belongs to. */
       lists: z.array(z.string()).default([]),
 

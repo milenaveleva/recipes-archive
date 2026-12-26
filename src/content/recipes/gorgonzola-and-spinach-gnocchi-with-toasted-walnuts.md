@@ -25,6 +25,7 @@ ingredients:
     fdcId: 82026264
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g fresh baby spinach
     quantity: 200
     unit: g
@@ -126,8 +127,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.7
     nr: 36.5
     lim: 12.8
@@ -151,6 +152,7 @@ nutrition:
     vitA: 77
     copper: 71
     vitE: 60
+    niacin: 57
     folate: 55
     magnesium: 43
     riboflavin: 35

@@ -28,6 +28,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 320 g dry whole-wheat short pasta
     group: Main ingredients
     quantity: 320
@@ -38,6 +39,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 carrot
     group: Main ingredients
     quantity: 1

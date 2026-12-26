@@ -81,6 +81,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 tbsp dried thyme
     group: Main ingredients
     quantity: 1
@@ -122,6 +123,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1

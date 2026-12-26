@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 4 tsp light corn syrup
     quantity: 4
     unit: tsp
@@ -116,8 +117,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
@@ -150,8 +151,11 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 77.2
-    ultraProcessedPct: 22.8
-    band: minimally-processed
+    ultraProcessedPct: 10.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

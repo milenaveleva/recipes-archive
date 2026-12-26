@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g feta cheese
     group: Salad
     quantity: 150
@@ -149,6 +150,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 491
@@ -181,8 +183,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.3
     nr: 38.2
     lim: 14.9

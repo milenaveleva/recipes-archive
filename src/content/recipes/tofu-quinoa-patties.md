@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g kale, chopped
     quantity: 60
     unit: g
@@ -119,7 +120,7 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -129,7 +130,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.9
     nr: 80.4
     lim: 14.5

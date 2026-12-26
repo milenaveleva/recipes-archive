@@ -44,6 +44,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g kale, finely chopped
     quantity: 200
     unit: g
@@ -166,6 +167,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 346

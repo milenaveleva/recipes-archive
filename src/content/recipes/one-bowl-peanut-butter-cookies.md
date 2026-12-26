@@ -70,17 +70,17 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: E
-    points: 25
-    category: general
+    grade: D
+    points: 17
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -0.7
     nr: 22.2

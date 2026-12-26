@@ -35,6 +35,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 cinnamon stick
     quantity: 1
     item: cinnamon stick

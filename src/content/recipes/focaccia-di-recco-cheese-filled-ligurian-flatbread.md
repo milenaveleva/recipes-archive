@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 3½ tbsp extra virgin olive oil
     group: Ingredients
     quantity: 3.5
@@ -94,8 +95,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.1
     nr: 30.8
     lim: 15.7
@@ -125,7 +126,6 @@ nutrition:
     magnesium: 27
     riboflavin: 26
     vitE: 25
-    niacin: 24
     vitB12: 24
     calcium: 20
     iron: 16

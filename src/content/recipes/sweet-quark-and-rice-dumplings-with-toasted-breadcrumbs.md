@@ -25,6 +25,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 250 g quark (túró)
     group: Quark and rice dumplings
     quantity: 250
@@ -148,10 +149,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 15.4
-    nr: 29.5
+    score: 4
+    band: low
+    nrf: 15.6
+    nr: 29.7
     lim: 14.1
     penalties:
       satFat: 5.2
@@ -174,9 +175,8 @@ nutrition:
     magnesium: 35
     copper: 35
     phosphorus: 31
-    vitE: 28
+    vitE: 29
     thiamin: 28
-    niacin: 24
     iron: 21
     zinc: 21
     riboflavin: 19
@@ -190,7 +190,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 75.3
     ultraProcessedPct: 24.7
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -65,6 +65,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: ½ tsp garlic powder
     group: Filling
     quantity: 0.5
@@ -243,7 +244,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021

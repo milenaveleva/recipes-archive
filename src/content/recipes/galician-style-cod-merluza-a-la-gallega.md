@@ -61,6 +61,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp extra virgin olive oil
     group: Galician ajada and to serve
     quantity: 4
@@ -142,8 +143,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.2
     nr: 52.7
     lim: 4.5
@@ -163,6 +164,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 122
+    niacin: 60
     vitE: 55
     vitC: 49
     vitB6: 47

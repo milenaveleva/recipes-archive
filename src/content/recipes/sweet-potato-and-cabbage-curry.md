@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169975
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 180 g sweet potato, cut into 2.5 cm cubes
     quantity: 180
     unit: g
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 120 g onion, finely chopped
     quantity: 120
     unit: g
@@ -131,6 +133,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 597
@@ -163,8 +166,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 92.1
     nr: 96.9
     lim: 4.8
@@ -193,6 +196,7 @@ nutrition:
     folate: 57
     vitE: 55
     potassium: 45
+    niacin: 37
     iron: 37
     thiamin: 35
     riboflavin: 35

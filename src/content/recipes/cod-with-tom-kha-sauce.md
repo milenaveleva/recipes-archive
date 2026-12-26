@@ -179,8 +179,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11
     nr: 40.5
     lim: 29.4
@@ -200,6 +200,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 77
+    niacin: 45
     magnesium: 28
     manganese: 28
     copper: 25

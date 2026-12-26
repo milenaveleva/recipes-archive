@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 81 g rolled oats
     quantity: 81
     unit: g
@@ -43,6 +44,7 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 ml oat milk, unsweetened
     quantity: 300
     unit: ml

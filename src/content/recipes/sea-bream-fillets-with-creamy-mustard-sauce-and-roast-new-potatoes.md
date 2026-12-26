@@ -132,7 +132,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.5
+    nrf: 35.6
     nr: 43.6
     lim: 8
     penalties:
@@ -151,8 +151,8 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 188
-    vitE: 168
-    niacin: 105
+    vitE: 169
+    niacin: 160
     vitB6: 105
     phosphorus: 62
     potassium: 51
@@ -172,7 +172,7 @@ nutrition:
     vitA: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 67.6
+    minimallyProcessedPct: 67.7
     ultraProcessedPct: 28.3
     band: highly-processed
     containsUltraProcessed: true

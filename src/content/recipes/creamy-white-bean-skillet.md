@@ -62,6 +62,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 145 g blanched almonds, soaked
     group: For the almond cheese sauce
     quantity: 145

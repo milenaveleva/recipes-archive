@@ -24,6 +24,7 @@ ingredients:
     fdcId: 93000161
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 medium shallots
     quantity: 2
     unit: medium
@@ -58,6 +59,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g vegan parmesan
     quantity: 50
     unit: g
@@ -73,6 +75,7 @@ ingredients:
     fdcId: 174091
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp honey
     quantity: 1
     unit: tsp
@@ -82,6 +85,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml water
     group: Pantry staples
     quantity: 400
@@ -93,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 294
@@ -115,21 +120,21 @@ nutrition:
     measuredGiPct: 26
   nutriScore:
     grade: A
-    points: -5
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 42.5
-    nr: 58
-    lim: 15.5
+    nrf: 54.5
+    nr: 65
+    lim: 10.5
     penalties:
       satFat: 6.7
       freeSugar: 0.8
@@ -147,6 +152,7 @@ nutrition:
   micronutrients:
     vitC: 57
     vitK: 28
+    vitA: 22
     vitE: 21
     potassium: 16
     magnesium: 13
@@ -156,7 +162,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 78.1
     ultraProcessedPct: 12.1
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan parmesan"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

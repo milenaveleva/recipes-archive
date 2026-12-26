@@ -149,6 +149,7 @@ nutrition:
     manganese: 219
     selenium: 116
     vitK: 68
+    niacin: 49
     vitE: 41
     thiamin: 35
     iron: 35
@@ -166,8 +167,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 69.6
-    ultraProcessedPct: 29.6
-    band: moderately-processed
+    ultraProcessedPct: 30.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

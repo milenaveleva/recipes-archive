@@ -44,6 +44,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
+    liquid: kept
   - raw: 250 g peeled cocktail prawns
     group: Filling
     quantity: 250
@@ -210,7 +211,7 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -220,8 +221,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.2
     nr: 38.9
     lim: 20.7

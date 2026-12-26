@@ -25,6 +25,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 160 g yellow onion, finely chopped
     group: Soup
     quantity: 160
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g celery, chopped
     group: Soup
     quantity: 100
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 cloves garlic, roughly chopped
     group: Soup
     quantity: 6
@@ -55,6 +58,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 450 g potatoes, diced
     group: Soup
     quantity: 450
@@ -65,6 +69,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp onion powder
     group: Soup
     quantity: 1
@@ -75,6 +80,7 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garlic powder
     group: Soup
     quantity: 1
@@ -85,6 +91,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp paprika
     group: Soup
     quantity: 1
@@ -95,6 +102,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dulse flakes
     group: Soup
     quantity: 1
@@ -105,6 +113,7 @@ ingredients:
     fdcId: 82020988
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp thyme, fresh
     group: Soup
     quantity: 1.5
@@ -116,6 +125,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tbsp rosemary, fresh, chopped
     group: Soup
     quantity: 0.5
@@ -127,6 +137,7 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bay leaf (optional)
     group: Soup
     quantity: 1
@@ -147,6 +158,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 145 g green peas, fresh or frozen
     group: Soup
     quantity: 145
@@ -157,6 +169,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml fresh lemon juice
     group: Soup
     quantity: 30
@@ -189,6 +202,7 @@ ingredients:
     fdcId: 84009812
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ cup arrowroot starch
     group: Creamy slurry
     quantity: 0.25
@@ -199,6 +213,7 @@ ingredients:
     fdcId: 84003983
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 323

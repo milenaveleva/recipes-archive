@@ -64,13 +64,13 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 9
-    category: general
+    grade: D
+    points: 13
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
@@ -93,8 +93,11 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 13.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 86.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

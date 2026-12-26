@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 450 g butternut squash, cut into 2.5 cm cubes
     quantity: 450
     unit: g
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 medium onion, finely diced
     quantity: 1
     unit: medium

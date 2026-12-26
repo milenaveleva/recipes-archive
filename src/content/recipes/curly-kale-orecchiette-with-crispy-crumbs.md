@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 g curly kale
     group: Pasta and sauce
     quantity: 300
@@ -185,21 +186,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.593
-    estimatedShare: 0.174
+    load: 4.15
+    estimatedShare: 0.288
     ratios:
-      oligos: 3.593
+      oligos: 4.15
       fructose: 0.462
       polyols: 0.318
       lactose: 0.023
     perServing:
-      fructan_g: 0.718
-      gos_g: 0.085
+      fructan_g: 0.858
+      gos_g: 0.112
       excessFructose_g: 0.069
       lactose_g: 0.023
       sorbitol_g: 0.064
       mannitol_g: 0
-      total_g: 0.958
+      total_g: 1.125
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

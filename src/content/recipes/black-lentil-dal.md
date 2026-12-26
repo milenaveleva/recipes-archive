@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 medium onion, diced
     quantity: 1
     unit: medium
@@ -130,6 +131,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 360 ml tomato sauce, no salt added
     quantity: 360
     unit: ml
@@ -140,6 +142,7 @@ ingredients:
     fdcId: 169074
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 70 g kale, chopped
     quantity: 70
     unit: g
@@ -149,6 +152,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 ml plant-based cooking cream
     quantity: 240
     unit: ml
@@ -158,6 +162,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 serrano pepper, seeded, minced
     group: Optional ingredients
     quantity: 1
@@ -177,6 +182,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice
     group: Optional ingredients
     quantity: 15
@@ -219,7 +225,7 @@ nutrition:
     measuredGiPct: 15
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -229,8 +235,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 72.1
     nr: 76.5
     lim: 4.4

@@ -126,7 +126,7 @@ nutrition:
     satFat_g: 1.5
     carbs_g: 18.5
     fiber_g: 1.1
-    sugar_g: 9.8
+    sugar_g: 11.7
     sodium_mg: 34
     availableCarb_g: 17.5
   glycemic:
@@ -139,25 +139,25 @@ nutrition:
     measuredGiPct: 60
   nutriScore:
     grade: E
-    points: 19
+    points: 22
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 0.2
-    nr: 18.9
-    lim: 18.7
+    nrf: -0.9
+    nr: 19
+    lim: 19.9
     penalties:
       satFat: 5.5
-      freeSugar: 12.1
+      freeSugar: 13.3
       sodium: 1.1
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 19
@@ -172,7 +172,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 86
     ultraProcessedPct: 14
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

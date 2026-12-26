@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 30 g mixed salad leaves
     group: Salad
     quantity: 30

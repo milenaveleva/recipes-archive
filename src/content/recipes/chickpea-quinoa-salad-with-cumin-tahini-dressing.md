@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 160 g quinoa, dry
     group: Salad
     quantity: 160
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 180 g tomato, diced
     group: Salad
     quantity: 180
@@ -144,7 +146,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 937
@@ -167,7 +170,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -212,7 +215,6 @@ nutrition:
     riboflavin: 43
     vitE: 39
     potassium: 39
-    niacin: 30
     choline: 28
     calcium: 16
     selenium: 15

@@ -157,6 +157,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 272
@@ -188,8 +189,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 8.5
     nr: 30.8
     lim: 22.3

@@ -81,7 +81,7 @@ nutrition:
     satFat_g: 7.5
     carbs_g: 31.5
     fiber_g: 3.4
-    sugar_g: 19.7
+    sugar_g: 19.8
     sodium_mg: 7
     availableCarb_g: 21.1
   glycemic:
@@ -103,14 +103,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 2
-    nr: 26
-    lim: 24
+    score: 3
+    band: low
+    nrf: 5.8
+    nr: 26.9
+    lim: 21.1
     penalties:
       satFat: 11.1
-      freeSugar: 11.5
+      freeSugar: 10
       sodium: 0.1
     coverage: 1
     energySources:
@@ -124,17 +124,19 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 33
-    niacin: 21
+    niacin: 28
     vitE: 20
-    magnesium: 19
-    manganese: 19
-    iron: 16
+    magnesium: 20
     riboflavin: 15
+    iron: 15
     copper: 12
   processing:
-    minimallyProcessedPct: 71.4
-    ultraProcessedPct: 28.6
-    band: minimally-processed
+    minimallyProcessedPct: 70.9
+    ultraProcessedPct: 29.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2
@@ -159,7 +161,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

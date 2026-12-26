@@ -105,6 +105,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 35 g red cabbage, shredded
     quantity: 35
     unit: g
@@ -192,7 +193,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1 tsp raw honey
     group: Sauce
     quantity: 1
@@ -224,8 +226,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1

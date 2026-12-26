@@ -27,6 +27,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic, minced
     group: For the chili
     quantity: 3
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: For the chili
     quantity: 2
@@ -55,6 +57,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp dried thyme
     group: For the chili
     quantity: 0.5
@@ -65,6 +68,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp cayenne pepper
     group: For the chili
     quantity: 0.5
@@ -75,6 +79,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp chili powder
     group: For the chili
     quantity: 1
@@ -85,6 +90,7 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garlic powder
     group: For the chili
     quantity: 1
@@ -95,6 +101,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 131 g black beans, dry
     group: For the chili
     quantity: 131
@@ -106,6 +113,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 86 g smooth peanut butter
     group: For the chili
     quantity: 86
@@ -115,6 +123,7 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     group: For the chili
     item: black pepper
@@ -170,7 +179,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025

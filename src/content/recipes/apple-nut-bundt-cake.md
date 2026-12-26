@@ -163,6 +163,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp vanilla extract
     group: Glaze
     quantity: 2
@@ -185,16 +186,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1320
-    protein_g: 3.6
+    energyKcal: 360
+    energyKj: 1506
+    protein_g: 3.5
     fat_g: 16.9
     satFat_g: 2.4
     carbs_g: 50
     fiber_g: 2.1
-    sugar_g: 19.8
+    sugar_g: 30.4
     sodium_mg: 70
-    availableCarb_g: 37.2
+    availableCarb_g: 47.8
   glycemic:
     gi: 64
     gl: 31
@@ -210,15 +211,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 2.3
-    nr: 17.9
-    lim: 15.6
+    nrf: -4.1
+    nr: 15.4
+    lim: 19.5
     penalties:
       satFat: 3.3
       freeSugar: 15.4
@@ -226,7 +227,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "brown rice flour"
         pct: 22
       - name: "sugar"
@@ -236,13 +237,14 @@ nutrition:
   micronutrients:
     manganese: 54
     vitE: 20
-    copper: 16
+    copper: 15
+    niacin: 12
     vitB6: 11
     phosphorus: 11
     thiamin: 10
   processing:
     minimallyProcessedPct: 98.5
-    ultraProcessedPct: 1.5
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

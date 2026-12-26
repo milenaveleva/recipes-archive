@@ -114,9 +114,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 728
-    protein_g: 1.3
+    energyKcal: 198
+    energyKj: 827
+    protein_g: 1.2
     fat_g: 8.6
     satFat_g: 1.3
     carbs_g: 29.5
@@ -134,22 +134,22 @@ nutrition:
     measuredGiPct: 44
   nutriScore:
     grade: D
-    points: 16
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -3.4
-    nr: 15.9
-    lim: 19.3
+    nrf: -8.1
+    nr: 14
+    lim: 22.1
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 18.4
       sodium: 0.4
     coverage: 1
@@ -163,7 +163,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 21
+    manganese: 25
     vitE: 13
   processing:
     minimallyProcessedPct: 100

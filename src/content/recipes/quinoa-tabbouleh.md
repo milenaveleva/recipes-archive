@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp extra-virgin olive oil
     group: For the dressing
     quantity: 4
@@ -141,8 +142,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1

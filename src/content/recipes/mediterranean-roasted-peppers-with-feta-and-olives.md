@@ -147,16 +147,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.033
   balance:
-    score: 9
-    band: excellent
-    nrf: 97.3
-    nr: 121.8
+    score: 8
+    band: high
+    nrf: 98.3
+    nr: 122.9
     lim: 24.5
     penalties:
       satFat: 12.4
       freeSugar: 0
       sodium: 12.1
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "feta"
         pct: 34
@@ -170,7 +170,8 @@ nutrition:
     vitC: 290
     riboflavin: 53
     vitB6: 51
-    vitE: 45
+    vitE: 49
+    niacin: 30
     vitA: 29
     manganese: 27
     vitK: 26

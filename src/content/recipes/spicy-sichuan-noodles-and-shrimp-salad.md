@@ -117,6 +117,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 680 g medium raw prawns, peeled, deveined and patted dry
     group: Noodles & Shrimp
     quantity: 680
@@ -228,8 +229,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.1
     nr: 38.9
     lim: 9.9
@@ -273,7 +274,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

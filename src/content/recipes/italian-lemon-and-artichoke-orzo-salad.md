@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g marinated artichoke hearts, drained
     group: For the salad
     quantity: 200
@@ -113,6 +114,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 550

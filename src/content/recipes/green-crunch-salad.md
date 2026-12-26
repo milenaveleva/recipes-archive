@@ -126,6 +126,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 tbsp raw honey
     group: Creamy avocado dressing
     quantity: 2

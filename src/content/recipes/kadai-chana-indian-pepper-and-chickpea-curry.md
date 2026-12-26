@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 red bell pepper
     group: Curry base and vegetables
     quantity: 1
@@ -77,6 +78,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Spices and pantry
     quantity: 1.5
@@ -97,6 +99,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     group: Spices and pantry
     quantity: 1
@@ -137,6 +140,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 10 g coriander, fresh
     group: To serve
     quantity: 10
@@ -180,7 +184,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.1
     nr: 60
     lim: 2.9

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 sprigs thyme, fresh
     quantity: 2
     unit: sprigs

@@ -71,6 +71,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Ingredients
     quantity: 1
@@ -81,6 +82,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable stock
     group: Ingredients
     quantity: 800
@@ -91,6 +93,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml plant-based cooking cream
     group: Ingredients
     quantity: 200
@@ -101,6 +104,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 sprigs tarragon, fresh
     group: Ingredients
     quantity: 2
@@ -112,6 +116,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 pinch black pepper
     group: Ingredients
     quantity: 1
@@ -122,6 +127,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 ml lemon juice, to taste
     group: Ingredients
     quantity: 10
@@ -165,8 +171,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.1
     nr: 43.8
     lim: 16.8
@@ -188,7 +194,6 @@ nutrition:
     niacin: 44
     copper: 44
     vitE: 38
-    niacin: 37
     riboflavin: 36
     pantothenicAcid: 34
     thiamin: 17

@@ -74,6 +74,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 400 g green asparagus
     group: Ingredients
     quantity: 400
@@ -156,7 +157,7 @@ nutrition:
     aromaticAdjustment: -0.022
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.9
     nr: 56.7
     lim: 6.8
@@ -178,6 +179,7 @@ nutrition:
     manganese: 128
     selenium: 126
     copper: 95
+    niacin: 81
     vitE: 73
     vitK: 72
     iron: 51

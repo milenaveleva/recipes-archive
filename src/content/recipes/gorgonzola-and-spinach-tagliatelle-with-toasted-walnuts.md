@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g baby spinach
     group: Ingredients
     quantity: 150
@@ -143,8 +144,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28
     nr: 39.2
     lim: 11.2

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 70 g red cabbage, shredded
     quantity: 70
     unit: g

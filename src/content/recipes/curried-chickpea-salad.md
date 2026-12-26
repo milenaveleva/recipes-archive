@@ -106,6 +106,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 50 g celery, finely diced
     group: For the salad
     quantity: 50

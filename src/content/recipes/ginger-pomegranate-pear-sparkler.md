@@ -23,6 +23,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 180 ml ginger-flavoured sparkling water
     quantity: 180
     unit: ml
@@ -33,6 +34,7 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
+    liquid: kept
   - raw: 5 g fresh pear, one thin slice
     quantity: 5
     unit: g

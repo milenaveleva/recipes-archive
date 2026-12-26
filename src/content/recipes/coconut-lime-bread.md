@@ -160,16 +160,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1062
-    protein_g: 2.8
+    energyKcal: 292
+    energyKj: 1221
+    protein_g: 2.7
     fat_g: 14.6
     satFat_g: 5.5
-    carbs_g: 30.1
-    fiber_g: 1.7
-    sugar_g: 15.7
+    carbs_g: 39.2
+    fiber_g: 1.6
+    sugar_g: 24.7
     sodium_mg: 46
-    availableCarb_g: 28.4
+    availableCarb_g: 37.6
   glycemic:
     gi: 64
     gl: 24
@@ -179,21 +179,21 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 77
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -4
-    nr: 19.4
-    lim: 23.4
+    nrf: -10
+    nr: 16.5
+    lim: 26.5
     penalties:
       satFat: 9.5
       freeSugar: 16.4
@@ -201,23 +201,21 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
-      - name: "brown rice flour"
-        pct: 23
-      - name: "honey"
+        pct: 27
+      - name: "sugar"
         pct: 22
       - name: "brown rice flour"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 37
+    manganese: 36
     vitE: 16
-    copper: 12
+    copper: 11
     phosphorus: 10
   processing:
     minimallyProcessedPct: 95.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 4.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

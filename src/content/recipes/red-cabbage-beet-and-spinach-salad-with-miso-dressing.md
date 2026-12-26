@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86001804
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g frozen shelled edamame
     quantity: 150
     unit: g

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 350 g peeled prawns
     quantity: 350
     unit: g
@@ -191,7 +192,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021

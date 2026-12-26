@@ -205,6 +205,7 @@ nutrition:
     vitE: 45
     vitB12: 45
     phosphorus: 39
+    niacin: 36
     manganese: 33
     zinc: 32
     calcium: 31

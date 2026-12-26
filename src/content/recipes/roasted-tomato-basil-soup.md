@@ -62,6 +62,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 360 ml vegetable broth
     quantity: 360
     unit: ml
@@ -71,6 +72,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tomato paste
     quantity: 2
     unit: tbsp
@@ -80,6 +82,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp honey
     quantity: 2
     unit: tbsp
@@ -89,6 +92,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp nutritional yeast
     quantity: 2
     unit: tbsp
@@ -98,6 +102,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g basil leaves, fresh
     quantity: 15
     unit: g
@@ -107,6 +112,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 ml oat milk, unsweetened
     group: Optional for serving
     quantity: 60
@@ -118,6 +124,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 260

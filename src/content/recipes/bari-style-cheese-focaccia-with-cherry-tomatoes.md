@@ -62,6 +62,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 3.8 g honey
     group: Potato focaccia dough
     quantity: 3.8
@@ -141,7 +142,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -151,8 +152,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.2
     nr: 36.5
     lim: 10.3

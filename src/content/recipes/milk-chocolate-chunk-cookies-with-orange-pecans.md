@@ -115,8 +115,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 973
+    energyKcal: 253
+    energyKj: 1060
     protein_g: 2.7
     fat_g: 13.5
     satFat_g: 3.2
@@ -135,24 +135,24 @@ nutrition:
     measuredGiPct: 52
   nutriScore:
     grade: E
-    points: 20
+    points: 22
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -0.1
-    nr: 19
-    lim: 19.2
+    nrf: -4.1
+    nr: 17.3
+    lim: 21.4
     penalties:
-      satFat: 6.9
-      freeSugar: 11
-      sodium: 1.3
+      satFat: 6.3
+      freeSugar: 14
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -170,7 +170,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 80.2
     ultraProcessedPct: 19.8
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "milk chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 91000344
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 large red bell peppers, cored
     quantity: 2
     unit: large
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 small plum tomatoes
     quantity: 6
     unit: small
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 6 large cloves garlic
     quantity: 6
     unit: large
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 720 ml low-sodium vegetable broth
     quantity: 720
     unit: ml
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tomato paste
     quantity: 2
     unit: tbsp
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 1/2 tsp smoked paprika
     quantity: 1.5
     unit: tsp
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -87,6 +94,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     quantity: 1
     unit: tsp
@@ -96,6 +104,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 large bay leaf
     quantity: 1
     unit: large
@@ -113,6 +122,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -129,6 +139,7 @@ ingredients:
     fdcId: 82020906
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp nutritional yeast
     group: Tofu or Chickpea Cream
     quantity: 3
@@ -139,6 +150,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lemon juice
     group: Tofu or Chickpea Cream
     quantity: 45
@@ -159,6 +171,7 @@ ingredients:
     fdcId: 81017044
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 339
@@ -181,7 +194,7 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -191,8 +204,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 106.7
     nr: 111.8
     lim: 5.1

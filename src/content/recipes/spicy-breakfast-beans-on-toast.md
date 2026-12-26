@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 shallots
     quantity: 2
     item: shallots

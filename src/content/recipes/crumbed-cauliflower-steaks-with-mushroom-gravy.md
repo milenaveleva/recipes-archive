@@ -84,6 +84,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 120 g mixed leafy greens, to serve
     group: Cauliflower
     quantity: 120
@@ -209,7 +210,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.2
     nr: 66.9
     lim: 6.7

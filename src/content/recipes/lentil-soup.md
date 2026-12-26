@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g onion
     group: Ingredients
     quantity: 100
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: Ingredients
     quantity: 2
@@ -81,6 +83,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 233
@@ -113,8 +116,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.9
     nr: 41.4
     lim: 17.5
@@ -157,21 +160,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.066
-    estimatedShare: 0.502
+    load: 10.824
+    estimatedShare: 0.548
     ratios:
-      oligos: 10.066
+      oligos: 10.824
       fructose: 0.92
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.73
-      gos_g: 0.511
+      fructan_g: 1.812
+      gos_g: 0.656
       excessFructose_g: 0.138
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.379
+      total_g: 2.606
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

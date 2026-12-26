@@ -121,8 +121,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.8
     nr: 22.6
     lim: 11.7
@@ -142,6 +142,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 72
+    niacin: 38
     vitE: 33
     selenium: 32
     iron: 30
@@ -158,7 +159,7 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 70.2
-    ultraProcessedPct: 22.4
+    ultraProcessedPct: 22.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

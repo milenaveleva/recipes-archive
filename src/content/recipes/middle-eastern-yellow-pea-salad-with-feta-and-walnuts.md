@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84006543
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 cucumber
     group: Salad and vegetables
     quantity: 1
@@ -178,8 +179,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.3
     nr: 38.7
     lim: 11.3
@@ -217,7 +218,6 @@ nutrition:
     vitE: 51
     potassium: 41
     calcium: 40
-    niacin: 39
     vitA: 22
     choline: 11
   processing:

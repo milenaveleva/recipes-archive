@@ -86,6 +86,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 tsp apple cider vinegar
     group: Pizza Dough
     quantity: 2
@@ -138,7 +139,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 609
-    energyKj: 2548
+    energyKj: 2549
     protein_g: 22.5
     fat_g: 20.9
     satFat_g: 7.9
@@ -157,7 +158,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -168,7 +169,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.3
+    nrf: 35.2
     nr: 46
     lim: 10.8
     penalties:
@@ -212,7 +213,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "tomato sauce"
+      - "low-FODMAP tomato sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

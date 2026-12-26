@@ -89,7 +89,7 @@ nutrition:
     satFat_g: 4.9
     carbs_g: 35.8
     fiber_g: 5.4
-    sugar_g: 15.4
+    sugar_g: 25.5
     sodium_mg: 266
     availableCarb_g: 30.4
   glycemic:
@@ -101,26 +101,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 46
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 29.7
-    nr: 47.7
-    lim: 18
+    score: 5
+    band: moderate
+    nrf: 25.8
+    nr: 47.9
+    lim: 22.1
     penalties:
       satFat: 6.5
-      freeSugar: 8.5
+      freeSugar: 12.5
       sodium: 3
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "almond flour"
         pct: 34
@@ -136,14 +136,19 @@ nutrition:
     magnesium: 33
     phosphorus: 32
     manganese: 31
+    niacin: 28
     calcium: 24
     iron: 16
     riboflavin: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 71.1
-    ultraProcessedPct: 28.9
-    band: minimally-processed
+    minimallyProcessedPct: 56.5
+    ultraProcessedPct: 40.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whey protein powder"
+      - "semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

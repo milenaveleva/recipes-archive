@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g wonton wrappers
     quantity: 200
     unit: g
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 172802
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g Chinese cabbage
     quantity: 150
     unit: g
@@ -41,6 +43,7 @@ ingredients:
     fdcId: 169979
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 spring onions
     quantity: 3
     item: spring onions
@@ -48,6 +51,7 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     quantity: 3
     unit: cloves
@@ -56,6 +60,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g ginger
     quantity: 15
     unit: g
@@ -64,6 +69,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp low-sodium soy sauce
     quantity: 2
     unit: tbsp
@@ -73,6 +79,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sesame oil
     quantity: 1
     unit: tbsp
@@ -82,6 +89,7 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1200 ml vegetable broth
     quantity: 1200
     unit: ml
@@ -91,6 +99,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -100,6 +109,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 261

@@ -126,6 +126,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 238
@@ -157,8 +158,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.6
     nr: 28.1
     lim: 16.5

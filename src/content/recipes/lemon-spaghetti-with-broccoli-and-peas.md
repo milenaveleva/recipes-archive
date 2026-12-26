@@ -22,6 +22,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp lemon zest
     group: Ingredients
     quantity: 1

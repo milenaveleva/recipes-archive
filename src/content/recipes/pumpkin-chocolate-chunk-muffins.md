@@ -102,7 +102,7 @@ nutrition:
     satFat_g: 2.9
     carbs_g: 41
     fiber_g: 1.7
-    sugar_g: 18.1
+    sugar_g: 23.7
     sodium_mg: 120
     availableCarb_g: 39.3
   glycemic:
@@ -115,25 +115,25 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: D
-    points: 14
+    points: 18
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 3.9
-    nr: 21.7
-    lim: 17.9
+    score: 3
+    band: low
+    nrf: 1.4
+    nr: 21.9
+    lim: 20.5
     penalties:
       satFat: 5.3
-      freeSugar: 10.6
+      freeSugar: 13.2
       sodium: 1.9
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 25
@@ -150,7 +150,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 70.1
     ultraProcessedPct: 20.4
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate chunks"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

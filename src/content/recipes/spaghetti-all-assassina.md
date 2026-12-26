@@ -127,8 +127,8 @@ nutrition:
     selenium: 116
     manganese: 116
     copper: 66
+    niacin: 52
     vitE: 43
-    niacin: 38
     magnesium: 30
     vitB6: 27
     thiamin: 25

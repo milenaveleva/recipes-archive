@@ -173,6 +173,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: pepper to taste
     group: Green Goddess Dressing
     item: pepper to taste
@@ -240,6 +241,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 296
@@ -262,7 +264,7 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1

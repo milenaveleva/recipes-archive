@@ -163,16 +163,16 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: E
-    points: 24
+    points: 26
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -9.2
     nr: 18.6
@@ -196,8 +196,11 @@ nutrition:
     manganese: 14
   processing:
     minimallyProcessedPct: 77.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 20.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lactose-free cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

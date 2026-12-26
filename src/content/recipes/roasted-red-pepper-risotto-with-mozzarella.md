@@ -32,6 +32,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable stock
     quantity: 1
     unit: l
@@ -41,6 +42,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable stock
     quantity: 100
     unit: ml
@@ -50,6 +52,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     quantity: 1
     unit: tbsp
@@ -59,6 +62,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     quantity: 1
     item: onion
@@ -102,6 +106,7 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 125 g mozzarella
     quantity: 125
     unit: g
@@ -127,6 +132,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 584
@@ -160,7 +166,7 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50
     nr: 63.4
     lim: 13.4
@@ -189,7 +195,6 @@ nutrition:
     thiamin: 34
     vitA: 33
     phosphorus: 33
-    niacin: 31
     pantothenicAcid: 31
     zinc: 30
     riboflavin: 29

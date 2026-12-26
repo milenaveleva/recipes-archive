@@ -71,6 +71,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 262
@@ -93,7 +94,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -102,8 +103,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.3
     nr: 36.3
     lim: 26
@@ -132,8 +133,8 @@ nutrition:
     riboflavin: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 42.3
-    ultraProcessedPct: 57.7
+    minimallyProcessedPct: 42.8
+    ultraProcessedPct: 57.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

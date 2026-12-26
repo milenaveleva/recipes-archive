@@ -171,8 +171,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21
     nr: 43.2
     lim: 22.2
@@ -192,6 +192,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 36
+    niacin: 29
     manganese: 25
     vitA: 22
     calcium: 21
@@ -206,10 +207,9 @@ nutrition:
     thiamin: 14
     vitB6: 14
     selenium: 14
-    niacin: 13
   processing:
-    minimallyProcessedPct: 32.8
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 29.4
+    ultraProcessedPct: 19
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -105,15 +105,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 924
+    energyKcal: 250
+    energyKj: 1047
     protein_g: 3.6
     fat_g: 9
     satFat_g: 1.5
     carbs_g: 39.5
     fiber_g: 1.4
     sugar_g: 20.4
-    sodium_mg: 153
+    sodium_mg: 152
     availableCarb_g: 38.1
   glycemic:
     gi: 64
@@ -125,24 +125,24 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 5.8
-    nr: 22.7
-    lim: 16.9
+    nrf: -0.8
+    nr: 19.7
+    lim: 20.5
     penalties:
-      satFat: 3.4
-      freeSugar: 10.4
-      sodium: 3
+      satFat: 3
+      freeSugar: 14.8
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -155,8 +155,9 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 43
-    phosphorus: 15
     vitE: 14
+    phosphorus: 14
+    niacin: 12
     vitB6: 10
   processing:
     minimallyProcessedPct: 97.6

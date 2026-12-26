@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: drained
   - raw: 1 tbsp citric acid
     quantity: 1
     unit: tbsp
@@ -67,9 +68,9 @@ nutrition:
     sodium_mg: 0
     availableCarb_g: 0
   nutriScore:
-    grade: E
-    points: 20
-    category: general
+    grade: B
+    points: 0
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -77,8 +78,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 8.9
     nr: 16.7
     lim: 7.8
@@ -91,7 +92,7 @@ nutrition:
       - name: "extra-virgin olive oil"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 10
   processing:

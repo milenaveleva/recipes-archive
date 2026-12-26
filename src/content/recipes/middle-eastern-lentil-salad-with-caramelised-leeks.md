@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 leeks (about 300 g trimmed)
     group: Salad base
     quantity: 2
@@ -171,8 +172,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.3
     nr: 40.6
     lim: 11.4

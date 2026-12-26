@@ -62,6 +62,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 1 lemon, scrubbed and quartered lengthwise
     quantity: 1
     item: lemon
@@ -153,6 +154,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 22
+    niacin: 15
     iron: 10
   processing:
     minimallyProcessedPct: 99.9

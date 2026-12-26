@@ -25,6 +25,7 @@ ingredients:
     fdcId: 82015039
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 450 ml vegetable broth
     group: Main ingredients
     quantity: 450
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 leek
     group: Main ingredients
     quantity: 1
@@ -53,6 +55,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: Main ingredients
     quantity: 2
@@ -149,15 +152,15 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 4
-    band: low
-    nrf: 26.6
-    nr: 35.2
+    score: 6
+    band: moderate
+    nrf: 40.5
+    nr: 49.2
     lim: 8.7
     penalties:
       satFat: 3.7
@@ -174,7 +177,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 36
+    vitC: 41
+    vitE: 39
     vitB6: 28
     niacin: 26
     pantothenicAcid: 24
@@ -189,8 +193,12 @@ nutrition:
     potassium: 13
   processing:
     minimallyProcessedPct: 29.8
-    ultraProcessedPct: 27.2
-    band: moderately-processed
+    ultraProcessedPct: 28.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

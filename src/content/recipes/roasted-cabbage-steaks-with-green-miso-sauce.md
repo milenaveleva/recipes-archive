@@ -200,6 +200,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 Medjool date, pitted
     group: Optional for the Green Miso Sauce
     quantity: 1
@@ -236,7 +237,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.018

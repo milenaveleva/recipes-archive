@@ -98,6 +98,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 16 g chives, fresh, chopped
     quantity: 16
     unit: g

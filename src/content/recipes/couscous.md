@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -44,6 +45,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 252
@@ -75,8 +77,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.7
     nr: 19.9
     lim: 1.2

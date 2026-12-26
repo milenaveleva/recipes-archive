@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 300 g broccoli florets
     group: Pasta and vegetables
     quantity: 300
@@ -173,7 +174,6 @@ nutrition:
     phosphorus: 58
     vitE: 53
     zinc: 51
-    niacin: 46
     riboflavin: 44
     magnesium: 43
     calcium: 41

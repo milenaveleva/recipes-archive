@@ -42,6 +42,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 170 g portobello mushrooms, thinly chopped
     quantity: 170
     unit: g

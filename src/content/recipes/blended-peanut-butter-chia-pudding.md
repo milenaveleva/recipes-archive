@@ -86,12 +86,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16
     nr: 32.2
     lim: 16.1
@@ -111,9 +111,9 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 60
+    niacin: 30
     copper: 30
     riboflavin: 23
-    niacin: 23
     magnesium: 18
     vitE: 13
     zinc: 13

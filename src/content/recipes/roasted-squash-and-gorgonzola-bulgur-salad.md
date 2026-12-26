@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g winter squash, peeled and seeded
     group: Salad
     quantity: 500
@@ -113,6 +114,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 675
@@ -140,7 +142,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:

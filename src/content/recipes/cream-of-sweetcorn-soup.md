@@ -44,6 +44,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 350 g sweetcorn kernels (frozen)
     group: Ingredients
     quantity: 350
@@ -54,6 +55,7 @@ ingredients:
     fdcId: 83130622
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp ground nutmeg
     group: Ingredients
     quantity: 0.25
@@ -64,6 +66,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     group: Ingredients
     quantity: 1
@@ -82,6 +85,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 600 ml water
     group: Ingredients
     quantity: 600
@@ -93,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 184
@@ -115,7 +120,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

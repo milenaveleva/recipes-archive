@@ -165,7 +165,6 @@ nutrition:
     potassium: 23
     manganese: 19
     vitE: 18
-    niacin: 18
     thiamin: 15
     magnesium: 15
     iron: 13

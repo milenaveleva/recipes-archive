@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 500 g butternut squash
     quantity: 500
     unit: g
@@ -118,8 +119,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.3
     nr: 53.2
     lim: 5.9
@@ -144,7 +145,6 @@ nutrition:
     niacin: 57
     copper: 55
     vitE: 45
-    niacin: 37
     magnesium: 34
     phosphorus: 32
     thiamin: 28

@@ -115,6 +115,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tsp alcohol-free vanilla extract
     group: Ice cream
     quantity: 1
@@ -156,8 +157,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 8
     nr: 24.3
     lim: 16.3
@@ -184,6 +185,7 @@ nutrition:
     vitB6: 23
     magnesium: 23
     thiamin: 21
+    niacin: 16
     zinc: 16
     iron: 14
     pantothenicAcid: 13

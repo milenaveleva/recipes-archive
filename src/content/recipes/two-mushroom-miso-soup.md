@@ -24,6 +24,7 @@ ingredients:
     fdcId: 168436
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium carrot, peeled and diced
     quantity: 1
     unit: medium
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium parsnip, peeled and diced
     quantity: 1
     unit: medium
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 84006328
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g celeriac, peeled and diced
     quantity: 400
     unit: g
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp olive oil
     quantity: 2
     unit: tbsp
@@ -68,6 +72,7 @@ ingredients:
     fdcId: 168580
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 sheet kombu
     quantity: 1
     item: sheet kombu
@@ -136,7 +141,7 @@ nutrition:
     measuredGiPct: 21
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 1

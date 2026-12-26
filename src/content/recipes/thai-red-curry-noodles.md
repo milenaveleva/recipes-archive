@@ -26,6 +26,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 400 ml reduced-fat coconut milk
     quantity: 400
     unit: ml
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 ml vegetable broth
     quantity: 60
     unit: ml
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp smooth peanut butter
     quantity: 3
     unit: tbsp
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp Thai red curry paste
     quantity: 3
     unit: tbsp
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 9000135
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp honey
     quantity: 1
     unit: tbsp
@@ -71,6 +76,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice
     quantity: 15
     unit: ml
@@ -80,6 +86,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 g minced fresh ginger
     quantity: 6
     unit: g
@@ -88,6 +95,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic, minced
     quantity: 2
     unit: cloves
@@ -97,6 +105,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp chopped peanuts, to serve
     quantity: 2
     unit: tbsp

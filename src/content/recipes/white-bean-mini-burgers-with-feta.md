@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 eggs
     group: Main ingredients
     quantity: 2

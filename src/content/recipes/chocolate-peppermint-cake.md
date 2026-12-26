@@ -189,15 +189,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 975
-    protein_g: 2.8
+    energyKcal: 264
+    energyKj: 1106
+    protein_g: 2.7
     fat_g: 12
     satFat_g: 2.6
     carbs_g: 37.9
     fiber_g: 1.6
-    sugar_g: 21.4
-    sodium_mg: 60
+    sugar_g: 23.8
+    sodium_mg: 59
     availableCarb_g: 36.3
   glycemic:
     gi: 64
@@ -209,25 +209,25 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 1.7
-    nr: 20.7
-    lim: 19
+    nrf: -5.3
+    nr: 18.2
+    lim: 23.5
     penalties:
       satFat: 4.8
-      freeSugar: 16.9
+      freeSugar: 17.7
       sodium: 1
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "sugar"
         pct: 29
@@ -241,10 +241,15 @@ nutrition:
     manganese: 32
     copper: 19
     vitE: 16
+    magnesium: 10
   processing:
     minimallyProcessedPct: 87.8
-    ultraProcessedPct: 12.2
-    band: minimally-processed
+    ultraProcessedPct: 11.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

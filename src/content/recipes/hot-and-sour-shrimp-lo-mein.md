@@ -128,6 +128,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 g wide brown rice noodles, dry
     group: Noodles & Vegetables
     quantity: 480
@@ -139,6 +140,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 3 tbsp garlic-infused olive oil
     group: Noodles & Vegetables
     quantity: 3
@@ -263,7 +265,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
       - "sambal oelek"
     method: NOVA (energy-weighted)
   fodmap:

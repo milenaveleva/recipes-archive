@@ -24,6 +24,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 aubergine
     group: Lentil and vegetable stew
     quantity: 1
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 169228
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 carrots
     group: Lentil and vegetable stew
     quantity: 2
@@ -40,6 +42,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Lentil and vegetable stew
     quantity: 400
@@ -49,6 +52,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Lentil and vegetable stew
     quantity: 1
@@ -96,6 +100,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and oil
     quantity: 2
@@ -156,6 +161,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g coriander, fresh
     group: To serve
     quantity: 20
@@ -188,7 +194,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -246,21 +252,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.264
-    estimatedShare: 0.365
+    load: 11.216
+    estimatedShare: 0.434
     ratios:
-      oligos: 10.264
+      oligos: 11.216
       fructose: 2.186
       polyols: 0.414
       lactose: 0
     perServing:
-      fructan_g: 1.69
-      gos_g: 0.665
+      fructan_g: 1.793
+      gos_g: 0.848
       excessFructose_g: 0.328
       lactose_g: 0
       sorbitol_g: 0.083
       mannitol_g: 0.08
-      total_g: 2.846
+      total_g: 3.132
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

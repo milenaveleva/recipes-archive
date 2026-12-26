@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 fennel bulbs
     group: Main ingredients
     quantity: 2
@@ -142,8 +143,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.5
     nr: 34.5
     lim: 8
@@ -166,8 +167,8 @@ nutrition:
     selenium: 115
     vitK: 79
     copper: 62
+    niacin: 53
     vitE: 38
-    niacin: 35
     magnesium: 30
     zinc: 29
     phosphorus: 27

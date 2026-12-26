@@ -106,6 +106,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 219
@@ -114,33 +115,33 @@ nutrition:
     fat_g: 13.1
     satFat_g: 1.4
     carbs_g: 21.2
-    fiber_g: 1.4
+    fiber_g: 3
     sugar_g: 9.5
     sodium_mg: 4
-    availableCarb_g: 19.8
+    availableCarb_g: 18.9
   glycemic:
-    gi: 54
+    gi: 56
     gl: 11
-    giBand: low
+    giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 52
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 23.3
-    nr: 34.2
+    score: 5
+    band: moderate
+    nrf: 25.8
+    nr: 36.8
     lim: 11
     penalties:
       satFat: 3.2

@@ -115,8 +115,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1120
+    energyKcal: 282
+    energyKj: 1181
     protein_g: 6.9
     fat_g: 14.1
     satFat_g: 4.1
@@ -144,11 +144,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 11.8
-    nr: 27
-    lim: 15.2
+    score: 4
+    band: low
+    nrf: 8.7
+    nr: 25.6
+    lim: 16.8
     penalties:
       satFat: 7.2
       freeSugar: 6.3
@@ -166,9 +166,9 @@ nutrition:
   micronutrients:
     manganese: 55
     phosphorus: 19
-    niacin: 17
     copper: 17
     vitE: 16
+    niacin: 16
     vitB6: 13
     zinc: 12
     calcium: 11
@@ -178,8 +178,11 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 80.5
-    ultraProcessedPct: 3.2
-    band: minimally-processed
+    ultraProcessedPct: 16.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "smoked gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

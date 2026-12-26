@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 50 g parmesan, grated
     group: For the rice balls
     quantity: 50

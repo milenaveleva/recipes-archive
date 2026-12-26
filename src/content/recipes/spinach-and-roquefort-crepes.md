@@ -171,8 +171,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.4
     nr: 66.7
     lim: 18.3
@@ -208,15 +208,15 @@ nutrition:
     vitB6: 38
     iron: 37
     vitC: 36
-    niacin: 35
     thiamin: 33
     potassium: 28
     vitB12: 23
     choline: 21
   processing:
     minimallyProcessedPct: 63
-    ultraProcessedPct: 5.8
-    band: moderately-processed
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

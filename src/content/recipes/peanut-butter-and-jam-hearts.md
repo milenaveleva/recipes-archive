@@ -103,17 +103,17 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 46
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -0.5
     nr: 18
@@ -138,8 +138,11 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 86.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 13.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

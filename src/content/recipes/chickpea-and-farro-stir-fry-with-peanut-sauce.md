@@ -26,6 +26,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 86 g chickpeas, dry
     quantity: 86
     unit: g
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 pinch five-spice powder
     quantity: 1
     unit: pinch

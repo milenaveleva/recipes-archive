@@ -66,6 +66,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 6 tbsp extra virgin olive oil
     quantity: 6
     unit: tbsp
@@ -139,7 +140,6 @@ nutrition:
     niacin: 33
     copper: 32
     vitC: 31
-    niacin: 23
     vitE: 21
     thiamin: 21
     pantothenicAcid: 20

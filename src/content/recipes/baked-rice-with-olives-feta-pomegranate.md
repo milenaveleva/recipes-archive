@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 370 g brown basmati rice
     group: Rice
     quantity: 370
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     group: Rice
     quantity: 3
@@ -156,7 +158,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -166,8 +168,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 8.9
     nr: 23.6
     lim: 14.7
@@ -188,6 +190,7 @@ nutrition:
   micronutrients:
     manganese: 29
     copper: 25
+    niacin: 22
     vitE: 16
     vitK: 16
     selenium: 15

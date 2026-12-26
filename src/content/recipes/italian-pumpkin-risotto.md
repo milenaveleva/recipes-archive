@@ -58,6 +58,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.2 l vegetable stock
     quantity: 1.2
     unit: l
@@ -67,6 +68,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 g pumpkin, peeled and diced, for the purée
     quantity: 300
     unit: g
@@ -76,6 +78,7 @@ ingredients:
     fdcId: 168448
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.5 tbsp extra virgin olive oil
     quantity: 1.5
     unit: tbsp
@@ -127,8 +130,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.3
     nr: 41.4
     lim: 16.2
@@ -167,7 +170,7 @@ nutrition:
     selenium: 12
   processing:
     minimallyProcessedPct: 78.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

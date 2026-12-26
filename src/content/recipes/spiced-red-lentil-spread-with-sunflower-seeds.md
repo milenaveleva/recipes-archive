@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 20 g sunflower seeds
     quantity: 20
     unit: g

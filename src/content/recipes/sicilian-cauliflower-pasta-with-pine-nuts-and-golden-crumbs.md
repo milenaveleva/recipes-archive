@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 500 g cauliflower
     group: Pasta and vegetables
     quantity: 500

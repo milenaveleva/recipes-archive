@@ -35,6 +35,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml vegetable broth
     quantity: 200
     unit: ml
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g green peas, blanched and puréed
     quantity: 100
     unit: g
@@ -68,6 +70,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 clove garlic
     quantity: 1
     unit: clove
@@ -76,6 +79,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: pea shoots
     item: pea shoots
     grams: 15
@@ -104,6 +108,7 @@ ingredients:
     fdcId: 173431
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 8½ tbsp extra virgin olive oil
     quantity: 8.5
     unit: tbsp
@@ -112,6 +117,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2-3 l vegetable broth
     quantity: 2
     quantity2: 3
@@ -122,6 +128,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: a few sprigs fresh dill
     item: a few sprigs fresh dill
     grams: 3
@@ -144,6 +151,7 @@ ingredients:
     fdcId: 94402918
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -151,6 +159,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 934
@@ -183,8 +192,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17
     nr: 34.4
     lim: 17.4
@@ -206,7 +215,6 @@ nutrition:
     manganese: 147
     niacin: 124
     vitB12: 105
-    niacin: 87
     vitE: 76
     vitB6: 69
     thiamin: 59

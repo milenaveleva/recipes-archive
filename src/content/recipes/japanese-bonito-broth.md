@@ -35,6 +35,7 @@ ingredients:
     fdcId: 88782600
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 960 ml water
     quantity: 960
     unit: ml
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 4

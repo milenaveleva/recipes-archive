@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 3 shallots
     group: Ingredients
     quantity: 3
@@ -61,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp lemon juice
     group: Ingredients
     quantity: 1.5
@@ -71,6 +73,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable stock
     group: Ingredients
     quantity: 800
@@ -81,6 +84,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Ingredients
     quantity: 150
@@ -91,6 +95,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 ml lukewarm water, for soaking the mushrooms
     group: Ingredients
     quantity: 150
@@ -103,6 +108,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp extra virgin olive oil
     group: Spices and pantry
     quantity: 4
@@ -132,6 +138,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -142,6 +149,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh
     group: To serve
     quantity: 15
@@ -184,8 +192,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.8
     nr: 44.3
     lim: 16.6
@@ -209,8 +217,8 @@ nutrition:
     vitK: 61
     pantothenicAcid: 55
     riboflavin: 54
+    niacin: 41
     vitE: 34
-    niacin: 34
     manganese: 25
     zinc: 20
     vitB6: 19

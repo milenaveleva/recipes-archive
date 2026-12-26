@@ -138,10 +138,10 @@ nutrition:
     potassium: 25
     thiamin: 21
     vitE: 20
+    niacin: 19
     riboflavin: 17
     magnesium: 15
     phosphorus: 14
-    niacin: 13
     iron: 11
     zinc: 11
     vitK: 10

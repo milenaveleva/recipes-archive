@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 80 g feta cheese
     group: Main ingredients
     quantity: 80
@@ -111,6 +112,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -182,7 +184,6 @@ nutrition:
     vitB12: 14
     zinc: 14
     phosphorus: 13
-    niacin: 12
   processing:
     minimallyProcessedPct: 76.7
     ultraProcessedPct: 0

@@ -114,6 +114,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: fried
+    liquid: kept
   - raw: 1 1/2 tbsp cornstarch
     quantity: 1.5
     unit: tbsp
@@ -154,8 +155,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 102.6
     nr: 122.2
     lim: 19.6
@@ -187,9 +188,9 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "low-sodium vegetable stock"
-      - "oyster sauce"
-      - "vegetable stock"
+      - "low-FODMAP low-sodium vegetable stock"
+      - "low-FODMAP oyster sauce"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

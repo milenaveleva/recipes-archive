@@ -24,6 +24,7 @@ ingredients:
     fdcId: 168424
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 144 g chickpeas, dry
     group: Curry
     quantity: 144
@@ -35,6 +36,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 onion
     group: Curry
     quantity: 1
@@ -71,6 +73,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Curry
     quantity: 400
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Curry
     quantity: 1.5
@@ -130,6 +134,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15

@@ -86,8 +86,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 472
+    energyKcal: 127
+    energyKj: 529
     protein_g: 1.1
     fat_g: 5.4
     satFat_g: 1.5
@@ -106,24 +106,24 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: E
-    points: 22
+    points: 23
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -6.4
-    nr: 14.9
-    lim: 21.3
+    nrf: -10.9
+    nr: 13.1
+    lim: 24
     penalties:
-      satFat: 6.6
-      freeSugar: 14.1
-      sodium: 0.6
+      satFat: 5.9
+      freeSugar: 17.6
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "light brown sugar"
@@ -139,7 +139,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 80.4
     ultraProcessedPct: 19.6
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

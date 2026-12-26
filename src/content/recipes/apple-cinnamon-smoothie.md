@@ -39,6 +39,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp raw honey (optional)
     quantity: 1
     unit: tbsp

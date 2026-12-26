@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 120 ml vegetable broth
     quantity: 120
     unit: ml
@@ -45,6 +46,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 37 g sun-dried tomatoes packed in oil, drained and finely chopped
     quantity: 37
     unit: g

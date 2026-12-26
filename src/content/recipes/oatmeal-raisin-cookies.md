@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 120 g gluten-free rolled oats
     quantity: 120
     unit: g
@@ -152,8 +153,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.7
     nr: 22.5
     lim: 15.8

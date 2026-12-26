@@ -30,6 +30,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 60 g honey
     quantity: 60
     unit: g
@@ -90,7 +91,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 13
+    points: 11
     category: general
     version: "2023"
     coverage: 1

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169975
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 450 g beetroot, peeled and grated
     quantity: 450
     unit: g
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 169145
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large onion, finely chopped
     quantity: 1
     unit: large
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 medium carrots, peeled and grated
     quantity: 2
     unit: medium
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic, minced
     quantity: 4
     unit: cloves
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 medium potatoes, finely diced
     quantity: 2
     unit: medium
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.4 l vegetable broth
     quantity: 1.4
     unit: l
@@ -79,6 +85,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -134,6 +141,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 30 ml fresh lemon juice
     group: Cashew sour cream
     quantity: 30

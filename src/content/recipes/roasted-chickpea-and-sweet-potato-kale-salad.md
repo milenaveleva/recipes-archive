@@ -78,6 +78,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tsp ground cumin
     group: For the chickpeas
     quantity: 1
@@ -178,7 +179,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1 tbsp tahini
     group: For the dressing
     quantity: 1

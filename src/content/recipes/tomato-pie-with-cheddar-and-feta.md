@@ -50,6 +50,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 190 g plant-based sour cream
     group: Filling
     quantity: 190
@@ -174,8 +175,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.1
     nr: 37.2
     lim: 15.1
@@ -196,6 +197,7 @@ nutrition:
   micronutrients:
     manganese: 58
     selenium: 37
+    niacin: 29
     vitE: 26
     riboflavin: 26
     copper: 26
@@ -215,8 +217,12 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 68.5
-    ultraProcessedPct: 3.5
-    band: moderately-processed
+    ultraProcessedPct: 20.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 52
-    energyKj: 216
+    energyKcal: 51
+    energyKj: 215
     protein_g: 0
     fat_g: 5.6
     satFat_g: 0.8
@@ -100,11 +100,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 1
-    band: poor
-    nrf: 6
+    score: 3
+    band: low
+    nrf: 6.2
     nr: 14.5
-    lim: 8.5
+    lim: 8.3
     penalties:
       satFat: 7.6
       freeSugar: 0.7
@@ -112,7 +112,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 49
       - name: "garlic-infused olive oil"
         pct: 48
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,6 +150,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -89,8 +89,8 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1046
+    energyKcal: 266
+    energyKj: 1111
     protein_g: 2.8
     fat_g: 14.4
     satFat_g: 5.9
@@ -109,25 +109,25 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: E
-    points: 25
+    points: 24
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -2.5
-    nr: 23.3
-    lim: 25.8
+    nrf: -5.4
+    nr: 21.8
+    lim: 27.1
     penalties:
-      satFat: 11.2
-      freeSugar: 15.9
+      satFat: 11.1
+      freeSugar: 15.8
       sodium: 0.1
-    coverage: 0.58
+    coverage: 1
     energySources:
       - name: "bittersweet chocolate (about 60 %)"
         pct: 45
@@ -138,14 +138,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 23
-    copper: 17
-    magnesium: 14
+    manganese: 22
+    copper: 16
+    magnesium: 13
     vitE: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 51.8
-    ultraProcessedPct: 48.2
+    minimallyProcessedPct: 54.6
+    ultraProcessedPct: 45.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

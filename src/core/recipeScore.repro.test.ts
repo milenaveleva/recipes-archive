@@ -1,7 +1,9 @@
 /// <reference types="vite/client" />
 import { describe, it, expect } from 'vitest';
 import { parse as parseYaml } from 'yaml';
-import { scoreRecipe, storedScoringFields, bioactiveTable, type FoodScoring, type PolyphenolTable } from './recipeScore';
+import { scoreRecipe, storedScoringFields, bioactiveTable, withNutriFoods, type FoodScoring, type PolyphenolTable } from './recipeScore';
+import nutriFoodsData from '../data/nutriscore-foods.json';
+import type { NutriFoodTable } from './nutriscoreDish';
 import type { FoodRecord } from './match';
 import usdaFoods from '../data/usda-foods.json';
 import foodScoringData from '../data/food-scoring.json';
@@ -28,12 +30,14 @@ const RECIPE_FILES = import.meta.glob('../content/recipes/*.md', {
  */
 const foods = usdaFoods as FoodRecord[];
 const foodById = new Map(foods.map((f) => [f.fdcId as number, f]));
-const foodScoring = foodScoringData as Record<string, FoodScoring>;
+const foodScoring = withNutriFoods(foodScoringData as Record<string, FoodScoring>, nutriFoodsData as unknown as NutriFoodTable);
 const polyphenols = bioactiveTable(polyphenolData, betaCaroteneData);
 
 interface Frontmatter {
   servings?: number;
   course?: string;
+  title?: string;
+  nutriCategory?: 'general' | 'beverage' | 'fat-oil-nut-seed';
   ingredients?: Record<string, unknown>[];
   nutrition?: Record<string, any>;
 }
@@ -56,18 +60,9 @@ describe('recipe nutrition blocks reproduce from the engine', () => {
 
     it(`${file.split('/').pop()}`, () => {
       const stored = data.nutrition!;
-      const ns = stored.nutriScore ?? {};
       const { macro, scores } = scoreRecipe(
         (data.ingredients ?? []).map(storedScoringFields),
-        {
-          servings: data.servings ?? 4,
-          nutriCategory: ns.category ?? 'general',
-          nnsPresent: ns.nnsPresent,
-          isWater: ns.isWater,
-          isCheese: ns.isCheese,
-          redMeat: ns.redMeat,
-          course: data.course,
-        },
+        { servings: data.servings ?? 4, nutriCategory: data.nutriCategory, course: data.course, title: data.title },
         foodById,
         foodScoring,
         polyphenols,
@@ -94,9 +89,13 @@ describe('recipe nutrition blocks reproduce from the engine', () => {
       }
       // Nutri-Score
       if (stored.nutriScore) {
-        expect(scores.nutriScore?.grade).toBe(stored.nutriScore.grade);
-        expect(scores.nutriScore?.points).toBe(stored.nutriScore.points);
-        expect(scores.nutriScore?.coverage).toBe(stored.nutriScore.coverage);
+        expect(scores.nutriScore?.grade, 'nutriScore.grade').toBe(stored.nutriScore.grade);
+        expect(scores.nutriScore?.points, 'nutriScore.points').toBe(stored.nutriScore.points);
+        expect(scores.nutriScore?.category, 'nutriScore.category').toBe(stored.nutriScore.category);
+        expect(scores.nutriScore?.coverage, 'nutriScore.coverage').toBe(stored.nutriScore.coverage);
+        for (const k of ['withheld', 'nnsPresent', 'isWater', 'isCheese', 'redMeat'] as const) {
+          expect(scores.nutriScore?.[k] ?? false, `nutriScore.${k}`).toBe(stored.nutriScore[k] ?? false);
+        }
       }
       // inflammation
       if (stored.inflammation) {
@@ -151,11 +150,10 @@ describe('every carb-bearing recipe has a glycemic block', () => {
   for (const file of files) {
     const data = frontmatter(RECIPE_FILES[file]);
     if (!data?.nutrition) continue;
-    const ns = data.nutrition.nutriScore ?? {};
     it(`${file.split('/').pop()}`, () => {
       const { macro, scores } = scoreRecipe(
         (data.ingredients ?? []).map(storedScoringFields),
-        { servings: data.servings ?? 4, nutriCategory: ns.category ?? 'general', nnsPresent: ns.nnsPresent, isWater: ns.isWater, isCheese: ns.isCheese, redMeat: ns.redMeat, course: data.course },
+        { servings: data.servings ?? 4, nutriCategory: data.nutriCategory, course: data.course, title: data.title },
         foodById, foodScoring, polyphenols,
       );
       if ((macro.perServing.availableCarb_g ?? 0) >= MIN_CARB_G) {

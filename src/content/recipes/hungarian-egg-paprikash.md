@@ -115,6 +115,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 10 g parsley, fresh
     group: To serve
     quantity: 10
@@ -158,10 +159,10 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
-    nrf: 64.9
-    nr: 75.9
-    lim: 11
+    band: moderate
+    nrf: 66.2
+    nr: 76.4
+    lim: 10.2
     penalties:
       satFat: 7.5
       freeSugar: 0
@@ -188,7 +189,7 @@ nutrition:
     manganese: 37
     niacin: 36
     copper: 36
-    vitE: 34
+    vitE: 35
     phosphorus: 33
     vitB6: 31
     iron: 28

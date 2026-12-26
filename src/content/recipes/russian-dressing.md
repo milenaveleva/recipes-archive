@@ -135,7 +135,7 @@ nutrition:
     ultraProcessedIngredients:
       - "prepared horseradish"
       - "Worcestershire sauce"
-      - "hot sauce"
+      - "low-FODMAP hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

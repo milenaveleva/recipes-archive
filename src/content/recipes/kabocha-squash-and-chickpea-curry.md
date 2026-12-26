@@ -33,6 +33,7 @@ ingredients:
     fdcId: 81006048
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g spring onion greens, sliced
     quantity: 40
     unit: g
@@ -59,6 +60,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp ground cumin
     quantity: 2
     unit: tsp
@@ -68,6 +70,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garam masala
     quantity: 1
     unit: tsp
@@ -77,6 +80,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground turmeric
     quantity: 0.5
     unit: tsp
@@ -86,6 +90,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground coriander
     quantity: 0.5
     unit: tsp
@@ -95,6 +100,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground cinnamon
     quantity: 0.5
     unit: tsp
@@ -104,6 +110,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp dried chilli flakes
     quantity: 0.5
     unit: tsp
@@ -113,6 +120,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml reduced-fat coconut milk
     quantity: 480
     unit: ml
@@ -122,6 +130,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 144 g chickpeas, dry
     quantity: 144
     unit: g
@@ -132,6 +141,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 250 ml water
     quantity: 250
     unit: ml
@@ -142,6 +152,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice
     quantity: 15
     unit: ml

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Dumplings
     quantity: 400
@@ -85,6 +86,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sunflower oil
     group: Crumbs
     quantity: 1

@@ -94,14 +94,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 491
+    energyKcal: 137
+    energyKj: 574
     protein_g: 1.4
     fat_g: 6.6
     satFat_g: 1.3
     carbs_g: 18.8
     fiber_g: 0.3
-    sugar_g: 12.3
+    sugar_g: 13.7
     sodium_mg: 21
     availableCarb_g: 18.4
   glycemic:
@@ -114,25 +114,25 @@ nutrition:
     measuredGiPct: 52
   nutriScore:
     grade: E
-    points: 20
+    points: 22
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -2.1
-    nr: 18.6
-    lim: 20.7
+    nrf: -9.6
+    nr: 15.7
+    lim: 25.3
     penalties:
       satFat: 4.7
-      freeSugar: 19.7
+      freeSugar: 19.9
       sodium: 0.7
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 33
@@ -143,9 +143,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 87.4
-    ultraProcessedPct: 12.6
+    minimallyProcessedPct: 90.3
+    ultraProcessedPct: 9.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

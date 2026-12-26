@@ -119,6 +119,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: To serve
     quantity: 20
@@ -162,7 +163,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.7
     nr: 62.7
     lim: 13.1

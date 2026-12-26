@@ -169,7 +169,7 @@ nutrition:
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "cottage cheese"
+      - "lactose-free cottage cheese"
       - "sheets filo dough"
     method: NOVA (energy-weighted)
   fodmap:

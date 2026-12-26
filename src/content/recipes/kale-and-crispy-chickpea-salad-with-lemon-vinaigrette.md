@@ -28,6 +28,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tsp olive oil
     group: For the chickpeas
     quantity: 1
@@ -237,8 +238,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 86.7
     nr: 93.3
     lim: 6.6
@@ -265,6 +266,7 @@ nutrition:
     riboflavin: 35
     copper: 34
     vitA: 32
+    niacin: 25
     thiamin: 23
     magnesium: 21
     calcium: 20

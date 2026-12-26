@@ -188,6 +188,7 @@ nutrition:
     folate: 80
     manganese: 80
     vitE: 71
+    niacin: 68
     potassium: 64
     pantothenicAcid: 59
     thiamin: 54

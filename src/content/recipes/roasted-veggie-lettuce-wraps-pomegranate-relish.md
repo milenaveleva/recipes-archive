@@ -189,8 +189,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.03
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 96
     nr: 100.5
     lim: 4.5
@@ -219,6 +219,7 @@ nutrition:
     potassium: 80
     vitB6: 77
     iron: 72
+    niacin: 70
     phosphorus: 68
     vitE: 56
     vitA: 54

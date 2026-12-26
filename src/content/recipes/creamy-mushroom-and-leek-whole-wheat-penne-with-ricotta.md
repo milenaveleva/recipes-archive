@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g cremini mushrooms
     quantity: 300
     unit: g
@@ -144,8 +145,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.3
     nr: 37.2
     lim: 8.9
@@ -185,8 +186,11 @@ nutrition:
     vitA: 13
   processing:
     minimallyProcessedPct: 77.2
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 13.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

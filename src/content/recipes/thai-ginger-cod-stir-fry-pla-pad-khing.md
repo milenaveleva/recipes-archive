@@ -70,6 +70,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp low-sodium soy sauce
     group: Wok sauce and frying
     quantity: 2
@@ -131,6 +132,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 756

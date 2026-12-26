@@ -52,6 +52,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 107 g light brown sugar
     quantity: 107
     unit: g
@@ -105,7 +106,7 @@ nutrition:
     fiber_g: 0.5
     sugar_g: 8.3
     sodium_mg: 85
-    availableCarb_g: 9.4
+    availableCarb_g: 9.3
   glycemic:
     gi: 57
     gl: 5
@@ -121,20 +122,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -2.1
-    nr: 18.3
+    nrf: -1.5
+    nr: 18.9
     lim: 20.4
     penalties:
       satFat: 1.3
       freeSugar: 11.2
       sodium: 7.9
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "raisins"
         pct: 53
@@ -145,7 +146,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 92.8
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

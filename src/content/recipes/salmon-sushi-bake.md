@@ -25,6 +25,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp rice vinegar
     group: Rice base
     quantity: 4
@@ -178,10 +179,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 23.3
-    nr: 33.3
+    score: 5
+    band: moderate
+    nrf: 23.7
+    nr: 33.6
     lim: 10
     penalties:
       satFat: 6.8
@@ -206,7 +207,7 @@ nutrition:
     vitD: 44
     magnesium: 42
     pantothenicAcid: 41
-    vitE: 34
+    vitE: 37
     riboflavin: 31
     vitK: 28
     thiamin: 24

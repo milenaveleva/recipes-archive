@@ -75,6 +75,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2.25 tbsp extra virgin olive oil
     group: Buffalo sauce
     quantity: 2.25
@@ -175,7 +176,7 @@ nutrition:
     aromaticAdjustment: -0.022
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.2
     nr: 67
     lim: 10.8

@@ -110,6 +110,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp sweet chilli sauce
     group: For serving and sides
     quantity: 4
@@ -168,8 +169,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.5
     nr: 40.8
     lim: 11.3

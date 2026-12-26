@@ -25,6 +25,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 125 g lemongrass, bruised and cut into lengths
     quantity: 125
     unit: g
@@ -70,6 +71,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g coriander stems and leaves, fresh, roughly chopped
     quantity: 100
     unit: g
@@ -89,6 +91,7 @@ ingredients:
     fdcId: 169655
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp fish sauce
     quantity: 4
     unit: tbsp
@@ -98,6 +101,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lime juice
     quantity: 45
     unit: ml
@@ -134,7 +138,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
@@ -158,9 +162,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 32.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 63.7
+    ultraProcessedPct: 23.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -137,7 +137,7 @@ nutrition:
     aromaticAdjustment: -0.001
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 66.7
     nr: 84.1
     lim: 17.4
@@ -165,7 +165,7 @@ nutrition:
     vitE: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 50.5
+    minimallyProcessedPct: 50.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

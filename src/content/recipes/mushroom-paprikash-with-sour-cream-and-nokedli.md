@@ -105,6 +105,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp sunflower oil
     group: Spices and pantry
     quantity: 3
@@ -178,7 +179,7 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.3
     nr: 52.4
     lim: 3.2

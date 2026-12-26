@@ -56,6 +56,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 3 kg pickling cucumbers
     group: Vegetables and spices
     quantity: 3

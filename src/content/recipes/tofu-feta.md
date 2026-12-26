@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 30 ml lemon juice
     quantity: 30
     unit: ml
@@ -111,7 +112,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -8
+    points: -4
     category: general
     version: "2023"
     coverage: 1

@@ -94,6 +94,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -134,7 +135,7 @@ nutrition:
     aromaticAdjustment: -0.023
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.1
     nr: 51.4
     lim: 2.3

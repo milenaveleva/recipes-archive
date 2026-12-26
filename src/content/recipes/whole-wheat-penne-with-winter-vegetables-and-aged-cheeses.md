@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 small head broccoli
     quantity: 1
     unit: small
@@ -193,6 +194,7 @@ nutrition:
     vitE: 70
     copper: 60
     vitC: 59
+    niacin: 54
     phosphorus: 34
     magnesium: 33
     zinc: 30
@@ -207,7 +209,7 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 82.1
-    ultraProcessedPct: 10.8
+    ultraProcessedPct: 10.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

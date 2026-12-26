@@ -33,6 +33,7 @@ ingredients:
     fdcId: 82015039
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 shallots
     group: For the soup
     quantity: 2
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: For the soup
     quantity: 1
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable broth
     group: For the soup
     quantity: 600
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: For the soup
     quantity: 150
@@ -90,6 +94,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     group: For the soup
     quantity: 1
@@ -120,6 +125,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 208
@@ -147,15 +153,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 3
-    band: low
-    nrf: 22.8
-    nr: 38.7
+    score: 6
+    band: moderate
+    nrf: 31.5
+    nr: 47.4
     lim: 15.9
     penalties:
       satFat: 4.4
@@ -174,8 +180,9 @@ nutrition:
   micronutrients:
     pantothenicAcid: 32
     vitE: 24
+    niacin: 22
     copper: 22
-    niacin: 18
+    vitC: 18
     riboflavin: 17
     vitB6: 16
     thiamin: 12
@@ -187,8 +194,12 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 42.6
-    ultraProcessedPct: 27.4
-    band: moderately-processed
+    ultraProcessedPct: 31.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

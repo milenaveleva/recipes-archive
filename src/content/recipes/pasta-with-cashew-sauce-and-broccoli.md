@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 40 g cashews
     quantity: 40
     unit: g
@@ -95,6 +96,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 516
@@ -117,7 +119,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

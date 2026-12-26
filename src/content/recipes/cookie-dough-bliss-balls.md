@@ -78,9 +78,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 44
   nutriScore:
-    grade: D
-    points: 15
-    category: general
+    grade: C
+    points: 5
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -88,8 +88,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.1
     nr: 41.4
     lim: 12.4
@@ -110,15 +110,18 @@ nutrition:
   micronutrients:
     vitE: 34
     manganese: 30
+    niacin: 25
     copper: 23
     magnesium: 18
-    niacin: 17
     riboflavin: 16
     phosphorus: 10
   processing:
     minimallyProcessedPct: 89.6
     ultraProcessedPct: 10.4
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

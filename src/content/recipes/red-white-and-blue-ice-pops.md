@@ -99,12 +99,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.4
     nr: 58.2
     lim: 30.8
@@ -127,8 +127,11 @@ nutrition:
     manganese: 13
   processing:
     minimallyProcessedPct: 64.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 35.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

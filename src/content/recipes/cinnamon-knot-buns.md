@@ -112,6 +112,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 4½ tbsp extra virgin olive oil (dough)
     group: Dough
     quantity: 4.5
@@ -244,10 +245,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 3
-    band: low
-    nrf: 20.6
-    nr: 28.5
+    score: 5
+    band: moderate
+    nrf: 21
+    nr: 28.9
     lim: 7.9
     penalties:
       satFat: 4
@@ -268,6 +269,7 @@ nutrition:
     vitE: 27
     copper: 25
     selenium: 24
+    niacin: 23
     thiamin: 19
     magnesium: 16
     phosphorus: 14

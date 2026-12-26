@@ -24,6 +24,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g fresh spinach
     group: Main ingredients
     quantity: 200
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Main ingredients
     quantity: 400
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -78,6 +81,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g brown basmati rice, dry
     group: Main ingredients
     quantity: 200
@@ -88,6 +92,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Spices and pantry
     quantity: 1.5
@@ -190,7 +195,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.3
     nr: 56.4
     lim: 7.1
@@ -240,21 +245,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.682
-    estimatedShare: 0.425
+    load: 12.634
+    estimatedShare: 0.481
     ratios:
-      oligos: 11.682
+      oligos: 12.634
       fructose: 2.305
       polyols: 0
       lactose: 0.443
     perServing:
-      fructan_g: 1.976
-      gos_g: 0.656
+      fructan_g: 2.079
+      gos_g: 0.839
       excessFructose_g: 0.346
       lactose_g: 0.443
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.422
+      total_g: 3.707
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 250 g cremini mushrooms
     group: Salad base
     quantity: 250
@@ -152,8 +153,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.4
     nr: 32
     lim: 6.6

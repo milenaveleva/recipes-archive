@@ -28,6 +28,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 120 g cornmeal
     quantity: 120
     unit: g
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 172015
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 180 g plain tofu
     quantity: 180
     unit: g
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: juice of 1 orange
     quantity: 1
     item: juice of orange
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 169098
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml nutritional yeast flakes
     quantity: 30
     unit: ml
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 celery stalks
     quantity: 2
     item: celery stalks
@@ -67,6 +72,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 ml almond milk
     quantity: 150
     unit: ml
@@ -76,6 +82,7 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 leek
     quantity: 1
     item: leek
@@ -83,6 +90,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 clove garlic
     quantity: 1
     unit: clove
@@ -91,6 +99,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¾ tsp garlic powder
     quantity: 0.75
     unit: tsp
@@ -100,6 +109,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp olive oil
     quantity: 0.5
     unit: tsp
@@ -108,6 +118,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml vegetable broth
     quantity: 250
     unit: ml
@@ -117,6 +128,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g walnuts
     quantity: 20
     unit: g
@@ -134,6 +146,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml water
     quantity: 100
     unit: ml
@@ -144,6 +157,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: ¾ tsp black pepper
     quantity: 0.75
     unit: tsp
@@ -153,6 +167,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 613
@@ -175,7 +190,7 @@ nutrition:
     measuredGiPct: 28
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

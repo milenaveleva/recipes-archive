@@ -152,7 +152,7 @@ nutrition:
     aromaticAdjustment: -0.006
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.5
     nr: 66
     lim: 9.5
@@ -175,7 +175,7 @@ nutrition:
     vitK: 133
     folate: 48
     vitC: 45
-    niacin: 24
+    niacin: 34
     vitE: 23
     riboflavin: 21
     vitB6: 21
@@ -191,8 +191,11 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 71
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 29
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

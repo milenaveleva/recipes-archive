@@ -36,6 +36,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 cloves garlic
     group: Pasta and cabbage
     quantity: 4
@@ -171,7 +172,6 @@ nutrition:
     vitC: 56
     copper: 51
     vitE: 37
-    niacin: 37
     phosphorus: 34
     zinc: 32
     magnesium: 31

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 94339113
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 480 g soy yogurt, unsweetened, Greek-style
     quantity: 480
     unit: g

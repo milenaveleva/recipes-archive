@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 50 g honey
     group: Pear filling
     quantity: 50
@@ -163,8 +164,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.9
     nr: 30.1
     lim: 12.1
@@ -195,7 +196,6 @@ nutrition:
     thiamin: 12
     selenium: 12
     iron: 11
-    niacin: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 100

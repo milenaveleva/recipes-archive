@@ -111,6 +111,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
     unit: tbsp
@@ -142,7 +143,7 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -152,8 +153,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.2
     nr: 35.9
     lim: 12.7
@@ -177,6 +178,7 @@ nutrition:
     vitK: 109
     vitE: 92
     copper: 80
+    niacin: 77
     vitC: 49
     magnesium: 38
     vitA: 37

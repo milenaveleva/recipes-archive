@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 28 g ground flaxseed
     quantity: 28
     unit: g
@@ -124,7 +125,7 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: D
-    points: 16
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -133,8 +134,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.6
     nr: 32.6
     lim: 15
@@ -154,8 +155,8 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 48
+    niacin: 32
     magnesium: 24
-    niacin: 23
     copper: 23
     vitE: 17
     riboflavin: 16
@@ -165,7 +166,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 88.9
     ultraProcessedPct: 11.1
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
+      - "candy-coated chocolate drops"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

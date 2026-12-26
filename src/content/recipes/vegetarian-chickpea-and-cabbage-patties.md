@@ -57,6 +57,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 80 g oat flour
     quantity: 80
     unit: g

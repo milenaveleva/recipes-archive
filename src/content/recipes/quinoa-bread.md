@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 135 g oat flour
     quantity: 135
     unit: g

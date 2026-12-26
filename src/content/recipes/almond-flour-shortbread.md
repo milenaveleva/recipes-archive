@@ -51,8 +51,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 516
+    energyKcal: 122
+    energyKj: 511
     protein_g: 2.5
     fat_g: 9.9
     satFat_g: 1.1
@@ -70,29 +70,29 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: D
-    points: 12
-    category: general
+    grade: B
+    points: -3
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 29
-    nr: 37.8
-    lim: 8.8
+    score: 6
+    band: moderate
+    nrf: 30.8
+    nr: 38.6
+    lim: 7.8
     penalties:
       satFat: 4.4
       freeSugar: 3.4
-      sodium: 0.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 49
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 33
       - name: "brown rice flour"
@@ -101,7 +101,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 24
-    manganese: 14
+    manganese: 18
     copper: 12
   processing:
     minimallyProcessedPct: 100
@@ -132,7 +132,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database

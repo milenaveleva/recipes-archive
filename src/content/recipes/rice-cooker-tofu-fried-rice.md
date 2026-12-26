@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 135 g frozen mixed vegetables
     quantity: 135
     unit: g
@@ -192,7 +193,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -204,12 +205,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.6
+    nrf: 34.9
     nr: 44.1
-    lim: 9.4
+    lim: 9.2
     penalties:
       satFat: 1.9
-      freeSugar: 2.3
+      freeSugar: 2
       sodium: 5.3
     coverage: 1
     energySources:

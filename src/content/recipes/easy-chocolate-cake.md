@@ -59,6 +59,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 165 ml canola oil
     quantity: 165
     unit: ml
@@ -107,17 +108,17 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: E
-    points: 20
+    grade: D
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -6.7
     nr: 14.9

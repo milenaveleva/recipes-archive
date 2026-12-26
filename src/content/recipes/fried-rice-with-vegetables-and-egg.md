@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 medium carrot (about 70 g)
     group: Ingredients
     quantity: 1

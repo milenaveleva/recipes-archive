@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable stock
     group: Ingredients
     quantity: 500
@@ -152,8 +153,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.9
     nr: 41
     lim: 13.1

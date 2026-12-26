@@ -201,17 +201,17 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.2
     nr: 41.8
     lim: 13.6
@@ -235,13 +235,13 @@ nutrition:
     copper: 63
     vitE: 45
     thiamin: 34
-    magnesium: 32
+    magnesium: 33
+    niacin: 32
     zinc: 31
     selenium: 31
     phosphorus: 30
     calcium: 27
     iron: 23
-    niacin: 16
     vitK: 13
     riboflavin: 12
     folate: 12

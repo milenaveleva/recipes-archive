@@ -93,9 +93,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1040
-    protein_g: 4
+    energyKcal: 257
+    energyKj: 1075
+    protein_g: 3.9
     fat_g: 15.5
     satFat_g: 4.6
     carbs_g: 29.4
@@ -124,9 +124,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 0.8
-    nr: 23.2
-    lim: 22.4
+    nrf: -0.8
+    nr: 22.3
+    lim: 23.1
     penalties:
       satFat: 9
       freeSugar: 12.9
@@ -146,13 +146,16 @@ nutrition:
     copper: 21
     thiamin: 13
     niacin: 12
-    iron: 12
+    iron: 11
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 72.9
-    ultraProcessedPct: 27.1
-    band: minimally-processed
+    minimallyProcessedPct: 73.7
+    ultraProcessedPct: 26.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

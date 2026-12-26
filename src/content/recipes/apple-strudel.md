@@ -128,20 +128,20 @@ nutrition:
     measuredGiPct: 31
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 9.2
-    nr: 20.2
-    lim: 11.1
+    score: 3
+    band: low
+    nrf: 5.9
+    nr: 19
+    lim: 13.1
     penalties:
       satFat: 2.6
       freeSugar: 7.5
@@ -157,9 +157,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 94.7
-    ultraProcessedPct: 5.3
-    band: minimally-processed
+    minimallyProcessedPct: 63.9
+    ultraProcessedPct: 36.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheets filo dough"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

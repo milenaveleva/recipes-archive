@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 spring onions
     group: Ta'ameya (white bean falafel)
     quantity: 2
@@ -152,6 +153,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 721
@@ -185,7 +187,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.2
     nr: 53.5
     lim: 4.3

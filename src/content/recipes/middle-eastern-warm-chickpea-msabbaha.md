@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 200 ml water
     group: Warm chickpeas and tahini
     quantity: 200
@@ -37,6 +38,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 60 g tahini
     group: Warm chickpeas and tahini
     quantity: 60
@@ -143,7 +145,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1

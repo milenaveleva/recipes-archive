@@ -143,7 +143,6 @@ nutrition:
     vitD: 114
     niacin: 104
     selenium: 81
-    niacin: 65
     vitE: 53
     pantothenicAcid: 51
     vitB6: 38

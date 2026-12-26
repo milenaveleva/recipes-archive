@@ -71,16 +71,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 771
+    energyKcal: 224
+    energyKj: 936
     protein_g: 2
     fat_g: 12.9
     satFat_g: 2.3
-    carbs_g: 16.4
-    fiber_g: 0.1
-    sugar_g: 15.7
+    carbs_g: 25.8
+    fiber_g: 0
+    sugar_g: 25.1
     sodium_mg: 15
-    availableCarb_g: 16.3
+    availableCarb_g: 25.8
   glycemic:
     gi: 63
     gl: 16
@@ -96,27 +96,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -4.5
-    nr: 19
-    lim: 23.5
+    nrf: -12.6
+    nr: 15.2
+    lim: 27.8
     penalties:
-      satFat: 6.2
-      freeSugar: 16.9
-      sodium: 0.4
+      satFat: 5.1
+      freeSugar: 22.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "sugar"
         pct: 43
       - name: "extra virgin olive oil"
-        pct: 52
-      - name: "honey"
-        pct: 31
+        pct: 42
       - name: "egg yolks"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

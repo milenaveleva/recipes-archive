@@ -24,7 +24,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 65 g sugar
     quantity: 65
     unit: g
@@ -73,26 +74,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 60
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.13
+    coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 49
-    nr: 78.4
-    lim: 29.4
+    band: moderate
+    nrf: 52.8
+    nr: 82.5
+    lim: 29.7
     penalties:
-      satFat: 0
+      satFat: 0.3
       freeSugar: 29
       sodium: 0.5
-    coverage: 0.13
+    coverage: 1
     energySources:
       - name: "sugar"
         pct: 56

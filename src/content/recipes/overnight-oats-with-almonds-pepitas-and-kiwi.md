@@ -76,6 +76,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 150 g kiwi fruit, peeled and sliced
     quantity: 150
     unit: g
@@ -124,18 +125,18 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 59.9
     nr: 64.4
     lim: 4.5
@@ -170,7 +171,7 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 92.6
-    ultraProcessedPct: 7.4
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -177,6 +177,7 @@ nutrition:
     choline: 18
     selenium: 18
     vitE: 16
+    niacin: 16
     folate: 15
     phosphorus: 15
     copper: 15

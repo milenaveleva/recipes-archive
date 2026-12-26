@@ -98,6 +98,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
+    liquid: kept
   - raw: 80 g brown rice, dry
     group: For the Rice & Veggie Bowl
     quantity: 80
@@ -108,6 +109,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 155 g frozen shelled edamame
     group: For the Rice & Veggie Bowl
     quantity: 155
@@ -187,7 +189,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1

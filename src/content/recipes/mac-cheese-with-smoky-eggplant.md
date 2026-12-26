@@ -25,6 +25,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1½ cups green peas
     group: Pasta
     quantity: 1.5
@@ -213,7 +214,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011

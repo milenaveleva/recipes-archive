@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g artichoke hearts, drained
     group: Main ingredients
     quantity: 200
@@ -141,8 +142,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.3
     nr: 36.2
     lim: 11
@@ -164,6 +165,7 @@ nutrition:
     manganese: 170
     selenium: 130
     copper: 74
+    niacin: 65
     vitE: 51
     phosphorus: 48
     zinc: 42
@@ -182,8 +184,11 @@ nutrition:
     potassium: 12
   processing:
     minimallyProcessedPct: 72.8
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 14.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -53,8 +53,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 71
-    energyKj: 297
+    energyKcal: 75
+    energyKj: 314
     protein_g: 0.6
     fat_g: 4.9
     satFat_g: 0.6
@@ -78,19 +78,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 5.9
-    nr: 16.5
-    lim: 10.6
+    score: 3
+    band: low
+    nrf: 3.5
+    nr: 16.1
+    lim: 12.6
     penalties:
-      satFat: 4.3
-      freeSugar: 3.6
-      sodium: 2.6
+      satFat: 4.1
+      freeSugar: 6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -102,7 +102,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 69.3
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -134,6 +134,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

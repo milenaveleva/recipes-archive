@@ -96,9 +96,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1089
-    protein_g: 5.6
+    energyKcal: 274
+    energyKj: 1144
+    protein_g: 5.5
     fat_g: 19.4
     satFat_g: 8.7
     carbs_g: 20
@@ -125,11 +125,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -2.6
-    nr: 21.7
-    lim: 24.4
+    nrf: -5
+    nr: 20.6
+    lim: 25.5
     penalties:
       satFat: 15.8
       freeSugar: 6.1
@@ -152,9 +152,12 @@ nutrition:
     riboflavin: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 28.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 32.3
+    ultraProcessedPct: 48.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lactose-free cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -55,6 +55,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp Dijon mustard
     group: Dressing
     quantity: 1
@@ -135,15 +136,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1113
+    energyKcal: 265
+    energyKj: 1109
     protein_g: 15
     fat_g: 18.6
     satFat_g: 4.5
     carbs_g: 13.3
     fiber_g: 4
     sugar_g: 3
-    sodium_mg: 428
+    sodium_mg: 427
     availableCarb_g: 9.4
   glycemic:
     gi: 23
@@ -154,22 +155,22 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 12
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 7
-    band: high
-    nrf: 58.4
-    nr: 75.4
-    lim: 17
+    band: moderate
+    nrf: 59.1
+    nr: 75.8
+    lim: 16.8
     penalties:
       satFat: 8.5
       freeSugar: 1.2
@@ -191,12 +192,11 @@ nutrition:
     vitC: 49
     magnesium: 43
     copper: 42
-    niacin: 32
+    niacin: 31
     phosphorus: 30
     zinc: 23
     riboflavin: 21
     folate: 21
-    niacin: 16
     iron: 16
     vitA: 14
     vitB6: 14
@@ -205,8 +205,8 @@ nutrition:
     vitE: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 55
-    ultraProcessedPct: 16.9
+    minimallyProcessedPct: 52.9
+    ultraProcessedPct: 16.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

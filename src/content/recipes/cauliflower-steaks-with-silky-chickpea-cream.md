@@ -79,6 +79,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 2 tbsp tahini
     quantity: 2
     unit: tbsp
@@ -143,7 +144,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 302
@@ -212,10 +214,9 @@ nutrition:
     phosphorus: 21
     magnesium: 18
     zinc: 18
-    niacin: 15
     iron: 15
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

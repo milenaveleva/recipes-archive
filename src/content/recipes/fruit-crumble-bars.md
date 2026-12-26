@@ -131,16 +131,16 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -2.4
     nr: 15.9
@@ -149,7 +149,7 @@ nutrition:
       satFat: 2.9
       freeSugar: 14.8
       sodium: 0.6
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 29
@@ -168,8 +168,11 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 87.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 12.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

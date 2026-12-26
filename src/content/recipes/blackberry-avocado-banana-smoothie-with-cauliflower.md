@@ -94,6 +94,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 450

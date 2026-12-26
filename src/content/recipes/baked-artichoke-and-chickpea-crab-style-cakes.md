@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: ½ medium zucchini, coarsely grated
     quantity: 0.5
     unit: medium
@@ -115,7 +116,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:

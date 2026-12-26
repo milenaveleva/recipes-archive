@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 aubergine
     group: Topping
     quantity: 1
@@ -129,7 +130,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -140,7 +141,7 @@ nutrition:
     aromaticAdjustment: -0.019
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 64
     nr: 66.4
     lim: 2.4

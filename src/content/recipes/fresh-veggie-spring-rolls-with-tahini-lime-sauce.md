@@ -123,6 +123,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 5 g fresh ginger, finely grated
     group: Dipping sauce
     quantity: 5

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml water
     group: Ingredients
     quantity: 600
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 150 g sheep's curd cheese (juhtúró)
     group: Ingredients
     quantity: 150
@@ -55,6 +57,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Kitchen basics
     quantity: 2
@@ -125,8 +128,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 14
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -136,8 +139,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.6
     nr: 32.1
     lim: 20.6
@@ -174,7 +177,6 @@ nutrition:
     manganese: 24
     iron: 22
     vitA: 21
-    niacin: 21
     folate: 18
   processing:
     minimallyProcessedPct: 66.9

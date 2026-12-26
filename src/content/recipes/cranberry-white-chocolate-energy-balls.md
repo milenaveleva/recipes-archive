@@ -98,8 +98,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 3
+    band: low
     nrf: 2.1
     nr: 22.3
     lim: 20.2
@@ -119,12 +119,15 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 22
+    niacin: 14
     riboflavin: 12
-    niacin: 10
   processing:
     minimallyProcessedPct: 72.3
     ultraProcessedPct: 27.7
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

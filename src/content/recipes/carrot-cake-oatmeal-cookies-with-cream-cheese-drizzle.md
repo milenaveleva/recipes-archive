@@ -209,15 +209,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 3
-    nr: 23.5
-    lim: 20.5
+    nrf: -3.1
+    nr: 20.4
+    lim: 23.6
     penalties:
       satFat: 6.9
       freeSugar: 14.6
@@ -229,14 +229,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 14
       - name: "light brown sugar"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 16
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 0.2
+    minimallyProcessedPct: 96.8
+    ultraProcessedPct: 3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

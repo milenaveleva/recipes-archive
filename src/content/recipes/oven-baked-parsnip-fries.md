@@ -92,6 +92,7 @@ nutrition:
   micronutrients:
     vitK: 25
     folate: 15
+    niacin: 12
     vitE: 11
     potassium: 11
     copper: 10

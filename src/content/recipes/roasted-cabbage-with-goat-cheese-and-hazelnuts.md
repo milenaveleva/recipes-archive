@@ -163,6 +163,7 @@ nutrition:
     calcium: 44
     vitE: 42
     phosphorus: 37
+    niacin: 35
     vitA: 29
     vitB6: 25
     folate: 25

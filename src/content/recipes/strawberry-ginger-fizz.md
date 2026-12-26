@@ -54,6 +54,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 125 ml ginger sparkling water, chilled
     group: Drink
     quantity: 125
@@ -65,6 +66,7 @@ ingredients:
     fdcId: 86000081
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 strawberry, sliced
     group: Garnish
     quantity: 1

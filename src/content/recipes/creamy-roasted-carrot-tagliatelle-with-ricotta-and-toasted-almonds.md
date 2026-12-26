@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 600 g carrots
     group: Pasta and sauce
     quantity: 600
@@ -84,6 +85,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic
     group: Pantry and seasoning
     quantity: 4
@@ -134,7 +136,7 @@ nutrition:
     fiber_g: 13
     sugar_g: 9.9
     sodium_mg: 309
-    availableCarb_g: 67
+    availableCarb_g: 66.3
   glycemic:
     gi: 46
     gl: 31
@@ -145,20 +147,20 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 7
-    band: high
-    nrf: 52.5
-    nr: 60.5
+    band: moderate
+    nrf: 53.2
+    nr: 61.2
     lim: 8
     penalties:
       satFat: 5.9
@@ -181,7 +183,6 @@ nutrition:
     niacin: 64
     copper: 62
     vitE: 41
-    niacin: 40
     phosphorus: 40
     riboflavin: 37
     magnesium: 35

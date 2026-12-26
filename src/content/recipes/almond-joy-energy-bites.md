@@ -104,7 +104,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -113,8 +113,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.8
     nr: 42.2
     lim: 17.5
@@ -141,7 +141,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 89.3
     ultraProcessedPct: 10.7
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

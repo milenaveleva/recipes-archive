@@ -127,7 +127,7 @@ describe('identity + false friends', () => {
   });
 
   it('accepts water lines matched to plain water or excluded', () => {
-    expect(lineIssues(line('soda water', 3, 200))).toEqual({ errors: [], warnings: [] });
+    expect(lineIssues(line('soda water', 3, 200, { liquid: 'kept' }))).toEqual({ errors: [], warnings: [] });
     expect(lineIssues(line('ice cubes', null, null, { excludeFromNutrition: true }))).toEqual({ errors: [], warnings: [] });
   });
 
@@ -346,5 +346,42 @@ describe('dog treats', () => {
     const tiny = { title: 'Treat', servings: 40, course: 'Snack', ingredients: [{ raw: '100 g carrots', fdcId: 15, grams: 100 }] };
     expect(validateRecipe(tiny, foodById).errors.map((e) => e.code)).toContain('KCAL_PER_SERVING');
     expect(validateRecipe({ ...tiny, lists: [DOG_LIST] }, foodById).errors.map((e) => e.code)).not.toContain('KCAL_PER_SERVING');
+  });
+});
+
+describe('Nutri-Score basis gates', () => {
+  // Real fdcIds so the Nutri-Score food table (src/data/nutriscore-foods.json) knows them.
+  const OIL = 171413; // Oil, olive, salad or cooking
+  const RICE = 173756; // Chickpeas, mature seeds, raw
+  const real = new Map(foodById);
+  real.set(OIL, { fdcId: OIL, description: 'Oil, olive, salad or cooking', n: { energyKcal: 884, fat_g: 100, satFat_g: 13.8 } });
+  real.set(RICE, { fdcId: RICE, description: 'Chickpeas (garbanzo beans, bengal gram), mature seeds, raw', n: { energyKcal: 378, carbs_g: 63, protein_g: 20, fat_g: 6 } });
+  const gate = (ingredients: ValidatableIngredient[], extra: Partial<ValidatableRecipe> = {}) => {
+    const { errors, warnings } = validateRecipe({ servings: 4, course: 'Main Course', ingredients, ...extra }, real, {
+      skip: ['KCAL_PER_SERVING', 'SODIUM_PER_SERVING', 'DOMINANT_ENERGY', 'DOMINANT_CARB'],
+    });
+    return { errors: codes(errors), warnings: codes(warnings) };
+  };
+
+  it('asks every water line for its fate', () => {
+    expect(gate([line('300 g chickpeas, dry', RICE, 300, { item: 'chickpeas', note: 'dry', cooking: 'boiled' }), line('600 ml water', null, 600, { item: 'water', excludeFromNutrition: true })]).warnings).toContain('LIQUID_FATE');
+    expect(gate([line('300 g chickpeas, dry', RICE, 300, { item: 'chickpeas', note: 'dry', cooking: 'boiled' }), line('600 ml water', null, 600, { item: 'water', excludeFromNutrition: true, liquid: 'kept', cooking: 'boiled' })]).warnings).not.toContain('LIQUID_FATE');
+  });
+
+  it('requires a soaking, blanching or bath water line to be drained', () => {
+    const soak = line('1 l water, for soaking', null, 1000, { item: 'water', note: 'for soaking', excludeFromNutrition: true, liquid: 'kept' });
+    expect(gate([line('300 g chickpeas, dry', RICE, 300, { item: 'chickpeas', note: 'dry', cooking: 'boiled' }), soak]).errors).toContain('LIQUID_FATE');
+    expect(gate([line('300 g chickpeas, dry', RICE, 300, { item: 'chickpeas', note: 'dry', cooking: 'boiled' }), { ...soak, liquid: 'drained' }]).errors).not.toContain('LIQUID_FATE');
+  });
+
+  it('reports uncooked kept water above 20 % of a solid dish', () => {
+    expect(gate([line('300 g chickpeas, dry', RICE, 300, { item: 'chickpeas', note: 'dry', cooking: 'boiled' }), line('600 ml water', null, 600, { item: 'water', excludeFromNutrition: true, liquid: 'kept' })]).warnings).toContain('KEPT_WATER_SHARE');
+  });
+
+  it('checks a nutriCategory override against the dish', () => {
+    expect(gate([line('300 g chickpeas, dry', RICE, 300, { item: 'chickpeas', note: 'dry', cooking: 'boiled' })], { nutriCategory: 'beverage' }).errors).toContain('NUTRI_CATEGORY');
+    expect(gate([line('300 g chickpeas, dry', RICE, 300, { item: 'chickpeas', note: 'dry', cooking: 'boiled' })], { nutriCategory: 'fat-oil-nut-seed' }).errors).toContain('NUTRI_CATEGORY');
+    expect(gate([line('240 ml olive oil', OIL, 216)], { course: 'Condiment', nutriCategory: 'fat-oil-nut-seed' }).errors).not.toContain('NUTRI_CATEGORY');
+    expect(gate([line('300 g chickpeas, dry', RICE, 300, { item: 'chickpeas', note: 'dry', cooking: 'boiled' })], { course: 'Drink', nutriCategory: 'general' }).errors).toContain('NUTRI_CATEGORY');
   });
 });

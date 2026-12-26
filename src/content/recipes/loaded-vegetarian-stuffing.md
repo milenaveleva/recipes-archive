@@ -217,7 +217,7 @@ nutrition:
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
+      - "low-FODMAP vegetable broth"
       - "whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:

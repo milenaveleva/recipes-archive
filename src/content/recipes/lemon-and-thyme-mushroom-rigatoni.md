@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 300 g brown mushrooms (cremini)
     quantity: 300
     unit: g
@@ -113,8 +114,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -124,8 +125,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.03
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.6
     nr: 35
     lim: 6.4

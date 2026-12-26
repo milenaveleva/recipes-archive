@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86001724
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 81 g butter beans, dry
     group: Salad
     quantity: 81
@@ -37,6 +38,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 50 g sun-dried tomatoes
     group: Salad
     quantity: 50
@@ -127,7 +129,7 @@ nutrition:
     aromaticAdjustment: -0.001
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.1
     nr: 58.9
     lim: 2.8
@@ -151,6 +153,7 @@ nutrition:
     folate: 67
     magnesium: 65
     vitK: 46
+    niacin: 46
     phosphorus: 44
     potassium: 44
     iron: 43
@@ -161,7 +164,6 @@ nutrition:
     vitC: 25
     vitE: 24
     vitB6: 23
-    niacin: 21
     calcium: 15
     selenium: 15
     choline: 11

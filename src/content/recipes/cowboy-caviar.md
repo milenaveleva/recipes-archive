@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 300 g grape tomatoes, quartered
     quantity: 300
     unit: g

@@ -92,9 +92,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 918
-    protein_g: 4.5
+    energyKcal: 221
+    energyKj: 925
+    protein_g: 5.2
     fat_g: 16.1
     satFat_g: 4.2
     carbs_g: 15.7
@@ -121,11 +121,11 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 14
-    nr: 32.1
-    lim: 18.1
+    score: 5
+    band: moderate
+    nrf: 17
+    nr: 33.9
+    lim: 16.9
     penalties:
       satFat: 9.5
       freeSugar: 7.3
@@ -133,18 +133,19 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
-      - name: "honey"
+        pct: 25
+      - name: "rice malt syrup"
         pct: 16
       - name: "rolled oats"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 24
+    copper: 26
     vitE: 22
     manganese: 21
-    magnesium: 17
+    magnesium: 19
+    niacin: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -174,7 +175,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

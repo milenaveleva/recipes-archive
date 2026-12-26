@@ -25,6 +25,7 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml water
     quantity: 480
     unit: ml
@@ -35,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 320 g millet
     quantity: 320
     unit: g
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cinnamon
     quantity: 1
     unit: tsp
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp vanilla extract
     quantity: 1
     unit: tsp
@@ -61,6 +65,7 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 306

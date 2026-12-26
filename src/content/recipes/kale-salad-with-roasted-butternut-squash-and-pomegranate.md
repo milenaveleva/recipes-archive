@@ -135,8 +135,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 106.2
     nr: 118.5
     lim: 12.3
@@ -174,7 +174,7 @@ nutrition:
     iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 84.6
+    minimallyProcessedPct: 83.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

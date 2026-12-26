@@ -117,13 +117,13 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.6
     nr: 26.3
     lim: 10.8
@@ -141,12 +141,13 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 52
-    niacin: 12
+    niacin: 15
     copper: 12
   processing:
-    minimallyProcessedPct: 19.5
-    ultraProcessedPct: 79.3
-    band: highly-processed
+    minimallyProcessedPct: 20.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

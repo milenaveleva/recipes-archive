@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 5 cloves garlic
     group: Ingredients
     quantity: 5
@@ -148,7 +149,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.1
     nr: 57
     lim: 4.8

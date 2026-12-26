@@ -99,6 +99,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp vanilla extract
     group: Apple and vanilla filling
     quantity: 2
@@ -178,7 +179,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -187,8 +188,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.9
     nr: 24.9
     lim: 13
@@ -212,10 +213,10 @@ nutrition:
     vitE: 34
     phosphorus: 31
     selenium: 30
+    niacin: 28
     thiamin: 21
     magnesium: 20
     zinc: 18
-    niacin: 17
     iron: 15
     vitK: 13
     riboflavin: 13

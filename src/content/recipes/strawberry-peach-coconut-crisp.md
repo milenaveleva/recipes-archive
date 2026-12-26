@@ -121,18 +121,18 @@ nutrition:
     fat_g: 13.6
     satFat_g: 3.2
     carbs_g: 52.6
-    fiber_g: 4.1
-    sugar_g: 31.4
+    fiber_g: 4.5
+    sugar_g: 31.6
     sodium_mg: 5
-    availableCarb_g: 48.4
+    availableCarb_g: 48
   glycemic:
-    gi: 60
+    gi: 61
     gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 50
   nutriScore:
     grade: C
     points: 5
@@ -140,18 +140,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 18.3
-    nr: 37.3
-    lim: 19
+    score: 5
+    band: moderate
+    nrf: 18.9
+    nr: 37.7
+    lim: 18.8
     penalties:
       satFat: 4.8
-      freeSugar: 14.1
+      freeSugar: 14
       sodium: 0.1
     coverage: 1
     energySources:
@@ -168,6 +168,7 @@ nutrition:
     manganese: 45
     vitE: 15
     copper: 13
+    niacin: 12
     magnesium: 11
   processing:
     minimallyProcessedPct: 100

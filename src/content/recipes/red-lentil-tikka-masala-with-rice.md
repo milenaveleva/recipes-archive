@@ -61,6 +61,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp curry powder
     quantity: 2
     unit: tsp
@@ -114,6 +115,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 ml plant-based cooking cream
     quantity: 400
     unit: ml
@@ -148,6 +150,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 572
@@ -170,7 +173,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -230,21 +233,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.08
-    estimatedShare: 0.141
+    load: 7.334
+    estimatedShare: 0.179
     ratios:
-      oligos: 7.08
+      oligos: 7.334
       fructose: 3.301
       polyols: 0.5
       lactose: 0
     perServing:
-      fructan_g: 1.037
-      gos_g: 0.598
+      fructan_g: 1.064
+      gos_g: 0.647
       excessFructose_g: 0.495
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.1
-      total_g: 2.231
+      total_g: 2.307
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

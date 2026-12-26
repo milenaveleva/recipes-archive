@@ -120,7 +120,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -153,6 +153,7 @@ nutrition:
     selenium: 136
     vitK: 119
     vitB6: 84
+    niacin: 77
     vitE: 56
     vitC: 50
     vitD: 50

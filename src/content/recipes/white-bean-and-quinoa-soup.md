@@ -79,6 +79,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp dried thyme
     quantity: 0.5
     unit: tsp
@@ -88,6 +89,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp crushed red pepper
     quantity: 0.5
     unit: tsp
@@ -97,6 +99,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp chipotle powder
     quantity: 0.25
     unit: tsp
@@ -106,6 +109,7 @@ ingredients:
     fdcId: 9000109
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 960 ml vegetable broth, low sodium
     quantity: 960
     unit: ml
@@ -116,6 +120,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 170 g quinoa, dry, rinsed
     quantity: 170
     unit: g
@@ -125,6 +130,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 794 g canned diced tomatoes
     quantity: 794
     unit: g
@@ -133,6 +139,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -150,6 +157,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 32 g kale, chopped, ribs removed
     quantity: 32
     unit: g
@@ -159,6 +167,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp nutritional yeast
     quantity: 2
     unit: tbsp
@@ -168,6 +177,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lemon juice
     quantity: 15
     unit: ml
@@ -211,18 +221,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
     score: 8
     band: high
-    nrf: 68.2
-    nr: 77
-    lim: 8.8
+    nrf: 84.8
+    nr: 93.4
+    lim: 8.6
     penalties:
-      satFat: 1
+      satFat: 0.8
       freeSugar: 1.3
       sodium: 6.5
     coverage: 1

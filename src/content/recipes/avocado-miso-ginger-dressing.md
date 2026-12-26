@@ -80,6 +80,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 10 g cilantro, fresh
     quantity: 10
     unit: g
@@ -111,7 +112,7 @@ nutrition:
     measuredGiPct: 46
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1

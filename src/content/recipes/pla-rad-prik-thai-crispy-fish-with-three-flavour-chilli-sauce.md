@@ -72,6 +72,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 23 g honey
     group: Three-flavour chilli sauce
     quantity: 23
@@ -81,6 +82,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 ml lime juice (from 2 limes)
     group: Three-flavour chilli sauce
     quantity: 60
@@ -92,6 +94,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 160 g brown jasmine rice, dry
     group: Side and garnish
     quantity: 160
@@ -102,6 +105,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g coriander leaves, fresh
     group: Side and garnish
     quantity: 10

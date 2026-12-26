@@ -131,8 +131,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.033
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 88.9
     nr: 93.3
     lim: 4.4
@@ -158,6 +158,7 @@ nutrition:
     selenium: 82
     vitE: 77
     riboflavin: 75
+    niacin: 65
     pantothenicAcid: 60
     vitB6: 54
     thiamin: 45

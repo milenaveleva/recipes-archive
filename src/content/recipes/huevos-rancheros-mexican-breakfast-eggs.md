@@ -65,6 +65,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: ½ tsp ground chili (or sweet paprika)
     group: Main ingredients
     quantity: 0.5

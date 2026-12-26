@@ -57,6 +57,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 86 g smooth peanut butter
     group: Peanut dressing
     quantity: 86

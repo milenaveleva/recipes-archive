@@ -24,6 +24,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 3 sun-dried tomatoes, diced
     quantity: 3
     item: sun-dried tomatoes
@@ -150,7 +151,7 @@ nutrition:
     aromaticAdjustment: -0.007
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.9
     nr: 71
     lim: 5

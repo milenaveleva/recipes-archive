@@ -137,7 +137,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -146,8 +146,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.7
     nr: 30.4
     lim: 10.7
@@ -169,6 +169,7 @@ nutrition:
     manganese: 81
     copper: 26
     vitE: 24
+    niacin: 21
     selenium: 21
     phosphorus: 17
     thiamin: 16

@@ -71,6 +71,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 173 g kidney beans, dry
     quantity: 173
     unit: g
@@ -81,6 +82,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 480 g canned diced tomatoes
     quantity: 480
     unit: g
@@ -202,7 +204,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.018
@@ -259,21 +261,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.48
-    estimatedShare: 0.308
+    load: 13.208
+    estimatedShare: 0.356
     ratios:
-      oligos: 12.48
+      oligos: 13.208
       fructose: 1.286
       polyols: 0.101
       lactose: 0
     perServing:
-      fructan_g: 2.119
-      gos_g: 0.825
+      fructan_g: 2.198
+      gos_g: 0.965
       excessFructose_g: 0.193
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0
-      total_g: 3.157
+      total_g: 3.376
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

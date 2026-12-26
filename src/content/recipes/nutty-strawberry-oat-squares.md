@@ -125,7 +125,7 @@ nutrition:
     measuredGiPct: 39
   nutriScore:
     grade: D
-    points: 13
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -158,8 +158,11 @@ nutrition:
     copper: 15
   processing:
     minimallyProcessedPct: 79.6
-    ultraProcessedPct: 0.7
-    band: minimally-processed
+    ultraProcessedPct: 19.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 600 ml vegetable broth
     quantity: 600
     unit: ml
@@ -228,7 +229,7 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1

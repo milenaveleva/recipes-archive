@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 eggs
     group: Salad base
     quantity: 2
@@ -171,7 +172,7 @@ nutrition:
     aromaticAdjustment: -0.022
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53
     nr: 58
     lim: 5
@@ -198,6 +199,7 @@ nutrition:
     selenium: 46
     thiamin: 44
     iron: 40
+    niacin: 39
     zinc: 39
     phosphorus: 38
     riboflavin: 36

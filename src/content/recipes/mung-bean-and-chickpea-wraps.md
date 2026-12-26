@@ -98,6 +98,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 1 tsp baking powder
     quantity: 1
     unit: tsp
@@ -129,7 +130,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -10
+    points: -4
     category: general
     version: "2023"
     coverage: 1

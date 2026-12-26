@@ -107,7 +107,7 @@ nutrition:
     method: fii v7
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 127.1
     nr: 132.2
     lim: 5.1

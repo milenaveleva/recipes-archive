@@ -24,6 +24,7 @@ ingredients:
     fdcId: 89000119
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 6½ tbsp extra virgin olive oil
     quantity: 6.5
     unit: tbsp
@@ -109,8 +110,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16.7
     nr: 25.8
     lim: 9.1
@@ -131,6 +132,7 @@ nutrition:
   micronutrients:
     vitE: 33
     manganese: 29
+    niacin: 28
     calcium: 22
     magnesium: 22
     selenium: 21
@@ -141,7 +143,7 @@ nutrition:
     riboflavin: 14
   processing:
     minimallyProcessedPct: 69.2
-    ultraProcessedPct: 22.7
+    ultraProcessedPct: 22.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

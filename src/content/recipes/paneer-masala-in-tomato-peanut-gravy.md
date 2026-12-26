@@ -149,7 +149,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 5 g coriander, fresh, chopped
     quantity: 5
     unit: g
@@ -180,8 +181,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -193,7 +194,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.8
+    nrf: 37.9
     nr: 51.2
     lim: 13.4
     penalties:
@@ -214,6 +215,7 @@ nutrition:
     manganese: 44
     vitE: 39
     vitC: 38
+    niacin: 32
     copper: 30
     calcium: 24
     vitK: 23
@@ -221,7 +223,6 @@ nutrition:
     vitA: 22
     zinc: 22
     magnesium: 14
-    niacin: 13
     iron: 13
     riboflavin: 12
     folate: 12

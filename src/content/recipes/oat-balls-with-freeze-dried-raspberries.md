@@ -84,7 +84,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -93,10 +93,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 24.4
-    nr: 30.4
+    score: 5
+    band: moderate
+    nrf: 25.4
+    nr: 31.4
     lim: 6
     penalties:
       satFat: 4.1
@@ -111,9 +111,9 @@ nutrition:
       - name: "dates"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 11
+    vitE: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

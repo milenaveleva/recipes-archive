@@ -139,11 +139,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.3
     nr: 44.2
@@ -169,6 +169,7 @@ nutrition:
     vitE: 21
     selenium: 17
     riboflavin: 14
+    niacin: 13
     iron: 11
     zinc: 11
     phosphorus: 10

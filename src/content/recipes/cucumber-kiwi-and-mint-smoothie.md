@@ -71,6 +71,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 60 g ice
     quantity: 60
     unit: g
@@ -79,6 +80,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 115

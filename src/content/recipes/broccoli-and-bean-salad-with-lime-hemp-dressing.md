@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 86 g chickpeas, dry
     group: Salad
     quantity: 86
@@ -38,6 +39,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 180 g broccoli florets, finely chopped
     group: Salad
     quantity: 180
@@ -195,6 +197,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: black pepper to taste
     group: Creamy lime dressing
     item: black pepper to taste
@@ -224,7 +227,7 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 1

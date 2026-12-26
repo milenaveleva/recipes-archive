@@ -183,6 +183,7 @@ ingredients:
     fdcId: 168906
     matchConfidence: high
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 602
@@ -210,7 +211,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.038

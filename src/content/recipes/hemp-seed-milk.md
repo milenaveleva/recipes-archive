@@ -23,6 +23,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 80 g hulled hemp seeds
     quantity: 80
     unit: g
@@ -76,7 +77,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
@@ -104,8 +105,8 @@ nutrition:
     phosphorus: 26
     thiamin: 22
     zinc: 19
+    niacin: 18
     riboflavin: 14
-    niacin: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

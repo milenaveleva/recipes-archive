@@ -54,6 +54,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 720 g ice
     quantity: 720
     unit: g
@@ -62,6 +63,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 77
@@ -89,11 +91,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -2.6
     nr: 43.3

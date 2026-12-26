@@ -22,6 +22,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 200 ml vegetable broth
     quantity: 200
     unit: ml

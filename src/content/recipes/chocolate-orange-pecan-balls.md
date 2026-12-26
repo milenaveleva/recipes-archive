@@ -87,7 +87,7 @@ nutrition:
     satFat_g: 1.4
     carbs_g: 17.8
     fiber_g: 1.9
-    sugar_g: 5.4
+    sugar_g: 8.6
     sodium_mg: 92
     availableCarb_g: 15.9
   glycemic:
@@ -100,25 +100,25 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
-    coverage: 0.79
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 3.8
-    nr: 22.3
-    lim: 18.5
+    score: 3
+    band: low
+    nrf: 1.1
+    nr: 22.5
+    lim: 21.4
     penalties:
       satFat: 5.3
-      freeSugar: 10.1
+      freeSugar: 13
       sodium: 3.1
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "graham crackers"
         pct: 37
@@ -134,7 +134,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 37.7
     ultraProcessedPct: 25.1
-    band: moderately-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate (about 60 %)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

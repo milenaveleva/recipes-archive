@@ -24,7 +24,6 @@ Same shape as the Medical Medium `en/<slug>.json`, with `id` the file name and t
   "cuisine": "Australian",
   "course": "Main Course",
   "servings": 2,
-  "nutriCategory": "general",
   "ingredients": [
     { "orig": "1 cup rolled (traditional) oats", "en": "83 g rolled oats", "cooking": "raw" }
   ],

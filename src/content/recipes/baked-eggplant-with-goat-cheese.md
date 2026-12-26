@@ -131,8 +131,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.2
     nr: 43.2
     lim: 16.1
@@ -153,6 +153,7 @@ nutrition:
   micronutrients:
     manganese: 122
     copper: 102
+    niacin: 55
     vitE: 47
     potassium: 41
     vitK: 39

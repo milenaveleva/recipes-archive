@@ -26,6 +26,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 400 g broccoli florets
     quantity: 400
     unit: g
@@ -135,7 +136,7 @@ nutrition:
     aromaticAdjustment: -0.022
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65
     nr: 73
     lim: 7.9
@@ -158,6 +159,7 @@ nutrition:
     vitC: 201
     manganese: 167
     copper: 142
+    niacin: 103
     vitE: 92
     magnesium: 71
     phosphorus: 67

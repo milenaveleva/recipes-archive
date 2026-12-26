@@ -157,6 +157,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp dill, fresh, chopped
     group: Zucchini-cashew sauce
     quantity: 1
@@ -250,9 +251,9 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
-    nrf: 50.6
-    nr: 60.9
+    band: moderate
+    nrf: 53.5
+    nr: 63.8
     lim: 10.4
     penalties:
       satFat: 3.6

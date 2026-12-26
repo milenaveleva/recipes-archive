@@ -115,7 +115,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -162,7 +162,6 @@ nutrition:
     selenium: 16
     pantothenicAcid: 15
     iron: 14
-    niacin: 13
     folate: 13
     vitB12: 13
     vitA: 10

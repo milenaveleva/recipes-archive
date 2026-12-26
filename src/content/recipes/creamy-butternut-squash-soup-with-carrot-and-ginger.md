@@ -21,6 +21,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g carrots
     quantity: 150
     unit: g
@@ -29,6 +30,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable stock
     quantity: 600
     unit: ml
@@ -38,6 +40,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
     unit: tbsp
@@ -72,6 +75,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp chopped fresh coriander
     quantity: 1
     unit: tbsp
@@ -90,6 +94,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 g cashews
     group: To garnish
     quantity: 30
@@ -110,6 +115,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 281
@@ -131,8 +137,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -142,8 +148,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.039
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 94.7
     nr: 111.1
     lim: 16.4

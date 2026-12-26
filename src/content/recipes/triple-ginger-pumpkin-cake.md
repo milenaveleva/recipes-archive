@@ -142,18 +142,18 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: D
-    points: 12
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 8.8
     nr: 28.4
     lim: 19.5
@@ -180,8 +180,8 @@ nutrition:
     vitK: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 91.3
-    ultraProcessedPct: 5.4
+    minimallyProcessedPct: 94.6
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -79,6 +79,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 tsp ground cumin
     group: Spices and pantry
     quantity: 1

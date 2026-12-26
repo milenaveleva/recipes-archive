@@ -136,8 +136,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.6
     nr: 37.4
     lim: 13.8
@@ -174,8 +174,11 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 25.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 30.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

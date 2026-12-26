@@ -166,6 +166,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 233 g pure icing sugar, sifted
     group: Cross
     quantity: 233
@@ -199,16 +200,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1543
-    protein_g: 3.2
+    energyKcal: 393
+    energyKj: 1645
+    protein_g: 3.1
     fat_g: 6.7
     satFat_g: 1.1
-    carbs_g: 76.3
-    fiber_g: 3.1
-    sugar_g: 33.3
-    sodium_mg: 29
-    availableCarb_g: 73.2
+    carbs_g: 80.8
+    fiber_g: 3
+    sugar_g: 37.7
+    sodium_mg: 31
+    availableCarb_g: 77.8
   glycemic:
     gi: 64
     gl: 49
@@ -231,9 +232,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 1.2
-    nr: 16.1
-    lim: 14.9
+    nrf: -1.3
+    nr: 14.9
+    lim: 16.2
     penalties:
       satFat: 1.3
       freeSugar: 14.5
@@ -245,7 +246,7 @@ nutrition:
       - name: "pure icing sugar"
         pct: 20
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -253,11 +254,12 @@ nutrition:
     thiamin: 16
     copper: 15
     vitE: 13
-    vitB6: 13
     folate: 13
+    niacin: 12
+    vitB6: 12
   processing:
     minimallyProcessedPct: 93
-    ultraProcessedPct: 2.5
+    ultraProcessedPct: 4.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

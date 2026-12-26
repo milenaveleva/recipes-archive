@@ -32,6 +32,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp maple syrup
     quantity: 1
     unit: tbsp
@@ -85,6 +86,7 @@ ingredients:
     fdcId: 82032140
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 25 g pecan halves
     quantity: 25
     unit: g
@@ -131,7 +133,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: D
-    points: 15
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -140,8 +142,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16.1
     nr: 31.9
     lim: 15.9
@@ -167,9 +169,9 @@ nutrition:
     phosphorus: 54
     zinc: 47
     vitA: 39
+    niacin: 37
     riboflavin: 30
     iron: 24
-    niacin: 21
     vitB6: 19
     potassium: 16
     folate: 15

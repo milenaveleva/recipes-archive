@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 7 g active dry yeast
     group: Ingredients
     quantity: 7
@@ -142,7 +143,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 9
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -152,8 +153,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.5
     nr: 37.1
     lim: 13.6
@@ -193,8 +194,11 @@ nutrition:
     potassium: 12
   processing:
     minimallyProcessedPct: 62.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 9.9
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

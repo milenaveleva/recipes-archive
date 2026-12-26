@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic
     quantity: 4
     unit: cloves
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 9 g fresh ginger, roughly chopped
     quantity: 9
     unit: g
@@ -41,6 +43,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp long red chili, roughly chopped
     quantity: 1
     unit: tbsp
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170106
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground coriander
     quantity: 1
     unit: tsp
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp cayenne pepper
     quantity: 0.25
     unit: tsp
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 840 g butternut squash, peeled and seeded
     quantity: 840
     unit: g
@@ -87,6 +94,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml vegetable broth
     quantity: 480
     unit: ml
@@ -97,6 +105,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 15 ml fresh lime juice
     quantity: 15
     unit: ml

@@ -108,7 +108,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -117,8 +117,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 3
+    band: low
     nrf: 2.1
     nr: 22.9
     lim: 20.8
@@ -135,7 +135,7 @@ nutrition:
       - name: "honey"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 11
   processing:

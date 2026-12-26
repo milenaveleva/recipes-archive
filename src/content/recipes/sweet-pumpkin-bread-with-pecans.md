@@ -159,7 +159,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -169,8 +169,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.7
     nr: 31
     lim: 12.2
@@ -198,7 +198,6 @@ nutrition:
     zinc: 24
     thiamin: 23
     magnesium: 22
-    niacin: 17
     riboflavin: 16
     vitB6: 16
     iron: 16

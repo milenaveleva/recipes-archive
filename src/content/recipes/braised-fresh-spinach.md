@@ -21,6 +21,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 130 g onion
     group: Main ingredients
     quantity: 130
@@ -57,6 +58,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g whole-wheat breadcrumbs
     group: Main ingredients
     quantity: 20
@@ -66,6 +68,7 @@ ingredients:
     fdcId: 9000124
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Main ingredients
     quantity: 1
@@ -76,6 +79,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 159

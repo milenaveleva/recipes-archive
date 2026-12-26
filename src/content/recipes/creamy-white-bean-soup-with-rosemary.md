@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 300 ml vegetable broth
     group: Ingredients
     quantity: 300
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic
     group: Ingredients
     quantity: 4
@@ -66,6 +68,7 @@ ingredients:
     fdcId: 171333
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -76,6 +79,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 172

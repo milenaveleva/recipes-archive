@@ -153,6 +153,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 95
+    niacin: 79
     vitE: 77
     vitB6: 58
     copper: 58

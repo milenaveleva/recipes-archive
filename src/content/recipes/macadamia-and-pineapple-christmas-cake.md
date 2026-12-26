@@ -147,8 +147,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1502
+    energyKcal: 364
+    energyKj: 1523
     protein_g: 4.4
     fat_g: 22.1
     satFat_g: 3.5
@@ -172,15 +172,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 12.2
-    nr: 21.8
-    lim: 9.6
+    score: 4
+    band: low
+    nrf: 11.6
+    nr: 21.7
+    lim: 10
     penalties:
       satFat: 4.9
       freeSugar: 3.8
@@ -200,6 +200,7 @@ nutrition:
     vitE: 22
     phosphorus: 20
     copper: 18
+    niacin: 14
     vitB6: 14
     pantothenicAcid: 13
     thiamin: 12

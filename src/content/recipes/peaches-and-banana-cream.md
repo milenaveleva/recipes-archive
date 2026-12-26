@@ -41,6 +41,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ¼ tsp ground cinnamon
     quantity: 0.25
     unit: tsp
@@ -90,7 +91,7 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1

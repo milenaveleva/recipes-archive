@@ -118,7 +118,7 @@ nutrition:
     fiber_g: 4.1
     sugar_g: 1.7
     sodium_mg: 101
-    availableCarb_g: 6.9
+    availableCarb_g: 5.3
   glycemic:
     gi: 35
     gl: 2
@@ -141,8 +141,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.9
-    nr: 45.2
+    nrf: 40.5
+    nr: 46.8
     lim: 6.3
     penalties:
       satFat: 5.5
@@ -162,6 +162,7 @@ nutrition:
     vitB12: 242
     vitK: 151
     vitD: 114
+    niacin: 114
     vitE: 107
     selenium: 81
     pantothenicAcid: 52

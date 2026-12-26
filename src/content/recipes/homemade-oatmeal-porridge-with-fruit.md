@@ -27,6 +27,7 @@ ingredients:
     fdcId: 2346396
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2-3 dried apricots, puréed
     quantity: 2
     quantity2: 3
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 173941
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: seasonal fruit, to taste
     item: seasonal fruit
     note: to taste

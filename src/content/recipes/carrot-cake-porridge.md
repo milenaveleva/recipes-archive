@@ -24,6 +24,7 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 750 ml water
     quantity: 750
     unit: ml
@@ -34,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 150 g carrots, grated
     quantity: 150
     unit: g
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cinnamon
     quantity: 1
     unit: tsp
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g flaxseeds
     quantity: 15
     unit: g
@@ -161,6 +165,7 @@ nutrition:
     copper: 43
     magnesium: 35
     vitA: 31
+    niacin: 20
     thiamin: 19
     phosphorus: 19
     iron: 16

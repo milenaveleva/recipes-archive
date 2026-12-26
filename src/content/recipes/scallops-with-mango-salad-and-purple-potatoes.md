@@ -190,6 +190,7 @@ nutrition:
     vitC: 40
     vitE: 40
     copper: 38
+    niacin: 30
     vitB6: 22
     magnesium: 22
     manganese: 22
@@ -200,7 +201,7 @@ nutrition:
     phosphorus: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 90.8
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

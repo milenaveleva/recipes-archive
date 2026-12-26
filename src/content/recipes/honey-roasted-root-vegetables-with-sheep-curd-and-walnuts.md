@@ -181,6 +181,7 @@ nutrition:
     vitE: 27
     vitB6: 27
     potassium: 25
+    niacin: 24
     magnesium: 21
     phosphorus: 21
     calcium: 20

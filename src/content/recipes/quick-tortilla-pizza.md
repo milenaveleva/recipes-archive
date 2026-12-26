@@ -147,7 +147,7 @@ nutrition:
     satFat_g: 34.7
     carbs_g: 30
     fiber_g: 6.3
-    sugar_g: 3.3
+    sugar_g: 3.6
     sodium_mg: 1788
     availableCarb_g: 23.7
   glycemic:
@@ -170,10 +170,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.03
   balance:
-    score: 2
-    band: poor
-    nrf: 15.9
-    nr: 43
+    score: 4
+    band: low
+    nrf: 16
+    nr: 43.1
     lim: 27.1
     penalties:
       satFat: 18.6
@@ -212,8 +212,12 @@ nutrition:
     manganese: 11
   processing:
     minimallyProcessedPct: 17.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 64.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "grated Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

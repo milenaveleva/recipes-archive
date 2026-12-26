@@ -131,7 +131,7 @@ nutrition:
     measuredGiPct: 50
   nutriScore:
     grade: A
-    points: -4
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -141,7 +141,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.3
     nr: 74.5
     lim: 12.2
@@ -164,6 +164,7 @@ nutrition:
     copper: 65
     vitA: 52
     magnesium: 45
+    niacin: 38
     vitE: 31
     vitK: 31
     iron: 27
@@ -180,7 +181,7 @@ nutrition:
     choline: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 47
+    minimallyProcessedPct: 48.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 5 tbsp extra virgin olive oil
     group: Pastry
     quantity: 5
@@ -143,9 +144,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 626
-    energyKj: 2618
-    protein_g: 9
+    energyKcal: 641
+    energyKj: 2682
+    protein_g: 10.3
     fat_g: 42.1
     satFat_g: 5.2
     carbs_g: 58.9
@@ -163,7 +164,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: D
-    points: 14
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -172,15 +173,15 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 0.7
-    nr: 17.8
-    lim: 17
+    score: 3
+    band: low
+    nrf: 2.8
+    nr: 19.2
+    lim: 16.4
     penalties:
       satFat: 4.1
       freeSugar: 11.9
-      sodium: 0.5
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "pecans"
@@ -192,20 +193,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 95
-    copper: 52
+    manganese: 102
+    copper: 57
     vitE: 35
+    niacin: 32
+    riboflavin: 26
+    selenium: 25
+    vitB6: 22
     zinc: 22
     thiamin: 21
-    niacin: 21
     phosphorus: 21
     magnesium: 20
     pantothenicAcid: 19
     choline: 16
     iron: 12
   processing:
-    minimallyProcessedPct: 94.1
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 93.9
+    ultraProcessedPct: 6.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

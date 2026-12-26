@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tbsp olive oil
     quantity: 1
     unit: tbsp
@@ -159,6 +160,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 60 g pickled red onion
     group: Optional for serving
     quantity: 60

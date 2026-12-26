@@ -172,10 +172,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 3
-    band: low
-    nrf: 20.5
-    nr: 44.2
+    score: 5
+    band: moderate
+    nrf: 21.2
+    nr: 44.9
     lim: 23.7
     penalties:
       satFat: 11.9
@@ -202,19 +202,18 @@ nutrition:
     pantothenicAcid: 26
     choline: 25
     calcium: 25
+    vitE: 24
     thiamin: 24
     vitB6: 23
     iron: 23
     copper: 23
-    vitE: 21
     vitA: 20
-    niacin: 16
     vitC: 15
     folate: 15
     magnesium: 15
   processing:
     minimallyProcessedPct: 31.3
-    ultraProcessedPct: 30.9
+    ultraProcessedPct: 25.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

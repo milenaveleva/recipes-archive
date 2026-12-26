@@ -69,6 +69,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 159
@@ -91,7 +92,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -9
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -100,8 +101,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 72.8
     nr: 78.4
     lim: 5.6

@@ -181,6 +181,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 275
@@ -213,8 +214,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.7
     nr: 39
     lim: 8.2

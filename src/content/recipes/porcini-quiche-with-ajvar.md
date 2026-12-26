@@ -107,6 +107,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 445
@@ -129,7 +130,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -138,8 +139,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.3
     nr: 37.5
     lim: 19.1
@@ -179,8 +180,13 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 47
-    ultraProcessedPct: 8.5
-    band: moderately-processed
+    ultraProcessedPct: 52.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Gouda"
+      - "plant-based crème fraîche"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

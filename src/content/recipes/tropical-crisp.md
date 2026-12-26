@@ -161,13 +161,13 @@ nutrition:
     fat_g: 8.9
     satFat_g: 2.3
     carbs_g: 40.1
-    fiber_g: 2.8
-    sugar_g: 26.4
+    fiber_g: 3.1
+    sugar_g: 26.5
     sodium_mg: 6
-    availableCarb_g: 37.3
+    availableCarb_g: 37
   glycemic:
     gi: 61
-    gl: 23
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
@@ -184,14 +184,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 12
-    nr: 32
-    lim: 20
+    score: 4
+    band: low
+    nrf: 12.7
+    nr: 32.4
+    lim: 19.8
     penalties:
       satFat: 4.8
-      freeSugar: 15
+      freeSugar: 14.8
       sodium: 0.1
     coverage: 1
     energySources:

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 5½ tbsp garlic-infused olive oil
     quantity: 5.5
     unit: tbsp
@@ -152,7 +153,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "hot sauce"
+      - "low-FODMAP hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

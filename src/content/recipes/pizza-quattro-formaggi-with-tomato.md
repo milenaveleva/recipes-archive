@@ -44,6 +44,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Dough and sauce
     quantity: 2
@@ -143,7 +144,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 9
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -153,8 +154,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.7
     nr: 39
     lim: 13.2
@@ -195,8 +196,11 @@ nutrition:
     choline: 17
   processing:
     minimallyProcessedPct: 63.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 9.5
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

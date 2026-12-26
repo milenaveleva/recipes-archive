@@ -24,6 +24,7 @@ ingredients:
     fdcId: 168906
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp avocado oil
     quantity: 1
     unit: tsp
@@ -117,18 +118,18 @@ nutrition:
     fat_g: 24.5
     satFat_g: 3.6
     carbs_g: 76.2
-    fiber_g: 2.7
-    sugar_g: 8.8
+    fiber_g: 5.9
+    sugar_g: 9.3
     sodium_mg: 771
-    availableCarb_g: 73.5
+    availableCarb_g: 70.3
   glycemic:
     gi: 49
-    gl: 36
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 9
+    measuredGiPct: 10
   nutriScore:
     grade: C
     points: 4
@@ -141,16 +142,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 2
-    band: poor
-    nrf: 12.5
-    nr: 27.2
-    lim: 14.7
+    score: 5
+    band: moderate
+    nrf: 17.8
+    nr: 29.3
+    lim: 11.5
     penalties:
       satFat: 3.2
-      freeSugar: 5.5
+      freeSugar: 2.3
       sodium: 6
-    coverage: 0.42
+    coverage: 1
     energySources:
       - name: "soba noodles"
         pct: 48
@@ -162,10 +163,10 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 82
+    niacin: 48
     vitK: 33
     vitC: 32
     copper: 32
-    niacin: 29
     magnesium: 28
     thiamin: 27
     riboflavin: 24
@@ -177,7 +178,7 @@ nutrition:
     iron: 14
     vitE: 13
   processing:
-    minimallyProcessedPct: 79.8
+    minimallyProcessedPct: 31.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

@@ -143,6 +143,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tsp extra virgin olive oil, for the bananas
     group: Ingredients
     quantity: 1
@@ -176,7 +177,7 @@ nutrition:
     fiber_g: 14.4
     sugar_g: 41.6
     sodium_mg: 138
-    availableCarb_g: 105.4
+    availableCarb_g: 104.7
   glycemic:
     gi: 61
     gl: 64
@@ -196,10 +197,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 18.5
-    nr: 30.1
+    score: 5
+    band: moderate
+    nrf: 18.9
+    nr: 30.5
     lim: 11.6
     penalties:
       satFat: 7.1

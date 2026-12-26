@@ -156,8 +156,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
-    nr: 52.8
+    nrf: 45.4
+    nr: 52.9
     lim: 7.5
     penalties:
       satFat: 5.2
@@ -174,7 +174,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 61
+    niacin: 70
+    vitE: 62
     vitB6: 50
     copper: 47
     vitC: 45

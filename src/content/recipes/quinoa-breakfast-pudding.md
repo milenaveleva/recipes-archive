@@ -107,8 +107,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.3
     nr: 39.6
     lim: 8.3
@@ -137,7 +137,7 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 70.6
-    ultraProcessedPct: 29.4
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

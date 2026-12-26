@@ -46,6 +46,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 4 cloves garlic
     group: Fish and marinade
     quantity: 4

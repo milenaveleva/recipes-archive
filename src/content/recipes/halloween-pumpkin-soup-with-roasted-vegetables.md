@@ -110,6 +110,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g plant-based sour cream
     group: To serve
     quantity: 100
@@ -140,6 +141,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: Pantry staples
     quantity: 1
@@ -150,6 +152,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 289

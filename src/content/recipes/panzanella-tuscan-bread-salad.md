@@ -117,7 +117,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -128,7 +128,7 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.7
     nr: 59.3
     lim: 9.6
@@ -152,6 +152,7 @@ nutrition:
     vitK: 48
     vitE: 47
     copper: 43
+    niacin: 38
     thiamin: 31
     selenium: 30
     magnesium: 23
@@ -165,7 +166,7 @@ nutrition:
     zinc: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 65.4
+    minimallyProcessedPct: 53.2
     ultraProcessedPct: 34.6
     band: highly-processed
     containsUltraProcessed: true

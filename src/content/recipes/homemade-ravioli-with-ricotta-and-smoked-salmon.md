@@ -149,9 +149,9 @@ nutrition:
     aromaticAdjustment: -0.012
   balance:
     score: 7
-    band: high
-    nrf: 51.3
-    nr: 66.8
+    band: moderate
+    nrf: 52.3
+    nr: 67.8
     lim: 15.5
     penalties:
       satFat: 8.3
@@ -178,11 +178,11 @@ nutrition:
     magnesium: 63
     copper: 50
     vitB12: 46
+    vitE: 43
     iron: 43
     phosphorus: 43
     choline: 42
     vitC: 41
-    vitE: 39
     calcium: 37
     potassium: 36
     vitB6: 35

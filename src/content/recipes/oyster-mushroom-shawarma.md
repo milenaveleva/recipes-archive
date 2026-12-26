@@ -279,6 +279,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 702
@@ -301,7 +302,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -311,8 +312,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30
     nr: 40.6
     lim: 10.6
@@ -333,8 +334,8 @@ nutrition:
   micronutrients:
     manganese: 115
     copper: 101
+    niacin: 89
     vitK: 69
-    niacin: 64
     selenium: 63
     riboflavin: 61
     pantothenicAcid: 57

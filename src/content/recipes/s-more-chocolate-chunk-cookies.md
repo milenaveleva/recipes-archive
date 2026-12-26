@@ -124,16 +124,16 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: E
-    points: 24
+    points: 25
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -5.8
     nr: 19.2
@@ -142,7 +142,7 @@ nutrition:
       satFat: 9.5
       freeSugar: 14.2
       sodium: 1.4
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "dark chocolate (about 60 %)"
         pct: 34
@@ -156,8 +156,8 @@ nutrition:
     copper: 18
     manganese: 17
   processing:
-    minimallyProcessedPct: 66
-    ultraProcessedPct: 34
+    minimallyProcessedPct: 55.3
+    ultraProcessedPct: 44.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -53,6 +53,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 25 g ground hazelnuts
     group: Ingredients
     quantity: 25
@@ -121,8 +122,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 7.3
     nr: 26.8
     lim: 19.5
@@ -152,7 +153,7 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 49.8
-    ultraProcessedPct: 50.2
+    ultraProcessedPct: 40.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

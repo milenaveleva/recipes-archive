@@ -103,7 +103,7 @@ nutrition:
     fiber_g: 8.1
     sugar_g: 29.6
     sodium_mg: 4
-    availableCarb_g: 53.6
+    availableCarb_g: 52.7
   glycemic:
     gi: 55
     gl: 29
@@ -123,10 +123,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 25.4
-    nr: 36.5
+    score: 5
+    band: moderate
+    nrf: 26.7
+    nr: 37.8
     lim: 11.1
     penalties:
       satFat: 3.2
@@ -148,6 +148,7 @@ nutrition:
     manganese: 24
     magnesium: 23
     copper: 22
+    niacin: 13
     iron: 13
     riboflavin: 11
     vitK: 10

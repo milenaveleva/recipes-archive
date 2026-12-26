@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 55 g red onion, finely chopped
     quantity: 55
     unit: g

@@ -27,6 +27,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g dark chocolate (min. 70%), finely chopped
     group: Main ingredients
     quantity: 100
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 170273
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground cinnamon
     group: Main ingredients
     quantity: 0.5
@@ -47,6 +49,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 vanilla pod, seeds scraped
     group: Main ingredients
     quantity: 1
@@ -57,6 +60,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 pinch ground chilli
     group: Main ingredients
     quantity: 1
@@ -67,6 +71,7 @@ ingredients:
     fdcId: 9000166
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp honey
     group: Main ingredients
     quantity: 1
@@ -77,6 +82,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 ml plant-based whipping cream
     group: Main ingredients
     quantity: 50
@@ -134,7 +140,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v7
   balance:

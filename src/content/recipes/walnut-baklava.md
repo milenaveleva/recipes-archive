@@ -106,6 +106,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 60 ml honey
     group: Syrup
     quantity: 60
@@ -147,17 +148,17 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 64
   nutriScore:
-    grade: E
-    points: 20
+    grade: D
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -6
     nr: 12.1
@@ -180,9 +181,9 @@ nutrition:
     copper: 15
     manganese: 15
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 20.4
-    band: highly-processed
+    minimallyProcessedPct: 81.3
+    ultraProcessedPct: 18.7
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "sheets filo dough"

@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 150 g grated gouda
     group: Molletes base and topping
     quantity: 150
@@ -147,8 +148,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23
     nr: 36.5
     lim: 13.5
@@ -188,8 +189,11 @@ nutrition:
     vitA: 11
   processing:
     minimallyProcessedPct: 24.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 25
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "grated gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

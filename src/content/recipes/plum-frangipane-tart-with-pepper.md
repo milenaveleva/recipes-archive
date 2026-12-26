@@ -167,8 +167,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22
     nr: 32.9
     lim: 10.9
@@ -196,7 +196,6 @@ nutrition:
     riboflavin: 19
     phosphorus: 17
     zinc: 15
-    niacin: 14
     thiamin: 12
     iron: 12
     vitK: 10

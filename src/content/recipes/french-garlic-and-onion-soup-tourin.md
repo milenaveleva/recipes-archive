@@ -42,6 +42,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 eggs
     group: Ingredients
     quantity: 2
@@ -50,6 +51,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1⅔ tbsp extra virgin olive oil
     group: Seasonings and fat
     quantity: 1.667
@@ -79,6 +81,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 g thyme sprigs, fresh
     group: Seasonings and fat
     quantity: 5
@@ -119,6 +122,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 slices whole-wheat sourdough bread
     group: To serve
     quantity: 4
@@ -149,7 +153,7 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -159,8 +163,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.9
     nr: 37.6
     lim: 18.7
@@ -182,6 +186,7 @@ nutrition:
     manganese: 57
     selenium: 37
     vitE: 28
+    niacin: 26
     copper: 23
     thiamin: 22
     riboflavin: 20
@@ -195,8 +200,11 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 63.9
-    ultraProcessedPct: 32.3
-    band: highly-processed
+    ultraProcessedPct: 3.7
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

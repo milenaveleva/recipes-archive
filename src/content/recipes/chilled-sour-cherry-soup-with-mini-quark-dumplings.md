@@ -21,6 +21,7 @@ ingredients:
     fdcId: 173954
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml water
     group: Chilled sour cherry soup
     quantity: 400
@@ -32,6 +33,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 200 g plant-based sour cream
     group: Chilled sour cherry soup
     quantity: 200
@@ -41,6 +43,7 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml plant-based cooking cream
     group: Chilled sour cherry soup
     quantity: 100
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g honey
     group: Chilled sour cherry soup
     quantity: 100
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cinnamon
     group: Chilled sour cherry soup
     quantity: 1
@@ -70,6 +75,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 5 whole cloves
     group: Chilled sour cherry soup
     quantity: 5
@@ -88,6 +94,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 g quark (túró)
     group: Mini quark dumplings
     quantity: 250
@@ -98,6 +105,7 @@ ingredients:
     fdcId: 91000076
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp whole-wheat semolina
     group: Mini quark dumplings
     quantity: 3
@@ -108,6 +116,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 egg
     group: Mini quark dumplings
     quantity: 1
@@ -116,6 +125,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp honey, for the dumplings
     group: Mini quark dumplings
     quantity: 2
@@ -127,6 +137,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp whole-wheat breadcrumbs
     group: Mini quark dumplings
     quantity: 4
@@ -179,7 +190,7 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -188,8 +199,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.6
     nr: 31.7
     lim: 21.1
@@ -210,6 +221,7 @@ nutrition:
   micronutrients:
     manganese: 41
     copper: 30
+    niacin: 25
     vitE: 21
     vitC: 19
     selenium: 17

@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: ⅓ cup applesauce, unsweetened
     quantity: 0.333
     unit: cup
@@ -157,7 +158,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: D
-    points: 11
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -166,8 +167,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.5
     nr: 27.4
     lim: 17.8

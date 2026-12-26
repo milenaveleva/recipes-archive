@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 40 g red onion, diced
     quantity: 40
     unit: g

@@ -133,9 +133,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 649
-    protein_g: 2.9
+    energyKcal: 170
+    energyKj: 710
+    protein_g: 2.8
     fat_g: 10.5
     satFat_g: 3.9
     carbs_g: 16.4
@@ -153,20 +153,20 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: E
-    points: 23
+    points: 24
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 0.6
-    nr: 23
-    lim: 22.4
+    nrf: -3.8
+    nr: 20.8
+    lim: 24.5
     penalties:
       satFat: 11.5
       freeSugar: 12
@@ -185,9 +185,13 @@ nutrition:
     copper: 16
     manganese: 16
   processing:
-    minimallyProcessedPct: 75.6
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 77.6
+    ultraProcessedPct: 22.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lactose-free cream cheese"
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

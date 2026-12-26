@@ -80,6 +80,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 400 g canned whole tomatoes
     quantity: 400
     unit: g
@@ -161,8 +162,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.1
     nr: 59.1
     lim: 12
@@ -195,7 +196,6 @@ nutrition:
     choline: 30
     pantothenicAcid: 28
     phosphorus: 27
-    niacin: 26
     vitB12: 25
     zinc: 25
     iron: 24

@@ -116,6 +116,7 @@ ingredients:
     fdcId: 86001805
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 g dill, fresh, chopped
     group: Salad
     quantity: 4
@@ -235,7 +236,6 @@ nutrition:
     phosphorus: 25
     zinc: 23
     vitE: 21
-    niacin: 15
     calcium: 14
     choline: 13
   processing:

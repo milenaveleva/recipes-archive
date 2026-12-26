@@ -28,6 +28,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g onion
     group: Main ingredients
     quantity: 100

@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tbsp olive oil
     quantity: 1
     unit: tbsp
@@ -185,12 +186,12 @@ nutrition:
     measuredGiPct: 38
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014

@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 320 g quinoa, dry
     quantity: 320
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g kale, stems removed, thinly sliced
     quantity: 200
     unit: g
@@ -120,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 642
-    energyKj: 2685
-    protein_g: 19.7
+    energyKcal: 639
+    energyKj: 2674
+    protein_g: 19.6
     fat_g: 29.4
     satFat_g: 3.5
     carbs_g: 80.1
     fiber_g: 11.8
-    sugar_g: 15.5
+    sugar_g: 14.7
     sodium_mg: 195
-    availableCarb_g: 69.1
+    availableCarb_g: 68.3
   glycemic:
     gi: 49
     gl: 34
@@ -152,9 +154,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 45.4
-    lim: 5.1
+    nrf: 40.7
+    nr: 45.6
+    lim: 4.8
     penalties:
       satFat: 2.7
       freeSugar: 0.8

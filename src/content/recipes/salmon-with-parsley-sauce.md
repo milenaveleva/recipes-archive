@@ -124,6 +124,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1

@@ -21,6 +21,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp chili oil
     quantity: 1
     unit: tbsp
@@ -243,8 +244,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.8
     nr: 41.5
     lim: 9.8

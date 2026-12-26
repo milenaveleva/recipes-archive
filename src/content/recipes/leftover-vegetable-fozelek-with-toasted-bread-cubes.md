@@ -82,6 +82,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Spices and fats
     quantity: 2
@@ -153,7 +154,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -164,7 +165,7 @@ nutrition:
     aromaticAdjustment: -0.014
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57
     nr: 70.4
     lim: 13.4
@@ -187,6 +188,7 @@ nutrition:
     manganese: 82
     vitE: 52
     vitA: 50
+    niacin: 44
     copper: 40
     thiamin: 36
     selenium: 29

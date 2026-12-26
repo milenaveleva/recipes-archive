@@ -59,6 +59,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 53
@@ -86,7 +87,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
@@ -110,7 +111,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 93.7
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

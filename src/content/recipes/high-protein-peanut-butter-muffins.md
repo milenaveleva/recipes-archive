@@ -160,8 +160,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.3
     nr: 27.5
     lim: 16.2
@@ -181,13 +181,13 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 41
+    niacin: 18
     copper: 15
-    niacin: 13
     magnesium: 13
     vitB6: 12
   processing:
     minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

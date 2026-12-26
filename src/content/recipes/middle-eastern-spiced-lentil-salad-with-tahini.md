@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 onions
     group: Salad base
     quantity: 2
@@ -109,6 +110,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     group: Spices and pantry
     quantity: 4
@@ -206,6 +208,7 @@ nutrition:
     manganese: 77
     thiamin: 48
     folate: 48
+    niacin: 35
     iron: 29
     zinc: 27
     vitE: 25
@@ -227,21 +230,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.474
-    estimatedShare: 0.307
+    load: 15.421
+    estimatedShare: 0.363
     ratios:
-      oligos: 14.474
+      oligos: 15.421
       fructose: 3.479
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.478
-      gos_g: 0.788
+      fructan_g: 2.58
+      gos_g: 0.97
       excessFructose_g: 0.522
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.788
+      total_g: 4.072
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

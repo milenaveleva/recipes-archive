@@ -77,6 +77,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp extra virgin olive oil
     group: Ingredients
     quantity: 2
@@ -140,7 +141,7 @@ nutrition:
     aromaticAdjustment: -0.014
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.6
     nr: 54.4
     lim: 1.9

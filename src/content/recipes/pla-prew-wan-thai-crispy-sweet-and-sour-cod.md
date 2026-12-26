@@ -141,6 +141,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 160 g brown jasmine rice, dry
     group: To serve
     quantity: 160
@@ -151,6 +152,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g coriander, fresh
     group: To serve
     quantity: 10

@@ -77,6 +77,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 324
@@ -104,12 +105,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.9
     nr: 54.1
     lim: 29.2
@@ -136,12 +137,13 @@ nutrition:
     calcium: 18
     selenium: 18
     thiamin: 16
+    niacin: 13
     vitB6: 13
     iron: 12
     folate: 10
   processing:
     minimallyProcessedPct: 52.7
-    ultraProcessedPct: 32.5
+    ultraProcessedPct: 41.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

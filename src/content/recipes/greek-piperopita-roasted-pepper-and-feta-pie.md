@@ -121,7 +121,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 7
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -154,6 +154,7 @@ nutrition:
     vitC: 161
     riboflavin: 62
     selenium: 41
+    niacin: 37
     vitE: 36
     vitB12: 36
     vitB6: 35
@@ -171,9 +172,12 @@ nutrition:
     iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 45.6
+    ultraProcessedPct: 28.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat filo pastry"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

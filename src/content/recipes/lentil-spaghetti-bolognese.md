@@ -25,6 +25,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 120 ml water, for sautéing
     group: Sauce
     quantity: 120
@@ -37,6 +38,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 320 g onion, diced
     group: Sauce
     quantity: 320
@@ -178,6 +180,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 60 g parsley leaves, chopped
     group: Sauce
     quantity: 60
@@ -286,21 +289,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.04
-    estimatedShare: 0.11
+    load: 21.57
+    estimatedShare: 0.141
     ratios:
-      oligos: 21.04
+      oligos: 21.57
       fructose: 5.116
       polyols: 0.695
       lactose: 0
     perServing:
-      fructan_g: 3.833
-      gos_g: 0.551
+      fructan_g: 3.89
+      gos_g: 0.653
       excessFructose_g: 0.767
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0.139
-      total_g: 5.308
+      total_g: 5.467
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -113,10 +113,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32
-    nr: 43.3
+    nrf: 33.2
+    nr: 44.5
     lim: 11.3
     penalties:
       satFat: 4
@@ -135,15 +135,13 @@ nutrition:
   micronutrients:
     vitC: 138
     vitB6: 106
-    vitE: 93
+    vitE: 103
     copper: 85
     niacin: 82
-    vitE: 71
     potassium: 69
     manganese: 55
+    magnesium: 44
     vitK: 43
-    niacin: 39
-    magnesium: 38
     pantothenicAcid: 36
     iron: 36
     thiamin: 35

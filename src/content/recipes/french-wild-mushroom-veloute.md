@@ -61,6 +61,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: For the soup
     quantity: 1
@@ -71,6 +72,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable stock
     group: For the soup
     quantity: 800
@@ -81,6 +83,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based whipping cream
     group: For the soup
     quantity: 150
@@ -91,6 +94,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     group: Spices and fat
     quantity: 4
@@ -111,6 +115,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Spices and fat
     quantity: 1
@@ -121,6 +126,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 236
@@ -153,16 +159,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 3
-    band: low
-    nrf: 25.7
-    nr: 43.6
+    score: 5
+    band: moderate
+    nrf: 28.6
+    nr: 46.5
     lim: 17.9
     penalties:
       satFat: 5.6
       freeSugar: 0.5
       sodium: 11.8
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 51
@@ -179,7 +185,6 @@ nutrition:
     pantothenicAcid: 36
     vitE: 34
     selenium: 33
-    niacin: 32
     manganese: 21
     vitD: 20
     potassium: 17
@@ -191,8 +196,13 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 71.4
-    ultraProcessedPct: 24.1
-    band: minimally-processed
+    ultraProcessedPct: 28.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "vegetable stock"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

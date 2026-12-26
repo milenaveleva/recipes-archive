@@ -94,6 +94,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: ¼ red cabbage, shredded
     group: Slaw
     quantity: 0.25
@@ -211,7 +212,6 @@ nutrition:
     zinc: 30
     riboflavin: 28
     vitE: 23
-    niacin: 21
     calcium: 16
   processing:
     minimallyProcessedPct: 100

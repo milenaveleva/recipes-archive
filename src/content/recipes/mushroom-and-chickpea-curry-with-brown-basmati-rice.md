@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81008031
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 136 g chickpeas, dry
     group: Main ingredients
     quantity: 136
@@ -37,6 +38,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     group: Main ingredients
     quantity: 3
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g ginger
     group: Main ingredients
     quantity: 20
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Main ingredients
     quantity: 400
@@ -73,6 +78,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g canned chopped tomatoes
     group: Main ingredients
     quantity: 200
@@ -82,6 +88,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and fat
     quantity: 2
@@ -101,6 +108,7 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground turmeric
     group: Spices and fat
     quantity: 1
@@ -111,6 +119,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     group: Spices and fat
     quantity: 1
@@ -121,6 +130,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -131,6 +141,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh coriander
     group: For garnish and serving
     quantity: 10
@@ -181,8 +192,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.7
     nr: 33.1
     lim: 8.4

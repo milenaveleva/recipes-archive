@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 30 g almond protein powder
     group: Date caramel
     quantity: 30
@@ -134,7 +135,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1

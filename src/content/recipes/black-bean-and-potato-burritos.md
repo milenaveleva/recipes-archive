@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 120 ml water
     quantity: 120
     unit: ml
@@ -53,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp smoked paprika
     quantity: 0.5
     unit: tsp
@@ -193,7 +195,7 @@ nutrition:
     measuredGiPct: 29
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -205,8 +207,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 49.5
+    nrf: 47.6
+    nr: 54.3
     lim: 6.6
     penalties:
       satFat: 1.9

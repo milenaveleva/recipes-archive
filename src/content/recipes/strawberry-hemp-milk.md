@@ -23,6 +23,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 300 g ripe strawberries
     quantity: 300
     unit: g
@@ -79,9 +80,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 1
-    category: general
+    grade: C
+    points: 3
+    category: beverage
     version: "2023"
     coverage: 1
   inflammation:
@@ -89,8 +90,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 68.8
     nr: 80.2
     lim: 11.3
@@ -115,9 +116,9 @@ nutrition:
     magnesium: 37
     phosphorus: 28
     thiamin: 23
+    niacin: 21
     zinc: 20
     riboflavin: 15
-    niacin: 13
     iron: 11
     folate: 10
   processing:

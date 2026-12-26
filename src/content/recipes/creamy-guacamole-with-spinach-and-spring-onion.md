@@ -173,7 +173,7 @@ nutrition:
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "reduced-fat cream cheese"
+      - "lactose-free reduced-fat cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

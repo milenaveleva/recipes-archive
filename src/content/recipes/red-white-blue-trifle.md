@@ -65,6 +65,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 50 g sugar
     group: Blueberry Compote
     quantity: 50
@@ -199,11 +200,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: 0.7
     nr: 26.8
@@ -227,12 +228,16 @@ nutrition:
     riboflavin: 16
     vitC: 15
     selenium: 14
+    niacin: 12
     vitB12: 11
     vitE: 10
   processing:
     minimallyProcessedPct: 84.9
     ultraProcessedPct: 15.1
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

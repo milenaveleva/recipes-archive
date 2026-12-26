@@ -53,6 +53,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp paprika
     quantity: 0.5
     unit: tsp
@@ -71,6 +72,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 86 g chickpeas, dry
     quantity: 86
     unit: g
@@ -81,6 +83,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 85 g whole-wheat orzo, dry
     quantity: 85
     unit: g
@@ -90,6 +93,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp white miso
     quantity: 2
     unit: tbsp
@@ -117,6 +121,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: black pepper to taste
     item: black pepper to taste
     grams: 0.5

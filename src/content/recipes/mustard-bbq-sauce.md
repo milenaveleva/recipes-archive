@@ -123,21 +123,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 1
     band: poor
-    nrf: -31.9
+    nrf: -31.3
     nr: 25.4
-    lim: 57.3
+    lim: 56.7
     penalties:
       satFat: 0.4
-      freeSugar: 37.5
+      freeSugar: 36.9
       sodium: 19.4
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 38
@@ -151,7 +151,7 @@ nutrition:
     selenium: 19
   processing:
     minimallyProcessedPct: 74.5
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

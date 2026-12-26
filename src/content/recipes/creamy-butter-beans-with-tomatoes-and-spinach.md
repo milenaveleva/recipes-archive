@@ -62,6 +62,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 30 g hummus
     quantity: 30
     unit: g

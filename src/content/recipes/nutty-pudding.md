@@ -176,7 +176,7 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -207,6 +207,7 @@ nutrition:
   micronutrients:
     manganese: 153
     copper: 100
+    niacin: 75
     iron: 66
     magnesium: 46
     phosphorus: 36

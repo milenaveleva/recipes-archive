@@ -51,6 +51,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 154
@@ -73,17 +74,17 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: E
-    points: 10
+    points: 11
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.7
     nr: 49.6
     lim: 38.9
@@ -107,8 +108,11 @@ nutrition:
     copper: 18
   processing:
     minimallyProcessedPct: 68.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 31.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

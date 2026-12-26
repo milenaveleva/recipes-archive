@@ -61,6 +61,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¾ tsp ground turmeric
     quantity: 0.75
     unit: tsp
@@ -70,6 +71,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground cumin
     quantity: 0.5
     unit: tsp
@@ -79,6 +81,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ⅛ tsp white pepper
     quantity: 0.125
     unit: tsp
@@ -88,6 +91,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ⅛ tsp cayenne pepper
     quantity: 0.125
     unit: tsp
@@ -97,6 +101,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 medium tomatoes, cored and chopped
     quantity: 2
     unit: medium
@@ -106,6 +111,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 225 g green beans, trimmed
     quantity: 225
     unit: g
@@ -115,6 +121,7 @@ ingredients:
     fdcId: 169961
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 403 ml reduced-fat coconut milk, well stirred
     quantity: 403
     unit: ml
@@ -125,6 +132,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -132,6 +140,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 5 g coriander leaves, fresh
     quantity: 5
     unit: g
@@ -162,8 +171,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

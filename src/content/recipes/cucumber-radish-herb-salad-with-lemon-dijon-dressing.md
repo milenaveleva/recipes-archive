@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 783
+    energyKcal: 189
+    energyKj: 790
     protein_g: 2.7
     fat_g: 16.5
     satFat_g: 2.2
     carbs_g: 9.2
     fiber_g: 2.6
-    sugar_g: 4.1
+    sugar_g: 4.4
     sodium_mg: 226
-    availableCarb_g: 6.2
+    availableCarb_g: 6.5
   glycemic:
     gi: 32
     gl: 2
@@ -141,8 +141,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 32
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -153,10 +153,10 @@ nutrition:
     aromaticAdjustment: -0.002
   balance:
     score: 7
-    band: high
-    nrf: 55.9
-    nr: 69.3
-    lim: 13.4
+    band: moderate
+    nrf: 55
+    nr: 68.7
+    lim: 13.7
     penalties:
       satFat: 5.9
       freeSugar: 2.5
@@ -164,7 +164,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 63
+        pct: 64
       - name: "salted sunflower seeds"
         pct: 12
       - name: "Dijon mustard"
@@ -182,7 +182,7 @@ nutrition:
     pantothenicAcid: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 81.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

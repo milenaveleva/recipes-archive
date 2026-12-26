@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 284 g canned light tuna in water, well drained
     quantity: 284
     unit: g
@@ -129,8 +130,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 48.3
+    nrf: 44.2
+    nr: 49.6
     lim: 5.4
     penalties:
       satFat: 2.8

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 head cauliflower (about 600 g)
     group: Salad base
     quantity: 1

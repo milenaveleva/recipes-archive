@@ -23,6 +23,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 960 ml vegetable broth (for cooking, drained)
     quantity: 960
     unit: ml
@@ -34,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -172,6 +174,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: ½ tsp garlic powder
     group: Glaze
     quantity: 0.5

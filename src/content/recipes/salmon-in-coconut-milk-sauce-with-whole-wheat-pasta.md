@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 800 g salmon fillet (4 pieces)
     quantity: 800
     unit: g

@@ -93,7 +93,7 @@ nutrition:
     satFat_g: 2.6
     carbs_g: 28.2
     fiber_g: 4.1
-    sugar_g: 9.6
+    sugar_g: 11.8
     sodium_mg: 34
     availableCarb_g: 24.1
   glycemic:
@@ -105,8 +105,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -115,14 +115,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 25.3
+    score: 5
+    band: moderate
+    nrf: 24.1
     nr: 34.3
-    lim: 8.9
+    lim: 10.3
     penalties:
       satFat: 4.6
-      freeSugar: 3.9
+      freeSugar: 5.2
       sodium: 0.5
     coverage: 1
     energySources:
@@ -135,16 +135,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 35
     manganese: 30
-    niacin: 19
     magnesium: 18
     copper: 15
     riboflavin: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 91.6
-    ultraProcessedPct: 8.4
-    band: minimally-processed
+    minimallyProcessedPct: 78.5
+    ultraProcessedPct: 20.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vanilla protein powder"
+      - "mini semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

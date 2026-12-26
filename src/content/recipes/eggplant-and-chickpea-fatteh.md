@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 eggplant
     group: Ingredients
     quantity: 1
@@ -171,8 +172,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.7
     nr: 37
     lim: 6.3

@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: ½ tbsp olive oil
     quantity: 0.5
     unit: tbsp

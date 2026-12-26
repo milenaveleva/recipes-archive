@@ -176,7 +176,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -212,6 +212,7 @@ nutrition:
     thiamin: 17
     magnesium: 14
     vitE: 13
+    niacin: 13
     zinc: 12
     iron: 10
   processing:

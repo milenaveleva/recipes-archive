@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 160 g steel-cut oats
     quantity: 160
     unit: g
@@ -43,6 +44,7 @@ ingredients:
     fdcId: 2346397
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp natural peanut butter
     quantity: 4
     unit: tbsp
@@ -102,10 +104,10 @@ nutrition:
     energyKj: 1898
     protein_g: 13.7
     fat_g: 18.2
-    satFat_g: 2.6
+    satFat_g: 3.1
     carbs_g: 61.5
     fiber_g: 11.1
-    sugar_g: 15.5
+    sugar_g: 16
     sodium_mg: 105
     availableCarb_g: 50.5
   glycemic:
@@ -129,12 +131,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.2
-    nr: 45.9
-    lim: 8.7
+    nrf: 38.3
+    nr: 46.2
+    lim: 8
     penalties:
       satFat: 3.4
-      freeSugar: 4.3
+      freeSugar: 3.6
       sodium: 1
     coverage: 1
     energySources:
@@ -151,12 +153,12 @@ nutrition:
     copper: 51
     vitC: 49
     selenium: 48
+    niacin: 39
     magnesium: 36
     phosphorus: 28
     zinc: 25
-    niacin: 24
+    vitE: 20
     thiamin: 20
-    vitE: 19
     riboflavin: 19
     iron: 19
     folate: 14
@@ -164,7 +166,7 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 95.6
-    ultraProcessedPct: 4.4
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -111,6 +111,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 546
@@ -171,6 +172,7 @@ nutrition:
     pantothenicAcid: 55
     vitA: 52
     vitE: 48
+    niacin: 47
     phosphorus: 42
     copper: 40
     zinc: 33
@@ -186,8 +188,11 @@ nutrition:
     magnesium: 13
   processing:
     minimallyProcessedPct: 77.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 22.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sliced Cheddar or Gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

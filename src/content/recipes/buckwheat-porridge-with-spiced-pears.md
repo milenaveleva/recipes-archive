@@ -25,6 +25,7 @@ ingredients:
     fdcId: 170685
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml almond milk, unsweetened
     group: Porridge
     quantity: 480
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 ml water
     group: Porridge
     quantity: 240
@@ -47,6 +49,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp almond butter
     group: Porridge
     quantity: 2
@@ -67,6 +70,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 firm pears, sliced
     group: Spiced pears
     quantity: 2
@@ -128,8 +132,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1859
+    energyKcal: 445
+    energyKj: 1860
     protein_g: 11.9
     fat_g: 10.3
     satFat_g: 1.3
@@ -159,13 +163,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.2
-    nr: 39.3
-    lim: 6.1
+    nrf: 34.8
+    nr: 39.9
+    lim: 5.2
     penalties:
       satFat: 1.4
       freeSugar: 2.7
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "buckwheat groats"
@@ -180,13 +184,13 @@ nutrition:
     manganese: 86
     copper: 74
     magnesium: 51
+    niacin: 41
     riboflavin: 35
-    niacin: 29
     phosphorus: 26
     vitE: 23
-    pantothenicAcid: 22
-    zinc: 22
-    vitB6: 19
+    zinc: 23
+    pantothenicAcid: 21
+    vitB6: 18
     thiamin: 16
     iron: 16
     selenium: 13
@@ -195,7 +199,7 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 95.5
-    ultraProcessedPct: 4.5
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

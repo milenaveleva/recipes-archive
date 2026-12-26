@@ -115,7 +115,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

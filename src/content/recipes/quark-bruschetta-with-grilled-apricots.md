@@ -103,8 +103,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12.8
     nr: 31.5
     lim: 18.6
@@ -142,8 +142,9 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 36.4
-    ultraProcessedPct: 36.2
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

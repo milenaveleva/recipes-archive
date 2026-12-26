@@ -154,7 +154,7 @@ nutrition:
     aromaticAdjustment: -0.007
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 59.6
     nr: 66.2
     lim: 6.6
@@ -196,7 +196,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 78.5
     ultraProcessedPct: 21.5
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

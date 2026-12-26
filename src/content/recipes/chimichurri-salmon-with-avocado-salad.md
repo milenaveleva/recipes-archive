@@ -178,7 +178,7 @@ nutrition:
   micronutrients:
     vitK: 298
     vitB12: 202
-    niacin: 122
+    niacin: 169
     vitE: 97
     vitB6: 89
     selenium: 89

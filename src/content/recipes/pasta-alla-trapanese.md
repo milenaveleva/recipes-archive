@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 500 g cherry tomatoes
     group: Sauce and pasta
     quantity: 500
@@ -147,10 +148,10 @@ nutrition:
     manganese: 132
     selenium: 120
     copper: 69
+    niacin: 56
     vitE: 51
     vitC: 38
     magnesium: 37
-    niacin: 35
     vitK: 34
     phosphorus: 34
     zinc: 32

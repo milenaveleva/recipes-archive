@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169975
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g tomato purée (passata)
     group: Cabbage base
     quantity: 500
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 82020170
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Cabbage base
     quantity: 1
@@ -52,6 +54,7 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 ml water
     group: Cabbage base
     quantity: 300
@@ -63,6 +66,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 30 g whole-wheat flour
     group: Roux and seasoning
     quantity: 30
@@ -92,6 +96,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: Roux and seasoning
     quantity: 1
@@ -102,6 +107,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 240

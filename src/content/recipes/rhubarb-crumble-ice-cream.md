@@ -43,6 +43,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3/4 tbsp olive oil
     quantity: 0.75
     unit: tbsp
@@ -134,7 +135,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
@@ -164,7 +165,7 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 61.5
-    ultraProcessedPct: 38.5
+    ultraProcessedPct: 35
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

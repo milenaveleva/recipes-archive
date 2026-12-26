@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169998
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large onion
     group: Main ingredients
     quantity: 1
@@ -92,6 +93,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp chilli flakes
     group: Main ingredients
     quantity: 1
@@ -102,6 +104,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp smoked paprika
     group: Main ingredients
     quantity: 1
@@ -112,6 +115,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     group: Main ingredients
     quantity: 1
@@ -122,6 +126,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -130,6 +135,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 236
@@ -162,8 +168,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.4
     nr: 44.1
     lim: 17.7

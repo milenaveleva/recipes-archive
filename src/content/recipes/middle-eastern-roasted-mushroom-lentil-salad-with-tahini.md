@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 300 g chestnut mushrooms
     group: Lentil and vegetable base
     quantity: 300
@@ -117,6 +118,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     group: Spices and cooking basics
     quantity: 4
@@ -169,7 +171,7 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 1
@@ -202,6 +204,7 @@ nutrition:
     copper: 130
     manganese: 78
     vitK: 66
+    niacin: 53
     thiamin: 52
     folate: 49
     pantothenicAcid: 43

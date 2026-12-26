@@ -82,8 +82,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 69
     nr: 81
     lim: 12
@@ -109,13 +109,12 @@ nutrition:
     niacin: 19
     phosphorus: 18
     zinc: 15
-    niacin: 13
     calcium: 13
     iron: 13
     riboflavin: 12
   processing:
     minimallyProcessedPct: 88
-    ultraProcessedPct: 12
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

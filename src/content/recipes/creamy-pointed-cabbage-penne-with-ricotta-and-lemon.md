@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g ricotta
     group: Main ingredients
     quantity: 150
@@ -175,7 +176,7 @@ nutrition:
     vitA: 17
   processing:
     minimallyProcessedPct: 73.5
-    ultraProcessedPct: 15.3
+    ultraProcessedPct: 15.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

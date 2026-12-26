@@ -200,17 +200,17 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -0.3
     nr: 19.8
@@ -232,9 +232,12 @@ nutrition:
   micronutrients:
     manganese: 34
   processing:
-    minimallyProcessedPct: 83.8
-    ultraProcessedPct: 16.2
-    band: minimally-processed
+    minimallyProcessedPct: 83.9
+    ultraProcessedPct: 12.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

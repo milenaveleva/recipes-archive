@@ -91,6 +91,7 @@ ingredients:
     fdcId: 82026264
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 30 ml lemon juice
     quantity: 30
     unit: ml
@@ -139,8 +140,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.8
     nr: 34.7
     lim: 9.9
@@ -164,6 +165,7 @@ nutrition:
     vitC: 34
     magnesium: 29
     copper: 28
+    niacin: 23
     vitE: 22
     folate: 15
     calcium: 15

@@ -27,6 +27,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 500 g parsnips
     group: Salad base and toppings
     quantity: 500
@@ -135,8 +136,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.7
     nr: 37.2
     lim: 8.4
@@ -157,8 +158,8 @@ nutrition:
   micronutrients:
     manganese: 144
     copper: 68
+    niacin: 63
     vitK: 51
-    niacin: 43
     magnesium: 40
     zinc: 39
     vitE: 33

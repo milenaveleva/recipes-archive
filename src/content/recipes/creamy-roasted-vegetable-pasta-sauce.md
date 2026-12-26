@@ -117,6 +117,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 tsp sriracha
     quantity: 2
     unit: tsp

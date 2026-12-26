@@ -86,6 +86,7 @@ ingredients:
     fdcId: 93000161
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -100,6 +101,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 197

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g bulgur, dry
     group: Salad base
     quantity: 150
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 onions
     group: Salad base
     quantity: 3
@@ -204,7 +206,6 @@ nutrition:
     vitB6: 30
     iron: 30
     riboflavin: 29
-    niacin: 23
     vitE: 22
     magnesium: 21
     potassium: 19

@@ -57,6 +57,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 sun-dried tomatoes, packed in oil
     group: Soup
     quantity: 3
@@ -67,6 +68,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 1/2 tsp smoked paprika
     group: Soup
     quantity: 1.5
@@ -77,6 +79,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     group: Soup
     quantity: 1
@@ -87,6 +90,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/2 tsp ground turmeric
     group: Soup
     quantity: 0.5
@@ -97,6 +101,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: black pepper to taste
     group: Soup
     item: black pepper to taste
@@ -104,6 +109,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 192 g red lentils, dry
     group: Soup
     quantity: 192
@@ -114,6 +120,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 large carrots, sliced
     group: Soup
     quantity: 2
@@ -124,6 +131,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1200 ml vegetable broth
     group: Soup
     quantity: 1200
@@ -134,6 +142,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp cilantro, fresh, chopped
     group: Soup
     quantity: 1
@@ -215,6 +224,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 40 g hemp seeds, hulled
     group: Hemp cream
     quantity: 40
@@ -266,7 +276,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -328,21 +338,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.992
-    estimatedShare: 0.335
+    load: 19.723
+    estimatedShare: 0.369
     ratios:
-      oligos: 18.992
+      oligos: 19.723
       fructose: 0.936
       polyols: 0.36
       lactose: 0.007
     perServing:
-      fructan_g: 3.332
-      gos_g: 0.827
+      fructan_g: 3.411
+      gos_g: 0.967
       excessFructose_g: 0.14
       lactose_g: 0.007
       sorbitol_g: 0.004
       mannitol_g: 0.072
-      total_g: 4.383
+      total_g: 4.602
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

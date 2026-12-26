@@ -139,8 +139,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.5
     nr: 39.7
     lim: 11.2
@@ -160,7 +160,6 @@ nutrition:
     vitB12: 198
     niacin: 138
     vitK: 96
-    niacin: 94
     vitE: 74
     vitB6: 51
     vitC: 43

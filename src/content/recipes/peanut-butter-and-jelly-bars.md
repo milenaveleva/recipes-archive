@@ -123,7 +123,7 @@ nutrition:
     measuredGiPct: 49
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -132,8 +132,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 3.3
     nr: 20.2
     lim: 16.9
@@ -153,13 +153,16 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 28
-    niacin: 15
+    niacin: 20
     vitE: 14
     copper: 13
   processing:
     minimallyProcessedPct: 85.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 14.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

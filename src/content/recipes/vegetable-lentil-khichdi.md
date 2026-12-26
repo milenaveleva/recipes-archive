@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g red lentils, dry
     group: Main ingredients
     quantity: 150
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g carrot
     group: Main ingredients
     quantity: 150
@@ -46,6 +48,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g cauliflower
     group: Main ingredients
     quantity: 200
@@ -55,6 +58,7 @@ ingredients:
     fdcId: 169986
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g frozen green peas
     group: Main ingredients
     quantity: 100
@@ -64,6 +68,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g baby spinach
     group: Main ingredients
     quantity: 50
@@ -73,6 +78,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -81,6 +87,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     group: Main ingredients
     quantity: 3
@@ -90,6 +97,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g fresh ginger
     group: Main ingredients
     quantity: 20
@@ -99,6 +107,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Spices and fat
     quantity: 1.5
@@ -109,6 +118,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     group: Spices and fat
     quantity: 1
@@ -119,6 +129,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground turmeric
     group: Spices and fat
     quantity: 1
@@ -129,6 +140,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garam masala
     group: Spices and fat
     quantity: 1
@@ -139,6 +151,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Spices and fat
     quantity: 1
@@ -149,6 +162,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 bunch fresh cilantro
     group: For serving
     quantity: 1
@@ -201,8 +215,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 46.9
     nr: 48.7
     lim: 1.8
@@ -250,21 +264,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.937
-    estimatedShare: 0.227
+    load: 11.509
+    estimatedShare: 0.279
     ratios:
-      oligos: 10.937
+      oligos: 11.509
       fructose: 0.897
       polyols: 7.417
       lactose: 0
     perServing:
-      fructan_g: 1.907
-      gos_g: 0.469
+      fructan_g: 1.968
+      gos_g: 0.579
       excessFructose_g: 0.135
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 1.484
-      total_g: 3.994
+      total_g: 4.165
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

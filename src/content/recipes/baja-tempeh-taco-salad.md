@@ -164,6 +164,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 50 g corn tortilla chips
     group: For Salad
     quantity: 50
@@ -263,7 +264,7 @@ nutrition:
     aromaticAdjustment: -0.009
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.7
     nr: 58.3
     lim: 5.6
@@ -293,7 +294,6 @@ nutrition:
     phosphorus: 40
     vitC: 39
     vitA: 36
-    niacin: 34
     iron: 33
     vitB6: 31
     folate: 26
@@ -302,9 +302,10 @@ nutrition:
     pantothenicAcid: 19
     calcium: 18
   processing:
-    minimallyProcessedPct: 48.6
-    ultraProcessedPct: 20.6
-    band: moderately-processed
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

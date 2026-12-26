@@ -24,6 +24,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 420 ml boiling water
     quantity: 420
     unit: ml
@@ -33,7 +34,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 170 ml soy milk, unsweetened
     quantity: 170
     unit: ml
@@ -109,8 +111,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -119,8 +121,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.9
     nr: 28.1
     lim: 14.2
@@ -141,9 +143,9 @@ nutrition:
   micronutrients:
     manganese: 105
     copper: 96
+    niacin: 44
     magnesium: 30
     selenium: 30
-    niacin: 29
     zinc: 27
     thiamin: 23
     vitB6: 23

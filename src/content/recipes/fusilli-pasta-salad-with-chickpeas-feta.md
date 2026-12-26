@@ -64,6 +64,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 95 g chickpeas, dry
     group: Pasta Salad
     quantity: 95
@@ -75,6 +76,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 225 g feta, drained and cubed
     group: Pasta Salad
     quantity: 225
@@ -184,8 +186,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.2
     nr: 45.9
     lim: 14.7
@@ -223,7 +225,7 @@ nutrition:
     iron: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 78.4
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

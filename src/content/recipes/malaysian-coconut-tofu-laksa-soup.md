@@ -36,6 +36,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 400 ml reduced-fat coconut milk
     group: Soup base and noodles
     quantity: 400
@@ -46,6 +47,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable broth
     group: Soup base and noodles
     quantity: 600
@@ -56,6 +58,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp curry paste
     group: Soup base and noodles
     quantity: 2
@@ -66,6 +69,7 @@ ingredients:
     fdcId: 84006469
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g ginger
     group: Soup base and noodles
     quantity: 20
@@ -75,6 +79,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     group: Soup base and noodles
     quantity: 3
@@ -84,6 +89,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Seasonings
     quantity: 2
@@ -104,6 +110,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 lime
     group: Seasonings
     quantity: 1

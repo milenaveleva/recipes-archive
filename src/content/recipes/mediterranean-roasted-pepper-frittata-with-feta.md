@@ -143,9 +143,9 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
-    nrf: 61.3
-    nr: 87.5
+    band: moderate
+    nrf: 61.4
+    nr: 87.6
     lim: 26.2
     penalties:
       satFat: 14.1

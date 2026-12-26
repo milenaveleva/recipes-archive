@@ -41,6 +41,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 55 g pecans, chopped
     quantity: 55
     unit: g

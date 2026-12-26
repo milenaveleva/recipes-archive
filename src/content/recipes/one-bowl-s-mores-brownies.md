@@ -116,13 +116,13 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: E
-    points: 21
+    points: 22
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
@@ -150,7 +150,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 79.9
     ultraProcessedPct: 13.8
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "milk chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

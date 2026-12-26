@@ -143,7 +143,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -152,8 +152,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12.4
     nr: 24.2
     lim: 11.8

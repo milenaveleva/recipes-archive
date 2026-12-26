@@ -112,7 +112,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 137
-    energyKj: 573
+    energyKj: 574
     protein_g: 2.8
     fat_g: 10.1
     satFat_g: 2.5
@@ -131,7 +131,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 14
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -140,14 +140,14 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 24.2
-    nr: 41.9
-    lim: 17.7
+    score: 5
+    band: moderate
+    nrf: 22.3
+    nr: 40.7
+    lim: 18.3
     penalties:
-      satFat: 9.4
-      freeSugar: 7.9
+      satFat: 9.1
+      freeSugar: 8.8
       sodium: 0.4
     coverage: 1
     energySources:
@@ -166,8 +166,11 @@ nutrition:
     magnesium: 12
   processing:
     minimallyProcessedPct: 82
-    ultraProcessedPct: 18
-    band: minimally-processed
+    ultraProcessedPct: 17.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
@@ -192,7 +195,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

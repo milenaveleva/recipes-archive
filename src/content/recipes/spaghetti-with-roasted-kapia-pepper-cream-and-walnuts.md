@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 4 red kapia peppers
     group: Main ingredients
     quantity: 4
@@ -134,7 +135,7 @@ nutrition:
     aromaticAdjustment: -0.016
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.1
     nr: 70.4
     lim: 5.3
@@ -160,7 +161,6 @@ nutrition:
     niacin: 59
     vitB6: 43
     vitE: 40
-    niacin: 39
     phosphorus: 33
     magnesium: 32
     zinc: 32

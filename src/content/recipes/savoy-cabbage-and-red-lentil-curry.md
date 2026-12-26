@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 g savoy cabbage
     group: Curry base
     quantity: 300
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 170388
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Curry base
     quantity: 400
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Curry base
     quantity: 400
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Curry base
     quantity: 1
@@ -130,6 +134,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -140,6 +145,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15
@@ -190,7 +196,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.4
     nr: 40.6
@@ -229,7 +235,7 @@ nutrition:
     riboflavin: 16
   processing:
     minimallyProcessedPct: 83.8
-    ultraProcessedPct: 11.6
+    ultraProcessedPct: 11.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -239,21 +245,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.49
-    estimatedShare: 0.349
+    load: 10.251
+    estimatedShare: 0.411
     ratios:
-      oligos: 9.49
+      oligos: 10.251
       fructose: 2.139
       polyols: 0.488
       lactose: 0
     perServing:
-      fructan_g: 1.604
-      gos_g: 0.567
+      fructan_g: 1.687
+      gos_g: 0.713
       excessFructose_g: 0.321
       lactose_g: 0
       sorbitol_g: 0.098
       mannitol_g: 0
-      total_g: 2.59
+      total_g: 2.818
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -44,6 +44,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2.5 tbsp extra virgin olive oil
     quantity: 2.5
     unit: tbsp
@@ -70,6 +71,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp rapeseed oil
     quantity: 3
     unit: tbsp
@@ -88,6 +90,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 ml vegetable broth
     quantity: 80
     unit: ml
@@ -97,6 +100,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     quantity: 1
     unit: tbsp
@@ -106,6 +110,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ground black pepper to taste
     item: ground black pepper to taste
     grams: 0.3
@@ -144,10 +149,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 2
-    band: poor
-    nrf: 14.8
-    nr: 29.3
+    score: 4
+    band: low
+    nrf: 15.1
+    nr: 29.6
     lim: 14.5
     penalties:
       satFat: 6.7
@@ -168,7 +173,8 @@ nutrition:
     copper: 63
     phosphorus: 58
     riboflavin: 55
-    vitE: 51
+    vitE: 54
+    niacin: 53
     calcium: 49
     magnesium: 37
     pantothenicAcid: 36
@@ -183,7 +189,7 @@ nutrition:
     manganese: 11
   processing:
     minimallyProcessedPct: 76
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

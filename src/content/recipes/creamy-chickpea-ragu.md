@@ -67,6 +67,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 235 ml vegetable broth
     group: Main ingredients
     quantity: 235

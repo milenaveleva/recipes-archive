@@ -84,6 +84,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 30 ml fresh lemon juice
     quantity: 30
     unit: ml

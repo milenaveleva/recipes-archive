@@ -158,8 +158,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 101.2
     nr: 109.9
     lim: 8.7
@@ -180,6 +180,7 @@ nutrition:
   micronutrients:
     vitC: 121
     vitK: 48
+    niacin: 44
     vitE: 38
     copper: 28
     vitB6: 27

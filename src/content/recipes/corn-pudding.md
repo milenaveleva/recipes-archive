@@ -110,7 +110,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -119,8 +119,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.6
     nr: 32.7
     lim: 10
@@ -144,7 +144,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 74.5
     ultraProcessedPct: 25.5
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

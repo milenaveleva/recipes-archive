@@ -163,16 +163,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1080
-    protein_g: 3
+    energyKcal: 288
+    energyKj: 1203
+    protein_g: 2.9
     fat_g: 13.8
     satFat_g: 2.2
     carbs_g: 38.7
     fiber_g: 1.7
-    sugar_g: 12.2
+    sugar_g: 19.2
     sodium_mg: 83
-    availableCarb_g: 30
+    availableCarb_g: 37
   glycemic:
     gi: 65
     gl: 24
@@ -183,28 +183,28 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 15.4
-    nr: 29.8
-    lim: 14.4
+    score: 4
+    band: low
+    nrf: 8.8
+    nr: 26.5
+    lim: 17.7
     penalties:
-      satFat: 4.2
-      freeSugar: 8.7
-      sodium: 1.4
+      satFat: 3.8
+      freeSugar: 12.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 38
       - name: "brown rice flour"
         pct: 29
       - name: "sugar"
@@ -212,15 +212,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 45
+    manganese: 44
     vitE: 23
     vitA: 19
     phosphorus: 14
+    niacin: 12
     vitB6: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 97
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 99.4
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

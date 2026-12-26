@@ -35,6 +35,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 500 g quark (túró)
     group: Pastry and plum layer
     quantity: 500
@@ -150,7 +151,7 @@ nutrition:
     measuredGiPct: 60
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -159,8 +160,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 8.9
     nr: 25.2
     lim: 16.3

@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: drained
   - raw: 260 g cornstarch
     quantity: 260
     unit: g
@@ -205,8 +206,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.4
     nr: 15.3
     lim: 9.9
@@ -214,7 +215,7 @@ nutrition:
       satFat: 3.7
       freeSugar: 5.8
       sodium: 0.4
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 36
@@ -231,8 +232,8 @@ nutrition:
     selenium: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 96.7
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 500 g prawns
     quantity: 500
     unit: g
@@ -143,7 +144,6 @@ nutrition:
     copper: 43
     vitE: 35
     magnesium: 34
-    niacin: 29
     iron: 26
     zinc: 23
     phosphorus: 21

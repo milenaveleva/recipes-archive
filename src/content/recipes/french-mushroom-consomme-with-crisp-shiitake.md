@@ -75,6 +75,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Main ingredients
     quantity: 1
@@ -85,6 +86,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable stock
     group: Main ingredients
     quantity: 1
@@ -95,6 +97,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Pantry
     quantity: 1.5
@@ -136,6 +139,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g parsley, fresh
     group: To serve
     quantity: 10
@@ -177,8 +181,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.5
     nr: 42.4
     lim: 35.9
@@ -202,8 +206,8 @@ nutrition:
     riboflavin: 17
     pantothenicAcid: 17
     vitE: 15
+    niacin: 14
     selenium: 14
-    niacin: 12
   processing:
     minimallyProcessedPct: 89
     ultraProcessedPct: 11

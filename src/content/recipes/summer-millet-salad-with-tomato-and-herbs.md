@@ -25,6 +25,7 @@ ingredients:
     fdcId: 91000827
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 500 ml low-FODMAP vegetable stock
     quantity: 500
     unit: ml
@@ -206,7 +207,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

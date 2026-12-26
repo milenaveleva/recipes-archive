@@ -75,6 +75,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2½ tbsp arrowroot flour
     group: Filling
     quantity: 2.5

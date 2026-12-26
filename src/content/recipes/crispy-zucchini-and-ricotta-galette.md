@@ -55,6 +55,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 zucchini
     group: Pastry and filling
     quantity: 2
@@ -163,8 +164,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.3
     nr: 36.6
     lim: 14.3

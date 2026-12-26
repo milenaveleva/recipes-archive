@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 150 g fresh figs
     group: Salad base
     quantity: 150
@@ -145,8 +146,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.9
     nr: 37.2
     lim: 17.3
@@ -173,6 +174,7 @@ nutrition:
     vitE: 42
     vitB6: 36
     vitB12: 35
+    niacin: 33
     zinc: 30
     vitA: 28
     thiamin: 27

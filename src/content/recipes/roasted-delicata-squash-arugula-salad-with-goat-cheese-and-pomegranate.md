@@ -135,7 +135,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 116
-    energyKj: 487
+    energyKj: 484
     protein_g: 3.4
     fat_g: 8.3
     satFat_g: 2.4
@@ -166,9 +166,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.6
-    nr: 48.5
-    lim: 13.9
+    nrf: 35.4
+    nr: 48.9
+    lim: 13.5
     penalties:
       satFat: 10.3
       freeSugar: 1.2
@@ -176,7 +176,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "soft goat cheese"
         pct: 24
       - name: "delicata squash"
@@ -188,7 +188,7 @@ nutrition:
     manganese: 12
     copper: 11
   processing:
-    minimallyProcessedPct: 76.3
+    minimallyProcessedPct: 75.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

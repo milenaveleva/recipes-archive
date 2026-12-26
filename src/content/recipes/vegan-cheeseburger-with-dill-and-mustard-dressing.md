@@ -178,7 +178,7 @@ nutrition:
     measuredGiPct: 9
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -187,13 +187,13 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 29.1
-    nr: 49.4
-    lim: 20.3
+    score: 6
+    band: moderate
+    nrf: 30.2
+    nr: 50.2
+    lim: 20
     penalties:
-      satFat: 5.8
+      satFat: 5.5
       freeSugar: 3
       sodium: 11.4
     coverage: 1
@@ -209,8 +209,9 @@ nutrition:
   micronutrients:
     copper: 64
     manganese: 52
-    vitE: 50
+    vitE: 51
     magnesium: 39
+    niacin: 34
     iron: 28
     potassium: 26
     phosphorus: 21
@@ -223,7 +224,7 @@ nutrition:
     thiamin: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 17.7
+    minimallyProcessedPct: 17.8
     ultraProcessedPct: 74.3
     band: highly-processed
     containsUltraProcessed: true

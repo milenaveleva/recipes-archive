@@ -44,6 +44,7 @@ ingredients:
     fdcId: 173933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable stock
     group: Soup base
     quantity: 600
@@ -54,6 +55,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic
     group: Soup base
     quantity: 4
@@ -73,6 +75,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     group: Seasoning and fats
     quantity: 4
@@ -103,6 +106,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette (about 250 g)
     group: To serve
     quantity: 1
@@ -144,8 +148,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.029
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.5
     nr: 34.2
     lim: 12.7
@@ -181,8 +185,8 @@ nutrition:
     iron: 13
     vitK: 11
   processing:
-    minimallyProcessedPct: 42.5
-    ultraProcessedPct: 16.3
+    minimallyProcessedPct: 50.2
+    ultraProcessedPct: 17.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -139,40 +139,40 @@ nutrition:
     fat_g: 7.7
     satFat_g: 1.9
     carbs_g: 16.1
-    fiber_g: 4.6
-    sugar_g: 8.9
+    fiber_g: 4.7
+    sugar_g: 9.8
     sodium_mg: 221
-    availableCarb_g: 11.5
+    availableCarb_g: 11.4
   glycemic:
-    gi: 46
+    gi: 47
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 30
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 9
-    band: excellent
-    nrf: 127.8
-    nr: 145.7
-    lim: 17.9
+    band: high
+    nrf: 129.9
+    nr: 146.6
+    lim: 16.7
     penalties:
       satFat: 6.3
-      freeSugar: 5.2
+      freeSugar: 4
       sodium: 6.4
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "walnuts"
         pct: 33
@@ -188,8 +188,10 @@ nutrition:
     copper: 31
     manganese: 31
     riboflavin: 22
+    niacin: 16
     magnesium: 15
     potassium: 15
+    vitE: 14
     vitA: 13
     vitB6: 13
     folate: 12
@@ -199,7 +201,7 @@ nutrition:
     calcium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 86.1
+    minimallyProcessedPct: 83.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

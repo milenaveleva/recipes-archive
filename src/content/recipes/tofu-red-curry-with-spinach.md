@@ -89,6 +89,7 @@ ingredients:
     fdcId: 9000135
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground turmeric
     quantity: 0.5
     unit: tsp
@@ -98,6 +99,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 320 ml reduced-fat coconut milk
     quantity: 320
     unit: ml
@@ -107,6 +109,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 425 g canned diced tomatoes, drained
     quantity: 425
     unit: g
@@ -116,6 +119,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml
@@ -152,6 +156,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch freshly ground black pepper
     quantity: 1
     unit: pinch
@@ -183,7 +188,7 @@ nutrition:
     measuredGiPct: 14
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1

@@ -32,6 +32,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 120 ml water
     quantity: 120
     unit: ml
@@ -42,6 +43,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice
     quantity: 15
     unit: ml
@@ -157,7 +159,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -168,9 +170,9 @@ nutrition:
     aromaticAdjustment: -0.018
   balance:
     score: 7
-    band: high
-    nrf: 49.6
-    nr: 56.2
+    band: moderate
+    nrf: 54.8
+    nr: 61.3
     lim: 6.5
     penalties:
       satFat: 1.7

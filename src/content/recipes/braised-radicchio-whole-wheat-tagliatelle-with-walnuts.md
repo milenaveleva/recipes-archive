@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 head radicchio
     group: Pasta and ragù
     quantity: 1
@@ -124,8 +125,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.9
     nr: 31.6
     lim: 6.7
@@ -148,6 +149,7 @@ nutrition:
     manganese: 128
     selenium: 120
     copper: 87
+    niacin: 49
     vitE: 34
     zinc: 32
     phosphorus: 30

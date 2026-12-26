@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g ricotta cheese
     quantity: 200
     unit: g
@@ -122,8 +123,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.5
     nr: 38.8
     lim: 11.3
@@ -145,6 +146,7 @@ nutrition:
     manganese: 176
     selenium: 133
     copper: 72
+    niacin: 66
     vitK: 62
     phosphorus: 51
     vitB12: 47
@@ -153,7 +155,6 @@ nutrition:
     zinc: 44
     magnesium: 43
     vitE: 35
-    niacin: 35
     pantothenicAcid: 30
     thiamin: 26
     vitA: 25
@@ -164,7 +165,7 @@ nutrition:
     potassium: 14
   processing:
     minimallyProcessedPct: 69.3
-    ultraProcessedPct: 19.8
+    ultraProcessedPct: 19.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

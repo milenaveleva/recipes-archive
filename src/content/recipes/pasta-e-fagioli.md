@@ -26,6 +26,7 @@ ingredients:
     fdcId: 84005178
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp extra-virgin olive oil
     quantity: 2
     unit: tbsp
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 ribs celery, thinly sliced
     quantity: 2
     item: ribs celery
@@ -61,6 +63,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic, minced
     quantity: 4
     unit: cloves
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     quantity: 1
     unit: tsp
@@ -88,6 +92,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp crushed red pepper
     quantity: 0.5
     unit: tsp
@@ -97,6 +102,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp tomato paste
     quantity: 4
     unit: tbsp
@@ -106,6 +112,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 medium-large russet potato, peeled and cut into 2 cm pieces
     quantity: 1
     item: medium-large russet potato
@@ -114,6 +121,7 @@ ingredients:
     fdcId: 170027
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 794 g canned diced tomatoes
     quantity: 794
     unit: g
@@ -122,6 +130,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 960 ml vegetable broth
     quantity: 960
     unit: ml
@@ -131,6 +140,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -147,6 +157,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 81 g great northern beans, dry
     quantity: 81
     unit: g
@@ -157,6 +168,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 60 g baby spinach
     quantity: 60
     unit: g
@@ -165,6 +177,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp nutritional yeast
     quantity: 1
     unit: tbsp
@@ -174,6 +187,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: black pepper to taste
     item: black pepper to taste
     grams: 0.5
@@ -240,21 +254,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 7
-    band: high
-    nrf: 56.2
-    nr: 67.4
-    lim: 11.2
+    band: moderate
+    nrf: 67.7
+    nr: 78.5
+    lim: 10.9
     penalties:
-      satFat: 1.9
+      satFat: 1.5
       freeSugar: 0.4
       sodium: 8.9
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "small whole-wheat pasta"
         pct: 19
@@ -277,11 +291,10 @@ nutrition:
     iron: 30
     magnesium: 29
     potassium: 28
+    vitE: 24
     folate: 24
     phosphorus: 23
-    vitE: 21
     zinc: 20
-    vitE: 18
     riboflavin: 16
     pantothenicAcid: 14
     calcium: 12
@@ -297,21 +310,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.753
-    estimatedShare: 0.187
+    load: 11.899
+    estimatedShare: 0.197
     ratios:
-      oligos: 11.753
+      oligos: 11.899
       fructose: 0.284
       polyols: 1.088
       lactose: 0
     perServing:
-      fructan_g: 2.267
-      gos_g: 0.371
+      fructan_g: 2.304
+      gos_g: 0.378
       excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.218
-      total_g: 2.9
+      total_g: 2.944
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

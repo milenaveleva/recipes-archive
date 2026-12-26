@@ -32,6 +32,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 tsp chaga mushroom powder
     quantity: 1
     unit: tsp
@@ -124,7 +125,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.008

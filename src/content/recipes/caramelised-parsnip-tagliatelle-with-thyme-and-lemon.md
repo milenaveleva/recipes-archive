@@ -32,6 +32,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 3 cloves garlic
     quantity: 3
     unit: cloves
@@ -131,8 +132,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.8
     nr: 35.9
     lim: 5.1

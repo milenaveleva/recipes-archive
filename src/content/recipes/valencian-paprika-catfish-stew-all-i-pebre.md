@@ -23,6 +23,7 @@ ingredients:
     fdcId: 175165
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 g potatoes
     quantity: 600
     unit: g
@@ -31,6 +32,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 8 cloves garlic
     quantity: 8
     unit: cloves
@@ -48,6 +50,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp hot paprika
     quantity: 1
     unit: tsp
@@ -57,6 +60,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
     unit: tbsp
@@ -76,6 +80,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -85,6 +90,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     quantity: 20
     unit: g
@@ -148,10 +154,10 @@ nutrition:
   micronutrients:
     vitB12: 204
     vitK: 83
+    niacin: 71
     vitB6: 49
     phosphorus: 38
     vitE: 36
-    niacin: 35
     vitC: 33
     copper: 31
     selenium: 30

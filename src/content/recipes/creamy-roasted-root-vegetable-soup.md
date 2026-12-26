@@ -102,6 +102,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml plant-based cooking cream
     group: Ingredients
     quantity: 100
@@ -164,8 +165,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 68.6
     nr: 86.1
     lim: 17.5

@@ -47,6 +47,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 4 g cilantro, fresh, chopped
     group: Salad
     quantity: 4

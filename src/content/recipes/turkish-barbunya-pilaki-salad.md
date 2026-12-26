@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 carrots
     group: Beans and vegetables
     quantity: 2
@@ -118,6 +119,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 349
@@ -140,7 +142,7 @@ nutrition:
     measuredGiPct: 12
   nutriScore:
     grade: A
-    points: -9
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -151,7 +153,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 58.1
     nr: 62.7
     lim: 4.5
@@ -176,6 +178,7 @@ nutrition:
     vitE: 27
     thiamin: 23
     vitC: 21
+    niacin: 21
     magnesium: 18
     zinc: 17
     iron: 16

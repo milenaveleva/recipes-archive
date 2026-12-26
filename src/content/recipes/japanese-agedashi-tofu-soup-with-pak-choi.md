@@ -43,6 +43,7 @@ ingredients:
     fdcId: 2685572
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable broth
     group: Soup and crispy tofu base
     quantity: 1000
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 ml low-sodium soy sauce
     group: Flavourings and frying
     quantity: 40
@@ -63,6 +65,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g ginger
     group: Flavourings and frying
     quantity: 15
@@ -72,6 +75,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 ml sunflower oil
     group: Flavourings and frying
     quantity: 50
@@ -92,6 +96,7 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 spring onions
     group: For garnish and serving
     quantity: 2

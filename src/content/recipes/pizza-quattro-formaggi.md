@@ -64,6 +64,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 150 g mozzarella
     group: Four-cheese topping
     quantity: 150
@@ -142,7 +143,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 14
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -152,8 +153,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 20.6
     nr: 37.5
     lim: 16.9

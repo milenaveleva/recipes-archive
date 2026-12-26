@@ -98,11 +98,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36
     nr: 60.8
@@ -130,7 +130,8 @@ nutrition:
   processing:
     minimallyProcessedPct: 69.1
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

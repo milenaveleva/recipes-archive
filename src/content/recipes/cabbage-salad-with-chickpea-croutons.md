@@ -28,6 +28,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tbsp olive oil
     group: For the chickpea croutons
     quantity: 1
@@ -233,8 +234,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.3
     nr: 55.2
     lim: 7.9
@@ -259,6 +260,7 @@ nutrition:
     vitC: 63
     folate: 54
     copper: 45
+    niacin: 31
     vitE: 25
     vitB6: 25
     magnesium: 24
@@ -270,7 +272,7 @@ nutrition:
     potassium: 14
     choline: 12
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

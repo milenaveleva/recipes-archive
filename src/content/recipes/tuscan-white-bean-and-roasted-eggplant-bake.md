@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 400 g canned chopped tomatoes
     group: Vegetables and ragout
     quantity: 400
@@ -155,6 +156,7 @@ nutrition:
   micronutrients:
     copper: 60
     manganese: 55
+    niacin: 37
     vitE: 28
     calcium: 28
     folate: 27

@@ -159,8 +159,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.4
     nr: 23.7
     lim: 17.3
@@ -190,10 +190,9 @@ nutrition:
     phosphorus: 11
     potassium: 11
     thiamin: 10
-    niacin: 10
   processing:
-    minimallyProcessedPct: 68.1
-    ultraProcessedPct: 31.9
+    minimallyProcessedPct: 68.2
+    ultraProcessedPct: 31.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

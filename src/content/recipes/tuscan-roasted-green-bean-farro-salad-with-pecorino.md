@@ -25,6 +25,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g green beans
     group: Salad base
     quantity: 300
@@ -130,7 +131,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1

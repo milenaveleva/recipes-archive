@@ -80,6 +80,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 ½ tsp ground cumin
     quantity: 1.5
     unit: tsp
@@ -135,6 +136,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 400 g canned diced tomatoes
     quantity: 400
     unit: g
@@ -143,6 +145,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 180 ml vegetable broth
     quantity: 180
     unit: ml
@@ -152,6 +155,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 86 g peanut butter
     quantity: 86
     unit: g
@@ -160,6 +164,7 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice
     quantity: 15
     unit: ml

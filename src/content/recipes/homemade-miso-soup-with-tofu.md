@@ -22,6 +22,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10g kombu
     quantity: 10
     unit: g
@@ -49,6 +50,7 @@ ingredients:
     fdcId: 172449
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 Tbsp miso (1 Tbsp for every 240 ml of dashi)
     quantity: 4
     unit: Tbsp
@@ -59,6 +61,7 @@ ingredients:
     fdcId: 172442
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 Tbsp dried wakame seaweed
     quantity: 1
     unit: Tbsp
@@ -68,6 +71,7 @@ ingredients:
     fdcId: 81009040
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 green onion/scallion
     quantity: 1
     item: green onion/scallion
@@ -96,8 +100,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1

@@ -95,18 +95,18 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 50
   nutriScore:
-    grade: D
-    points: 14
-    category: general
+    grade: C
+    points: 4
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.9
     nr: 38.1
     lim: 12.2
@@ -133,7 +133,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 88.1
     ultraProcessedPct: 11.9
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

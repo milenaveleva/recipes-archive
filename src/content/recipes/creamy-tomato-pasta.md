@@ -28,6 +28,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 ml plant-based cooking cream
     group: Main ingredients
     quantity: 200
@@ -166,8 +167,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.8
     nr: 39.9
     lim: 8.2
@@ -190,6 +191,7 @@ nutrition:
     manganese: 120
     copper: 67
     vitE: 64
+    niacin: 63
     phosphorus: 41
     zinc: 34
     magnesium: 32
@@ -206,7 +208,7 @@ nutrition:
     vitC: 13
     vitB12: 13
   processing:
-    minimallyProcessedPct: 66.3
+    minimallyProcessedPct: 70.3
     ultraProcessedPct: 14.6
     band: moderately-processed
     containsUltraProcessed: true

@@ -66,6 +66,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 8½ tbsp extra virgin olive oil
     quantity: 8.5
     unit: tbsp
@@ -74,6 +75,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth
     quantity: 100
     unit: ml
@@ -83,12 +85,14 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: a little lemon juice or wine vinegar
     item: a little lemon juice or wine vinegar
     grams: 10
     fdcId: 82011220
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: fresh herbs
     item: herbs
     note: fresh
@@ -104,6 +108,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 478
@@ -137,7 +142,7 @@ nutrition:
     aromaticAdjustment: -0.002
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.9
     nr: 76.3
     lim: 10.4
@@ -169,6 +174,7 @@ nutrition:
     manganese: 34
     vitB6: 33
     copper: 32
+    niacin: 30
     phosphorus: 25
     iron: 24
     magnesium: 23

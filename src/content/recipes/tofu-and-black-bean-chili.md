@@ -135,6 +135,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 120 ml canned tomato sauce
     group: For the chili
     quantity: 120
@@ -145,6 +146,7 @@ ingredients:
     fdcId: 169074
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     group: For the chili
     quantity: 1
@@ -155,6 +157,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 66 g black beans, dry
     group: For the chili
     quantity: 66
@@ -166,6 +169,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 120 ml vegetable broth
     group: For the chili
     quantity: 120
@@ -176,6 +180,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice
     group: For the chili
     quantity: 15
@@ -230,7 +235,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.02

@@ -146,7 +146,7 @@ nutrition:
     fiber_g: 21.7
     sugar_g: 20.1
     sodium_mg: 1634
-    availableCarb_g: 61
+    availableCarb_g: 59.4
   glycemic:
     gi: 45
     gl: 26
@@ -169,8 +169,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    nr: 55.8
+    nrf: 40.7
+    nr: 57
     lim: 16.3
     penalties:
       satFat: 8.3
@@ -192,6 +192,7 @@ nutrition:
     vitC: 106
     copper: 106
     riboflavin: 91
+    niacin: 88
     vitE: 80
     selenium: 80
     thiamin: 77
@@ -201,7 +202,6 @@ nutrition:
     vitB12: 53
     magnesium: 53
     iron: 51
-    niacin: 48
     folate: 48
     pantothenicAcid: 42
     calcium: 42

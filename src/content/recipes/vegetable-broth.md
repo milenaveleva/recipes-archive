@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.15
     cooking: boiled
+    liquid: kept
   - raw: 64 g spring onion greens, chopped, divided
     quantity: 64
     unit: g
@@ -45,6 +46,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.15
     cooking: boiled
+    liquid: kept
   - raw: 60 g flat-leaf parsley, roughly chopped
     quantity: 60
     unit: g
@@ -90,6 +92,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.15
     cooking: boiled
+    liquid: kept
   - raw: 2 medium yellow potatoes, quartered
     quantity: 2
     unit: medium
@@ -100,6 +103,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.15
     cooking: boiled
+    liquid: kept
   - raw: 225 g parsnips, sliced into 1 cm rounds
     quantity: 225
     unit: g
@@ -110,6 +114,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.15
     cooking: boiled
+    liquid: kept
   - raw: 1 medium fennel bulb with fronds, sliced
     quantity: 1
     unit: medium
@@ -120,6 +125,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.15
     cooking: boiled
+    liquid: kept
   - raw: 1 celery stalk, cut into 2.5 cm pieces
     quantity: 1
     item: celery stalk
@@ -129,6 +135,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.15
     cooking: boiled
+    liquid: kept
   - raw: 2.5 L cold water
     quantity: 2.5
     unit: L
@@ -139,6 +146,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 41
@@ -160,8 +168,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1

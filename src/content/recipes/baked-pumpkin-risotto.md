@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic, minced
     quantity: 3
     unit: cloves
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 g sage leaves, fresh, roughly chopped
     quantity: 4
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 82011069
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 g rosemary, fresh, finely chopped
     quantity: 2
     unit: g
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 290 g pumpkin, peeled and cubed
     quantity: 290
     unit: g
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 168448
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 g short-grain brown rice, dry
     quantity: 320
     unit: g
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 960 ml vegetable broth
     quantity: 960
     unit: ml
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml fresh lemon juice
     quantity: 15
     unit: ml
@@ -87,6 +94,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g pumpkin seeds, to serve
     quantity: 20
     unit: g
@@ -123,7 +131,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016

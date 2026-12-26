@@ -33,6 +33,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 720 ml black tea, brewed and chilled
     quantity: 720
     unit: ml
@@ -65,7 +66,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: beverage
     version: "2023"
     coverage: 1

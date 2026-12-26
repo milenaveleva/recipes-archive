@@ -38,6 +38,7 @@ ingredients:
     fdcId: 82026264
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g Pecorino, finely grated
     group: Main ingredients
     quantity: 150
@@ -127,8 +128,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.6
     nr: 30.6
     lim: 9

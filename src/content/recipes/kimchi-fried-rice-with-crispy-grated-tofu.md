@@ -105,6 +105,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp sesame seeds
     group: Optional for serving
     quantity: 1
@@ -146,7 +147,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

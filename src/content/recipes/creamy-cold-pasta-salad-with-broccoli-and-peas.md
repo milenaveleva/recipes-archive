@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 225 g broccoli, finely chopped
     quantity: 225
     unit: g
@@ -104,6 +105,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 90 ml lemon juice
     group: Dressing
     quantity: 90
@@ -146,8 +148,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1399
+    energyKcal: 331
+    energyKj: 1385
     protein_g: 12
     fat_g: 16.2
     satFat_g: 2.2
@@ -171,15 +173,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 52.8
-    lim: 7.7
+    nrf: 46.9
+    nr: 53.6
+    lim: 6.8
     penalties:
       satFat: 3.3
       freeSugar: 2.9
@@ -201,14 +203,13 @@ nutrition:
     vitC: 47
     selenium: 40
     vitK: 38
+    niacin: 38
     riboflavin: 28
     phosphorus: 27
-    niacin: 25
     zinc: 25
     folate: 24
     magnesium: 21
     vitE: 20
-    riboflavin: 20
     vitB6: 15
     pantothenicAcid: 14
     iron: 13

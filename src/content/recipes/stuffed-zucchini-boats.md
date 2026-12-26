@@ -92,6 +92,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g extra-firm tofu, finely crumbled
     group: Filling
     quantity: 200

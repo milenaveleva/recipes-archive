@@ -41,6 +41,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 60 g spinach
     group: Add-ins
     quantity: 60

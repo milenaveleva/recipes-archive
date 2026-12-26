@@ -126,10 +126,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 9.9
-    nr: 30.4
+    score: 4
+    band: low
+    nrf: 11.3
+    nr: 31.7
     lim: 20.5
     penalties:
       satFat: 3.7

@@ -133,8 +133,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 3
     nr: 22.3
     lim: 19.3
@@ -156,6 +156,7 @@ nutrition:
     selenium: 101
     manganese: 91
     copper: 50
+    niacin: 47
     vitE: 46
     thiamin: 36
     pantothenicAcid: 32
@@ -166,7 +167,6 @@ nutrition:
     vitB6: 25
     magnesium: 22
     zinc: 22
-    niacin: 19
     calcium: 16
     vitK: 15
     vitB12: 15
@@ -174,9 +174,12 @@ nutrition:
     folate: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 59
-    ultraProcessedPct: 8.4
-    band: moderately-processed
+    minimallyProcessedPct: 68.3
+    ultraProcessedPct: 23.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat braided sweet bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

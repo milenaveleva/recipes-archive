@@ -34,6 +34,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp lemon juice
     group: Soup base
     quantity: 1.5
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable stock
     group: Soup base
     quantity: 800
@@ -54,6 +56,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     group: Spices and pantry
     quantity: 4
@@ -94,6 +97,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette (about 250 g)
     group: Goat cheese baguette
     quantity: 1
@@ -133,6 +137,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 520
@@ -165,8 +170,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.9
     nr: 31.3
     lim: 17.5
@@ -195,7 +200,6 @@ nutrition:
     riboflavin: 23
     phosphorus: 21
     manganese: 21
-    niacin: 19
     magnesium: 17
     vitA: 15
     zinc: 14
@@ -206,7 +210,7 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 48.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

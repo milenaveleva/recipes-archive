@@ -105,6 +105,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -136,7 +137,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -146,8 +147,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 72.1
     nr: 106.2
     lim: 34
@@ -172,6 +173,7 @@ nutrition:
     vitB6: 36
     vitB12: 35
     vitE: 34
+    niacin: 34
     manganese: 26
     pantothenicAcid: 25
     phosphorus: 24

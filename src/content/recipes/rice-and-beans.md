@@ -26,6 +26,7 @@ ingredients:
     fdcId: 175199
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g chickpeas, dry
     quantity: 100
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 84 g black-eyed peas, dry
     quantity: 84
     unit: g
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 173758
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 104 g navy beans, dry
     quantity: 104
     unit: g
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 370 g brown rice, dry
     quantity: 370
     unit: g
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 297

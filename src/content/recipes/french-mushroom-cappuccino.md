@@ -61,6 +61,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Velvety mushroom base
     quantity: 1
@@ -71,6 +72,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 700 ml vegetable stock
     group: Velvety mushroom base
     quantity: 700
@@ -81,6 +83,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Velvety mushroom base
     quantity: 150
@@ -91,6 +94,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp dried thyme
     group: Velvety mushroom base
     quantity: 1
@@ -122,6 +126,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 237
@@ -154,8 +159,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24
     nr: 40.5
     lim: 16.5
@@ -178,8 +183,8 @@ nutrition:
     selenium: 60
     riboflavin: 49
     pantothenicAcid: 39
+    niacin: 35
     vitE: 33
-    niacin: 29
     vitK: 20
     manganese: 20
     thiamin: 16
@@ -190,7 +195,7 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 62.5
-    ultraProcessedPct: 33.6
+    ultraProcessedPct: 28
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

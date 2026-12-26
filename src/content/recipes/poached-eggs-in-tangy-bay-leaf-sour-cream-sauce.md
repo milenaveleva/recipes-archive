@@ -102,6 +102,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 346
@@ -124,7 +125,7 @@ nutrition:
     measuredGiPct: 59
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -163,6 +164,7 @@ nutrition:
     copper: 31
     pantothenicAcid: 28
     vitE: 27
+    niacin: 26
     phosphorus: 25
     vitA: 23
     vitC: 21

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81006048
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 g carrots, roughly chopped
     quantity: 240
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 165 g eggplant, cut into 2 cm pieces
     quantity: 165
     unit: g
@@ -71,6 +73,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tbsp olive oil
     group: Spice paste
     quantity: 1
@@ -159,6 +162,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml low-FODMAP vegetable stock
     quantity: 250
     unit: ml
@@ -168,6 +172,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 dried bay leaf
     quantity: 1
     item: dried bay leaf
@@ -185,6 +190,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g tomato paste
     quantity: 40
     unit: g
@@ -193,6 +199,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml
@@ -221,6 +228,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp sugar
     quantity: 1
     unit: tsp
@@ -230,6 +238,7 @@ ingredients:
     fdcId: 169655
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 96 g brown rice, dry
     quantity: 96
     unit: g
@@ -239,6 +248,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 391
@@ -272,7 +282,7 @@ nutrition:
     aromaticAdjustment: -0.035
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50.4
     nr: 62.6
     lim: 12.2
@@ -309,9 +319,13 @@ nutrition:
     zinc: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 86.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 11
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

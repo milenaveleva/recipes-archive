@@ -98,8 +98,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 103.2
     nr: 111.1
     lim: 8
@@ -125,6 +125,7 @@ nutrition:
     magnesium: 17
     phosphorus: 13
     vitC: 12
+    niacin: 12
     vitE: 10
   processing:
     minimallyProcessedPct: 100

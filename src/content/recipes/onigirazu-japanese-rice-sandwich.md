@@ -24,6 +24,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp rice vinegar
     quantity: 2
     unit: tbsp

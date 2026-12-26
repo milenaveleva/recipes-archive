@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1/2 medium red cabbage
     quantity: 0.5
     unit: medium
@@ -51,6 +52,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 200 g frozen green peas, thawed
     quantity: 200
     unit: g
@@ -88,6 +90,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 268 g frozen green peas, thawed
     group: For the pea hummus sauce
     quantity: 268

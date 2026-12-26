@@ -32,6 +32,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g quark (túró)
     quantity: 400
     unit: g
@@ -136,7 +137,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -145,8 +146,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16.1
     nr: 31
     lim: 14.9
@@ -168,6 +169,7 @@ nutrition:
     selenium: 53
     manganese: 48
     copper: 33
+    niacin: 32
     vitE: 22
     vitC: 18
     zinc: 15
@@ -178,8 +180,8 @@ nutrition:
     choline: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 84.9
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 85
+    ultraProcessedPct: 15
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

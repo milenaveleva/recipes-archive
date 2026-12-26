@@ -104,6 +104,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 140 g green cabbage, shredded
     group: Salad
     quantity: 140
@@ -220,7 +221,7 @@ nutrition:
     measuredGiPct: 28
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1

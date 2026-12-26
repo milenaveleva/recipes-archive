@@ -53,6 +53,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 800 g floury potatoes
     group: Filling
     quantity: 800
@@ -181,8 +182,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.3
     nr: 38.6
     lim: 9.2
@@ -204,6 +205,7 @@ nutrition:
     manganese: 120
     vitK: 92
     copper: 67
+    niacin: 62
     vitE: 52
     vitB6: 52
     vitC: 50
@@ -212,7 +214,6 @@ nutrition:
     zinc: 42
     magnesium: 38
     thiamin: 36
-    niacin: 34
     iron: 30
     calcium: 28
     potassium: 27
@@ -224,8 +225,12 @@ nutrition:
     vitA: 13
   processing:
     minimallyProcessedPct: 80.7
-    ultraProcessedPct: 2.5
-    band: minimally-processed
+    ultraProcessedPct: 19.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

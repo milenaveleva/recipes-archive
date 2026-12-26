@@ -69,6 +69,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 16 g spring onion greens, sliced
     quantity: 16
     unit: g
@@ -187,10 +188,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 13.3
-    nr: 27.7
+    score: 4
+    band: low
+    nrf: 13.8
+    nr: 28.3
     lim: 14.5
     penalties:
       satFat: 6
@@ -210,13 +211,12 @@ nutrition:
     manganese: 134
     niacin: 49
     magnesium: 35
+    vitE: 32
     copper: 31
-    vitE: 30
     vitB6: 29
     pantothenicAcid: 28
     phosphorus: 28
     zinc: 28
-    vitE: 27
     thiamin: 27
     riboflavin: 25
     vitB12: 21
@@ -228,12 +228,12 @@ nutrition:
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 78.6
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
       - "prepared horseradish"
     method: NOVA (energy-weighted)
   fodmap:

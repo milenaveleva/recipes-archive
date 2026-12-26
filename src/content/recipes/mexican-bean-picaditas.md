@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 onion
     group: For the cakes and the bean purée
     quantity: 1
@@ -73,7 +74,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 2 tsp ground cumin
     group: Seasoning
     quantity: 2
@@ -151,7 +153,7 @@ nutrition:
     energyKj: 2809
     protein_g: 20.2
     fat_g: 25.2
-    satFat_g: 6.4
+    satFat_g: 7
     carbs_g: 94.9
     fiber_g: 12.8
     sugar_g: 6.6
@@ -172,18 +174,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 4
-    band: low
-    nrf: 26.7
-    nr: 36.9
-    lim: 10.1
+    score: 5
+    band: moderate
+    nrf: 28
+    nr: 37
+    lim: 9
     penalties:
-      satFat: 6.4
+      satFat: 5.2
       freeSugar: 0
       sodium: 3.7
     coverage: 1

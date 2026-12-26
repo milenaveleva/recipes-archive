@@ -79,16 +79,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 731
+    energyKcal: 176
+    energyKj: 738
     protein_g: 4.8
     fat_g: 8.3
     satFat_g: 1.7
-    carbs_g: 20.8
+    carbs_g: 21.2
     fiber_g: 1.2
-    sugar_g: 4.4
+    sugar_g: 4.7
     sodium_mg: 47
-    availableCarb_g: 19.7
+    availableCarb_g: 20
   glycemic:
     gi: 64
     gl: 13
@@ -108,11 +108,11 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 27.6
-    lim: 7.4
+    score: 5
+    band: moderate
+    nrf: 19.6
+    nr: 27.3
+    lim: 7.7
     penalties:
       satFat: 4.7
       freeSugar: 1.9
@@ -122,7 +122,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 36
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "eggs"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -131,13 +131,14 @@ nutrition:
     manganese: 35
     selenium: 14
     vitE: 12
+    niacin: 12
     pantothenicAcid: 11
     choline: 11
     riboflavin: 10
     vitB6: 10
   processing:
     minimallyProcessedPct: 92.3
-    ultraProcessedPct: 7.7
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

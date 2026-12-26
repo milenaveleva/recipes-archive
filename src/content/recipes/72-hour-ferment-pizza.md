@@ -46,6 +46,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: semolina, for dusting
     group: Pizza Dough
     item: semolina
@@ -116,7 +117,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -166,7 +167,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "tomato sauce"
+      - "low-FODMAP tomato sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

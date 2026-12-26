@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
+    liquid: kept
   - raw: 1 tsp sugar
     quantity: 1
     unit: tsp
@@ -87,20 +88,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -40.1
-    nr: 16
-    lim: 56
+    nrf: -36.6
+    nr: 19.4
+    lim: 56.1
     penalties:
       satFat: 0
       freeSugar: 40.3
       sodium: 15.7
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "sugar"
         pct: 70

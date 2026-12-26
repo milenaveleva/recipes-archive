@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tomato
     quantity: 1
     item: tomato
@@ -66,6 +67,7 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 slices whole-wheat ciabatta
     quantity: 4
     item: slices whole-wheat ciabatta
@@ -92,6 +94,7 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.5 tsp ground black pepper
     group: Pantry staples
     quantity: 1.5
@@ -113,6 +116,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 491
@@ -135,7 +139,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -145,7 +149,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.7
     nr: 39.6
@@ -168,6 +172,7 @@ nutrition:
     manganese: 76
     copper: 46
     vitE: 45
+    niacin: 28
     selenium: 28
     folate: 26
     thiamin: 24

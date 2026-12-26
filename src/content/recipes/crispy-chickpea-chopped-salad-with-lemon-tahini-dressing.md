@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tbsp garlic-infused olive oil
     group: Crispy Chickpeas
     quantity: 1

@@ -114,6 +114,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp espresso powder
     group: Main ingredients
     quantity: 1
@@ -191,14 +192,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 4.9
-    nr: 24.7
+    score: 3
+    band: low
+    nrf: 5
+    nr: 24.8
     lim: 19.8
     penalties:
       satFat: 8

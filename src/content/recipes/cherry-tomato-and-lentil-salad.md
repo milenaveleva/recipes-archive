@@ -76,6 +76,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1/2 medium red onion, thinly sliced
     quantity: 0.5
     unit: medium
@@ -161,6 +162,7 @@ nutrition:
     pantothenicAcid: 29
     manganese: 27
     vitK: 26
+    niacin: 21
     vitB6: 21
     thiamin: 19
     potassium: 17

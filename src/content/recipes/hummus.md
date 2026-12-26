@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 tbsp tahini, well stirred
     quantity: 2
     unit: tbsp
@@ -82,6 +83,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -130,7 +132,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1

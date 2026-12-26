@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 250 g artichoke hearts, drained
     group: Salad base
     quantity: 250
@@ -122,7 +123,7 @@ nutrition:
     fiber_g: 10.7
     sugar_g: 3.6
     sodium_mg: 477
-    availableCarb_g: 55
+    availableCarb_g: 54.6
   glycemic:
     gi: 48
     gl: 26
@@ -132,8 +133,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -143,10 +144,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.1
-    nr: 40.7
+    nrf: 32.7
+    nr: 41.3
     lim: 8.6
     penalties:
       satFat: 4.6
@@ -167,8 +168,8 @@ nutrition:
     manganese: 115
     vitK: 80
     copper: 57
+    niacin: 52
     vitE: 40
-    niacin: 32
     phosphorus: 32
     magnesium: 31
     zinc: 30

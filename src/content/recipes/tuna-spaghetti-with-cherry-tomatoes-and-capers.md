@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 can (160 g) tuna in water, drained
     quantity: 160
     unit: g
@@ -141,8 +142,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.1
     nr: 46.8
     lim: 16.6

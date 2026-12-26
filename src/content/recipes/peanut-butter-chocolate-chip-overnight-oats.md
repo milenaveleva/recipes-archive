@@ -121,12 +121,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.4
     nr: 38
     lim: 12.6
@@ -147,8 +147,8 @@ nutrition:
   micronutrients:
     manganese: 112
     copper: 91
+    niacin: 56
     magnesium: 50
-    niacin: 38
     vitE: 31
     iron: 31
     riboflavin: 28
@@ -162,8 +162,8 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 83.1
-    ultraProcessedPct: 16.9
-    band: minimally-processed
+    ultraProcessedPct: 10.1
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate chips"

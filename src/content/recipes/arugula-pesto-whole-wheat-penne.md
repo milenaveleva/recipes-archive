@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g arugula
     quantity: 150
     unit: g
@@ -122,8 +123,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.5
     nr: 33
     lim: 8.6

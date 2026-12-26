@@ -86,6 +86,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 810 g fresh tomatoes, diced
     group: Marinara sauce
     quantity: 810

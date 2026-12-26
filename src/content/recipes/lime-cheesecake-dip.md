@@ -134,8 +134,12 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 33.9
-    ultraProcessedPct: 2.2
-    band: moderately-processed
+    ultraProcessedPct: 66.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lactose-free cream cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

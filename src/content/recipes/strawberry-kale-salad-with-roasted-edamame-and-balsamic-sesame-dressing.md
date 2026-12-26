@@ -97,6 +97,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 88 g walnuts, chopped
     quantity: 88
     unit: g
@@ -217,7 +218,7 @@ nutrition:
     aromaticAdjustment: -0.006
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.7
     nr: 72
     lim: 9.3
@@ -243,6 +244,7 @@ nutrition:
     folate: 40
     vitB6: 31
     riboflavin: 26
+    niacin: 24
     vitE: 23
     magnesium: 22
     thiamin: 18

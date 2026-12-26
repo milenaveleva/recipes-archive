@@ -36,6 +36,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 bunch fresh dill
     group: Main ingredients
     quantity: 1
@@ -149,6 +150,7 @@ nutrition:
     manganese: 136
     selenium: 125
     copper: 67
+    niacin: 62
     vitE: 61
     phosphorus: 45
     vitC: 44

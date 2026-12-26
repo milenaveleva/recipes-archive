@@ -159,7 +159,7 @@ nutrition:
     fiber_g: 5
     sugar_g: 5.5
     sodium_mg: 2407
-    availableCarb_g: 35.1
+    availableCarb_g: 34.8
   glycemic:
     gi: 52
     gl: 18
@@ -180,16 +180,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
-    nrf: 27.7
-    nr: 46.2
+    score: 5
+    band: moderate
+    nrf: 27.8
+    nr: 46.3
     lim: 18.5
     penalties:
       satFat: 5.8
       freeSugar: 0.5
       sodium: 12.2
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "salmon fillet"
         pct: 49

@@ -95,18 +95,19 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1224
-    protein_g: 4.3
+    energyKcal: 327
+    energyKj: 1369
+    protein_g: 4.2
     fat_g: 6.1
     satFat_g: 1.7
-    carbs_g: 59.7
-    fiber_g: 4.8
-    sugar_g: 33.2
-    sodium_mg: 16
-    availableCarb_g: 54.9
+    carbs_g: 66.2
+    fiber_g: 4.7
+    sugar_g: 39.7
+    sodium_mg: 18
+    availableCarb_g: 61.5
   glycemic:
     gi: 65
     gl: 40
@@ -116,8 +117,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 54
   nutriScore:
-    grade: D
-    points: 14
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -126,11 +127,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -1.6
-    nr: 23.6
-    lim: 25.1
+    nrf: -5.5
+    nr: 21
+    lim: 26.5
     penalties:
       satFat: 2.5
       freeSugar: 23.7
@@ -155,7 +156,7 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 97.1
-    ultraProcessedPct: 2.9
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

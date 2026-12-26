@@ -138,12 +138,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.2
     nr: 30.7
     lim: 15.5
@@ -166,7 +166,7 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 98.9
-    ultraProcessedPct: 1.1
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

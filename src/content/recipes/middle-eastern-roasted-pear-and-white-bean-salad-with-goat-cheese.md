@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 pears
     group: Salad
     quantity: 2
@@ -160,7 +161,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.8
     nr: 43.8
@@ -186,6 +187,7 @@ nutrition:
     folate: 78
     magnesium: 52
     vitA: 50
+    niacin: 50
     vitE: 46
     iron: 45
     phosphorus: 43

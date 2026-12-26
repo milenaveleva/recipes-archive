@@ -133,6 +133,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 426
@@ -165,8 +166,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18
     nr: 31.6
     lim: 13.6
@@ -174,7 +175,7 @@ nutrition:
       satFat: 5.9
       freeSugar: 7.7
       sodium: 0
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 35

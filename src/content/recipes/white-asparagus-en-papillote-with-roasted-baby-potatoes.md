@@ -106,7 +106,7 @@ nutrition:
     aromaticAdjustment: -0.003
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.3
     nr: 59.3
     lim: 5
@@ -129,6 +129,7 @@ nutrition:
     copper: 62
     vitE: 45
     iron: 30
+    niacin: 29
     folate: 29
     thiamin: 28
     vitC: 26

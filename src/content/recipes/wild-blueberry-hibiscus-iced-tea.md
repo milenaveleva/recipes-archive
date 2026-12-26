@@ -52,6 +52,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 4 mint leaves, fresh, to serve
     quantity: 4
     item: mint leaves

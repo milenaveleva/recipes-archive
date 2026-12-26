@@ -74,7 +74,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -0.5
     nr: 12.7
@@ -95,8 +95,9 @@ nutrition:
     manganese: 18
   processing:
     minimallyProcessedPct: 19.3
-    ultraProcessedPct: 80.7
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

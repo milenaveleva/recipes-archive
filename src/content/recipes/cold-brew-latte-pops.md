@@ -77,22 +77,22 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.32
+    coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -74.3
-    nr: 19.2
-    lim: 93.5
+    nrf: -11.3
+    nr: 19.5
+    lim: 30.8
     penalties:
       satFat: 0.5
-      freeSugar: 92.1
+      freeSugar: 29.4
       sodium: 0.9
-    coverage: 0.32
+    coverage: 1
     energySources:
       - name: "caster sugar"
         pct: 59
@@ -104,8 +104,9 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 75.9
-    ultraProcessedPct: 24.1
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

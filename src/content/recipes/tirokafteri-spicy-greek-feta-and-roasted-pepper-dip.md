@@ -155,6 +155,7 @@ nutrition:
     riboflavin: 52
     vitB12: 43
     vitB6: 40
+    niacin: 39
     vitE: 31
     thiamin: 28
     pantothenicAcid: 27
@@ -168,9 +169,12 @@ nutrition:
     magnesium: 14
     vitK: 12
   processing:
-    minimallyProcessedPct: 37.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 30.4
+    ultraProcessedPct: 33.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

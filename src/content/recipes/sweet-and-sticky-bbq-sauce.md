@@ -34,6 +34,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: ½ tsp low-FODMAP garlic seasoning
     quantity: 0.5
     unit: tsp
@@ -140,7 +141,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
@@ -166,7 +167,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 82.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

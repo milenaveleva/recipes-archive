@@ -83,6 +83,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 g parsley leaves, fresh, to garnish
     group: To garnish
     quantity: 5
@@ -126,7 +127,7 @@ nutrition:
     aromaticAdjustment: -0.006
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 131.5
     nr: 143.9
     lim: 12.4
@@ -154,12 +155,16 @@ nutrition:
     choline: 15
     potassium: 15
     copper: 15
+    niacin: 13
     vitE: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 78.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 16.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

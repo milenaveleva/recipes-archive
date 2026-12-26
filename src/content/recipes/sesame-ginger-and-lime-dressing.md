@@ -81,13 +81,13 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.007
   balance:

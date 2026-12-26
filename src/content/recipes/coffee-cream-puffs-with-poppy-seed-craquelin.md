@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 5½ tbsp extra virgin olive oil
     group: Choux pastry
     quantity: 5.5
@@ -157,6 +158,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp vanilla extract
     group: Diplomat cream
     quantity: 1
@@ -264,7 +266,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -273,8 +275,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12.7
     nr: 26.7
     lim: 14
@@ -309,8 +311,8 @@ nutrition:
     vitB6: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 71
-    ultraProcessedPct: 23.6
+    minimallyProcessedPct: 71.1
+    ultraProcessedPct: 23.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

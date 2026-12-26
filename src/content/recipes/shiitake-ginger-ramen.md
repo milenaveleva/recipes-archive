@@ -73,6 +73,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 14 g kombu
     group: Broth
     quantity: 14
@@ -92,6 +93,7 @@ ingredients:
     fdcId: 168436
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 ml coconut aminos (optional)
     group: Broth
     quantity: 80
@@ -103,6 +105,7 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp raw honey, plus more to taste
     group: Broth
     quantity: 1
@@ -114,6 +117,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 160 g brown rice ramen noodles, dry
     group: Toppings
     quantity: 160
@@ -124,6 +128,7 @@ ingredients:
     fdcId: 9000162
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 50 g spring onions, finely chopped
     group: Toppings
     quantity: 50
@@ -193,8 +198,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 3
   nutriScore:
-    grade: C
-    points: 8
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -203,10 +208,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 7.8
-    nr: 31.4
+    score: 4
+    band: low
+    nrf: 12.2
+    nr: 35.8
     lim: 23.6
     penalties:
       satFat: 0.1

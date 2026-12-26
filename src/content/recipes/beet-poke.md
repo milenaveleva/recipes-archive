@@ -145,8 +145,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 69.1
     nr: 80.3
     lim: 11.1
@@ -175,6 +175,7 @@ nutrition:
     vitE: 45
     vitB6: 41
     pantothenicAcid: 39
+    niacin: 38
     vitA: 36
     riboflavin: 34
     iron: 34

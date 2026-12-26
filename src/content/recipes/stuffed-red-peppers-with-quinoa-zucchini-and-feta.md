@@ -42,6 +42,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -97,8 +98,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 150.4
     nr: 164.7
     lim: 14.3
@@ -124,6 +125,7 @@ nutrition:
     vitA: 30
     copper: 30
     folate: 29
+    niacin: 25
     vitE: 24
     phosphorus: 21
     magnesium: 20

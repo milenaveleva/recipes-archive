@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 600 ml water
     quantity: 600
     unit: ml
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp vegetable broth
     quantity: 2
     unit: tbsp
@@ -126,6 +128,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 125 g tomato puree
     quantity: 125
     unit: g
@@ -134,6 +137,7 @@ ingredients:
     fdcId: 82020170
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 340 g sweet potato, peeled, cut into 1 cm pieces
     quantity: 340
     unit: g
@@ -143,6 +147,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 60 g baby spinach, chopped
     quantity: 60
     unit: g
@@ -152,6 +157,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lime juice
     quantity: 1
     unit: tbsp
@@ -170,6 +176,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 g cilantro, fresh, chopped
     quantity: 4
     unit: g
@@ -189,7 +196,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 40 g hemp seeds, hulled
     group: Optional nondairy cream
     quantity: 40
@@ -251,7 +259,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1

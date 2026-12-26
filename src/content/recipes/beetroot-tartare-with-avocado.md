@@ -162,16 +162,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 3
-    band: low
-    nrf: 24.5
-    nr: 38
+    score: 5
+    band: moderate
+    nrf: 24.6
+    nr: 38.2
     lim: 13.6
     penalties:
       satFat: 5.1
       freeSugar: 0.8
       sodium: 7.6
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 45
@@ -185,8 +185,8 @@ nutrition:
     manganese: 51
     vitE: 35
     folate: 32
-    vitE: 27
     copper: 27
+    niacin: 22
     selenium: 19
     vitK: 17
     thiamin: 17
@@ -199,9 +199,13 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 72.8
-    ultraProcessedPct: 26.6
-    band: minimally-processed
+    minimallyProcessedPct: 71.2
+    ultraProcessedPct: 26.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "grated horseradish"
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g fresh spinach
     group: Soup base and fillings
     quantity: 200
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable broth
     group: Soup base and fillings
     quantity: 1000
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g shiitake mushrooms
     group: Soup base and fillings
     quantity: 150
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g ginger
     group: For flavouring
     quantity: 30
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     group: For flavouring
     quantity: 3
@@ -72,6 +77,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml low-sodium soy sauce
     group: For flavouring
     quantity: 30
@@ -82,6 +88,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 ml sesame oil
     group: For flavouring
     quantity: 15
@@ -92,6 +99,7 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 spring onions
     group: For serving and garnish
     quantity: 3
@@ -100,6 +108,7 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g sesame seeds
     group: For serving and garnish
     quantity: 10
@@ -138,8 +147,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

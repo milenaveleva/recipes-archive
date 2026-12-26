@@ -27,6 +27,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 350 g cremini (brown button) mushrooms
     group: Salad base and toppings
     quantity: 350
@@ -163,8 +164,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.7
     nr: 33.8
     lim: 8.1

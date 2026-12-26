@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84005178
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 125 g mixed salad leaves
     quantity: 125
     unit: g
@@ -133,8 +134,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.2
     nr: 46.3
     lim: 22.1

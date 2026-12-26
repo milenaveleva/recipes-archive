@@ -183,7 +183,7 @@ nutrition:
     aromaticAdjustment: -0.025
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 122.7
     nr: 134.3
     lim: 11.6
@@ -207,6 +207,7 @@ nutrition:
     vitE: 110
     selenium: 101
     vitB6: 91
+    niacin: 68
     iron: 60
     copper: 44
     riboflavin: 43
@@ -224,7 +225,7 @@ nutrition:
     zinc: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 71.9
+    minimallyProcessedPct: 60.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

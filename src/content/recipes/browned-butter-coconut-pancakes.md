@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1887
+    energyKcal: 439
+    energyKj: 1835
     protein_g: 7.3
     fat_g: 21.1
     satFat_g: 6
@@ -114,15 +114,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 6.9
-    nr: 25.4
-    lim: 18.5
+    score: 4
+    band: low
+    nrf: 10
+    nr: 26.6
+    lim: 16.6
     penalties:
       satFat: 6.9
       freeSugar: 5.5
@@ -133,28 +133,29 @@ nutrition:
         pct: 38
       - name: "extra virgin olive oil"
         pct: 27
-      - name: "honey"
-        pct: 14
+      - name: "maple syrup"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 114
     phosphorus: 55
-    calcium: 28
+    riboflavin: 31
+    calcium: 29
     vitE: 27
-    vitB6: 22
+    niacin: 24
+    vitB6: 21
     copper: 21
     pantothenicAcid: 19
     thiamin: 17
-    niacin: 17
     zinc: 17
     magnesium: 16
     selenium: 16
     choline: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 94
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

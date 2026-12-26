@@ -85,6 +85,7 @@ ingredients:
     fdcId: 96004200
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp onion powder
     group: Potato-cannellini cheese
     quantity: 1
@@ -138,6 +139,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 300 g potatoes, peeled and roughly chopped
     group: Flatbread
     quantity: 300

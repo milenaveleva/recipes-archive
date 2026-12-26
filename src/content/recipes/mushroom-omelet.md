@@ -33,6 +33,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: black pepper, freshly ground, to taste
     item: black pepper
     note: freshly ground, to taste
@@ -99,8 +100,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 26
     nr: 36.5
     lim: 10.5
@@ -123,6 +124,7 @@ nutrition:
     riboflavin: 53
     choline: 51
     pantothenicAcid: 42
+    niacin: 37
     vitE: 36
     vitB12: 32
     copper: 29

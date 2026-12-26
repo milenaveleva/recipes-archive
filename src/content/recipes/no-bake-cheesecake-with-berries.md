@@ -138,7 +138,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
@@ -168,7 +168,7 @@ nutrition:
     riboflavin: 11
   processing:
     minimallyProcessedPct: 25.5
-    ultraProcessedPct: 55.5
+    ultraProcessedPct: 55.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

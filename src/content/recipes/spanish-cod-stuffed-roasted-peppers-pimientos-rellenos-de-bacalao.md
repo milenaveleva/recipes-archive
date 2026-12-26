@@ -142,7 +142,7 @@ nutrition:
     aromaticAdjustment: -0.026
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 113.5
     nr: 118.5
     lim: 4.9
@@ -164,6 +164,7 @@ nutrition:
     vitC: 329
     vitE: 68
     vitK: 68
+    niacin: 51
     vitB6: 48
     manganese: 48
     vitA: 42
@@ -179,7 +180,7 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 89.2
-    ultraProcessedPct: 10.8
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

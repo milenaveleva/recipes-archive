@@ -189,8 +189,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 27
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -201,8 +201,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35
-    nr: 50.2
+    nrf: 35.7
+    nr: 50.9
     lim: 15.2
     penalties:
       satFat: 2.7
@@ -220,9 +220,10 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 66
-    vitE: 54
+    vitE: 55
     manganese: 52
     magnesium: 38
+    niacin: 33
     vitC: 28
     iron: 28
     potassium: 24

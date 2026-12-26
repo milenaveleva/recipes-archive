@@ -228,6 +228,7 @@ nutrition:
     phosphorus: 28
     copper: 23
     vitE: 22
+    niacin: 21
     thiamin: 20
     magnesium: 17
     vitB6: 16

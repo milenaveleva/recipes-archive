@@ -155,6 +155,7 @@ nutrition:
     vitC: 40
     copper: 37
     riboflavin: 31
+    niacin: 29
     vitE: 28
     phosphorus: 23
     manganese: 23

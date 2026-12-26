@@ -52,6 +52,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth
     group: Soup base
     quantity: 100
@@ -62,6 +63,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Soup base
     quantity: 1
@@ -72,6 +74,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: Soup base
     quantity: 800
@@ -82,6 +85,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based whipping cream
     group: Soup base
     quantity: 150
@@ -92,6 +96,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme, fresh
     group: Soup base
     quantity: 4
@@ -113,6 +118,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette (about 250 g)
     group: Cheesy baguette
     quantity: 1
@@ -164,8 +170,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.1
     nr: 32.5
     lim: 15.4
@@ -189,6 +195,7 @@ nutrition:
     thiamin: 38
     copper: 36
     manganese: 35
+    niacin: 34
     vitE: 33
     folate: 24
     phosphorus: 23
@@ -200,7 +207,7 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 38.6
-    ultraProcessedPct: 13.2
+    ultraProcessedPct: 15.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

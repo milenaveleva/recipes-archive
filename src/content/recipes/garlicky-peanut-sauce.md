@@ -96,6 +96,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 532
@@ -118,18 +119,18 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: E
-    points: 23
+    points: 22
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 4.9
     nr: 23
     lim: 18.2

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 300 g fennel bulb
     group: Main ingredients
     quantity: 300
@@ -130,8 +131,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.7
     nr: 36.3
     lim: 7.6

@@ -52,6 +52,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 213 g light brown sugar
     quantity: 213
     unit: g
@@ -91,23 +92,23 @@ nutrition:
     measuredGiPct: 12
   nutriScore:
     grade: C
-    points: 10
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.6
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -28
+    nrf: -27.8
     nr: 16
-    lim: 44
+    lim: 43.9
     penalties:
       satFat: 0
-      freeSugar: 42.3
+      freeSugar: 42.2
       sodium: 1.6
     coverage: 1
     energySources:
@@ -119,7 +120,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 99.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

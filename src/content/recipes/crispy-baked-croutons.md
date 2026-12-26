@@ -90,8 +90,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.6
     nr: 33.8
     lim: 10.2
@@ -111,6 +111,7 @@ nutrition:
     manganese: 30
     vitE: 15
     selenium: 14
+    niacin: 12
     thiamin: 10
   processing:
     minimallyProcessedPct: 45.1

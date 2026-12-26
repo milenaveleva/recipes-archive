@@ -57,6 +57,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp grated lemon zest
     quantity: 2
     unit: tbsp
@@ -161,7 +162,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.5
     nr: 37.8

@@ -97,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 eggs, at room temperature
     group: Cupcakes
     quantity: 2
@@ -217,11 +218,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 6.2
-    nr: 27.9
-    lim: 21.7
+    score: 3
+    band: low
+    nrf: 4.2
+    nr: 26.9
+    lim: 22.6
     penalties:
       satFat: 11.3
       freeSugar: 10.6
@@ -239,10 +240,9 @@ nutrition:
   micronutrients:
     copper: 29
     manganese: 18
-    iron: 10
   processing:
-    minimallyProcessedPct: 45.6
-    ultraProcessedPct: 54.4
+    minimallyProcessedPct: 45.8
+    ultraProcessedPct: 53.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

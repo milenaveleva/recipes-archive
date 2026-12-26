@@ -138,6 +138,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 spring onion greens, thinly sliced
     group: To serve
     quantity: 2
@@ -169,7 +170,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -179,9 +180,9 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 8
-    band: high
-    nrf: 74.3
+    score: 7
+    band: moderate
+    nrf: 74.4
     nr: 79.9
     lim: 5.5
     penalties:
@@ -224,7 +225,7 @@ nutrition:
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "black bean sauce"
-      - "vegetable broth"
+      - "low-FODMAP vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

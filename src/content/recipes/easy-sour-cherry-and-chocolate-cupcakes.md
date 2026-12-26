@@ -100,6 +100,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 240 ml plant-based cooking cream
     group: Frosting
     quantity: 240
@@ -141,8 +142,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.6
     nr: 28.9
     lim: 23.3
@@ -166,12 +167,13 @@ nutrition:
     iron: 18
     magnesium: 17
     vitE: 13
+    niacin: 12
     zinc: 12
     selenium: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 50.8
-    ultraProcessedPct: 49.2
+    minimallyProcessedPct: 50.9
+    ultraProcessedPct: 49.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

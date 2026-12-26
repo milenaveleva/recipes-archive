@@ -147,15 +147,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 7
-    band: high
-    nrf: 47.5
-    nr: 57.8
+    band: moderate
+    nrf: 51.5
+    nr: 61.8
     lim: 10.3
     penalties:
       satFat: 6.4
@@ -182,19 +182,22 @@ nutrition:
     phosphorus: 34
     vitC: 33
     riboflavin: 25
+    vitE: 23
     potassium: 23
     zinc: 22
     pantothenicAcid: 21
     iron: 21
-    vitE: 20
     magnesium: 19
-    vitE: 17
+    vitA: 12
     thiamin: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 25.7
-    ultraProcessedPct: 19.1
-    band: moderately-processed
+    minimallyProcessedPct: 80.9
+    ultraProcessedPct: 6.4
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

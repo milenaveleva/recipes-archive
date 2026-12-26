@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 500 g onions
     group: Main ingredients
     quantity: 500
@@ -135,8 +136,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.7
     nr: 36.5
     lim: 6.8
@@ -159,6 +160,7 @@ nutrition:
     manganese: 121
     vitK: 63
     copper: 56
+    niacin: 53
     vitE: 44
     phosphorus: 36
     zinc: 31

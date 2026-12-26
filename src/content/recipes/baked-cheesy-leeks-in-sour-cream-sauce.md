@@ -192,8 +192,14 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 46.7
-    ultraProcessedPct: 14.4
-    band: moderately-processed
+    ultraProcessedPct: 53.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "trappista cheese"
+      - "plant-based sour cream"
+      - "vegetable broth"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -33,6 +33,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 30 g baby spinach
     quantity: 30
     unit: g
@@ -73,7 +74,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -3
     category: general
     version: "2023"
     coverage: 1

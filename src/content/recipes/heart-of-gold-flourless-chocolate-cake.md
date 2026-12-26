@@ -92,15 +92,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 9.5
-    nr: 21.3
-    lim: 11.8
+    nrf: -1.5
+    nr: 21.8
+    lim: 23.3
     penalties:
       satFat: 11.4
       freeSugar: 11.5
@@ -114,9 +114,9 @@ nutrition:
       - name: "semisweet chocolate (50 to 65 %)"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 12
+    vitE: 13
   processing:
     minimallyProcessedPct: 39.5
     ultraProcessedPct: 60.5

@@ -165,14 +165,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 726
+    energyKcal: 201
+    energyKj: 843
     protein_g: 1.2
     fat_g: 11.7
     satFat_g: 2.6
     carbs_g: 24.7
     fiber_g: 0.6
-    sugar_g: 17.3
+    sugar_g: 21.7
     sodium_mg: 8
     availableCarb_g: 24
   glycemic:
@@ -185,40 +185,43 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: E
-    points: 23
+    points: 27
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -8.4
-    nr: 15.6
-    lim: 24
+    nrf: -14.8
+    nr: 13.3
+    lim: 28
     penalties:
       satFat: 6.4
-      freeSugar: 21.9
+      freeSugar: 21.5
       sodium: 0.2
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 38
       - name: "semisweet chocolate"
         pct: 22
       - name: "powdered sugar"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 13
   processing:
-    minimallyProcessedPct: 74.5
-    ultraProcessedPct: 25.5
-    band: minimally-processed
+    minimallyProcessedPct: 78
+    ultraProcessedPct: 21.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

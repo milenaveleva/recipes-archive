@@ -132,8 +132,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14
     nr: 22.1
     lim: 8.2
@@ -155,13 +155,14 @@ nutrition:
     copper: 52
     manganese: 51
     vitE: 19
+    niacin: 12
     magnesium: 12
     vitK: 11
     thiamin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 81.2
-    ultraProcessedPct: 18.8
+    minimallyProcessedPct: 81.3
+    ultraProcessedPct: 18.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -48,6 +48,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1½ tsp unflavoured gelatin powder
     group: Panna Cotta
     quantity: 1.5
@@ -143,12 +144,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 4.2
     nr: 30.2
     lim: 26.1
@@ -173,7 +174,7 @@ nutrition:
     copper: 11
   processing:
     minimallyProcessedPct: 53.6
-    ultraProcessedPct: 46.4
+    ultraProcessedPct: 32.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

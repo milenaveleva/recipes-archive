@@ -249,18 +249,18 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 56
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -3.9
     nr: 19.5
@@ -283,6 +283,7 @@ nutrition:
     manganese: 60
     copper: 18
     phosphorus: 14
+    niacin: 12
     vitB6: 12
     magnesium: 12
     vitA: 11

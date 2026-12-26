@@ -77,6 +77,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 50 g canned sweetcorn, drained
     quantity: 50
     unit: g
@@ -203,10 +204,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 9
-    band: excellent
-    nrf: 89.2
-    nr: 96.4
+    score: 8
+    band: high
+    nrf: 89.3
+    nr: 96.5
     lim: 7.2
     penalties:
       satFat: 5.3
@@ -234,9 +235,7 @@ nutrition:
     folate: 42
     potassium: 39
     vitE: 37
-    niacin: 37
     vitK: 36
-    vitE: 34
     zinc: 34
     thiamin: 32
     iron: 32
@@ -246,8 +245,8 @@ nutrition:
     vitA: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 45.8
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 83.1
+    ultraProcessedPct: 13.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

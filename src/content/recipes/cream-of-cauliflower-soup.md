@@ -23,6 +23,7 @@ ingredients:
     fdcId: 169986
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g onion
     group: Ingredients
     quantity: 100
@@ -51,6 +52,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Ingredients
     quantity: 150
@@ -61,6 +63,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 chives
     group: Ingredients
     quantity: 6
@@ -76,6 +79,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: a pinch of ground white pepper
     group: Ingredients
     item: a pinch of ground white pepper
@@ -83,6 +87,7 @@ ingredients:
     fdcId: 81017064
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 290
@@ -115,8 +120,8 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 53.3
+    band: moderate
+    nrf: 53.4
     nr: 59
     lim: 5.7
     penalties:

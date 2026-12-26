@@ -149,12 +149,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.6
     nr: 24.6
     lim: 11
@@ -178,8 +178,8 @@ nutrition:
     magnesium: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 82.5
-    ultraProcessedPct: 17.5
+    minimallyProcessedPct: 82.1
+    ultraProcessedPct: 17.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

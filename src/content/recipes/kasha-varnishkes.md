@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 6 tbsp olive oil
     quantity: 6
     unit: tbsp
@@ -113,6 +114,7 @@ ingredients:
     fdcId: 170685
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 ml low-FODMAP vegetable stock
     quantity: 480
     unit: ml
@@ -182,8 +184,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.3
     nr: 36.5
     lim: 6.2
@@ -222,7 +224,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

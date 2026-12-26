@@ -25,6 +25,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 red kapia peppers
     group: Salad base
     quantity: 3
@@ -133,7 +134,7 @@ nutrition:
     aromaticAdjustment: -0.017
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.6
     nr: 64.8
     lim: 9.2
@@ -155,9 +156,9 @@ nutrition:
     vitC: 153
     manganese: 133
     copper: 59
+    niacin: 56
     vitE: 43
     vitB6: 40
-    niacin: 38
     zinc: 36
     magnesium: 34
     vitK: 31

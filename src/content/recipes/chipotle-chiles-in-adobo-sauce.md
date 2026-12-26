@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 600 ml canned tomato purée
     quantity: 600
     unit: ml
@@ -99,7 +100,7 @@ nutrition:
     satFat_g: 0
     carbs_g: 2.9
     fiber_g: 0.9
-    sugar_g: 0.9
+    sugar_g: 1.1
     sodium_mg: 27
     availableCarb_g: 1.9
   glycemic:
@@ -112,7 +113,7 @@ nutrition:
     measuredGiPct: 18
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -123,13 +124,13 @@ nutrition:
     aromaticAdjustment: -0.001
   balance:
     score: 9
-    band: excellent
-    nrf: 132
+    band: high
+    nrf: 132.5
     nr: 148.9
-    lim: 16.8
+    lim: 16.4
     penalties:
       satFat: 1
-      freeSugar: 7.3
+      freeSugar: 6.9
       sodium: 8.5
     coverage: 1
     energySources:

@@ -92,6 +92,7 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp dried oregano
     quantity: 1
     unit: tbsp
@@ -101,6 +102,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp tomato purée
     quantity: 1
     unit: tbsp
@@ -110,6 +112,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 red pepper, chopped
     quantity: 1
     item: red pepper
@@ -118,6 +121,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 g canned chopped tomatoes
     quantity: 800
     unit: g
@@ -126,6 +130,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 110 g black beans, dry
     quantity: 110
     unit: g
@@ -136,6 +141,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 145 g kidney beans, dry
     quantity: 145
     unit: g
@@ -146,6 +152,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 200 ml water
     quantity: 200
     unit: ml
@@ -156,6 +163,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 554
@@ -178,7 +186,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -188,8 +196,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 89.2
     nr: 95
     lim: 5.8
@@ -214,6 +222,7 @@ nutrition:
     manganese: 78
     vitB6: 62
     iron: 60
+    niacin: 58
     vitE: 55
     thiamin: 52
     folate: 47
@@ -221,7 +230,6 @@ nutrition:
     pantothenicAcid: 42
     magnesium: 40
     vitK: 36
-    niacin: 35
     riboflavin: 34
     phosphorus: 34
     zinc: 27
@@ -229,7 +237,7 @@ nutrition:
     choline: 14
     selenium: 10
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

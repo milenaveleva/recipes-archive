@@ -74,7 +74,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 48.7
     nr: 56.5
     lim: 7.8
@@ -99,6 +99,7 @@ nutrition:
     manganese: 86
     thiamin: 68
     iron: 64
+    niacin: 62
     riboflavin: 59
     folate: 52
     selenium: 46
@@ -115,7 +116,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 78.3
     ultraProcessedPct: 21.7
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

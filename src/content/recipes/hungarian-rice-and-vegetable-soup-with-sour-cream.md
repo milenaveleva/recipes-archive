@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 carrots
     group: Soup
     quantity: 2
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 parsley root
     group: Soup
     quantity: 1
@@ -42,6 +44,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 onion
     group: Soup
     quantity: 1
@@ -69,6 +72,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g plant-based sour cream
     group: Soup
     quantity: 150
@@ -78,6 +82,7 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 25 g whole-wheat flour
     group: Soup
     quantity: 25
@@ -87,6 +92,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Soup
     quantity: 1.5
@@ -125,6 +131,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: Soup
     quantity: 20

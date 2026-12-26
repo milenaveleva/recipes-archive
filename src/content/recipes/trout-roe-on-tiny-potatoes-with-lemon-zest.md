@@ -140,7 +140,6 @@ nutrition:
     vitK: 15
     magnesium: 14
     manganese: 13
-    niacin: 10
     iron: 10
   processing:
     minimallyProcessedPct: 79.6

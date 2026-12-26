@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 350 g raw beetroot
     group: Main ingredients
     quantity: 350
@@ -134,8 +135,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.6
     nr: 30.4
     lim: 7.8

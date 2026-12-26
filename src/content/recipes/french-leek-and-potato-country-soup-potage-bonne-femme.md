@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g potatoes
     group: Soup base
     quantity: 400
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g carrots
     group: Soup base
     quantity: 200
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable stock
     group: Soup base
     quantity: 1000
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml plant-based cooking cream
     group: Soup base
     quantity: 100
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Cooking and seasoning
     quantity: 2
@@ -101,6 +106,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: To serve
     quantity: 20
@@ -143,7 +149,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.7
     nr: 78.1
     lim: 15.4
@@ -169,6 +175,7 @@ nutrition:
     copper: 33
     manganese: 31
     vitE: 28
+    niacin: 19
     folate: 19
     iron: 19
     thiamin: 17

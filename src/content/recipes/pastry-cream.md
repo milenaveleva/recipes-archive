@@ -59,6 +59,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -70,9 +71,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 195
-    energyKj: 815
-    protein_g: 4.2
+    energyKcal: 234
+    energyKj: 980
+    protein_g: 4.1
     fat_g: 7.1
     satFat_g: 1.4
     carbs_g: 38.3
@@ -95,15 +96,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -4.8
-    nr: 16.3
-    lim: 21.1
+    nrf: -12.6
+    nr: 13.1
+    lim: 25.6
     penalties:
       satFat: 3.1
       freeSugar: 21.1
@@ -125,7 +126,7 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 76.7
-    ultraProcessedPct: 23.3
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

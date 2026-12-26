@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g canned sweetcorn, drained
     quantity: 150
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169214
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp dried oregano
     quantity: 1
     unit: tbsp
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tbsp extra virgin olive oil
     quantity: 0.5
     unit: tbsp
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     quantity: 1
     item: onion
@@ -75,6 +79,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp honey
     quantity: 2
     unit: tsp
@@ -84,6 +89,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -112,6 +118,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 500 ml water
     quantity: 500
     unit: ml
@@ -122,6 +129,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 353
@@ -144,7 +152,7 @@ nutrition:
     measuredGiPct: 13
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

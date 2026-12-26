@@ -79,6 +79,7 @@ ingredients:
     fdcId: 89032731
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp sesame oil
     quantity: 1
     unit: tbsp
@@ -154,7 +155,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 39.4
     nr: 55.6

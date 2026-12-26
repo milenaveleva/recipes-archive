@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
     unit: tbsp
@@ -93,6 +94,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 ml oat milk, unsweetened
     quantity: 250
     unit: ml
@@ -148,8 +150,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 6
@@ -197,7 +199,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 89000119
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 250 g cheddar
     group: Ingredients
     quantity: 250
@@ -164,8 +165,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.7
     nr: 31.5
     lim: 20.8
@@ -203,8 +204,13 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 33.8
-    ultraProcessedPct: 6.8
-    band: moderately-processed
+    ultraProcessedPct: 51.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar"
+      - "gouda"
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

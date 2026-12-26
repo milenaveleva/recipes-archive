@@ -151,6 +151,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 579
@@ -183,11 +184,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 3
-    band: low
-    nrf: 25.5
-    nr: 39
-    lim: 13.5
+    score: 5
+    band: moderate
+    nrf: 26.5
+    nr: 39.9
+    lim: 13.4
     penalties:
       satFat: 7.3
       freeSugar: 0.1
@@ -215,14 +216,13 @@ nutrition:
     zinc: 27
     vitB12: 26
     magnesium: 26
+    vitE: 24
     folate: 24
     potassium: 23
     calcium: 22
-    vitE: 19
     pantothenicAcid: 19
     vitC: 17
     selenium: 15
-    niacin: 12
   processing:
     minimallyProcessedPct: 82.5
     ultraProcessedPct: 0

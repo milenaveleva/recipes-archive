@@ -12,6 +12,7 @@
 import { describe, it, expect } from 'vitest';
 import {
   scoreRecipe,
+  withNutriFoods,
   type FoodScoring,
   type RecipeScoringOptions,
   type StoredScoringIngredient,
@@ -28,9 +29,11 @@ import usdaFoods from '../data/usda-foods.json';
 import foodScoringData from '../data/food-scoring.json';
 import polyphenolData from '../data/polyphenols.json';
 import betaCaroteneData from '../data/beta-carotene.json';
+import nutriFoodsData from '../data/nutriscore-foods.json';
+import type { NutriFoodTable } from './nutriscoreDish';
 
 const foodById = new Map((usdaFoods as FoodRecord[]).map((f) => [f.fdcId as number, f]));
-const foodScoring = foodScoringData as Record<string, FoodScoring>;
+const foodScoring = withNutriFoods(foodScoringData as Record<string, FoodScoring>, nutriFoodsData as unknown as NutriFoodTable);
 const polyphenols = bioactiveTable(polyphenolData, betaCaroteneData);
 
 /** Bundled foods the set is built from (fdcId → USDA description). */
@@ -172,7 +175,7 @@ const CASES: GoldenCase[] = [
     // strongest pro signal, graded below the protective nutrients), poor beverage grade.
     name: 'honey-sweetened lemonade (drink)',
     ingredients: [water(1000), ing(F.lemonJuice, 100, '100 ml lemon juice'), ing(F.honey, 120, '120 g honey')],
-    options: { servings: 4, course: 'Drink', nutriCategory: 'beverage' },
+    options: { servings: 4, course: 'Drink' },
     expected: {
       kcal: [80, 115], giBand: ['medium'], glBand: ['medium', 'high'], glBasis: 'portion',
       nutri: ['D', 'E'], inflammation: ['mildly-pro-inflammatory', 'pro-inflammatory'], processing: ['minimally-processed'], balance: [1, 2],
@@ -268,7 +271,7 @@ const CASES: GoldenCase[] = [
       ing(F.strawberries, 200, '200 g strawberries'),
       ing(F.yogurt, 250, '250 g plain yogurt'),
     ],
-    options: { servings: 2, course: 'Drink', nutriCategory: 'beverage' },
+    options: { servings: 2, course: 'Drink' },
     expected: {
       kcal: [190, 240], giBand: ['low'], glBand: ['medium'], glBasis: 'portion',
       nutri: ['B', 'D'], inflammation: ['anti-inflammatory', 'neutral'], processing: ['minimally-processed'], balance: [5, 8],
@@ -323,7 +326,7 @@ const CASES: GoldenCase[] = [
     },
   },
   {
-    // Three cheeses + crackers + grapes, scored as cheese (protein kept) and not red meat:
+    // Three cheeses + crackers + grapes: a composite dish, so not a cheese preparation:
     // sat fat and salt dominate → poor grade; cheese's matrix correction (dairy RCTs read
     // neutral, Moosavian 2020) keeps inflammation neutral to mildly pro; cheese is NOVA 3 (processed, not
     // ultra-processed), so the board reads moderately processed.
@@ -335,7 +338,7 @@ const CASES: GoldenCase[] = [
       ing(F.matzo, 80, '80 g crackers'),
       ing(F.grapes, 200, '200 g grapes'),
     ],
-    options: { servings: 6, course: 'Appetizer', isCheese: true, redMeat: false },
+    options: { servings: 6, course: 'Appetizer' },
     expected: {
       kcal: [200, 270], giBand: ['low', 'medium'], glBand: ['low'], glBasis: 'portion',
       // Cheddar is NOVA 4 (most retail cheddar is coloured with annatto, a cosmetic additive), so the board can read highly processed.
@@ -404,20 +407,21 @@ const CASES: GoldenCase[] = [
     },
   },
   {
-    // Sugar syrup: pure sucrose (GI 65), 10 g per serving → low GL portion, but grade E and pro.
+    // Sugar syrup: pure sucrose (GI 65), 10 g per serving → low GL portion, pro. As eaten it is
+    // half sugar (50 g/100 g: 14 sugar + 2 energy points) → grade D; boiled down it reaches E.
     name: 'simple sugar syrup (sauce)',
     ingredients: [ing(F.sugar, 200, '200 g sugar'), water(200)],
     options: { servings: 20, course: 'Sauce' },
     expected: {
       kcal: [35, 45], giBand: ['medium'], glBand: ['low'], glBasis: 'portion',
-      nutri: ['E', 'E'], inflammation: ['mildly-pro-inflammatory', 'pro-inflammatory'], balance: [1, 1],
+      nutri: ['D', 'D'], inflammation: ['mildly-pro-inflammatory', 'pro-inflammatory'], balance: [1, 1],
     },
   },
   {
-    // Plain water declared as water: Nutri-Score A by rule; no energy → no GI, inflammation or balance.
+    // A Drink of plain water alone: Nutri-Score A by rule; no energy → no GI, inflammation or balance.
     name: 'plain water (drink)',
     ingredients: [ing(F.water, 500, '500 ml water')],
-    options: { servings: 2, course: 'Drink', nutriCategory: 'beverage', isWater: true },
+    options: { servings: 2, course: 'Drink' },
     expected: { kcal: [0, 0], giBand: null, nutri: ['A', 'A'], inflammation: null },
   },
   {
@@ -436,10 +440,10 @@ const CASES: GoldenCase[] = [
     },
   },
   {
-    // A handful of almonds on the fats/oils/nuts/seeds sub-algorithm: MUFA-rich → grade A, anti side.
+    // A handful of almonds takes the fats/oils/nuts/seeds sub-algorithm: MUFA-rich → grade A, anti side.
     name: 'almonds (snack, nuts category)',
     ingredients: [ing(F.almonds, 30, '30 g almonds')],
-    options: { servings: 1, course: 'Snack', nutriCategory: 'fat-oil-nut-seed' },
+    options: { servings: 1, course: 'Snack' },
     expected: {
       kcal: [160, 190], giBand: ['low'], glBand: ['low'], glBasis: 'portion',
       nutri: ['A', 'B'], inflammation: ['anti-inflammatory', 'mildly-anti-inflammatory'], processing: ['minimally-processed'], balance: [6, 8],
@@ -486,17 +490,24 @@ describe('golden reference recipes score within their hand-checked ranges', () =
 });
 
 describe('golden reference pairs', () => {
-  it('water and ice lines change nothing (excluded water, unmatched ice)', () => {
-    // Excluded cooking water and an unmatched "ice" line carry no nutrients into any score.
+  it('water lines dilute only the Nutri-Score basis; drained water and unmatched ice change nothing', () => {
+    // Kept water is part of the dish as eaten (FAQ V11 pp. 10–11): it carries no nutrients into
+    // the per-serving macros or the per-kcal scores, but it thins the per-100 g Nutri-Score inputs.
     const base = score(LENTIL_SOUP, { servings: 4, course: 'Soup' });
-    const extra = score([...LENTIL_SOUP, water(500), ing(null, 200, '200 g ice cubes')], { servings: 4, course: 'Soup' });
+    const kept = score([...LENTIL_SOUP, water(500)], { servings: 4, course: 'Soup' });
+    const drained = score([...LENTIL_SOUP, { ...water(500), liquid: 'drained' }, ing(null, 200, '200 g ice cubes')], { servings: 4, course: 'Soup' });
     // The unmatched ice line is reported as unclassified in the processing block, and moves nothing else.
-    const { processing: extraProc, ...extraRest } = extra.scores;
+    const { processing: dProc, ...dRest } = drained.scores;
     const { processing: baseProc, ...baseRest } = base.scores;
-    expect(extraRest).toEqual(baseRest);
-    expect({ ...extraProc, unclassified: [] }).toEqual(baseProc);
-    expect(extraProc?.unclassified).toEqual(['200 g ice cubes']);
-    expect(extra.macro.perServing).toEqual(base.macro.perServing);
+    expect(dRest).toEqual(baseRest);
+    expect({ ...dProc, unclassified: [] }).toEqual(baseProc);
+    expect(dProc?.unclassified).toEqual(['200 g ice cubes']);
+    expect(drained.macro.perServing).toEqual(base.macro.perServing);
+    const { nutriScore: kNs, ...kRest } = kept.scores;
+    const { nutriScore: bNs, ...bRest } = base.scores;
+    expect(kRest).toEqual(bRest);
+    expect(kept.macro.perServing).toEqual(base.macro.perServing);
+    expect(kNs!.points!).toBeLessThanOrEqual(bNs!.points!);
   });
 
   it('extra salt worsens the Nutri-Score of an otherwise identical soup', () => {
@@ -508,8 +519,8 @@ describe('golden reference pairs', () => {
     ];
     const plain = score([...veg, water(1000)], { servings: 4, course: 'Soup' }).scores;
     const salty = score([...veg, ing(F.vegBroth, 1000, '1 l vegetable broth'), ing(F.salt, 15, '1 tbsp salt')], { servings: 4, course: 'Soup' }).scores;
-    expect(salty.nutriScore!.points).toBeGreaterThan(plain.nutriScore!.points);
-    expect(GRADES.indexOf(salty.nutriScore!.grade)).toBeGreaterThan(GRADES.indexOf(plain.nutriScore!.grade));
+    expect(salty.nutriScore!.points!).toBeGreaterThan(plain.nutriScore!.points!);
+    expect(GRADES.indexOf(salty.nutriScore!.grade!)).toBeGreaterThan(GRADES.indexOf(plain.nutriScore!.grade!));
     expect(salty.balance!.score).toBeLessThan(plain.balance!.score);
   });
 
@@ -553,14 +564,14 @@ describe('golden reference pairs', () => {
     expect(adj).toBeGreaterThanOrEqual(-0.5);
   });
 
-  it('the cheese flag keeps protein in a cheese board’s Nutri-Score; red-meat flag stays off', () => {
-    // isCheese counts protein past the negative-points cap, so it can only help the grade.
+  it('a cheese board with crackers is a composite dish, not a cheese preparation', () => {
+    // FAQ V11 p. 16: cheese inside a composite dish takes the general rules, protein cap included.
     const board = CASES.find((c) => c.name.startsWith('cheese board'))!;
-    const asCheese = score(board.ingredients, board.options).scores.nutriScore!;
-    const plain = score(board.ingredients, { ...board.options, isCheese: false }).scores.nutriScore!;
-    const asRedMeat = score(board.ingredients, { ...board.options, isCheese: false, redMeat: true }).scores.nutriScore!;
-    expect(asCheese.points).toBeLessThanOrEqual(plain.points);
-    expect(asRedMeat.points).toBeGreaterThanOrEqual(plain.points);
+    const ns = score(board.ingredients, board.options).scores.nutriScore!;
+    expect(ns.isCheese).toBeUndefined();
+    expect(ns.redMeat).toBeUndefined();
+    const cheeseOnly = score(board.ingredients.filter((i) => i.fdcId !== F.matzo && i.fdcId !== F.grapes), board.options).scores.nutriScore!;
+    expect(cheeseOnly.isCheese).toBe(true);
   });
 
   it('butter vs olive oil moves the same stew from neutral-or-pro to the anti side', () => {
@@ -571,7 +582,7 @@ describe('golden reference pairs', () => {
     expect(b.inflammation!.score).toBeGreaterThanOrEqual(0);
     expect(o.inflammation!.score).toBeLessThan(0);
     expect(b.inflammation!.score - o.inflammation!.score).toBeGreaterThanOrEqual(0.3);
-    expect(o.nutriScore!.points).toBeLessThan(b.nutriScore!.points);
+    expect(o.nutriScore!.points!).toBeLessThan(b.nutriScore!.points!);
   });
 
   it('fruit sugar in a smoothie reads far less inflammatory than honey in a lemonade', () => {

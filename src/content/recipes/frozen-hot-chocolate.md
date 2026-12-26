@@ -97,6 +97,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 120 ml plant-based cooking cream
     quantity: 120
     unit: ml
@@ -115,7 +116,7 @@ nutrition:
     satFat_g: 6.3
     carbs_g: 27.6
     fiber_g: 2.5
-    sugar_g: 15.1
+    sugar_g: 19.5
     sodium_mg: 37
     availableCarb_g: 25.1
   glycemic:
@@ -128,23 +129,23 @@ nutrition:
     measuredGiPct: 56
   nutriScore:
     grade: E
-    points: 16
+    points: 19
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 0.4
-    nr: 25.4
-    lim: 25
+    nrf: -2.7
+    nr: 25.5
+    lim: 28.2
     penalties:
       satFat: 13.2
-      freeSugar: 11.1
+      freeSugar: 14.3
       sodium: 0.7
     coverage: 1
     energySources:
@@ -164,7 +165,7 @@ nutrition:
     manganese: 10
   processing:
     minimallyProcessedPct: 14.2
-    ultraProcessedPct: 85.8
+    ultraProcessedPct: 74.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

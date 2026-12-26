@@ -35,6 +35,7 @@ ingredients:
     fdcId: 86001724
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 eggs
     group: Main ingredients
     quantity: 3
@@ -149,6 +150,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 192
@@ -182,9 +184,9 @@ nutrition:
     aromaticAdjustment: -0.005
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.4
-    nr: 64.4
+    nr: 64.5
     lim: 7
     penalties:
       satFat: 4.7

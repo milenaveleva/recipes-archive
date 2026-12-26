@@ -147,17 +147,17 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: D
-    points: 13
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 1.6
     nr: 21.6
     lim: 20
@@ -184,7 +184,6 @@ nutrition:
     calcium: 18
     vitB6: 17
     pantothenicAcid: 16
-    niacin: 14
     magnesium: 14
     selenium: 14
     vitA: 13
@@ -193,8 +192,11 @@ nutrition:
     zinc: 13
   processing:
     minimallyProcessedPct: 72
-    ultraProcessedPct: 4.2
-    band: minimally-processed
+    ultraProcessedPct: 23.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lactose-free cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

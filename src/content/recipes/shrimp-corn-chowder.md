@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169998
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp olive oil
     quantity: 2
     unit: tbsp
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 340 g waxy potatoes, diced
     quantity: 340
     unit: g
@@ -61,6 +63,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 plum tomatoes, cored and chopped
     quantity: 4
     item: plum tomatoes
@@ -69,6 +72,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 carrot, halved crosswise
     quantity: 1
     item: carrot
@@ -99,6 +103,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -106,6 +111,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 225 g raw prawns, peeled and deveined
     quantity: 225
     unit: g
@@ -115,6 +121,7 @@ ingredients:
     fdcId: 96128100
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g zucchini, diced
     quantity: 100
     unit: g
@@ -124,6 +131,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 176
@@ -193,7 +201,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

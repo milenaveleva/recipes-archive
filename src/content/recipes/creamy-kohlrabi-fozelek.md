@@ -141,7 +141,7 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 117.8
     nr: 130.3
     lim: 12.5
@@ -173,7 +173,6 @@ nutrition:
     vitE: 14
     folate: 12
     phosphorus: 12
-    niacin: 11
     iron: 10
   processing:
     minimallyProcessedPct: 88.7

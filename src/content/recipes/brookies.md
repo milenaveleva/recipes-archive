@@ -113,7 +113,7 @@ nutrition:
     satFat_g: 2.6
     carbs_g: 12.4
     fiber_g: 1.2
-    sugar_g: 5.9
+    sugar_g: 8.6
     sodium_mg: 9
     availableCarb_g: 11.2
   glycemic:
@@ -126,25 +126,25 @@ nutrition:
     measuredGiPct: 24
   nutriScore:
     grade: E
-    points: 19
+    points: 23
     category: general
     version: "2023"
-    coverage: 0.74
+    coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -6.7
-    nr: 23.4
-    lim: 30.1
+    nrf: -7.7
+    nr: 23.7
+    lim: 31.4
     penalties:
       satFat: 13.4
-      freeSugar: 16.3
+      freeSugar: 17.7
       sodium: 0.4
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "bittersweet chocolate (60–70 %)"
         pct: 34

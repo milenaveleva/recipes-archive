@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 240 ml vegetable broth
     quantity: 240
     unit: ml
@@ -191,13 +192,13 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.7
     nr: 39.2
     lim: 13.5

@@ -162,6 +162,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 sage leaf, fresh, roughly chopped, to serve
     group: Topping
     quantity: 1

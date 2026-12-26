@@ -124,7 +124,7 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: E
-    points: 24
+    points: 25
     category: general
     version: "2023"
     coverage: 1
@@ -155,8 +155,8 @@ nutrition:
   micronutrients:
     manganese: 15
   processing:
-    minimallyProcessedPct: 70
-    ultraProcessedPct: 30
+    minimallyProcessedPct: 70.2
+    ultraProcessedPct: 29.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

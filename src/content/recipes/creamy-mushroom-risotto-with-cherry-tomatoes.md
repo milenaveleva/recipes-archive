@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 g mixed fresh mushrooms
     group: Main ingredients
     quantity: 300
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 84009190
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g parmesan shavings
     group: Main ingredients
     quantity: 50
@@ -63,6 +65,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Pantry
     quantity: 2
@@ -104,8 +107,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.7
     nr: 36.3
     lim: 12.6
@@ -146,7 +149,7 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 81
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

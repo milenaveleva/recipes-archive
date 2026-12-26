@@ -88,7 +88,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: E
-    points: 20
+    points: 22
     category: general
     version: "2023"
     coverage: 1
@@ -97,8 +97,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.8
     nr: 27
     lim: 16.2
@@ -123,7 +123,7 @@ nutrition:
     selenium: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 57.3
+    minimallyProcessedPct: 57.4
     ultraProcessedPct: 42.3
     band: highly-processed
     containsUltraProcessed: true

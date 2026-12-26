@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 800 ml vegetable stock
     quantity: 800
     unit: ml
@@ -160,7 +161,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -170,8 +171,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.1
     nr: 52.4
     lim: 22.3
@@ -211,7 +212,7 @@ nutrition:
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 67.5
+    minimallyProcessedPct: 67.6
     ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true

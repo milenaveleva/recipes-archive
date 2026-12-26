@@ -195,8 +195,13 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 44.9
-    ultraProcessedPct: 14.6
-    band: moderately-processed
+    ultraProcessedPct: 40.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
+      - "plant-based cooking cream"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

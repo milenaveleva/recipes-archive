@@ -129,7 +129,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 19
@@ -152,7 +153,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

@@ -131,13 +131,13 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.9
     nr: 28
     lim: 14.1
@@ -159,7 +159,7 @@ nutrition:
     manganese: 36
   processing:
     minimallyProcessedPct: 92
-    ultraProcessedPct: 8
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

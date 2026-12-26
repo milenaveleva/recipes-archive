@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 680 g carrots, cut into 5 cm pieces
     quantity: 680
     unit: g
@@ -63,6 +64,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 80 g hemp hearts
     quantity: 80
     unit: g
@@ -152,6 +154,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 474

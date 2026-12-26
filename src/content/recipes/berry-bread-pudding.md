@@ -133,8 +133,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25
     nr: 40.7
     lim: 15.6
@@ -157,13 +157,13 @@ nutrition:
     selenium: 34
     vitE: 28
     riboflavin: 24
+    niacin: 24
     copper: 23
     vitC: 18
     thiamin: 18
     pantothenicAcid: 15
     phosphorus: 15
     zinc: 14
-    niacin: 13
     choline: 13
     magnesium: 13
     vitB6: 11
@@ -171,7 +171,7 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 34.9
-    ultraProcessedPct: 65.1
+    ultraProcessedPct: 55.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

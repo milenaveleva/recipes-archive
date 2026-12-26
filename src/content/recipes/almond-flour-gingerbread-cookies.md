@@ -96,8 +96,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 766
+    energyKcal: 181
+    energyKj: 758
     protein_g: 3.4
     fat_g: 13.3
     satFat_g: 1.4
@@ -116,23 +116,23 @@ nutrition:
     measuredGiPct: 32
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
-    score: 4
-    band: low
-    nrf: 23.6
-    nr: 36.3
-    lim: 12.7
+    score: 5
+    band: moderate
+    nrf: 28.5
+    nr: 40
+    lim: 11.6
     penalties:
-      satFat: 3.8
+      satFat: 3.9
       freeSugar: 7.1
       sodium: 0.6
     coverage: 1
@@ -140,16 +140,17 @@ nutrition:
       - name: "almond flour"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 26
-      - name: "honey"
-        pct: 15
+        pct: 27
+      - name: "arrowroot flour"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 33
-    manganese: 21
-    copper: 17
-    magnesium: 10
+    manganese: 30
+    copper: 19
+    riboflavin: 14
+    magnesium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

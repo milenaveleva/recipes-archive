@@ -124,6 +124,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 100 g honey
     group: Sponge and filling
     quantity: 100
@@ -168,7 +169,7 @@ nutrition:
     energyKj: 2777
     protein_g: 9.1
     fat_g: 44
-    satFat_g: 9.6
+    satFat_g: 9.7
     carbs_g: 59.4
     fiber_g: 5.5
     sugar_g: 28.4
@@ -183,8 +184,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -193,11 +194,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 7.3
-    nr: 24
-    lim: 16.7
+    score: 4
+    band: low
+    nrf: 8.8
+    nr: 24.3
+    lim: 15.5
     penalties:
       satFat: 7.3
       freeSugar: 7.4
@@ -214,11 +215,12 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 65
-    vitE: 57
+    vitE: 58
     copper: 55
     selenium: 27
     phosphorus: 25
     iron: 22
+    niacin: 21
     magnesium: 21
     vitK: 19
     zinc: 18
@@ -228,7 +230,7 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 82
-    ultraProcessedPct: 15.1
+    ultraProcessedPct: 15
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 2 tbsp raw honey
     quantity: 2
     unit: tbsp

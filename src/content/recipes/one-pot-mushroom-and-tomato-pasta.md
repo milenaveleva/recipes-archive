@@ -42,6 +42,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g tomatoes
     quantity: 300
     unit: g
@@ -99,6 +100,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp ground black pepper
     group: Pantry staples
     quantity: 0.25
@@ -142,7 +144,7 @@ nutrition:
     aromaticAdjustment: -0.018
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53.9
     nr: 56.6
     lim: 2.7

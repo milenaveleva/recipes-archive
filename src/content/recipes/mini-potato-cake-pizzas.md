@@ -102,6 +102,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 3 cherry tomatoes, sliced
     group: Toppings
     quantity: 3

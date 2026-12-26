@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 260 g onions
     quantity: 260
     unit: g
@@ -40,6 +41,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g celeriac
     quantity: 100
     unit: g
@@ -48,6 +50,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g parsley root
     quantity: 100
     unit: g
@@ -57,6 +60,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 3 cloves garlic
     quantity: 3
     unit: cloves
@@ -65,6 +69,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g dried wild mushrooms
     quantity: 30
     unit: g
@@ -74,6 +79,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 5 1/2 tbsp extra virgin olive oil
     quantity: 5.5
     unit: tbsp
@@ -109,6 +115,7 @@ ingredients:
     fdcId: 170928
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground caraway
     quantity: 1
     unit: tsp
@@ -118,6 +125,7 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -127,6 +135,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 372

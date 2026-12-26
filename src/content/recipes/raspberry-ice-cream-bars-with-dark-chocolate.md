@@ -97,15 +97,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 301
-    energyKj: 1260
+    energyKj: 1261
     protein_g: 3.4
     fat_g: 20.9
     satFat_g: 14.6
     carbs_g: 26.2
     fiber_g: 5.8
-    sugar_g: 14.6
+    sugar_g: 15.4
     sodium_mg: 6
-    availableCarb_g: 19.6
+    availableCarb_g: 20.3
   glycemic:
     gi: 46
     gl: 9
@@ -125,11 +125,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 1.4
-    nr: 31.9
-    lim: 30.5
+    nrf: 0.8
+    nr: 31.4
+    lim: 30.7
     penalties:
       satFat: 24.3
       freeSugar: 6.3
@@ -182,12 +182,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -75,6 +75,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 6 tbsp brown rice flour
     group: Pasta, Lobster & Sauce
     quantity: 6
@@ -161,15 +162,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 32
+    score: 5
+    band: moderate
+    nrf: 20.3
+    nr: 32.2
     lim: 11.8
     penalties:
       satFat: 8.2
@@ -199,12 +200,13 @@ nutrition:
     vitE: 26
     thiamin: 25
     riboflavin: 24
+    vitA: 17
     vitB6: 17
     iron: 15
     folate: 12
   processing:
-    minimallyProcessedPct: 64
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 60
+    ultraProcessedPct: 16.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

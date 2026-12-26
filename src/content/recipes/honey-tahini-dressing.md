@@ -32,6 +32,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 45 ml lemon juice
     quantity: 45
     unit: ml
@@ -70,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 709
+    energyKcal: 166
+    energyKj: 695
     protein_g: 3.6
     fat_g: 13
     satFat_g: 1.8
@@ -90,7 +91,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: C
-    points: 9
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -99,11 +100,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 11
-    nr: 24.3
-    lim: 13.4
+    score: 4
+    band: low
+    nrf: 13.6
+    nr: 25.3
+    lim: 11.7
     penalties:
       satFat: 5.5
       freeSugar: 5.8
@@ -154,7 +155,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

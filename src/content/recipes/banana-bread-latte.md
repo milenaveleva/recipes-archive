@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.2
     cooking: boiled
+    liquid: kept
   - raw: 1 ripe banana, mashed
     group: Banana syrup
     quantity: 1

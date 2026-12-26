@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 carrots, chopped
     quantity: 3
     item: carrots
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 450 g cabbage, chopped
     quantity: 450
     unit: g
@@ -41,6 +43,7 @@ ingredients:
     fdcId: 169975
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 medium potatoes, chopped
     quantity: 3
     unit: medium
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.2 l vegetable broth
     quantity: 1.2
     unit: l
@@ -60,6 +64,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -76,6 +81,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: freshly ground black pepper, to taste
     item: freshly ground black pepper
     note: to taste
@@ -83,6 +89,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 g dill, fresh, roughly chopped
     quantity: 4
     unit: g

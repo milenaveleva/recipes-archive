@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tsp olive oil
     group: For the curry chickpeas (optional)
     quantity: 1

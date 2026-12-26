@@ -95,6 +95,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 20 ml apple cider vinegar
     quantity: 20
     unit: ml
@@ -126,12 +127,12 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:

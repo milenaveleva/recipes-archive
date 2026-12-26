@@ -104,6 +104,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: grilled
+    liquid: kept
   - raw: 1 tbsp extra-virgin olive oil
     group: Dough
     quantity: 1
@@ -157,7 +158,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 345
-    energyKj: 1442
+    energyKj: 1443
     protein_g: 11.2
     fat_g: 17.6
     satFat_g: 6.2
@@ -176,7 +177,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -185,8 +186,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.2
     nr: 36.5
     lim: 14.3

@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 55 g sun-dried tomatoes in oil, chopped
     quantity: 55
     unit: g
@@ -134,7 +135,7 @@ nutrition:
     measuredGiPct: 44
   nutriScore:
     grade: A
-    points: -6
+    points: -9
     category: general
     version: "2023"
     coverage: 1

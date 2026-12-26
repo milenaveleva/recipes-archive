@@ -82,12 +82,12 @@ nutrition:
     measuredGiPct: 32
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.01

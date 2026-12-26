@@ -33,6 +33,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
     unit: tbsp
@@ -146,8 +147,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16.6
     nr: 33.4
     lim: 16.8

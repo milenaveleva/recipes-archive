@@ -154,6 +154,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 39
     vitK: 38
     selenium: 26
     manganese: 24

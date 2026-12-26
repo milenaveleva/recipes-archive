@@ -139,7 +139,7 @@ nutrition:
     carbs_g: 67.8
     fiber_g: 14.6
     sugar_g: 7.3
-    sodium_mg: 709
+    sodium_mg: 719
     availableCarb_g: 53.3
   glycemic:
     gi: 59
@@ -163,9 +163,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
+    nrf: 42.8
     nr: 53.9
-    lim: 12.7
+    lim: 11.1
     penalties:
       satFat: 6.6
       freeSugar: 0
@@ -199,7 +199,7 @@ nutrition:
     calcium: 17
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 61.5
+    minimallyProcessedPct: 61.6
     ultraProcessedPct: 37.7
     band: highly-processed
     containsUltraProcessed: true

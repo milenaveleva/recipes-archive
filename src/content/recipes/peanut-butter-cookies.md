@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 cup natural peanut butter
     quantity: 1
     unit: cup
@@ -106,9 +107,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 68
   nutriScore:
-    grade: E
-    points: 20
-    category: general
+    grade: D
+    points: 11
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -116,8 +117,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12.3
     nr: 28.9
     lim: 16.6

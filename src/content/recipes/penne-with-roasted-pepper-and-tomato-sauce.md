@@ -28,6 +28,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g red bell pepper
     group: Main ingredients
     quantity: 200
@@ -146,8 +147,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.2
     nr: 54.4
     lim: 6.2
@@ -168,7 +169,7 @@ nutrition:
     selenium: 114
     vitC: 71
     copper: 57
-    niacin: 36
+    niacin: 50
     vitE: 28
     vitB6: 27
     thiamin: 26

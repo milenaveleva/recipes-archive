@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 117 g walnuts, finely chopped
     quantity: 117
     unit: g

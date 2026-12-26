@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tsp ground cumin
     group: Crispy roasted beans
     quantity: 1
@@ -178,8 +179,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.3
     nr: 43
     lim: 14.7

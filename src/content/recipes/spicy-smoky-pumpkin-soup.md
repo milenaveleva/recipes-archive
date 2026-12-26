@@ -56,6 +56,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp ground cinnamon
     group: Soup
     quantity: 0.25
@@ -66,6 +67,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp ground nutmeg
     group: Soup
     quantity: 0.25
@@ -76,6 +78,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/8 tsp cayenne pepper
     group: Soup
     quantity: 0.125
@@ -86,6 +89,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 720 ml low-FODMAP vegetable stock
     group: Soup
     quantity: 720
@@ -96,6 +100,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 425 g canned pumpkin purée
     group: Soup
     quantity: 425
@@ -105,6 +110,7 @@ ingredients:
     fdcId: 86000422
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp light brown sugar
     group: Soup
     quantity: 1
@@ -115,6 +121,7 @@ ingredients:
     fdcId: 81003004
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 180 ml plant-based cream
     group: Soup
     quantity: 180
@@ -125,6 +132,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     group: Soup
     item: black pepper
@@ -170,7 +178,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
@@ -202,8 +210,12 @@ nutrition:
     manganese: 12
   processing:
     minimallyProcessedPct: 38.8
-    ultraProcessedPct: 22.5
-    band: moderately-processed
+    ultraProcessedPct: 25.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-FODMAP vegetable stock"
+      - "plant-based cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

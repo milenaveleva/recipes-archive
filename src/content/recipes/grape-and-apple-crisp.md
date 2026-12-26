@@ -85,8 +85,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 490
+    energyKcal: 133
+    energyKj: 558
     protein_g: 1.1
     fat_g: 4.2
     satFat_g: 0.6
@@ -105,24 +105,24 @@ nutrition:
     measuredGiPct: 48
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 6.8
-    nr: 20
-    lim: 13.2
+    nrf: 0.1
+    nr: 17.3
+    lim: 17.2
     penalties:
-      satFat: 2.6
-      freeSugar: 10.5
-      sodium: 0
+      satFat: 2.3
+      freeSugar: 14.8
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "light brown sugar"
@@ -164,7 +164,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

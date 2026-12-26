@@ -66,6 +66,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 750 ml sparkling water
     group: Punch
     quantity: 750
@@ -76,6 +77,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 120 ml lemon juice
     group: Lemonade
     quantity: 120
@@ -105,6 +107,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 23

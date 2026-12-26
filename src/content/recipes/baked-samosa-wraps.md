@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 227 g extra-firm tofu, finely crumbled
     quantity: 227
     unit: g
@@ -178,6 +179,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 170 g Greek yogurt, unsweetened
     group: Optional for the Green Yogurt Sauce
     quantity: 170
@@ -267,7 +269,7 @@ nutrition:
     measuredGiPct: 32
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 1

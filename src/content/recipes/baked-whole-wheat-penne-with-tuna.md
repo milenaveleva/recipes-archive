@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g red bell pepper, diced
     quantity: 100
     unit: g

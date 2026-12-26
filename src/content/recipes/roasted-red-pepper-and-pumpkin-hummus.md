@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 300 g red bell pepper, cut into strips
     quantity: 300
     unit: g
@@ -72,6 +73,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 45 ml lemon juice
     quantity: 45
     unit: ml
@@ -140,7 +142,7 @@ nutrition:
     aromaticAdjustment: -0.001
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 113.5
     nr: 116.9
     lim: 3.4

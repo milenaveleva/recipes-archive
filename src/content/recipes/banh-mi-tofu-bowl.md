@@ -144,6 +144,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g red cabbage, shredded
     group: Tofu & Rice Bowl
     quantity: 100
@@ -206,17 +207,17 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.4
     nr: 61.4
     lim: 14

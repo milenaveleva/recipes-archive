@@ -32,6 +32,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 5 ml freshly squeezed lemon juice (optional)
     quantity: 5
     unit: ml
@@ -75,7 +76,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: E
-    points: 11
+    points: 12
     category: beverage
     version: "2023"
     coverage: 1

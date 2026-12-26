@@ -264,6 +264,7 @@ nutrition:
     points: 6
     category: general
     version: "2023"
+    isCheese: true
     coverage: 1
   inflammation:
     score: 0.1
@@ -271,8 +272,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.5
     nr: 35.8
     lim: 26.3
@@ -311,7 +312,7 @@ nutrition:
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "ricotta cheese"
+      - "lactose-free ricotta cheese"
       - "orange marmalade"
     method: NOVA (energy-weighted)
   fodmap:

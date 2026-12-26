@@ -148,8 +148,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 57.5
+    nrf: 37.9
+    nr: 57.9
     lim: 20
     penalties:
       satFat: 11.8
@@ -174,15 +174,14 @@ nutrition:
     vitK: 28
     manganese: 27
     pantothenicAcid: 22
+    vitE: 21
     riboflavin: 21
     vitB6: 20
     phosphorus: 20
-    vitE: 19
     calcium: 19
     zinc: 18
     thiamin: 17
     potassium: 17
-    vitE: 16
     vitB12: 15
     magnesium: 14
     iron: 11

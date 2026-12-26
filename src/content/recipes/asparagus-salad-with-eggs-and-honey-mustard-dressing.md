@@ -43,6 +43,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 125 g mixed salad leaves
     group: Salad
     quantity: 125
@@ -109,6 +110,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -152,8 +154,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36
-    nr: 44.2
+    nrf: 36.4
+    nr: 44.7
     lim: 8.2
     penalties:
       satFat: 3
@@ -174,10 +176,9 @@ nutrition:
     manganese: 54
     niacin: 51
     vitK: 45
-    vitE: 38
+    vitE: 39
     riboflavin: 38
     selenium: 37
-    vitE: 34
     pantothenicAcid: 34
     vitC: 30
     thiamin: 30

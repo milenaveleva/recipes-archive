@@ -145,16 +145,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
-    nr: 47.8
+    score: 5
+    band: moderate
+    nrf: 29.7
+    nr: 49.9
     lim: 20.2
     penalties:
       satFat: 4.1
       freeSugar: 1.4
       sodium: 14.6
-    coverage: 0.7
+    coverage: 1
     energySources:
       - name: "whole-wheat focaccia"
         pct: 36
@@ -166,7 +166,8 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 107
-    vitE: 71
+    vitE: 80
+    niacin: 74
     vitC: 64
     selenium: 47
     thiamin: 37
@@ -174,7 +175,6 @@ nutrition:
     magnesium: 28
     vitK: 25
     vitB6: 25
-    magnesium: 23
     riboflavin: 21
     iron: 21
     phosphorus: 21

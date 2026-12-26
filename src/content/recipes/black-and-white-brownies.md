@@ -96,8 +96,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 666
+    energyKcal: 180
+    energyKj: 753
     protein_g: 2
     fat_g: 9.5
     satFat_g: 3
@@ -116,20 +116,20 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: E
-    points: 23
+    points: 24
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -2.1
-    nr: 21
-    lim: 23.1
+    nrf: -7.5
+    nr: 18.3
+    lim: 25.8
     penalties:
       satFat: 8.2
       freeSugar: 17.3
@@ -150,7 +150,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 73.7
     ultraProcessedPct: 26.3
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

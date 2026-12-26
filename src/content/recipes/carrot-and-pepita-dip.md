@@ -97,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -126,7 +127,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -136,7 +137,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 64.6
     nr: 77.6
     lim: 13

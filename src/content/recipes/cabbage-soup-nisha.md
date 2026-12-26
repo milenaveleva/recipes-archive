@@ -116,6 +116,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned diced tomatoes
     quantity: 400
     unit: g
@@ -124,6 +125,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 192 g red lentils, dry
     quantity: 192
     unit: g
@@ -133,6 +135,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 700 g green cabbage, shredded
     quantity: 700
     unit: g
@@ -142,6 +145,7 @@ ingredients:
     fdcId: 169975
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 ml lemon juice, plus zest of ½ lemon
     quantity: 20
     unit: ml
@@ -194,18 +198,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 75.5
-    nr: 84.5
-    lim: 8.9
+    nrf: 83.8
+    nr: 92.6
+    lim: 8.8
     penalties:
-      satFat: 1.3
+      satFat: 1.2
       freeSugar: 2.1
       sodium: 5.5
     coverage: 1
@@ -249,21 +253,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.058
-    estimatedShare: 0.457
+    load: 15.789
+    estimatedShare: 0.492
     ratios:
-      oligos: 15.058
+      oligos: 15.789
       fructose: 0.2
       polyols: 1.958
       lactose: 0
     perServing:
-      fructan_g: 2.617
-      gos_g: 0.613
+      fructan_g: 2.697
+      gos_g: 0.753
       excessFructose_g: 0.03
       lactose_g: 0
       sorbitol_g: 0.097
       mannitol_g: 0.392
-      total_g: 3.749
+      total_g: 3.969
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -69,6 +69,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 120 ml reduced-fat coconut milk, well stirred
     quantity: 120
     unit: ml
@@ -79,6 +80,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 75 ml tahini, well stirred
     quantity: 75
     unit: ml
@@ -89,6 +91,7 @@ ingredients:
     fdcId: 169410
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp ground coriander
     quantity: 0.25
     unit: tsp
@@ -98,6 +101,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp curry powder
     quantity: 0.25
     unit: tsp
@@ -107,6 +111,7 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp ground ginger
     quantity: 0.25
     unit: tsp
@@ -116,6 +121,7 @@ ingredients:
     fdcId: 170926
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/8 tsp ground cardamom
     quantity: 0.125
     unit: tsp
@@ -125,6 +131,7 @@ ingredients:
     fdcId: 170919
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/8 tsp ground turmeric
     quantity: 0.125
     unit: tsp
@@ -134,6 +141,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice
     quantity: 15
     unit: ml
@@ -228,7 +236,7 @@ nutrition:
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:

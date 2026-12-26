@@ -26,6 +26,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml water
     quantity: 480
     unit: ml
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 138 g coarse yellow cornmeal
     quantity: 138
     unit: g
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
     unit: tbsp
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 115 g extra-sharp cheddar cheese, finely grated
     quantity: 115
     unit: g
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 173414
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -90,8 +95,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 29
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -101,8 +106,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.2
     nr: 26.5
     lim: 12.3
@@ -123,6 +128,7 @@ nutrition:
   micronutrients:
     selenium: 16
     vitE: 14
+    niacin: 13
     phosphorus: 13
     calcium: 11
     zinc: 11
@@ -130,8 +136,11 @@ nutrition:
     manganese: 10
   processing:
     minimallyProcessedPct: 55.1
-    ultraProcessedPct: 14.4
-    band: moderately-processed
+    ultraProcessedPct: 30.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "extra-sharp cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

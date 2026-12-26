@@ -87,6 +87,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 60 ml lime juice
     quantity: 60
     unit: ml
@@ -125,8 +126,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 33
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -136,14 +137,14 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 2
-    band: poor
-    nrf: 12.7
-    nr: 32.6
-    lim: 19.9
+    score: 4
+    band: low
+    nrf: 13.8
+    nr: 32.8
+    lim: 19
     penalties:
       satFat: 4.5
-      freeSugar: 8.9
+      freeSugar: 7.9
       sodium: 6.6
     coverage: 1
     energySources:

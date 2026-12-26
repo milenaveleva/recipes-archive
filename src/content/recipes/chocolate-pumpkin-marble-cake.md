@@ -188,15 +188,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
+    energyKcal: 446
+    energyKj: 1865
     protein_g: 5.1
     fat_g: 20.8
     satFat_g: 4.2
     carbs_g: 62.2
     fiber_g: 2.3
-    sugar_g: 37.7
-    sodium_mg: 74
+    sugar_g: 40.7
+    sodium_mg: 73
     availableCarb_g: 59.9
   glycemic:
     gi: 64
@@ -208,25 +208,25 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 6.6
-    nr: 23.8
-    lim: 17.2
+    nrf: -0.9
+    nr: 20.8
+    lim: 21.7
     penalties:
       satFat: 4.7
-      freeSugar: 15.7
+      freeSugar: 16.3
       sodium: 0.7
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
@@ -239,7 +239,7 @@ nutrition:
   micronutrients:
     manganese: 48
     vitE: 28
-    copper: 25
+    copper: 24
     phosphorus: 16
     vitA: 14
     niacin: 14
@@ -249,9 +249,13 @@ nutrition:
     selenium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 84.3
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 86.1
+    ultraProcessedPct: 9.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

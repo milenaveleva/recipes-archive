@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 891 g sugar
     quantity: 891
     unit: g
@@ -80,7 +81,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v7
   balance:

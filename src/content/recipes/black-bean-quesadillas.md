@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 4 whole-wheat tortillas
     quantity: 4
     item: whole-wheat tortillas
@@ -141,8 +142,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.9
     nr: 42.1
     lim: 16.2
@@ -171,7 +172,6 @@ nutrition:
     riboflavin: 65
     zinc: 61
     magnesium: 53
-    niacin: 47
     iron: 47
     manganese: 42
     vitB6: 39
@@ -185,7 +185,7 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 31
-    ultraProcessedPct: 64.5
+    ultraProcessedPct: 64.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

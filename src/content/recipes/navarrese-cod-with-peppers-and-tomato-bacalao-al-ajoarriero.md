@@ -142,8 +142,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 68.8
     nr: 76.1
     lim: 7.3
@@ -164,6 +164,7 @@ nutrition:
   micronutrients:
     vitC: 129
     vitK: 84
+    niacin: 66
     vitE: 45
     copper: 43
     thiamin: 40
@@ -180,7 +181,7 @@ nutrition:
     pantothenicAcid: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 62.1
+    minimallyProcessedPct: 55.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

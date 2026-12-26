@@ -87,8 +87,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 954
+    energyKcal: 238
+    energyKj: 995
     protein_g: 3.8
     fat_g: 7.2
     satFat_g: 1.2
@@ -112,18 +112,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 14.9
-    nr: 25.8
-    lim: 10.9
+    score: 4
+    band: low
+    nrf: 12.3
+    nr: 24.6
+    lim: 12.4
     penalties:
       satFat: 2.5
-      freeSugar: 5.3
+      freeSugar: 5.2
       sodium: 4.6
     coverage: 1
     energySources:
@@ -141,7 +141,6 @@ nutrition:
     niacin: 17
     vitB6: 15
     calcium: 14
-    niacin: 13
     vitE: 12
     thiamin: 12
     copper: 12
@@ -149,7 +148,7 @@ nutrition:
     magnesium: 11
   processing:
     minimallyProcessedPct: 90
-    ultraProcessedPct: 10
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -65,6 +65,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 165 ml canola oil
     group: Chocolate Cake
     quantity: 165
@@ -177,7 +178,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -186,7 +187,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -0.3
     nr: 19.6
@@ -212,9 +213,13 @@ nutrition:
     magnesium: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 83.6
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 14.5
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

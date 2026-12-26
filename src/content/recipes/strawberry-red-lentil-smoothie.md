@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 160 ml water
     quantity: 160
     unit: ml
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp chia seeds
     quantity: 1
     unit: tbsp
@@ -120,9 +122,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
-    category: general
+    grade: D
+    points: 7
+    category: beverage
     version: "2023"
     coverage: 1
   inflammation:

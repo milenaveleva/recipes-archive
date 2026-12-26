@@ -43,6 +43,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 medium parsnips, peeled and cut into chunks
     quantity: 4
     unit: medium
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 84006328
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 455 g yellow potatoes, peeled and cut into chunks
     quantity: 455
     unit: g
@@ -61,6 +63,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 720 ml low-FODMAP vegetable stock
     quantity: 720
     unit: ml
@@ -70,6 +73,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 240 ml almond milk, unsweetened
     quantity: 240
     unit: ml
@@ -80,6 +84,7 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp black pepper
     quantity: 0.25
     unit: tsp
@@ -173,7 +178,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

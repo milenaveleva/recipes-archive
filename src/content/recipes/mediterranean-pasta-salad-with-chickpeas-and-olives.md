@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 135 g cucumber, diced
     group: Salad
     quantity: 135
@@ -85,6 +86,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 75 g roasted red peppers, drained and chopped
     group: Salad
     quantity: 75
@@ -166,8 +168,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2037
+    energyKcal: 486
+    energyKj: 2035
     protein_g: 16
     fat_g: 16
     satFat_g: 2.1
@@ -185,8 +187,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -198,9 +200,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.1
+    nrf: 39.2
     nr: 47.6
-    lim: 8.5
+    lim: 8.4
     penalties:
       satFat: 2.2
       freeSugar: 0.4
@@ -235,7 +237,7 @@ nutrition:
     vitA: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

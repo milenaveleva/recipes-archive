@@ -48,6 +48,7 @@ ingredients:
     fdcId: 82026264
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 400 ml plant-based cooking cream
     quantity: 400
     unit: ml
@@ -97,8 +98,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.6
     nr: 33
     lim: 9.4
@@ -118,8 +119,8 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 118
+    niacin: 93
     vitE: 73
-    niacin: 57
     selenium: 51
     vitD: 44
     vitB6: 39

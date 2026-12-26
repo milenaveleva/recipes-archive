@@ -112,7 +112,7 @@ nutrition:
     measuredGiPct: 12
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -148,7 +148,6 @@ nutrition:
     niacin: 34
     folate: 31
     vitK: 24
-    niacin: 24
     phosphorus: 24
     manganese: 23
     magnesium: 22
@@ -161,8 +160,11 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 17.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 56.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -190,9 +190,9 @@ nutrition:
     aromaticAdjustment: -0.006
   balance:
     score: 7
-    band: high
-    nrf: 51.9
-    nr: 66.2
+    band: moderate
+    nrf: 52.1
+    nr: 66.4
     lim: 14.3
     penalties:
       satFat: 8.5
@@ -224,14 +224,13 @@ nutrition:
     vitB6: 26
     potassium: 26
     zinc: 25
-    vitE: 20
+    vitE: 21
     iron: 20
-    niacin: 18
     thiamin: 17
     selenium: 15
   processing:
     minimallyProcessedPct: 40.5
-    ultraProcessedPct: 52.1
+    ultraProcessedPct: 52
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

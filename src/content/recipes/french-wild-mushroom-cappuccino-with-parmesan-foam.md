@@ -62,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml plant-based cooking cream
     group: Mushroom soup
     quantity: 100
@@ -72,6 +73,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp thyme leaves, fresh
     group: Mushroom soup
     quantity: 1
@@ -93,6 +95,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml oat milk, unsweetened
     group: Parmesan foam
     quantity: 150
@@ -104,6 +107,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g Parmesan
     group: Parmesan foam
     quantity: 30
@@ -113,6 +117,7 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 196
@@ -145,10 +150,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
-    nrf: 28
-    nr: 46.8
+    score: 6
+    band: moderate
+    nrf: 30.4
+    nr: 49.1
     lim: 18.7
     penalties:
       satFat: 6.7
@@ -170,7 +175,6 @@ nutrition:
     riboflavin: 40
     niacin: 37
     pantothenicAcid: 34
-    niacin: 29
     vitE: 20
     manganese: 19
     phosphorus: 17
@@ -182,8 +186,12 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 53.4
-    ultraProcessedPct: 28.1
-    band: moderately-processed
+    ultraProcessedPct: 22.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

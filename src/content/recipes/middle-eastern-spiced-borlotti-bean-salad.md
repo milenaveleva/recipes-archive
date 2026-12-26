@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 carrots
     group: Salad base
     quantity: 2
@@ -112,6 +113,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 30 g parsley, fresh
     group: Fresh herbs and cheese
     quantity: 30
@@ -153,7 +155,7 @@ nutrition:
     measuredGiPct: 12
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -164,7 +166,7 @@ nutrition:
     aromaticAdjustment: -0.022
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 48.7
     nr: 66.7
     lim: 17.9
@@ -203,7 +205,6 @@ nutrition:
     magnesium: 35
     potassium: 34
     pantothenicAcid: 33
-    niacin: 19
   processing:
     minimallyProcessedPct: 73.1
     ultraProcessedPct: 0

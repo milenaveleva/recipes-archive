@@ -55,6 +55,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.05
     cooking: boiled
+    liquid: kept
   - raw: 60 g mint, fresh
     group: Mint cordial
     quantity: 60
@@ -86,6 +87,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 100 g ice
     group: Spritz
     quantity: 100
@@ -95,6 +97,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 slice lime or lemon
     group: Spritz
     quantity: 1
@@ -126,7 +129,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 7
+    points: 8
     category: beverage
     version: "2023"
     coverage: 1

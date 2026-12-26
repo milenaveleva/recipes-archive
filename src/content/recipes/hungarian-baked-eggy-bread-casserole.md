@@ -144,8 +144,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.8
     nr: 42
     lim: 19.2
@@ -185,7 +185,7 @@ nutrition:
     folate: 17
   processing:
     minimallyProcessedPct: 21.3
-    ultraProcessedPct: 47.9
+    ultraProcessedPct: 34.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 40 g shallots, finely chopped
     quantity: 40
     unit: g

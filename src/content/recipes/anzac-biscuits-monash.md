@@ -52,6 +52,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tsp baking soda
     quantity: 1
     unit: tsp
@@ -111,10 +112,11 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 644
+    energyKcal: 161
+    energyKj: 675
     protein_g: 2
     fat_g: 9
     satFat_g: 3
@@ -138,26 +140,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 2.1
-    nr: 24.4
-    lim: 22.3
+    score: 3
+    band: low
+    nrf: 1.2
+    nr: 24.2
+    lim: 23.1
     penalties:
       satFat: 9.3
-      freeSugar: 11.4
+      freeSugar: 11.3
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 29
-      - name: "honey"
-        pct: 19
-      - name: "desiccated coconut"
+        pct: 27
+      - name: "brown sugar"
         pct: 16
       - name: "desiccated coconut"
         pct: 15

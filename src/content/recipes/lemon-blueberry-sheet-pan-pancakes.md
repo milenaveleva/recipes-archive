@@ -121,12 +121,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.1
     nr: 30.3
     lim: 15.2
@@ -162,8 +162,8 @@ nutrition:
     iron: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 88.2
-    ultraProcessedPct: 11.8
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 11.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

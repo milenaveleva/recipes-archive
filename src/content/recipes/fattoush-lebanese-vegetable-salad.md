@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -141,8 +141,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 72.8
     nr: 85.7
     lim: 12.9
@@ -174,8 +174,11 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 71
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 29
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pita"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

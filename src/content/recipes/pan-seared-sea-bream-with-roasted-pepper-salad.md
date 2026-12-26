@@ -125,6 +125,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: drained
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -165,8 +166,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 91.3
     nr: 105.3
     lim: 14

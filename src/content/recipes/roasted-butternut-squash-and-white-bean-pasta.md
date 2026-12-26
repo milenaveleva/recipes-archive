@@ -96,6 +96,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 1/2 tbsp nutritional yeast
     group: For blending
     quantity: 2.5
@@ -165,6 +166,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 66 g green lentils, dry
     group: Optional for serving
     quantity: 66
@@ -175,6 +177,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 579
@@ -197,7 +200,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -207,8 +210,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 86.9
     nr: 89
     lim: 2

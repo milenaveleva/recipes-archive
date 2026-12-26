@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 leeks
     group: Ingredients
     quantity: 2
@@ -134,8 +135,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.2
     nr: 34
     lim: 5.8
@@ -157,10 +158,10 @@ nutrition:
     manganese: 142
     selenium: 122
     copper: 75
+    niacin: 52
     vitK: 43
     magnesium: 33
     vitE: 32
-    niacin: 32
     phosphorus: 32
     zinc: 30
     vitB6: 28

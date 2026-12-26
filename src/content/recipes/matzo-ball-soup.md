@@ -24,6 +24,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 75 g whole-wheat matzo meal, very finely ground
     group: Matzo balls
     quantity: 75
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 172740
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 60 ml canola oil
     group: Matzo balls
     quantity: 60
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp sparkling water
     group: Matzo balls
     quantity: 3
@@ -55,6 +58,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 5.7 L low-FODMAP vegetable stock
     group: Soup
     quantity: 5.7
@@ -65,6 +69,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 medium carrots, peeled and cut into 3 mm rounds
     group: Soup
     quantity: 2
@@ -75,6 +80,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 medium parsnips, peeled and cut into 3 mm rounds
     group: Soup
     quantity: 2
@@ -85,6 +91,7 @@ ingredients:
     fdcId: 84006328
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 g dill, fresh
     group: Soup
     quantity: 5
@@ -159,7 +166,7 @@ nutrition:
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

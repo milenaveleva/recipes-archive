@@ -22,6 +22,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp rice vinegar
     group: Rice and seasoning
     quantity: 3
@@ -53,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 nori sheet
     group: Filling and topping
     quantity: 1
@@ -145,7 +147,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1

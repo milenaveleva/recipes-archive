@@ -95,9 +95,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 539
-    protein_g: 1.5
+    energyKcal: 143
+    energyKj: 596
+    protein_g: 1.4
     fat_g: 7.6
     satFat_g: 2.1
     carbs_g: 17.2
@@ -120,24 +120,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 2.2
-    nr: 21
-    lim: 18.8
+    nrf: -2.6
+    nr: 18.8
+    lim: 21.4
     penalties:
       satFat: 7.3
       freeSugar: 13.7
       sodium: 0.4
     coverage: 1
     energySources:
-      - name: "dark chocolate (60–70 % cacao)"
-        pct: 24
       - name: "light brown sugar"
+        pct: 23
+      - name: "dark chocolate (60–70 % cacao)"
         pct: 23
       - name: "extra virgin olive oil"
         pct: 22
@@ -149,7 +149,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 76.5
     ultraProcessedPct: 23.5
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (60–70 % cacao)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

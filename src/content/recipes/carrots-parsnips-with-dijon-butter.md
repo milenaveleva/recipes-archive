@@ -109,8 +109,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 92.2
     nr: 100.7
     lim: 8.5
@@ -140,7 +140,6 @@ nutrition:
     pantothenicAcid: 13
     vitB6: 12
     vitC: 11
-    niacin: 11
   processing:
     minimallyProcessedPct: 96.8
     ultraProcessedPct: 0

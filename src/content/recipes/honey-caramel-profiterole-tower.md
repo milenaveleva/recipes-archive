@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 80 g cornstarch
     group: For the vanilla cream
     quantity: 80
@@ -63,6 +64,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp vanilla extract
     group: For the vanilla cream
     quantity: 2
@@ -183,8 +185,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.5
     nr: 23.5
     lim: 13

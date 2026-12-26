@@ -23,6 +23,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 piece aburaage
     quantity: 1
     unit: piece
@@ -48,6 +49,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 Tbsp low-sodium soy sauce
     quantity: 1
     unit: Tbsp

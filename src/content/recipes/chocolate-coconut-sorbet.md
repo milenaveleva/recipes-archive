@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 149 g sugar
     quantity: 149
     unit: g
@@ -90,13 +91,13 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: E
-    points: 20
+    grade: D
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
@@ -126,7 +127,7 @@ nutrition:
     magnesium: 14
   processing:
     minimallyProcessedPct: 32.8
-    ultraProcessedPct: 51.3
+    ultraProcessedPct: 67.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

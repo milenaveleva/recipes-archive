@@ -95,13 +95,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 170
-    energyKj: 711
+    energyKj: 712
     protein_g: 3.2
     fat_g: 8.1
     satFat_g: 2
     carbs_g: 23
     fiber_g: 1
-    sugar_g: 12.6
+    sugar_g: 15.3
     sodium_mg: 51
     availableCarb_g: 22
   glycemic:
@@ -114,25 +114,25 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: E
-    points: 20
+    points: 23
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 1.3
-    nr: 21.2
-    lim: 20
+    nrf: -4.8
+    nr: 19.2
+    lim: 24
     penalties:
       satFat: 5.9
-      freeSugar: 16.1
+      freeSugar: 16.9
       sodium: 1.3
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "creamy peanut butter"
         pct: 31
@@ -144,11 +144,14 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 19
-    niacin: 10
+    niacin: 13
   processing:
     minimallyProcessedPct: 84.2
     ultraProcessedPct: 15.8
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
@@ -176,6 +179,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

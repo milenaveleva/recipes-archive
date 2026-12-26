@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g radicchio, thinly sliced
     group: Salad
     quantity: 150
@@ -95,6 +96,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 45 ml lemon juice
     group: Dressing
     quantity: 45
@@ -137,16 +139,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1460
+    energyKcal: 346
+    energyKj: 1446
     protein_g: 9.3
     fat_g: 22.9
     satFat_g: 2.8
-    carbs_g: 31
-    fiber_g: 5
-    sugar_g: 8.5
-    sodium_mg: 27
-    availableCarb_g: 26
+    carbs_g: 29.8
+    fiber_g: 4.9
+    sugar_g: 6.8
+    sodium_mg: 28
+    availableCarb_g: 24.9
   glycemic:
     gi: 43
     gl: 11
@@ -157,7 +159,7 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -166,11 +168,11 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
-    nr: 35.6
-    lim: 8
+    score: 5
+    band: moderate
+    nrf: 29
+    nr: 36.2
+    lim: 7.2
     penalties:
       satFat: 4
       freeSugar: 2.8
@@ -194,9 +196,8 @@ nutrition:
     riboflavin: 24
     folate: 24
     magnesium: 22
+    zinc: 22
     niacin: 21
-    zinc: 21
-    riboflavin: 17
     vitE: 16
     vitB6: 15
     iron: 14

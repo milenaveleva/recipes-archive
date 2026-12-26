@@ -24,6 +24,7 @@ ingredients:
     fdcId: 2346396
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 ml water
     quantity: 480
     unit: ml
@@ -34,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: ½ cup mashed banana
     quantity: 0.5
     unit: cup
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 173944
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 Medjool dates, pitted and roughly chopped (optional)
     quantity: 3
     item: Medjool dates, pitted and roughly chopped
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 168191
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 banana slices
     group: Toppings
     quantity: 3

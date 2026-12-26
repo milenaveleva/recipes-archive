@@ -28,6 +28,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 82 g chickpeas, dry
     quantity: 82
     unit: g
@@ -38,6 +39,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 3 tbsp olive oil
     quantity: 3
     unit: tbsp
@@ -47,6 +49,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red onion
     quantity: 1
     item: red onion
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large carrot
     quantity: 1
     unit: large
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 celery stalks
     quantity: 2
     item: celery stalks
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     quantity: 2
     unit: cloves
@@ -77,6 +83,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 potatoes
     quantity: 2
     item: potatoes
@@ -84,6 +91,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 can peeled chopped tomatoes
     quantity: 1
     unit: can
@@ -92,6 +100,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ fennel bulb
     quantity: 0.5
     item: fennel bulb
@@ -99,6 +108,7 @@ ingredients:
     fdcId: 169385
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh parsley
     quantity: 10
     unit: g
@@ -108,6 +118,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh basil
     quantity: 10
     unit: g
@@ -117,6 +128,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.3 l vegetable broth
     quantity: 1.3
     unit: l
@@ -126,6 +138,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 50 g whole-wheat small soup pasta, dry
     quantity: 50
     unit: g
@@ -135,6 +148,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 g curly kale or savoy cabbage
     quantity: 80
     unit: g
@@ -143,6 +157,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: Grana Padano cheese, for serving
     item: Grana Padano cheese
     note: for serving
@@ -157,6 +172,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 446
@@ -241,21 +257,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.995
-    estimatedShare: 0.196
+    load: 12.082
+    estimatedShare: 0.202
     ratios:
-      oligos: 11.995
+      oligos: 12.082
       fructose: 2.137
       polyols: 1.313
       lactose: 0
     perServing:
-      fructan_g: 2.205
-      gos_g: 0.416
+      fructan_g: 2.227
+      gos_g: 0.42
       excessFructose_g: 0.321
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0.263
-      total_g: 3.22
+      total_g: 3.246
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

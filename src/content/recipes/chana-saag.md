@@ -28,6 +28,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tsp olive oil
     group: Step 1
     quantity: 1
@@ -116,6 +117,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 2 small tomatoes, chopped
     group: Step 3
     quantity: 2
@@ -177,6 +179,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 285 g spinach
     group: Step 4
     quantity: 285
@@ -197,6 +200,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 60 ml soy milk, unsweetened
     group: Step 4
     quantity: 60
@@ -300,7 +304,7 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: A
-    points: -4
+    points: -2
     category: general
     version: "2023"
     coverage: 1

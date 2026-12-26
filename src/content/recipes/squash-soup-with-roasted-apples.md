@@ -86,6 +86,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 ml reduced-fat coconut milk
     quantity: 240
     unit: ml
@@ -95,6 +96,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp pumpkin seeds, toasted
     group: To serve
     quantity: 4
@@ -178,7 +180,7 @@ nutrition:
     aromaticAdjustment: -0.02
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61
     nr: 75.5
     lim: 14.6

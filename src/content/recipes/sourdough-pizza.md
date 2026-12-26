@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 120 g active sourdough starter, at room temperature
     group: Pizza Dough
     quantity: 120
@@ -159,8 +160,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25
     nr: 39.3
     lim: 14.3

@@ -136,13 +136,13 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.8
     nr: 31.3
     lim: 21.4
@@ -173,13 +173,12 @@ nutrition:
     vitK: 21
     copper: 20
     vitE: 19
-    niacin: 16
     vitA: 15
     magnesium: 14
     vitB6: 10
   processing:
     minimallyProcessedPct: 20.2
-    ultraProcessedPct: 50.4
+    ultraProcessedPct: 50.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

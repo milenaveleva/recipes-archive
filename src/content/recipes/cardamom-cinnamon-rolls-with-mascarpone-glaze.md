@@ -133,7 +133,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 5
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -142,8 +142,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.9
     nr: 26.4
     lim: 10.6
@@ -168,7 +168,6 @@ nutrition:
     niacin: 40
     thiamin: 37
     selenium: 32
-    niacin: 27
     magnesium: 25
     phosphorus: 24
     zinc: 24
@@ -180,7 +179,7 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 88.8
-    ultraProcessedPct: 3.4
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

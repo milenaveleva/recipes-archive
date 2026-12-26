@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 ½ tsp smoked paprika
     quantity: 1.5
     unit: tsp

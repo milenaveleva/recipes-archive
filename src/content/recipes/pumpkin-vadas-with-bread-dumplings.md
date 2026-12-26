@@ -115,6 +115,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 3 whole-wheat bread rolls
     group: For the bread dumplings
     quantity: 3
@@ -213,7 +214,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1

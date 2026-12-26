@@ -180,7 +180,7 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: C
-    points: 7
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -215,10 +215,10 @@ nutrition:
     copper: 29
     thiamin: 24
     zinc: 24
+    niacin: 22
     magnesium: 21
     phosphorus: 19
     iron: 16
-    niacin: 15
     vitB6: 12
   processing:
     minimallyProcessedPct: 100

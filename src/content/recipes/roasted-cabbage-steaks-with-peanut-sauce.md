@@ -94,6 +94,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 320 g quinoa, dry
     group: To serve
     quantity: 320
@@ -104,6 +105,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g roasted cashews, chopped
     group: To serve
     quantity: 40
@@ -156,8 +158,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 46.6
     nr: 55.5
     lim: 8.9

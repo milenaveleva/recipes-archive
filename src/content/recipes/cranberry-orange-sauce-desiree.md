@@ -82,12 +82,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50.9
     nr: 78.9
     lim: 27.9

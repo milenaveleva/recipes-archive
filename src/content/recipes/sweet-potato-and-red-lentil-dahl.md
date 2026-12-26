@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g sweet potato
     group: Main ingredients
     quantity: 400
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Main ingredients
     quantity: 400
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Main ingredients
     quantity: 400
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Aromatics and spices
     quantity: 1
@@ -130,6 +134,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -140,6 +145,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g coriander, fresh
     group: To serve
     quantity: 20
@@ -182,8 +188,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -243,21 +249,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.645
-    estimatedShare: 0.379
+    load: 11.597
+    estimatedShare: 0.443
     ratios:
-      oligos: 10.645
+      oligos: 11.597
       fructose: 2.14
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.78
-      gos_g: 0.679
+      fructan_g: 1.883
+      gos_g: 0.861
       excessFructose_g: 0.321
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.78
+      total_g: 3.066
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

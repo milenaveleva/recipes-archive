@@ -97,7 +97,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 59
-    energyKj: 248
+    energyKj: 249
     protein_g: 0.5
     fat_g: 2.3
     satFat_g: 0.4
@@ -116,21 +116,21 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: E
-    points: 21
+    points: 23
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 1
     band: poor
-    nrf: -5.9
-    nr: 15.7
-    lim: 21.7
+    nrf: -7.9
+    nr: 16.6
+    lim: 24.5
     penalties:
       satFat: 3
       freeSugar: 18.3

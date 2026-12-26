@@ -116,8 +116,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 4.3
     nr: 32
     lim: 27.7
@@ -149,7 +149,6 @@ nutrition:
     vitB6: 33
     pantothenicAcid: 31
     copper: 31
-    niacin: 28
     magnesium: 20
     iron: 17
     vitK: 15

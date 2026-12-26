@@ -24,6 +24,7 @@ ingredients:
     fdcId: 88935404
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g smoked salmon, sliced
     quantity: 100
     unit: g

@@ -51,6 +51,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 3 tbsp flaxseed meal
     quantity: 3
     unit: tbsp

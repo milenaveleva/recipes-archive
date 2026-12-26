@@ -94,6 +94,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 60 g pickled jalapeños (optional)
     quantity: 60
     unit: g

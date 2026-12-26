@@ -32,6 +32,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
     unit: tbsp
@@ -202,7 +203,6 @@ nutrition:
     magnesium: 41
     vitE: 37
     thiamin: 33
-    niacin: 31
     pantothenicAcid: 28
     potassium: 21
     phosphorus: 20

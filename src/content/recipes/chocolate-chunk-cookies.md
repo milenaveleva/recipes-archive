@@ -94,16 +94,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1148
-    protein_g: 3.5
+    energyKcal: 295
+    energyKj: 1235
+    protein_g: 3.4
     fat_g: 17.5
     satFat_g: 5
     carbs_g: 31.5
     fiber_g: 2.5
-    sugar_g: 11.6
-    sodium_mg: 62
-    availableCarb_g: 24.2
+    sugar_g: 16.5
+    sodium_mg: 63
+    availableCarb_g: 29.1
   glycemic:
     gi: 61
     gl: 18
@@ -123,14 +123,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 3.6
-    nr: 22
-    lim: 18.4
+    nrf: -0.1
+    nr: 20.3
+    lim: 20.4
     penalties:
       satFat: 8.5
-      freeSugar: 11.1
+      freeSugar: 11
       sodium: 0.9
     coverage: 1
     energySources:
@@ -148,10 +148,14 @@ nutrition:
     vitE: 13
     magnesium: 13
     iron: 12
+    niacin: 10
   processing:
     minimallyProcessedPct: 71.3
     ultraProcessedPct: 28.7
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (60–70 % cacao)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

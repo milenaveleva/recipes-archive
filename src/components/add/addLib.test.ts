@@ -383,7 +383,7 @@ describe('editing round-trip (formFromRecipe / rowsFromIngredients)', () => {
         lists: ['weeknight'],
         imageUrl: 'https://ex.com/x.jpg',
         source: { name: 'Blog', url: 'https://ex.com/r' },
-        nutrition: { nutriScore: { category: 'beverage' } },
+        nutriCategory: 'beverage',
       },
       ['Rinse the lentils.', 'Simmer until soft.'],
     );
@@ -436,31 +436,8 @@ describe('editing round-trip (formFromRecipe / rowsFromIngredients)', () => {
     expect(row.grams).toBe(14);
   });
 
-  it('restores the beverage NNS flag from the stored nutriScore', () => {
-    const form = formFromRecipe(
-      { title: 'Diet Cola', nutrition: { nutriScore: { category: 'beverage', nnsPresent: true } } },
-      [],
-    );
-    expect(form.nutriCategory).toBe('beverage');
-    expect(form.nnsPresent).toBe(true);
-  });
-
-  it('restores isCheese/redMeat (general) and isWater (beverage) from the stored nutriScore', () => {
-    const cheese = formFromRecipe(
-      { title: 'Halloumi bake', nutrition: { nutriScore: { category: 'general', isCheese: true } } },
-      [],
-    );
-    expect(cheese.isCheese).toBe(true);
-    const beef = formFromRecipe(
-      { title: 'Beef ragu', nutrition: { nutriScore: { category: 'general', redMeat: true } } },
-      [],
-    );
-    expect(beef.redMeat).toBe(true);
-    const water = formFromRecipe(
-      { title: 'Infused water', nutrition: { nutriScore: { category: 'beverage', isWater: true } } },
-      [],
-    );
-    expect(water.isWater).toBe(true);
+  it('leaves the Nutri-Score category automatic when the recipe sets no override', () => {
+    expect(formFromRecipe({ title: 'Diet Cola' }, []).nutriCategory).toBe('');
   });
 });
 
@@ -502,8 +479,8 @@ describe('splitMethodBody', () => {
   });
 });
 
-describe('edit preserves nnsPresent + surrounding body through serialization', () => {
-  it('persists the NNS flag and keeps intro + notes in order', () => {
+describe('edit preserves the category override + surrounding body through serialization', () => {
+  it('persists the nutriCategory override and keeps intro + notes in order', () => {
     const rows = [buildRow('200 g red lentils')];
     const draft = buildDraft(
       {
@@ -511,7 +488,6 @@ describe('edit preserves nnsPresent + surrounding body through serialization', (
         title: 'Diet Drink',
         servings: 1,
         nutriCategory: 'beverage',
-        nnsPresent: true,
         instructions: 'Stir and chill.',
       },
       rows,
@@ -521,7 +497,8 @@ describe('edit preserves nnsPresent + surrounding body through serialization', (
     draft.bodyBefore = 'An intro line.';
     draft.bodyAfter = '## Notes\n\n- Shake well.';
     const md = toRecipeMarkdown(draft);
-    expect(md).toContain('nnsPresent: true');
+    expect(md).toContain('nutriCategory: beverage');
+    expect(md).toContain('category: beverage');
     // Order preserved: intro → method → notes.
     const body = md.split('---').slice(2).join('---');
     expect(body.indexOf('An intro line.')).toBeLessThan(body.indexOf('## Method'));
@@ -529,18 +506,11 @@ describe('edit preserves nnsPresent + surrounding body through serialization', (
     expect(md.trimEnd().endsWith('- Shake well.')).toBe(true);
   });
 
-  it('serializes a retained general-food flag BEFORE the computed coverage (matches the rescorer field order)', () => {
+  it('derives the category from the course when no override is set', () => {
     const rows = [buildRow('200 g red lentils')];
-    const draft = buildDraft(
-      { ...EMPTY_FORM, title: 'Lentil ragu', servings: 2, nutriCategory: 'general', redMeat: true },
-      rows,
-      computeNutrition(rows, 2),
-      '2026-06-20',
-    );
-    const md = toRecipeMarkdown(draft);
-    expect(md).toContain('redMeat: true');
-    expect(md).toContain('coverage:');
-    expect(md.indexOf('redMeat: true')).toBeLessThan(md.indexOf('coverage:'));
+    const draft = buildDraft({ ...EMPTY_FORM, title: 'Lentil drink', course: 'Drink', servings: 2 }, rows, computeNutrition(rows, 2), '2026-06-20');
+    expect(draft.nutriCategory).toBeUndefined();
+    expect(draft.nutrition?.nutriScore?.category).toBe('beverage');
   });
 });
 
@@ -672,6 +642,15 @@ describe('validateRows (the /add live validation gate)', () => {
     const resolved = rowsToResolved(rows);
     const r = validateRows(rows, f, resolved, computeNutrition(rows, 4, resolved));
     expect(r.errors.filter((e) => e.code === 'FORBIDDEN_INGREDIENT')).toEqual([]);
+  });
+
+  it('gates the Nutri-Score category picked in the form', () => {
+    const rows = linesToRows('400 g carrots\n200 g onion');
+    const resolved = rowsToResolved(rows);
+    const macro = computeNutrition(rows, 4, resolved);
+    const fields = { title: 'Carrot stew', servings: 4, course: 'Main Course', sourceKcalPerServing: null };
+    expect(validateRows(rows, { ...fields, nutriCategory: 'beverage' }, resolved, macro).errors.map((e) => e.code)).toContain('NUTRI_CATEGORY');
+    expect(validateRows(rows, { ...fields, nutriCategory: '' }, resolved, macro).errors.map((e) => e.code)).not.toContain('NUTRI_CATEGORY');
   });
 });
 

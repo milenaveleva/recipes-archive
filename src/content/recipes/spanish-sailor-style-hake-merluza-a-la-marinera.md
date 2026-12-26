@@ -152,8 +152,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48
     nr: 58.5
     lim: 10.5
@@ -173,6 +173,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 58
+    niacin: 31
     vitE: 22
     manganese: 16
     potassium: 15

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 cucumbers
     group: Main ingredients
     quantity: 2
@@ -142,8 +143,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.2
     nr: 36.8
     lim: 13.6

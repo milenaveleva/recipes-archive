@@ -78,6 +78,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 1 pinch nutmeg
     quantity: 1
     unit: pinch

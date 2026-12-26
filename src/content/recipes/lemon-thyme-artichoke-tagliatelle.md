@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 280 g artichoke hearts, drained
     quantity: 280
     unit: g
@@ -124,8 +125,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.031
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.1
     nr: 38.1
     lim: 10
@@ -147,6 +148,7 @@ nutrition:
     selenium: 122
     manganese: 119
     vitE: 62
+    niacin: 55
     copper: 55
     phosphorus: 34
     vitC: 32

@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 50 g red bell pepper, finely chopped
     quantity: 50
     unit: g

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 Hungarian wax peppers
     group: Lecsó pasta
     quantity: 2
@@ -154,8 +155,8 @@ nutrition:
     selenium: 114
     copper: 60
     vitC: 54
+    niacin: 49
     vitE: 35
-    niacin: 34
     vitB6: 32
     magnesium: 28
     zinc: 26

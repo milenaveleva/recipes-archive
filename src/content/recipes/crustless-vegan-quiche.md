@@ -187,7 +187,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -197,8 +197,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.029
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 74.7
     nr: 82
     lim: 7.3
@@ -235,7 +235,7 @@ nutrition:
     potassium: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 23.1
+    minimallyProcessedPct: 23.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

@@ -106,6 +106,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: fried
+    liquid: kept
   - raw: 140 g strawberry or raspberry jam
     quantity: 140
     unit: g
@@ -152,12 +153,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.7
     nr: 22.3
     lim: 15.6
@@ -179,8 +180,8 @@ nutrition:
     manganese: 28
     thiamin: 10
   processing:
-    minimallyProcessedPct: 99.5
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 99.6
+    ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -90,16 +90,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1592
+    energyKcal: 389
+    energyKj: 1627
     protein_g: 6.4
     fat_g: 18.9
     satFat_g: 3
     carbs_g: 49.8
     fiber_g: 2.4
-    sugar_g: 5.1
+    sugar_g: 7.1
     sodium_mg: 290
-    availableCarb_g: 45.4
+    availableCarb_g: 47.4
   glycemic:
     gi: 66
     gl: 31
@@ -119,15 +119,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 18.8
-    nr: 27.4
-    lim: 8.7
+    score: 5
+    band: moderate
+    nrf: 17.3
+    nr: 26.8
+    lim: 9.5
     penalties:
       satFat: 3.9
       freeSugar: 2.4
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -142,6 +142,7 @@ nutrition:
     manganese: 93
     phosphorus: 43
     vitE: 28
+    niacin: 25
     vitB6: 21
     calcium: 21
     copper: 19
@@ -152,7 +153,7 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 93
-    ultraProcessedPct: 7
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

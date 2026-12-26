@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 organic lemon (zest and juice)
     quantity: 1
     item: organic lemon

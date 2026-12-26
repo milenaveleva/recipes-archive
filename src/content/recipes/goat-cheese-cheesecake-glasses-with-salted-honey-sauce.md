@@ -113,8 +113,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 3
+    band: low
     nrf: 1.4
     nr: 22.8
     lim: 21.4
@@ -147,8 +147,12 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 31.2
-    ultraProcessedPct: 15.3
-    band: moderately-processed
+    ultraProcessedPct: 38.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

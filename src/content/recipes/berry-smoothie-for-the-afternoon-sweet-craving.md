@@ -106,8 +106,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: C
-    points: 6
+    grade: D
+    points: 7
     category: beverage
     version: "2023"
     coverage: 1

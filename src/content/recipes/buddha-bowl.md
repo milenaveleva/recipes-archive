@@ -68,6 +68,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 45 ml lemon juice
     quantity: 45
     unit: ml
@@ -154,7 +155,7 @@ nutrition:
     measuredGiPct: 22
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -164,7 +165,7 @@ nutrition:
     method: fii v7
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 117.9
     nr: 120.6
     lim: 2.7

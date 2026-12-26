@@ -145,7 +145,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -155,7 +155,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.7
     nr: 87
     lim: 24.3
@@ -196,7 +196,7 @@ nutrition:
     pantothenicAcid: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 40.5
+    minimallyProcessedPct: 40.6
     ultraProcessedPct: 28.7
     band: highly-processed
     containsUltraProcessed: true

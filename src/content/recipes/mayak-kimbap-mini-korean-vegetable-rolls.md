@@ -25,6 +25,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 50 g spinach
     group: Mini kimbap rolls
     quantity: 50
@@ -98,6 +99,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 15 g Dijon mustard
     group: Spicy dipping sauce and serving
     quantity: 15
@@ -166,14 +168,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 35.9
-    nr: 47.1
+    nrf: 36.5
+    nr: 47.8
     lim: 11.2
     penalties:
       satFat: 2.2

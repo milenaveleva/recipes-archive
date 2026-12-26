@@ -24,6 +24,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 2 stalks lemongrass, halved and bruised
     quantity: 2
     unit: stalks
@@ -61,6 +62,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 32 g carrot, chopped
     quantity: 32
     unit: g
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 g tomato, chopped
     quantity: 45
     unit: g
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 18 g mushrooms, thinly sliced
     quantity: 18
     unit: g
@@ -88,6 +92,7 @@ ingredients:
     fdcId: 169251
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp Thai red curry paste
     quantity: 2
     unit: tsp
@@ -97,6 +102,7 @@ ingredients:
     fdcId: 9000135
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp red chili, chopped (optional)
     quantity: 1
     unit: tsp
@@ -107,6 +113,7 @@ ingredients:
     fdcId: 170106
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp raw honey
     quantity: 1
     unit: tbsp
@@ -116,6 +123,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 ml coconut aminos (optional)
     quantity: 60
     unit: ml
@@ -126,6 +134,7 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml
@@ -135,6 +144,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 ml reduced-fat coconut milk
     quantity: 80
     unit: ml
@@ -144,6 +154,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp spring onions, chopped
     quantity: 2
     unit: tbsp
@@ -154,6 +165,7 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 g cilantro, fresh, chopped, plus more to serve
     quantity: 4
     unit: g

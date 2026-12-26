@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 422
+    energyKcal: 107
+    energyKj: 449
     protein_g: 1.2
     fat_g: 5.7
     satFat_g: 1.1
     carbs_g: 13.6
     fiber_g: 0.6
-    sugar_g: 2.5
+    sugar_g: 5.4
     sodium_mg: 4
-    availableCarb_g: 11.5
+    availableCarb_g: 13
   glycemic:
     gi: 64
     gl: 8
@@ -115,23 +115,23 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: D
-    points: 14
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 8
-    nr: 19.2
-    lim: 11.2
+    score: 3
+    band: low
+    nrf: 2.8
+    nr: 18
+    lim: 15.2
     penalties:
       satFat: 5.1
-      freeSugar: 8.5
+      freeSugar: 9.9
       sodium: 0.2
     coverage: 1
     energySources:
@@ -146,9 +146,12 @@ nutrition:
   micronutrients:
     manganese: 17
   processing:
-    minimallyProcessedPct: 87.1
-    ultraProcessedPct: 12.9
-    band: minimally-processed
+    minimallyProcessedPct: 87.8
+    ultraProcessedPct: 12.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

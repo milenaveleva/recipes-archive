@@ -34,6 +34,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp ground turmeric
     group: Fish and noodles
     quantity: 2
@@ -121,6 +122,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 red chilli
     group: Dressing and to serve
     quantity: 1
@@ -180,7 +182,7 @@ nutrition:
     measuredGiPct: 8
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1

@@ -123,7 +123,7 @@ nutrition:
     measuredGiPct: 3
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -161,7 +161,6 @@ nutrition:
     riboflavin: 27
     manganese: 27
     vitE: 25
-    niacin: 25
     vitB6: 24
     vitA: 22
     copper: 18

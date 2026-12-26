@@ -24,6 +24,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -41,6 +42,7 @@ ingredients:
     fdcId: 84006543
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 leek, thinly sliced
     quantity: 1
     item: leek
@@ -49,6 +51,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion, chopped
     quantity: 1
     item: onion
@@ -57,6 +60,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 celery stalks, chopped
     quantity: 2
     item: celery stalks
@@ -65,6 +69,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 large carrot, diced
     quantity: 1
     unit: large
@@ -74,6 +79,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large potato, diced
     quantity: 1
     unit: large
@@ -83,6 +89,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 8 g parsley, fresh, chopped, to serve
     quantity: 8
     unit: g
@@ -172,21 +179,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.768
-    estimatedShare: 0.464
+    load: 13.633
+    estimatedShare: 0.509
     ratios:
-      oligos: 12.768
+      oligos: 13.633
       fructose: 0.833
       polyols: 0.787
       lactose: 0
     perServing:
-      fructan_g: 2.302
-      gos_g: 0.511
+      fructan_g: 2.421
+      gos_g: 0.651
       excessFructose_g: 0.125
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.157
-      total_g: 3.095
+      total_g: 3.355
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

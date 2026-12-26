@@ -47,6 +47,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 480 ml low-FODMAP tomato sauce
     group: Sauce & Toppings
     quantity: 480
@@ -109,7 +110,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -118,8 +119,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.4
     nr: 42.1
     lim: 12.6
@@ -161,7 +162,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "tomato sauce"
+      - "low-FODMAP tomato sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

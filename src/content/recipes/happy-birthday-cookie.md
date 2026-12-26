@@ -103,14 +103,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 874
+    energyKcal: 237
+    energyKj: 991
     protein_g: 2
     fat_g: 10.4
     satFat_g: 2.5
     carbs_g: 35.7
     fiber_g: 1.1
-    sugar_g: 17.4
+    sugar_g: 22.5
     sodium_mg: 70
     availableCarb_g: 34.6
   glycemic:
@@ -123,41 +123,44 @@ nutrition:
     measuredGiPct: 41
   nutriScore:
     grade: E
-    points: 19
+    points: 25
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -4.5
-    nr: 16.3
-    lim: 20.7
+    nrf: -11.3
+    nr: 14.3
+    lim: 25.5
     penalties:
       satFat: 5.3
-      freeSugar: 18.3
+      freeSugar: 18.9
       sodium: 1.3
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "light brown sugar"
         pct: 23
       - name: "brown rice flour"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 26
+    manganese: 25
     vitE: 11
   processing:
-    minimallyProcessedPct: 75.8
-    ultraProcessedPct: 24.2
-    band: minimally-processed
+    minimallyProcessedPct: 78.7
+    ultraProcessedPct: 21.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "mini semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

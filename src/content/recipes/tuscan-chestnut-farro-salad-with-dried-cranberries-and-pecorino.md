@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169745
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g roasted chestnuts, peeled
     group: Salad base
     quantity: 150
@@ -142,8 +143,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.6
     nr: 35.3
     lim: 8.7
@@ -165,10 +166,10 @@ nutrition:
     manganese: 212
     vitK: 187
     copper: 140
+    niacin: 71
     vitE: 54
     vitB6: 54
     magnesium: 50
-    niacin: 45
     thiamin: 43
     folate: 43
     phosphorus: 39

@@ -83,6 +83,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 tbsp oat milk, unsweetened, for the egg wash
     quantity: 1
     unit: tbsp
@@ -124,8 +125,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.3
     nr: 32.9
     lim: 5.6

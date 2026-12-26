@@ -37,6 +37,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 cloves garlic
     group: Main ingredients
     quantity: 2

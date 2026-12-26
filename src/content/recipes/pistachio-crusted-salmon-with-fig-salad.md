@@ -141,8 +141,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.8
     nr: 37.6
     lim: 8.8
@@ -184,7 +184,7 @@ nutrition:
     zinc: 15
     iron: 14
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 2.7
     band: minimally-processed
     containsUltraProcessed: true

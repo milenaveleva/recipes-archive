@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 800 g zucchini
     quantity: 800
     unit: g
@@ -143,7 +144,6 @@ nutrition:
     copper: 55
     phosphorus: 36
     vitC: 35
-    niacin: 34
     vitE: 33
     zinc: 33
     magnesium: 32

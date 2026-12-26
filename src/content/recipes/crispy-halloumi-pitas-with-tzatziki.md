@@ -157,8 +157,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.6
     nr: 43.6
     lim: 25
@@ -199,8 +199,11 @@ nutrition:
     folate: 18
   processing:
     minimallyProcessedPct: 33.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 20.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

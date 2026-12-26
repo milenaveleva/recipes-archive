@@ -51,6 +51,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     quantity: 800
     unit: ml

@@ -67,15 +67,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 495
-    protein_g: 2.7
+    energyKcal: 133
+    energyKj: 557
+    protein_g: 2.6
     fat_g: 8.7
     satFat_g: 1
     carbs_g: 11.9
     fiber_g: 0.9
     sugar_g: 9.6
-    sodium_mg: 13
+    sodium_mg: 12
     availableCarb_g: 11
   glycemic:
     gi: 62
@@ -92,15 +92,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
-    nr: 33.7
-    lim: 14.1
+    score: 4
+    band: low
+    nrf: 11.7
+    nr: 29.6
+    lim: 17.9
     penalties:
       satFat: 3.6
       freeSugar: 13.9
@@ -108,7 +108,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 30
       - name: "sugar"
@@ -117,7 +117,6 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 20
-    copper: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

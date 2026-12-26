@@ -50,6 +50,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 ml chickpea cooking water
     quantity: 100
     unit: ml
@@ -107,7 +108,7 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: A
-    points: -3
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -117,10 +118,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 4
-    band: low
-    nrf: 31
-    nr: 37.7
+    score: 6
+    band: moderate
+    nrf: 31.1
+    nr: 37.8
     lim: 6.7
     penalties:
       satFat: 4

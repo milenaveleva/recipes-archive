@@ -162,8 +162,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.03
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.5
     nr: 34.3
     lim: 12.9
@@ -185,6 +185,7 @@ nutrition:
     selenium: 133
     vitB12: 129
     vitE: 106
+    niacin: 93
     manganese: 88
     riboflavin: 72
     pantothenicAcid: 63
@@ -206,7 +207,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 71
     ultraProcessedPct: 20.3
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat rosemary focaccia"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

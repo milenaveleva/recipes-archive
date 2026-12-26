@@ -150,18 +150,21 @@ nutrition:
     copper: 80
     magnesium: 70
     phosphorus: 44
+    niacin: 36
     thiamin: 33
     zinc: 32
     iron: 26
-    niacin: 20
     riboflavin: 15
     potassium: 14
     vitB6: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 82.9
-    ultraProcessedPct: 17.1
-    band: minimally-processed
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 11
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain coconut yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

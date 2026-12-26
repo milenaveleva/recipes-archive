@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 400 g potatoes
     group: Curry
     quantity: 400
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Curry
     quantity: 1
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml water
     quantity: 200
     unit: ml
@@ -80,6 +83,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Spices and base
     quantity: 2
@@ -130,6 +134,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g coriander, fresh
     group: To serve
     quantity: 10
@@ -172,7 +177,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

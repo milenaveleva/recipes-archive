@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g canned tuna in oil, drained
     quantity: 200
     unit: g

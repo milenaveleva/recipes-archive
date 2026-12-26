@@ -112,6 +112,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 553

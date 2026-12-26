@@ -81,6 +81,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp white miso
     group: Cashew Cheese Sauce
     quantity: 2

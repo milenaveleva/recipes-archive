@@ -126,8 +126,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 111.3
     nr: 118.2
     lim: 6.9
@@ -155,7 +155,6 @@ nutrition:
     selenium: 22
     vitB6: 21
     riboflavin: 20
-    niacin: 18
     pantothenicAcid: 18
     thiamin: 17
     potassium: 17

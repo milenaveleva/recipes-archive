@@ -167,16 +167,16 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -0.4
     nr: 19.4
@@ -206,7 +206,7 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 95.4
-    ultraProcessedPct: 4.6
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

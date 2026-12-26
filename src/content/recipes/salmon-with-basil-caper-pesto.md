@@ -101,7 +101,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.9
     nr: 43.7
@@ -122,7 +122,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 116
-    niacin: 66
+    niacin: 91
     vitE: 54
     vitD: 51
     selenium: 50

@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 medium carrot, finely diced
     quantity: 1
     unit: medium

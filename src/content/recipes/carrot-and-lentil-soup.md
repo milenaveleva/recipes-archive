@@ -44,6 +44,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large red bell pepper, finely diced
     quantity: 1
     unit: large
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 cloves garlic, minced
     quantity: 5
     unit: cloves
@@ -71,6 +73,7 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp paprika
     quantity: 1
     unit: tsp
@@ -89,6 +93,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     quantity: 1
     unit: tsp
@@ -98,6 +103,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 454 g brown lentils, dry
     quantity: 454
     unit: g
@@ -107,6 +113,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1440 ml low-sodium vegetable broth
     quantity: 1440
     unit: ml
@@ -116,6 +123,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 822 g canned diced tomatoes
     quantity: 822
     unit: g
@@ -124,6 +132,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: freshly ground black pepper to taste
     item: freshly ground black pepper to taste
     grams: 0.5
@@ -181,7 +190,7 @@ nutrition:
     aromaticAdjustment: -0.02
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.5
     nr: 72.5
     lim: 6.9
@@ -230,21 +239,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.033
-    estimatedShare: 0.55
+    load: 14.179
+    estimatedShare: 0.597
     ratios:
-      oligos: 13.033
+      oligos: 14.179
       fructose: 4.974
       polyols: 0.24
       lactose: 0
     perServing:
-      fructan_g: 2.17
-      gos_g: 0.785
+      fructan_g: 2.295
+      gos_g: 1.005
       excessFructose_g: 0.746
       lactose_g: 0
       sorbitol_g: 0.018
       mannitol_g: 0.048
-      total_g: 3.767
+      total_g: 4.111
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

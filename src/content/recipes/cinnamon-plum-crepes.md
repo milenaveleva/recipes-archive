@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Crêpe batter
     quantity: 2
@@ -142,7 +143,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -151,8 +152,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.2
     nr: 32.6
     lim: 8.4
@@ -175,6 +176,7 @@ nutrition:
     copper: 38
     selenium: 36
     vitE: 34
+    niacin: 32
     thiamin: 21
     phosphorus: 21
     magnesium: 20

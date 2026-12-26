@@ -89,6 +89,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 cup chopped zucchini
     group: Zucchini-cashew sauce
     quantity: 1
@@ -151,6 +152,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp dill, fresh, chopped
     group: Zucchini-cashew sauce
     quantity: 1
@@ -184,7 +186,7 @@ nutrition:
     measuredGiPct: 17
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1

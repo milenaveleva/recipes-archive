@@ -149,6 +149,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 4 medium tomatoes, finely chopped
     group: Salsa
     quantity: 4

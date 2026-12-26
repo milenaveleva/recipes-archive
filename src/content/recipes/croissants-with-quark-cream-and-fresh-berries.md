@@ -162,7 +162,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -171,8 +171,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.2
     nr: 27.3
     lim: 10.1
@@ -193,6 +193,7 @@ nutrition:
   micronutrients:
     manganese: 66
     vitE: 35
+    niacin: 25
     copper: 24
     thiamin: 20
     selenium: 20
@@ -204,7 +205,7 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 87.9
-    ultraProcessedPct: 8.1
+    ultraProcessedPct: 9.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -41,6 +41,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml almond milk, unsweetened
     quantity: 480
     unit: ml
@@ -105,12 +106,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 1.3
     nr: 32.8
     lim: 31.6
@@ -133,7 +134,7 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 50
-    ultraProcessedPct: 50
+    ultraProcessedPct: 40.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

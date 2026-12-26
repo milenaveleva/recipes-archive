@@ -153,16 +153,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2103
+    energyKcal: 500
+    energyKj: 2090
     protein_g: 7.1
     fat_g: 35.9
     satFat_g: 5.1
     carbs_g: 40.1
     fiber_g: 6.8
-    sugar_g: 16.3
+    sugar_g: 15
     sodium_mg: 332
-    availableCarb_g: 34.4
+    availableCarb_g: 33.4
   glycemic:
     gi: 50
     gl: 17
@@ -178,16 +178,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.6
-    nr: 44.9
-    lim: 10.3
+    nrf: 35.5
+    nr: 45.3
+    lim: 9.8
     penalties:
       satFat: 5.1
       freeSugar: 1.8
@@ -204,12 +204,13 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 145
+    manganese: 68
     vitE: 62
-    manganese: 62
     vitC: 51
-    vitB6: 29
+    vitB6: 28
     copper: 27
     riboflavin: 26
+    niacin: 23
     vitA: 19
     thiamin: 18
     folate: 17
@@ -217,15 +218,17 @@ nutrition:
     pantothenicAcid: 16
     magnesium: 15
     potassium: 15
-    magnesium: 14
-    calcium: 13
+    calcium: 14
     iron: 12
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 15
-    band: minimally-processed
+    minimallyProcessedPct: 82.6
+    ultraProcessedPct: 15.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

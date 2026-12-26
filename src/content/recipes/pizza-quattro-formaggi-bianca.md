@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 5 g dried yeast
     group: Dough
     quantity: 5
@@ -141,8 +142,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -152,8 +153,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.3
     nr: 36.3
     lim: 14
@@ -194,8 +195,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 59.2
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 6.5
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

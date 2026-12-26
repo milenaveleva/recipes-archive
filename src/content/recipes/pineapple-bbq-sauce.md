@@ -130,7 +130,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
@@ -155,11 +155,11 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 86.8
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
+      - "low-FODMAP vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     quantity: 1
     item: onion
@@ -56,6 +57,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sunflower oil
     quantity: 1
     unit: tbsp

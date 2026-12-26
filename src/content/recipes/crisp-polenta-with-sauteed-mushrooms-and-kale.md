@@ -179,7 +179,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
+      - "low-FODMAP vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

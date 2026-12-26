@@ -69,6 +69,7 @@ ingredients:
     excludeFromNutrition: true
     cooking: raw
     proxyOk: true
+    liquid: kept
   - raw: 20 g chives, finely chopped
     group: Main ingredients
     quantity: 20
@@ -165,6 +166,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 507
@@ -197,7 +199,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.5
     nr: 43.3
@@ -229,7 +231,6 @@ nutrition:
     choline: 33
     phosphorus: 31
     potassium: 28
-    niacin: 27
     thiamin: 24
     vitA: 23
     vitB12: 23

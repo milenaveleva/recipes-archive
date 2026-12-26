@@ -128,7 +128,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.4
     nr: 45.8
@@ -152,7 +152,7 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 91.6
-    ultraProcessedPct: 8.4
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

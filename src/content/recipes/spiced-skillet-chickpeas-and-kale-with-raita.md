@@ -63,6 +63,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 1/2 tsp garam masala
     quantity: 1.5
     unit: tsp

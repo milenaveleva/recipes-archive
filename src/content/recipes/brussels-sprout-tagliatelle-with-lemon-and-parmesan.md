@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g Brussels sprouts
     group: Main ingredients
     quantity: 400
@@ -136,7 +137,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.5
     nr: 60.2
     lim: 5.7
@@ -161,7 +162,6 @@ nutrition:
     vitC: 120
     niacin: 54
     copper: 50
-    niacin: 33
     vitE: 32
     phosphorus: 32
     thiamin: 29

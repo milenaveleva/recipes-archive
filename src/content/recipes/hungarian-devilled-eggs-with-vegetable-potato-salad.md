@@ -148,15 +148,15 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 55.3
-    nr: 67.1
-    lim: 11.9
+    band: moderate
+    nrf: 55.9
+    nr: 67.3
+    lim: 11.4
     penalties:
       satFat: 6.5
       freeSugar: 0
       sodium: 4.8
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 30

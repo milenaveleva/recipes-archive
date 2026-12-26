@@ -88,6 +88,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 400 g broccoli
     quantity: 400
     unit: g

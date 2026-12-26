@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 750 ml oat milk, unsweetened
     group: Ingredients
     quantity: 750
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g grated parmesan
     group: Ingredients
     quantity: 30
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sunflower oil
     group: Ingredients
     quantity: 1

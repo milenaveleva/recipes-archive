@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
     unit: tbsp
@@ -143,8 +144,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.9
     nr: 39.1
     lim: 8.2
@@ -166,6 +167,7 @@ nutrition:
     selenium: 123
     manganese: 116
     copper: 63
+    niacin: 57
     vitE: 46
     vitK: 41
     phosphorus: 33
@@ -188,7 +190,7 @@ nutrition:
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

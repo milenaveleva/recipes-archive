@@ -50,6 +50,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 7 tbsp extra virgin olive oil
     group: Seasoning and pantry
     quantity: 7
@@ -127,6 +128,7 @@ nutrition:
     vitC: 38
     selenium: 32
     vitK: 30
+    niacin: 30
     copper: 28
     thiamin: 21
     vitB6: 20
@@ -143,7 +145,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 75.6
     ultraProcessedPct: 24.4
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

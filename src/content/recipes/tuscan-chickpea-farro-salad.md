@@ -26,6 +26,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 136 g chickpeas, dry
     quantity: 136
     unit: g
@@ -156,6 +157,7 @@ nutrition:
   micronutrients:
     manganese: 320
     copper: 182
+    niacin: 110
     vitK: 90
     magnesium: 74
     folate: 72

@@ -51,6 +51,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 20 g fresh cranberries, to serve (optional)
     quantity: 20
     unit: g
@@ -99,13 +100,13 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 5
+    grade: D
+    points: 9
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:

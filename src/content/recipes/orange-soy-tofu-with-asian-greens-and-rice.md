@@ -113,17 +113,18 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2467
+    energyKcal: 586
+    energyKj: 2452
     protein_g: 25.7
     fat_g: 20.9
     satFat_g: 3.1
     carbs_g: 78.2
     fiber_g: 6.6
     sugar_g: 11.2
-    sodium_mg: 274
+    sodium_mg: 273
     availableCarb_g: 71.6
   glycemic:
     gi: 66
@@ -135,7 +136,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -147,9 +148,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 52
-    lim: 7.8
+    nrf: 44.8
+    nr: 52.3
+    lim: 7.5
     penalties:
       satFat: 2.7
       freeSugar: 2.8
@@ -182,7 +183,7 @@ nutrition:
     vitA: 20
     vitE: 17
     potassium: 16
-    riboflavin: 13
+    riboflavin: 12
   processing:
     minimallyProcessedPct: 74.8
     ultraProcessedPct: 0

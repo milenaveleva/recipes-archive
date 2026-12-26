@@ -114,8 +114,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 583
+    energyKcal: 157
+    energyKj: 657
     protein_g: 2.2
     fat_g: 9.3
     satFat_g: 3.9
@@ -134,20 +134,20 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: E
-    points: 25
+    points: 26
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -2.1
-    nr: 23
-    lim: 25
+    nrf: -7.6
+    nr: 20.1
+    lim: 27.6
     penalties:
       satFat: 12.4
       freeSugar: 14
@@ -167,8 +167,11 @@ nutrition:
     manganese: 16
   processing:
     minimallyProcessedPct: 80.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 19.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lactose-free cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

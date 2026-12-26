@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Ingredients
     quantity: 400
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1200 ml vegetable stock
     group: Ingredients
     quantity: 1200
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 medium onion
     group: Ingredients
     quantity: 1
@@ -63,6 +66,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 cloves garlic
     group: Ingredients
     quantity: 5
@@ -112,6 +116,7 @@ ingredients:
     fdcId: 170926
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g coriander, fresh
     group: Ingredients
     quantity: 20
@@ -140,6 +145,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 227
@@ -172,8 +178,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.8
     nr: 49.4
     lim: 27.6
@@ -199,6 +205,7 @@ nutrition:
     vitC: 19
     iron: 17
     vitE: 14
+    niacin: 14
     magnesium: 12
     thiamin: 11
     folate: 11

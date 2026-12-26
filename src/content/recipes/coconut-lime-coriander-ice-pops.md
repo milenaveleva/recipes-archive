@@ -71,6 +71,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ½ tsp lime zest
     quantity: 0.5
     unit: tsp
@@ -102,13 +103,13 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: C
-    points: 8
-    category: general
+    grade: D
+    points: 13
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
@@ -130,13 +131,16 @@ nutrition:
       - name: "cane sugar"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 13
   processing:
     minimallyProcessedPct: 42.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 57.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

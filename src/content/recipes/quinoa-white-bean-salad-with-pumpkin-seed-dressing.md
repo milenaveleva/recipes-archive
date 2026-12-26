@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 91 g quinoa, dry
     quantity: 91
     unit: g
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp green olives, pitted and halved
     quantity: 4
     unit: tbsp
@@ -109,6 +111,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 45 ml lemon juice
     group: For the pumpkin seed dressing
     quantity: 45
@@ -246,7 +249,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -258,8 +261,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.9
-    nr: 81.6
+    nrf: 75
+    nr: 81.7
     lim: 6.7
     penalties:
       satFat: 3.3
@@ -294,7 +297,6 @@ nutrition:
     potassium: 27
     pantothenicAcid: 19
     vitE: 18
-    niacin: 16
     vitA: 12
     choline: 12
   processing:

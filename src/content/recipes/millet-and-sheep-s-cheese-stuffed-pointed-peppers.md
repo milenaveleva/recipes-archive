@@ -33,6 +33,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g sheep's curd cheese (juhtúró)
     group: Stuffed peppers
     quantity: 200

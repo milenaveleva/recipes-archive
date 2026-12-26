@@ -93,6 +93,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 15 ml lemon juice
     group: For the Lentils and Dates
     quantity: 15
@@ -275,6 +276,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ½ tsp Aleppo pepper
     group: For Serving
     quantity: 0.5
@@ -307,7 +309,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1

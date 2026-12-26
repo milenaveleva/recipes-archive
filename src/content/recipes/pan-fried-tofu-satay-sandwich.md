@@ -125,6 +125,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 646
@@ -147,7 +148,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -158,7 +159,7 @@ nutrition:
     aromaticAdjustment: -0.008
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.5
     nr: 59.2
     lim: 9.7
@@ -180,13 +181,12 @@ nutrition:
     manganese: 181
     copper: 105
     calcium: 100
-    niacin: 90
+    niacin: 89
     selenium: 88
     thiamin: 50
     vitE: 48
     magnesium: 48
     phosphorus: 46
-    niacin: 44
     zinc: 43
     iron: 39
     riboflavin: 33
@@ -198,7 +198,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 35.2
     ultraProcessedPct: 26.5
-    band: moderately-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

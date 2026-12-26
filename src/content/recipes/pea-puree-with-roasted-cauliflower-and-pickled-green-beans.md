@@ -151,6 +151,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 10 g dill, fresh
     group: To serve
     quantity: 10
@@ -225,7 +226,6 @@ nutrition:
     pantothenicAcid: 25
     riboflavin: 23
     potassium: 21
-    niacin: 20
     iron: 20
     magnesium: 20
     phosphorus: 19

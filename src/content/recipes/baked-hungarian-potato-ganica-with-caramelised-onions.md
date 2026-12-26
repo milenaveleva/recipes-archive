@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 200 g whole-wheat flour
     group: Potato gánica
     quantity: 200
@@ -148,6 +149,7 @@ nutrition:
     copper: 65
     vitB6: 55
     vitC: 52
+    niacin: 49
     vitE: 34
     magnesium: 34
     thiamin: 33

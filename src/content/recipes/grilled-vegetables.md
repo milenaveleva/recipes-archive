@@ -86,7 +86,7 @@ nutrition:
     satFat_g: 1.4
     carbs_g: 12.9
     fiber_g: 5.4
-    sugar_g: 7.4
+    sugar_g: 7.9
     sodium_mg: 5
     availableCarb_g: 7
   glycemic:
@@ -109,10 +109,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 9
-    band: excellent
-    nrf: 90.3
-    nr: 95.5
+    score: 8
+    band: high
+    nrf: 90.6
+    nr: 95.8
     lim: 5.2
     penalties:
       satFat: 5
@@ -132,6 +132,7 @@ nutrition:
     vitE: 20
     copper: 19
     vitB6: 16
+    niacin: 12
     folate: 12
     vitK: 11
     pantothenicAcid: 11

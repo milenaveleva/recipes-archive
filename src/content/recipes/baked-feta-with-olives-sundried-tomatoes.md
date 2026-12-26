@@ -106,9 +106,10 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: E
-    points: 31
+    points: 26
     category: general
     version: "2023"
+    isCheese: true
     coverage: 1
   inflammation:
     score: 0

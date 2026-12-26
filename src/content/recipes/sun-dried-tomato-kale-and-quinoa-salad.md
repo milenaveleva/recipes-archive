@@ -35,6 +35,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 180 g tomatoes, chopped
     group: Salad
     quantity: 180
@@ -112,7 +113,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1 clove garlic, minced
     group: Dressing
     quantity: 1

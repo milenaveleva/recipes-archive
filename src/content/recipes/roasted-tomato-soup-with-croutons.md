@@ -22,6 +22,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Ingredients
     quantity: 1
@@ -79,6 +80,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp honey
     group: Ingredients
     quantity: 1
@@ -89,6 +91,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ground black pepper, to taste
     group: Ingredients
     item: ground black pepper
@@ -97,6 +100,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g whole-wheat croutons, to serve
     group: Ingredients
     quantity: 100
@@ -130,7 +134,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -140,8 +144,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30
     nr: 45.4
     lim: 15.5
@@ -163,6 +167,7 @@ nutrition:
     vitE: 37
     copper: 33
     vitK: 31
+    niacin: 27
     selenium: 23
     manganese: 21
     thiamin: 20

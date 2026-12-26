@@ -44,6 +44,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Dough and base
     quantity: 400
@@ -140,8 +141,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.8
     nr: 41.3
     lim: 13.5

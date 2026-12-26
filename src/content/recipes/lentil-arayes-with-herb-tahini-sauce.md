@@ -27,6 +27,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 yellow onion, grated
     group: Lentil filling
     quantity: 1

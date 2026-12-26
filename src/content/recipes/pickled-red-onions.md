@@ -103,6 +103,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 26

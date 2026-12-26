@@ -71,9 +71,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 20
-    category: general
+    grade: B
+    points: -1
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -82,8 +82,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.9
     nr: 17.6
     lim: 7.7
@@ -96,7 +96,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 99
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 13
   processing:

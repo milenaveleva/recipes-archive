@@ -52,6 +52,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 3 tbsp tomato paste
     group: Ingredients
     quantity: 3

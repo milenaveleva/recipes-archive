@@ -28,6 +28,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 450 g red bell peppers
     group: For the sauce
     quantity: 450

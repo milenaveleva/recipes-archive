@@ -193,8 +193,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.5
     nr: 33.5
     lim: 9.1
@@ -226,7 +226,7 @@ nutrition:
     vitE: 16
   processing:
     minimallyProcessedPct: 91.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 8.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 3 eggs
     group: Flan
     quantity: 3
@@ -113,8 +114,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -149,8 +150,11 @@ nutrition:
     vitB12: 11
   processing:
     minimallyProcessedPct: 86.1
-    ultraProcessedPct: 3
-    band: minimally-processed
+    ultraProcessedPct: 10.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     group: Pan pizza dough
     quantity: 1
@@ -166,8 +167,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.9
     nr: 39.1
     lim: 16.2
@@ -197,7 +198,6 @@ nutrition:
     riboflavin: 73
     magnesium: 64
     vitB12: 62
-    niacin: 61
     vitE: 49
     vitA: 48
     iron: 41

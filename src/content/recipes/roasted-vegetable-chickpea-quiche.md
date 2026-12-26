@@ -60,6 +60,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 3 cups chickpea flour
     quantity: 3
     unit: cups
@@ -154,7 +155,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -2
     category: general
     version: "2023"
     coverage: 1

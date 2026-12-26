@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 200 g fresh spinach
     group: Ingredients
     quantity: 200
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Ingredients
     quantity: 1
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     group: Ingredients
     quantity: 3
@@ -119,6 +122,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 eggs
     group: Ingredients
     quantity: 2
@@ -127,6 +131,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground black pepper
     group: Ingredients
     quantity: 0.5
@@ -137,6 +142,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 428
@@ -170,7 +176,7 @@ nutrition:
     aromaticAdjustment: -0.025
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.6
     nr: 66.3
     lim: 9.7

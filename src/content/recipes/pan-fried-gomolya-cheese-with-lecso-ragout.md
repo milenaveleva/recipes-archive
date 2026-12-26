@@ -41,6 +41,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Ingredients
     quantity: 1
@@ -86,6 +87,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Spices and fat
     quantity: 1
@@ -96,6 +98,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g parsley, fresh
     group: To garnish
     quantity: 10
@@ -140,9 +143,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 65.9
-    lim: 23.7
+    nrf: 45.5
+    nr: 66.5
+    lim: 20.9
     penalties:
       satFat: 14.3
       freeSugar: 0.9
@@ -169,10 +172,9 @@ nutrition:
     calcium: 48
     zinc: 48
     phosphorus: 45
+    vitE: 35
     thiamin: 35
-    vitE: 34
     copper: 34
-    niacin: 29
     vitB6: 29
     magnesium: 27
     folate: 20

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 g red kidney beans, dry
     group: Lentils and beans
     quantity: 240
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh ginger
     group: Lentils and beans
     quantity: 10
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 clove garlic
     group: Lentils and beans
     quantity: 1
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tsp garam masala
     group: Lentils and beans
     quantity: 1.5
@@ -64,6 +68,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp ground coriander
     group: Lentils and beans
     quantity: 1
@@ -74,6 +79,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Lentils and beans
     quantity: 2
@@ -93,6 +99,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2½ tbsp extra virgin olive oil
     group: Sauce
     quantity: 2.5
@@ -188,6 +195,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Sauce
     quantity: 1.5
@@ -198,6 +206,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Sauce
     quantity: 150
@@ -208,6 +217,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: coriander, fresh, to serve
     group: Sauce
     item: coriander
@@ -248,8 +258,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.4
     nr: 49.7
     lim: 2.3
@@ -273,6 +283,7 @@ nutrition:
     folate: 72
     iron: 60
     thiamin: 59
+    niacin: 56
     vitE: 42
     phosphorus: 38
     zinc: 38
@@ -297,21 +308,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.939
-    estimatedShare: 0.246
+    load: 19.622
+    estimatedShare: 0.274
     ratios:
-      oligos: 16.939
+      oligos: 19.622
       fructose: 2.191
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 2.658
-      gos_g: 1.606
+      fructan_g: 3.025
+      gos_g: 2.044
       excessFructose_g: 0.329
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 4.593
+      total_g: 5.398
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -112,16 +112,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 17.6
-    nr: 38.4
+    score: 5
+    band: moderate
+    nrf: 18
+    nr: 38.8
     lim: 20.8
     penalties:
       satFat: 10.8
       freeSugar: 0.7
       sodium: 9.3
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
@@ -137,6 +137,7 @@ nutrition:
     riboflavin: 27
     choline: 25
     vitE: 24
+    niacin: 24
     vitB12: 23
     phosphorus: 21
     calcium: 18
@@ -148,8 +149,12 @@ nutrition:
     thiamin: 11
   processing:
     minimallyProcessedPct: 53.9
-    ultraProcessedPct: 22.8
-    band: moderately-processed
+    ultraProcessedPct: 46.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat sandwich bread"
+      - "slices Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

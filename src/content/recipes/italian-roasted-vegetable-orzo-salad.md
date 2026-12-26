@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 courgette
     group: Salad base and vegetables
     quantity: 1
@@ -179,6 +180,7 @@ nutrition:
     selenium: 118
     vitC: 85
     copper: 77
+    niacin: 55
     vitE: 53
     vitK: 41
     magnesium: 35

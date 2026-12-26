@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 150 g cherry tomatoes, chopped
     quantity: 150
     unit: g

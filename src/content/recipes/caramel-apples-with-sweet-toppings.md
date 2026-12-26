@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Caramel apples
     quantity: 1.5
@@ -122,7 +123,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -131,10 +132,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 5.7
-    nr: 27
+    score: 3
+    band: low
+    nrf: 6.5
+    nr: 27.8
     lim: 21.3
     penalties:
       satFat: 4.9
@@ -153,7 +154,9 @@ nutrition:
   micronutrients:
     copper: 49
     manganese: 26
-    vitE: 20
+    vitE: 22
+    niacin: 19
+    magnesium: 19
     iron: 17
     vitC: 16
     thiamin: 10

@@ -99,12 +99,12 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
@@ -131,7 +131,7 @@ nutrition:
     manganese: 27
   processing:
     minimallyProcessedPct: 97.6
-    ultraProcessedPct: 2.4
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

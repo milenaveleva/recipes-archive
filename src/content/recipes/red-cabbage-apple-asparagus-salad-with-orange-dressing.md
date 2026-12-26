@@ -126,6 +126,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ⅛ tsp cayenne pepper (optional)
     group: Dressing
     quantity: 0.125

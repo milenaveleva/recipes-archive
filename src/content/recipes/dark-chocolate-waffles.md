@@ -125,17 +125,17 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.6
     nr: 22.8
     lim: 11.2
@@ -162,7 +162,7 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 91.9
-    ultraProcessedPct: 8.1
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -122,8 +122,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.1
     nr: 36.1
     lim: 16
@@ -131,7 +131,7 @@ nutrition:
       satFat: 10.6
       freeSugar: 2.2
       sodium: 3.1
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "gorgonzola or other blue cheese"
         pct: 32
@@ -148,7 +148,6 @@ nutrition:
     riboflavin: 18
     phosphorus: 16
     vitE: 15
-    niacin: 15
     pantothenicAcid: 15
     vitB6: 15
     folate: 14

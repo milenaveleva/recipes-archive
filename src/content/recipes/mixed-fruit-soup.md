@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp vanilla extract
     quantity: 0.5
     unit: tsp
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 orange
     quantity: 1
     item: orange
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 169097
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: juice of 1 lemon
     quantity: 1
     item: juice of lemon
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cinnamon sticks
     quantity: 2
     item: cinnamon sticks
@@ -57,6 +61,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 whole cloves
     quantity: 10
     item: whole cloves
@@ -64,6 +69,7 @@ ingredients:
     fdcId: 171321
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp nutmeg
     quantity: 0.5
     unit: tsp
@@ -73,6 +79,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g plant-based whipping cream
     quantity: 200
     unit: g
@@ -81,6 +88,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 750 g mixed berries
     quantity: 750
     unit: g
@@ -89,6 +97,7 @@ ingredients:
     fdcId: 9000167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 apples
     quantity: 2
     item: apples
@@ -96,6 +105,7 @@ ingredients:
     fdcId: 171688
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g sour cherries
     quantity: 200
     unit: g
@@ -104,6 +114,7 @@ ingredients:
     fdcId: 173954
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: fruit of your choice (optional)
     group: If you want to make it differently
     item: fruit of your choice

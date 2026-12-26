@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 350 ml water
     group: Polenta base
     quantity: 350
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 250 ml oat milk, unsweetened
     group: Polenta base
     quantity: 250
@@ -47,6 +49,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g sheep's curd cheese (juhtúró)
     group: Polenta base
     quantity: 150
@@ -77,6 +80,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 eggs
     group: Topping
     quantity: 2
@@ -146,7 +150,7 @@ nutrition:
     measuredGiPct: 17
   nutriScore:
     grade: C
-    points: 7
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -156,8 +160,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11
     nr: 30
     lim: 19
@@ -192,7 +196,6 @@ nutrition:
     choline: 28
     calcium: 27
     magnesium: 26
-    niacin: 22
     iron: 22
     vitA: 21
     folate: 18

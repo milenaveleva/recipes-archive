@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 1 clove garlic, minced
     quantity: 1
     unit: clove
@@ -41,6 +42,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 79 g tahini
     quantity: 79
     unit: g
@@ -65,6 +67,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil, to serve
     quantity: 1
     unit: tbsp
@@ -116,8 +119,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.4
     nr: 33.1
     lim: 3.6

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 80 g shallots, sliced
     quantity: 80
     unit: g
@@ -201,8 +202,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.7
-    nr: 46
+    nrf: 43.8
+    nr: 51.1
     lim: 7.3
     penalties:
       satFat: 0.6

@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 20 g harissa paste
     quantity: 20
     unit: g
@@ -144,6 +145,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -174,8 +176,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -211,6 +213,7 @@ nutrition:
     folate: 85
     riboflavin: 73
     vitE: 67
+    niacin: 58
     thiamin: 49
     vitB6: 47
     vitC: 46

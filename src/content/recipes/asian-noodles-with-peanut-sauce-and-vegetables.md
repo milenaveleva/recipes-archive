@@ -25,6 +25,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 tbsp peanut butter
     quantity: 3
     unit: tbsp
@@ -198,8 +199,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.7
     nr: 43.6
     lim: 11.9

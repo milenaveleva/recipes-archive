@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1/4 tsp apple cider vinegar
     group: Pie Crust
     quantity: 0.25
@@ -114,6 +115,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml plant-based cooking cream
     group: Pudding Pie Filling
     quantity: 480
@@ -175,15 +177,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1196
+    energyKcal: 296
+    energyKj: 1239
     protein_g: 4.3
     fat_g: 19.7
     satFat_g: 3.6
     carbs_g: 26.7
     fiber_g: 1.5
-    sugar_g: 7.7
-    sodium_mg: 24
+    sugar_g: 11.1
+    sodium_mg: 23
     availableCarb_g: 25.2
   glycemic:
     gi: 61
@@ -195,25 +197,25 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 16.8
-    nr: 26.5
-    lim: 9.7
+    score: 4
+    band: low
+    nrf: 12.5
+    nr: 25.6
+    lim: 13.1
     penalties:
       satFat: 6.1
-      freeSugar: 4.7
+      freeSugar: 6.7
       sodium: 0.3
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 31
@@ -230,8 +232,8 @@ nutrition:
     magnesium: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 54.6
-    ultraProcessedPct: 45.4
+    minimallyProcessedPct: 56.2
+    ultraProcessedPct: 43.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

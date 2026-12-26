@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 3 red onions
     group: Pasta and onion ragout
     quantity: 3
@@ -142,8 +143,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.9
     nr: 30.9
     lim: 5.9

@@ -59,6 +59,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 cups gluten-free oat flour
     quantity: 2
     unit: cups
@@ -127,7 +128,7 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: C
-    points: 10
+    points: 8
     category: general
     version: "2023"
     coverage: 1

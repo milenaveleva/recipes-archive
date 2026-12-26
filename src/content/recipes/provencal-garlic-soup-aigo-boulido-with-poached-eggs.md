@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
     unit: tbsp
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 eggs
     quantity: 4
     item: eggs
@@ -40,6 +42,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 slices whole-wheat baguette
     quantity: 4
     item: slices whole-wheat baguette
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme
     quantity: 4
     unit: sprigs
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 sprig rosemary
     quantity: 1
     unit: sprig
@@ -70,6 +75,7 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -79,6 +85,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 282
@@ -111,8 +118,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.032
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.9
     nr: 30.9
     lim: 9
@@ -135,6 +142,7 @@ nutrition:
     vitE: 25
     riboflavin: 24
     choline: 22
+    niacin: 18
     vitB6: 17
     thiamin: 16
     vitB12: 16

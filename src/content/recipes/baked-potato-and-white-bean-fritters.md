@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 3 scallions, thinly sliced
     quantity: 3
     item: scallions
@@ -117,7 +118,7 @@ nutrition:
     measuredGiPct: 38
   nutriScore:
     grade: A
-    points: -7
+    points: -6
     category: general
     version: "2023"
     coverage: 1

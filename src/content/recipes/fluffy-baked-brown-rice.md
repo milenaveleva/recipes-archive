@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 onion
     quantity: 1
     item: onion
@@ -72,8 +73,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.7
     nr: 20.6
     lim: 2

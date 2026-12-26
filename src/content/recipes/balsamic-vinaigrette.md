@@ -61,6 +61,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 290
@@ -82,8 +83,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: E
-    points: 20
+    grade: D
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -92,7 +93,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -1.4
     nr: 14

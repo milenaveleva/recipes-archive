@@ -46,6 +46,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1¼ tsp apple cider vinegar
     group: Pastry
     quantity: 1.25
@@ -166,7 +167,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -201,6 +202,7 @@ nutrition:
     thiamin: 46
     copper: 45
     calcium: 41
+    niacin: 37
     vitK: 32
     magnesium: 25
     phosphorus: 25
@@ -208,7 +210,6 @@ nutrition:
     vitB6: 23
     vitC: 22
     selenium: 21
-    niacin: 20
     iron: 20
     vitA: 18
     pantothenicAcid: 15

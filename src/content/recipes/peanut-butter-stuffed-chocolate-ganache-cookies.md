@@ -152,7 +152,7 @@ nutrition:
     satFat_g: 4.3
     carbs_g: 37.2
     fiber_g: 2.2
-    sugar_g: 18.7
+    sugar_g: 23.8
     sodium_mg: 51
     availableCarb_g: 35
   glycemic:
@@ -164,26 +164,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 25
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 21
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 0.7
-    nr: 20.3
-    lim: 19.5
+    nrf: -0.4
+    nr: 20.4
+    lim: 20.8
     penalties:
       satFat: 6.6
-      freeSugar: 12.2
+      freeSugar: 13.5
       sodium: 0.7
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "creamy peanut butter"
         pct: 31
@@ -195,13 +195,18 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
+    niacin: 24
     copper: 19
     vitE: 18
     magnesium: 15
   processing:
     minimallyProcessedPct: 82.7
     ultraProcessedPct: 17.3
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
+      - "plant-based cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 500 g cherry tomatoes
     group: Main ingredients
     quantity: 500
@@ -135,8 +136,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.6
     nr: 42
     lim: 10.4

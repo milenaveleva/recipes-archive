@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 81 g white beans, dry
     group: Salad
     quantity: 81
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 100 g sun-dried tomatoes
     group: Salad
     quantity: 100
@@ -154,7 +156,7 @@ nutrition:
     measuredGiPct: 12
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -186,7 +188,7 @@ nutrition:
   micronutrients:
     manganese: 112
     copper: 106
-    niacin: 52
+    niacin: 75
     vitK: 51
     magnesium: 41
     selenium: 38

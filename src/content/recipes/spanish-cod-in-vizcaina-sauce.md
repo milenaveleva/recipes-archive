@@ -172,6 +172,7 @@ nutrition:
   micronutrients:
     vitC: 101
     vitK: 65
+    niacin: 44
     vitE: 42
     copper: 28
     vitB6: 25

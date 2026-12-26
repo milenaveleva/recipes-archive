@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 198 g sugar
     quantity: 198
     unit: g

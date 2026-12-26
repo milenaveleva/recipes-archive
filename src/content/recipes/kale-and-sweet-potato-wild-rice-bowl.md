@@ -26,6 +26,7 @@ ingredients:
     fdcId: 94263009
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp olive oil
     quantity: 1
     unit: tbsp
@@ -186,8 +187,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.1
     nr: 34.7
     lim: 6.6
@@ -211,6 +212,7 @@ nutrition:
     magnesium: 59
     copper: 44
     vitE: 29
+    niacin: 29
     phosphorus: 27
     vitB6: 25
     vitC: 23

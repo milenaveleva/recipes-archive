@@ -25,6 +25,7 @@ ingredients:
     fdcId: 2346397
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml oat milk, unsweetened
     quantity: 30
     unit: ml
@@ -109,6 +110,7 @@ ingredients:
     fdcId: 171711
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 ml water
     group: Blueberry-prune sauce
     quantity: 15
@@ -120,6 +122,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 5 ml lemon juice
     group: Blueberry-prune sauce
     quantity: 5
@@ -181,7 +184,7 @@ nutrition:
     measuredGiPct: 50
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1

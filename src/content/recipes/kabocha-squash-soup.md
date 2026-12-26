@@ -23,6 +23,7 @@ ingredients:
     fdcId: 81006048
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 cups vegetable broth
     group: Main ingredients
     quantity: 3
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 cup diced onion
     group: Main ingredients
     quantity: 1
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 garlic cloves, minced
     group: Main ingredients
     quantity: 4
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp curry powder
     group: Main ingredients
     quantity: 1
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice
     group: Main ingredients
     quantity: 15
@@ -72,6 +77,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp red pepper flakes (optional)
     group: Main ingredients
     quantity: 0.25
@@ -93,7 +99,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 280

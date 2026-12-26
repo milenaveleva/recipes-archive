@@ -20,6 +20,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 80 g shiitake mushrooms
     quantity: 80
     unit: g
@@ -28,6 +29,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 carrot
     quantity: 1
     item: carrot
@@ -35,6 +37,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ leek
     quantity: 0.25
     item: leek
@@ -42,6 +45,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g enoki mushrooms
     quantity: 100
     unit: g
@@ -50,6 +54,7 @@ ingredients:
     fdcId: 81008001
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g wakame seaweed, dried
     quantity: 10
     unit: g
@@ -59,6 +64,7 @@ ingredients:
     fdcId: 81009040
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 50 g frozen shelled edamame
     quantity: 50
     unit: g
@@ -67,6 +73,7 @@ ingredients:
     fdcId: 81006017
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp white (shiro) miso paste
     quantity: 2
     unit: tbsp
@@ -101,6 +108,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 166
@@ -122,8 +130,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 14
   nutriScore:
-    grade: A
-    points: -3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -180,21 +188,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.095
+    load: 9.199
     estimatedShare: 0.001
     ratios:
-      oligos: 9.095
+      oligos: 9.199
       fructose: 1.105
       polyols: 1.243
       lactose: 0
     perServing:
-      fructan_g: 1.616
-      gos_g: 0.298
+      fructan_g: 1.618
+      gos_g: 0.327
       excessFructose_g: 0.166
       lactose_g: 0
       sorbitol_g: 0.031
       mannitol_g: 0.249
-      total_g: 2.36
+      total_g: 2.391
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

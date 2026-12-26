@@ -22,6 +22,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 500 ml vegetable broth
     quantity: 500
     unit: ml
@@ -31,6 +32,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth
     quantity: 100
     unit: ml
@@ -40,6 +42,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lemon juice
     quantity: 15
     unit: ml
@@ -49,6 +52,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g onion
     quantity: 40
     unit: g
@@ -85,6 +89,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 130 g potatoes
     quantity: 130
     unit: g
@@ -93,6 +98,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground nutmeg
     quantity: 1
     unit: pinch
@@ -102,6 +108,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 360
@@ -133,8 +140,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.5
     nr: 39.7
     lim: 11.2
@@ -166,7 +173,7 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 34.6
-    ultraProcessedPct: 63.4
+    ultraProcessedPct: 65.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

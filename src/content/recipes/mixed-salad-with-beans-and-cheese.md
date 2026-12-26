@@ -84,6 +84,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 50 g canned sweetcorn, drained
     group: Salad
     quantity: 50
@@ -177,8 +178,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.015
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.8
     nr: 44.2
     lim: 19.4
@@ -220,7 +221,7 @@ nutrition:
     choline: 20
   processing:
     minimallyProcessedPct: 70.5
-    ultraProcessedPct: 26.3
+    ultraProcessedPct: 26.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

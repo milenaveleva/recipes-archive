@@ -45,6 +45,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 1/2 tsp egg replacer powder
     quantity: 1.5
     unit: tsp
@@ -128,7 +129,7 @@ nutrition:
     measuredGiPct: 59
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -137,8 +138,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.8
     nr: 23.1
     lim: 13.3
@@ -160,7 +161,7 @@ nutrition:
     manganese: 19
   processing:
     minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.8
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -63,6 +63,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     group: For the soup
     quantity: 1
@@ -73,6 +74,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp dried thyme
     group: For the soup
     quantity: 2
@@ -83,6 +85,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: For the soup
     quantity: 2
@@ -91,6 +94,7 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: For the soup
     quantity: 1
@@ -146,15 +150,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 2
-    band: poor
-    nrf: 15.3
-    nr: 35.8
+    score: 5
+    band: moderate
+    nrf: 17.5
+    nr: 37.9
     lim: 20.4
     penalties:
       satFat: 9.3
@@ -193,7 +197,7 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 38.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

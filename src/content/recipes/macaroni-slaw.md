@@ -23,6 +23,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 225 g green cabbage, shredded
     quantity: 225
     unit: g
@@ -137,7 +138,7 @@ nutrition:
     satFat_g: 0.5
     carbs_g: 23.3
     fiber_g: 3.5
-    sugar_g: 4
+    sugar_g: 4.2
     sodium_mg: 26
     availableCarb_g: 19.7
   glycemic:
@@ -155,18 +156,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 63.6
-    nr: 68.4
-    lim: 4.7
+    band: moderate
+    nrf: 63.9
+    nr: 68.5
+    lim: 4.6
     penalties:
       satFat: 2.1
-      freeSugar: 1.7
+      freeSugar: 1.6
       sodium: 0.9
     coverage: 1
     energySources:

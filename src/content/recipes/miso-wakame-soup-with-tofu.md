@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 ml dried wakame seaweed
     quantity: 15
     unit: ml
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 81009040
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml low-sodium soy sauce
     quantity: 30
     unit: ml
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 spring onions
     quantity: 2
     item: spring onions
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 g miso paste
     quantity: 60
     unit: g
@@ -59,6 +63,7 @@ ingredients:
     fdcId: 172442
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 sprig coriander (cilantro)
     quantity: 1
     unit: sprig
@@ -87,6 +92,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 190
@@ -109,7 +115,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 10
+    points: 4
     category: general
     version: "2023"
     coverage: 1

@@ -148,10 +148,10 @@ nutrition:
     manganese: 171
     copper: 94
     magnesium: 81
+    niacin: 59
     phosphorus: 55
     zinc: 41
     thiamin: 39
-    niacin: 38
     riboflavin: 33
     iron: 32
     vitE: 23
@@ -161,7 +161,7 @@ nutrition:
     calcium: 12
   processing:
     minimallyProcessedPct: 92.8
-    ultraProcessedPct: 7.2
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

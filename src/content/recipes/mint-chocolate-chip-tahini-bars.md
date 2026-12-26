@@ -93,9 +93,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 61
   nutriScore:
-    grade: D
-    points: 11
-    category: general
+    grade: C
+    points: 4
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -103,8 +103,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.6
     nr: 31.9
     lim: 14.3
@@ -126,12 +126,12 @@ nutrition:
     copper: 163
     manganese: 103
     thiamin: 86
+    niacin: 58
     riboflavin: 57
     phosphorus: 51
     iron: 43
     zinc: 41
     magnesium: 34
-    niacin: 29
     calcium: 29
     folate: 20
     pantothenicAcid: 13
@@ -139,7 +139,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 83.2
     ultraProcessedPct: 16.8
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pea protein powder"
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -33,6 +33,7 @@ ingredients:
     fdcId: 91000344
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 450 g carrots, chopped
     quantity: 450
     unit: g
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 450 g celery, chopped
     quantity: 450
     unit: g
@@ -51,6 +53,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 8 cloves garlic, chopped
     quantity: 8
     unit: cloves
@@ -60,6 +63,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g parsley, fresh, chopped
     quantity: 30
     unit: g
@@ -69,6 +73,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.8 kg frozen broccoli
     quantity: 1.8
     unit: kg
@@ -77,6 +82,7 @@ ingredients:
     fdcId: 170379
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.9 l vegetable broth
     quantity: 1.9
     unit: l
@@ -86,6 +92,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 g nutritional yeast
     quantity: 60
     unit: g
@@ -94,6 +101,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp freshly ground black pepper
     quantity: 1
     unit: tbsp
@@ -103,6 +111,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 65

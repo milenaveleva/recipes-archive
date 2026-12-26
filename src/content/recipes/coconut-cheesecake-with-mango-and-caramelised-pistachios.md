@@ -126,8 +126,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 8
     nr: 28.3
     lim: 20.3
@@ -154,8 +154,12 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 49.6
-    ultraProcessedPct: 7.4
-    band: moderately-processed
+    ultraProcessedPct: 20.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

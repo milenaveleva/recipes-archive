@@ -33,6 +33,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 3 cloves garlic
     quantity: 3
     unit: cloves
@@ -156,8 +157,8 @@ nutrition:
     selenium: 120
     vitC: 58
     copper: 58
+    niacin: 55
     vitE: 34
-    niacin: 34
     phosphorus: 33
     zinc: 33
     magnesium: 31

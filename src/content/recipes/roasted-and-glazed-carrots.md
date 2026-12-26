@@ -45,15 +45,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 300
+    energyKcal: 74
+    energyKj: 308
     protein_g: 1.1
     fat_g: 2.8
     satFat_g: 0.4
     carbs_g: 12
     fiber_g: 3.2
     sugar_g: 6.5
-    sodium_mg: 79
+    sodium_mg: 78
     availableCarb_g: 8.9
   glycemic:
     gi: 42
@@ -70,15 +70,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 10
-    band: excellent
-    nrf: 151.7
-    nr: 161
-    lim: 9.3
+    score: 9
+    band: high
+    nrf: 148.9
+    nr: 159.3
+    lim: 10.4
     penalties:
       satFat: 2.6
       freeSugar: 3.1
@@ -88,7 +88,9 @@ nutrition:
       - name: "medium carrots"
         pct: 63
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 31
+      - name: "sugar"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -123,11 +125,11 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

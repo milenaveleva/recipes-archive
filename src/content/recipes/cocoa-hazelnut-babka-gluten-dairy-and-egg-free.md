@@ -91,6 +91,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 30 g Dutch-process cocoa powder
     group: For the filling
     quantity: 30
@@ -171,7 +172,7 @@ nutrition:
     measuredGiPct: 27
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -180,8 +181,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.1
     nr: 26.1
     lim: 12

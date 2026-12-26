@@ -62,6 +62,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 400 g artichoke hearts in brine, drained and rinsed
     quantity: 400
     unit: g
@@ -134,6 +135,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 120 ml oat milk, unsweetened
     quantity: 120
     unit: ml
@@ -173,7 +175,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

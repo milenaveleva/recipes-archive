@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 86 g chickpeas, dry
     group: Salad base
     quantity: 86
@@ -37,6 +38,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 200 g cherry tomatoes
     group: Salad base
     quantity: 200
@@ -172,8 +174,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48
     nr: 51.8
     lim: 3.8
@@ -198,6 +200,7 @@ nutrition:
     folate: 65
     vitC: 61
     thiamin: 48
+    niacin: 39
     iron: 37
     vitE: 36
     zinc: 34

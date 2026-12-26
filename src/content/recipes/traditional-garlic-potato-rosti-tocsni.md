@@ -148,6 +148,7 @@ nutrition:
     vitB6: 50
     copper: 47
     vitC: 44
+    niacin: 37
     vitE: 28
     selenium: 27
     potassium: 26

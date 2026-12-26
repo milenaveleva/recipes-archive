@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 500 g potatoes
     group: Ingredients
     quantity: 500
@@ -170,7 +171,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 59.1
     nr: 62.3
     lim: 3.2
@@ -196,6 +197,7 @@ nutrition:
     vitB6: 67
     folate: 52
     potassium: 45
+    niacin: 44
     vitE: 39
     pantothenicAcid: 38
     iron: 38

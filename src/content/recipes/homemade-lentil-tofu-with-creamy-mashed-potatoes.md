@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp rapeseed or sunflower oil
     group: For the tofu
     quantity: 2
@@ -47,6 +48,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 200 g pickled gherkins
     group: For the tartare sauce
     quantity: 200
@@ -185,9 +187,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.9
-    nr: 43.7
-    lim: 5.8
+    nrf: 38.3
+    nr: 43.9
+    lim: 5.6
     penalties:
       satFat: 2.3
       freeSugar: 0
@@ -217,7 +219,6 @@ nutrition:
     zinc: 24
     folate: 22
     vitE: 21
-    niacin: 21
     riboflavin: 18
     pantothenicAcid: 17
     vitB12: 12
@@ -231,24 +232,24 @@ nutrition:
       - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.989
-    estimatedShare: 0.476
+    load: 6.75
+    estimatedShare: 0.547
     ratios:
-      oligos: 5.989
+      oligos: 6.75
       fructose: 0.141
       polyols: 0.024
       lactose: 0.978
     perServing:
-      fructan_g: 0.942
-      gos_g: 0.499
+      fructan_g: 1.024
+      gos_g: 0.645
       excessFructose_g: 0.021
       lactose_g: 0.978
       sorbitol_g: 0
       mannitol_g: 0.005
-      total_g: 2.445
+      total_g: 2.673
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -135,6 +135,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: To serve
     quantity: 20

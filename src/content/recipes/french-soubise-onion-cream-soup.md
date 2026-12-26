@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2¾ tbsp extra virgin olive oil
     group: Ingredients
     quantity: 2.75
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable stock
     group: Ingredients
     quantity: 1000
@@ -54,6 +56,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Ingredients
     quantity: 150
@@ -64,6 +67,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground white pepper
     group: Seasoning
     quantity: 1
@@ -74,6 +78,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground nutmeg
     group: Seasoning
     quantity: 1
@@ -84,6 +89,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp chives, fresh
     group: To serve
     quantity: 1
@@ -126,8 +132,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20
     nr: 34.8
     lim: 14.8
@@ -158,8 +164,12 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 76.1
-    ultraProcessedPct: 19.8
-    band: minimally-processed
+    ultraProcessedPct: 23.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

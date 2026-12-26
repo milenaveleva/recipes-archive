@@ -104,8 +104,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.5
     nr: 35.5
     lim: 11
@@ -140,7 +140,7 @@ nutrition:
     phosphorus: 13
     copper: 10
   processing:
-    minimallyProcessedPct: 28.4
+    minimallyProcessedPct: 28.5
     ultraProcessedPct: 65.3
     band: highly-processed
     containsUltraProcessed: true

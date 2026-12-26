@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1393
+    energyKcal: 325
+    energyKj: 1358
     protein_g: 19.5
     fat_g: 14.2
     satFat_g: 2.6
@@ -108,21 +108,21 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 36.7
-    nr: 51.2
-    lim: 14.6
+    nrf: 40.2
+    nr: 53
+    lim: 12.8
     penalties:
       satFat: 4
       freeSugar: 5.9
@@ -142,20 +142,19 @@ nutrition:
     copper: 51
     calcium: 47
     selenium: 43
+    niacin: 35
     riboflavin: 28
     thiamin: 27
     magnesium: 22
     phosphorus: 21
     zinc: 21
-    iron: 20
-    zinc: 19
+    iron: 19
     vitE: 15
-    riboflavin: 15
     folate: 13
     vitB6: 12
   processing:
-    minimallyProcessedPct: 32.3
-    ultraProcessedPct: 37.4
+    minimallyProcessedPct: 30.6
+    ultraProcessedPct: 31.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,7 +183,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

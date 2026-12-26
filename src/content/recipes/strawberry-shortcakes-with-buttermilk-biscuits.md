@@ -174,12 +174,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.8
     nr: 34.6
     lim: 14.8
@@ -203,16 +203,19 @@ nutrition:
     vitE: 30
     phosphorus: 26
     copper: 17
+    niacin: 16
     vitB6: 15
     calcium: 12
     magnesium: 12
-    niacin: 11
     pantothenicAcid: 11
     thiamin: 10
   processing:
     minimallyProcessedPct: 79.1
-    ultraProcessedPct: 20.9
-    band: minimally-processed
+    ultraProcessedPct: 19
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

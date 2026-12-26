@@ -69,6 +69,7 @@ ingredients:
     fdcId: 91000076
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp whole-wheat semolina
     group: Quark dumplings
     quantity: 3
@@ -79,6 +80,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 egg
     group: Quark dumplings
     quantity: 1
@@ -87,6 +89,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g basil, fresh
     group: Quark dumplings
     quantity: 15
@@ -97,6 +100,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp honey, for the dumplings
     group: Quark dumplings
     quantity: 2
@@ -108,6 +112,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 286

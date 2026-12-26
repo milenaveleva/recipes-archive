@@ -164,7 +164,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 112.4
     nr: 121.8
     lim: 9.4
@@ -190,6 +190,7 @@ nutrition:
     vitE: 42
     riboflavin: 39
     manganese: 39
+    niacin: 32
     pantothenicAcid: 32
     selenium: 31
     choline: 28

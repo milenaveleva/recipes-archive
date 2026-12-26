@@ -28,6 +28,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 2 fennel bulbs
     group: For the curry base
     quantity: 2
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 169385
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: For the curry base
     quantity: 400
@@ -46,6 +48,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: For the curry base
     quantity: 400
@@ -55,6 +58,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red onion
     group: For the curry base
     quantity: 1
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     group: For the curry base
     quantity: 3
@@ -72,6 +77,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g fresh ginger
     group: For the curry base
     quantity: 20
@@ -81,6 +87,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and fat
     quantity: 2
@@ -100,6 +107,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     group: Spices and fat
     quantity: 1
@@ -110,6 +118,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground turmeric
     group: Spices and fat
     quantity: 0.5
@@ -120,6 +129,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -130,6 +140,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bunch fresh coriander (cilantro)
     group: For serving
     quantity: 1
@@ -180,8 +191,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.6
     nr: 39.1
     lim: 8.5
@@ -221,8 +232,11 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 83.7
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 11.6
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

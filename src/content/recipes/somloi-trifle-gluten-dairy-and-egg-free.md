@@ -142,6 +142,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 229
@@ -163,9 +164,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 57
   nutriScore:
-    grade: D
-    points: 13
-    category: general
+    grade: C
+    points: 9
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:

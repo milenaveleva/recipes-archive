@@ -106,6 +106,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 20 g rocket
     group: Main ingredients
     quantity: 20

@@ -87,8 +87,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 8.2
     nr: 32
     lim: 23.8
@@ -110,6 +110,7 @@ nutrition:
     vitB12: 27
     riboflavin: 23
     calcium: 23
+    niacin: 19
     vitE: 18
     pantothenicAcid: 17
     vitB6: 16

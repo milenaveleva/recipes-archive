@@ -169,8 +169,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 46.9
+    nrf: 40.1
+    nr: 47.3
     lim: 7.2
     penalties:
       satFat: 5.6
@@ -190,12 +190,11 @@ nutrition:
     vitC: 74
     vitK: 74
     vitB6: 31
+    vitE: 30
     pantothenicAcid: 30
-    vitE: 28
     copper: 27
     folate: 26
     riboflavin: 25
-    vitE: 24
     niacin: 24
     manganese: 23
     potassium: 21
@@ -209,7 +208,7 @@ nutrition:
     zinc: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 62.9
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -105,6 +105,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 150 g red grapes
     quantity: 150
     unit: g
@@ -115,8 +116,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1110
+    energyKcal: 266
+    energyKj: 1114
     protein_g: 5.1
     fat_g: 7.2
     satFat_g: 1.2
@@ -135,7 +136,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -145,14 +146,14 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 2
-    band: poor
-    nrf: 18.1
-    nr: 22.6
-    lim: 4.4
+    score: 5
+    band: moderate
+    nrf: 17.8
+    nr: 22.5
+    lim: 4.6
     penalties:
-      satFat: 2.4
-      freeSugar: 1.9
+      satFat: 2.3
+      freeSugar: 2.1
       sodium: 0.2
     coverage: 1
     energySources:

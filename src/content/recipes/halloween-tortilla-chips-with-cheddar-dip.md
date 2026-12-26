@@ -147,8 +147,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.3
     nr: 35.1
     lim: 19.8
@@ -176,15 +176,18 @@ nutrition:
     zinc: 21
     folate: 19
     copper: 19
-    niacin: 17
     vitE: 15
     magnesium: 14
     vitA: 13
     vitB6: 11
   processing:
     minimallyProcessedPct: 17.3
-    ultraProcessedPct: 4.9
-    band: moderately-processed
+    ultraProcessedPct: 77.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

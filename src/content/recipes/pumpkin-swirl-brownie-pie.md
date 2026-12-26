@@ -104,6 +104,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: baked
+    liquid: kept
   - raw: 244 g canned pumpkin purée
     group: Pumpkin Filling
     quantity: 244
@@ -200,7 +201,7 @@ nutrition:
     satFat_g: 5.6
     carbs_g: 47
     fiber_g: 2.2
-    sugar_g: 20.8
+    sugar_g: 34.4
     sodium_mg: 43
     availableCarb_g: 44.8
   glycemic:
@@ -213,25 +214,25 @@ nutrition:
     measuredGiPct: 25
   nutriScore:
     grade: D
-    points: 12
+    points: 18
     category: general
     version: "2023"
-    coverage: 0.75
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 2.7
-    nr: 22.3
-    lim: 19.6
+    nrf: -1.6
+    nr: 22.6
+    lim: 24.2
     penalties:
       satFat: 7.6
-      freeSugar: 11.4
+      freeSugar: 16
       sodium: 0.5
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "semisweet chocolate"
         pct: 37

@@ -112,7 +112,7 @@ nutrition:
     fiber_g: 15.7
     sugar_g: 76.7
     sodium_mg: 342
-    availableCarb_g: 133.5
+    availableCarb_g: 133.4
   glycemic:
     gi: 60
     gl: 80
@@ -132,8 +132,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.5
     nr: 23.6
     lim: 17.2
@@ -159,6 +159,7 @@ nutrition:
     selenium: 68
     magnesium: 67
     iron: 63
+    niacin: 55
     zinc: 55
     thiamin: 36
     riboflavin: 33
@@ -173,8 +174,12 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 74.5
-    ultraProcessedPct: 18.1
-    band: minimally-processed
+    ultraProcessedPct: 25.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "apricot jam"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

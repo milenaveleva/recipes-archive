@@ -121,9 +121,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.8
-    nr: 55.5
-    lim: 22.7
+    nrf: 35.9
+    nr: 55.9
+    lim: 20
     penalties:
       satFat: 13
       freeSugar: 0.8
@@ -151,7 +151,7 @@ nutrition:
     choline: 52
     vitA: 50
     pantothenicAcid: 43
-    vitE: 40
+    vitE: 41
     vitK: 39
     copper: 34
     thiamin: 31
@@ -163,7 +163,7 @@ nutrition:
     vitD: 12
   processing:
     minimallyProcessedPct: 32.9
-    ultraProcessedPct: 25.4
+    ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

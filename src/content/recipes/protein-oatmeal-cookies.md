@@ -38,6 +38,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 160 g rolled oats
     group: Dry Ingredients
     quantity: 160
@@ -98,6 +99,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 120 g tahini
     group: Wet Ingredients
     quantity: 120
@@ -198,7 +200,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 10
+    points: 8
     category: general
     version: "2023"
     coverage: 1

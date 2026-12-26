@@ -179,7 +179,7 @@ nutrition:
     aromaticAdjustment: -0.012
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 59.1
     nr: 69.1
     lim: 10.1
@@ -207,11 +207,12 @@ nutrition:
     vitA: 19
     riboflavin: 14
     iron: 14
+    niacin: 13
     folate: 13
     magnesium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 85.8
+    minimallyProcessedPct: 86.7
     ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true

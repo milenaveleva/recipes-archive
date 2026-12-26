@@ -45,6 +45,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 87 g red kidney beans, dry
     group: Ingredients
     quantity: 87
@@ -56,6 +57,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 100 g frozen sweetcorn
     group: Ingredients
     quantity: 100
@@ -134,6 +136,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -166,7 +169,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1

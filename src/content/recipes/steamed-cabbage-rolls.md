@@ -116,6 +116,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 50 g sugar snap peas, finely chopped
     group: Rolls
     quantity: 50
@@ -208,7 +209,7 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 1

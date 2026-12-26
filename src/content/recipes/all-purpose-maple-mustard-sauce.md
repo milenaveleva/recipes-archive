@@ -50,12 +50,12 @@ nutrition:
     fat_g: 1.6
     satFat_g: 0.1
     carbs_g: 14.2
-    fiber_g: 0.3
+    fiber_g: 0.7
     sugar_g: 12.7
     sodium_mg: 296
-    availableCarb_g: 13.9
+    availableCarb_g: 13.6
   glycemic:
-    gi: 53
+    gi: 54
     gl: 7
     giBand: low
     glBand: low
@@ -69,20 +69,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -29.4
-    nr: 21.6
+    nrf: -26.8
+    nr: 24.2
     lim: 51
     penalties:
       satFat: 0.9
       freeSugar: 32.9
       sodium: 17.3
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "maple syrup"
         pct: 71
@@ -91,12 +91,12 @@ nutrition:
       - name: "wholegrain mustard"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 29
     riboflavin: 20
   processing:
-    minimallyProcessedPct: 74.9
+    minimallyProcessedPct: 70.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

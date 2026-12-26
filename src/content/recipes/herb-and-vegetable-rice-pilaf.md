@@ -87,6 +87,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 690 ml vegetable stock
     quantity: 690
     unit: ml

@@ -109,6 +109,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 394
@@ -140,10 +141,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 28.8
-    nr: 36.7
+    score: 5
+    band: moderate
+    nrf: 29.2
+    nr: 37.1
     lim: 7.9
     penalties:
       satFat: 3.5
@@ -165,12 +166,12 @@ nutrition:
     vitE: 27
     magnesium: 25
     thiamin: 22
+    niacin: 22
     phosphorus: 21
     zinc: 21
     selenium: 20
     calcium: 17
     iron: 16
-    niacin: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

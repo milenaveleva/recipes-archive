@@ -85,6 +85,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 100 g dried beans, as baking weights
     group: Pastry
     quantity: 100
@@ -213,10 +214,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 19.9
-    nr: 33.6
+    score: 5
+    band: moderate
+    nrf: 20
+    nr: 33.8
     lim: 13.8
     penalties:
       satFat: 7.5

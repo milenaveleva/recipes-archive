@@ -244,7 +244,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -253,8 +253,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.7
     nr: 24.6
     lim: 12.9
@@ -282,7 +282,6 @@ nutrition:
     magnesium: 16
     phosphorus: 15
     zinc: 15
-    niacin: 14
     iron: 11
     riboflavin: 10
     pantothenicAcid: 10

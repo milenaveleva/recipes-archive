@@ -184,6 +184,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1/8 tsp vanilla extract
     group: Glaze
     quantity: 0.125
@@ -196,15 +197,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1346
-    protein_g: 4.6
+    energyKcal: 381
+    energyKj: 1594
+    protein_g: 4.5
     fat_g: 14.8
     satFat_g: 2.2
     carbs_g: 59
     fiber_g: 2.2
     sugar_g: 38.3
-    sodium_mg: 102
+    sodium_mg: 101
     availableCarb_g: 56.8
   glycemic:
     gi: 65
@@ -216,21 +217,21 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 1
     band: poor
-    nrf: 4.2
-    nr: 23.1
-    lim: 19
+    nrf: -4.1
+    nr: 19.2
+    lim: 23.2
     penalties:
       satFat: 2.9
       freeSugar: 19.2
@@ -246,21 +247,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 50
+    manganese: 49
     vitE: 29
-    copper: 15
+    niacin: 14
+    copper: 14
     phosphorus: 13
     riboflavin: 11
     vitB6: 11
     magnesium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "buttermilk"
+      - "lactose-free buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

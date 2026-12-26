@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: salmon fillets (about 200 g each)
     item: salmon fillets
     note: about 200 g each
@@ -174,8 +175,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.5
     nr: 35.1
     lim: 9.6
@@ -198,7 +199,6 @@ nutrition:
     niacin: 123
     manganese: 109
     vitB12: 108
-    niacin: 84
     vitE: 50
     vitB6: 50
     copper: 50

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172688
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable stock
     group: Soup base
     quantity: 1
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Soup base
     quantity: 1
@@ -51,6 +53,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g plant-based sour cream
     group: Soup base
     quantity: 150
@@ -60,6 +63,7 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 eggs
     group: Soup base
     quantity: 2
@@ -68,6 +72,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Pantry and spices
     quantity: 2
@@ -108,6 +113,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -118,6 +124,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: To serve
     quantity: 20
@@ -160,8 +167,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29
     nr: 48
     lim: 19
@@ -187,7 +194,6 @@ nutrition:
     copper: 33
     thiamin: 32
     vitE: 27
-    niacin: 25
     riboflavin: 24
     pantothenicAcid: 21
     phosphorus: 21

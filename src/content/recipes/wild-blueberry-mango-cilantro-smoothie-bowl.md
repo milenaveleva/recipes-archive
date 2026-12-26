@@ -95,6 +95,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 banana, sliced, for topping (optional)
     quantity: 1
     item: banana, sliced, for topping

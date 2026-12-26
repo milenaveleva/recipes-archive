@@ -45,6 +45,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp ground cumin
     group: Refried beans
     quantity: 1
@@ -76,6 +77,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 large avocados
     group: Guacamole
     quantity: 2
@@ -236,6 +238,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 70 g raw cashews, soaked
     group: Queso
     quantity: 70
@@ -387,7 +390,7 @@ nutrition:
     measuredGiPct: 23
   nutriScore:
     grade: A
-    points: -6
+    points: -2
     category: general
     version: "2023"
     coverage: 1

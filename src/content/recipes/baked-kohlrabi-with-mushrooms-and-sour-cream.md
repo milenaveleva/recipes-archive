@@ -42,6 +42,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Base
     quantity: 1
@@ -169,8 +170,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48
     nr: 58
     lim: 9.9

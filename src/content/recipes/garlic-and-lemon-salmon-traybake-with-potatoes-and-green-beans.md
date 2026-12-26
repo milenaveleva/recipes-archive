@@ -146,8 +146,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43
-    nr: 49.7
+    nrf: 43.1
+    nr: 49.8
     lim: 6.7
     penalties:
       satFat: 5.7
@@ -171,7 +171,7 @@ nutrition:
     selenium: 68
     vitD: 66
     vitC: 51
-    vitE: 49
+    vitE: 50
     pantothenicAcid: 48
     thiamin: 38
     phosphorus: 38

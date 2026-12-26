@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 60 g whole-wheat flour
     quantity: 60
     unit: g
@@ -102,7 +103,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -5
+    points: -8
     category: general
     version: "2023"
     coverage: 1

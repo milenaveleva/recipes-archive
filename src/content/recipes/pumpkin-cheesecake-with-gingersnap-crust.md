@@ -166,16 +166,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -5.2
-    nr: 22.3
+    nrf: -4.9
+    nr: 22.6
     lim: 27.5
     penalties:
       satFat: 19.1
       freeSugar: 5.4
       sodium: 3
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
         pct: 57
@@ -190,9 +190,14 @@ nutrition:
     selenium: 16
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 35.8
-    ultraProcessedPct: 1.8
-    band: moderately-processed
+    minimallyProcessedPct: 20.6
+    ultraProcessedPct: 74.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gingersnap cookies"
+      - "lactose-free cream cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

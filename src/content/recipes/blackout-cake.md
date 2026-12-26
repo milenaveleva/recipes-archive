@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml oat milk, unsweetened
     group: Pudding
     quantity: 480
@@ -145,6 +146,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 165 ml canola oil
     group: Cake
     quantity: 165
@@ -197,12 +199,12 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 16
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
@@ -231,12 +233,12 @@ nutrition:
     magnesium: 17
     vitE: 16
     zinc: 15
-    niacin: 14
+    niacin: 13
     iron: 13
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 92.2
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 92.3
+    ultraProcessedPct: 4.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

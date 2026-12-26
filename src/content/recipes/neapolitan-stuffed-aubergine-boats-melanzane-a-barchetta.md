@@ -161,8 +161,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 59.4
+    nrf: 40.7
+    nr: 60.1
     lim: 19.3
     penalties:
       satFat: 11.4
@@ -183,11 +183,10 @@ nutrition:
     copper: 40
     niacin: 36
     vitK: 31
+    vitE: 29
     riboflavin: 27
     calcium: 27
-    vitE: 26
     vitC: 25
-    vitE: 24
     phosphorus: 24
     pantothenicAcid: 22
     vitB6: 22

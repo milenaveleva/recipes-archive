@@ -102,6 +102,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 3 tbsp honey
     group: Ingredients
     quantity: 3
@@ -151,6 +152,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 787
@@ -173,7 +175,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1

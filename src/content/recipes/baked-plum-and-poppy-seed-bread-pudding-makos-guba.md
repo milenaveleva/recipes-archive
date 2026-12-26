@@ -141,8 +141,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.3
     nr: 43.2
     lim: 11.9
@@ -178,9 +178,12 @@ nutrition:
     vitB6: 11
     folate: 11
   processing:
-    minimallyProcessedPct: 91.1
-    ultraProcessedPct: 8.9
-    band: minimally-processed
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 26.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat bread rolls"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

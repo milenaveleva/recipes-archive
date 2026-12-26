@@ -66,6 +66,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: raw
+    liquid: kept
   - raw: 2 tsp spirulina powder
     quantity: 2
     unit: tsp
@@ -127,7 +128,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: beverage
     version: "2023"
     coverage: 1

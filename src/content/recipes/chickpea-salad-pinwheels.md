@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 55 g red onion, finely chopped
     group: Chickpea salad
     quantity: 55
@@ -134,10 +135,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 26.7
-    nr: 32.4
+    score: 6
+    band: moderate
+    nrf: 30.3
+    nr: 36
     lim: 5.7
     penalties:
       satFat: 3.1

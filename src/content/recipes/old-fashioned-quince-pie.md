@@ -137,7 +137,7 @@ nutrition:
     satFat_g: 4
     carbs_g: 96.2
     fiber_g: 15.4
-    sugar_g: 38.8
+    sugar_g: 38.9
     sodium_mg: 142
     availableCarb_g: 80.9
   glycemic:
@@ -150,7 +150,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -159,11 +159,11 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 23.9
+    score: 5
+    band: moderate
+    nrf: 24
     nr: 35.4
-    lim: 11.4
+    lim: 11.3
     penalties:
       satFat: 3.1
       freeSugar: 7.3
@@ -182,6 +182,7 @@ nutrition:
     manganese: 104
     copper: 56
     vitE: 50
+    niacin: 38
     selenium: 36
     phosphorus: 34
     vitC: 29

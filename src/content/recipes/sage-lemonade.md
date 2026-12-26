@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ cup raw honey
     group: Sage syrup
     quantity: 0.5
@@ -64,6 +65,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 cup ice cubes
     group: Lemonade
     quantity: 1
@@ -74,6 +76,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 4 lemon slices, to serve
     group: Lemonade
     quantity: 4
@@ -106,7 +109,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: E
-    points: 14
+    points: 15
     category: beverage
     version: "2023"
     coverage: 1

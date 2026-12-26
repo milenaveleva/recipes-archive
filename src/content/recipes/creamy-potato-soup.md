@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 carrots
     quantity: 3
     item: carrots
@@ -30,6 +31,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     quantity: 1.5
     unit: tbsp
@@ -54,6 +56,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 100 g celeriac
     quantity: 100
     unit: g
@@ -62,6 +65,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh
     quantity: 15
     unit: g
@@ -81,6 +85,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 214
@@ -140,7 +145,6 @@ nutrition:
     potassium: 20
     niacin: 19
     manganese: 15
-    niacin: 14
     vitE: 13
     magnesium: 13
     thiamin: 12

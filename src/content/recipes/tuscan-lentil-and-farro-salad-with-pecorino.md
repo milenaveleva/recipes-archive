@@ -25,6 +25,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g brown lentils, dry
     group: Main ingredients
     quantity: 150
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g sun-dried tomatoes in oil, drained
     group: Main ingredients
     quantity: 100
@@ -181,7 +183,6 @@ nutrition:
     vitE: 61
     vitK: 60
     magnesium: 55
-    niacin: 53
     iron: 51
     phosphorus: 50
     pantothenicAcid: 41

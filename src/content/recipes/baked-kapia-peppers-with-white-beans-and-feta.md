@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 400 g canned chopped tomatoes
     group: Main ingredients
     quantity: 400
@@ -141,8 +142,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 97.8
     nr: 117
     lim: 19.2
@@ -168,6 +169,7 @@ nutrition:
     manganese: 48
     riboflavin: 47
     vitE: 41
+    niacin: 39
     folate: 37
     vitA: 33
     thiamin: 26

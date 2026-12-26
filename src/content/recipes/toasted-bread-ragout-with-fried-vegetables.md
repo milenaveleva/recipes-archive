@@ -93,6 +93,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: To serve
     quantity: 20
@@ -145,7 +146,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 66.4
     nr: 76.4
     lim: 10
@@ -172,7 +173,6 @@ nutrition:
     copper: 64
     thiamin: 62
     vitE: 59
-    niacin: 55
     vitB6: 43
     magnesium: 39
     phosphorus: 36

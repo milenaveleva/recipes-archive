@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp sugar
     group: Rice
     quantity: 2
@@ -153,12 +154,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.5
     nr: 36.4
     lim: 9.9
@@ -166,7 +167,7 @@ nutrition:
       satFat: 3.1
       freeSugar: 1.7
       sodium: 5.1
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "brown rice"
         pct: 57
@@ -176,6 +177,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 148
+    niacin: 50
     magnesium: 39
     copper: 32
     vitB6: 30

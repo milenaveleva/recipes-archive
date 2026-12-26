@@ -219,13 +219,13 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.3
     nr: 26
     lim: 19.8
@@ -251,7 +251,7 @@ nutrition:
     vitE: 11
   processing:
     minimallyProcessedPct: 76.9
-    ultraProcessedPct: 6.6
+    ultraProcessedPct: 3.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

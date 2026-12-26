@@ -41,6 +41,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 onion
     quantity: 1
     item: onion

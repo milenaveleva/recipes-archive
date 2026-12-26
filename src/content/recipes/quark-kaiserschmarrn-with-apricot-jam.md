@@ -138,8 +138,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 4.5
     nr: 24.2
     lim: 19.8

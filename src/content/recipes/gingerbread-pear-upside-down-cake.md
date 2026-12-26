@@ -146,6 +146,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 1/2 tsp ground cinnamon
     group: Cake
     quantity: 1.5
@@ -218,7 +219,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -3.4
     nr: 20
@@ -240,8 +241,8 @@ nutrition:
   micronutrients:
     manganese: 29
   processing:
-    minimallyProcessedPct: 94.7
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

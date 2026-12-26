@@ -76,8 +76,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 127
-    energyKj: 531
+    energyKcal: 126
+    energyKj: 525
     protein_g: 1.9
     fat_g: 11.6
     satFat_g: 1.6
@@ -106,15 +106,15 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 1
-    band: poor
-    nrf: 7.7
-    nr: 24.8
-    lim: 17.1
+    score: 4
+    band: low
+    nrf: 8.9
+    nr: 25.2
+    lim: 16.4
     penalties:
       satFat: 6.4
-      freeSugar: 3
-      sodium: 7.7
+      freeSugar: 2.1
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -129,7 +129,7 @@ nutrition:
     thiamin: 33
     vitE: 17
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 95
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

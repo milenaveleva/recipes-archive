@@ -24,6 +24,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 cup diced onion
     quantity: 1
     unit: cup

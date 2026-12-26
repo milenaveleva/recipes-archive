@@ -86,9 +86,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 429
-    protein_g: 1.7
+    energyKcal: 122
+    energyKj: 510
+    protein_g: 1.6
     fat_g: 4.5
     satFat_g: 1.6
     carbs_g: 19.1
@@ -106,20 +106,20 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: E
-    points: 23
+    points: 22
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 0.1
-    nr: 23.8
-    lim: 23.7
+    nrf: -7.9
+    nr: 19.6
+    lim: 27.4
     penalties:
       satFat: 6.6
       freeSugar: 19.9
@@ -168,6 +168,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

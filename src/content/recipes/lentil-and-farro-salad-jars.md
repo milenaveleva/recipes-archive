@@ -26,6 +26,7 @@ ingredients:
     fdcId: 84005178
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 pinch paprika
     quantity: 1
     unit: pinch
@@ -62,6 +63,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 ml lemon juice
     quantity: 60
     unit: ml
@@ -201,7 +203,7 @@ nutrition:
     aromaticAdjustment: -0.009
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50.8
     nr: 54.9
     lim: 4.1
@@ -239,7 +241,7 @@ nutrition:
     riboflavin: 17
     vitA: 13
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

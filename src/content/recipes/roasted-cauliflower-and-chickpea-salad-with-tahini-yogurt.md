@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 3 tbsp extra virgin olive oil
     group: Ingredients
     quantity: 3
@@ -148,6 +149,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 453
@@ -181,9 +183,9 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
-    nrf: 56.6
-    nr: 61.1
+    band: moderate
+    nrf: 57.3
+    nr: 61.9
     lim: 4.5
     penalties:
       satFat: 4

@@ -72,6 +72,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 1 pinch ground nutmeg
     group: Main ingredients
     quantity: 1
@@ -123,8 +124,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48
     nr: 64.6
     lim: 16.6

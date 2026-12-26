@@ -59,6 +59,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp extra virgin olive oil
     group: Main ingredients
     quantity: 4
@@ -137,8 +138,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.4
     nr: 33
     lim: 4.6
@@ -161,9 +162,9 @@ nutrition:
     selenium: 123
     vitK: 61
     copper: 56
+    niacin: 48
     vitE: 37
     vitB6: 31
-    niacin: 30
     phosphorus: 29
     zinc: 28
     magnesium: 26

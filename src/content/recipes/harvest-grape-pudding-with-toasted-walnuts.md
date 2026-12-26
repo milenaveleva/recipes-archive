@@ -45,6 +45,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g honey
     group: Grape pudding
     quantity: 60
@@ -140,8 +141,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.9
     nr: 16.1
     lim: 10.2

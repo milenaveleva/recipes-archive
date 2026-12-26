@@ -95,6 +95,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 cup zucchini, chopped
     group: Vegetables and pasta
     quantity: 1
@@ -169,6 +170,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 basil leaves, chopped, to serve, fresh, optional
     group: Vegetables and pasta
     quantity: 2

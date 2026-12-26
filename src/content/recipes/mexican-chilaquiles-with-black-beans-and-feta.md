@@ -88,6 +88,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 100 g feta
     group: To serve and fresh toppings
     quantity: 100
@@ -169,9 +170,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.1
-    nr: 50.9
-    lim: 12.8
+    nrf: 38.3
+    nr: 51.1
+    lim: 12.9
     penalties:
       satFat: 6.8
       freeSugar: 0.2
@@ -204,7 +205,6 @@ nutrition:
     vitE: 17
     iron: 17
     potassium: 15
-    niacin: 13
     pantothenicAcid: 13
     vitA: 10
   processing:

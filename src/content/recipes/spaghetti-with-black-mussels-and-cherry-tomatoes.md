@@ -36,6 +36,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 180 g cherry tomatoes
     quantity: 180
     unit: g

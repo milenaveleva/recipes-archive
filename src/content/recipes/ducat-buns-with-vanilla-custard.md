@@ -137,8 +137,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.6
     nr: 29.2
     lim: 9.6
@@ -168,7 +168,6 @@ nutrition:
     zinc: 80
     magnesium: 68
     pantothenicAcid: 63
-    niacin: 58
     iron: 55
     folate: 54
     riboflavin: 53
@@ -181,8 +180,11 @@ nutrition:
     calcium: 15
   processing:
     minimallyProcessedPct: 78.2
-    ultraProcessedPct: 21.8
-    band: minimally-processed
+    ultraProcessedPct: 19.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

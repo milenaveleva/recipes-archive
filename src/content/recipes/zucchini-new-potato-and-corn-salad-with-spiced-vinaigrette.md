@@ -158,8 +158,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30
     nr: 49.5
     lim: 19.5
@@ -189,7 +189,6 @@ nutrition:
     potassium: 23
     folate: 22
     vitE: 20
-    niacin: 20
     zinc: 20
     pantothenicAcid: 17
     magnesium: 17
@@ -200,7 +199,7 @@ nutrition:
     selenium: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 72
+    minimallyProcessedPct: 72.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

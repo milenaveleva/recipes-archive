@@ -62,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp lemon juice
     group: For the soup
     quantity: 1.5
@@ -72,6 +73,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable broth
     group: For the soup
     quantity: 1000
@@ -82,6 +84,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 5 g thyme sprigs, fresh
     group: For the soup
     quantity: 5
@@ -112,6 +115,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh
     group: For the soup
     quantity: 15
@@ -163,8 +167,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.6
     nr: 37.8
     lim: 16.2
@@ -202,8 +206,11 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 53.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 3.8
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

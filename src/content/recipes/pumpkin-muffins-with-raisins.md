@@ -31,6 +31,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 120 ml oat milk, unsweetened
     quantity: 120
     unit: ml
@@ -176,8 +177,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.1
     nr: 28
     lim: 13.9
@@ -200,9 +201,10 @@ nutrition:
     vitE: 19
     vitA: 17
     riboflavin: 11
+    niacin: 11
   processing:
     minimallyProcessedPct: 88.3
-    ultraProcessedPct: 1.3
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -42,6 +42,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 clove garlic
     quantity: 1
     unit: clove
@@ -67,6 +68,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: ½ tsp paprika
     group: Toppings
     quantity: 0.5
@@ -180,7 +182,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -7
+    points: -6
     category: general
     version: "2023"
     coverage: 1

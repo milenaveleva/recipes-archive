@@ -36,7 +36,7 @@ export interface DraftIngredient {
   starchForm?: 'dough';
   /** The fruit or vegetable is blended or juiced (re-classifies its sugars as free). */
   prep?: Prep;
-  /** Cooking water kept in the dish or poured off (FODMAP retention). */
+  /** The line's cooking liquid is eaten with it (`kept`) or poured off (`drained`). */
   liquid?: 'kept' | 'drained';
   /** The pulse was bought canned (stored as its dry equivalent; FODMAP retention). */
   canned?: boolean;
@@ -58,11 +58,13 @@ export interface DraftNutrition {
     measuredGiPct?: number;
   };
   nutriScore?: {
-    grade: 'A' | 'B' | 'C' | 'D' | 'E';
-    points: number;
-    version?: string;
+    /** Absent when `withheld`: too little of the dish reports the profiling nutrients. */
+    grade?: 'A' | 'B' | 'C' | 'D' | 'E';
+    points?: number;
+    withheld?: boolean;
     category?: 'general' | 'beverage' | 'fat-oil-nut-seed';
-    /** Retained scoring inputs — persisted so an edit recomputes the same grade. */
+    version?: string;
+    /** Derived flags that shaped the grade (nutriscoreDish.ts). */
     nnsPresent?: boolean;
     isWater?: boolean;
     isCheese?: boolean;
@@ -132,6 +134,8 @@ export interface RecipeDraft {
   cuisine?: string;
   course?: string;
   category?: string;
+  /** Nutri-Score category override; absent = derived from the course and ingredients. */
+  nutriCategory?: 'general' | 'beverage' | 'fat-oil-nut-seed';
   lists?: string[];
   ingredients: DraftIngredient[];
   instructions: string[];
@@ -241,6 +245,7 @@ export function toRecipeMarkdown(draft: RecipeDraft): string {
     cuisine: draft.cuisine,
     course: draft.course,
     category: draft.category,
+    nutriCategory: draft.nutriCategory,
     lists: draft.lists,
     ingredients: draft.ingredients.map(cleanIngredient),
     nutrition: draft.nutrition,

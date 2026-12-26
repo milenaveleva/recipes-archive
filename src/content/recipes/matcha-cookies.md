@@ -133,8 +133,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 21
     category: general
     version: "2023"
     coverage: 1
@@ -172,7 +172,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 80.1
     ultraProcessedPct: 19.9
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

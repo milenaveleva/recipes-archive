@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 1 cauliflower (about 600 g florets)
     group: Salad
     quantity: 1
@@ -154,9 +155,9 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
-    nrf: 53.2
-    nr: 58.5
+    band: moderate
+    nrf: 54.1
+    nr: 59.3
     lim: 5.3
     penalties:
       satFat: 3.9
@@ -177,8 +178,8 @@ nutrition:
     selenium: 123
     copper: 95
     vitC: 87
+    niacin: 73
     vitK: 52
-    niacin: 47
     magnesium: 47
     vitE: 44
     pantothenicAcid: 43

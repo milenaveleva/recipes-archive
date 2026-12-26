@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 86 g chickpeas, dry
     quantity: 86
     unit: g
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
     unit: tbsp
@@ -82,6 +84,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 can (400 g) diced tomatoes
     quantity: 400
     unit: g
@@ -90,6 +93,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ fennel bulb
     quantity: 0.5
     item: fennel bulb
@@ -97,6 +101,7 @@ ingredients:
     fdcId: 169385
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh
     quantity: 15
     unit: g
@@ -106,6 +111,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g basil leaves, fresh
     quantity: 10
     unit: g
@@ -115,6 +121,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.3 l vegetable broth
     quantity: 1.3
     unit: l
@@ -124,6 +131,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 50 g whole-wheat orzo, dry
     quantity: 50
     unit: g
@@ -133,6 +141,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 60 g curly kale
     quantity: 60
     unit: g
@@ -141,6 +150,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g grated Grana Padano, to serve
     quantity: 20
     unit: g
@@ -158,6 +168,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 428
@@ -185,16 +196,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
-    nrf: 43.2
-    nr: 58.3
-    lim: 15.2
+    nrf: 49.9
+    nr: 64.6
+    lim: 14.7
     penalties:
       satFat: 3.1
       freeSugar: 0.3
@@ -220,20 +231,19 @@ nutrition:
     vitB6: 31
     thiamin: 26
     potassium: 26
+    vitE: 25
     magnesium: 24
     selenium: 24
     iron: 23
-    vitE: 21
     zinc: 21
     riboflavin: 20
     phosphorus: 20
-    vitE: 19
     pantothenicAcid: 19
     calcium: 16
     choline: 10
   processing:
     minimallyProcessedPct: 87.6
-    ultraProcessedPct: 3.6
+    ultraProcessedPct: 3.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -243,21 +253,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.098
-    estimatedShare: 0.211
+    load: 11.185
+    estimatedShare: 0.218
     ratios:
-      oligos: 11.098
+      oligos: 11.185
       fructose: 0.07
       polyols: 1.329
       lactose: 0
     perServing:
-      fructan_g: 2.032
-      gos_g: 0.415
+      fructan_g: 2.053
+      gos_g: 0.419
       excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0.012
       mannitol_g: 0.266
-      total_g: 2.735
+      total_g: 2.762
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

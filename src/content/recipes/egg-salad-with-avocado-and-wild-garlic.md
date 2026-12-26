@@ -132,8 +132,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.1
     nr: 39.1
     lim: 12
@@ -165,9 +165,12 @@ nutrition:
     phosphorus: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 56.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 54.8
+    ultraProcessedPct: 3.2
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

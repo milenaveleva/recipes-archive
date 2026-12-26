@@ -62,14 +62,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 606
+    energyKcal: 158
+    energyKj: 661
     protein_g: 2.7
     fat_g: 10.4
     satFat_g: 2.6
     carbs_g: 16
     fiber_g: 1
-    sugar_g: 9
+    sugar_g: 13.3
     sodium_mg: 3
     availableCarb_g: 15.1
   glycemic:
@@ -82,25 +82,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: E
-    points: 21
+    points: 26
     category: general
     version: "2023"
-    coverage: 0.7
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 2.5
-    nr: 21.6
-    lim: 19.2
+    nrf: -3.9
+    nr: 19.8
+    lim: 23.8
     penalties:
       satFat: 8.2
-      freeSugar: 14.4
+      freeSugar: 15.5
       sodium: 0.1
-    coverage: 0.7
+    coverage: 1
     energySources:
       - name: "creamy peanut butter"
         pct: 39
@@ -109,13 +109,17 @@ nutrition:
       - name: "powdered sugar"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 11
     vitE: 10
   processing:
     minimallyProcessedPct: 72.9
     ultraProcessedPct: 27.1
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
@@ -140,7 +144,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

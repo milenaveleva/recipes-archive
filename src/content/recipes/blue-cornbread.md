@@ -79,8 +79,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 573
+    energyKcal: 140
+    energyKj: 586
     protein_g: 2.5
     fat_g: 6.9
     satFat_g: 1.1
@@ -99,7 +99,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -108,19 +108,19 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
-    nr: 29
-    lim: 9.6
+    score: 5
+    band: moderate
+    nrf: 17.9
+    nr: 28.4
+    lim: 10.4
     penalties:
-      satFat: 4.1
-      freeSugar: 1.4
-      sodium: 4.1
+      satFat: 4
+      freeSugar: 2.5
+      sodium: 4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 35
       - name: "fine stone-ground blue cornmeal"
         pct: 25
       - name: "brown rice flour"
@@ -133,7 +133,7 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 95.1
-    ultraProcessedPct: 4.9
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

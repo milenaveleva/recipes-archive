@@ -27,6 +27,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 86 g chickpeas, dry
     group: For the Sweet Potato Chickpea Grain Bowl
     quantity: 86
@@ -38,6 +39,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 medium sweet potatoes, cut into 1 cm pieces
     group: For the Sweet Potato Chickpea Grain Bowl
     quantity: 2
@@ -68,6 +70,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 140 g brown rice, dry
     group: For the Roasted Lentil and Carrot Grain Bowl
     quantity: 140
@@ -78,6 +81,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp olive oil
     group: For both grain bowls
     quantity: 1

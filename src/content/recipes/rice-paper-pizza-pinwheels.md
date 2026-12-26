@@ -85,7 +85,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -95,8 +95,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.1
     nr: 35.9
     lim: 20.9
@@ -120,7 +120,7 @@ nutrition:
     vitA: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 45.3
+    minimallyProcessedPct: 12.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

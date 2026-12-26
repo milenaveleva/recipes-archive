@@ -85,10 +85,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 22.6
-    nr: 28.2
+    score: 5
+    band: moderate
+    nrf: 23.7
+    nr: 29.3
     lim: 5.6
     penalties:
       satFat: 4.9
@@ -107,7 +107,7 @@ nutrition:
   micronutrients:
     manganese: 35
     copper: 16
-    vitE: 11
+    vitE: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

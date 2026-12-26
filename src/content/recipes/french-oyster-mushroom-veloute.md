@@ -51,6 +51,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Soup base
     quantity: 1
@@ -61,6 +62,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable stock
     group: Soup base
     quantity: 600
@@ -71,6 +73,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Soup base
     quantity: 150
@@ -81,6 +84,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme, fresh
     group: Soup base
     quantity: 4
@@ -91,6 +95,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2½ tbsp extra virgin olive oil
     group: Pantry
     quantity: 2.5
@@ -111,6 +116,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette (about 250 g)
     group: To serve
     quantity: 1
@@ -152,8 +158,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.2
     nr: 38.7
     lim: 12.5
@@ -190,7 +196,7 @@ nutrition:
     choline: 12
   processing:
     minimallyProcessedPct: 37.9
-    ultraProcessedPct: 16.5
+    ultraProcessedPct: 18.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

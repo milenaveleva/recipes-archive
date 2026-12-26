@@ -168,7 +168,7 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 71.2
-    ultraProcessedPct: 20.6
+    ultraProcessedPct: 20.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -93,6 +93,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 355
@@ -125,7 +126,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.7
     nr: 69
     lim: 12.3
@@ -156,6 +157,7 @@ nutrition:
     potassium: 23
     vitA: 18
     riboflavin: 18
+    niacin: 16
     iron: 15
     thiamin: 14
     phosphorus: 13

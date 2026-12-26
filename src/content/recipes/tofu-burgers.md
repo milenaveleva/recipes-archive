@@ -124,7 +124,7 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: A
-    points: -5
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -135,7 +135,7 @@ nutrition:
     aromaticAdjustment: -0.005
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.1
     nr: 62.9
     lim: 6.8

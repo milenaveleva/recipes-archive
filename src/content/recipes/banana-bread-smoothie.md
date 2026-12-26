@@ -142,6 +142,7 @@ nutrition:
     vitB6: 24
     manganese: 22
     magnesium: 21
+    niacin: 15
     potassium: 14
     copper: 13
     iron: 12

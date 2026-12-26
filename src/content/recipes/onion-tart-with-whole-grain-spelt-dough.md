@@ -94,6 +94,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 296
@@ -116,7 +117,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -150,6 +151,7 @@ nutrition:
     magnesium: 17
     vitK: 14
     vitE: 13
+    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -128,9 +128,9 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 21.4
+    score: 5
+    band: moderate
+    nrf: 21.5
     nr: 33.8
     lim: 12.4
     penalties:
@@ -153,6 +153,7 @@ nutrition:
     selenium: 104
     vitE: 83
     copper: 72
+    niacin: 69
     choline: 52
     phosphorus: 51
     zinc: 47
@@ -160,7 +161,6 @@ nutrition:
     thiamin: 44
     magnesium: 41
     pantothenicAcid: 38
-    niacin: 36
     iron: 35
     vitB12: 32
     vitB6: 27

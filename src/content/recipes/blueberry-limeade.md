@@ -41,6 +41,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 90 ml lime juice
     quantity: 90
     unit: ml
@@ -58,6 +59,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 lime, sliced, to garnish
     quantity: 1
     item: lime
@@ -94,7 +96,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
   balance:

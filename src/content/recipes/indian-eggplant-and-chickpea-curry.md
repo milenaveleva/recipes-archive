@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 400 g canned chopped tomatoes
     group: For the curry base
     quantity: 400
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml reduced-fat coconut milk
     group: For the curry base
     quantity: 200
@@ -54,6 +56,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: For the curry base
     quantity: 1
@@ -100,6 +103,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     group: Spices and oil
     quantity: 1
@@ -130,6 +134,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g coriander, fresh
     group: To serve
     quantity: 10

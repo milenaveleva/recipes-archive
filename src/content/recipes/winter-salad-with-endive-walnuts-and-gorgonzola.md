@@ -145,10 +145,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 16.5
-    nr: 29.9
+    score: 4
+    band: low
+    nrf: 16.6
+    nr: 30
     lim: 13.4
     penalties:
       satFat: 9.1
@@ -165,7 +165,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 56
+    vitE: 57
     copper: 55
     manganese: 43
     niacin: 23
@@ -183,7 +183,7 @@ nutrition:
     vitB12: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 78.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -38,6 +38,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml vegetable stock
     quantity: 150
     unit: ml
@@ -47,6 +48,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp lemon juice
     quantity: 1.5
     unit: tbsp
@@ -56,6 +58,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 slices whole-wheat baguette
     quantity: 4
     item: slices whole-wheat baguette
@@ -81,6 +84,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¾ tbsp extra virgin olive oil
     quantity: 0.75
     unit: tbsp
@@ -106,6 +110,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 296
@@ -137,8 +142,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.7
     nr: 38.1
     lim: 23.4
@@ -159,6 +164,7 @@ nutrition:
   micronutrients:
     vitE: 24
     thiamin: 24
+    niacin: 20
     selenium: 19
     copper: 17
     vitB6: 15

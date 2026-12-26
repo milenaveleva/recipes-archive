@@ -73,6 +73,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: Ragout
     quantity: 2
@@ -226,10 +227,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 4
-    band: low
-    nrf: 30.1
-    nr: 38.1
+    score: 6
+    band: moderate
+    nrf: 30.4
+    nr: 38.3
     lim: 8
     penalties:
       satFat: 5.3
@@ -251,8 +252,8 @@ nutrition:
     selenium: 59
     riboflavin: 47
     pantothenicAcid: 44
+    niacin: 40
     vitK: 28
-    niacin: 27
     phosphorus: 21
     manganese: 21
     potassium: 18
@@ -266,9 +267,13 @@ nutrition:
     vitA: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 71.4
-    ultraProcessedPct: 28.6
-    band: minimally-processed
+    minimallyProcessedPct: 51.4
+    ultraProcessedPct: 48.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "whole-wheat bread rolls"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

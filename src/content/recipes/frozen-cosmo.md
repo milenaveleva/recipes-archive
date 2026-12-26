@@ -24,6 +24,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 125 ml cranberry juice
     quantity: 125
     unit: ml
@@ -79,14 +80,14 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 31
   nutriScore:
-    grade: B
-    points: -1
+    grade: C
+    points: 4
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 g onion
     group: Ingredients
     quantity: 60
@@ -54,6 +55,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Ingredients
     quantity: 150
@@ -64,6 +66,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 clove garlic
     group: Ingredients
     quantity: 1
@@ -73,6 +76,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: Parmesan, grated, to taste
     group: To serve
     item: Parmesan
@@ -152,7 +156,7 @@ nutrition:
     zinc: 12
   processing:
     minimallyProcessedPct: 52.1
-    ultraProcessedPct: 34.3
+    ultraProcessedPct: 35.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

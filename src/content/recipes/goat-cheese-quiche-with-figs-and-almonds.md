@@ -42,6 +42,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 125 g fresh goat cheese
     group: Filling
     quantity: 125
@@ -137,10 +138,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 25
-    nr: 33.4
+    score: 5
+    band: moderate
+    nrf: 25.6
+    nr: 34
     lim: 8.4
     penalties:
       satFat: 7.1

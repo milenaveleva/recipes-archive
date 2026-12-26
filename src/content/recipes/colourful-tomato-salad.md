@@ -93,18 +93,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: -10
+    score: 5
+    band: moderate
+    nrf: 18.8
     nr: 40.9
-    lim: 50.9
+    lim: 22.1
     penalties:
       satFat: 5.1
-      freeSugar: 42.3
+      freeSugar: 13.5
       sodium: 3.5
     coverage: 1
     energySources:
@@ -123,7 +123,7 @@ nutrition:
     potassium: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 82.3
+    minimallyProcessedPct: 82.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 aubergine
     group: Salad base
     quantity: 1
@@ -150,7 +151,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.8
     nr: 39.8
@@ -173,6 +174,7 @@ nutrition:
     manganese: 115
     copper: 92
     vitK: 82
+    niacin: 64
     vitE: 48
     phosphorus: 44
     vitC: 42

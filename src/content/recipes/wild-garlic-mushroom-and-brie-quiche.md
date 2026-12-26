@@ -101,6 +101,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: ½ tsp black pepper
     group: Pantry staples
     quantity: 0.5
@@ -133,7 +134,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -143,8 +144,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.2
     nr: 33.9
     lim: 9.7
@@ -168,6 +169,7 @@ nutrition:
     copper: 43
     vitE: 40
     riboflavin: 34
+    niacin: 30
     pantothenicAcid: 24
     phosphorus: 21
     zinc: 20

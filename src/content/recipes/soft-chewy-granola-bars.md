@@ -135,6 +135,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: baked
+    liquid: kept
   - raw: 1 tsp vanilla extract
     quantity: 1
     unit: tsp
@@ -166,7 +167,7 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -175,8 +176,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.1
     nr: 26.1
     lim: 12.1
@@ -198,6 +199,7 @@ nutrition:
     manganese: 41
     copper: 23
     vitE: 20
+    niacin: 12
     magnesium: 11
     riboflavin: 10
   processing:

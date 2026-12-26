@@ -58,6 +58,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 125 g tomato paste
     quantity: 125
     unit: g
@@ -106,6 +107,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 g nutritional yeast flakes
     quantity: 30
     unit: g
@@ -156,7 +158,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 58.4
     nr: 61.6
     lim: 3.1

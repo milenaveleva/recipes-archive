@@ -23,6 +23,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 81 g cannellini beans, dry
     quantity: 81
     unit: g
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g shelled edamame
     quantity: 150
     unit: g
@@ -177,7 +179,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.9
     nr: 67.3
     lim: 10.4

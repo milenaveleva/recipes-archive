@@ -83,15 +83,9 @@ export const GET: APIRoute = async ({ props }) => {
         fdcId: i.fdcId,
         matchConfidence: i.matchConfidence,
         excludeFromNutrition: i.excludeFromNutrition,
+        liquid: i.liquid,
       })),
-      nutrition: d.nutrition?.nutriScore
-        ? {
-            nutriScore: {
-              category: d.nutrition.nutriScore.category,
-              nnsPresent: d.nutrition.nutriScore.nnsPresent,
-            },
-          }
-        : undefined,
+      nutriCategory: d.nutriCategory,
     },
   };
   return new Response(JSON.stringify(payload), {

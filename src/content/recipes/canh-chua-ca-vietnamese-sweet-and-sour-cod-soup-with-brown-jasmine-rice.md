@@ -25,6 +25,7 @@ ingredients:
     fdcId: 95401253
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g pineapple
     quantity: 150
     unit: g
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 169124
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tomatoes
     quantity: 2
     item: tomatoes
@@ -40,6 +42,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g mung bean sprouts
     quantity: 100
     unit: g
@@ -48,6 +51,7 @@ ingredients:
     fdcId: 169957
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tamarind paste
     quantity: 2
     unit: tbsp
@@ -57,6 +61,7 @@ ingredients:
     fdcId: 167763
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g brown jasmine rice, dry
     quantity: 150
     unit: g
@@ -66,6 +71,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 ml sunflower oil
     quantity: 15
     unit: ml
@@ -83,6 +89,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 ml fish sauce
     quantity: 45
     unit: ml
@@ -92,6 +99,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g honey
     quantity: 20
     unit: g
@@ -100,6 +108,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 spring onions
     group: For serving and garnish
     quantity: 2

@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 5 g dried yeast
     group: Dough
     quantity: 5
@@ -104,7 +105,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 13
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -114,8 +115,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 20.8
     nr: 35.6
     lim: 14.8

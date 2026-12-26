@@ -135,10 +135,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 40
+    score: 5
+    band: moderate
+    nrf: 20.3
+    nr: 40.2
     lim: 19.8
     penalties:
       satFat: 13.7
@@ -162,10 +162,9 @@ nutrition:
     niacin: 52
     copper: 50
     selenium: 45
+    vitE: 43
     vitK: 43
-    vitE: 42
     zinc: 39
-    vitE: 36
     riboflavin: 36
     vitA: 34
     vitB6: 34
@@ -177,8 +176,8 @@ nutrition:
     thiamin: 17
     iron: 11
   processing:
-    minimallyProcessedPct: 36
-    ultraProcessedPct: 18.4
+    minimallyProcessedPct: 36.1
+    ultraProcessedPct: 18.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

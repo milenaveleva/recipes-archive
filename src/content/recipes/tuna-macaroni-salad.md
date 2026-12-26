@@ -23,6 +23,7 @@ ingredients:
     fdcId: 89000119
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 340 g canned tuna in water, drained
     quantity: 340
     unit: g

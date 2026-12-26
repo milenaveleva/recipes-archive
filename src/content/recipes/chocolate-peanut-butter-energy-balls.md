@@ -89,8 +89,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.2
     nr: 31
     lim: 16.8
@@ -110,7 +110,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 27
-    niacin: 20
+    niacin: 26
     manganese: 19
     magnesium: 16
     vitE: 11
@@ -118,7 +118,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 80.5
     ultraProcessedPct: 19.5
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (55-65% cacao)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

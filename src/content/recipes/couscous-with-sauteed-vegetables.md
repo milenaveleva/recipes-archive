@@ -88,6 +88,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 4 tomatoes
     group: Main ingredients
     quantity: 4
@@ -148,7 +149,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.1
     nr: 54.1
     lim: 2

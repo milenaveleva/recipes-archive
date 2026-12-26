@@ -143,9 +143,9 @@ nutrition:
     aromaticAdjustment: -0.022
   balance:
     score: 7
-    band: high
-    nrf: 55.9
-    nr: 61.1
+    band: moderate
+    nrf: 56.1
+    nr: 61.3
     lim: 5.2
     penalties:
       satFat: 4.4
@@ -167,7 +167,6 @@ nutrition:
     niacin: 167
     vitC: 141
     vitB6: 124
-    niacin: 117
     vitE: 57
     phosphorus: 53
     potassium: 52

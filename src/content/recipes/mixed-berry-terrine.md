@@ -61,6 +61,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lemon juice
     quantity: 15
     unit: ml
@@ -99,7 +100,7 @@ nutrition:
     sodium_mg: 7
     availableCarb_g: 20.2
   glycemic:
-    gi: 54
+    gi: 55
     gl: 11
     giBand: low
     glBand: medium
@@ -107,26 +108,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 31
-    nr: 61.2
-    lim: 30.2
+    score: 6
+    band: moderate
+    nrf: 32.5
+    nr: 62.7
+    lim: 30.1
     penalties:
       satFat: 0.1
       freeSugar: 29.8
       sodium: 0.3
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "sugar"
         pct: 54

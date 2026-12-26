@@ -47,6 +47,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sweet rice flour
     group: Porridge
     quantity: 2
@@ -164,20 +165,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 10
     band: excellent
-    nrf: 132.1
-    nr: 209.7
+    nrf: 168.4
+    nr: 245.9
     lim: 77.5
     penalties:
       satFat: 1.3
       freeSugar: 4.4
       sodium: 71.8
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "napa cabbage"
         pct: 46

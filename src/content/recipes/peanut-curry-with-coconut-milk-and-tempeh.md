@@ -20,6 +20,7 @@ ingredients:
     fdcId: 81004063
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp rapeseed oil
     quantity: 1
     unit: tbsp
@@ -71,6 +72,7 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 ml reduced-fat coconut milk
     quantity: 250
     unit: ml
@@ -80,6 +82,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth
     quantity: 100
     unit: ml
@@ -89,6 +92,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g baby spinach (or green beans)
     quantity: 100
     unit: g
@@ -98,6 +102,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp lime juice
     quantity: 1
     unit: tsp
@@ -107,6 +112,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 160 g brown basmati rice, dry
     quantity: 160
     unit: g
@@ -116,6 +122,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 773

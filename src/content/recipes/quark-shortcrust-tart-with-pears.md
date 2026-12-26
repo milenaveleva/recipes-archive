@@ -62,6 +62,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: ½ tbsp extra virgin olive oil, for greasing the tin
     group: Pastry
     quantity: 0.5
@@ -180,8 +181,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.5
     nr: 26.2
     lim: 14.7
@@ -203,6 +204,7 @@ nutrition:
     manganese: 36
     vitE: 22
     copper: 21
+    niacin: 19
     selenium: 16
     magnesium: 10
     phosphorus: 10

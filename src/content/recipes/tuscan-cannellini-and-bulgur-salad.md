@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable stock
     group: Salad
     quantity: 500
@@ -46,6 +47,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 100 g sun-dried tomatoes
     group: Salad
     quantity: 100
@@ -192,7 +194,7 @@ nutrition:
   micronutrients:
     manganese: 129
     copper: 104
-    niacin: 47
+    niacin: 73
     vitK: 45
     magnesium: 45
     zinc: 43

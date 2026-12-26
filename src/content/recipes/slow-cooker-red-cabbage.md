@@ -124,7 +124,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.9
     nr: 73.3
     lim: 17.5

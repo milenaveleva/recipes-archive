@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 8 tbsp extra virgin olive oil
     quantity: 8
     unit: tbsp
@@ -115,6 +116,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 70 g raisins
     quantity: 70
     unit: g
@@ -145,7 +147,7 @@ nutrition:
     measuredGiPct: 37
   nutriScore:
     grade: C
-    points: 9
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -154,8 +156,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.6
     nr: 27.8
     lim: 9.2

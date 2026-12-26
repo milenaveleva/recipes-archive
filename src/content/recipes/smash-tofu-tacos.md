@@ -52,6 +52,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 1/2 tbsp tomato paste
     quantity: 1.5
     unit: tbsp
@@ -244,7 +245,7 @@ nutrition:
     measuredGiPct: 28
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

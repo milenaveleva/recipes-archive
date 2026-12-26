@@ -42,6 +42,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml
@@ -121,19 +122,19 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 42
   nutriScore:
-    grade: B
-    points: 1
-    category: general
+    grade: C
+    points: 6
+    category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 73.2
     nr: 91.2
     lim: 18
@@ -159,15 +160,18 @@ nutrition:
     riboflavin: 26
     folate: 17
     thiamin: 15
+    niacin: 15
     phosphorus: 15
     zinc: 13
     iron: 12
     potassium: 12
-    niacin: 10
   processing:
     minimallyProcessedPct: 82.3
     ultraProcessedPct: 17.7
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "macadamia milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

@@ -121,20 +121,20 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 36.2
-    nr: 47.9
-    lim: 11.7
+    nrf: 35.4
+    nr: 47.6
+    lim: 12.2
     penalties:
       satFat: 4.4
       freeSugar: 7
@@ -144,7 +144,7 @@ nutrition:
       - name: "pecan halves"
         pct: 37
       - name: "extra-virgin olive oil"
-        pct: 35
+        pct: 34
       - name: "grapefruit"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,7 +154,7 @@ nutrition:
     vitC: 15
     manganese: 12
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

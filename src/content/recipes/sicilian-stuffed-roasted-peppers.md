@@ -139,10 +139,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 9
-    band: excellent
-    nrf: 109.9
-    nr: 123.5
+    score: 8
+    band: high
+    nrf: 110.6
+    nr: 124.2
     lim: 13.6
     penalties:
       satFat: 6.2
@@ -162,7 +162,7 @@ nutrition:
     vitC: 274
     vitK: 90
     manganese: 82
-    vitE: 51
+    vitE: 54
     vitB6: 41
     niacin: 40
     vitA: 39

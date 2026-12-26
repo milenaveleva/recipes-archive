@@ -118,7 +118,7 @@ nutrition:
     satFat_g: 0.4
     carbs_g: 11.7
     fiber_g: 1.4
-    sugar_g: 8.9
+    sugar_g: 9
     sodium_mg: 33
     availableCarb_g: 10.3
   glycemic:
@@ -140,16 +140,16 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
-    nrf: 74.2
-    nr: 83.3
-    lim: 9.1
+    score: 7
+    band: moderate
+    nrf: 74.4
+    nr: 83.4
+    lim: 9
     penalties:
       satFat: 3.4
-      freeSugar: 3.3
+      freeSugar: 3.2
       sodium: 2.3
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "raisins"
         pct: 44
@@ -163,7 +163,7 @@ nutrition:
     vitC: 20
     vitK: 16
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

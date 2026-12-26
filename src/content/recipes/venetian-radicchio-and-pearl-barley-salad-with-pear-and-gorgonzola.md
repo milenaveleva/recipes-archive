@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 head radicchio
     group: Ingredients
     quantity: 1
@@ -127,12 +128,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19
     nr: 28.7
     lim: 9.7
@@ -140,7 +141,7 @@ nutrition:
       satFat: 6.6
       freeSugar: 1.3
       sodium: 1.8
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "pearl barley"
         pct: 40
@@ -154,7 +155,7 @@ nutrition:
     vitK: 142
     copper: 93
     manganese: 67
-    niacin: 43
+    niacin: 62
     vitE: 28
     vitB6: 28
     phosphorus: 27

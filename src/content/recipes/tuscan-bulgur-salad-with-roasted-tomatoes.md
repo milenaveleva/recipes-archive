@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g cherry tomatoes
     group: Salad base
     quantity: 300
@@ -170,8 +171,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37
-    nr: 43.3
+    nrf: 37.5
+    nr: 43.9
     lim: 6.3
     penalties:
       satFat: 4
@@ -197,9 +198,8 @@ nutrition:
     zinc: 35
     magnesium: 34
     vitC: 32
-    vitE: 27
+    vitE: 30
     potassium: 25
-    vitE: 23
     thiamin: 23
     calcium: 20
     pantothenicAcid: 17

@@ -68,6 +68,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 121
@@ -90,12 +91,13 @@ nutrition:
     measuredGiPct: 19
   nutriScore:
     grade: D
-    points: 18
+    points: 14
     category: general
     version: "2023"
+    isCheese: true
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v7
   balance:

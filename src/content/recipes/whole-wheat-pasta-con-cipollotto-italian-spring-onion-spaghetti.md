@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 bunches spring onions
     quantity: 2
     unit: bunches
@@ -125,8 +126,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.8
     nr: 37.1
     lim: 8.3

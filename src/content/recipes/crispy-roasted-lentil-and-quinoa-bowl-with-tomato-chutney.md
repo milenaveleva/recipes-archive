@@ -62,6 +62,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp extra virgin olive oil
     group: For the tomato chutney
     quantity: 2
@@ -273,7 +274,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.7
     nr: 54.9
     lim: 3.2
@@ -306,7 +307,6 @@ nutrition:
     riboflavin: 34
     vitE: 31
     potassium: 29
-    niacin: 26
     pantothenicAcid: 26
     choline: 21
     vitK: 17

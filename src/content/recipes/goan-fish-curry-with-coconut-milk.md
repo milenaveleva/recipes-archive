@@ -23,6 +23,7 @@ ingredients:
     fdcId: 82011132
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sunflower oil
     quantity: 1
     unit: tbsp

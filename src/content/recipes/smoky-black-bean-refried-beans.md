@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -71,6 +72,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 162
@@ -93,7 +95,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -10
+    points: -8
     category: general
     version: "2023"
     coverage: 1

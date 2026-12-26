@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g savoy cabbage
     group: Ingredients
     quantity: 400
@@ -165,6 +166,7 @@ nutrition:
     manganese: 132
     selenium: 131
     vitK: 67
+    niacin: 58
     copper: 53
     phosphorus: 35
     vitC: 33

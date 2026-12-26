@@ -135,14 +135,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 38.7
-    nr: 48.3
+    nrf: 41.2
+    nr: 50.8
     lim: 9.6
     penalties:
       satFat: 7
@@ -161,7 +161,7 @@ nutrition:
   micronutrients:
     vitC: 46
     copper: 35
-    vitE: 29
+    vitE: 34
     manganese: 25
     magnesium: 18
     riboflavin: 16

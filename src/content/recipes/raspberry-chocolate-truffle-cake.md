@@ -96,12 +96,12 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
   balance:

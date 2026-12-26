@@ -54,6 +54,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 140 g baby lettuces
     quantity: 140
     unit: g
@@ -72,6 +73,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 blood oranges
     quantity: 2
     item: blood oranges
@@ -112,9 +114,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    nr: 44.5
-    lim: 6.1
+    nrf: 41.2
+    nr: 45.9
+    lim: 4.7
     penalties:
       satFat: 4.3
       freeSugar: 0

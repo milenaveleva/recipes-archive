@@ -135,8 +135,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.8
     nr: 31.9
     lim: 17.1
@@ -177,8 +177,11 @@ nutrition:
     manganese: 13
   processing:
     minimallyProcessedPct: 29
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 34.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

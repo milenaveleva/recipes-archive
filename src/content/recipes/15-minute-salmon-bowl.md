@@ -77,6 +77,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 avocado, sliced
     group: For assembling the bowl
     quantity: 1

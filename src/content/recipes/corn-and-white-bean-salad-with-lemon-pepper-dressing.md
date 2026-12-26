@@ -146,6 +146,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 small avocados, cut into 2 cm pieces
     group: Salad
     quantity: 2
@@ -226,7 +227,7 @@ nutrition:
     measuredGiPct: 27
   nutriScore:
     grade: A
-    points: -4
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -238,9 +239,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 49.5
-    lim: 6.6
+    nrf: 45.4
+    nr: 51.2
+    lim: 5.7
     penalties:
       satFat: 5.5
       freeSugar: 0.1
@@ -269,8 +270,8 @@ nutrition:
     zinc: 23
     potassium: 22
     riboflavin: 21
-    niacin: 20
-    vitE: 18
+    vitC: 19
+    vitE: 19
     iron: 16
   processing:
     minimallyProcessedPct: 85.4

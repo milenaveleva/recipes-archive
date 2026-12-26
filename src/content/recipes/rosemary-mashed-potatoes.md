@@ -33,6 +33,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
+    liquid: kept
   - raw: 1 tbsp rosemary, fresh, finely chopped
     quantity: 1
     unit: tbsp

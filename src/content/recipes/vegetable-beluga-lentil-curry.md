@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 carrots
     group: Curry base and vegetables
     quantity: 2
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red bell pepper
     group: Curry base and vegetables
     quantity: 1
@@ -41,6 +43,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Curry base and vegetables
     quantity: 400
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Curry base and vegetables
     quantity: 400
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g baby spinach
     group: Curry base and vegetables
     quantity: 100
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml water
     group: Curry base and vegetables
     quantity: 200
@@ -80,6 +86,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Spices and fat
     quantity: 1
@@ -146,6 +153,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15
@@ -199,8 +207,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 46.9
     nr: 54.7
     lim: 7.8

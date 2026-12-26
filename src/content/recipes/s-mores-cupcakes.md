@@ -95,6 +95,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 80 ml canola oil
     group: Chocolate Cake
     quantity: 80
@@ -215,25 +216,25 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: E
-    points: 23
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -13.2
-    nr: 13.6
+    nrf: -13.1
+    nr: 13.7
     lim: 26.8
     penalties:
       satFat: 3.7
       freeSugar: 21.2
       sodium: 1.9
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "sugar"
         pct: 35
@@ -247,9 +248,13 @@ nutrition:
     manganese: 29
     copper: 18
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.3
-    band: minimally-processed
+    minimallyProcessedPct: 78.8
+    ultraProcessedPct: 21.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "oat graham crackers"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

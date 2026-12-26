@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g red cabbage
     group: Main ingredients
     quantity: 400
@@ -168,6 +169,7 @@ nutrition:
     selenium: 121
     copper: 71
     vitC: 54
+    niacin: 53
     vitK: 41
     vitB6: 37
     magnesium: 32

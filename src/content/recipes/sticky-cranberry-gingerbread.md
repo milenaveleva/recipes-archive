@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 6 1/4 tbsp olive oil
     quantity: 6.25
     unit: tbsp
@@ -191,12 +192,12 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.008
@@ -222,12 +223,12 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 33
+    niacin: 13
     vitB6: 11
     copper: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 98.6
-    ultraProcessedPct: 1.4
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

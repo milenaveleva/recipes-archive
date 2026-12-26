@@ -158,6 +158,7 @@ nutrition:
     selenium: 29
     manganese: 29
     riboflavin: 27
+    niacin: 22
     vitE: 18
     phosphorus: 18
     pantothenicAcid: 12

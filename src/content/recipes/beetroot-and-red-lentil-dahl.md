@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 g beetroot
     group: Base
     quantity: 300
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169145
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Base
     quantity: 400
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Base
     quantity: 1
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and fat
     quantity: 2
@@ -150,6 +154,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml water
     group: Side
     quantity: 800
@@ -161,6 +166,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 717
@@ -182,8 +188,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -193,8 +199,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.5
     nr: 34.7
     lim: 9.2
@@ -243,21 +249,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.464
-    estimatedShare: 0.325
+    load: 16.416
+    estimatedShare: 0.377
     ratios:
-      oligos: 15.464
+      oligos: 16.416
       fructose: 1.115
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 2.662
-      gos_g: 0.761
+      fructan_g: 2.765
+      gos_g: 0.944
       excessFructose_g: 0.167
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.59
+      total_g: 3.876
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

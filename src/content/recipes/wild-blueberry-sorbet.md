@@ -55,6 +55,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 155 g raw honey, or to taste
     quantity: 155
     unit: g
@@ -86,7 +87,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1

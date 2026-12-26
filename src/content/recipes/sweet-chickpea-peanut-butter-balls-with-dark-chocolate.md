@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 4 tbsp peanut butter
     group: Ingredients
     quantity: 4

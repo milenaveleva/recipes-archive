@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 500 g celeriac
     group: Main ingredients
     quantity: 500
@@ -123,8 +124,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.4
     nr: 31.9
     lim: 6.5
@@ -146,6 +147,7 @@ nutrition:
     manganese: 146
     selenium: 123
     copper: 87
+    niacin: 57
     vitK: 53
     phosphorus: 43
     magnesium: 36

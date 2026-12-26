@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170383
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 g red lentils, dry
     group: Curry base and vegetables
     quantity: 250
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Curry base and vegetables
     quantity: 400
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Curry base and vegetables
     quantity: 400
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable broth
     group: Curry base and vegetables
     quantity: 500
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Curry base and vegetables
     quantity: 1
@@ -139,6 +144,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15
@@ -193,7 +199,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 48.6
     nr: 58.2
     lim: 9.6
@@ -216,6 +222,7 @@ nutrition:
     vitK: 158
     copper: 140
     vitC: 125
+    niacin: 86
     iron: 67
     thiamin: 58
     magnesium: 49
@@ -242,21 +249,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.043
-    estimatedShare: 0.484
+    load: 12.995
+    estimatedShare: 0.532
     ratios:
-      oligos: 12.043
+      oligos: 12.995
       fructose: 2.141
       polyols: 0.796
       lactose: 0
     perServing:
-      fructan_g: 2.05
-      gos_g: 0.689
+      fructan_g: 2.153
+      gos_g: 0.872
       excessFructose_g: 0.321
       lactose_g: 0
       sorbitol_g: 0.159
       mannitol_g: 0
-      total_g: 3.219
+      total_g: 3.505
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

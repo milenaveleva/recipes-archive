@@ -24,6 +24,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml oat milk, unsweetened
     quantity: 500
     unit: ml
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g quark (curd cheese)
     quantity: 500
     unit: g
@@ -160,10 +162,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 9.9
-    nr: 24.5
+    score: 4
+    band: low
+    nrf: 10.1
+    nr: 24.8
     lim: 14.7
     penalties:
       satFat: 7
@@ -180,7 +182,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 39
+    vitE: 41
+    niacin: 36
     magnesium: 32
     selenium: 30
     phosphorus: 29
@@ -199,9 +202,12 @@ nutrition:
     thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 66.4
-    ultraProcessedPct: 6.9
-    band: moderately-processed
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 0.7
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

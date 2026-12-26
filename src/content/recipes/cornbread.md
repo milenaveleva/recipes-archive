@@ -86,15 +86,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1184
+    energyKcal: 289
+    energyKj: 1208
     protein_g: 4.9
     fat_g: 11.8
     satFat_g: 1.9
     carbs_g: 42.3
     fiber_g: 2.9
     sugar_g: 9.1
-    sodium_mg: 188
+    sodium_mg: 187
     availableCarb_g: 39.4
   glycemic:
     gi: 64
@@ -106,7 +106,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -115,11 +115,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 13.9
-    nr: 24.3
-    lim: 10.3
+    score: 4
+    band: low
+    nrf: 12.6
+    nr: 23.6
+    lim: 11
     penalties:
       satFat: 3.3
       freeSugar: 4.8
@@ -138,11 +138,12 @@ nutrition:
     manganese: 40
     phosphorus: 19
     vitE: 18
+    niacin: 13
     vitB6: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 89
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 89.3
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

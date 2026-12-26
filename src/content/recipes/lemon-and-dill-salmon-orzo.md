@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g fresh spinach
     group: Ingredients
     quantity: 100
@@ -177,7 +178,6 @@ nutrition:
     niacin: 171
     vitB12: 163
     manganese: 137
-    niacin: 114
     vitE: 96
     vitB6: 75
     copper: 70
@@ -208,21 +208,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.355
-    estimatedShare: 0.322
+    load: 6.912
+    estimatedShare: 0.375
     ratios:
-      oligos: 6.355
+      oligos: 6.912
       fructose: 0.611
       polyols: 0
       lactose: 0.03
     perServing:
-      fructan_g: 1.016
-      gos_g: 0.453
+      fructan_g: 1.155
+      gos_g: 0.48
       excessFructose_g: 0.092
       lactose_g: 0.03
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.59
+      total_g: 1.757
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -113,13 +113,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 138
-    energyKj: 578
+    energyKj: 579
     protein_g: 5.8
     fat_g: 6
     satFat_g: 1.3
     carbs_g: 17.4
     fiber_g: 2.2
-    sugar_g: 5.2
+    sugar_g: 6.7
     sodium_mg: 9
     availableCarb_g: 15.2
   glycemic:
@@ -131,8 +131,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -141,14 +141,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 24.6
-    nr: 32.6
-    lim: 8
+    score: 5
+    band: moderate
+    nrf: 24.1
+    nr: 33.2
+    lim: 9.1
     penalties:
       satFat: 4.8
-      freeSugar: 2.1
+      freeSugar: 4.1
       sodium: 0.3
     coverage: 1
     energySources:
@@ -159,13 +159,18 @@ nutrition:
       - name: "semisweet chocolate chips"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 89.3
-    ultraProcessedPct: 10.7
-    band: minimally-processed
+    minimallyProcessedPct: 80.7
+    ultraProcessedPct: 19.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whey protein powder"
+      - "semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2
@@ -190,7 +195,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

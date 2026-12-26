@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 84 g white beans, dry
     quantity: 84
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 113 g frozen shelled edamame
     quantity: 113
     unit: g
@@ -164,6 +166,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: black pepper to taste
     group: For the dressing
     item: black pepper to taste

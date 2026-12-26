@@ -133,8 +133,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.1
     nr: 43.7
     lim: 12.6
@@ -162,6 +162,7 @@ nutrition:
     thiamin: 28
     zinc: 28
     phosphorus: 26
+    niacin: 17
     vitA: 15
     selenium: 14
     vitK: 12

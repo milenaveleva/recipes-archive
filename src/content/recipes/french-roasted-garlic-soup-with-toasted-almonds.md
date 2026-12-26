@@ -62,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: For the soup
     quantity: 1
@@ -72,6 +73,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: For the soup
     quantity: 800
@@ -82,6 +84,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml plant-based cooking cream
     group: For the soup
     quantity: 200
@@ -92,6 +95,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme, fresh
     group: For the soup
     quantity: 4
@@ -102,6 +106,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: For the soup
     quantity: 1
@@ -112,6 +117,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g flaked almonds
     group: To serve and garnish
     quantity: 40
@@ -161,16 +167,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.03
   balance:
-    score: 3
-    band: low
-    nrf: 22.4
-    nr: 33.6
+    score: 5
+    band: moderate
+    nrf: 23.3
+    nr: 34.4
     lim: 11.2
     penalties:
       satFat: 3.5
       freeSugar: 0.2
       sodium: 7.4
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat baguette"
         pct: 29
@@ -199,7 +205,7 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 53.9
-    ultraProcessedPct: 14.8
+    ultraProcessedPct: 16.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

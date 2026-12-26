@@ -95,6 +95,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 16 g spring onion greens, chopped
     quantity: 16
     unit: g
@@ -115,8 +116,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 893
+    energyKcal: 215
+    energyKj: 902
     protein_g: 5.4
     fat_g: 7.2
     satFat_g: 2
@@ -134,21 +135,21 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 15.8
-    nr: 27.9
-    lim: 12.2
+    score: 4
+    band: low
+    nrf: 15.1
+    nr: 27.6
+    lim: 12.5
     penalties:
       satFat: 4.6
       freeSugar: 5.1
@@ -174,7 +175,7 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 91.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 8.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

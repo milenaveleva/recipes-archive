@@ -49,6 +49,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 403
@@ -76,14 +77,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 3
-    nr: 21.3
+    score: 3
+    band: low
+    nrf: 4.2
+    nr: 22.4
     lim: 18.3
     penalties:
       satFat: 12.2

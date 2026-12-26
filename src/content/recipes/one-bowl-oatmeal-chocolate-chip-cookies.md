@@ -118,7 +118,7 @@ nutrition:
     satFat_g: 1.6
     carbs_g: 21.1
     fiber_g: 1.3
-    sugar_g: 9.5
+    sugar_g: 11.7
     sodium_mg: 41
     availableCarb_g: 19.8
   glycemic:
@@ -130,26 +130,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 46
   nutriScore:
-    grade: D
-    points: 16
+    grade: E
+    points: 20
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -0.2
-    nr: 16.9
-    lim: 17.2
+    nrf: -1.4
+    nr: 17
+    lim: 18.5
     penalties:
       satFat: 4.9
-      freeSugar: 11.2
+      freeSugar: 12.5
       sodium: 1.1
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 26
@@ -164,7 +164,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 86.1
     ultraProcessedPct: 13.9
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "mini semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

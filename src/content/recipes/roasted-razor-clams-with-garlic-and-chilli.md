@@ -135,6 +135,7 @@ nutrition:
     vitB12: 471
     selenium: 80
     manganese: 57
+    niacin: 40
     vitE: 35
     vitC: 33
     phosphorus: 26

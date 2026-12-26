@@ -24,6 +24,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 115 g soba noodles
     quantity: 115
     unit: g
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 168906
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
     unit: tbsp
@@ -77,6 +79,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 720 ml water
     quantity: 720
     unit: ml
@@ -87,6 +90,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 225 g baby bok choy, root ends trimmed
     quantity: 225
     unit: g
@@ -96,6 +100,7 @@ ingredients:
     fdcId: 2685572
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 24 g miso
     quantity: 24
     unit: g
@@ -152,8 +157,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -208,7 +213,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:

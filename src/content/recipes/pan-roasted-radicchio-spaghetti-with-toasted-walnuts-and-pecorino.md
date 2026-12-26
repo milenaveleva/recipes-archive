@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g radicchio
     quantity: 200
     unit: g
@@ -115,8 +116,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.5
     nr: 29
     lim: 7.5

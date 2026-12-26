@@ -127,7 +127,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -171,7 +171,7 @@ nutrition:
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
+      - "low-FODMAP vegetable broth"
       - "Worcestershire sauce"
       - "cheddar cheese"
     method: NOVA (energy-weighted)

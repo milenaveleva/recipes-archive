@@ -83,7 +83,7 @@ nutrition:
     satFat_g: 0.8
     carbs_g: 24.8
     fiber_g: 0.9
-    sugar_g: 10
+    sugar_g: 10.1
     sodium_mg: 78
     availableCarb_g: 23.9
   glycemic:
@@ -95,26 +95,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 11.5
-    nr: 26.8
-    lim: 15.3
+    score: 4
+    band: low
+    nrf: 13.3
+    nr: 26.9
+    lim: 13.6
     penalties:
       satFat: 2.6
-      freeSugar: 10.3
+      freeSugar: 8.6
       sodium: 2.4
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 23

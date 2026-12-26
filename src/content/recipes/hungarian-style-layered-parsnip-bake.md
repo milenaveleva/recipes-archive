@@ -207,15 +207,18 @@ nutrition:
     vitE: 29
     vitB12: 29
     magnesium: 29
-    niacin: 27
     vitA: 22
     thiamin: 21
     choline: 20
     iron: 18
   processing:
     minimallyProcessedPct: 63.3
-    ultraProcessedPct: 6.5
-    band: moderately-processed
+    ultraProcessedPct: 36.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "grated Trappist cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

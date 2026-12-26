@@ -146,6 +146,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 322
@@ -180,8 +181,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.9
-    nr: 89.4
+    nrf: 75
+    nr: 89.5
     lim: 14.5
     penalties:
       satFat: 7.2
@@ -205,7 +206,7 @@ nutrition:
     riboflavin: 47
     vitB6: 38
     choline: 38
-    vitA: 29
+    vitA: 30
     vitE: 29
     pantothenicAcid: 29
     phosphorus: 26

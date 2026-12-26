@@ -11,8 +11,7 @@
  * Without --write it only reports. Tables:
  *   - src/data/food-scoring.json — a clash keeps a published GI (high or medium confidence) over
  *     an estimate, the higher-confidence one of two published GIs, and between estimates the
- *     merged food's own entry (else the higher confidence: predicted > low > none), and an `fvl` flag from
- *     either entry;
+ *     merged food's own entry (else the higher confidence: predicted > low > none);
  *   - src/data/flavonoid-crosswalk.json, food-nova-overrides.json, juice-yields.json (keys and
  *     `juice` targets), nutrient-gap-fills.json, fii-aromatics.json (`foods` of each aromatic),
  *     phenol-crosswalk.json (values and `_absent` lists; an fdcId stays under its first name),
@@ -82,7 +81,6 @@ const save = (rel, text) => { if (WRITE) writeFileSync(ROOT + rel, text); };
   const CONF = ['high', 'medium', 'predicted', 'low', 'none'];
   const rank = (e) => (e.gi == null ? CONF.length : CONF.indexOf(e.giConfidence ?? 'none'));
   const scoring = read('src/data/food-scoring.json');
-  const lostFvl = Object.entries(scoring).filter(([k, v]) => v.fvl != null && home.get(Number(k)) == null).map(([k]) => k);
   // A published GI of the food (high or medium confidence) beats an estimate; between estimates
   // the merged food's own entry wins, being derived from the values the merged food keeps.
   const measured = (e) => e.gi != null && (e.giConfidence === 'high' || e.giConfidence === 'medium');
@@ -92,12 +90,6 @@ const save = (rel, text) => { if (WRITE) writeFileSync(ROOT + rel, text); };
     return rank(a) < rank(b);
   };
   const { out } = rekey(scoring, 'food-scoring.json', better);
-  // An fvl flag survives a clash from whichever entry carries it.
-  for (const [k, v] of Object.entries(scoring)) {
-    const to = home.get(Number(k));
-    if (to != null && v.fvl != null && out[String(to)].fvl == null) out[String(to)] = { ...out[String(to)], fvl: v.fvl };
-  }
-  if (lostFvl.length) log(`  fvl flags dropped with their food: ${lostFvl.map(label).join('; ')}`);
   const ordered = Object.entries(out).sort((a, b) => Number(a[0]) - Number(b[0]));
   const line = (v) => JSON.stringify(v, null, 1).replace(/\n\s*/g, ' ');
   save('src/data/food-scoring.json', `{\n${ordered.map(([k, v]) => `  ${JSON.stringify(k)}: ${line(v)}`).join(',\n')}\n}\n`);

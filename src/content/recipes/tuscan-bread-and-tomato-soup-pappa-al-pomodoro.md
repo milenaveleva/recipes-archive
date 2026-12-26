@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172688
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 800 g ripe tomatoes
     group: Main ingredients
     quantity: 800
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     group: Main ingredients
     quantity: 1
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic, chopped
     group: Main ingredients
     quantity: 4
@@ -94,6 +97,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 436
@@ -147,12 +151,12 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 112
+    niacin: 53
     vitK: 52
     selenium: 48
     copper: 47
     vitE: 45
     thiamin: 44
-    niacin: 37
     vitC: 33
     vitB6: 28
     magnesium: 26
@@ -167,7 +171,7 @@ nutrition:
     vitA: 14
   processing:
     minimallyProcessedPct: 39.6
-    ultraProcessedPct: 57.8
+    ultraProcessedPct: 60.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

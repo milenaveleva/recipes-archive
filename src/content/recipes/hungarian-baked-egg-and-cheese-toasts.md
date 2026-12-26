@@ -134,16 +134,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
-    nr: 52.6
-    lim: 21.3
+    score: 6
+    band: moderate
+    nrf: 33.8
+    nr: 53
+    lim: 19.1
     penalties:
       satFat: 12
       freeSugar: 0.9
@@ -183,7 +183,7 @@ nutrition:
     vitD: 12
   processing:
     minimallyProcessedPct: 39.2
-    ultraProcessedPct: 60.2
+    ultraProcessedPct: 60.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

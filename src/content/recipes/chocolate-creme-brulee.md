@@ -85,7 +85,7 @@ nutrition:
     satFat_g: 1.6
     carbs_g: 10.6
     fiber_g: 0.3
-    sugar_g: 6.3
+    sugar_g: 9.4
     sodium_mg: 9
     availableCarb_g: 10.3
   glycemic:
@@ -97,26 +97,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 35
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 3.4
-    nr: 24.5
-    lim: 21.1
+    nrf: -0.2
+    nr: 24.7
+    lim: 24.9
     penalties:
       satFat: 7.7
-      freeSugar: 13
+      freeSugar: 16.8
       sodium: 0.4
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 38

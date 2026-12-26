@@ -68,6 +68,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 400 g whole-wheat flour
     group: Homemade nokedli
     quantity: 400
@@ -96,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Pantry and spices
     quantity: 2
@@ -177,7 +179,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 1

@@ -34,6 +34,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 160 ml low-FODMAP vegetable stock
     quantity: 160
     unit: ml
@@ -43,6 +44,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
     unit: tbsp
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 g pumpkin seeds
     quantity: 45
     unit: g
@@ -161,7 +164,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

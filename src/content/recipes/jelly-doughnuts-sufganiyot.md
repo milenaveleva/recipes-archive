@@ -183,11 +183,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -5.2
     nr: 14.5
@@ -211,8 +211,11 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 75.8
-    ultraProcessedPct: 2.1
-    band: minimally-processed
+    ultraProcessedPct: 22.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

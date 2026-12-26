@@ -79,6 +79,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp dried Italian herbs
     quantity: 2
     unit: tsp
@@ -119,7 +120,7 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

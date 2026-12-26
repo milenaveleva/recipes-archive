@@ -121,8 +121,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.5
     nr: 27.7
     lim: 12.2
@@ -156,7 +156,7 @@ nutrition:
     choline: 11
   processing:
     minimallyProcessedPct: 20.3
-    ultraProcessedPct: 65.2
+    ultraProcessedPct: 78.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

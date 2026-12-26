@@ -32,6 +32,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp tomato paste
     quantity: 1
     unit: tbsp
@@ -51,6 +52,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 400 g canned peeled tomatoes
     quantity: 400
     unit: g
@@ -148,8 +150,8 @@ nutrition:
   micronutrients:
     manganese: 109
     copper: 75
+    niacin: 62
     vitE: 52
-    niacin: 45
     magnesium: 35
     thiamin: 34
     phosphorus: 30

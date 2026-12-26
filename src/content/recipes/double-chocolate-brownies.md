@@ -111,9 +111,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 679
-    protein_g: 3.5
+    energyKcal: 173
+    energyKj: 724
+    protein_g: 3.4
     fat_g: 8.1
     satFat_g: 2.4
     carbs_g: 22.7
@@ -131,23 +131,23 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 5.3
-    nr: 26.9
-    lim: 21.6
+    score: 3
+    band: low
+    nrf: 2.2
+    nr: 24.8
+    lim: 22.5
     penalties:
       satFat: 6.8
-      freeSugar: 15.2
+      freeSugar: 15.1
       sodium: 0.6
     coverage: 1
     energySources:
@@ -163,9 +163,13 @@ nutrition:
     copper: 14
     manganese: 14
   processing:
-    minimallyProcessedPct: 89
-    ultraProcessedPct: 11
-    band: minimally-processed
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 11.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "xanthan gum"
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

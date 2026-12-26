@@ -133,6 +133,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ⅛ tsp cayenne pepper (optional)
     group: Orange dressing (optional)
     quantity: 0.125

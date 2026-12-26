@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1/2 cup diced ripe avocado
     group: Hummus
     quantity: 0.5

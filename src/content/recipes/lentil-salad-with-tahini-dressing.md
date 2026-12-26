@@ -66,6 +66,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 12 g grated fresh ginger
     group: Main ingredients
     quantity: 12

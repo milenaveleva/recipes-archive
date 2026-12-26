@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 300 g onions
     quantity: 300
     unit: g
@@ -88,6 +89,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tomato
     quantity: 1
     item: tomato
@@ -134,8 +136,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.6
     nr: 37.5
     lim: 7.9

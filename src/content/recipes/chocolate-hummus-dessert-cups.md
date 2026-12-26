@@ -22,6 +22,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 70 g peanut butter, for the hummus
     quantity: 70
     unit: g

@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 300 g cremini mushrooms
     group: Ingredients
     quantity: 300
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 94600350
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g carrots
     group: Ingredients
     quantity: 200
@@ -53,6 +55,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 onions
     group: Ingredients
     quantity: 2
@@ -90,6 +93,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp smoked paprika
     group: Ingredients
     quantity: 2
@@ -100,6 +104,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Ingredients
     quantity: 2
@@ -118,6 +123,7 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -128,6 +134,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh
     group: Ingredients
     quantity: 15
@@ -150,6 +157,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 280
@@ -172,7 +180,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -8
+    points: -4
     category: general
     version: "2023"
     coverage: 1

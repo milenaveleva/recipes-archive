@@ -192,7 +192,7 @@ nutrition:
     aromaticAdjustment: -0.017
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.9
     nr: 64
     lim: 7.1
@@ -220,6 +220,7 @@ nutrition:
     pantothenicAcid: 27
     manganese: 27
     thiamin: 25
+    niacin: 20
     phosphorus: 19
     riboflavin: 18
     potassium: 16

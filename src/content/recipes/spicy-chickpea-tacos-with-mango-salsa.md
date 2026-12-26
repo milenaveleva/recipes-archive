@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 6 small corn tortillas
     group: Tacos and spiced chickpeas
     quantity: 6
@@ -154,9 +155,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 48.3
-    lim: 3.8
+    nrf: 44.6
+    nr: 48.5
+    lim: 3.9
     penalties:
       satFat: 3.5
       freeSugar: 0.1
@@ -176,10 +177,10 @@ nutrition:
     folate: 92
     copper: 73
     vitC: 59
-    vitE: 46
+    vitE: 48
+    niacin: 45
     vitB6: 45
     vitK: 42
-    vitE: 41
     pantothenicAcid: 40
     iron: 35
     phosphorus: 35
@@ -193,8 +194,11 @@ nutrition:
     choline: 12
   processing:
     minimallyProcessedPct: 74.6
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 25.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "corn tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

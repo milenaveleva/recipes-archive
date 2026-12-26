@@ -96,6 +96,7 @@ ingredients:
     fdcId: 168906
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g bok choy, chopped
     group: Noodles & Broth
     quantity: 150
@@ -116,6 +117,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp low-sodium soy sauce
     group: Noodles & Broth
     quantity: 2
@@ -126,6 +128,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp oyster sauce
     group: Noodles & Broth
     quantity: 1
@@ -136,6 +139,7 @@ ingredients:
     fdcId: 174529
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp fish sauce
     group: Noodles & Broth
     quantity: 1
@@ -146,6 +150,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g spring onion greens, finely sliced
     group: To Serve
     quantity: 10
@@ -207,14 +212,14 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
-    score: 3
-    band: low
-    nrf: 25.3
-    nr: 41.8
-    lim: 16.5
+    score: 5
+    band: moderate
+    nrf: 26
+    nr: 42.4
+    lim: 16.3
     penalties:
       satFat: 3
-      freeSugar: 1.3
+      freeSugar: 1.2
       sodium: 12.1
     coverage: 1
     energySources:
@@ -248,7 +253,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "low-sodium vegetable stock"
+      - "low-FODMAP low-sodium vegetable stock"
       - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:

@@ -112,15 +112,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 766
+    energyKcal: 214
+    energyKj: 895
     protein_g: 1.8
     fat_g: 5.6
     satFat_g: 0.8
     carbs_g: 41.1
     fiber_g: 3.1
     sugar_g: 29.3
-    sodium_mg: 3
+    sodium_mg: 2
     availableCarb_g: 38
   glycemic:
     gi: 61
@@ -135,29 +135,29 @@ nutrition:
     points: 6
     category: general
     version: "2023"
-    coverage: 0.74
+    coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.5
-    nr: 40.6
-    lim: 16.1
+    nrf: 15
+    nr: 34.8
+    lim: 19.8
     penalties:
-      satFat: 2.5
+      satFat: 1.9
       freeSugar: 17.8
       sodium: 0.1
-    coverage: 0.74
+    coverage: 1
     energySources:
+      - name: "light brown sugar"
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 25
-      - name: "honey"
-        pct: 24
+        pct: 21
       - name: "navel oranges"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

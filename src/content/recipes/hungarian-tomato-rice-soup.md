@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g tomato passata
     group: Soup
     quantity: 500
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 82020170
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 carrots
     group: Soup
     quantity: 2
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g celeriac
     group: Soup
     quantity: 150
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable broth
     group: Soup
     quantity: 1000
@@ -61,6 +65,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Soup
     quantity: 1
@@ -98,6 +103,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground black pepper
     group: Pantry and spices
     quantity: 0.5
@@ -108,6 +114,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground caraway
     group: Pantry and spices
     quantity: 1
@@ -118,6 +125,7 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: To serve
     quantity: 20
@@ -170,7 +178,7 @@ nutrition:
     aromaticAdjustment: -0.014
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.4
     nr: 78.3
     lim: 17.8
@@ -194,6 +202,7 @@ nutrition:
     vitA: 49
     copper: 44
     vitE: 40
+    niacin: 36
     vitB6: 34
     potassium: 32
     vitC: 29
@@ -208,7 +217,7 @@ nutrition:
     selenium: 11
   processing:
     minimallyProcessedPct: 72.4
-    ultraProcessedPct: 3.8
+    ultraProcessedPct: 7.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

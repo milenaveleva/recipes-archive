@@ -213,7 +213,6 @@ nutrition:
     calcium: 34
     vitB6: 31
     zinc: 31
-    niacin: 29
     vitE: 25
     magnesium: 25
     vitB12: 23
@@ -222,8 +221,11 @@ nutrition:
     potassium: 15
   processing:
     minimallyProcessedPct: 22.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 45.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

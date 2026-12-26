@@ -56,6 +56,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 8 tbsp plum jam
     group: Filling and topping
     quantity: 8
@@ -160,7 +161,7 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 60.7
-    ultraProcessedPct: 38.2
+    ultraProcessedPct: 38.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

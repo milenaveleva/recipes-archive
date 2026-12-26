@@ -143,7 +143,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.9
     nr: 68.1
     lim: 10.2
@@ -184,8 +184,12 @@ nutrition:
     folate: 11
   processing:
     minimallyProcessedPct: 47.8
-    ultraProcessedPct: 23.8
-    band: moderately-processed
+    ultraProcessedPct: 32.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "reduced-fat cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

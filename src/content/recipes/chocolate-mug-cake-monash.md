@@ -120,8 +120,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16.2
     nr: 31.7
     lim: 15.5
@@ -154,8 +154,11 @@ nutrition:
     pantothenicAcid: 13
   processing:
     minimallyProcessedPct: 80.3
-    ultraProcessedPct: 19.7
-    band: minimally-processed
+    ultraProcessedPct: 15.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

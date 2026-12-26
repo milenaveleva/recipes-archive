@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g bulgur, dry
     group: For the lentil köfte
     quantity: 100
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: For the lentil köfte
     quantity: 1
@@ -157,6 +159,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 435
@@ -179,7 +182,7 @@ nutrition:
     measuredGiPct: 49
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -190,7 +193,7 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 59.7
     nr: 62.6
     lim: 2.8
@@ -215,6 +218,7 @@ nutrition:
     folate: 49
     vitA: 43
     vitC: 43
+    niacin: 37
     iron: 34
     thiamin: 28
     zinc: 27
@@ -223,7 +227,6 @@ nutrition:
     potassium: 21
     vitB6: 20
     magnesium: 20
-    niacin: 18
     riboflavin: 13
     pantothenicAcid: 13
   processing:

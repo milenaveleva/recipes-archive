@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 330 g sweet potato, diced
     quantity: 330
     unit: g
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic, minced
     quantity: 3
     unit: cloves
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 310 g zucchini, roughly chopped
     quantity: 310
     unit: g
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground coriander
     quantity: 1
     unit: tsp
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground turmeric
     quantity: 0.5
     unit: tsp
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp paprika
     quantity: 1
     unit: tsp
@@ -87,6 +94,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp red pepper flakes
     quantity: 0.5
     unit: tsp
@@ -96,6 +104,7 @@ ingredients:
     fdcId: 170106
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 180 g tomato, diced
     quantity: 180
     unit: g
@@ -105,6 +114,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tomato paste
     quantity: 2
     unit: tbsp
@@ -114,6 +124,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 240 ml hot water
     quantity: 240
     unit: ml
@@ -124,6 +135,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 8 g cilantro, fresh, roughly chopped, to serve
     quantity: 8
     unit: g

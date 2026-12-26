@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 aubergines (eggplants)
     quantity: 2
     item: aubergines
@@ -156,7 +157,7 @@ nutrition:
     manganese: 138
     selenium: 121
     copper: 96
-    niacin: 50
+    niacin: 69
     vitE: 43
     vitB6: 39
     magnesium: 38
@@ -174,8 +175,8 @@ nutrition:
     vitB12: 13
   processing:
     minimallyProcessedPct: 78.7
-    ultraProcessedPct: 10
-    band: moderately-processed
+    ultraProcessedPct: 9.9
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "ricotta"

@@ -23,6 +23,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp

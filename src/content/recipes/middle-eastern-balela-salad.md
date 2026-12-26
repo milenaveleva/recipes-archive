@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 87 g red kidney beans, dry
     group: Main ingredients
     quantity: 87
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 cucumber
     group: Main ingredients
     quantity: 1
@@ -162,7 +164,7 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 48.7
     nr: 52.4
     lim: 3.7
@@ -189,6 +191,7 @@ nutrition:
     vitE: 23
     thiamin: 19
     iron: 19
+    niacin: 18
     vitB6: 16
     magnesium: 15
     potassium: 15

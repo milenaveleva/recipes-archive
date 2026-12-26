@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 225 g frozen puréed spinach (most stays in the cooking water)
     group: For the monster
     quantity: 225
@@ -233,7 +234,6 @@ nutrition:
     niacin: 92
     vitK: 84
     vitB6: 61
-    niacin: 58
     vitE: 53
     phosphorus: 51
     riboflavin: 50
@@ -248,7 +248,7 @@ nutrition:
     potassium: 30
     vitB12: 27
   processing:
-    minimallyProcessedPct: 54.9
+    minimallyProcessedPct: 58.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

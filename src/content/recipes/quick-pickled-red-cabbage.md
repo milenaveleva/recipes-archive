@@ -45,6 +45,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml

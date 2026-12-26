@@ -176,6 +176,7 @@ nutrition:
     selenium: 173
     vitK: 162
     manganese: 105
+    niacin: 99
     vitE: 87
     vitB6: 70
     phosphorus: 51
@@ -196,8 +197,12 @@ nutrition:
     calcium: 18
   processing:
     minimallyProcessedPct: 63.3
-    ultraProcessedPct: 36.3
-    band: highly-processed
+    ultraProcessedPct: 10.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

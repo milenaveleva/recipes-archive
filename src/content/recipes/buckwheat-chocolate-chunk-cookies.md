@@ -131,16 +131,16 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: E
-    points: 23
+    points: 25
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -5.9
     nr: 19.4
@@ -165,7 +165,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 71.2
     ultraProcessedPct: 28.8
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (65 to 70 % cocoa)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

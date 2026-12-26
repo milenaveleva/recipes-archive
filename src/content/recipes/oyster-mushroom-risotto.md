@@ -25,6 +25,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g dried porcini mushrooms, crumbled
     quantity: 20
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 94600350
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 1/4 tbsp olive oil, divided
     quantity: 6.25
     unit: tbsp
@@ -77,6 +79,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 120 ml low-FODMAP vegetable stock
     quantity: 120
     unit: ml
@@ -86,6 +89,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     quantity: 1
     unit: tbsp
@@ -95,6 +99,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 25 g Parmesan, grated, plus extra to serve
     quantity: 25
     unit: g
@@ -175,6 +180,7 @@ nutrition:
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

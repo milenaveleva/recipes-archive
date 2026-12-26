@@ -26,6 +26,7 @@ ingredients:
     fdcId: 82026264
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
     unit: tbsp
@@ -100,8 +101,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.015
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.3
     nr: 20.2
     lim: 9.9
@@ -121,6 +122,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 30
+    niacin: 19
     calcium: 16
     vitK: 11
     magnesium: 11

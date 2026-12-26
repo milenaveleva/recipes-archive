@@ -26,6 +26,7 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 g quinoa
     group: Porridge
     quantity: 320
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp maple syrup
     group: Porridge
     quantity: 2
@@ -64,6 +66,7 @@ ingredients:
     fdcId: 171711
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp water
     group: Blueberry compote
     quantity: 2
@@ -75,6 +78,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp maple syrup
     group: Blueberry compote
     quantity: 1
@@ -132,11 +136,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.6
     nr: 40.2
@@ -164,6 +168,7 @@ nutrition:
     folate: 27
     zinc: 27
     vitE: 24
+    niacin: 23
     vitB6: 23
     thiamin: 22
     iron: 22
@@ -173,7 +178,7 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 90.1
-    ultraProcessedPct: 9.9
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -108,16 +108,16 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: D
-    points: 15
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -3.9
     nr: 13
@@ -141,8 +141,12 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 82.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 17.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "xanthan gum"
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

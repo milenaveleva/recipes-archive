@@ -196,7 +196,6 @@ nutrition:
     copper: 55
     vitE: 52
     vitK: 49
-    niacin: 41
     magnesium: 40
     vitC: 37
     iron: 37
@@ -210,8 +209,11 @@ nutrition:
     manganese: 19
   processing:
     minimallyProcessedPct: 55.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 36.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

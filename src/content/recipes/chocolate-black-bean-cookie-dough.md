@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 120 ml soy milk, unsweetened
     quantity: 120
     unit: ml

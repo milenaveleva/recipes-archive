@@ -114,11 +114,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.1
     nr: 54
@@ -142,17 +142,17 @@ nutrition:
     copper: 92
     magnesium: 37
     riboflavin: 33
+    niacin: 28
     phosphorus: 27
     zinc: 25
     iron: 22
     calcium: 21
-    niacin: 19
     thiamin: 10
     potassium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 89.8
-    ultraProcessedPct: 10.2
+    minimallyProcessedPct: 86.1
+    ultraProcessedPct: 7.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

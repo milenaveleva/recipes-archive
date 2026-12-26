@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 red kápia peppers
     group: For the salad
     quantity: 2
@@ -160,7 +161,7 @@ nutrition:
     aromaticAdjustment: -0.014
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.7
     nr: 66.5
     lim: 14.8

@@ -51,6 +51,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Velouté base
     quantity: 1
@@ -61,6 +62,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 750 ml vegetable broth
     group: Velouté base
     quantity: 750
@@ -71,6 +73,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based whipping cream
     group: Velouté base
     quantity: 150
@@ -81,6 +84,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3½ tbsp extra virgin olive oil
     group: Fats and seasoning
     quantity: 3.5
@@ -111,6 +115,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette (250 g)
     group: To serve
     quantity: 1
@@ -153,8 +158,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.2
     nr: 35.5
     lim: 14.2
@@ -190,7 +195,7 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 39.3
-    ultraProcessedPct: 15.9
+    ultraProcessedPct: 18.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -72,6 +72,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 133 g lentils, dry
     group: Main ingredients
     quantity: 133
@@ -83,6 +84,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 100 ml oat milk, unsweetened
     group: Main ingredients
     quantity: 100
@@ -184,6 +186,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 357
@@ -206,7 +209,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

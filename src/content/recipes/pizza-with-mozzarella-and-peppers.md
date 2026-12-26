@@ -76,6 +76,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: baked
+    liquid: kept
   - raw: 5 tbsp extra virgin olive oil, plus extra for brushing
     group: Pizza Dough
     quantity: 5
@@ -157,12 +158,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3098
+    energyKcal: 744
+    energyKj: 3111
     protein_g: 22.8
     fat_g: 31
     satFat_g: 9.4
-    carbs_g: 96.9
+    carbs_g: 97.6
     fiber_g: 6.2
     sugar_g: 6.8
     sodium_mg: 495
@@ -177,7 +178,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -186,11 +187,11 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 27.5
-    nr: 37
-    lim: 9.5
+    score: 5
+    band: moderate
+    nrf: 27.2
+    nr: 36.8
+    lim: 9.6
     penalties:
       satFat: 6.3
       freeSugar: 0.5

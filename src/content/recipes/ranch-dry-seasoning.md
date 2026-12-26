@@ -148,15 +148,15 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 52.9
-    nr: 76.5
+    band: moderate
+    nrf: 53.8
+    nr: 77.5
     lim: 23.7
     penalties:
       satFat: 6.7
       freeSugar: 4
       sodium: 13
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "buttermilk powder"
         pct: 79
@@ -167,8 +167,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 17.9
-    ultraProcessedPct: 82.1
+    minimallyProcessedPct: 20.8
+    ultraProcessedPct: 79.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

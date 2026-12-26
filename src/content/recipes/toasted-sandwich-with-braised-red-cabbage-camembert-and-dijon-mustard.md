@@ -93,8 +93,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.9
     nr: 51.2
     lim: 27.2
@@ -132,7 +132,7 @@ nutrition:
     folate: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 15.5
+    minimallyProcessedPct: 13.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

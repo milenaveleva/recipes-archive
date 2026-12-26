@@ -121,7 +121,7 @@ nutrition:
     satFat_g: 4
     carbs_g: 42.2
     fiber_g: 2.3
-    sugar_g: 14.3
+    sugar_g: 23.2
     sodium_mg: 103
     availableCarb_g: 39.9
   glycemic:
@@ -134,25 +134,25 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: D
-    points: 13
+    points: 17
     category: general
     version: "2023"
-    coverage: 0.79
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: -0.1
-    nr: 18.7
-    lim: 18.8
+    nrf: -3.4
+    nr: 18.9
+    lim: 22.3
     penalties:
       satFat: 6.5
-      freeSugar: 10.9
+      freeSugar: 14.4
       sodium: 1.5
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "semisweet chocolate chips"
         pct: 29
@@ -169,8 +169,8 @@ nutrition:
     vitE: 11
     niacin: 11
   processing:
-    minimallyProcessedPct: 69.8
-    ultraProcessedPct: 30.2
+    minimallyProcessedPct: 69.9
+    ultraProcessedPct: 28.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

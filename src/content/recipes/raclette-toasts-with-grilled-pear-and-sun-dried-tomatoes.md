@@ -170,8 +170,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.2
     nr: 39.4
     lim: 17.2
@@ -197,7 +197,6 @@ nutrition:
     calcium: 31
     vitE: 27
     thiamin: 27
-    niacin: 22
     magnesium: 22
     iron: 20
     phosphorus: 16
@@ -208,9 +207,12 @@ nutrition:
     pantothenicAcid: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 39.2
-    ultraProcessedPct: 39.6
-    band: highly-processed
+    minimallyProcessedPct: 36.9
+    ultraProcessedPct: 2.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

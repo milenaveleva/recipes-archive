@@ -32,6 +32,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp tomato paste
     quantity: 3
     unit: tbsp
@@ -68,6 +69,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned diced tomatoes
     quantity: 400
     unit: g
@@ -76,6 +78,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp dried thyme
     quantity: 2
     unit: tsp
@@ -85,6 +88,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     quantity: 1
     unit: tsp
@@ -94,6 +98,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried basil
     quantity: 1
     unit: tsp
@@ -103,6 +108,7 @@ ingredients:
     fdcId: 171317
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp paprika
     quantity: 1
     unit: tsp
@@ -112,6 +118,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground cumin
     quantity: 0.5
     unit: tsp
@@ -121,6 +128,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp cane sugar
     quantity: 2
     unit: tsp
@@ -130,6 +138,7 @@ ingredients:
     fdcId: 169655
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp chilli flakes, optional
     quantity: 0.25
     unit: tsp
@@ -140,6 +149,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g whole-wheat lasagna sheets, dry
     quantity: 100
     unit: g
@@ -149,6 +159,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp nutritional yeast
     quantity: 2
     unit: tbsp
@@ -166,6 +177,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g basil, fresh, thinly sliced
     quantity: 10
     unit: g
@@ -177,16 +189,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1611
+    energyKcal: 382
+    energyKj: 1600
     protein_g: 23.9
     fat_g: 19.2
     satFat_g: 2.8
-    carbs_g: 37.4
+    carbs_g: 36.6
     fiber_g: 8.6
-    sugar_g: 11.1
+    sugar_g: 10.3
     sodium_mg: 723
-    availableCarb_g: 28.8
+    availableCarb_g: 28
   glycemic:
     gi: 38
     gl: 11
@@ -197,7 +209,7 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -208,10 +220,10 @@ nutrition:
     aromaticAdjustment: -0.005
   balance:
     score: 7
-    band: high
-    nrf: 63.6
-    nr: 77
-    lim: 13.4
+    band: moderate
+    nrf: 64.4
+    nr: 77.5
+    lim: 13.1
     penalties:
       satFat: 3.6
       freeSugar: 1.3
@@ -221,7 +233,7 @@ nutrition:
       - name: "extra firm tofu"
         pct: 33
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "whole-wheat lasagna sheets"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -247,7 +259,7 @@ nutrition:
     potassium: 19
     pantothenicAcid: 16
   processing:
-    minimallyProcessedPct: 54.4
+    minimallyProcessedPct: 56.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -259,18 +271,18 @@ nutrition:
     load: 2.745
     estimatedShare: 0.009
     ratios:
-      oligos: 1.237
+      oligos: 1.411
       fructose: 2.726
       polyols: 0.019
       lactose: 0
     perServing:
-      fructan_g: 0.176
-      gos_g: 0.165
+      fructan_g: 0.22
+      gos_g: 0.173
       excessFructose_g: 0.409
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.753
+      total_g: 0.806
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

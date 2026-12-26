@@ -26,6 +26,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 198 g firm tofu, cubed
     quantity: 198
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 145 g shiitake mushrooms, sliced
     quantity: 145
     unit: g
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g napa cabbage, thinly sliced
     quantity: 150
     unit: g
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 91000358
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 scallions, sliced
     quantity: 2
     item: scallions
@@ -61,6 +65,7 @@ ingredients:
     fdcId: 170005
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp white miso
     quantity: 3
     unit: tbsp
@@ -80,6 +85,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp sesame seeds
     quantity: 1
     unit: tbsp
@@ -98,6 +104,7 @@ ingredients:
     fdcId: 82020987
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 198 g shirataki noodles
     quantity: 198
     unit: g
@@ -138,7 +145,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -148,7 +155,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.1
     nr: 84.1
     lim: 19.1

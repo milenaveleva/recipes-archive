@@ -119,6 +119,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 721

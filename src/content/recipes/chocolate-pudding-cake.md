@@ -104,6 +104,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 351
@@ -126,7 +127,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: D
-    points: 18
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -135,7 +136,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -8.3
     nr: 19.6
@@ -144,7 +145,7 @@ nutrition:
       satFat: 4.7
       freeSugar: 21.9
       sodium: 1.3
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "light brown sugar"
         pct: 20
@@ -159,13 +160,17 @@ nutrition:
     copper: 46
     phosphorus: 20
     magnesium: 17
+    niacin: 12
     vitE: 11
     iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 83.1
-    ultraProcessedPct: 16.9
-    band: minimally-processed
+    minimallyProcessedPct: 83.2
+    ultraProcessedPct: 14.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

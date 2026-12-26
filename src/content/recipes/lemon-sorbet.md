@@ -41,6 +41,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 240 ml lemon juice, freshly squeezed
     quantity: 240
     unit: ml
@@ -81,8 +82,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1

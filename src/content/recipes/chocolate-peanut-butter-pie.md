@@ -55,6 +55,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml oat milk, unsweetened
     group: Filling
     quantity: 480
@@ -125,15 +126,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1308
+    energyKcal: 325
+    energyKj: 1360
     protein_g: 4.4
     fat_g: 27.1
     satFat_g: 4.8
-    carbs_g: 14.6
+    carbs_g: 17.5
     fiber_g: 0.9
-    sugar_g: 10.1
-    sodium_mg: 20
+    sugar_g: 12
+    sodium_mg: 19
     availableCarb_g: 16.6
   glycemic:
     gi: 61
@@ -150,18 +151,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 10
-    nr: 21
-    lim: 11
+    score: 3
+    band: low
+    nrf: 6.8
+    nr: 20.2
+    lim: 13.4
     penalties:
       satFat: 7.3
-      freeSugar: 4.9
+      freeSugar: 5.8
       sodium: 0.3
     coverage: 1
     energySources:
@@ -174,13 +175,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 36
+    vitE: 37
+    niacin: 14
     manganese: 12
-    niacin: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 87
-    ultraProcessedPct: 13
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 7.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

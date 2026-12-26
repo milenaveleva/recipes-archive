@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86001724
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cinnamon
     group: Main ingredients
     quantity: 1
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp Dutch-process cocoa powder
     group: Main ingredients
     quantity: 1
@@ -46,6 +48,7 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp honey
     group: Main ingredients
     quantity: 2
@@ -56,6 +59,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp honey
     group: Main ingredients
     quantity: 1
@@ -66,6 +70,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g dark chocolate (at least 90 %)
     group: Main ingredients
     quantity: 20
@@ -99,6 +104,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 295
@@ -121,7 +127,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1

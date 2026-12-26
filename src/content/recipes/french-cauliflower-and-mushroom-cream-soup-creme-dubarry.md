@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169986
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 g cremini mushrooms
     group: Ingredients
     quantity: 300
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Ingredients
     quantity: 150
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1⅔ tbsp extra virgin olive oil
     group: Seasoning and fat
     quantity: 1.667
@@ -100,6 +103,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     group: Seasoning and fat
     quantity: 1
@@ -120,6 +124,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 201
@@ -153,7 +158,7 @@ nutrition:
     aromaticAdjustment: -0.02
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.6
     nr: 69.4
     lim: 17.8
@@ -178,6 +183,7 @@ nutrition:
     riboflavin: 35
     pantothenicAcid: 34
     vitE: 28
+    niacin: 27
     vitK: 24
     manganese: 22
     vitB6: 20
@@ -189,8 +195,12 @@ nutrition:
     choline: 11
   processing:
     minimallyProcessedPct: 67
-    ultraProcessedPct: 28.3
-    band: moderately-processed
+    ultraProcessedPct: 33
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

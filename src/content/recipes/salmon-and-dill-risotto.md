@@ -33,6 +33,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     quantity: 1
     item: onion
@@ -58,6 +59,7 @@ ingredients:
     fdcId: 82012123
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable stock
     quantity: 1
     unit: l
@@ -67,6 +69,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lemon juice (from 1 lemon)
     quantity: 45
     unit: ml
@@ -95,6 +98,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 778

@@ -168,6 +168,7 @@ nutrition:
     vitE: 28
     selenium: 26
     riboflavin: 23
+    niacin: 15
     pantothenicAcid: 13
     choline: 12
     magnesium: 12
@@ -175,8 +176,13 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 29
-    ultraProcessedPct: 3.4
-    band: moderately-processed
+    ultraProcessedPct: 51.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "plant-based sour cream"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

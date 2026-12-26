@@ -27,6 +27,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 cups broccoli florets (about ½ head)
     quantity: 2
     unit: cups
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 170379
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 medium carrots, peeled and cut into pieces
     quantity: 2
     unit: medium
@@ -46,6 +48,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red bell pepper, seeded and sliced
     quantity: 1
     item: red bell pepper
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 g fresh baby spinach
     quantity: 60
     unit: g
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 56 g chickpeas, dry
     quantity: 56
     unit: g
@@ -72,6 +77,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 2 cans (2 × 400 ml) reduced-fat coconut milk
     quantity: 2
     unit: cans
@@ -80,6 +86,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp olive oil
     quantity: 1
     unit: tbsp
@@ -89,6 +96,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium red onion, finely chopped
     quantity: 1
     unit: medium
@@ -98,6 +106,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic, finely chopped
     quantity: 2
     unit: cloves
@@ -107,6 +116,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 g fresh ginger, grated
     quantity: 6
     unit: g
@@ -116,6 +126,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp curry powder
     quantity: 2
     unit: tbsp
@@ -125,6 +136,7 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp Thai red curry paste
     quantity: 2
     unit: tbsp
@@ -134,6 +146,7 @@ ingredients:
     fdcId: 9000135
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp cornstarch
     quantity: 1
     unit: tbsp
@@ -143,6 +156,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp honey, to taste
     quantity: 2
     unit: tsp
@@ -153,6 +167,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: juice of 1 lime
     quantity: 1
     item: juice of lime
@@ -160,6 +175,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: fresh cilantro, chopped (optional)
     item: cilantro, chopped
     note: fresh, optional
@@ -188,8 +204,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1

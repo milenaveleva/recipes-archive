@@ -26,6 +26,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 leeks
     quantity: 2
     item: leeks
@@ -151,8 +152,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.4
     nr: 33
     lim: 8.6

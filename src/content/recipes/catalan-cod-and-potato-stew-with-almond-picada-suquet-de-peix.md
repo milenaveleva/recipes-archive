@@ -24,6 +24,7 @@ ingredients:
     fdcId: 95401253
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g potatoes
     group: Main ingredients
     quantity: 500
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -50,6 +52,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml vegetable broth
     group: Main ingredients
     quantity: 400
@@ -60,6 +63,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 g almonds
     group: Main ingredients
     quantity: 30
@@ -98,6 +102,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Seasoning and flavourings
     quantity: 1
@@ -108,6 +113,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     group: Seasoning and flavourings
     quantity: 3
@@ -138,6 +144,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 401
@@ -171,7 +178,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.4
     nr: 67
     lim: 9.5

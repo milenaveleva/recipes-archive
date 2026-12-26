@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tomatoes
     group: Main ingredients
     quantity: 2
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 carrot
     group: Main ingredients
     quantity: 1
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 small celeriac
     group: Main ingredients
     quantity: 1
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red bell pepper
     group: Main ingredients
     quantity: 1
@@ -59,6 +63,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -85,6 +90,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Main ingredients
     quantity: 2
@@ -105,6 +111,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 sprigs thyme, fresh
     group: Main ingredients
     quantity: 2
@@ -115,6 +122,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bay leaf
     group: Main ingredients
     quantity: 1
@@ -157,7 +165,7 @@ nutrition:
     aromaticAdjustment: -0.026
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 58.2
     nr: 71.6
     lim: 13.4
@@ -191,7 +199,6 @@ nutrition:
     zinc: 19
     riboflavin: 16
     potassium: 16
-    niacin: 13
     magnesium: 13
     pantothenicAcid: 11
   processing:
@@ -206,21 +213,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.552
-    estimatedShare: 0.462
+    load: 11.313
+    estimatedShare: 0.51
     ratios:
-      oligos: 10.552
+      oligos: 11.313
       fructose: 1.482
       polyols: 7.05
       lactose: 0
     perServing:
-      fructan_g: 1.81
-      gos_g: 0.529
+      fructan_g: 1.892
+      gos_g: 0.675
       excessFructose_g: 0.222
       lactose_g: 0
       sorbitol_g: 0.151
       mannitol_g: 1.41
-      total_g: 4.122
+      total_g: 4.35
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

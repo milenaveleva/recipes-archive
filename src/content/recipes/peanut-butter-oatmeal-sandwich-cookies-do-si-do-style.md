@@ -162,16 +162,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1395
-    protein_g: 5.8
+    energyKcal: 383
+    energyKj: 1605
+    protein_g: 5.7
     fat_g: 17.7
     satFat_g: 3.7
     carbs_g: 54
     fiber_g: 2.6
-    sugar_g: 20.8
-    sodium_mg: 68
-    availableCarb_g: 39.8
+    sugar_g: 36.2
+    sodium_mg: 69
+    availableCarb_g: 51.5
   glycemic:
     gi: 63
     gl: 32
@@ -182,43 +182,46 @@ nutrition:
     measuredGiPct: 33
   nutriScore:
     grade: E
-    points: 20
+    points: 21
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 1.6
-    nr: 20.9
-    lim: 19.3
+    nrf: -5.7
+    nr: 17.9
+    lim: 23.6
     penalties:
       satFat: 4.8
-      freeSugar: 17.7
+      freeSugar: 18
       sodium: 0.8
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 21
-      - name: "honey"
-        pct: 21
+        pct: 18
       - name: "smooth peanut butter"
-        pct: 21
+        pct: 18
+      - name: "powdered sugar"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 23
-    vitE: 20
-    niacin: 13
+    manganese: 22
+    vitE: 21
+    niacin: 19
     magnesium: 13
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 10.6
-    band: minimally-processed
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 10.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

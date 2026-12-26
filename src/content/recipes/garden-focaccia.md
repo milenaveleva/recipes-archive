@@ -41,6 +41,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 tsp honey
     quantity: 1
     unit: tsp
@@ -120,7 +121,7 @@ nutrition:
     satFat_g: 1.5
     carbs_g: 51.4
     fiber_g: 8.2
-    sugar_g: 3.6
+    sugar_g: 3.9
     sodium_mg: 60
     availableCarb_g: 43.2
   glycemic:
@@ -146,7 +147,7 @@ nutrition:
     band: moderate
     nrf: 36.6
     nr: 40
-    lim: 3.5
+    lim: 3.4
     penalties:
       satFat: 2.2
       freeSugar: 0.4

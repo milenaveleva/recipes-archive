@@ -155,6 +155,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml oat milk, unsweetened
     group: Custard
     quantity: 600
@@ -208,7 +209,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -217,8 +218,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12.4
     nr: 25.2
     lim: 12.8
@@ -244,7 +245,6 @@ nutrition:
     thiamin: 67
     phosphorus: 62
     vitE: 60
-    niacin: 46
     magnesium: 46
     zinc: 46
     iron: 34

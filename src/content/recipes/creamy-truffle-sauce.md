@@ -116,8 +116,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.8
     nr: 35.4
     lim: 10.6
@@ -147,7 +147,7 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 37
-    ultraProcessedPct: 61.1
+    ultraProcessedPct: 63
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

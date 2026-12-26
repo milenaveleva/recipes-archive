@@ -111,7 +111,7 @@ nutrition:
     satFat_g: 2.9
     carbs_g: 24.5
     fiber_g: 2.5
-    sugar_g: 12.4
+    sugar_g: 14.4
     sodium_mg: 5
     availableCarb_g: 22
   glycemic:
@@ -124,7 +124,7 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: D
-    points: 18
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -133,14 +133,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 10.5
+    score: 4
+    band: low
+    nrf: 9.3
     nr: 25.6
-    lim: 15.1
+    lim: 16.4
     penalties:
       satFat: 7.3
-      freeSugar: 7.7
+      freeSugar: 9
       sodium: 0.1
     coverage: 1
     energySources:
@@ -154,10 +154,10 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 29
+    niacin: 15
     copper: 14
     magnesium: 12
     riboflavin: 10
-    niacin: 10
   processing:
     minimallyProcessedPct: 90.1
     ultraProcessedPct: 9.9

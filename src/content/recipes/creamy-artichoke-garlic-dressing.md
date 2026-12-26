@@ -60,6 +60,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1½ tsp paprika
     quantity: 1.5
     unit: tsp

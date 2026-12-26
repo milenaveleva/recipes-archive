@@ -69,8 +69,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 126
-    energyKj: 528
+    energyKcal: 130
+    energyKj: 542
     protein_g: 2.5
     fat_g: 9.9
     satFat_g: 1.1
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -98,11 +98,11 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
-    nr: 37.3
-    lim: 9.7
+    score: 5
+    band: moderate
+    nrf: 25.6
+    nr: 36.1
+    lim: 10.6
     penalties:
       satFat: 4.1
       freeSugar: 6.4
@@ -150,7 +150,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database

@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -142,7 +142,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.2
     nr: 53.8
@@ -179,7 +179,6 @@ nutrition:
     iron: 33
     magnesium: 33
     folate: 32
-    niacin: 27
     vitB12: 23
     potassium: 20
     choline: 11

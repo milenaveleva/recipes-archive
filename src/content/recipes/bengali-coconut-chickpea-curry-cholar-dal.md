@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 50 g coconut chips, unsweetened
     group: Main ingredients
     quantity: 50
@@ -73,6 +74,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Spices and fat
     quantity: 1.5
@@ -103,6 +105,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2½ tsp garam masala
     group: Spices and fat
     quantity: 2.5
@@ -113,6 +116,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Spices and fat
     quantity: 2
@@ -132,6 +136,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15
@@ -164,7 +169,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -174,8 +179,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.6
     nr: 31.9
     lim: 7.4
@@ -198,7 +203,6 @@ nutrition:
     copper: 97
     niacin: 60
     magnesium: 42
-    niacin: 40
     iron: 39
     thiamin: 36
     folate: 34

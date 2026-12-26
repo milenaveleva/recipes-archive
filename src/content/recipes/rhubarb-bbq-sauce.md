@@ -147,7 +147,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
@@ -178,7 +178,7 @@ nutrition:
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "barbecue sauce"
+      - "low-FODMAP barbecue sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

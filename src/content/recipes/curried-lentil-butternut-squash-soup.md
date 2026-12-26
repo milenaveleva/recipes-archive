@@ -89,6 +89,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 411 g canned diced tomatoes, with juice
     quantity: 411
     unit: g
@@ -98,6 +99,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 ml vegetable broth
     quantity: 480
     unit: ml
@@ -107,6 +109,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 420 g butternut squash, cut into 2 cm pieces
     quantity: 420
     unit: g
@@ -116,6 +119,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp garam masala
     quantity: 0.25
     unit: tsp
@@ -125,6 +129,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: lime juice to taste
     item: lime juice to taste
     grams: 5
@@ -151,6 +156,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 4 tbsp hemp seeds, hulled
     group: Optional Nondairy Cream Substitute
     quantity: 4
@@ -208,8 +214,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.032
   balance:
@@ -263,21 +269,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.357
-    estimatedShare: 0.352
+    load: 18.331
+    estimatedShare: 0.398
     ratios:
-      oligos: 17.357
+      oligos: 18.331
       fructose: 0.179
       polyols: 9.013
       lactose: 0.009
     perServing:
-      fructan_g: 3.012
-      gos_g: 0.826
+      fructan_g: 3.117
+      gos_g: 1.012
       excessFructose_g: 0.027
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 1.803
-      total_g: 5.676
+      total_g: 5.968
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

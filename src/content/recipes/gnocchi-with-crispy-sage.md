@@ -32,6 +32,7 @@ ingredients:
     fdcId: 82026264
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 30 g Parmesan
     quantity: 30
     unit: g
@@ -99,8 +100,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.6
     nr: 20.8
     lim: 9.1
@@ -120,6 +121,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 29
+    niacin: 19
     manganese: 19
     calcium: 16
     vitK: 15

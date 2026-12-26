@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 480 ml water, plus 2 tbsp
     quantity: 480
     unit: ml
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 60 ml rice vinegar
     quantity: 60
     unit: ml
@@ -158,7 +160,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:

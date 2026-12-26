@@ -153,20 +153,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 58.6
+    band: moderate
+    nrf: 58.9
     nr: 68.8
-    lim: 10.2
+    lim: 10
     penalties:
       satFat: 2.9
-      freeSugar: 5.9
+      freeSugar: 5.7
       sodium: 1.3
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "canola oil"
         pct: 68

@@ -125,9 +125,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1234
-    protein_g: 8.4
+    energyKcal: 308
+    energyKj: 1287
+    protein_g: 8.3
     fat_g: 10.9
     satFat_g: 2.3
     carbs_g: 46.1
@@ -145,20 +145,20 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: C
-    points: 6
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 22
-    nr: 34.3
-    lim: 12.4
+    score: 5
+    band: moderate
+    nrf: 19.1
+    nr: 32.9
+    lim: 13.8
     penalties:
       satFat: 3.7
       freeSugar: 4.4
@@ -168,9 +168,9 @@ nutrition:
       - name: "brown rice flour"
         pct: 29
       - name: "rolled oats"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,12 +190,12 @@ nutrition:
     zinc: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 91.6
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 8.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "buttermilk"
+      - "lactose-free buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

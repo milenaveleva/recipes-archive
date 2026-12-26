@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 4 eggs
     group: For the salad
     quantity: 4
@@ -172,8 +173,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
-    nr: 51.4
+    nrf: 45.1
+    nr: 51.8
     lim: 6.7
     penalties:
       satFat: 5
@@ -199,13 +200,12 @@ nutrition:
     vitC: 31
     thiamin: 30
     niacin: 29
+    vitE: 28
     riboflavin: 28
     choline: 28
     phosphorus: 28
     zinc: 28
-    vitE: 26
     magnesium: 23
-    vitE: 21
     pantothenicAcid: 21
     potassium: 19
     vitB6: 17

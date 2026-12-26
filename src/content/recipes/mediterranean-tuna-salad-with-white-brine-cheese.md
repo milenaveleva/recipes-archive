@@ -142,8 +142,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 86.8
     nr: 105.2
     lim: 18.5
@@ -181,7 +181,7 @@ nutrition:
     potassium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 59.4
+    minimallyProcessedPct: 56.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

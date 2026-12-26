@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 portobello mushrooms, roughly chopped
     quantity: 2
     item: portobello mushrooms
@@ -31,6 +32,7 @@ ingredients:
     fdcId: 169255
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 g red bell pepper, chopped
     quantity: 300
     unit: g
@@ -40,6 +42,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 cloves garlic, finely minced
     quantity: 5
     unit: cloves
@@ -49,6 +52,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2½ cups vegetable broth
     quantity: 2.5
     unit: cups
@@ -59,6 +63,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1½ cups canned diced tomatoes
     quantity: 1.5
     unit: cups
@@ -68,6 +73,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 225 g gold potatoes, diced
     quantity: 225
     unit: g
@@ -77,6 +83,7 @@ ingredients:
     fdcId: 2346403
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 120 g carrot, thinly sliced
     quantity: 120
     unit: g
@@ -86,6 +93,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp Hungarian paprika
     quantity: 3
     unit: tbsp
@@ -95,6 +103,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp onion powder
     quantity: 1
     unit: tsp
@@ -104,6 +113,7 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp raw honey
     quantity: 1
     unit: tbsp
@@ -113,6 +123,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -130,6 +141,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 8 g parsley, fresh, finely chopped, to serve
     quantity: 8
     unit: g
@@ -166,7 +178,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017

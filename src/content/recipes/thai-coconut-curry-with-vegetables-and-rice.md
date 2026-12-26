@@ -43,6 +43,7 @@ ingredients:
     fdcId: 169975
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g red bell pepper
     group: Main ingredients
     quantity: 100
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown jasmine rice, dry
     group: Main ingredients
     quantity: 320
@@ -62,6 +64,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp canola oil
     group: Main ingredients
     quantity: 3
@@ -82,6 +85,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 ml vegetable broth
     group: Main ingredients
     quantity: 300
@@ -92,6 +96,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 lime (zest and juice)
     group: Main ingredients
     quantity: 1
@@ -101,6 +106,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 spring onions (plus extra to serve)
     group: Main ingredients
     quantity: 2
@@ -130,6 +136,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp cornstarch
     group: Main ingredients
     quantity: 1
@@ -140,6 +147,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     group: Main ingredients
     quantity: 1
@@ -150,6 +158,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g fresh ginger
     group: For the curry paste
     quantity: 40
@@ -217,6 +226,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 670

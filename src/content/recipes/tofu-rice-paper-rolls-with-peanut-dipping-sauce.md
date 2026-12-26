@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81001115
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g firm tofu
     group: Rolls
     quantity: 200
@@ -164,6 +165,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 560
@@ -185,18 +187,18 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 48
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.5
     nr: 37.7
     lim: 9.1
@@ -216,10 +218,10 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 65
+    niacin: 50
     copper: 41
     vitA: 31
     calcium: 31
-    niacin: 30
     vitK: 26
     magnesium: 25
     vitE: 22
@@ -235,7 +237,7 @@ nutrition:
     pantothenicAcid: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 75.7
+    minimallyProcessedPct: 75.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

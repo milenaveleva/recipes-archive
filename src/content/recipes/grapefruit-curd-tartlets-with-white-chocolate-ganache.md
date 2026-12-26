@@ -223,8 +223,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 4.6
     nr: 24.9
     lim: 20.3
@@ -258,14 +258,17 @@ nutrition:
     iron: 14
     thiamin: 13
     vitK: 12
-    niacin: 11
     vitB6: 11
     vitA: 10
     vitC: 10
   processing:
     minimallyProcessedPct: 76.7
     ultraProcessedPct: 23.3
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -172,8 +172,8 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 198
+    niacin: 141
     vitK: 116
-    niacin: 96
     vitC: 62
     vitB6: 56
     vitE: 52

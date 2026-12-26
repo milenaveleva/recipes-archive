@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 g green beans
     group: Main ingredients
     quantity: 250
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169961
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Main ingredients
     quantity: 400
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Main ingredients
     quantity: 400
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -90,6 +94,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and base
     quantity: 2
@@ -183,7 +188,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32
     nr: 40.3
@@ -205,8 +210,8 @@ nutrition:
   micronutrients:
     manganese: 132
     copper: 120
+    niacin: 75
     iron: 53
-    niacin: 50
     thiamin: 46
     magnesium: 43
     vitK: 39
@@ -232,21 +237,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.559
-    estimatedShare: 0.346
+    load: 10.32
+    estimatedShare: 0.408
     ratios:
-      oligos: 9.559
+      oligos: 10.32
       fructose: 2.13
       polyols: 0.478
       lactose: 0
     perServing:
-      fructan_g: 1.616
-      gos_g: 0.569
+      fructan_g: 1.698
+      gos_g: 0.715
       excessFructose_g: 0.32
       lactose_g: 0
       sorbitol_g: 0.096
       mannitol_g: 0.064
-      total_g: 2.664
+      total_g: 2.892
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

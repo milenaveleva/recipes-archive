@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 tbsp ground flaxseed
     quantity: 2
     unit: tbsp
@@ -106,12 +107,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.9
     nr: 21.9
     lim: 12
@@ -141,7 +142,7 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.8
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

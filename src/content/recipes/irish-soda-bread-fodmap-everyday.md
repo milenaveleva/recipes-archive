@@ -117,8 +117,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.5
     nr: 22.7
     lim: 5.2
@@ -148,7 +148,7 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 91.8
-    ultraProcessedPct: 8.2
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

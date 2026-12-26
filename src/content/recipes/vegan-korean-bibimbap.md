@@ -95,6 +95,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 red bell pepper, sliced
     group: Bowls
     quantity: 1
@@ -211,7 +212,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.7
     nr: 59.5
     lim: 6.8

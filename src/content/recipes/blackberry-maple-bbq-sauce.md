@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 340 g ketchup
     quantity: 340
     unit: g
@@ -128,7 +129,7 @@ nutrition:
     measuredGiPct: 41
   nutriScore:
     grade: D
-    points: 14
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -156,12 +157,12 @@ nutrition:
       - name: "ketchup"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 11
   processing:
     minimallyProcessedPct: 79.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

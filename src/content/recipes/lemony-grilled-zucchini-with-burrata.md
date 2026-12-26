@@ -134,8 +134,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.1
     nr: 40
     lim: 17.9
@@ -159,6 +159,7 @@ nutrition:
     vitE: 43
     vitK: 43
     copper: 39
+    niacin: 33
     vitA: 28
     vitB6: 26
     magnesium: 23

@@ -121,10 +121,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 14.9
-    nr: 29.4
+    score: 4
+    band: low
+    nrf: 15.6
+    nr: 30.1
     lim: 14.5
     penalties:
       satFat: 8
@@ -141,6 +141,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 57
     vitE: 49
     vitK: 33
     riboflavin: 32

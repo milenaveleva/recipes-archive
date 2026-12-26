@@ -75,6 +75,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 20 g honey
     quantity: 20
     unit: g
@@ -129,7 +130,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1

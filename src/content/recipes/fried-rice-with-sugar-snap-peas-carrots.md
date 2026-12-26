@@ -68,6 +68,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 60 ml low-FODMAP oyster sauce
     quantity: 60
     unit: ml
@@ -171,8 +172,8 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "oyster sauce"
-      - "hot sauce"
+      - "low-FODMAP oyster sauce"
+      - "low-FODMAP hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

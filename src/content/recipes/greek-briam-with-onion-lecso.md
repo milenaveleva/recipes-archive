@@ -201,6 +201,7 @@ nutrition:
     vitK: 45
     vitB6: 36
     vitE: 34
+    niacin: 31
     manganese: 29
     potassium: 26
     riboflavin: 25

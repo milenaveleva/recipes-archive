@@ -107,6 +107,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ⅓ cup thinly sliced mushrooms (optional)
     group: Pizza filling
     quantity: 0.333

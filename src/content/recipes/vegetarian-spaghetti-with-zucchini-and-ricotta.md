@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g ricotta cheese
     quantity: 100
     unit: g
@@ -130,8 +131,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47
     nr: 53.7
     lim: 6.7

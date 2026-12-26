@@ -103,8 +103,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.7
     nr: 24.5
     lim: 8.7
@@ -126,6 +126,7 @@ nutrition:
     manganese: 74
     copper: 25
     vitE: 12
+    niacin: 11
     magnesium: 11
     pantothenicAcid: 10
     selenium: 10

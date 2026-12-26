@@ -83,8 +83,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.6
     nr: 31.3
     lim: 7.7
@@ -111,8 +111,9 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 41.2
-    ultraProcessedPct: 58.8
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

@@ -33,6 +33,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 480 ml orange juice
     quantity: 480
     unit: ml
@@ -97,18 +98,18 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 1
-    category: general
+    grade: C
+    points: 5
+    category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54
     nr: 95
     lim: 41

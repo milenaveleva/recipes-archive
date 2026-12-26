@@ -53,6 +53,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Pinsa dough
     quantity: 2
@@ -131,8 +132,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -142,8 +143,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.6
     nr: 35.1
     lim: 13.5

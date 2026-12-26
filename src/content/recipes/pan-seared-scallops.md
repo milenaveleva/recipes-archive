@@ -111,6 +111,7 @@ nutrition:
   micronutrients:
     vitK: 63
     vitE: 49
+    niacin: 45
     iron: 20
     magnesium: 17
     potassium: 17

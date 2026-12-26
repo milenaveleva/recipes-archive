@@ -102,12 +102,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.8
     nr: 40
     lim: 14.1
@@ -131,13 +131,17 @@ nutrition:
     copper: 24
     iron: 19
     riboflavin: 17
+    niacin: 16
     calcium: 16
     vitE: 13
     vitK: 12
   processing:
     minimallyProcessedPct: 74.3
-    ultraProcessedPct: 25.7
-    band: minimally-processed
+    ultraProcessedPct: 16.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain coconut yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

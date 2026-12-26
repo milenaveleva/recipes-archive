@@ -25,6 +25,7 @@ ingredients:
     fdcId: 2710825
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g lacinato kale
     group: Salad
     quantity: 200

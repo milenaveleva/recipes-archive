@@ -153,8 +153,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 71.1
     nr: 78.1
     lim: 7.1
@@ -185,7 +185,6 @@ nutrition:
     potassium: 28
     pantothenicAcid: 26
     vitK: 23
-    niacin: 22
     phosphorus: 22
     folate: 20
     riboflavin: 19

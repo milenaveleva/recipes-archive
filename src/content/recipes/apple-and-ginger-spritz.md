@@ -35,6 +35,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh ginger, sliced
     group: Syrup and spritz
     quantity: 10
@@ -86,6 +87,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 300 g ice cubes
     group: Syrup and spritz
     quantity: 300
@@ -95,6 +97,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 apple, thinly sliced, to garnish
     group: To serve and garnish
     quantity: 1

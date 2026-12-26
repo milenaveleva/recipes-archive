@@ -27,6 +27,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g grapes
     quantity: 300
     unit: g
@@ -157,7 +158,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.6
     nr: 43.2

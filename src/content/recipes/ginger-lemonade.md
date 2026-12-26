@@ -55,6 +55,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.7
     cooking: boiled
+    liquid: kept
   - raw: 210 ml lemon juice (2 tbsp per glass)
     group: For the lemonade
     quantity: 210
@@ -75,6 +76,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1.4 l sparkling mineral water, chilled
     group: For the lemonade
     quantity: 1.4
@@ -86,6 +88,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 159

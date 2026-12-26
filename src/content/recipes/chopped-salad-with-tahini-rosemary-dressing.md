@@ -71,6 +71,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp hemp seeds
     group: Salad
     quantity: 1
@@ -152,6 +153,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tsp coconut aminos
     group: Dressing
     quantity: 1
@@ -256,18 +258,18 @@ nutrition:
     load: 19.322
     estimatedShare: 0
     ratios:
-      oligos: 9.539
+      oligos: 10.334
       fructose: 18.612
       polyols: 0.71
       lactose: 0.004
     perServing:
-      fructan_g: 1.546
-      gos_g: 0.696
+      fructan_g: 1.674
+      gos_g: 0.807
       excessFructose_g: 2.792
       lactose_g: 0.004
       sorbitol_g: 0.142
       mannitol_g: 0.005
-      total_g: 5.185
+      total_g: 5.423
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

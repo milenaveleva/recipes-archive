@@ -156,8 +156,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -168,10 +168,10 @@ nutrition:
     aromaticAdjustment: -0.006
   balance:
     score: 7
-    band: high
-    nrf: 50.2
-    nr: 69.4
-    lim: 19.1
+    band: moderate
+    nrf: 51.5
+    nr: 69.7
+    lim: 18.2
     penalties:
       satFat: 6.6
       freeSugar: 0.2
@@ -198,8 +198,8 @@ nutrition:
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 53.7
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 48.3
+    ultraProcessedPct: 1.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

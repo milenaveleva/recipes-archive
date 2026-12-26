@@ -21,6 +21,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 85 g white beans, dry
     quantity: 85
     unit: g
@@ -31,6 +32,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 180 g canned sweetcorn, drained
     quantity: 180
     unit: g
@@ -185,6 +187,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 328
@@ -207,26 +210,26 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
     score: 7
-    band: high
-    nrf: 51.7
-    nr: 61.1
-    lim: 9.4
+    band: moderate
+    nrf: 59.6
+    nr: 68.3
+    lim: 8.7
     penalties:
       satFat: 2.6
       freeSugar: 1.4
       sodium: 4.6
-    coverage: 0.77
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 27
@@ -241,11 +244,10 @@ nutrition:
     copper: 44
     manganese: 43
     folate: 26
+    vitE: 24
     niacin: 23
     iron: 23
-    vitE: 21
     vitB6: 21
-    vitE: 19
     magnesium: 19
     potassium: 19
     thiamin: 18

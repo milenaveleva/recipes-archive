@@ -68,6 +68,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 medium shallot, minced
     quantity: 1
     unit: medium
@@ -125,20 +126,20 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 7
-    band: high
-    nrf: 47
-    nr: 52.9
+    score: 6
+    band: moderate
+    nrf: 47.4
+    nr: 53.3
     lim: 5.9
     penalties:
       satFat: 3.9
@@ -154,8 +155,8 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 141
+    vitE: 18
     vitC: 17
-    vitE: 17
     folate: 16
     copper: 16
     manganese: 16

@@ -129,13 +129,13 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.8
     nr: 27.5
     lim: 16.7
@@ -170,7 +170,7 @@ nutrition:
     vitB6: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 10.2
+    minimallyProcessedPct: 10.3
     ultraProcessedPct: 6.3
     band: moderately-processed
     containsUltraProcessed: true

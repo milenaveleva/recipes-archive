@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 96 g French green lentils, dry
     quantity: 96
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 86001804
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 85 g quinoa, dry
     quantity: 85
     unit: g
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 720 ml vegetable broth, low-sodium
     quantity: 720
     unit: ml

@@ -32,6 +32,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 30 ml fresh lemon juice
     quantity: 30
     unit: ml
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 3 strawberries, sliced, to serve
     quantity: 3
     item: strawberries

@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g canned chopped tomatoes
     group: Main ingredients and pasta
     quantity: 400
@@ -160,7 +161,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.6
     nr: 45

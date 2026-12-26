@@ -106,7 +106,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1 tbsp honey
     group: For the hemp seed dressing
     quantity: 1
@@ -127,6 +128,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 64 g kidney beans, dry
     group: For the Dense Bean Salad
     quantity: 64
@@ -137,6 +139,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 47 g black beans, dry
     group: For the Dense Bean Salad
     quantity: 47
@@ -147,6 +150,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 large red bell pepper, finely diced
     group: For the Dense Bean Salad
     quantity: 1
@@ -249,7 +253,7 @@ nutrition:
     measuredGiPct: 59
   nutriScore:
     grade: A
-    points: -6
+    points: -3
     category: general
     version: "2023"
     coverage: 1

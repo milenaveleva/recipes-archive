@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 120 g aged pecorino
     group: Pecorino topping
     quantity: 120
@@ -124,8 +125,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 10
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -134,8 +135,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.8
     nr: 34.2
     lim: 12.5

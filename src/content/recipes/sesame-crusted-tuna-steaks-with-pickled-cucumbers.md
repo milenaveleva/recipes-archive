@@ -46,7 +46,8 @@ ingredients:
     milliliters: 22.1802
     fdcId: 174158
     matchConfidence: medium
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1/2 tsp chilli powder
     group: Pickled Cucumbers
     quantity: 0.5
@@ -199,7 +200,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.5
     nr: 49.1

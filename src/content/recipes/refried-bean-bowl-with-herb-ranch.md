@@ -28,6 +28,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 3 green onions, ends trimmed and bruised
     group: For the refried beans
     quantity: 3
@@ -228,6 +229,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 red bell pepper, diced
     group: Other optional bowl ingredients
     quantity: 1
@@ -318,11 +320,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
-    score: 7
-    band: high
-    nrf: 47.1
-    nr: 58.9
-    lim: 11.8
+    score: 6
+    band: moderate
+    nrf: 47.7
+    nr: 59.3
+    lim: 11.6
     penalties:
       satFat: 5.2
       freeSugar: 0

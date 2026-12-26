@@ -140,11 +140,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 3
-    band: low
-    nrf: 25.5
-    nr: 51.7
-    lim: 26.2
+    score: 5
+    band: moderate
+    nrf: 28
+    nr: 52.1
+    lim: 24.1
     penalties:
       satFat: 11.9
       freeSugar: 0.8
@@ -172,7 +172,7 @@ nutrition:
     vitK: 52
     zinc: 52
     vitE: 45
-    vitA: 41
+    vitA: 43
     vitB6: 41
     calcium: 41
     thiamin: 39
@@ -184,7 +184,7 @@ nutrition:
     potassium: 14
   processing:
     minimallyProcessedPct: 45.3
-    ultraProcessedPct: 27.8
+    ultraProcessedPct: 0.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -51,6 +51,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp coriander seeds, lightly crushed
     quantity: 1
     unit: tbsp

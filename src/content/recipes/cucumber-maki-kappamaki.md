@@ -31,6 +31,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g cucumber
     quantity: 300
     unit: g

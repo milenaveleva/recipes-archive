@@ -76,6 +76,7 @@ ingredients:
     fdcId: 88969732
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 227 g extra-firm tofu, cubed
     group: Salad
     quantity: 227
@@ -125,6 +126,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 20 ml lime juice
     group: Dressing
     quantity: 20
@@ -206,7 +208,7 @@ nutrition:
     measuredGiPct: 23
   nutriScore:
     grade: A
-    points: -8
+    points: -5
     category: general
     version: "2023"
     coverage: 1

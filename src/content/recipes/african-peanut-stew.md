@@ -50,6 +50,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 170 g smooth peanut butter, unsalted
     quantity: 170
     unit: g
@@ -59,6 +60,7 @@ ingredients:
     fdcId: 172470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 green chilli, chopped
     quantity: 1
     item: green chilli
@@ -67,6 +69,7 @@ ingredients:
     fdcId: 170497
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp paprika
     group: Spices
     quantity: 1
@@ -77,6 +80,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp ground coriander
     group: Spices
     quantity: 2
@@ -87,6 +91,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground cumin
     group: Spices
     quantity: 0.5
@@ -97,6 +102,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground cinnamon
     group: Spices
     quantity: 0.5
@@ -107,6 +113,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 whole cloves
     group: Spices
     quantity: 4
@@ -115,6 +122,7 @@ ingredients:
     fdcId: 171321
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp ground nutmeg
     group: Spices
     quantity: 0.25
@@ -125,6 +133,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground turmeric
     group: Spices
     quantity: 0.5
@@ -135,6 +144,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 8 black peppercorns
     group: Spices
     quantity: 8
@@ -143,6 +153,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp honey
     group: Spices
     quantity: 1
@@ -153,6 +164,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 90 g red kidney beans, dry
     quantity: 90
     unit: g
@@ -163,6 +175,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: ½ small butternut squash, peeled and diced
     quantity: 0.5
     unit: small
@@ -172,6 +185,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 small sweet potato, peeled and diced
     quantity: 1
     unit: small
@@ -181,6 +195,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 145 g green peas, frozen
     quantity: 145
     unit: g
@@ -190,6 +205,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g fresh spinach
     quantity: 30
     unit: g
@@ -198,6 +214,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 70 g peanuts, finely chopped
     group: To serve
     quantity: 70

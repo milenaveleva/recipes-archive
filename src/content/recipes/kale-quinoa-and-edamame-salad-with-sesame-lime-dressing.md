@@ -54,6 +54,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g hemp hearts
     group: Salad
     quantity: 40
@@ -146,7 +147,7 @@ nutrition:
     aromaticAdjustment: -0.023
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 64.4
     nr: 75.7
     lim: 11.2
@@ -180,7 +181,6 @@ nutrition:
     vitB6: 25
     iron: 25
     potassium: 23
-    niacin: 19
     calcium: 19
     pantothenicAcid: 17
     vitE: 16

@@ -63,6 +63,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 200 g sheep's curd cheese (juhtúró)
     group: Körözött and cheese topping
     quantity: 200
@@ -182,8 +183,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 20.9
     nr: 36.9
     lim: 16

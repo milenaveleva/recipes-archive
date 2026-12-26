@@ -123,9 +123,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1447
-    protein_g: 7.3
+    energyKcal: 345
+    energyKj: 1443
+    protein_g: 7.2
     fat_g: 18.2
     satFat_g: 2.4
     carbs_g: 41
@@ -152,14 +152,14 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 30.7
-    nr: 41.4
-    lim: 10.6
+    score: 6
+    band: moderate
+    nrf: 32
+    nr: 41.8
+    lim: 9.8
     penalties:
       satFat: 3.5
-      freeSugar: 6.9
+      freeSugar: 6
       sodium: 0.3
     coverage: 1
     energySources:
@@ -180,8 +180,9 @@ nutrition:
     vitE: 21
     thiamin: 19
     niacin: 19
-    zinc: 17
-    iron: 13
+    zinc: 19
+    riboflavin: 17
+    iron: 12
     vitB6: 10
   processing:
     minimallyProcessedPct: 100
@@ -216,6 +217,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

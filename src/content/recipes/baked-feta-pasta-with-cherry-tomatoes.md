@@ -32,6 +32,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 500 g cherry tomatoes
     quantity: 500
     unit: g
@@ -117,8 +118,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.3
     nr: 41.2
     lim: 13.9
@@ -158,7 +159,7 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 79.7
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

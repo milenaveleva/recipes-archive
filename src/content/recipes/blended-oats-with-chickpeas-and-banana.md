@@ -24,6 +24,7 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 Medjool dates, pitted
     quantity: 3
     item: Medjool dates
@@ -60,6 +61,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 scoop unsweetened pea protein powder
     quantity: 1
     item: scoop unsweetened pea protein powder

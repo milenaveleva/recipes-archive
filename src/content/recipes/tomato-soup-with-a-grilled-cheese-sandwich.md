@@ -56,6 +56,7 @@ ingredients:
     fdcId: 82020170
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable stock
     quantity: 800
     unit: ml
@@ -65,6 +66,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 81 g white beans, dry
     quantity: 81
     unit: g
@@ -75,6 +77,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 200 ml plant-based cooking cream
     quantity: 200
     unit: ml
@@ -84,6 +87,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g basil, fresh
     quantity: 15
     unit: g
@@ -93,6 +97,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 0.5 tsp dried oregano
     quantity: 0.5
     unit: tsp
@@ -102,6 +107,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp rapeseed oil
     quantity: 1
     unit: tbsp
@@ -130,6 +136,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 slices cheddar cheese
     quantity: 4
     item: slices cheddar cheese
@@ -177,7 +184,7 @@ nutrition:
     aromaticAdjustment: -0.023
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53.8
     nr: 71
     lim: 17.2
@@ -217,9 +224,14 @@ nutrition:
     calcium: 23
     choline: 13
   processing:
-    minimallyProcessedPct: 37.9
-    ultraProcessedPct: 23.9
-    band: moderately-processed
+    minimallyProcessedPct: 43.3
+    ultraProcessedPct: 31.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "plant-based cooking cream"
+      - "slices cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

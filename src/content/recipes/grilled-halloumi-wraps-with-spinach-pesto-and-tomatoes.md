@@ -142,8 +142,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.4
     nr: 54.4
     lim: 26
@@ -166,6 +166,7 @@ nutrition:
     calcium: 81
     selenium: 73
     phosphorus: 71
+    niacin: 54
     vitE: 53
     vitA: 51
     riboflavin: 49
@@ -182,7 +183,7 @@ nutrition:
     potassium: 17
   processing:
     minimallyProcessedPct: 32.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 17.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -63,6 +63,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 150 g ricotta
     group: Filling and topping
     quantity: 150
@@ -161,8 +162,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.2
     nr: 31.9
     lim: 14.7
@@ -185,6 +186,7 @@ nutrition:
     selenium: 48
     riboflavin: 46
     vitE: 45
+    niacin: 45
     copper: 38
     phosphorus: 36
     zinc: 33

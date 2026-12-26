@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g sweet potatoes
     group: Ingredients
     quantity: 400
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g baby spinach
     group: Ingredients
     quantity: 100
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Ingredients
     quantity: 400
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Ingredients
     quantity: 400
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Spices and fat
     quantity: 1
@@ -128,6 +133,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 791
@@ -185,7 +191,6 @@ nutrition:
     vitK: 114
     niacin: 85
     thiamin: 63
-    niacin: 56
     iron: 55
     folate: 54
     vitA: 49
@@ -213,21 +218,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.699
-    estimatedShare: 0.382
+    load: 11.646
+    estimatedShare: 0.446
     ratios:
-      oligos: 10.699
+      oligos: 11.646
       fructose: 3.322
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.795
-      gos_g: 0.674
+      fructan_g: 1.897
+      gos_g: 0.855
       excessFructose_g: 0.498
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.967
+      total_g: 3.251
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

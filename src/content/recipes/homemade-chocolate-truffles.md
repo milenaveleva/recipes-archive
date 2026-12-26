@@ -77,8 +77,8 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: C
-    points: 9
-    category: general
+    points: 3
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -111,7 +111,7 @@ nutrition:
     manganese: 14
   processing:
     minimallyProcessedPct: 92.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 7.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

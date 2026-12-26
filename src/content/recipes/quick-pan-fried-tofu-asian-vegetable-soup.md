@@ -33,6 +33,7 @@ ingredients:
     fdcId: 170379
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g shiitake mushrooms
     quantity: 150
     unit: g
@@ -41,6 +42,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g carrot
     quantity: 100
     unit: g
@@ -49,6 +51,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     quantity: 800
     unit: ml
@@ -58,6 +61,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 ml sunflower oil
     quantity: 20
     unit: ml
@@ -92,6 +96,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g spring onions
     group: For serving
     quantity: 40
@@ -122,8 +127,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 22
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

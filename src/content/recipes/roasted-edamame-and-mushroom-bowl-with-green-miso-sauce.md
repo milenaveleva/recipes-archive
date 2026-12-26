@@ -107,6 +107,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 2 cloves garlic, minced
     group: For the bowl
     quantity: 2
@@ -213,6 +214,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 Medjool date, pitted
     group: For the optional green miso sauce
     quantity: 1
@@ -232,6 +234,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp sesame seeds
     group: For serving
     quantity: 1
@@ -264,7 +267,7 @@ nutrition:
     measuredGiPct: 34
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

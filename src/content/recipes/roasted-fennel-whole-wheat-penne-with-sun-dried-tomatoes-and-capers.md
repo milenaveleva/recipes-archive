@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 fennel bulbs
     quantity: 2
     item: fennel bulbs
@@ -147,7 +148,7 @@ nutrition:
     selenium: 122
     copper: 84
     vitK: 66
-    niacin: 43
+    niacin: 65
     phosphorus: 36
     magnesium: 35
     zinc: 31

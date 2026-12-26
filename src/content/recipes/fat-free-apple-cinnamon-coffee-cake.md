@@ -55,6 +55,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1½ cups gluten-free oat flour
     group: Cake
     quantity: 1.5

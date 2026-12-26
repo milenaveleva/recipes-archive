@@ -170,14 +170,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 50.8
-    nr: 64.3
+    band: moderate
+    nrf: 51.6
+    nr: 65
     lim: 13.5
     penalties:
       satFat: 5
@@ -204,11 +204,10 @@ nutrition:
     riboflavin: 33
     iron: 31
     choline: 30
+    vitE: 27
     pantothenicAcid: 26
-    vitE: 25
     folate: 23
     phosphorus: 23
-    vitE: 22
     potassium: 22
     manganese: 22
     vitA: 20

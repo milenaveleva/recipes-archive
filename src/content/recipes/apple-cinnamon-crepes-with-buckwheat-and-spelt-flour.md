@@ -122,8 +122,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.2
     nr: 31.5
     lim: 6.3
@@ -149,6 +149,7 @@ nutrition:
     vitE: 13
     riboflavin: 13
     iron: 12
+    niacin: 11
   processing:
     minimallyProcessedPct: 85.7
     ultraProcessedPct: 0

@@ -27,6 +27,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 head radicchio
     group: Main ingredients
     quantity: 1
@@ -139,8 +140,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 20.6
     nr: 29.6
     lim: 9

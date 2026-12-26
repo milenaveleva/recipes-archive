@@ -78,6 +78,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml water
     group: Ewe's cheese polenta
     quantity: 800
@@ -89,6 +90,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 150 g bryndza (soft ewe's cheese)
     group: Ewe's cheese polenta
     quantity: 150
@@ -200,8 +202,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.6
     nr: 61.6
     lim: 14

@@ -133,11 +133,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 1
-    band: poor
-    nrf: 7.6
-    nr: 31.6
-    lim: 24
+    score: 4
+    band: low
+    nrf: 14.1
+    nr: 35.9
+    lim: 21.8
     penalties:
       satFat: 12.3
       freeSugar: 3.8
@@ -162,9 +162,8 @@ nutrition:
     vitA: 46
     selenium: 40
     magnesium: 36
+    vitE: 34
     thiamin: 33
-    vitE: 30
-    niacin: 26
     vitK: 23
     vitB6: 21
     iron: 21

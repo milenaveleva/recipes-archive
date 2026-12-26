@@ -75,6 +75,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g carrot, shredded
     group: Salad
     quantity: 60
@@ -166,7 +167,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.5
     nr: 68.5
     lim: 13

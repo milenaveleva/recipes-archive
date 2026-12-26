@@ -113,6 +113,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 160 g wild rice
     group: Stuffing
     quantity: 160
@@ -122,6 +123,7 @@ ingredients:
     fdcId: 94263009
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml low-FODMAP vegetable broth
     group: Stuffing
     quantity: 480
@@ -202,16 +204,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 972
+    energyKcal: 237
+    energyKj: 990
     protein_g: 2.9
     fat_g: 14.7
     satFat_g: 1.9
     carbs_g: 24.8
     fiber_g: 1.8
-    sugar_g: 4.4
+    sugar_g: 5.4
     sodium_mg: 106
-    availableCarb_g: 21.9
+    availableCarb_g: 23
   glycemic:
     gi: 61
     gl: 14
@@ -222,7 +224,7 @@ nutrition:
     measuredGiPct: 37
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -231,11 +233,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 13.9
-    nr: 21.5
-    lim: 7.6
+    score: 4
+    band: low
+    nrf: 12.7
+    nr: 21.1
+    lim: 8.4
     penalties:
       satFat: 4
       freeSugar: 2.4
@@ -257,11 +259,11 @@ nutrition:
     phosphorus: 11
   processing:
     minimallyProcessedPct: 96.9
-    ultraProcessedPct: 2.9
+    ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
+      - "low-FODMAP vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

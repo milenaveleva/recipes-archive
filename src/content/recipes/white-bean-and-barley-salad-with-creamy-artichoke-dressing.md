@@ -26,6 +26,7 @@ ingredients:
     fdcId: 170283
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g frozen green peas, thawed
     quantity: 200
     unit: g
@@ -45,6 +46,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 3 tbsp mint, fresh, chopped
     quantity: 3
     unit: tbsp
@@ -200,7 +202,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1

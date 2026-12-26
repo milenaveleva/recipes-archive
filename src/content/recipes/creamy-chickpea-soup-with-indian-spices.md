@@ -22,6 +22,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g onion
     group: Ingredients
     quantity: 100
@@ -90,6 +91,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml plant-based cooking cream
     group: Ingredients
     quantity: 100
@@ -100,6 +102,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -110,6 +113,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     group: Ingredients
     quantity: 1
@@ -152,8 +156,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 26
     nr: 36.3
     lim: 10.3
@@ -176,6 +180,7 @@ nutrition:
     vitE: 27
     folate: 27
     copper: 27
+    niacin: 15
     thiamin: 14
     vitB6: 14
     iron: 12

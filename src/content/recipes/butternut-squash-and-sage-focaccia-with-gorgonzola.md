@@ -44,6 +44,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 300 g butternut squash
     group: Topping
     quantity: 300
@@ -126,7 +127,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -161,7 +162,6 @@ nutrition:
     vitE: 65
     thiamin: 64
     vitA: 57
-    niacin: 55
     selenium: 54
     magnesium: 52
     phosphorus: 50

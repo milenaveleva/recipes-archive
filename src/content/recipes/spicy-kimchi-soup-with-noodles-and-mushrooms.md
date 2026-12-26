@@ -25,6 +25,7 @@ ingredients:
     fdcId: 170392
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 320 g whole-wheat egg noodles, dry
     group: Ingredients
     quantity: 320
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 100 g spring onions (1 bunch)
     group: Ingredients
     quantity: 100
@@ -64,6 +66,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red chili
     group: Ingredients
     quantity: 1
@@ -123,6 +126,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g oyster mushrooms
     group: Ingredients
     quantity: 200
@@ -132,6 +136,7 @@ ingredients:
     fdcId: 168580
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g shiitake mushrooms
     group: Ingredients
     quantity: 100
@@ -152,6 +157,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 577
@@ -184,8 +190,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.5
     nr: 32.2
     lim: 13.7
@@ -210,7 +216,6 @@ nutrition:
     copper: 49
     riboflavin: 46
     manganese: 40
-    niacin: 37
     vitB6: 35
     iron: 35
     vitE: 30

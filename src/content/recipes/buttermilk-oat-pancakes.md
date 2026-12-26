@@ -121,12 +121,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.5
     nr: 26.7
     lim: 9.2
@@ -152,7 +152,7 @@ nutrition:
     phosphorus: 11
   processing:
     minimallyProcessedPct: 89.8
-    ultraProcessedPct: 10.2
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

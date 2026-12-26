@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: ½ yellow onion, finely chopped
     quantity: 0.5
     item: yellow onion
@@ -86,6 +87,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 360 ml water
     group: Pantry staples
     quantity: 360
@@ -97,6 +99,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper

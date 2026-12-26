@@ -42,6 +42,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 400 g green asparagus
     group: Filling
     quantity: 400
@@ -167,7 +168,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.4
     nr: 44.1
@@ -192,6 +193,7 @@ nutrition:
     vitE: 55
     selenium: 55
     copper: 52
+    niacin: 40
     riboflavin: 39
     phosphorus: 36
     zinc: 33
@@ -209,8 +211,12 @@ nutrition:
     potassium: 12
   processing:
     minimallyProcessedPct: 72.1
-    ultraProcessedPct: 10.2
-    band: minimally-processed
+    ultraProcessedPct: 27.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gouda cheese"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

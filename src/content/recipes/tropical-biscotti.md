@@ -139,20 +139,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 7
+    score: 3
+    band: low
+    nrf: 7.2
     nr: 22.5
-    lim: 15.5
+    lim: 15.3
     penalties:
       satFat: 4.4
-      freeSugar: 10.2
+      freeSugar: 9.9
       sodium: 0.9
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 25
@@ -166,7 +166,7 @@ nutrition:
     manganese: 24
   processing:
     minimallyProcessedPct: 96.2
-    ultraProcessedPct: 3.8
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

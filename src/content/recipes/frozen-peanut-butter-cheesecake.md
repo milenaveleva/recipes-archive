@@ -153,7 +153,7 @@ nutrition:
     satFat_g: 11.4
     carbs_g: 31.3
     fiber_g: 1.8
-    sugar_g: 20.8
+    sugar_g: 24.2
     sodium_mg: 157
     availableCarb_g: 29.5
   glycemic:
@@ -166,25 +166,25 @@ nutrition:
     measuredGiPct: 33
   nutriScore:
     grade: E
-    points: 22
+    points: 23
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -0.5
-    nr: 22.2
-    lim: 22.7
+    nrf: -4.3
+    nr: 21
+    lim: 25.3
     penalties:
       satFat: 13.8
-      freeSugar: 8.9
+      freeSugar: 9.9
       sodium: 1.6
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
         pct: 32
@@ -195,17 +195,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 21
-    niacin: 17
+    niacin: 26
+    vitE: 22
     manganese: 17
     copper: 15
     vitA: 13
     magnesium: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 56.9
-    ultraProcessedPct: 11.5
-    band: moderately-processed
+    minimallyProcessedPct: 50.4
+    ultraProcessedPct: 49.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "semisweet chocolate"
+      - "chocolate cookie crumbs"
+      - "lactose-free cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

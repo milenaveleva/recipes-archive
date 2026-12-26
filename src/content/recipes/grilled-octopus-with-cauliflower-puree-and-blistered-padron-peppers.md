@@ -169,7 +169,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53.5
     nr: 63.2
     lim: 9.7
@@ -191,6 +191,7 @@ nutrition:
     vitC: 119
     vitE: 82
     vitK: 54
+    niacin: 37
     vitB6: 24
     magnesium: 24
     folate: 21

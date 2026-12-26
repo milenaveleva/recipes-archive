@@ -155,14 +155,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 659
+    energyKcal: 182
+    energyKj: 763
     protein_g: 1.9
     fat_g: 9.9
     satFat_g: 2.9
     carbs_g: 22.8
     fiber_g: 1
-    sugar_g: 15.3
+    sugar_g: 18.5
     sodium_mg: 14
     availableCarb_g: 21.8
   glycemic:
@@ -175,25 +175,25 @@ nutrition:
     measuredGiPct: 47
   nutriScore:
     grade: E
-    points: 23
+    points: 26
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -6.1
-    nr: 18.1
-    lim: 24.2
+    nrf: -12.9
+    nr: 15.5
+    lim: 28.4
     penalties:
       satFat: 7.9
       freeSugar: 20.1
       sodium: 0.3
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 20
@@ -208,8 +208,12 @@ nutrition:
     manganese: 13
   processing:
     minimallyProcessedPct: 78.1
-    ultraProcessedPct: 17.7
-    band: minimally-processed
+    ultraProcessedPct: 21.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lactose-free cream cheese"
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

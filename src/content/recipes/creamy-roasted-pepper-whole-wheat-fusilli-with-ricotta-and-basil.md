@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 red bell peppers
     quantity: 2
     item: red bell peppers
@@ -133,7 +134,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.8
     nr: 67.8
     lim: 10
@@ -164,7 +165,6 @@ nutrition:
     vitB6: 47
     vitA: 44
     zinc: 44
-    niacin: 43
     magnesium: 42
     vitB12: 38
     calcium: 36

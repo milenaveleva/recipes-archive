@@ -100,6 +100,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 739
@@ -121,8 +122,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 10
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -132,8 +133,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.4
     nr: 46.9
     lim: 24.5
@@ -175,8 +176,11 @@ nutrition:
     vitB12: 16
   processing:
     minimallyProcessedPct: 27
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 37.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

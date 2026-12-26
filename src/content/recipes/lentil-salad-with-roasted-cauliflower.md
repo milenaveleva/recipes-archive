@@ -61,6 +61,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 30 g parsley, fresh
     group: Salad base
     quantity: 30
@@ -147,7 +148,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53
     nr: 59.4
     lim: 6.4
@@ -188,8 +189,11 @@ nutrition:
     calcium: 23
   processing:
     minimallyProcessedPct: 77.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 22.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

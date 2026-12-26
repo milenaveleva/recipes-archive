@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp extra virgin olive oil
     group: Salad
     quantity: 4
@@ -250,8 +251,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.3
     nr: 53
     lim: 4.8

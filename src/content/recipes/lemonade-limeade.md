@@ -23,6 +23,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 240 ml lemon juice, freshly squeezed
     quantity: 240
     unit: ml
@@ -64,7 +65,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: E
-    points: 10
+    points: 11
     category: beverage
     version: "2023"
     coverage: 1

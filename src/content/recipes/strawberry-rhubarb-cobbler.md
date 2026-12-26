@@ -132,7 +132,7 @@ nutrition:
     satFat_g: 1.3
     carbs_g: 41.8
     fiber_g: 2.9
-    sugar_g: 18.7
+    sugar_g: 18.8
     sodium_mg: 86
     availableCarb_g: 38.9
   glycemic:
@@ -144,26 +144,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 16.3
+    score: 4
+    band: low
+    nrf: 16.6
     nr: 33.6
-    lim: 17.3
+    lim: 16.9
     penalties:
       satFat: 2.7
-      freeSugar: 13.1
+      freeSugar: 12.8
       sodium: 1.5
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 27
@@ -184,7 +184,7 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 97.9
-    ultraProcessedPct: 2.1
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -44,6 +44,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 tsp vanilla extract
     quantity: 2
     unit: tsp
@@ -121,12 +122,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13
     nr: 31.2
     lim: 18.1
@@ -150,6 +151,7 @@ nutrition:
     manganese: 20
     magnesium: 14
     riboflavin: 12
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

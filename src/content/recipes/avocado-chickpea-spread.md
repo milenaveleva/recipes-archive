@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 45 g tahini
     quantity: 45
     unit: g

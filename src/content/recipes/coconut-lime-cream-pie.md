@@ -156,8 +156,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1468
+    energyKcal: 398
+    energyKj: 1665
     protein_g: 4.7
     fat_g: 24.8
     satFat_g: 10.1
@@ -181,20 +181,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -5.2
-    nr: 20.4
-    lim: 25.6
+    nrf: -10.2
+    nr: 17.9
+    lim: 28.2
     penalties:
       satFat: 12.7
       freeSugar: 14.8
       sodium: 0.7
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 26
@@ -205,15 +205,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 24
+    vitE: 25
     selenium: 18
     manganese: 15
     copper: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 95.4
-    ultraProcessedPct: 4.6
-    band: minimally-processed
+    minimallyProcessedPct: 83.2
+    ultraProcessedPct: 16.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gingersnaps"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

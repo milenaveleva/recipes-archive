@@ -28,6 +28,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 small zucchini (about 150 g)
     group: Main ingredients
     quantity: 1
@@ -38,6 +39,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium red onion (about 70 g)
     group: Main ingredients
     quantity: 1
@@ -48,6 +50,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium onion (about 70 g)
     group: Main ingredients
     quantity: 1
@@ -77,6 +80,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 120 g dry whole-wheat pasta (e.g. penne or fusilli)
     group: Main ingredients
     quantity: 120
@@ -87,6 +91,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g fresh baby spinach
     group: Main ingredients
     quantity: 50
@@ -97,6 +102,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 80 g grated Parmesan cheese
     group: Main ingredients
     quantity: 80
@@ -213,21 +219,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.688
-    estimatedShare: 0.2
+    load: 10.897
+    estimatedShare: 0.218
     ratios:
-      oligos: 10.688
+      oligos: 10.897
       fructose: 1.241
       polyols: 0
       lactose: 0.03
     perServing:
-      fructan_g: 2.049
-      gos_g: 0.109
+      fructan_g: 2.102
+      gos_g: 0.12
       excessFructose_g: 0.186
       lactose_g: 0.03
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.375
+      total_g: 2.437
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

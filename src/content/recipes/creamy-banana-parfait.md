@@ -51,6 +51,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 40 g honey
     group: Pudding layer
     quantity: 40
@@ -129,8 +130,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.2
     nr: 23.4
     lim: 14.3

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 168906
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp low-sodium soy sauce
     quantity: 2
     unit: tbsp

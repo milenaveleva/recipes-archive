@@ -154,10 +154,11 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 956
+    energyKcal: 258
+    energyKj: 1078
     protein_g: 2.5
     fat_g: 12.6
     satFat_g: 1.9
@@ -176,28 +177,28 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 2.8
-    nr: 18.6
-    lim: 15.8
+    nrf: -3.1
+    nr: 16.2
+    lim: 19.3
     penalties:
-      satFat: 4.1
-      freeSugar: 9.8
-      sodium: 1.8
+      satFat: 3.7
+      freeSugar: 14
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 40
       - name: "brown rice flour"
         pct: 28
       - name: "sugar"
@@ -207,6 +208,7 @@ nutrition:
   micronutrients:
     manganese: 37
     vitE: 19
+    niacin: 10
   processing:
     minimallyProcessedPct: 98
     ultraProcessedPct: 2

@@ -50,6 +50,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp simple syrup
     quantity: 1
     unit: tbsp
@@ -90,7 +91,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: E
-    points: 13
+    points: 14
     category: beverage
     version: "2023"
     coverage: 1
@@ -99,8 +100,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.2
     nr: 53.6
     lim: 35.4
@@ -124,8 +125,11 @@ nutrition:
     copper: 12
   processing:
     minimallyProcessedPct: 66.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 33.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

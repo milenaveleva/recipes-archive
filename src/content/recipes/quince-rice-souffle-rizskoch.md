@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml oat milk, unsweetened
     group: For the rice pudding
     quantity: 800
@@ -47,6 +48,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 4½ tbsp extra virgin olive oil
     group: For the rice pudding
     quantity: 4.5
@@ -161,8 +163,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.6
     nr: 28.1
     lim: 12.6
@@ -184,6 +186,7 @@ nutrition:
     manganese: 71
     copper: 30
     vitE: 29
+    niacin: 23
     selenium: 22
     pantothenicAcid: 19
     thiamin: 17

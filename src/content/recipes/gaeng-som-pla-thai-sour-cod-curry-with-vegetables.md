@@ -24,6 +24,7 @@ ingredients:
     fdcId: 95401253
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g white cabbage
     group: Main ingredients
     quantity: 200
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 169975
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g carrots
     group: Main ingredients
     quantity: 150
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g green beans
     group: Main ingredients
     quantity: 150
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 169961
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 shallots
     group: Main ingredients
     quantity: 2
@@ -59,6 +63,7 @@ ingredients:
     fdcId: 170499
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic
     group: Main ingredients
     quantity: 4
@@ -68,6 +73,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red chilli
     group: Main ingredients
     quantity: 1
@@ -76,6 +82,7 @@ ingredients:
     fdcId: 88143836
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tamarind paste
     group: Seasonings
     quantity: 2
@@ -86,6 +93,7 @@ ingredients:
     fdcId: 167763
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground turmeric
     group: Seasonings
     quantity: 1
@@ -96,6 +104,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp fish sauce
     group: Seasonings
     quantity: 3
@@ -106,6 +115,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tsp honey
     group: Seasonings
     quantity: 1.5
@@ -116,6 +126,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml water
     group: Seasonings
     quantity: 800
@@ -127,6 +138,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown jasmine rice, dry
     group: To serve
     quantity: 320
@@ -137,6 +149,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 506
@@ -158,8 +171,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1

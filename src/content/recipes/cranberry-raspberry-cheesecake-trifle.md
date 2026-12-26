@@ -104,6 +104,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 445 g sugar
     group: Cranberry Raspberry Filling
     quantity: 445
@@ -201,12 +202,12 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: D
-    points: 15
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
@@ -237,8 +238,12 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 59.4
-    ultraProcessedPct: 8.6
-    band: moderately-processed
+    ultraProcessedPct: 40.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lactose-free cream cheese"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

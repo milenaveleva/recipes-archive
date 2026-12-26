@@ -51,6 +51,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp lemon juice
     group: Soup base
     quantity: 1.5
@@ -61,6 +62,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     group: Soup base
     quantity: 1
@@ -71,6 +73,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme, fresh
     group: Soup base
     quantity: 4
@@ -111,6 +114,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette (about 250 g)
     group: Cheesy baguette
     quantity: 1
@@ -162,8 +166,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.4
     nr: 41.1
     lim: 18.6
@@ -202,7 +206,7 @@ nutrition:
     zinc: 12
   processing:
     minimallyProcessedPct: 43.6
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

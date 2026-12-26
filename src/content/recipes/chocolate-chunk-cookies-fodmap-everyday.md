@@ -85,6 +85,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 235
@@ -107,16 +108,16 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: E
-    points: 20
+    points: 23
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -1.8
     nr: 19.7

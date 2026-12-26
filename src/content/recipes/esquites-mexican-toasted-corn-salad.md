@@ -125,11 +125,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 1
-    band: poor
-    nrf: -1.5
-    nr: 35.9
-    lim: 37.4
+    score: 5
+    band: moderate
+    nrf: 18.7
+    nr: 39.6
+    lim: 20.9
     penalties:
       satFat: 11.5
       freeSugar: 0.1
@@ -155,6 +155,7 @@ nutrition:
     vitC: 11
     thiamin: 11
     copper: 11
+    vitE: 10
     vitK: 10
   processing:
     minimallyProcessedPct: 67.7

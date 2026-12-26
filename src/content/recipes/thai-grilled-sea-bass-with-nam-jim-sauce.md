@@ -100,6 +100,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 bunch fresh coriander
     group: For garnish and serving
     quantity: 1

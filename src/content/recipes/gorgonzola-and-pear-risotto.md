@@ -25,6 +25,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 pears
     group: Risotto base
     quantity: 2
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 169118
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g gorgonzola
     group: Risotto base
     quantity: 150
@@ -69,6 +71,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Risotto base
     quantity: 1
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 900 ml vegetable broth
     group: Risotto base
     quantity: 900
@@ -89,6 +93,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g parmesan
     group: Risotto base
     quantity: 40
@@ -145,14 +150,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 11.6
-    nr: 25.9
+    score: 4
+    band: low
+    nrf: 12
+    nr: 26.2
     lim: 14.3
     penalties:
       satFat: 7.6
@@ -172,10 +177,10 @@ nutrition:
     phosphorus: 39
     magnesium: 37
     copper: 34
-    vitE: 27
+    niacin: 31
+    vitE: 30
     calcium: 24
     manganese: 24
-    vitE: 21
     riboflavin: 19
     vitA: 18
     vitB12: 17

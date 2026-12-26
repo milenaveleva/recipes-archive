@@ -42,6 +42,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 200 g thick plum jam (lekvár)
     group: Filling
     quantity: 200
@@ -112,7 +113,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: C
-    points: 8
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -121,8 +122,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.1
     nr: 29.1
     lim: 14
@@ -161,8 +162,12 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 60
-    ultraProcessedPct: 20.4
-    band: moderately-processed
+    ultraProcessedPct: 40
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "thick plum jam"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

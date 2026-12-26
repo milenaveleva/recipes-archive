@@ -118,6 +118,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 40 g honey
     group: Filling
     quantity: 40
@@ -167,8 +168,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23
     nr: 31.5
     lim: 8.5

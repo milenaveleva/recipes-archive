@@ -26,6 +26,7 @@ ingredients:
     fdcId: 9000134
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 447 g grape tomatoes, halved
     quantity: 447
     unit: g
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g kalamata olives, sliced
     quantity: 100
     unit: g

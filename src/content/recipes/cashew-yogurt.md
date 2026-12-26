@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 tbsp plain yogurt with live cultures
     quantity: 2
     unit: tbsp
@@ -66,8 +67,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: D
-    points: 12
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

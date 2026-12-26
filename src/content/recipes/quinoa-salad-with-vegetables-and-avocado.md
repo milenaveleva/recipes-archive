@@ -27,6 +27,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 500 g tomatoes
     quantity: 500
     unit: g

@@ -91,8 +91,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 20.7
     nr: 44.9
     lim: 24.2

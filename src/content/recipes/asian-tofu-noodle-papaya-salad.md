@@ -132,6 +132,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 170 g ripe papaya, diced
     group: Salad
     quantity: 170
@@ -241,13 +242,13 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
@@ -276,7 +277,7 @@ nutrition:
     selenium: 147
     copper: 93
     vitK: 83
-    niacin: 68
+    niacin: 67
     vitC: 60
     calcium: 59
     magnesium: 46
@@ -293,7 +294,7 @@ nutrition:
     potassium: 15
   processing:
     minimallyProcessedPct: 77
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

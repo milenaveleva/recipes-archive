@@ -62,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp low-sodium soy sauce
     quantity: 3
     unit: tbsp
@@ -71,6 +72,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp gochugaru
     quantity: 2
     unit: tbsp
@@ -80,6 +82,7 @@ ingredients:
     fdcId: 9000166
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 170 g daikon, peeled and cut into 6 mm discs
     quantity: 170
     unit: g
@@ -89,6 +92,7 @@ ingredients:
     fdcId: 81006132
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 64 g kimchi
     quantity: 64
     unit: g
@@ -97,6 +101,7 @@ ingredients:
     fdcId: 170392
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 g firm tofu, cut into 6 mm slabs
     quantity: 400
     unit: g
@@ -106,6 +111,7 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 105
@@ -128,7 +134,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -171,7 +177,7 @@ nutrition:
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

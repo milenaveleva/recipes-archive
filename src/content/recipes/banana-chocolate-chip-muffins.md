@@ -88,16 +88,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1034
+    energyKcal: 265
+    energyKj: 1107
     protein_g: 3.2
     fat_g: 12.1
     satFat_g: 2.9
     carbs_g: 38.6
     fiber_g: 2
-    sugar_g: 9.9
+    sugar_g: 19.6
     sodium_mg: 119
-    availableCarb_g: 32.4
+    availableCarb_g: 36.6
   glycemic:
     gi: 61
     gl: 22
@@ -108,30 +108,30 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: D
-    points: 13
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 5.3
-    nr: 20.5
-    lim: 15.2
+    nrf: -1.5
+    nr: 19.1
+    lim: 20.6
     penalties:
       satFat: 5.6
-      freeSugar: 10.4
+      freeSugar: 13
       sodium: 2
-    coverage: 0.85
+    coverage: 1
     energySources:
+      - name: "extra virgin olive oil"
+        pct: 25
       - name: "brown rice flour"
         pct: 25
-      - name: "extra virgin olive oil"
-        pct: 24
       - name: "semisweet chocolate chips"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,12 +141,14 @@ nutrition:
     vitE: 13
     vitB6: 13
     niacin: 11
-    vitE: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 79
-    ultraProcessedPct: 21
-    band: minimally-processed
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 20.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

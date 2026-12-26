@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 109 g black beans, dry
     group: Spiced black bean filling
     quantity: 109
@@ -47,6 +48,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 onion
     group: Spiced black bean filling
     quantity: 1
@@ -136,7 +138,7 @@ nutrition:
     energyKj: 2050
     protein_g: 16.9
     fat_g: 16.1
-    satFat_g: 4.7
+    satFat_g: 5.1
     carbs_g: 72.5
     fiber_g: 10.3
     sugar_g: 4.7
@@ -151,8 +153,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -162,11 +164,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
-    nrf: 29
-    nr: 39.5
-    lim: 10.5
+    score: 6
+    band: moderate
+    nrf: 30
+    nr: 39.6
+    lim: 9.6
     penalties:
       satFat: 5.2
       freeSugar: 0.1
@@ -198,8 +200,7 @@ nutrition:
     calcium: 18
     vitC: 17
     potassium: 16
-    vitE: 14
-    niacin: 13
+    vitE: 15
     pantothenicAcid: 10
     selenium: 10
   processing:

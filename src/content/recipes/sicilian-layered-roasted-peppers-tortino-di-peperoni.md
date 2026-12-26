@@ -161,8 +161,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 91.2
     nr: 111.9
     lim: 20.7

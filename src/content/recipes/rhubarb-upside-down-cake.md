@@ -154,12 +154,12 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
@@ -187,12 +187,13 @@ nutrition:
     vitK: 21
     phosphorus: 18
     vitE: 17
+    niacin: 14
     vitB6: 11
     calcium: 11
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 98.3
-    ultraProcessedPct: 1.7
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

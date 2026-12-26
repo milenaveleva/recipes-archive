@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 480 ml water
     quantity: 480
     unit: ml
@@ -37,6 +38,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 medium leek, white and light green parts, chopped
     quantity: 1
     unit: medium
@@ -145,7 +147,7 @@ nutrition:
     measuredGiPct: 1
   nutriScore:
     grade: A
-    points: -8
+    points: -3
     category: general
     version: "2023"
     coverage: 1

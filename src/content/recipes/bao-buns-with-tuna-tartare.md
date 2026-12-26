@@ -45,6 +45,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
+    liquid: kept
   - raw: 15 g Greek yogurt
     group: Filling
     quantity: 15
@@ -122,7 +123,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: -7
+    points: -6
     category: general
     version: "2023"
     coverage: 1

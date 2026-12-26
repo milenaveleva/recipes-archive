@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp olive oil
     quantity: 2
     unit: tsp
@@ -53,6 +54,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 small red bell pepper, diced
     quantity: 1
     unit: small

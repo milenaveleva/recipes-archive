@@ -50,6 +50,7 @@ ingredients:
     fdcId: 170379
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 g zucchini, chopped
     quantity: 250
     unit: g
@@ -59,6 +60,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 g spinach
     quantity: 60
     unit: g
@@ -67,6 +69,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g kale, chopped
     quantity: 40
     unit: g
@@ -76,6 +79,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 720 ml vegetable broth
     quantity: 720
     unit: ml
@@ -85,6 +89,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ cup nutritional yeast
     quantity: 0.25
     unit: cup

@@ -131,7 +131,7 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 78.2
-    ultraProcessedPct: 21.8
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

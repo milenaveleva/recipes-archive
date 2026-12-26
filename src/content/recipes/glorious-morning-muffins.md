@@ -174,12 +174,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5
     nr: 20.4
     lim: 15.4
@@ -206,7 +206,7 @@ nutrition:
     niacin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 onions
     group: Bean stew base
     quantity: 2
@@ -110,6 +111,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 300 g whole-wheat flour
     group: Homemade dumplings
     quantity: 300
@@ -138,6 +140,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 601
@@ -160,7 +163,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -7
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -171,15 +174,15 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
-    nrf: 57
-    nr: 59.4
-    lim: 2.5
+    band: moderate
+    nrf: 57.4
+    nr: 59.7
+    lim: 2.3
     penalties:
       satFat: 1.9
       freeSugar: 0
       sodium: 0.3
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 46
@@ -206,7 +209,7 @@ nutrition:
     vitE: 25
     potassium: 25
     pantothenicAcid: 23
-    vitA: 16
+    vitA: 17
     choline: 16
     vitK: 12
     calcium: 10

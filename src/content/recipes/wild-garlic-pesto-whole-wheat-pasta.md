@@ -83,6 +83,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g grated cheese
     group: For the pasta
     quantity: 150
@@ -169,8 +170,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.8
     nr: 36.2
     lim: 13.4

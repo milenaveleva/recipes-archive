@@ -67,6 +67,7 @@ ingredients:
     fdcId: 169212
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp low-sodium soy sauce
     quantity: 3
     unit: tbsp
@@ -76,6 +77,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp rice vinegar
     quantity: 3
     unit: tbsp
@@ -85,6 +87,7 @@ ingredients:
     fdcId: 81017016
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp balsamic vinegar
     quantity: 2
     unit: tsp
@@ -94,6 +97,7 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp maple syrup
     quantity: 2
     unit: tsp
@@ -103,6 +107,7 @@ ingredients:
     fdcId: 169661
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml low-FODMAP vegetable stock
     quantity: 1000
     unit: ml
@@ -112,6 +117,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 25 g cornstarch
     quantity: 25
     unit: g
@@ -120,6 +126,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp warm water
     quantity: 3
     unit: tbsp
@@ -129,7 +136,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 120 g edamame
     quantity: 120
     unit: g
@@ -138,6 +146,7 @@ ingredients:
     fdcId: 81006017
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g firm tofu, cubed
     quantity: 150
     unit: g
@@ -147,6 +156,7 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -154,6 +164,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 246
@@ -225,9 +236,12 @@ nutrition:
     vitE: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 55
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 63.2
+    ultraProcessedPct: 4.7
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -236,18 +250,18 @@ nutrition:
     load: 9.031
     estimatedShare: 1
     ratios:
-      oligos: 0.79
+      oligos: 0.915
       fructose: 1.539
       polyols: 9.031
       lactose: 0
     perServing:
-      fructan_g: 0.06
-      gos_g: 0.172
+      fructan_g: 0.063
+      gos_g: 0.207
       excessFructose_g: 0.231
       lactose_g: 0
       sorbitol_g: 0.103
       mannitol_g: 1.806
-      total_g: 2.373
+      total_g: 2.41
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -123,6 +123,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 4 green onions, thinly sliced
     quantity: 4
     item: green onions

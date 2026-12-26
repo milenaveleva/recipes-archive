@@ -98,23 +98,23 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 52.4
-    lim: 13.2
+    nrf: 39.8
+    nr: 52.6
+    lim: 12.8
     penalties:
-      satFat: 6.4
+      satFat: 6
       freeSugar: 6.5
       sodium: 0.3
     coverage: 1

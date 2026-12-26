@@ -191,8 +191,8 @@ nutrition:
     iron: 15
     folate: 14
   processing:
-    minimallyProcessedPct: 37.4
-    ultraProcessedPct: 62.6
+    minimallyProcessedPct: 37.5
+    ultraProcessedPct: 62.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

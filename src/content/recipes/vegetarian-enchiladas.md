@@ -49,6 +49,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 6 whole-wheat tortillas
     quantity: 6
     item: whole-wheat tortillas
@@ -133,7 +134,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.5
     nr: 67.9
     lim: 15.4

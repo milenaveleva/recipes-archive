@@ -66,6 +66,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 1 large potato, diced
     group: Cheese sauce
     quantity: 1
@@ -146,6 +147,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 115 g broccoli, finely chopped
     group: Broccoli filling
     quantity: 115

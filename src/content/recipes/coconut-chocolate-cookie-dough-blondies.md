@@ -86,15 +86,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 849
+    energyKcal: 226
+    energyKj: 945
     protein_g: 2
     fat_g: 12.2
     satFat_g: 4.1
     carbs_g: 28.9
     fiber_g: 1.4
-    sugar_g: 14.3
-    sodium_mg: 10
+    sugar_g: 18.6
+    sodium_mg: 9
     availableCarb_g: 27.5
   glycemic:
     gi: 63
@@ -106,39 +106,44 @@ nutrition:
     measuredGiPct: 29
   nutriScore:
     grade: E
-    points: 21
+    points: 25
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -4.1
-    nr: 17
-    lim: 21.1
+    nrf: -10.3
+    nr: 15.2
+    lim: 25.5
     penalties:
       satFat: 9.1
-      freeSugar: 15.3
+      freeSugar: 16.2
       sodium: 0.2
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 27
+      - name: "light brown sugar"
+        pct: 24
       - name: "semisweet chocolate chunks"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 22
-    vitE: 11
+    vitE: 12
   processing:
-    minimallyProcessedPct: 81
-    ultraProcessedPct: 19
-    band: minimally-processed
+    minimallyProcessedPct: 81.1
+    ultraProcessedPct: 18.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate chunks"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

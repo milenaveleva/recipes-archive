@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g parsley root
     group: Vegetable spread
     quantity: 150
@@ -34,6 +35,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 100 g celeriac
     group: Vegetable spread
     quantity: 100
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 eggs, hard-boiled
     group: Vegetable spread
     quantity: 2
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     group: Vegetable spread
     quantity: 3
@@ -161,7 +165,7 @@ nutrition:
     aromaticAdjustment: -0.006
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 63.3
     nr: 73.6
     lim: 10.3
@@ -185,6 +189,7 @@ nutrition:
     manganese: 47
     selenium: 36
     vitE: 33
+    niacin: 28
     vitC: 24
     copper: 20
     thiamin: 19
@@ -201,8 +206,11 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 63.8
-    ultraProcessedPct: 35.4
-    band: highly-processed
+    ultraProcessedPct: 1.9
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -27,6 +27,7 @@ ingredients:
     fdcId: 9000133
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
     unit: tbsp
@@ -84,6 +85,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 10 g fresh parsley
     quantity: 10
     unit: g
@@ -126,7 +128,7 @@ nutrition:
     aromaticAdjustment: -0.007
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.2
     nr: 63.9
     lim: 3.7

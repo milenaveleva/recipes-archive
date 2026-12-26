@@ -55,6 +55,7 @@ ingredients:
     fdcId: 9000002
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp low-sodium soy sauce
     group: Tofu
     quantity: 3
@@ -65,6 +66,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp honey
     group: Tofu
     quantity: 2
@@ -75,6 +77,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: Broth and vegetables
     quantity: 2
@@ -102,6 +105,7 @@ ingredients:
     fdcId: 172470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp miso
     group: Broth and vegetables
     quantity: 2
@@ -112,6 +116,7 @@ ingredients:
     fdcId: 172442
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable stock
     group: Broth and vegetables
     quantity: 1
@@ -122,6 +127,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp rice vinegar
     group: Broth and vegetables
     quantity: 1
@@ -132,6 +138,7 @@ ingredients:
     fdcId: 81017016
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 carrots
     group: Broth and vegetables
     quantity: 2
@@ -169,6 +176,7 @@ ingredients:
     fdcId: 9000162
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 spring onion
     group: To serve
     quantity: 1
@@ -228,10 +236,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 2
-    band: poor
-    nrf: 16.7
-    nr: 37.8
+    score: 5
+    band: moderate
+    nrf: 19.4
+    nr: 40.4
     lim: 21
     penalties:
       satFat: 3

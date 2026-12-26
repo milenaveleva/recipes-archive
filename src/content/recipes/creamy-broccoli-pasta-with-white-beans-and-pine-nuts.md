@@ -46,6 +46,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 83 g white beans, dry
     group: Main ingredients
     quantity: 83
@@ -57,6 +58,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: juice of ½ lemon
     group: Main ingredients
     item: juice of ½ lemon
@@ -163,8 +165,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.4
     nr: 52.1
     lim: 3.8

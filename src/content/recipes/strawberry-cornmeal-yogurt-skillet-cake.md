@@ -105,14 +105,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1210
-    protein_g: 4.6
+    energyKcal: 328
+    energyKj: 1373
+    protein_g: 4.5
     fat_g: 13
     satFat_g: 2.2
     carbs_g: 49.7
     fiber_g: 1.7
-    sugar_g: 27.3
+    sugar_g: 27.4
     sodium_mg: 76
     availableCarb_g: 48
   glycemic:
@@ -124,26 +124,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 9.4
-    nr: 25.9
-    lim: 16.5
+    score: 3
+    band: low
+    nrf: 3
+    nr: 22.5
+    lim: 19.4
     penalties:
       satFat: 3.4
-      freeSugar: 16.3
+      freeSugar: 15.1
       sodium: 1
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
@@ -158,6 +158,7 @@ nutrition:
     vitE: 19
     vitC: 15
     phosphorus: 14
+    niacin: 12
     pantothenicAcid: 10
     vitB6: 10
   processing:

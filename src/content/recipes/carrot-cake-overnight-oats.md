@@ -139,8 +139,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.6
     nr: 40.4
     lim: 8.8
@@ -165,6 +165,7 @@ nutrition:
     vitE: 32
     vitA: 26
     magnesium: 26
+    niacin: 16
     iron: 13
     phosphorus: 12
     potassium: 11
@@ -172,7 +173,7 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 86.2
-    ultraProcessedPct: 13.8
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

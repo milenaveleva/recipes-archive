@@ -27,6 +27,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 265 g white beans (cannellini), dry
     quantity: 265
     unit: g
@@ -37,6 +38,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 2 large potatoes
     quantity: 2
     unit: large
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 carrots
     quantity: 2
     item: carrots
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 g turnip greens, kale or chard leaves
     quantity: 80
     unit: g
@@ -61,6 +65,7 @@ ingredients:
     fdcId: 170061
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp smoked paprika
     quantity: 1
     unit: tsp
@@ -70,6 +75,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 310

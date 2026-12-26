@@ -43,6 +43,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.2 l low-FODMAP vegetable stock
     quantity: 1.2
     unit: l
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g polenta (coarse cornmeal)
     quantity: 200
     unit: g
@@ -61,6 +63,7 @@ ingredients:
     fdcId: 91006872
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 1/4 tbsp olive oil
     quantity: 2.25
     unit: tbsp
@@ -155,7 +158,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -151,8 +151,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.4
     nr: 38.4
     lim: 19
@@ -193,7 +193,7 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 74.3
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

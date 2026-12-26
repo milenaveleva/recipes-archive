@@ -177,7 +177,6 @@ nutrition:
     riboflavin: 39
     niacin: 39
     pantothenicAcid: 32
-    niacin: 27
     vitE: 25
     phosphorus: 23
     calcium: 20

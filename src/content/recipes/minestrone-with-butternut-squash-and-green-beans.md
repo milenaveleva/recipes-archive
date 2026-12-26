@@ -25,6 +25,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g whole-wheat conchiglie, dry
     quantity: 100
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g carrots
     quantity: 200
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g celeriac
     quantity: 200
     unit: g
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g butternut squash
     quantity: 500
     unit: g
@@ -58,6 +62,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g green beans
     quantity: 200
     unit: g
@@ -66,6 +71,7 @@ ingredients:
     fdcId: 169961
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     quantity: 1
     item: onion
@@ -89,6 +95,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tomato purée
     quantity: 2
     unit: tbsp
@@ -98,6 +105,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 95 g red kidney beans, dry
     quantity: 95
     unit: g
@@ -108,6 +116,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
     unit: tbsp
@@ -126,6 +135,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     quantity: 1
     unit: tsp
@@ -135,6 +145,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -152,6 +163,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g basil, fresh
     group: To serve
     quantity: 10
@@ -182,6 +194,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 459
@@ -238,12 +251,12 @@ nutrition:
     manganese: 81
     copper: 74
     vitK: 67
+    niacin: 56
     vitC: 51
     vitE: 45
     vitB6: 45
     selenium: 44
     thiamin: 41
-    niacin: 38
     magnesium: 37
     iron: 34
     potassium: 32
@@ -255,8 +268,8 @@ nutrition:
     calcium: 20
     choline: 10
   processing:
-    minimallyProcessedPct: 86
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 86.1
+    ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -269,18 +282,18 @@ nutrition:
     load: 14.302
     estimatedShare: 0.57
     ratios:
-      oligos: 11.958
+      oligos: 12.132
       fructose: 2.594
       polyols: 14.302
       lactose: 0.008
     perServing:
-      fructan_g: 2.232
-      gos_g: 0.3
+      fructan_g: 2.275
+      gos_g: 0.308
       excessFructose_g: 0.389
       lactose_g: 0.008
       sorbitol_g: 0.186
       mannitol_g: 2.86
-      total_g: 5.975
+      total_g: 6.027
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

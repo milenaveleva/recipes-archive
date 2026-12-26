@@ -135,6 +135,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp parsley, fresh, chopped
     group: Lentils
     quantity: 4
@@ -224,7 +225,6 @@ nutrition:
     magnesium: 30
     riboflavin: 29
     zinc: 29
-    niacin: 25
     vitE: 23
     calcium: 13
     selenium: 12

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 onion
     group: Ingredients
     quantity: 1
@@ -162,16 +163,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 7
-    band: high
-    nrf: 53.8
-    nr: 62.4
-    lim: 8.6
+    band: moderate
+    nrf: 54.1
+    nr: 62.6
+    lim: 8.5
     penalties:
       satFat: 1.8
       freeSugar: 0.2

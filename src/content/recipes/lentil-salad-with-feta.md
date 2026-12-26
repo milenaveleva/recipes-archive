@@ -22,6 +22,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 65 g carrot
     group: For the lentils
     quantity: 65
@@ -198,8 +199,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.1
     nr: 39.4
     lim: 16.3

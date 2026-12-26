@@ -103,6 +103,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste

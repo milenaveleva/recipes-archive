@@ -77,7 +77,7 @@ nutrition:
     satFat_g: 0.7
     carbs_g: 9.6
     fiber_g: 0.5
-    sugar_g: 3.3
+    sugar_g: 4.4
     sodium_mg: 1
     availableCarb_g: 9.1
   glycemic:
@@ -90,23 +90,23 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: -4.4
-    nr: 20.5
-    lim: 24.8
+    score: 3
+    band: low
+    nrf: 1.9
+    nr: 20.9
+    lim: 19
     penalties:
       satFat: 5.6
-      freeSugar: 19.2
+      freeSugar: 13.4
       sodium: 0.1
     coverage: 1
     energySources:
@@ -121,7 +121,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 82.2
     ultraProcessedPct: 17.8
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

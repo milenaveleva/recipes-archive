@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Ragù
     quantity: 1
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 35 g dried mushrooms
     group: Ragù
     quantity: 35
@@ -70,6 +72,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 can (400 g) chopped tomatoes
     group: Ragù
     quantity: 400
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g tomato paste
     group: Ragù
     quantity: 20
@@ -88,6 +92,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sunflower oil
     group: Ragù
     quantity: 1
@@ -108,6 +113,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp Worcestershire sauce
     group: Ragù
     quantity: 2
@@ -118,6 +124,7 @@ ingredients:
     fdcId: 171610
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     group: Ragù
     quantity: 1
@@ -128,6 +135,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     group: Ragù
     quantity: 1
@@ -138,6 +146,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g whole-grain cornmeal, dry
     group: Polenta
     quantity: 150
@@ -148,6 +157,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 900 ml water
     group: Polenta
     quantity: 900
@@ -159,6 +169,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 522
@@ -181,7 +192,7 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: A
-    points: -6
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -242,21 +253,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.86
-    estimatedShare: 0.267
+    load: 12.618
+    estimatedShare: 0.326
     ratios:
-      oligos: 11.86
+      oligos: 12.618
       fructose: 2.639
       polyols: 9.059
       lactose: 0
     perServing:
-      fructan_g: 2.067
-      gos_g: 0.536
+      fructan_g: 2.149
+      gos_g: 0.681
       excessFructose_g: 0.396
       lactose_g: 0
       sorbitol_g: 0.187
       mannitol_g: 1.812
-      total_g: 4.997
+      total_g: 5.225
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

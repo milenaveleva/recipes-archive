@@ -24,6 +24,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g radicchio
     group: Main ingredients
     quantity: 150
@@ -124,8 +125,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.4
     nr: 25.9
     lim: 10.5
@@ -148,6 +149,7 @@ nutrition:
     copper: 111
     manganese: 103
     vitE: 54
+    niacin: 53
     zinc: 35
     magnesium: 32
     vitB6: 29

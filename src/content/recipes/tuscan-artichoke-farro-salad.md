@@ -25,6 +25,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g marinated artichoke hearts, drained
     group: Salad base
     quantity: 200
@@ -143,7 +144,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.5
     nr: 41.9
@@ -182,7 +183,7 @@ nutrition:
     riboflavin: 15
     folate: 12
   processing:
-    minimallyProcessedPct: 79.3
+    minimallyProcessedPct: 79.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

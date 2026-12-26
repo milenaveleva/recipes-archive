@@ -38,6 +38,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 445 g red cabbage, chopped
     group: For the Harvest Bowl
     quantity: 445

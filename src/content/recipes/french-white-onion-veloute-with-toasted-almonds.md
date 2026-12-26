@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: Ingredients
     quantity: 2
@@ -43,6 +44,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Ingredients
     quantity: 1
@@ -53,6 +55,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 700 ml vegetable broth
     group: Ingredients
     quantity: 700
@@ -63,6 +66,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based whipping cream
     group: Ingredients
     quantity: 150
@@ -73,6 +77,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g flaked almonds
     group: Ingredients
     quantity: 40
@@ -145,8 +150,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.5
     nr: 41.1
     lim: 13.6
@@ -173,10 +178,15 @@ nutrition:
     magnesium: 12
     vitC: 11
     thiamin: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 77.3
-    ultraProcessedPct: 19.5
-    band: minimally-processed
+    ultraProcessedPct: 22.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

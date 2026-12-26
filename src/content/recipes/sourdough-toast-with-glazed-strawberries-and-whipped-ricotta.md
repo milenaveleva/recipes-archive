@@ -107,8 +107,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20
     nr: 41.4
     lim: 21.4
@@ -131,6 +131,7 @@ nutrition:
     vitC: 49
     selenium: 28
     vitB12: 27
+    niacin: 25
     vitE: 24
     riboflavin: 24
     calcium: 18
@@ -146,7 +147,7 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 43.4
-    ultraProcessedPct: 31.9
+    ultraProcessedPct: 31.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

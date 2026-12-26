@@ -57,6 +57,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 500 g white asparagus
     group: Filling
     quantity: 500
@@ -154,8 +155,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.9
     nr: 39
     lim: 7.1
@@ -178,6 +179,7 @@ nutrition:
     copper: 105
     selenium: 100
     vitE: 96
+    niacin: 89
     vitK: 67
     phosphorus: 67
     zinc: 62
@@ -185,7 +187,6 @@ nutrition:
     magnesium: 53
     riboflavin: 51
     iron: 51
-    niacin: 48
     pantothenicAcid: 38
     choline: 38
     vitB6: 34
@@ -197,7 +198,7 @@ nutrition:
     vitC: 17
   processing:
     minimallyProcessedPct: 81
-    ultraProcessedPct: 9.8
+    ultraProcessedPct: 8.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

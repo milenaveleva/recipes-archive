@@ -100,6 +100,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp toasted black sesame seeds
     group: Assembly
     quantity: 2

@@ -178,6 +178,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 419
@@ -210,8 +211,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.2
     nr: 52.1
     lim: 3.9
@@ -246,7 +247,6 @@ nutrition:
     riboflavin: 19
     potassium: 19
     vitE: 18
-    niacin: 14
     calcium: 14
     vitA: 11
     choline: 10

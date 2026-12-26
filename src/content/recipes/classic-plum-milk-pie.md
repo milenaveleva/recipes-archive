@@ -131,8 +131,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 20.6
     nr: 31.3
     lim: 10.7
@@ -163,7 +163,6 @@ nutrition:
     pantothenicAcid: 15
     vitE: 14
     magnesium: 14
-    niacin: 13
     iron: 12
     vitB6: 10
     vitB12: 10

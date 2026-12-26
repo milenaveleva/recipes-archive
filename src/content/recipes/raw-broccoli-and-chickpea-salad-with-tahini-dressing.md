@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 large bell peppers, finely diced
     quantity: 2
     unit: large

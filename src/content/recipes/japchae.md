@@ -23,6 +23,7 @@ ingredients:
     fdcId: 9000163
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g onion, thinly sliced
     quantity: 60
     unit: g
@@ -143,15 +144,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 2
-    band: poor
-    nrf: 17.3
-    nr: 26.5
+    score: 5
+    band: moderate
+    nrf: 17.6
+    nr: 26.7
     lim: 9.1
     penalties:
       satFat: 0.2

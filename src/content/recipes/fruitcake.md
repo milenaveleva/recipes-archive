@@ -158,8 +158,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 56
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -170,9 +170,9 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.4
-    nr: 17.1
-    lim: 20.5
+    nrf: -5.3
+    nr: 16.3
+    lim: 21.6
     penalties:
       satFat: 2.2
       freeSugar: 19.1
@@ -182,7 +182,7 @@ nutrition:
       - name: "candied mixed citrus peel"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
       - name: "pecans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,7 +191,7 @@ nutrition:
     manganese: 12
   processing:
     minimallyProcessedPct: 77.4
-    ultraProcessedPct: 22.6
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

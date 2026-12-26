@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 400 g cremini mushrooms
     group: Rice and mushroom ragout
     quantity: 400
@@ -130,6 +131,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 608

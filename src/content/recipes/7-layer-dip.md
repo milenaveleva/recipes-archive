@@ -98,12 +98,12 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
@@ -132,7 +132,7 @@ nutrition:
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "tomato salsa"
+      - "low-FODMAP tomato salsa"
       - "plant-based sour cream"
       - "cheddar"
     method: NOVA (energy-weighted)

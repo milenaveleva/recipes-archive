@@ -51,6 +51,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     group: Ingredients
     quantity: 1
@@ -61,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: Ingredients
     quantity: 2
@@ -132,8 +134,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 92
     nr: 117.9
     lim: 25.9
@@ -163,6 +165,7 @@ nutrition:
     magnesium: 18
     potassium: 16
     riboflavin: 15
+    niacin: 15
     thiamin: 14
     iron: 14
   processing:

@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 100 g baby spinach
     group: Ingredients
     quantity: 100
@@ -113,6 +114,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 524
@@ -135,7 +137,7 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -145,7 +147,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.9
     nr: 70
     lim: 14.1
@@ -182,7 +184,6 @@ nutrition:
     vitB12: 26
     calcium: 26
     iron: 24
-    niacin: 23
     potassium: 22
     selenium: 13
   processing:

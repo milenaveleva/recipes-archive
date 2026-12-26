@@ -114,8 +114,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.6
     nr: 26.7
     lim: 15.1
@@ -139,6 +139,7 @@ nutrition:
     phosphorus: 15
     selenium: 15
     copper: 15
+    niacin: 11
   processing:
     minimallyProcessedPct: 99.1
     ultraProcessedPct: 0

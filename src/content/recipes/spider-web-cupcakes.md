@@ -47,6 +47,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 109 g brown rice flour
     group: Chocolate Cupcakes
     quantity: 109
@@ -153,7 +154,7 @@ nutrition:
     satFat_g: 6
     carbs_g: 33
     fiber_g: 1.9
-    sugar_g: 14.9
+    sugar_g: 24
     sodium_mg: 59
     availableCarb_g: 31.1
   glycemic:
@@ -165,24 +166,24 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 45
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -5.5
-    nr: 19.3
-    lim: 24.8
+    nrf: -8.1
+    nr: 19.5
+    lim: 27.6
     penalties:
       satFat: 10.4
-      freeSugar: 13.5
+      freeSugar: 16.3
       sodium: 0.9
     coverage: 1
     energySources:
@@ -197,7 +198,7 @@ nutrition:
   micronutrients:
     copper: 18
     manganese: 17
-    vitE: 12
+    vitE: 13
     magnesium: 11
   processing:
     minimallyProcessedPct: 36.4

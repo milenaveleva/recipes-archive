@@ -104,14 +104,14 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1151
-    protein_g: 3.1
+    energyKcal: 305
+    energyKj: 1275
+    protein_g: 3
     fat_g: 16.9
     satFat_g: 3.9
     carbs_g: 37.2
     fiber_g: 1.7
-    sugar_g: 20.4
+    sugar_g: 24.4
     sodium_mg: 70
     availableCarb_g: 35.5
   glycemic:
@@ -124,25 +124,25 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: E
-    points: 21
+    points: 24
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -1.3
-    nr: 17.9
-    lim: 19.3
+    nrf: -6.9
+    nr: 16.4
+    lim: 23.3
     penalties:
       satFat: 6.4
-      freeSugar: 15.3
+      freeSugar: 15.9
       sodium: 1
-    coverage: 0.71
+    coverage: 1
     energySources:
       - name: "sugar"
         pct: 24
@@ -153,13 +153,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitE: 18
     manganese: 17
-    vitE: 16
     copper: 14
   processing:
-    minimallyProcessedPct: 86.7
-    ultraProcessedPct: 13.3
-    band: minimally-processed
+    minimallyProcessedPct: 71
+    ultraProcessedPct: 29
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate chips"
+      - "chocolate sandwich cookies"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

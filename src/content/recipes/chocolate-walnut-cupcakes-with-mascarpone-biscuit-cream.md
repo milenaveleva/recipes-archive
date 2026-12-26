@@ -146,6 +146,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 333
@@ -168,7 +169,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -177,8 +178,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 7.3
     nr: 27
     lim: 19.7
@@ -201,6 +202,7 @@ nutrition:
     manganese: 30
     magnesium: 16
     vitE: 13
+    niacin: 12
     phosphorus: 12
     selenium: 11
     iron: 10

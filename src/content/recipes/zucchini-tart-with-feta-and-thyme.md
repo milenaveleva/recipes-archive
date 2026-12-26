@@ -133,6 +133,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 826
@@ -154,8 +155,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 7
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -165,8 +166,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.8
     nr: 36.5
     lim: 17.7
@@ -189,6 +190,7 @@ nutrition:
     vitE: 54
     selenium: 50
     vitB12: 42
+    niacin: 40
     phosphorus: 35
     calcium: 33
     zinc: 30

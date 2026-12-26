@@ -59,6 +59,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp dried sage-thyme seasoning blend
     quantity: 1
     unit: tsp

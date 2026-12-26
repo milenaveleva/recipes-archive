@@ -13,7 +13,6 @@ import { computeScores, type ScoredIngredient, type ScoreResult, type ScoreOptio
 import {
   nutrientsFor as nutrientsForShared,
   type PolyphenolTable,
-  fvlFromCategory,
   giFor,
   cookIngredient,
   dataSourcesFor as dataSourcesForShared,
@@ -35,6 +34,8 @@ import type { ExtractedRecipe } from '../../core/types';
 // static asset and hand back the URL; `loadFoods()` fetches it once on demand.
 import foodsUrl from '../../data/usda-foods.json?url';
 import foodScoringData from '../../data/food-scoring.json';
+import nutriFoodsData from '../../data/nutriscore-foods.json';
+import type { NutriFoodTable } from '../../core/nutriscoreDish';
 import polyphenolData from '../../data/polyphenols.json';
 import betaCaroteneData from '../../data/beta-carotene.json';
 import fodmapData from '../../data/fodmap.json';
@@ -68,7 +69,7 @@ export function loadFoods(): Promise<void> {
   return loadPromise;
 }
 
-/** Hand-curated, cited scoring metadata per USDA food (GI, FVL). Inflammation is
+/** Hand-curated, cited scoring metadata per USDA food (GI). Inflammation is
  *  computed from composition (src/core/fii.ts), not curated here. */
 interface FoodScoring {
   gi?: number;
@@ -76,9 +77,10 @@ interface FoodScoring {
   giConfidence?: string;
   /** GI when the food is eaten as shaped, boiled dough (see core/recipeScore.giFor). */
   giDough?: { gi: number; giSource?: string; giConfidence?: string };
-  fvl?: boolean;
 }
 const FOOD_SCORING = foodScoringData as Record<string, FoodScoring>;
+/** Each food's Nutri-Score entry (FVL factor, class), the same table the rescorer reads. */
+const NUTRI_FOODS = nutriFoodsData as unknown as NutriFoodTable;
 
 /** Polyphenol subclasses (mg/100g) and β-carotene (µg/100g) per fdcId, merged into nutrients for the inflammation score. */
 const POLYPHENOLS = bioactiveTable(polyphenolData, betaCaroteneData);
@@ -369,7 +371,7 @@ export function computeNutrition(
  */
 export function validateRows(
   rows: IngredientRow[],
-  fields: Pick<FormState, 'title' | 'servings' | 'course' | 'sourceKcalPerServing'> & Partial<Pick<FormState, 'lists' | 'sourceName' | 'sourceUrl'>>,
+  fields: Pick<FormState, 'title' | 'servings' | 'course' | 'sourceKcalPerServing'> & Partial<Pick<FormState, 'lists' | 'sourceName' | 'sourceUrl' | 'nutriCategory'>>,
   resolved: ResolvedIngredient[],
   macro: MacroComputation,
 ): ValidationResult {
@@ -381,6 +383,7 @@ export function validateRows(
       lists: (fields.lists ?? '').split(',').map((l) => l.trim()).filter(Boolean),
       // The source decides whether the recipe is low FODMAP (houseRules isLowFodmapRecipe), as in normalizeRows.
       source: { kcalPerServing: safeKcal(fields.sourceKcalPerServing), name: fields.sourceName || undefined, url: fields.sourceUrl || undefined },
+      nutriCategory: fields.nutriCategory || undefined,
       ingredients: draftIngredients(rows),
     },
     FOOD_BY_ID,
@@ -484,7 +487,8 @@ export function rowsToScored(rows: IngredientRow[]): ScoredIngredient[] {
         nutrients: cooked.nutrients,
         gi: giFor(s, r.starchForm).gi,
         giMeasured: giFor(s, r.starchForm).measured,
-        fvl: s?.fvl ?? fvlFromCategory(food),
+        nutri: r.selectedFdcId != null ? NUTRI_FOODS[String(r.selectedFdcId)] ?? null : null,
+        liquid: r.liquid,
         nova: food?.nova ?? null,
         // Same text the draft stores as `raw` (rowToDraftIngredient), so a rescore of
         // the committed markdown reads the identical processing markers.
@@ -553,16 +557,8 @@ export interface FormState {
   cuisine: string;
   course: string;
   category: string;
-  /** Nutri-Score category of the finished dish (NOT the taxonomy `category` above). */
-  nutriCategory: NutriCategory;
-  /** Beverages: a non-nutritive sweetener is present (drives the Nutri-Score NNS penalty). */
-  nnsPresent: boolean;
-  /** Beverages: the drink is plain water (Nutri-Score forces grade A). */
-  isWater: boolean;
-  /** General food: the dish IS a cheese (Nutri-Score keeps its protein points past the negative cap). */
-  isCheese: boolean;
-  /** General food: red/processed meat is the main protein (caps Nutri-Score protein points, Merz 2024). */
-  redMeat: boolean;
+  /** Nutri-Score category override (NOT the taxonomy `category` above); '' = derived. */
+  nutriCategory: NutriCategory | '';
   lists: string; // comma-separated
   imageUrl: string;
   sourceName: string;
@@ -581,11 +577,7 @@ export const EMPTY_FORM: FormState = {
   cuisine: '',
   course: '',
   category: '',
-  nutriCategory: 'general',
-  nnsPresent: false,
-  isWater: false,
-  isCheese: false,
-  redMeat: false,
+  nutriCategory: '',
   lists: '',
   imageUrl: '',
   sourceName: '',
@@ -649,19 +641,11 @@ export interface StoredRecipe {
   cuisine?: string;
   course?: string;
   category?: string;
+  nutriCategory?: NutriCategory;
   lists?: string[];
   imageUrl?: string;
   source?: { name?: string; url?: string; kcalPerServing?: number };
   ingredients?: StoredIngredient[];
-  nutrition?: {
-    nutriScore?: {
-      category?: NutriCategory;
-      nnsPresent?: boolean;
-      isWater?: boolean;
-      isCheese?: boolean;
-      redMeat?: boolean;
-    };
-  };
 }
 
 /** Seed the form fields from a stored recipe's frontmatter (for editing). */
@@ -676,11 +660,7 @@ export function formFromRecipe(recipe: StoredRecipe, steps: string[]): FormState
     cuisine: recipe.cuisine ?? '',
     course: recipe.course ?? '',
     category: recipe.category ?? '',
-    nutriCategory: recipe.nutrition?.nutriScore?.category ?? 'general',
-    nnsPresent: recipe.nutrition?.nutriScore?.nnsPresent ?? false,
-    isWater: recipe.nutrition?.nutriScore?.isWater ?? false,
-    isCheese: recipe.nutrition?.nutriScore?.isCheese ?? false,
-    redMeat: recipe.nutrition?.nutriScore?.redMeat ?? false,
+    nutriCategory: recipe.nutriCategory ?? '',
     lists: (recipe.lists ?? []).join(', '),
     imageUrl: recipe.imageUrl ?? '',
     sourceName: recipe.source?.name ?? '',
@@ -819,29 +799,27 @@ export function buildDraft(
   // Only score when a nutrition block will actually be emitted.
   const scores: ScoreResult = macro.contributingCount
     ? computeRecipeScores(rows, form.servings, {
-        nutriCategory: form.nutriCategory,
-        // Each flag is gated to the category it applies to, so a stale toggle left over
-        // from a category switch never reaches the engine.
-        nnsPresent: form.nutriCategory === 'beverage' && form.nnsPresent,
-        isWater: form.nutriCategory === 'beverage' && form.isWater,
-        isCheese: form.nutriCategory === 'general' && form.isCheese,
-        redMeat: form.nutriCategory === 'general' && form.redMeat,
+        nutriCategory: form.nutriCategory || undefined,
         course: form.course,
+        title: form.title,
       })
     : {};
-  // Assemble the Nutri-Score block with the retained scoring inputs (flags) BEFORE the
-  // computed `coverage` — the same field order scripts/rescore-recipes.mjs emits — so an
-  // /add-authored block and a rescored one serialize identically (no spurious churn).
+  // The Nutri-Score block in the rescorer's key order (scripts/rescore-recipes.mjs), so an
+  // /add-authored block and a rescored one serialize identically.
   const nutriScoreDraft = (() => {
-    if (!scores.nutriScore) return undefined;
-    const { coverage, ...base } = scores.nutriScore;
+    const ns = scores.nutriScore;
+    if (!ns) return undefined;
     return {
-      ...base,
-      nnsPresent: form.nutriCategory === 'beverage' && form.nnsPresent ? true : undefined,
-      isWater: form.nutriCategory === 'beverage' && form.isWater ? true : undefined,
-      isCheese: form.nutriCategory === 'general' && form.isCheese ? true : undefined,
-      redMeat: form.nutriCategory === 'general' && form.redMeat ? true : undefined,
-      coverage,
+      grade: ns.grade,
+      points: ns.points,
+      withheld: ns.withheld || undefined,
+      category: ns.category,
+      version: '2023',
+      nnsPresent: ns.nnsPresent || undefined,
+      isWater: ns.isWater || undefined,
+      isCheese: ns.isCheese || undefined,
+      redMeat: ns.redMeat || undefined,
+      coverage: ns.coverage,
     };
   })();
   return {
@@ -856,6 +834,7 @@ export function buildDraft(
     cuisine: form.cuisine.trim() || undefined,
     course: form.course.trim() || undefined,
     category: form.category.trim() || undefined,
+    nutriCategory: form.nutriCategory || undefined,
     lists: splitCsv(form.lists),
     ingredients: draftIngredients(rows),
     instructions: splitLines(form.instructions),

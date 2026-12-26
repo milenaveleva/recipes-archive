@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 celeriac (about 500 g peeled)
     group: Main ingredients
     quantity: 1
@@ -142,8 +143,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.3
     nr: 31.2
     lim: 8.9

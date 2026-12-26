@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 pitted dates (preferably Medjool)
     group: Main ingredients
     quantity: 2
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     prep: blended
+    liquid: kept
   - raw: 30 g raisins
     group: Main ingredients
     quantity: 30
@@ -46,6 +48,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     prep: blended
+    liquid: kept
   - raw: 250 ml oat milk, unsweetened
     group: Main ingredients
     quantity: 250
@@ -57,6 +60,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cinnamon
     group: Main ingredients
     quantity: 1
@@ -67,6 +71,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g walnuts, roughly chopped
     group: Main ingredients
     quantity: 20
@@ -88,6 +93,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 425
@@ -109,8 +115,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

@@ -136,6 +136,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 512
@@ -163,8 +164,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
@@ -189,10 +190,10 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 98
+    niacin: 83
     folate: 61
     copper: 61
     vitK: 57
-    niacin: 56
     magnesium: 43
     vitE: 39
     riboflavin: 39

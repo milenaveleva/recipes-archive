@@ -37,6 +37,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 225 g frozen shelled edamame
     group: For the salad
     quantity: 225
@@ -56,6 +57,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: ½ tbsp olive oil
     group: For the salad
     quantity: 0.5
@@ -145,6 +147,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1½ tsp paprika
     group: For the dressing
     quantity: 1.5

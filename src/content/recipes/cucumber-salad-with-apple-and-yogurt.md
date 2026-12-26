@@ -100,6 +100,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: blanched
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 399

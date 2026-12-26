@@ -142,14 +142,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 27.9
-    nr: 48.7
+    score: 5
+    band: moderate
+    nrf: 28
+    nr: 48.8
     lim: 20.8
     penalties:
       satFat: 7.2
@@ -174,7 +174,6 @@ nutrition:
     vitE: 32
     copper: 32
     riboflavin: 31
-    niacin: 29
     pantothenicAcid: 26
     choline: 26
     phosphorus: 26
@@ -190,7 +189,7 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 28.4
-    ultraProcessedPct: 46.3
+    ultraProcessedPct: 46.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

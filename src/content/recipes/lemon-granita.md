@@ -25,7 +25,8 @@ ingredients:
     milliliters: 600
     fdcId: 174158
     matchConfidence: medium
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 198 g sugar
     quantity: 198
     unit: g
@@ -76,12 +77,12 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 5
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v7
   balance:

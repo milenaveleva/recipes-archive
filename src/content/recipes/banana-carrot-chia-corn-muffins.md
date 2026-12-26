@@ -120,7 +120,7 @@ nutrition:
     satFat_g: 1.2
     carbs_g: 35.6
     fiber_g: 2.3
-    sugar_g: 13.9
+    sugar_g: 14
     sodium_mg: 162
     availableCarb_g: 33.3
   glycemic:
@@ -133,25 +133,25 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 6.2
+    score: 3
+    band: low
+    nrf: 7.3
     nr: 21.9
-    lim: 15.6
+    lim: 14.6
     penalties:
       satFat: 2.4
-      freeSugar: 10.5
+      freeSugar: 9.4
       sodium: 2.8
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "canola oil"
         pct: 31
@@ -164,6 +164,7 @@ nutrition:
   micronutrients:
     manganese: 34
     vitE: 13
+    niacin: 11
     vitB6: 11
     copper: 10
   processing:

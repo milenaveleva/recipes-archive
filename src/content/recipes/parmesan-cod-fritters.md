@@ -113,9 +113,9 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 51
-    nr: 60.4
+    band: moderate
+    nrf: 51.1
+    nr: 60.5
     lim: 9.4
     penalties:
       satFat: 5.4

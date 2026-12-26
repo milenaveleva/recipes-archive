@@ -104,7 +104,7 @@ nutrition:
     energyKj: 3492
     protein_g: 33.5
     fat_g: 50.3
-    satFat_g: 20.7
+    satFat_g: 21
     carbs_g: 66.1
     fiber_g: 14
     sugar_g: 14.2
@@ -130,11 +130,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 2
-    band: poor
-    nrf: 16.8
-    nr: 43
-    lim: 26.1
+    score: 5
+    band: moderate
+    nrf: 19
+    nr: 43.5
+    lim: 24.6
     penalties:
       satFat: 12.6
       freeSugar: 0.4
@@ -163,7 +163,6 @@ nutrition:
     magnesium: 39
     vitC: 38
     manganese: 35
-    vitC: 34
     vitE: 32
     vitA: 30
     potassium: 23

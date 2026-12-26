@@ -98,6 +98,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: black pepper to taste
     item: black pepper to taste
     grams: 0.5

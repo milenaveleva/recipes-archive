@@ -104,6 +104,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 60 ml lime juice
     group: For the Chipotle marinade
     quantity: 60
@@ -145,7 +146,7 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: A
-    points: -6
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -156,13 +157,13 @@ nutrition:
     aromaticAdjustment: -0.026
   balance:
     score: 7
-    band: high
-    nrf: 59.8
-    nr: 72.1
-    lim: 12.3
+    band: moderate
+    nrf: 60.2
+    nr: 72.3
+    lim: 12.1
     penalties:
       satFat: 4.1
-      freeSugar: 4.4
+      freeSugar: 4.2
       sodium: 3.8
     coverage: 1
     energySources:

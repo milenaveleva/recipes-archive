@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g sun-dried tomatoes in oil, drained
     group: Ingredients
     quantity: 150
@@ -171,7 +172,7 @@ nutrition:
     potassium: 17
     folate: 14
   processing:
-    minimallyProcessedPct: 64.7
+    minimallyProcessedPct: 64.8
     ultraProcessedPct: 8
     band: minimally-processed
     containsUltraProcessed: true

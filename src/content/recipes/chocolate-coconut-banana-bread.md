@@ -118,7 +118,7 @@ nutrition:
     satFat_g: 3.1
     carbs_g: 35.5
     fiber_g: 2.2
-    sugar_g: 17.8
+    sugar_g: 20.7
     sodium_mg: 103
     availableCarb_g: 33.4
   glycemic:
@@ -131,25 +131,25 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -2.7
-    nr: 18
-    lim: 20.7
+    nrf: -3.8
+    nr: 18.1
+    lim: 21.9
     penalties:
       satFat: 6.1
-      freeSugar: 12.9
+      freeSugar: 14.1
       sodium: 1.7
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "canola oil"
         pct: 28
@@ -167,7 +167,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 88.9
     ultraProcessedPct: 11.1
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "mini semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

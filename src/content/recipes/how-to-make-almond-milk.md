@@ -31,6 +31,7 @@ ingredients:
     fdcId: 175103
     matchConfidence: high
     cooking: raw
+    liquid: kept
   - raw: 2 Medjool dates
     quantity: 2
     item: Medjool dates
@@ -60,9 +61,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 61
   nutriScore:
-    grade: A
-    points: 0
-    category: general
+    grade: B
+    points: 2
+    category: beverage
     version: "2023"
     coverage: 1
   inflammation:

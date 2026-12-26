@@ -68,6 +68,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.55
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     group: Pastry Cream
     quantity: 1
@@ -207,14 +208,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 820
+    energyKcal: 219
+    energyKj: 917
     protein_g: 2.7
     fat_g: 9.6
     satFat_g: 2.1
     carbs_g: 31.8
     fiber_g: 0.8
-    sugar_g: 15.8
+    sugar_g: 19.2
     sodium_mg: 84
     availableCarb_g: 31
   glycemic:
@@ -227,25 +228,25 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 1.5
-    nr: 18.8
-    lim: 17.2
+    nrf: -6.2
+    nr: 16.6
+    lim: 22.8
     penalties:
       satFat: 4.7
-      freeSugar: 14.6
+      freeSugar: 16.4
       sodium: 1.7
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "sugar"
         pct: 26
@@ -257,11 +258,15 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 21
-    vitE: 12
+    vitE: 13
   processing:
     minimallyProcessedPct: 75.3
-    ultraProcessedPct: 24.7
-    band: minimally-processed
+    ultraProcessedPct: 19.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

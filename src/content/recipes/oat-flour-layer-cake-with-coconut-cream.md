@@ -165,8 +165,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -210,7 +210,7 @@ nutrition:
     vitB6: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 69.7
+    minimallyProcessedPct: 69.8
     ultraProcessedPct: 29.8
     band: highly-processed
     containsUltraProcessed: true

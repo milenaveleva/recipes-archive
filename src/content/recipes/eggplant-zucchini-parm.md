@@ -110,6 +110,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 55 g onion, finely chopped
     group: Marinara
     quantity: 55
@@ -192,7 +193,7 @@ nutrition:
     measuredGiPct: 51
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1

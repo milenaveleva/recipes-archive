@@ -137,6 +137,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 100 g feta
     group: To serve
     quantity: 100
@@ -180,8 +181,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.9
-    nr: 90.7
+    nrf: 80.3
+    nr: 91.1
     lim: 10.8
     penalties:
       satFat: 6.1
@@ -201,7 +202,7 @@ nutrition:
     vitC: 236
     vitK: 99
     manganese: 58
-    vitE: 51
+    vitE: 53
     vitB6: 47
     copper: 44
     vitA: 39

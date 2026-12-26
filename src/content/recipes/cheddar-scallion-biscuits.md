@@ -107,8 +107,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 791
+    energyKcal: 190
+    energyKj: 795
     protein_g: 4.4
     fat_g: 9.8
     satFat_g: 2.6
@@ -126,8 +126,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: C
-    points: 7
+    grade: D
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -136,11 +136,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 15.9
-    nr: 27.2
-    lim: 11.2
+    score: 4
+    band: low
+    nrf: 15.5
+    nr: 27
+    lim: 11.5
     penalties:
       satFat: 6.9
       freeSugar: 0.7
@@ -150,7 +150,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 47
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "extra-sharp cheddar"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,12 +158,16 @@ nutrition:
   micronutrients:
     manganese: 43
     phosphorus: 17
+    niacin: 13
     vitE: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 80.8
-    ultraProcessedPct: 2.9
-    band: minimally-processed
+    minimallyProcessedPct: 80.9
+    ultraProcessedPct: 16.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "extra-sharp cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -150,11 +150,11 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 10.2
-    nr: 28.3
-    lim: 18.2
+    score: 4
+    band: low
+    nrf: 10.5
+    nr: 28.4
+    lim: 17.9
     penalties:
       satFat: 9.9
       freeSugar: 7.7
@@ -179,6 +179,7 @@ nutrition:
     phosphorus: 11
     zinc: 11
     vitK: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 67.2
     ultraProcessedPct: 32.8

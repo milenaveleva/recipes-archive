@@ -112,6 +112,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 cucumber
     group: Cucumber salad and serving
     quantity: 1
@@ -180,8 +181,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.4
     nr: 43.7
     lim: 15.3

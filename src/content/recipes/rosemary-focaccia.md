@@ -71,6 +71,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 229
@@ -102,8 +103,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.2
     nr: 31.2
     lim: 2.9
@@ -126,7 +127,6 @@ nutrition:
     selenium: 18
     thiamin: 17
     vitE: 14
-    niacin: 14
     magnesium: 14
     zinc: 14
     phosphorus: 12

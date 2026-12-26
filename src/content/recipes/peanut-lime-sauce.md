@@ -127,8 +127,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 2.6
     nr: 19.2
     lim: 16.6
@@ -150,7 +150,6 @@ nutrition:
     vitE: 24
     niacin: 20
     manganese: 20
-    niacin: 15
   processing:
     minimallyProcessedPct: 97.5
     ultraProcessedPct: 0

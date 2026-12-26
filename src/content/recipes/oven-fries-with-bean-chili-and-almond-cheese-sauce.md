@@ -61,6 +61,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g onion, diced
     group: Chili (1½ cups)
     quantity: 40
@@ -235,7 +236,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.1
     nr: 64.5
     lim: 4.4
@@ -282,21 +283,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.732
-    estimatedShare: 0.033
+    load: 12.441
+    estimatedShare: 0.03
     ratios:
-      oligos: 11.732
+      oligos: 12.441
       fructose: 1.497
       polyols: 0.023
       lactose: 0
     perServing:
-      fructan_g: 2.179
-      gos_g: 0.415
+      fructan_g: 2.291
+      gos_g: 0.516
       excessFructose_g: 0.225
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 2.823
+      total_g: 3.036
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

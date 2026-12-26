@@ -140,6 +140,7 @@ nutrition:
     copper: 42
     vitC: 38
     selenium: 37
+    niacin: 34
     vitE: 31
     phosphorus: 31
     vitK: 29

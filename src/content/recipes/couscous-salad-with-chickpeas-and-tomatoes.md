@@ -22,6 +22,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g cherry tomatoes
     quantity: 150
     unit: g
@@ -40,6 +41,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 20 g sesame seeds
     quantity: 20
     unit: g
@@ -112,6 +114,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 799
@@ -134,7 +137,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -144,8 +147,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.9
     nr: 27.3
     lim: 4.4
@@ -167,6 +170,7 @@ nutrition:
     manganese: 72
     vitE: 64
     copper: 51
+    niacin: 42
     vitK: 34
     vitC: 27
     magnesium: 24

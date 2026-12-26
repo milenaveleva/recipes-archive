@@ -53,6 +53,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 ¼ tsp baking soda
     quantity: 1.25
     unit: tsp
@@ -102,7 +103,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -10
+    points: -9
     category: general
     version: "2023"
     coverage: 1

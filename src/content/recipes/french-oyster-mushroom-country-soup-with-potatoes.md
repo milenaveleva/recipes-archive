@@ -26,6 +26,7 @@ ingredients:
     fdcId: 168580
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g potatoes
     group: Soup base
     quantity: 400
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 shallots
     group: Soup base
     quantity: 3
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170499
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     group: Soup base
     quantity: 3
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth (with a squeeze of lemon juice)
     group: Soup base
     quantity: 100
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable broth
     group: Soup base
     quantity: 1000
@@ -73,6 +78,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme
     group: Soup base
     quantity: 4
@@ -82,6 +88,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bunch fresh parsley
     group: Soup base
     quantity: 1
@@ -102,6 +109,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Pantry basics
     quantity: 1.5
@@ -112,6 +120,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Pantry basics
     quantity: 1
@@ -122,6 +131,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette
     group: For serving
     quantity: 1
@@ -162,8 +172,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.2
     nr: 44.6
     lim: 13.4

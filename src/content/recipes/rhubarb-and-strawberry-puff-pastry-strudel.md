@@ -141,7 +141,7 @@ nutrition:
     fiber_g: 3.5
     sugar_g: 12.2
     sodium_mg: 55
-    availableCarb_g: 24.1
+    availableCarb_g: 24
   glycemic:
     gi: 58
     gl: 14
@@ -161,10 +161,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 13
-    nr: 30.3
+    score: 4
+    band: low
+    nrf: 13.6
+    nr: 30.9
     lim: 17.3
     penalties:
       satFat: 7.5
@@ -185,8 +185,8 @@ nutrition:
     vitE: 17
     vitC: 15
   processing:
-    minimallyProcessedPct: 64.6
-    ultraProcessedPct: 35.4
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 42.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86001804
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 186 g khorasan wheat (kamut), dry
     quantity: 186
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 2710830
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 medium bunch kale, stems removed, chopped
     quantity: 1
     unit: medium
@@ -175,6 +177,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 90 ml lemon juice
     group: For the dressing
     quantity: 90
@@ -194,7 +197,7 @@ nutrition:
     satFat_g: 2.7
     carbs_g: 61.8
     fiber_g: 17.3
-    sugar_g: 8.2
+    sugar_g: 10.7
     sodium_mg: 145
     availableCarb_g: 44.6
   glycemic:
@@ -207,7 +210,7 @@ nutrition:
     measuredGiPct: 4
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -218,10 +221,10 @@ nutrition:
     aromaticAdjustment: -0.018
   balance:
     score: 7
-    band: high
-    nrf: 62.3
-    nr: 68.8
-    lim: 6.5
+    band: moderate
+    nrf: 63.9
+    nr: 69.2
+    lim: 5.3
     penalties:
       satFat: 2.9
       freeSugar: 1
@@ -254,7 +257,7 @@ nutrition:
     calcium: 18
     vitA: 14
     pantothenicAcid: 14
-    vitE: 10
+    vitE: 12
   processing:
     minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
@@ -265,21 +268,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.909
-    estimatedShare: 0.319
+    load: 10.371
+    estimatedShare: 0.355
     ratios:
-      oligos: 9.909
+      oligos: 10.371
       fructose: 1.633
       polyols: 0.39
       lactose: 0.002
     perServing:
-      fructan_g: 1.694
-      gos_g: 0.745
+      fructan_g: 1.744
+      gos_g: 0.834
       excessFructose_g: 0.245
       lactose_g: 0.002
       sorbitol_g: 0.078
       mannitol_g: 0
-      total_g: 2.764
+      total_g: 2.903
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

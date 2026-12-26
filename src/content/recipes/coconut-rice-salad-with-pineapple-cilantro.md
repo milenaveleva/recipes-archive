@@ -51,6 +51,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: ½ medium red bell pepper, cut into thin strips
     quantity: 0.5
     unit: medium
@@ -170,8 +171,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.7
     nr: 40.4
     lim: 12.7

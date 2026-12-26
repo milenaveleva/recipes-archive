@@ -72,6 +72,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lemon juice
     group: Lemon poppy seed dressing
     quantity: 45

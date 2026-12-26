@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 45 ml pickled jalapeño brine
     group: For the dressing
     quantity: 45
@@ -87,6 +88,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 105 g frozen corn, thawed
     group: For the salad
     quantity: 105

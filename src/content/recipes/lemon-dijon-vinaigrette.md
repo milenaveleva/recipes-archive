@@ -59,8 +59,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 610
+    energyKcal: 143
+    energyKj: 599
     protein_g: 0.6
     fat_g: 14.2
     satFat_g: 2
@@ -89,15 +89,15 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 1
-    band: poor
-    nrf: 8.1
-    nr: 24.5
-    lim: 16.4
+    score: 4
+    band: low
+    nrf: 9.3
+    nr: 24.8
+    lim: 15.6
     penalties:
       satFat: 6.9
       freeSugar: 3.5
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -111,7 +111,7 @@ nutrition:
   micronutrients:
     vitE: 21
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 92.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -142,6 +142,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

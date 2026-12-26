@@ -63,6 +63,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 340 g marinated artichoke hearts
     quantity: 340
     unit: g

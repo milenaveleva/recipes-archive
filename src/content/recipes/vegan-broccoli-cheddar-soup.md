@@ -51,6 +51,7 @@ ingredients:
     fdcId: 170027
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 medium carrots, peeled and chopped
     quantity: 3
     unit: medium
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 360 g broccoli, finely chopped
     quantity: 360
     unit: g
@@ -69,6 +71,7 @@ ingredients:
     fdcId: 170379
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 70 g cashews, raw
     quantity: 70
     unit: g
@@ -78,6 +81,7 @@ ingredients:
     fdcId: 170162
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.2 l water
     quantity: 1.2
     unit: l
@@ -88,6 +92,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 30 g nutritional yeast
     quantity: 30
     unit: g
@@ -136,7 +141,7 @@ nutrition:
     measuredGiPct: 50
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1

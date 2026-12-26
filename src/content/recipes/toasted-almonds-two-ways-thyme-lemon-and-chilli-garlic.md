@@ -97,8 +97,8 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
-    category: general
+    points: -10
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -108,7 +108,7 @@ nutrition:
     aromaticAdjustment: -0.023
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 58.8
     nr: 62.5
     lim: 3.7

@@ -145,6 +145,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown jasmine rice, dry
     group: Side
     quantity: 320
@@ -155,6 +156,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 10 g sesame seeds
     group: Garnish
     quantity: 10
@@ -186,7 +188,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

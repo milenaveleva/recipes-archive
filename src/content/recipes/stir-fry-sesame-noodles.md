@@ -25,6 +25,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 white onion, cut into large slices
     group: Stir-fry
     quantity: 1
@@ -74,6 +75,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 25 g spring onion greens, chopped
     group: Stir-fry
     quantity: 25
@@ -105,6 +107,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sesame seeds (optional)
     group: Sauce
     quantity: 1

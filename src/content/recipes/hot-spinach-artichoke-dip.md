@@ -222,7 +222,7 @@ nutrition:
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "cream cheese"
+      - "lactose-free cream cheese"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:

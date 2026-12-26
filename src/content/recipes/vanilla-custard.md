@@ -68,6 +68,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 178
@@ -99,8 +100,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.1
     nr: 29.4
     lim: 15.3
@@ -127,7 +128,7 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 48.9
-    ultraProcessedPct: 51.1
+    ultraProcessedPct: 42.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

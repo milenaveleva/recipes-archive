@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 360 ml water
     quantity: 360
     unit: ml
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 240 ml oat milk, unsweetened
     quantity: 240
     unit: ml
@@ -130,8 +132,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 44
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

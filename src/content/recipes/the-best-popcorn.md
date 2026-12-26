@@ -58,9 +58,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 130
-    energyKj: 544
-    protein_g: 1.6
+    energyKcal: 127
+    energyKj: 529
+    protein_g: 1.5
     fat_g: 8.5
     satFat_g: 1
     carbs_g: 11.7
@@ -83,18 +83,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 10.1
-    nr: 21.7
-    lim: 11.7
+    score: 4
+    band: low
+    nrf: 13.3
+    nr: 22.9
+    lim: 9.6
     penalties:
-      satFat: 4
-      freeSugar: 7.6
+      satFat: 4.1
+      freeSugar: 5.5
       sodium: 0
     coverage: 1
     energySources:
@@ -137,7 +137,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

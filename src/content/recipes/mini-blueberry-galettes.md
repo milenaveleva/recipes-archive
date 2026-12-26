@@ -63,6 +63,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 350 g blueberries
     group: Filling
     quantity: 350
@@ -134,8 +135,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 16.8
     nr: 25.9
     lim: 9.1
@@ -158,6 +159,7 @@ nutrition:
     vitE: 37
     copper: 24
     vitK: 22
+    niacin: 21
     selenium: 20
     thiamin: 15
     magnesium: 13

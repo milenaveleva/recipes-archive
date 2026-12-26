@@ -21,6 +21,7 @@ ingredients:
     fdcId: 169145
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g red onion
     quantity: 40
     unit: g
@@ -70,6 +71,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g sunflower oil
     quantity: 50
     unit: g
@@ -151,6 +153,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 358
@@ -172,8 +175,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -183,8 +186,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.015
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.1
     nr: 42.7
     lim: 13.6

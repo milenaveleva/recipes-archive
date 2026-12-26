@@ -74,6 +74,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 140 g lacinato kale
     group: Salad
     quantity: 140
@@ -125,15 +126,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 242
-    energyKj: 1014
+    energyKj: 1011
     protein_g: 8
     fat_g: 18.2
     satFat_g: 5.4
     carbs_g: 13.8
     fiber_g: 3.4
-    sugar_g: 4.8
-    sodium_mg: 570
-    availableCarb_g: 10.7
+    sugar_g: 4.5
+    sodium_mg: 571
+    availableCarb_g: 10.4
   glycemic:
     gi: 43
     gl: 4
@@ -154,11 +155,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 3
-    band: low
-    nrf: 20.6
-    nr: 43
-    lim: 22.3
+    score: 5
+    band: moderate
+    nrf: 21
+    nr: 43.2
+    lim: 22.1
     penalties:
       satFat: 11.2
       freeSugar: 0.6
@@ -193,7 +194,7 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 68.7
+    minimallyProcessedPct: 67.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

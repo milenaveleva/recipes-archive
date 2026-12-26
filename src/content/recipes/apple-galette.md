@@ -70,6 +70,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 5 large apples
     group: Filling
     quantity: 5
@@ -129,8 +130,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.4
     nr: 26.3
     lim: 7.8

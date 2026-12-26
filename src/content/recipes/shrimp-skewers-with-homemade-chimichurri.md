@@ -137,7 +137,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.033
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.7
     nr: 45.1
@@ -160,6 +160,7 @@ nutrition:
     vitK: 258
     vitE: 98
     vitC: 36
+    niacin: 32
     iron: 29
     magnesium: 22
     calcium: 20
@@ -167,7 +168,7 @@ nutrition:
     manganese: 14
     vitA: 12
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

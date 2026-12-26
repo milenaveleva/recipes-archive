@@ -50,6 +50,7 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Soup
     quantity: 1
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 900 ml vegetable stock
     group: Soup
     quantity: 900
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Soup
     quantity: 150
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme, fresh
     group: Soup
     quantity: 4
@@ -120,6 +124,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: To serve
     quantity: 20
@@ -162,8 +167,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.2
     nr: 48.8
     lim: 21.6
@@ -187,8 +192,8 @@ nutrition:
     selenium: 61
     riboflavin: 50
     pantothenicAcid: 40
+    niacin: 36
     vitE: 32
-    niacin: 29
     manganese: 19
     phosphorus: 17
     potassium: 17
@@ -199,9 +204,13 @@ nutrition:
     folate: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 71.6
-    ultraProcessedPct: 24
-    band: minimally-processed
+    minimallyProcessedPct: 65.3
+    ultraProcessedPct: 28.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

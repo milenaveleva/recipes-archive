@@ -88,6 +88,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 240 g brown rice, dry
     quantity: 240
     unit: g
@@ -97,6 +98,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 70 g green peas
     quantity: 70
     unit: g
@@ -156,8 +158,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.6
     nr: 37.4
     lim: 7.8

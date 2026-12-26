@@ -110,7 +110,7 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -119,8 +119,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.9
     nr: 31.3
     lim: 9.4
@@ -140,6 +140,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 21
+    niacin: 13
     magnesium: 13
     iron: 12
     calcium: 10

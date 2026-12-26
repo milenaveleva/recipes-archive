@@ -67,6 +67,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 86 g chickpeas, dry
     group: For the salad
     quantity: 86
@@ -78,6 +79,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 100 g frozen green peas, thawed
     group: For the salad
     quantity: 100

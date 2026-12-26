@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp garlic-infused olive oil
     quantity: 4
     unit: tbsp
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: steamed
+    liquid: kept
   - raw: 8 g flat-leaf parsley, fresh, finely chopped
     quantity: 8
     unit: g

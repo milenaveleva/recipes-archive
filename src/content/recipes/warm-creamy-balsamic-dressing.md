@@ -72,6 +72,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp tahini
     quantity: 1
     unit: tbsp
@@ -103,7 +104,7 @@ nutrition:
     measuredGiPct: 35
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1

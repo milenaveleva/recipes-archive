@@ -108,6 +108,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 360 ml water
     group: Quinoa & Salad
     quantity: 360
@@ -119,6 +120,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 8 g coriander leaves, fresh, finely chopped
     group: Quinoa & Salad
     quantity: 8
@@ -200,8 +202,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 921
+    energyKcal: 218
+    energyKj: 912
     protein_g: 4.7
     fat_g: 10.7
     satFat_g: 1.4
@@ -219,8 +221,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -231,28 +233,28 @@ nutrition:
     aromaticAdjustment: -0.002
   balance:
     score: 7
-    band: high
-    nrf: 65.9
-    nr: 72
-    lim: 6.1
+    band: moderate
+    nrf: 67.5
+    nr: 72.8
+    lim: 5.3
     penalties:
       satFat: 3.3
-      freeSugar: 2.8
+      freeSugar: 2
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "kabocha squash"
-        pct: 27
       - name: "extra virgin olive oil"
+        pct: 28
+      - name: "kabocha squash"
         pct: 27
       - name: "quinoa"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 37
+    vitC: 36
     vitE: 36
-    manganese: 27
+    manganese: 31
     copper: 21
     vitA: 19
     vitK: 18

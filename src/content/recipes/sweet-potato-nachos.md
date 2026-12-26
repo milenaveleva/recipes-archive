@@ -69,6 +69,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 avocado, peeled and diced (optional)
     quantity: 1
     item: avocado, peeled and diced

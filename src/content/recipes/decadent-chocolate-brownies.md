@@ -112,8 +112,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 631
+    energyKcal: 160
+    energyKj: 668
     protein_g: 2
     fat_g: 11.5
     satFat_g: 4
@@ -137,19 +137,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 3.6
-    nr: 26.6
-    lim: 22.9
+    nrf: 0.6
+    nr: 24.9
+    lim: 24.3
     penalties:
-      satFat: 13.1
-      freeSugar: 9.1
-      sodium: 0.7
+      satFat: 12.4
+      freeSugar: 11.3
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -165,8 +165,8 @@ nutrition:
     manganese: 16
     iron: 10
   processing:
-    minimallyProcessedPct: 65.3
-    ultraProcessedPct: 34.7
+    minimallyProcessedPct: 65.5
+    ultraProcessedPct: 34.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

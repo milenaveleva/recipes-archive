@@ -94,7 +94,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -3
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -136,7 +136,6 @@ nutrition:
     zinc: 34
     vitE: 32
     magnesium: 31
-    niacin: 27
     riboflavin: 20
     vitB6: 20
     folate: 20
@@ -145,7 +144,7 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 29.5
-    ultraProcessedPct: 35.5
+    ultraProcessedPct: 34.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 125 g raisins
     quantity: 125
     unit: g
@@ -120,15 +121,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 23.3
-    nr: 31.9
-    lim: 8.6
+    score: 5
+    band: moderate
+    nrf: 19.9
+    nr: 30.3
+    lim: 10.4
     penalties:
       satFat: 2.6
       freeSugar: 5.8
@@ -150,12 +151,15 @@ nutrition:
     copper: 19
     phosphorus: 12
     riboflavin: 11
-    niacin: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 85.7
-    ultraProcessedPct: 4.5
-    band: minimally-processed
+    ultraProcessedPct: 14.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lactose-free cottage cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

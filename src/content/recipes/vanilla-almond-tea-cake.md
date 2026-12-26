@@ -118,17 +118,17 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.8
     nr: 24.7
     lim: 18.8
@@ -153,8 +153,8 @@ nutrition:
     phosphorus: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 0.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

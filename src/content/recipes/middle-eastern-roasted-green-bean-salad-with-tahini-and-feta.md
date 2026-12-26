@@ -137,6 +137,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 721
@@ -148,7 +149,7 @@ nutrition:
     fiber_g: 12.4
     sugar_g: 15.3
     sodium_mg: 1421
-    availableCarb_g: 24.7
+    availableCarb_g: 23.8
   glycemic:
     gi: 29
     gl: 7
@@ -159,7 +160,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -169,10 +170,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 4
-    band: low
-    nrf: 28.7
-    nr: 48.6
+    score: 5
+    band: moderate
+    nrf: 29.6
+    nr: 49.5
     lim: 19.8
     penalties:
       satFat: 11.1

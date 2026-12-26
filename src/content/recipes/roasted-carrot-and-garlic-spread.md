@@ -102,6 +102,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 118
@@ -123,8 +124,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -158,6 +159,7 @@ nutrition:
     manganese: 20
     vitK: 14
     vitE: 13
+    niacin: 13
   processing:
     minimallyProcessedPct: 65.9
     ultraProcessedPct: 34.1

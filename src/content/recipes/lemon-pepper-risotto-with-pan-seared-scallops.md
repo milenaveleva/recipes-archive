@@ -27,6 +27,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp garlic-infused olive oil
     group: Risotto
     quantity: 2
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 1/2 tbsp olive oil, for the risotto
     group: Risotto
     quantity: 1.5
@@ -48,6 +50,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown arborio rice, dry
     group: Risotto
     quantity: 320
@@ -58,6 +61,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 50 g Parmesan, grated
     group: Risotto
     quantity: 50
@@ -68,6 +72,7 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lemon juice
     group: Risotto
     quantity: 15
@@ -220,7 +225,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

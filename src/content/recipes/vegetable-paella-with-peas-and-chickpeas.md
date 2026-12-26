@@ -104,6 +104,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 120 g crushed tomatoes
     quantity: 120
     unit: g
@@ -149,6 +150,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 5 g parsley, fresh, to serve
     quantity: 5
     unit: g
@@ -185,15 +187,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 51.2
+    nrf: 44.5
+    nr: 51.9
     lim: 7.3
     penalties:
       satFat: 1.1
@@ -217,14 +219,12 @@ nutrition:
     niacin: 21
     vitB6: 21
     iron: 19
+    vitE: 15
     thiamin: 15
-    vitE: 14
     folate: 14
     vitA: 13
     riboflavin: 13
     potassium: 13
-    vitE: 12
-    niacin: 10
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 95.6

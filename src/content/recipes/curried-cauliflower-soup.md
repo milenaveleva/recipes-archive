@@ -51,6 +51,7 @@ ingredients:
     fdcId: 169986
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tsp curry powder
     quantity: 4
     unit: tsp
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp thyme leaves, fresh
     quantity: 1
     unit: tbsp
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp black pepper
     quantity: 1
     unit: tsp
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp ground ginger
     quantity: 1
     unit: tbsp
@@ -88,6 +92,7 @@ ingredients:
     fdcId: 170926
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp garlic powder
     quantity: 1
     unit: tbsp
@@ -97,6 +102,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 l water
     quantity: 1
     unit: l
@@ -107,6 +113,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 300 ml reduced-fat coconut milk
     quantity: 300
     unit: ml
@@ -116,6 +123,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp white balsamic vinegar
     quantity: 2
     unit: tbsp
@@ -125,6 +133,7 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp nutritional yeast
     group: To serve
     quantity: 4
@@ -177,7 +186,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

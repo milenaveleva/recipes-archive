@@ -269,7 +269,7 @@ nutrition:
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "cottage cheese"
+      - "lactose-free cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

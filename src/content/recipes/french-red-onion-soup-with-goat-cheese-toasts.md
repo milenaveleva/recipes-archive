@@ -43,6 +43,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: For the soup
     quantity: 150
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 sprigs thyme, fresh
     group: For the soup
     quantity: 3
@@ -114,6 +116,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette
     group: To serve
     quantity: 1
@@ -163,8 +166,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.1
     nr: 29.4
     lim: 16.3
@@ -186,6 +189,7 @@ nutrition:
     selenium: 44
     thiamin: 39
     vitE: 37
+    niacin: 33
     vitB6: 31
     copper: 31
     folate: 30
@@ -200,7 +204,7 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 43.7
-    ultraProcessedPct: 10.6
+    ultraProcessedPct: 12.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

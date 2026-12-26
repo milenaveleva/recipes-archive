@@ -93,7 +93,7 @@ nutrition:
     aromaticAdjustment: -0.002
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.1
     nr: 59.1
     lim: 5.1
@@ -119,7 +119,6 @@ nutrition:
     vitK: 29
     vitE: 24
     zinc: 24
-    niacin: 22
     choline: 20
     vitC: 15
     pantothenicAcid: 14

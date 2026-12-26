@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 red kapia pepper
     group: Main ingredients
     quantity: 1
@@ -137,7 +138,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.7
     nr: 60.6
     lim: 4.9
@@ -163,6 +164,7 @@ nutrition:
     folate: 19
     vitB6: 17
     thiamin: 13
+    niacin: 13
     iron: 11
     riboflavin: 10
   processing:

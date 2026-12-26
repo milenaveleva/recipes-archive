@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 600 ml vegetable stock
     group: For the soup
     quantity: 600
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: For the soup
     quantity: 150
@@ -46,6 +48,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: For the soup
     quantity: 1
@@ -103,6 +106,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 273
@@ -135,8 +139,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 73.5
     nr: 88.8
     lim: 15.3
@@ -159,6 +163,7 @@ nutrition:
     vitK: 73
     manganese: 49
     vitE: 34
+    niacin: 27
     copper: 25
     thiamin: 23
     vitB6: 20
@@ -174,7 +179,7 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 41.9
-    ultraProcessedPct: 55.5
+    ultraProcessedPct: 58.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

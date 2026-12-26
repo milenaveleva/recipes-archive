@@ -22,6 +22,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 80 g radishes
     quantity: 80
     unit: g

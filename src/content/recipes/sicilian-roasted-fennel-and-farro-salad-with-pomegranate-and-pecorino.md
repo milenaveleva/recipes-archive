@@ -27,6 +27,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 fennel bulbs
     group: Salad base
     quantity: 2

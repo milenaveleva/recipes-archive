@@ -127,6 +127,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: fried
+    liquid: kept
   - raw: 2 tsp low-sodium soy sauce
     group: Scallion Pancakes
     quantity: 2
@@ -199,8 +200,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12
     nr: 20.6
     lim: 8.7
@@ -231,7 +232,7 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 97.8
-    ultraProcessedPct: 0.7
+    ultraProcessedPct: 0.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

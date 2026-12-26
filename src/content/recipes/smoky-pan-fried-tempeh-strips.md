@@ -108,7 +108,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
@@ -135,10 +135,10 @@ nutrition:
     manganese: 78
     copper: 65
     riboflavin: 41
+    niacin: 39
     vitE: 31
     phosphorus: 24
     magnesium: 22
-    niacin: 18
     iron: 18
     vitK: 17
     vitB6: 15
@@ -146,7 +146,7 @@ nutrition:
     calcium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 33.4
+    minimallyProcessedPct: 97.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

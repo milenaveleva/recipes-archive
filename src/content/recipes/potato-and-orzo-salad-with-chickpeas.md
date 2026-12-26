@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp olive oil
     quantity: 1
     unit: tbsp
@@ -53,6 +54,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: ½ tsp garlic powder
     quantity: 0.5
     unit: tsp

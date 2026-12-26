@@ -26,6 +26,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 56 g black beans, dry
     quantity: 56
     unit: g
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 66 g French lentils, dry
     quantity: 66
     unit: g
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 32 g kale, finely chopped
     quantity: 32
     unit: g
@@ -167,7 +170,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 295

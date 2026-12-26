@@ -197,8 +197,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.2
     nr: 29.1
     lim: 17.9
@@ -220,8 +220,8 @@ nutrition:
     manganese: 25
     copper: 24
     vitE: 16
+    niacin: 16
     magnesium: 12
-    niacin: 10
   processing:
     minimallyProcessedPct: 77.4
     ultraProcessedPct: 22.6

@@ -87,6 +87,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g tomatoes, chopped
     group: To serve
     quantity: 60
@@ -148,7 +149,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.3
     nr: 37.8

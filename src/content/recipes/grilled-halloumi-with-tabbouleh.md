@@ -87,6 +87,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 tbsp olive oil
     group: For the tabbouleh
     quantity: 3

@@ -13,8 +13,8 @@ const SPINACH = { energyKcal: 23, protein_g: 2.86, fat_g: 0.39, satFat_g: 0.06, 
 
 describe('computeScores (orchestration)', () => {
   const ingredients: ScoredIngredient[] = [
-    { grams: 100, nutrients: LENTILS, gi: 32, fvl: true },
-    { grams: 100, nutrients: SPINACH, gi: null, fvl: true },
+    { grams: 100, nutrients: LENTILS, gi: 32, nutri: { fvl: 1 } },
+    { grams: 100, nutrients: SPINACH, gi: null, nutri: { fvl: 1 } },
   ];
 
   it('produces glycemic, Nutri-Score and inflammation together', () => {
@@ -47,7 +47,7 @@ describe('computeScores (orchestration)', () => {
   });
 
   it('omits glycemic when no carbohydrate source has a GI, but still scores the rest', () => {
-    const r = computeScores([{ grams: 100, nutrients: SPINACH, gi: null, fvl: true }], 2);
+    const r = computeScores([{ grams: 100, nutrients: SPINACH, gi: null, nutri: { fvl: 1 } }], 2);
     expect(r.glycemic).toBeUndefined();
     expect(r.nutriScore).toBeDefined(); // glycemic omission must not suppress Nutri-Score
     expect(r.inflammation).toBeDefined();
@@ -65,7 +65,7 @@ describe('computeScores (orchestration)', () => {
   });
 
   it('skips excluded ingredients (e.g. water) from every score', () => {
-    const lentils: ScoredIngredient = { grams: 100, nutrients: LENTILS, gi: 32, fvl: true };
+    const lentils: ScoredIngredient = { grams: 100, nutrients: LENTILS, gi: 32, nutri: { fvl: 1 } };
     const lentilsOnly = computeScores([lentils], 2);
     const withWater = computeScores(
       [lentils, { grams: 600, excludeFromNutrition: true, nutrients: null, gi: null }],
@@ -89,25 +89,28 @@ describe('computeScores — Nutri-Score category dispatch', () => {
     expect(r.nutriScore?.category).toBe('general');
   });
 
-  it('scores a sugary drink far more strictly as a beverage than as a general food', () => {
+  it('scores a Drink as a beverage, far more strictly than a general food', () => {
     const ing: ScoredIngredient[] = [{ grams: 100, nutrients: COLA, gi: null }];
     expect(computeScores(ing, 1).nutriScore?.grade).toBe('C'); // general default
-    const bev = computeScores(ing, 1, { nutriCategory: 'beverage' });
+    const bev = computeScores(ing, 1, { course: 'Drink' });
     expect(bev.nutriScore?.category).toBe('beverage');
     expect(bev.nutriScore?.grade).toBe('E'); // stricter beverage energy/sugar scales
     expect(bev.nutriScore?.points).toBe(12);
   });
 
-  it('applies the non-nutritive-sweetener penalty to beverages', () => {
-    const diet: ScoredIngredient[] = [{ grams: 100, nutrients: DIET_DRINK, gi: null }];
-    expect(computeScores(diet, 1, { nutriCategory: 'beverage' }).nutriScore?.grade).toBe('B');
-    expect(computeScores(diet, 1, { nutriCategory: 'beverage', nnsPresent: true }).nutriScore?.grade).toBe('C');
+  it('applies the non-nutritive-sweetener penalty to a beverage holding one', () => {
+    const plain: ScoredIngredient[] = [{ grams: 100, nutrients: DIET_DRINK, gi: null }];
+    const sweet: ScoredIngredient[] = [{ grams: 100, nutrients: DIET_DRINK, gi: null }, { grams: 0.05, nutrients: DIET_DRINK, gi: null, nutri: { class: 'nns' } }];
+    expect(computeScores(plain, 1, { course: 'Drink' }).nutriScore?.grade).toBe('B');
+    const r = computeScores(sweet, 1, { course: 'Drink' }).nutriScore;
+    expect(r?.nnsPresent).toBe(true);
+    expect(r?.grade).toBe('C');
   });
 
-  it('uses the SFA/total-fat ratio for fats (olive oil B, not the general-food D)', () => {
-    const oil: ScoredIngredient[] = [{ grams: 100, nutrients: OLIVE_OIL, gi: null, fvl: true }];
-    expect(computeScores(oil, 1).nutriScore?.grade).toBe('D'); // general: penalised on energy + absolute satfat
-    const fat = computeScores(oil, 1, { nutriCategory: 'fat-oil-nut-seed' });
+  it('scores an oil as a fat on the SFA/total-fat ratio (olive oil B, not the general-food E)', () => {
+    const oil: ScoredIngredient[] = [{ grams: 100, nutrients: OLIVE_OIL, gi: null, nutri: { class: 'oil', oilFvl: 1 } }];
+    expect(computeScores(oil, 1, { nutriCategory: 'general' }).nutriScore?.grade).toBe('E'); // energy + absolute satfat, and its oil earns no FVL outside the fats category
+    const fat = computeScores(oil, 1);
     expect(fat.nutriScore?.category).toBe('fat-oil-nut-seed');
     expect(fat.nutriScore?.points).toBe(0);
     expect(fat.nutriScore?.grade).toBe('B'); // ratio-based scoring + olive-oil FVL credit

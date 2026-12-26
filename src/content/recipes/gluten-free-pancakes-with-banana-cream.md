@@ -123,8 +123,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 16.8
     nr: 22.1
     lim: 5.3
@@ -156,7 +156,7 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 43.8
-    ultraProcessedPct: 46.9
+    ultraProcessedPct: 46.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

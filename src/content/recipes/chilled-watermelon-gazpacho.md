@@ -129,7 +129,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.4
     nr: 72.8
     lim: 17.5
@@ -157,6 +157,7 @@ nutrition:
     vitA: 19
     vitB12: 18
     vitK: 17
+    niacin: 15
     thiamin: 14
     phosphorus: 12
     potassium: 12

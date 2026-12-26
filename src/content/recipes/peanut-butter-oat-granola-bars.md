@@ -119,12 +119,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.2
     nr: 35.3
     lim: 10.1
@@ -146,8 +146,8 @@ nutrition:
     manganese: 43
     magnesium: 21
     copper: 20
+    niacin: 19
     riboflavin: 12
-    niacin: 12
     zinc: 10
   processing:
     minimallyProcessedPct: 100

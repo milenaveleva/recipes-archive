@@ -103,6 +103,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ½ tsp cayenne pepper
     group: Sauce
     quantity: 0.5
@@ -204,7 +205,7 @@ nutrition:
     measuredGiPct: 20
   nutriScore:
     grade: A
-    points: -3
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -214,8 +215,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 69.3
     nr: 81.4
     lim: 12.1

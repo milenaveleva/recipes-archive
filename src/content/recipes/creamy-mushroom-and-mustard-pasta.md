@@ -52,6 +52,7 @@ ingredients:
     fdcId: 168899
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp olive oil
     quantity: 2
     unit: tbsp
@@ -156,18 +157,18 @@ nutrition:
     load: 4.063
     estimatedShare: 0.052
     ratios:
-      oligos: 1.183
+      oligos: 1.187
       fructose: 0
       polyols: 4.063
       lactose: 0
     perServing:
       fructan_g: 0.019
-      gos_g: 0.336
+      gos_g: 0.337
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.045
       mannitol_g: 0.813
-      total_g: 1.212
+      total_g: 1.213
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

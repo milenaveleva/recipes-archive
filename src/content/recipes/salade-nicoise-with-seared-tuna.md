@@ -190,9 +190,9 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
-    nrf: 65.1
-    nr: 74.1
+    band: moderate
+    nrf: 65.5
+    nr: 74.5
     lim: 9.1
     penalties:
       satFat: 5.3
@@ -215,7 +215,7 @@ nutrition:
     selenium: 141
     vitA: 107
     vitB6: 95
-    vitE: 78
+    vitE: 82
     riboflavin: 65
     copper: 59
     pantothenicAcid: 56
@@ -232,7 +232,7 @@ nutrition:
     zinc: 26
     calcium: 13
   processing:
-    minimallyProcessedPct: 93.9
+    minimallyProcessedPct: 93.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

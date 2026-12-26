@@ -88,6 +88,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 6 mint leaves, fresh, thinly sliced
     quantity: 6
     item: mint leaves

@@ -79,6 +79,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: ¼ tsp black pepper
     group: Potato dough
     quantity: 0.25
@@ -150,6 +151,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ½ cup tomato paste
     group: Pizza sauce
     quantity: 0.5
@@ -201,6 +203,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: black pepper, to taste
     group: Pizza sauce
     item: black pepper

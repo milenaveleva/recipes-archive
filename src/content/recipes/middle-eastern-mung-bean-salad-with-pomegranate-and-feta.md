@@ -27,6 +27,7 @@ ingredients:
     fdcId: 174256
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g feta cheese
     group: Salad base
     quantity: 150
@@ -223,13 +224,15 @@ nutrition:
     calcium: 28
     vitB12: 26
     vitE: 25
-    niacin: 25
     choline: 20
     vitA: 12
   processing:
     minimallyProcessedPct: 67.3
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 20
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pita breads"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

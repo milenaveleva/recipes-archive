@@ -84,6 +84,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 450 g frozen forest berries (blueberries, blackberries, raspberries)
     group: Berry cream
     quantity: 450
@@ -106,6 +107,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 40 g cornstarch
     group: Berry cream
     quantity: 40
@@ -115,6 +117,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 egg yolks
     group: Berry cream
     quantity: 2
@@ -193,7 +196,7 @@ nutrition:
     measuredGiPct: 45
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -202,8 +205,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.2
     nr: 22.6
     lim: 11.4
@@ -225,6 +228,7 @@ nutrition:
     manganese: 40
     selenium: 26
     vitE: 21
+    niacin: 18
     copper: 16
     thiamin: 14
     folate: 13
@@ -233,7 +237,7 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 49.9
-    ultraProcessedPct: 49.3
+    ultraProcessedPct: 49.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

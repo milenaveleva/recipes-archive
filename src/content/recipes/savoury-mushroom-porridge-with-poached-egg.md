@@ -24,6 +24,7 @@ ingredients:
     fdcId: 84006136
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g chestnut mushrooms
     group: Porridge and fried mushrooms
     quantity: 200
@@ -59,6 +60,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     group: Porridge and fried mushrooms
     quantity: 1
@@ -80,6 +82,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     group: Porridge and fried mushrooms
     quantity: 1
@@ -90,6 +93,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 eggs
     group: Poached egg and to serve
     quantity: 2
@@ -98,6 +102,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp vinegar, for the poaching water
     group: Poached egg and to serve
     quantity: 2
@@ -156,8 +161,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 68
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

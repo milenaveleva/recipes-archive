@@ -179,6 +179,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 627
@@ -201,7 +202,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -210,8 +211,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.9
     nr: 28.8
     lim: 5.9
@@ -233,6 +234,7 @@ nutrition:
     manganese: 70
     copper: 65
     vitE: 46
+    niacin: 39
     vitK: 35
     pantothenicAcid: 25
     magnesium: 24

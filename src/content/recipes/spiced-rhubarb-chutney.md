@@ -149,7 +149,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
@@ -177,7 +177,7 @@ nutrition:
     vitK: 15
   processing:
     minimallyProcessedPct: 91.9
-    ultraProcessedPct: 8.1
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -96,12 +96,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.1
     nr: 33.8
     lim: 20.7
@@ -127,10 +127,11 @@ nutrition:
     magnesium: 15
     phosphorus: 14
     zinc: 14
+    niacin: 13
     iron: 10
   processing:
     minimallyProcessedPct: 80.7
-    ultraProcessedPct: 19.3
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 red bell pepper
     group: Ingredients
     quantity: 1
@@ -182,8 +183,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 58.3
+    nrf: 41.4
+    nr: 59.1
     lim: 17.7
     penalties:
       satFat: 9.1

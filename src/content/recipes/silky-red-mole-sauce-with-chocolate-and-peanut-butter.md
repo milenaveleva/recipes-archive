@@ -164,8 +164,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.1
     nr: 46.9
     lim: 19.7
@@ -191,9 +191,13 @@ nutrition:
     vitK: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 73.2
-    ultraProcessedPct: 19.6
-    band: minimally-processed
+    minimallyProcessedPct: 78
+    ultraProcessedPct: 22
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-FODMAP vegetable stock"
+      - "dark chocolate (70 %)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -100,6 +100,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 g grated Parmesan
     group: Main ingredients
     quantity: 30
@@ -152,7 +153,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 66.9
     nr: 72.4
     lim: 5.5

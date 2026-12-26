@@ -27,6 +27,7 @@ ingredients:
     fdcId: 94817717
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 360 ml water
     group: For the seed porridge
     quantity: 360
@@ -38,6 +39,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 medium apple, coarsely grated with skin
     group: For the seed porridge
     quantity: 1
@@ -128,6 +130,7 @@ ingredients:
     fdcId: 167755
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 ml lemon juice
     group: For the raspberry compote (optional)
     quantity: 10
@@ -169,8 +172,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 47
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

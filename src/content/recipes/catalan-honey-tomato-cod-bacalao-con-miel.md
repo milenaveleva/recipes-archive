@@ -157,6 +157,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 115
+    niacin: 42
     vitE: 35
     copper: 28
     manganese: 25
@@ -168,7 +169,7 @@ nutrition:
     thiamin: 11
   processing:
     minimallyProcessedPct: 90.3
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

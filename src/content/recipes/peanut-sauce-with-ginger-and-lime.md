@@ -69,6 +69,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 109
@@ -90,9 +91,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 40
   nutriScore:
-    grade: E
-    points: 19
-    category: general
+    grade: C
+    points: 10
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -101,8 +102,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.2
     nr: 31.7
     lim: 16.5
@@ -119,8 +120,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 18
     manganese: 17
-    niacin: 14
     vitE: 10
   processing:
     minimallyProcessedPct: 98.2

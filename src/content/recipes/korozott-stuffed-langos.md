@@ -64,6 +64,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 200 g sheep's curd cheese (juhtúró)
     group: Körözött cheese filling
     quantity: 200
@@ -185,8 +186,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -196,8 +197,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.8
     nr: 34.3
     lim: 15.5
@@ -225,7 +226,6 @@ nutrition:
     riboflavin: 60
     vitE: 58
     thiamin: 58
-    niacin: 49
     magnesium: 49
     calcium: 45
     iron: 35

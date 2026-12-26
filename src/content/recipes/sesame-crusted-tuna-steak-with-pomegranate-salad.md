@@ -172,6 +172,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 430
@@ -204,10 +205,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 7
-    band: high
-    nrf: 46.6
-    nr: 57.2
+    score: 6
+    band: moderate
+    nrf: 47
+    nr: 57.4
     lim: 10.5
     penalties:
       satFat: 2.9
@@ -235,12 +236,11 @@ nutrition:
     choline: 25
     potassium: 25
     riboflavin: 22
-    vitE: 19
+    vitE: 20
     vitK: 17
     iron: 17
     zinc: 17
     vitC: 16
-    vitE: 16
     manganese: 16
     vitD: 15
     pantothenicAcid: 14

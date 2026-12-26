@@ -2,7 +2,7 @@
  * Assemble a stored recipe's ingredients into the compute engine's shapes and
  * produce its full precomputed nutrition block (macros + the six scores). This is
  * the single source of the ingredient→score assembly, shared by:
- *   - the /add authoring island (addLib.ts imports `nutrientsFor`/`fvlFromCategory`/`dataSourcesFor`),
+ *   - the /add authoring island (addLib.ts imports `nutrientsFor`/`withNutriFoods`/`dataSourcesFor`),
  *   - the rescorer (scripts/rescore-recipes.mjs, via the compiled core),
  *   - the build-time reproducibility check (recipeScore.repro.test.ts).
  *
@@ -24,17 +24,29 @@ import type { NutrientVector, ResolvedIngredient } from './types';
 import { PREPS, type Prep } from './fii';
 import { computeFodmap, fodmapKey, type FodmapLine, type FodmapResult, type FodmapTable } from './fodmap';
 import { juiceIngredient, juicedGrams } from './juice';
+import type { NutriFood, NutriFoodTable } from './nutriscoreDish';
 
 const isPrep = (v: unknown): v is Prep => typeof v === 'string' && (PREPS as readonly string[]).includes(v);
 
-/** Curated per-food scoring metadata (GI + FVL); inflammation is composition-derived. */
+/** Curated per-food scoring metadata (GI; Nutri-Score entry merged in by `withNutriFoods`). */
 export interface FoodScoring {
   gi?: number;
   /** Provenance tier of `gi`: high|medium = measured table match; low|predicted|none = estimated. */
   giConfidence?: string;
   /** GI when the food is eaten as boiled pasta dough (a flour rolled into homemade pasta or noodles). */
   giDough?: { gi: number; giSource?: string; giConfidence?: string };
-  fvl?: boolean;
+  /** The food's Nutri-Score entry (src/data/nutriscore-foods.json): FVL factor, class. */
+  nutri?: NutriFood;
+}
+
+/**
+ * The curated scoring map with each food's Nutri-Score entry merged in, so every reader of
+ * `foodScoring` (rescorer, reproducibility test, recipe-page slice, /add island) passes one map.
+ */
+export function withNutriFoods(scoring: Record<string, FoodScoring>, nutriFoods: NutriFoodTable): Record<string, FoodScoring> {
+  const out: Record<string, FoodScoring> = { ...scoring };
+  for (const [id, e] of Object.entries(nutriFoods)) out[id] = { ...out[id], nutri: e };
+  return out;
 }
 
 /**
@@ -91,25 +103,6 @@ export function nutrientsFor(food: FoodRecord | undefined, polyphenols: Polyphen
   return { ...food.n, ...extra };
 }
 
-/** USDA categories whose foods count toward the Nutri-Score fruit/veg/legume share. */
-const FVL_CATEGORIES = ['Vegetables', 'Fruits', 'Legumes'];
-// Excluded from the FVL share per Nutri-Score 2023: starchy staples, nuts & oils, nectars
-// and sweetened juice drinks, and obviously-processed forms. A 100 % fruit or vegetable
-// juice counts in full (Nutri-Score 2023 beverage update, maximal points for 100 % fruit
-// juices). Coarse by nature; FVL is confirmed per ingredient in the authoring review.
-const NON_FVL =
-  /\b(potato|potatoes|cassava|yam|yams|plantain|plantains|taro|nectar|oil|nut|nuts|peanut|peanuts|fried|breaded|chip|chips|crisp|crisps|snack|candied|sauce|ketchup|jam|jelly)\b/i;
-/** A juice that is not 100 % juice: a juice drink, cocktail or beverage, or a sugar-sweetened
- *  juice (a vitamin- or calcium-fortified 100 % juice still counts). */
-const NOT_PURE_JUICE = /\bjuice\b.*\b(drink|cocktail|beverage|sweetened|added sugar|sugar added|with sugar)\b|\b(drink|cocktail|beverage)\b.*\bjuice\b/i;
-
-/** Nutri-Score FVL flag from a food's USDA category; curated `fvl` overrides this. */
-export function fvlFromCategory(food: FoodRecord | undefined): boolean {
-  if (!food?.category) return false;
-  if (!FVL_CATEGORIES.some((c) => food.category!.includes(c))) return false;
-  return !NON_FVL.test(food.description) && !NOT_PURE_JUICE.test(food.description);
-}
-
 /** The subset of a stored ingredient the assembly reads. */
 export interface StoredScoringIngredient {
   grams?: number | null;
@@ -125,7 +118,11 @@ export interface StoredScoringIngredient {
   starchForm?: string | null;
   /** Whether the fruit or vegetable is blended or juiced (re-classifies its sugars as free). */
   prep?: Prep | null;
-  /** Whether the water the food boiled in stays in the dish or is poured off (FODMAP retention). */
+  /**
+   * Whether the line's cooking liquid is eaten with it (`kept`) or poured off (`drained`): a
+   * water line counts in the Nutri-Score dish mass unless drained (nutriscoreDish.ts); FODMAP
+   * retention reads it too (fodmap.ts).
+   */
   liquid?: 'kept' | 'drained' | null;
   /** The pulse was bought canned (FODMAP retention of a drained canned pulse). */
   canned?: boolean | null;
@@ -180,7 +177,7 @@ export function cookIngredient(
   return { grams: c.cookedGrams, nutrients: c.cookedPer100 };
 }
 
-/** Recipe-level scoring context (servings, Nutri-Score category + retained flags, course → GL basis). */
+/** Recipe-level scoring context (servings, course, title, Nutri-Score category override). */
 export interface RecipeScoringOptions extends ScoreOptions {
   servings: number;
 }
@@ -206,7 +203,8 @@ export function toScored(
     nutrients: cooked.nutrients,
     gi: g.gi,
     giMeasured: g.measured,
-    fvl: s?.fvl ?? fvlFromCategory(food),
+    nutri: s?.nutri ?? null,
+    liquid: ing.liquid ?? null,
     nova: food?.nova ?? null,
     raw: ing.raw || ing.item || null,
     item: ing.item || null,

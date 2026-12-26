@@ -190,8 +190,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.3
     nr: 23.6
     lim: 17.2
@@ -219,7 +219,7 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 71.3
-    ultraProcessedPct: 24.9
+    ultraProcessedPct: 24.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

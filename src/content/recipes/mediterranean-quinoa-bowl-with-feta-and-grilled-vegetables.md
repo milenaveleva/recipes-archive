@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 zucchini
     group: Bowl
     quantity: 1
@@ -171,6 +172,7 @@ nutrition:
     phosphorus: 48
     folate: 42
     zinc: 42
+    niacin: 39
     vitE: 37
     thiamin: 35
     vitB12: 35

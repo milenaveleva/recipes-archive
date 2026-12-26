@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Soup base and vegetables
     quantity: 400
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable stock
     group: Soup base and vegetables
     quantity: 600
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g white mushrooms
     group: Soup base and vegetables
     quantity: 200
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 169251
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 stalks lemongrass
     group: Soup base and vegetables
     quantity: 2
@@ -83,6 +87,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 spring onions
     group: Soup base and vegetables
     quantity: 3
@@ -99,6 +104,7 @@ ingredients:
     fdcId: 88143836
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lime juice
     group: Seasoning and serving
     quantity: 30
@@ -119,6 +125,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g honey
     group: Seasoning and serving
     quantity: 15
@@ -128,6 +135,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: Seasoning and serving
     quantity: 15
@@ -165,7 +173,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.01

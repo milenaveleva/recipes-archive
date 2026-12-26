@@ -192,7 +192,7 @@ nutrition:
   micronutrients:
     vitC: 263
     selenium: 250
-    niacin: 199
+    niacin: 245
     vitK: 162
     vitB6: 145
     vitB12: 117

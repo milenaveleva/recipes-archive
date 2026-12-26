@@ -89,7 +89,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 250
-    energyKj: 1044
+    energyKj: 1048
     protein_g: 5.3
     fat_g: 19.1
     satFat_g: 1.9
@@ -107,21 +107,21 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 70
   nutriScore:
-    grade: D
-    points: 13
-    category: general
+    grade: C
+    points: 5
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 28.4
-    nr: 40.2
-    lim: 11.8
+    score: 5
+    band: moderate
+    nrf: 29.3
+    nr: 40.4
+    lim: 11.1
     penalties:
       satFat: 3.8
       freeSugar: 7.1
@@ -138,9 +138,11 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 50
+    manganese: 34
     copper: 26
     riboflavin: 22
     magnesium: 16
+    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -170,7 +172,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

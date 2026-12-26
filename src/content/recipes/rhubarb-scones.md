@@ -111,17 +111,17 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.2
     nr: 20.7
     lim: 14.5
@@ -152,7 +152,7 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 96.8
-    ultraProcessedPct: 3.2
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

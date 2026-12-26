@@ -96,6 +96,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 272
@@ -128,8 +129,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.3
     nr: 33.3
     lim: 5
@@ -149,6 +150,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 33
+    niacin: 20
     thiamin: 17
     pantothenicAcid: 15
     magnesium: 12

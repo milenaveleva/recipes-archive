@@ -194,8 +194,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 2.3
     nr: 22.4
     lim: 20.1
@@ -223,6 +223,7 @@ nutrition:
     zinc: 27
     thiamin: 26
     iron: 23
+    niacin: 22
     vitC: 21
     vitK: 18
     vitB6: 16

@@ -133,9 +133,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 669
-    protein_g: 1.8
+    energyKcal: 175
+    energyKj: 732
+    protein_g: 1.7
     fat_g: 8.3
     satFat_g: 2.8
     carbs_g: 24.3
@@ -158,20 +158,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 2.1
-    nr: 19.4
-    lim: 17.3
+    nrf: -2
+    nr: 18
+    lim: 20
     penalties:
       satFat: 7.9
       freeSugar: 10.8
       sodium: 1.2
-    coverage: 0.67
+    coverage: 1
     energySources:
       - name: "shortcrust pastry dough"
         pct: 57
@@ -185,8 +185,8 @@ nutrition:
     manganese: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 37.7
-    ultraProcessedPct: 62.3
+    minimallyProcessedPct: 43.1
+    ultraProcessedPct: 56.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -35,6 +35,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 ml decaffeinated black tea, brewed from 4 tea bags
     group: Punch
     quantity: 480
@@ -116,10 +117,10 @@ nutrition:
     fat_g: 0.5
     satFat_g: 0
     carbs_g: 21
-    fiber_g: 0.2
+    fiber_g: 0.3
     sugar_g: 15.1
     sodium_mg: 9
-    availableCarb_g: 20.8
+    availableCarb_g: 20.7
   glycemic:
     gi: 39
     gl: 8
@@ -129,26 +130,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 52
   nutriScore:
-    grade: C
-    points: 3
+    grade: D
+    points: 8
     category: beverage
     version: "2023"
-    coverage: 0.44
+    coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -16.8
-    nr: 11.5
+    nrf: -7.5
+    nr: 20.7
     lim: 28.2
     penalties:
-      satFat: 0.2
+      satFat: 0.1
       freeSugar: 27.6
       sodium: 0.5
-    coverage: 0.44
+    coverage: 1
     energySources:
       - name: "cranberry juice"
         pct: 50

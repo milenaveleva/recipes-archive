@@ -130,14 +130,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 206
-    energyKj: 862
+    energyKj: 863
     protein_g: 5
     fat_g: 14.8
     satFat_g: 4.7
     carbs_g: 16.5
     fiber_g: 3.4
     sugar_g: 8
-    sodium_mg: 27
+    sodium_mg: 26
     availableCarb_g: 12.1
   glycemic:
     gi: 53
@@ -149,24 +149,24 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 20.6
-    nr: 37.9
-    lim: 17.3
+    score: 5
+    band: moderate
+    nrf: 21.6
+    nr: 38.4
+    lim: 16.8
     penalties:
-      satFat: 11.4
-      freeSugar: 5.4
-      sodium: 0.5
+      satFat: 11.5
+      freeSugar: 4.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "shredded coconut"
@@ -174,7 +174,7 @@ nutrition:
       - name: "almond flour"
         pct: 16
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

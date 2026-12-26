@@ -160,14 +160,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1092
+    energyKcal: 278
+    energyKj: 1162
     protein_g: 5.1
     fat_g: 18.7
     satFat_g: 8.6
     carbs_g: 24.9
     fiber_g: 1.4
-    sugar_g: 12.1
+    sugar_g: 18.9
     sodium_mg: 118
     availableCarb_g: 23.5
   glycemic:
@@ -180,28 +180,28 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: E
-    points: 19
+    points: 23
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -3.3
-    nr: 21.7
-    lim: 25
+    nrf: -9.7
+    nr: 20.4
+    lim: 30.1
     penalties:
       satFat: 15.5
-      freeSugar: 9.5
-      sodium: 1.9
-    coverage: 0.82
+      freeSugar: 12.7
+      sodium: 1.8
+    coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
-        pct: 36
+        pct: 35
       - name: "semisweet chocolate"
         pct: 24
       - name: "sugar"
@@ -214,14 +214,14 @@ nutrition:
     vitA: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 31.8
-    ultraProcessedPct: 30.5
+    minimallyProcessedPct: 35.9
+    ultraProcessedPct: 64.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate chips"
       - "semisweet chocolate"
-      - "cream cheese"
+      - "lactose-free cream cheese"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:

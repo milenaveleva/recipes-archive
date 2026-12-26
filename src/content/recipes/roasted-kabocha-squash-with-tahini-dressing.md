@@ -97,6 +97,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 15 g parsley, chopped
     group: For the Tofu Taco Meat Filling (optional)
     quantity: 15

@@ -108,6 +108,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 120 g curly kale, chopped
     group: For the salad
     quantity: 120

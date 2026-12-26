@@ -120,7 +120,7 @@ nutrition:
     satFat_g: 8.4
     carbs_g: 19.1
     fiber_g: 5.1
-    sugar_g: 8.7
+    sugar_g: 10.2
     sodium_mg: 831
     availableCarb_g: 13.9
   glycemic:
@@ -138,18 +138,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 38.1
+    nrf: 38.6
     nr: 70.5
-    lim: 32.4
+    lim: 31.9
     penalties:
       satFat: 15.2
-      freeSugar: 4.1
+      freeSugar: 3.6
       sodium: 13.1
     coverage: 1
     energySources:
@@ -165,6 +165,7 @@ nutrition:
     copper: 42
     vitC: 38
     manganese: 38
+    niacin: 35
     vitK: 33
     magnesium: 25
     iron: 24

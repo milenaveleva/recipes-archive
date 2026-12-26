@@ -152,7 +152,7 @@ nutrition:
       - "whole-wheat tortillas"
       - "plant-based sour cream"
       - "cheddar"
-      - "tomato salsa"
+      - "low-FODMAP tomato salsa"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

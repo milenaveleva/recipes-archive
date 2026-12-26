@@ -104,7 +104,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 15
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -113,10 +113,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 8
-    nr: 26
+    score: 4
+    band: low
+    nrf: 8.2
+    nr: 26.2
     lim: 18
     penalties:
       satFat: 8.3
@@ -135,6 +135,7 @@ nutrition:
   micronutrients:
     manganese: 21
     copper: 19
+    vitE: 10
   processing:
     minimallyProcessedPct: 74.2
     ultraProcessedPct: 25.8

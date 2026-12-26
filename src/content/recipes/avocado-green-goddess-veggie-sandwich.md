@@ -91,6 +91,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 30 g alfalfa sprouts
     quantity: 30
     unit: g

@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 352
+    energyKcal: 102
+    energyKj: 428
     protein_g: 1.1
     fat_g: 5.4
     satFat_g: 1.1
@@ -95,18 +95,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 6.1
-    nr: 29.3
-    lim: 23.2
+    nrf: -3.8
+    nr: 23.7
+    lim: 27.4
     penalties:
       satFat: 5.2
-      freeSugar: 22.1
+      freeSugar: 22
       sodium: 0.2
     coverage: 1
     energySources:
@@ -123,7 +123,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 81.4
     ultraProcessedPct: 18.6
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

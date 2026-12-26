@@ -60,6 +60,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 tbsp brown sugar
     quantity: 2
     unit: tbsp
@@ -158,17 +159,17 @@ nutrition:
     measuredGiPct: 47
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.3
     nr: 42.7
     lim: 17.5
@@ -195,7 +196,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 71.4
     ultraProcessedPct: 28.6
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pea protein powder"
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

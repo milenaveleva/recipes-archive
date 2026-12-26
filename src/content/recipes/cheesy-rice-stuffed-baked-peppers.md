@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 4 Hungarian wax peppers
     group: Main ingredients
     quantity: 4

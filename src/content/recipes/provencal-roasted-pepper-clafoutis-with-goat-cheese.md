@@ -126,7 +126,7 @@ nutrition:
     aromaticAdjustment: -0.012
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.6
     nr: 72.3
     lim: 14.7
@@ -150,6 +150,7 @@ nutrition:
     manganese: 42
     vitA: 36
     riboflavin: 33
+    niacin: 30
     vitE: 26
     vitB6: 24
     choline: 24
@@ -164,8 +165,9 @@ nutrition:
     magnesium: 12
   processing:
     minimallyProcessedPct: 63
-    ultraProcessedPct: 7.7
-    band: moderately-processed
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

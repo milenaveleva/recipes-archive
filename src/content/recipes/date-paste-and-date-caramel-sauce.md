@@ -34,7 +34,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1 tsp vanilla extract
     quantity: 1
     unit: tsp

@@ -37,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 360 g oat groats, dry, rinsed
     quantity: 360
     unit: g
@@ -46,6 +47,7 @@ ingredients:
     fdcId: 94339113
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 apples, chopped
     quantity: 4
     item: apples
@@ -133,7 +135,7 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: A
-    points: -3
+    points: 0
     category: general
     version: "2023"
     coverage: 1

@@ -56,6 +56,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 tsp extra virgin olive oil
     group: Chickpeas
     quantity: 2
@@ -144,6 +145,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     group: Crispy quinoa
     quantity: 3
@@ -164,6 +166,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 avocado, sliced
     group: To serve
     quantity: 1
@@ -216,7 +219,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -227,7 +230,7 @@ nutrition:
     aromaticAdjustment: -0.01
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.8
     nr: 55.7
     lim: 5.9
@@ -261,7 +264,6 @@ nutrition:
     zinc: 62
     pantothenicAcid: 60
     iron: 44
-    niacin: 40
     potassium: 40
     choline: 28
     calcium: 27

@@ -143,10 +143,10 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
-    nrf: 63.4
-    nr: 78.4
-    lim: 15
+    band: moderate
+    nrf: 65.7
+    nr: 79
+    lim: 13.4
     penalties:
       satFat: 10.2
       freeSugar: 0
@@ -179,9 +179,9 @@ nutrition:
     pantothenicAcid: 19
     iron: 19
     folate: 15
+    vitE: 13
     vitB12: 13
     selenium: 13
-    vitE: 12
   processing:
     minimallyProcessedPct: 65.8
     ultraProcessedPct: 34.2

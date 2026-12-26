@@ -263,7 +263,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 4
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -272,11 +272,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 18.1
-    nr: 29.7
-    lim: 11.6
+    score: 5
+    band: moderate
+    nrf: 18.4
+    nr: 29.8
+    lim: 11.4
     penalties:
       satFat: 3.4
       freeSugar: 7.8

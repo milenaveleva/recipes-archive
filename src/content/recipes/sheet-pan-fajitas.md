@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 red bell peppers, thinly sliced
     group: Fajita filling
     quantity: 2

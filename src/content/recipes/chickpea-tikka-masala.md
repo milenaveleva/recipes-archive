@@ -114,6 +114,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 1 tbsp tomato paste
     quantity: 1
     unit: tbsp

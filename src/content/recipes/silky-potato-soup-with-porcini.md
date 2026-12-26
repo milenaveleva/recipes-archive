@@ -32,6 +32,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g onion
     quantity: 100
     unit: g
@@ -68,6 +69,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml plant-based cooking cream
     quantity: 200
     unit: ml
@@ -77,6 +79,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g chives
     quantity: 10
     unit: g
@@ -95,6 +98,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 334
@@ -126,8 +130,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.9
     nr: 38.2
     lim: 15.2
@@ -151,6 +155,7 @@ nutrition:
     vitB6: 24
     vitC: 21
     pantothenicAcid: 21
+    niacin: 20
     vitK: 18
     thiamin: 15
     manganese: 15
@@ -159,8 +164,12 @@ nutrition:
     phosphorus: 11
   processing:
     minimallyProcessedPct: 73.5
-    ultraProcessedPct: 22.8
-    band: minimally-processed
+    ultraProcessedPct: 26.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

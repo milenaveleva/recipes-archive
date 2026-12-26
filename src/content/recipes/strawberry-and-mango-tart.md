@@ -119,7 +119,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -128,8 +128,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.5
     nr: 37.8
     lim: 13.3
@@ -158,7 +158,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 78.7
     ultraProcessedPct: 21.3
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

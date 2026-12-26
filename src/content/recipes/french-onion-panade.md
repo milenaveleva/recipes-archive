@@ -165,8 +165,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.8
     nr: 40.6
     lim: 17.8
@@ -208,8 +208,11 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 31.4
-    ultraProcessedPct: 43.2
-    band: highly-processed
+    ultraProcessedPct: 1.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

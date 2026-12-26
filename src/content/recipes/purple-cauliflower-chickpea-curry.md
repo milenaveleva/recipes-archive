@@ -115,6 +115,7 @@ ingredients:
     fdcId: 81006054
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 158 g chickpeas, dry
     quantity: 158
     unit: g
@@ -125,6 +126,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 411 g canned fire-roasted diced tomatoes
     quantity: 411
     unit: g
@@ -133,6 +135,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 120 ml water
     quantity: 120
     unit: ml
@@ -142,6 +145,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 114 g lactose-free plain yogurt
     quantity: 114
     unit: g
@@ -181,7 +185,7 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1

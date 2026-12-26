@@ -161,9 +161,9 @@ nutrition:
     aromaticAdjustment: -0.006
   balance:
     score: 7
-    band: high
-    nrf: 52.7
-    nr: 62.8
+    band: moderate
+    nrf: 53.4
+    nr: 63.4
     lim: 10
     penalties:
       satFat: 5.2
@@ -186,12 +186,11 @@ nutrition:
     niacin: 62
     vitA: 36
     vitB6: 34
+    vitE: 30
     vitC: 29
-    vitE: 28
     folate: 27
     copper: 25
     iron: 24
-    vitE: 23
     riboflavin: 23
     choline: 23
     phosphorus: 19
@@ -202,7 +201,7 @@ nutrition:
     magnesium: 14
     zinc: 13
   processing:
-    minimallyProcessedPct: 78.5
+    minimallyProcessedPct: 78.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -42,6 +42,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 40 g frozen banana
     quantity: 40
     unit: g
@@ -110,7 +111,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1

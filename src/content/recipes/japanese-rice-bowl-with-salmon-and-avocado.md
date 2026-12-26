@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp distilled vinegar
     group: Rice
     quantity: 1
@@ -57,6 +58,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 salmon fillets (about 250 g)
     group: Salmon
     quantity: 2

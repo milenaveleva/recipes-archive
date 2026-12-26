@@ -200,7 +200,7 @@ nutrition:
     aromaticAdjustment: -0.03
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 63.1
     nr: 68.5
     lim: 5.5
@@ -238,7 +238,7 @@ nutrition:
     zinc: 14
   processing:
     minimallyProcessedPct: 92.9
-    ultraProcessedPct: 6.1
+    ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

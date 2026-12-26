@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 3 red bell peppers
     group: Salad
     quantity: 3
@@ -153,9 +154,9 @@ nutrition:
     aromaticAdjustment: -0.014
   balance:
     score: 7
-    band: high
-    nrf: 50.5
-    nr: 61
+    band: moderate
+    nrf: 50.6
+    nr: 61.1
     lim: 10.5
     penalties:
       satFat: 7.6

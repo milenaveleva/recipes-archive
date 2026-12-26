@@ -36,6 +36,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g romaine lettuce, finely shredded
     group: Salad
     quantity: 150
@@ -196,7 +197,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

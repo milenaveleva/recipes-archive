@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 250 g cherry tomatoes
     group: Salad
     quantity: 250
@@ -151,7 +152,7 @@ nutrition:
     aromaticAdjustment: -0.001
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62
     nr: 65.5
     lim: 3.5
@@ -177,6 +178,7 @@ nutrition:
     copper: 69
     iron: 44
     vitE: 40
+    niacin: 35
     thiamin: 34
     pantothenicAcid: 34
     vitB6: 30

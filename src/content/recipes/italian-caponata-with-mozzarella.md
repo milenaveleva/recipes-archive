@@ -190,15 +190,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 64.5
+    nrf: 42.4
+    nr: 65
     lim: 22.6
     penalties:
       satFat: 14.6
@@ -227,7 +227,7 @@ nutrition:
     zinc: 46
     vitB6: 45
     phosphorus: 44
-    vitE: 40
+    vitE: 43
     selenium: 39
     thiamin: 34
     folate: 31

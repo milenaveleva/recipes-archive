@@ -25,6 +25,7 @@ ingredients:
     fdcId: 170379
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 700 ml vegetable broth
     group: Main ingredients
     quantity: 700
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Main ingredients
     quantity: 1
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 slices whole-wheat sandwich bread
     group: Main ingredients
     quantity: 2
@@ -120,8 +124,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 89.6
     nr: 109.3
     lim: 19.6

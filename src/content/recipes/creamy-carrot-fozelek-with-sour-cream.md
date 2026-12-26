@@ -171,7 +171,7 @@ nutrition:
     aromaticAdjustment: -0.014
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 117.1
     nr: 132.2
     lim: 15.1
@@ -200,7 +200,6 @@ nutrition:
     magnesium: 22
     vitE: 19
     thiamin: 18
-    niacin: 18
     potassium: 17
     phosphorus: 16
     riboflavin: 14

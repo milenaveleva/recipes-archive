@@ -100,7 +100,7 @@ nutrition:
     satFat_g: 1.5
     carbs_g: 34.7
     fiber_g: 2.3
-    sugar_g: 5.3
+    sugar_g: 5.6
     sodium_mg: 149
     availableCarb_g: 32.4
   glycemic:
@@ -123,16 +123,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 16.5
-    nr: 22
-    lim: 5.5
+    score: 5
+    band: moderate
+    nrf: 16.8
+    nr: 22.2
+    lim: 5.4
     penalties:
       satFat: 2.6
-      freeSugar: 0.6
+      freeSugar: 0.5
       sodium: 2.2
-    coverage: 0.64
+    coverage: 1
     energySources:
       - name: "canola oil"
         pct: 42

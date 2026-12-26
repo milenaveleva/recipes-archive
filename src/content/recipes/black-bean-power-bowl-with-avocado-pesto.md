@@ -67,6 +67,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g kale, chopped
     quantity: 200
     unit: g
@@ -94,6 +95,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 70 g sauerkraut
     quantity: 70
     unit: g

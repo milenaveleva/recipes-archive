@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170379
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 700 ml vegetable broth
     quantity: 700
     unit: ml
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 medium onion
     quantity: 1
     unit: medium
@@ -64,6 +66,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -73,6 +76,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 slices whole-wheat bread, for the croutons
     quantity: 2
     item: slices whole-wheat bread
@@ -113,8 +117,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 91.5
     nr: 112
     lim: 20.4

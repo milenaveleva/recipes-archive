@@ -162,25 +162,25 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -13.4
+    nrf: -9.3
     nr: 18.9
-    lim: 32.4
+    lim: 28.3
     penalties:
       satFat: 2.7
-      freeSugar: 25.9
+      freeSugar: 21.8
       sodium: 3.8
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "sugar"
         pct: 38
@@ -194,12 +194,12 @@ nutrition:
     manganese: 26
     copper: 15
   processing:
-    minimallyProcessedPct: 96.9
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "buttermilk"
+      - "lactose-free buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

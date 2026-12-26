@@ -25,6 +25,7 @@ ingredients:
     fdcId: 89000119
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g cheddar, grated
     quantity: 200
     unit: g
@@ -156,8 +157,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.9
     nr: 34.7
     lim: 16.8

@@ -152,9 +152,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1431
-    protein_g: 3.3
+    energyKcal: 372
+    energyKj: 1558
+    protein_g: 3.2
     fat_g: 14.2
     satFat_g: 1.7
     carbs_g: 59.1
@@ -172,7 +172,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -183,17 +183,15 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.1
-    nr: 15.9
-    lim: 22
+    nrf: -8.2
+    nr: 15.5
+    lim: 23.6
     penalties:
-      satFat: 2.6
-      freeSugar: 17.8
+      satFat: 2.3
+      freeSugar: 19.7
       sodium: 1.6
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 32
       - name: "brown rice flour"
         pct: 27
       - name: "canola oil"
@@ -203,11 +201,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 53
+    manganese: 52
     vitE: 19
+    niacin: 13
     vitB6: 12
     phosphorus: 12
-    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

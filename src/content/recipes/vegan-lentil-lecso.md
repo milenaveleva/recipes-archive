@@ -59,6 +59,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 tbsp extra virgin olive oil
     group: Ingredients
     quantity: 2
@@ -131,8 +132,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 101.3
     nr: 104.2
     lim: 2.9
@@ -157,6 +158,7 @@ nutrition:
     copper: 70
     manganese: 63
     folate: 51
+    niacin: 42
     vitE: 41
     thiamin: 40
     vitA: 28

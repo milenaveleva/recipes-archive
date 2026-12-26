@@ -141,6 +141,7 @@ nutrition:
     copper: 50
     vitC: 44
     selenium: 42
+    niacin: 41
     vitE: 31
     choline: 30
     pantothenicAcid: 29

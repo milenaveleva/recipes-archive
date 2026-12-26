@@ -150,14 +150,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 24.5
-    nr: 31.5
+    score: 5
+    band: moderate
+    nrf: 25.1
+    nr: 32.1
     lim: 7
     penalties:
       satFat: 3.6

@@ -6,31 +6,34 @@
  */
 import usdaFoods from '../data/usda-foods.json';
 import foodScoringData from '../data/food-scoring.json';
+import nutriFoodsData from '../data/nutriscore-foods.json';
 import polyphenolData from '../data/polyphenols.json';
 import betaCaroteneData from '../data/beta-carotene.json';
 import fodmapData from '../data/fodmap.json';
 import type { FoodRecord } from '../core/match';
-import { bioactiveTable, type FoodScoring, type PolyphenolTable } from '../core/recipeScore';
+import { bioactiveTable, withNutriFoods, type FoodScoring, type PolyphenolTable } from '../core/recipeScore';
+import type { NutriFoodTable } from '../core/nutriscoreDish';
 import { FODMAP_VARIANTS, type FodmapTable } from '../core/fodmap';
 import type { NutriCategory } from '../core/nutriscore';
 import type { LabData } from './recipeLab';
 
 const FOODS = new Map<number, FoodRecord>((usdaFoods as unknown as FoodRecord[]).map((f) => [f.fdcId!, f]));
-const SCORING = foodScoringData as unknown as Record<string, FoodScoring>;
+const SCORING = withNutriFoods(foodScoringData as unknown as Record<string, FoodScoring>, nutriFoodsData as unknown as NutriFoodTable);
 const POLYPHENOLS = bioactiveTable(polyphenolData, betaCaroteneData);
 const FODMAP = fodmapData as unknown as FodmapTable;
 
 interface RecipeLike {
   servings?: number | null;
   course?: string | null;
+  title?: string | null;
+  nutriCategory?: string | null;
   ingredients: Record<string, unknown>[];
-  nutrition?: { nutriScore?: { category?: string | null; nnsPresent?: boolean; isWater?: boolean; isCheese?: boolean; redMeat?: boolean } | null } | null;
+  nutrition?: unknown;
 }
 
 /** The live panel's inputs for a recipe, or null when it carries no scores. */
 export function labDataFor(recipe: RecipeLike): LabData | null {
   if (!recipe.nutrition) return null;
-  const ns = recipe.nutrition.nutriScore ?? {};
   const ids = new Set<number>();
   for (const ing of recipe.ingredients) if (typeof ing.fdcId === 'number') ids.add(ing.fdcId);
   const foods: FoodRecord[] = [];
@@ -49,12 +52,9 @@ export function labDataFor(recipe: RecipeLike): LabData | null {
   return {
     servings: recipe.servings ?? 4,
     options: {
-      nutriCategory: (ns.category ?? 'general') as NutriCategory,
-      nnsPresent: ns.nnsPresent,
-      isWater: ns.isWater,
-      isCheese: ns.isCheese,
-      redMeat: ns.redMeat,
+      nutriCategory: (recipe.nutriCategory ?? undefined) as NutriCategory | undefined,
       course: recipe.course ?? undefined,
+      title: recipe.title ?? undefined,
     },
     ingredients: recipe.ingredients,
     foods,

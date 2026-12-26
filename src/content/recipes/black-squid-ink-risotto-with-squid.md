@@ -43,6 +43,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml vegetable broth
     group: Risotto
     quantity: 200
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp lemon juice
     group: Risotto
     quantity: 2
@@ -63,6 +65,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.5 l vegetable broth
     group: Risotto
     quantity: 1.5
@@ -73,6 +76,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g squid ink
     group: Risotto
     quantity: 10
@@ -102,6 +106,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Risotto
     quantity: 1
@@ -112,6 +117,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground nutmeg
     group: Risotto
     quantity: 1
@@ -122,6 +128,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 450 g cleaned squid
     group: Seared squid and topping
     quantity: 450
@@ -213,8 +220,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.7
     nr: 36.9
     lim: 15.1
@@ -237,6 +244,7 @@ nutrition:
     manganese: 144
     selenium: 106
     vitK: 90
+    niacin: 80
     vitB12: 67
     vitE: 64
     phosphorus: 57
@@ -255,7 +263,7 @@ nutrition:
     folate: 12
   processing:
     minimallyProcessedPct: 83
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

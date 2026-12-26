@@ -60,7 +60,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
@@ -80,7 +80,7 @@ nutrition:
       - name: "fresh blueberries"
         pct: 38
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 17
     riboflavin: 11

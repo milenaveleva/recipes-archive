@@ -95,6 +95,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp cold water
     group: Sherbet
     quantity: 2
@@ -106,6 +107,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 224
@@ -128,16 +130,16 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -7.6
     nr: 28.3
@@ -160,9 +162,13 @@ nutrition:
     vitC: 31
     manganese: 12
   processing:
-    minimallyProcessedPct: 78.6
-    ultraProcessedPct: 21.4
-    band: minimally-processed
+    minimallyProcessedPct: 75.6
+    ultraProcessedPct: 14.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
+      - "plant-based cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

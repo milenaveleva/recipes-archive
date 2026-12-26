@@ -95,6 +95,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 160 g whole-wheat noodles, dry
     group: Stir-fry
     quantity: 160
@@ -106,6 +107,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 1 tsp rapeseed oil
     group: Stir-fry
     quantity: 1

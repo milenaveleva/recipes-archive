@@ -90,10 +90,11 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 21
+    grade: D
+    points: 15
     category: general
     version: "2023"
+    isCheese: true
     coverage: 1
   inflammation:
     score: 0.3
@@ -128,7 +129,7 @@ nutrition:
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "sharp cheddar cheese"
-      - "cream cheese"
+      - "lactose-free cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

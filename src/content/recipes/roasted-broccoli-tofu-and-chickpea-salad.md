@@ -64,6 +64,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 400 g extra-firm tofu, cubed
     quantity: 400
     unit: g
@@ -218,7 +219,7 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: A
-    points: -5
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -228,8 +229,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 70.1
     nr: 75.9
     lim: 5.8

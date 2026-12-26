@@ -98,6 +98,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 ½ tbsp white miso
     quantity: 1.5
     unit: tbsp
@@ -117,6 +118,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 15 g parsley, fresh, chopped
     quantity: 15
     unit: g

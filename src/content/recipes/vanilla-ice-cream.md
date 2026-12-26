@@ -75,6 +75,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp oat milk, unsweetened, cold
     quantity: 2
     unit: tbsp
@@ -112,11 +113,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -7.8
     nr: 19.2
@@ -141,7 +142,7 @@ nutrition:
     selenium: 11
   processing:
     minimallyProcessedPct: 61.6
-    ultraProcessedPct: 38.4
+    ultraProcessedPct: 26.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

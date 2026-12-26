@@ -116,6 +116,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 500 ml water
     quantity: 500
     unit: ml
@@ -125,7 +126,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 198
@@ -148,7 +150,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -158,8 +160,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 149.2
     nr: 165.5
     lim: 16.3
@@ -201,7 +203,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -112,8 +112,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.3
     nr: 66.6
     lim: 18.3
@@ -145,8 +145,8 @@ nutrition:
     thiamin: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 54.4
-    ultraProcessedPct: 45.6
+    minimallyProcessedPct: 54.5
+    ultraProcessedPct: 45.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

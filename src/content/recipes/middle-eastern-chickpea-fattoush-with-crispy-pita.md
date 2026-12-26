@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 whole-wheat pitas
     group: Salad base and vegetables
     quantity: 2
@@ -204,8 +205,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.5
     nr: 60.7
     lim: 13.2
@@ -247,7 +248,7 @@ nutrition:
     choline: 19
   processing:
     minimallyProcessedPct: 65.6
-    ultraProcessedPct: 19.2
+    ultraProcessedPct: 19.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

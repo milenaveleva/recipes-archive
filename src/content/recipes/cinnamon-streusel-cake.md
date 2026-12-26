@@ -209,8 +209,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 3
+    band: low
     nrf: 2.2
     nr: 20.4
     lim: 18.3
@@ -233,6 +233,7 @@ nutrition:
     phosphorus: 28
     vitE: 26
     copper: 23
+    niacin: 21
     magnesium: 18
     thiamin: 16
     vitB6: 16

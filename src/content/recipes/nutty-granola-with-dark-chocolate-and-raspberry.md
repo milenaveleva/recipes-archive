@@ -109,6 +109,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 150 g plain yogurt (optional, to serve)
     group: To serve (optional)
     quantity: 150
@@ -152,9 +153,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 39
   nutriScore:
-    grade: D
-    points: 14
-    category: general
+    grade: B
+    points: -5
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -164,8 +165,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.8
-    nr: 47.8
+    nrf: 39.1
+    nr: 49.1
     lim: 10
     penalties:
       satFat: 8.6
@@ -184,8 +185,8 @@ nutrition:
   micronutrients:
     copper: 72
     manganese: 51
-    vitE: 43
-    magnesium: 30
+    vitE: 45
+    magnesium: 32
     zinc: 17
     niacin: 16
     iron: 16

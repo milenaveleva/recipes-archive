@@ -86,6 +86,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 20 g baby arugula
     quantity: 20
     unit: g
@@ -161,10 +162,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 19.1
-    nr: 33.2
+    score: 5
+    band: moderate
+    nrf: 20.5
+    nr: 34.7
     lim: 14.1
     penalties:
       satFat: 9.2
@@ -194,7 +195,7 @@ nutrition:
     thiamin: 27
     pantothenicAcid: 23
     vitB6: 19
-    vitE: 17
+    vitE: 18
     iron: 17
     vitA: 16
     folate: 15
@@ -206,7 +207,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "cottage cheese"
+      - "lactose-free cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

@@ -68,6 +68,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 80 g hemp hearts
     quantity: 80
     unit: g

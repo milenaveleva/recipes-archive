@@ -55,6 +55,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp Dutch-processed cocoa powder
     group: Pudding Filling
     quantity: 2
@@ -158,13 +159,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 337
-    energyKj: 1409
+    energyKj: 1410
     protein_g: 4.5
     fat_g: 18.4
     satFat_g: 5.1
     carbs_g: 40.6
     fiber_g: 1.8
-    sugar_g: 17
+    sugar_g: 22.8
     sodium_mg: 167
     availableCarb_g: 38.8
   glycemic:
@@ -176,26 +177,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 30
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 1.3
-    nr: 19
-    lim: 17.7
+    nrf: -3.2
+    nr: 18.9
+    lim: 22.1
     penalties:
       satFat: 7.6
-      freeSugar: 9.8
+      freeSugar: 12.4
       sodium: 2.2
-    coverage: 0.71
+    coverage: 1
     energySources:
       - name: "crunchy chocolate chip cookies"
         pct: 35
@@ -206,11 +207,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 18
-    copper: 10
+    vitE: 21
   processing:
-    minimallyProcessedPct: 60.8
-    ultraProcessedPct: 39.2
+    minimallyProcessedPct: 27.5
+    ultraProcessedPct: 68.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

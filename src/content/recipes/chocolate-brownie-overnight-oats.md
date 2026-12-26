@@ -157,15 +157,17 @@ nutrition:
     phosphorus: 35
     zinc: 32
     calcium: 21
-    niacin: 19
     potassium: 16
     selenium: 11
     thiamin: 10
     folate: 10
   processing:
     minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
-    band: minimally-processed
+    ultraProcessedPct: 10.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

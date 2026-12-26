@@ -164,6 +164,7 @@ nutrition:
   micronutrients:
     selenium: 101
     vitK: 75
+    niacin: 47
     vitB6: 41
     vitD: 38
     vitE: 34

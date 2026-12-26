@@ -104,7 +104,7 @@ nutrition:
     energyKj: 2196
     protein_g: 16.7
     fat_g: 41
-    satFat_g: 14.3
+    satFat_g: 14.4
     carbs_g: 25.1
     fiber_g: 3.1
     sugar_g: 19.9
@@ -130,16 +130,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
-    nrf: 28.7
-    nr: 52.3
-    lim: 23.6
+    score: 6
+    band: moderate
+    nrf: 33.4
+    nr: 53
+    lim: 19.6
     penalties:
       satFat: 13.7
       freeSugar: 0
       sodium: 5.8
-    coverage: 0.77
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 43
@@ -152,8 +152,8 @@ nutrition:
   micronutrients:
     vitC: 74
     vitK: 59
+    vitE: 41
     calcium: 41
-    vitE: 40
     vitA: 33
     phosphorus: 32
     selenium: 26

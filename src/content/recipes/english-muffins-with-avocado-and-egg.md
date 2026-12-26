@@ -92,6 +92,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 1 egg
     group: To serve
     quantity: 1
@@ -190,8 +191,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.1
-    nr: 37.2
+    nrf: 33.2
+    nr: 37.3
     lim: 4.1
     penalties:
       satFat: 3.1

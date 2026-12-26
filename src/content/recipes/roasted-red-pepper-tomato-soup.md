@@ -85,6 +85,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: basil (fresh)
     item: basil
     note: fresh

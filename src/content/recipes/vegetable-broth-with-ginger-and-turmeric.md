@@ -22,6 +22,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 stalks celery, roughly chopped
     quantity: 2
     unit: stalks
@@ -31,6 +32,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 onions, sliced
     quantity: 2
     item: onions
@@ -39,6 +41,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 g parsley, fresh, finely chopped
     quantity: 60
     unit: g
@@ -48,6 +51,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 70 g fresh shiitake mushrooms (optional)
     quantity: 70
     unit: g
@@ -57,6 +61,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tomatoes, chopped (optional)
     quantity: 2
     item: tomatoes, chopped
@@ -65,6 +70,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 7 cloves garlic, minced
     quantity: 7
     unit: cloves
@@ -74,6 +80,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh ginger root
     quantity: 10
     unit: g
@@ -82,6 +89,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh turmeric root
     quantity: 10
     unit: g
@@ -91,6 +99,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1.9 l water
     quantity: 1.9
     unit: l
@@ -101,6 +110,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: pinch of red pepper flakes (optional)
     quantity: 1
     unit: pinch
@@ -111,6 +121,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 84
@@ -133,7 +144,7 @@ nutrition:
     measuredGiPct: 37
   nutriScore:
     grade: A
-    points: -4
+    points: 0
     category: general
     version: "2023"
     coverage: 1

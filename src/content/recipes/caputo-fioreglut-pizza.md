@@ -56,6 +56,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     group: Pizza Dough
     quantity: 3
@@ -108,16 +109,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 842
-    energyKj: 3522
+    energyKcal: 844
+    energyKj: 3531
     protein_g: 31.5
     fat_g: 30.9
     satFat_g: 11.9
-    carbs_g: 114.1
+    carbs_g: 114.6
     fiber_g: 7.5
-    sugar_g: 7.3
+    sugar_g: 7.8
     sodium_mg: 584
-    availableCarb_g: 106.2
+    availableCarb_g: 106.7
   glycemic:
     gi: 61
     gl: 65
@@ -128,7 +129,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -137,11 +138,11 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 30.9
-    nr: 41.3
-    lim: 10.4
+    score: 6
+    band: moderate
+    nrf: 30.7
+    nr: 41.2
+    lim: 10.5
     penalties:
       satFat: 7
       freeSugar: 0.5
@@ -179,8 +180,11 @@ nutrition:
     potassium: 18
   processing:
     minimallyProcessedPct: 67.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 2.7
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-FODMAP tomato sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

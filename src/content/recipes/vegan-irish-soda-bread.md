@@ -97,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 1/2 tsp egg replacer powder
     quantity: 1.5
     unit: tsp
@@ -147,8 +148,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.6
     nr: 20.5
     lim: 9.9
@@ -173,7 +174,7 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

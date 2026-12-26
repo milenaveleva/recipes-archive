@@ -96,7 +96,7 @@ nutrition:
   micronutrients:
     vitB12: 102
     selenium: 93
-    niacin: 28
+    niacin: 57
     vitE: 26
     pantothenicAcid: 22
     phosphorus: 22

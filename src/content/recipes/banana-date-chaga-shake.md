@@ -87,6 +87,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: ¼ tsp alcohol-free vanilla extract
     group: Date sauce
     quantity: 0.25
@@ -119,7 +120,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: E
-    points: 16
+    points: 14
     category: beverage
     version: "2023"
     coverage: 1

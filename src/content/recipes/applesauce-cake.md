@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1¼ cups applesauce, unsweetened
     group: Cake
     quantity: 1.25
@@ -192,6 +193,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 707
@@ -251,6 +253,7 @@ nutrition:
     vitE: 31
     thiamin: 26
     zinc: 25
+    niacin: 20
     iron: 20
     vitK: 17
     vitB6: 15

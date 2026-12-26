@@ -24,6 +24,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 500 g sweet potato, cut into chunks
     quantity: 500
     unit: g
@@ -77,6 +78,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 ml water
     quantity: 250
     unit: ml
@@ -86,6 +88,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp ground cumin
     quantity: 2
     unit: tsp
@@ -95,6 +98,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground coriander
     quantity: 1
     unit: tsp
@@ -104,6 +108,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground turmeric
     quantity: 1
     unit: tsp
@@ -113,6 +118,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
     unit: tbsp
@@ -131,6 +137,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 462
@@ -164,7 +171,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.8
     nr: 67.6
     lim: 9.7
@@ -189,6 +196,7 @@ nutrition:
     vitA: 50
     pantothenicAcid: 39
     vitB6: 38
+    niacin: 31
     vitK: 29
     thiamin: 29
     folate: 29
@@ -199,7 +207,6 @@ nutrition:
     phosphorus: 21
     riboflavin: 18
     magnesium: 18
-    niacin: 13
     choline: 13
   processing:
     minimallyProcessedPct: 97.5
@@ -216,18 +223,18 @@ nutrition:
     load: 17.606
     estimatedShare: 0
     ratios:
-      oligos: 11.322
+      oligos: 12.045
       fructose: 0.79
       polyols: 17.606
       lactose: 0
     perServing:
-      fructan_g: 1.967
-      gos_g: 0.515
+      fructan_g: 2.045
+      gos_g: 0.653
       excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.521
-      total_g: 6.121
+      total_g: 6.338
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

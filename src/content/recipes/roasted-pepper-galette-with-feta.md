@@ -82,6 +82,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Seasoning and pantry
     quantity: 2
@@ -177,6 +178,7 @@ nutrition:
     manganese: 85
     vitE: 52
     riboflavin: 47
+    niacin: 42
     selenium: 38
     vitB6: 33
     copper: 32
@@ -194,7 +196,7 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 76.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 6.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

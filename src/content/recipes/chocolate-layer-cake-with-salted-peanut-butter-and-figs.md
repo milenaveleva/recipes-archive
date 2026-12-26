@@ -229,8 +229,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.1
     nr: 32.5
     lim: 21.4
@@ -252,6 +252,7 @@ nutrition:
     copper: 72
     manganese: 48
     selenium: 32
+    niacin: 29
     vitE: 26
     magnesium: 25
     iron: 22
@@ -266,8 +267,13 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 66.2
-    ultraProcessedPct: 24.5
-    band: moderately-processed
+    ultraProcessedPct: 25.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
+      - "plant-based whipping cream"
+      - "fig fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

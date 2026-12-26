@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 172 g chickpeas, dry
     group: For the lemon pepper chickpeas
     quantity: 172
@@ -37,6 +38,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 60 ml lemon juice
     group: For the lemon pepper chickpeas
     quantity: 60
@@ -194,7 +196,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1

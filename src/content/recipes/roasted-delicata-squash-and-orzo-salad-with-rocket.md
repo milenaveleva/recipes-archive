@@ -44,6 +44,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 80 g baby rocket
     group: Salad
     quantity: 80
@@ -111,6 +112,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 45 ml lemon juice
     group: Dressing
     quantity: 45
@@ -154,14 +156,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 332
-    energyKj: 1390
+    energyKj: 1391
     protein_g: 9.4
     fat_g: 14.9
     satFat_g: 1.9
     carbs_g: 46.4
     fiber_g: 7.3
     sugar_g: 12.1
-    sodium_mg: 21
+    sodium_mg: 20
     availableCarb_g: 39.2
   glycemic:
     gi: 41
@@ -185,9 +187,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41
-    nr: 46.6
-    lim: 5.6
+    nrf: 42.1
+    nr: 47.1
+    lim: 5
     penalties:
       satFat: 2.8
       freeSugar: 1.9
@@ -207,9 +209,9 @@ nutrition:
     copper: 59
     selenium: 43
     niacin: 31
-    thiamin: 25
+    thiamin: 26
+    riboflavin: 26
     vitE: 23
-    riboflavin: 21
     magnesium: 21
     phosphorus: 20
     vitC: 19

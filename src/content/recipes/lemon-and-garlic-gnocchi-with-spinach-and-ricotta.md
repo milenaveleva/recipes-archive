@@ -20,6 +20,7 @@ ingredients:
     fdcId: 82026264
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g baby spinach
     quantity: 100
     unit: g
@@ -130,8 +131,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.5
     nr: 31.5
     lim: 12
@@ -155,6 +156,7 @@ nutrition:
     vitE: 39
     riboflavin: 34
     calcium: 34
+    niacin: 31
     vitB12: 27
     magnesium: 24
     vitC: 23
@@ -170,7 +172,7 @@ nutrition:
     copper: 11
   processing:
     minimallyProcessedPct: 23.5
-    ultraProcessedPct: 0
+    ultraProcessedPct: 17.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

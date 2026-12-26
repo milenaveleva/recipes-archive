@@ -101,20 +101,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 12.8
-    nr: 39.1
+    score: 4
+    band: low
+    nrf: 15.4
+    nr: 41.6
     lim: 26.2
     penalties:
       satFat: 19.5
       freeSugar: 0.5
       sodium: 6.2
-    coverage: 0.71
+    coverage: 1
     energySources:
       - name: "Comté"
         pct: 34
@@ -134,7 +134,7 @@ nutrition:
     manganese: 80
     selenium: 78
     riboflavin: 76
-    vitA: 43
+    vitA: 73
     vitE: 40
     magnesium: 35
     thiamin: 31
@@ -145,8 +145,8 @@ nutrition:
     iron: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 9.5
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 8.5
+    ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

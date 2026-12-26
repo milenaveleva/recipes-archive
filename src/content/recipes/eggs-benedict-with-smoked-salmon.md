@@ -134,16 +134,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 12.9
-    nr: 32.7
+    score: 4
+    band: low
+    nrf: 14.2
+    nr: 34
     lim: 19.8
     penalties:
       satFat: 7
       freeSugar: 0.7
       sodium: 12.1
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 53
@@ -154,8 +154,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 59
+    vitE: 64
     selenium: 51
+    niacin: 35
     choline: 33
     manganese: 31
     vitK: 30
@@ -174,7 +175,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 71.7
     ultraProcessedPct: 14
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat sandwich bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

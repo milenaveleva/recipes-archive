@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169276
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 wild garlic leaf (ramsons)
     quantity: 1
     item: wild garlic leaf
@@ -84,6 +85,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 8 tbsp extra virgin olive oil
     quantity: 8
     unit: tbsp
@@ -92,6 +94,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g baby spinach
     quantity: 50
     unit: g
@@ -100,6 +103,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 lime, juiced
     quantity: 1
     item: lime
@@ -109,6 +113,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     prep: juiced
+    liquid: kept
   - raw: ¾ tsp black pepper
     quantity: 0.75
     unit: tsp
@@ -118,6 +123,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 303

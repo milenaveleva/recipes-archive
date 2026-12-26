@@ -126,9 +126,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.2
-    nr: 58.2
-    lim: 23
+    nrf: 37.8
+    nr: 58.5
+    lim: 20.8
     penalties:
       satFat: 15.5
       freeSugar: 0
@@ -159,7 +159,7 @@ nutrition:
     iron: 15
     folate: 14
     copper: 14
-    vitE: 12
+    vitE: 13
     vitB6: 12
     vitD: 11
   processing:

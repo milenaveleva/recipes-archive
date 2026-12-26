@@ -110,7 +110,7 @@ nutrition:
     satFat_g: 1.2
     carbs_g: 20
     fiber_g: 0.7
-    sugar_g: 9.2
+    sugar_g: 11.4
     sodium_mg: 30
     availableCarb_g: 19.4
   glycemic:
@@ -122,26 +122,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 38
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 21
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -5.8
-    nr: 15.4
-    lim: 21.2
+    nrf: -6.8
+    nr: 15.6
+    lim: 22.4
     penalties:
       satFat: 4.7
-      freeSugar: 15.5
+      freeSugar: 16.7
       sodium: 1
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 28
@@ -154,9 +154,12 @@ nutrition:
   micronutrients:
     manganese: 18
   processing:
-    minimallyProcessedPct: 80.1
-    ultraProcessedPct: 17.2
-    band: minimally-processed
+    minimallyProcessedPct: 80.3
+    ultraProcessedPct: 17.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "mini semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -23,6 +23,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.1
     cooking: boiled
+    liquid: kept
   - raw: 200 g parsley root, for the stock
     group: Stock
     quantity: 200
@@ -35,6 +36,7 @@ ingredients:
     eatenFraction: 0.1
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 onion, for the stock
     group: Stock
     quantity: 1
@@ -45,6 +47,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.1
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp extra virgin olive oil, for the stock
     group: Stock
     quantity: 1
@@ -83,6 +86,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 250 g parsnips
     group: Soup
     quantity: 250
@@ -92,6 +96,7 @@ ingredients:
     fdcId: 84006328
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 potato (about 120 g)
     group: Soup
     quantity: 1
@@ -101,6 +106,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 shallot, finely chopped
     group: Soup
     quantity: 1
@@ -129,6 +135,7 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground nutmeg
     group: Soup
     quantity: 1
@@ -139,6 +146,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 slices whole-wheat sourdough bread
     group: To serve
     quantity: 2
@@ -188,7 +196,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 0.98
@@ -198,9 +206,9 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 61.3
-    nr: 66.7
+    band: moderate
+    nrf: 61.6
+    nr: 67
     lim: 5.4
     penalties:
       satFat: 1.6
@@ -229,7 +237,7 @@ nutrition:
     magnesium: 21
     phosphorus: 17
     selenium: 16
-    vitE: 14
+    vitE: 15
     pantothenicAcid: 14
     riboflavin: 13
     iron: 13

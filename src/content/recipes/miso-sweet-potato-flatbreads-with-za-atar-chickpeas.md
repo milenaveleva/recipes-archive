@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 tsp za'atar
     quantity: 2
     unit: tsp

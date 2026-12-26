@@ -122,16 +122,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 786
+    energyKcal: 194
+    energyKj: 813
     protein_g: 4
     fat_g: 9.9
     satFat_g: 4.1
     carbs_g: 22.5
     fiber_g: 1
-    sugar_g: 11.1
+    sugar_g: 12.3
     sodium_mg: 177
-    availableCarb_g: 20.4
+    availableCarb_g: 21.5
   glycemic:
     gi: 59
     gl: 13
@@ -153,14 +153,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.5
-    nr: 19.2
-    lim: 23.6
+    nrf: -4.8
+    nr: 19.3
+    lim: 24.1
     penalties:
       satFat: 10.5
       freeSugar: 9.7
       sodium: 4
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "plain sweet biscuits"
         pct: 40
@@ -171,9 +171,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 77.7
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 37.7
+    ultraProcessedPct: 62.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain sweet biscuits"
+      - "lactose-free reduced-fat cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

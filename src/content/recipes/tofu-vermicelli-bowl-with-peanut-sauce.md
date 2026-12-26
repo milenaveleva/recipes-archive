@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001115
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g firm tofu, cubed
     group: Bowl
     quantity: 100
@@ -156,10 +157,11 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
-    energyKcal: 776
-    energyKj: 3247
+    energyKcal: 772
+    energyKj: 3229
     protein_g: 36.3
     fat_g: 34.1
     satFat_g: 5.5
@@ -177,8 +179,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -189,9 +191,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 46.6
-    lim: 9.1
+    nrf: 38.3
+    nr: 47
+    lim: 8.7
     penalties:
       satFat: 3.6
       freeSugar: 1.3
@@ -223,8 +225,7 @@ nutrition:
     iron: 30
     vitC: 29
     vitE: 29
-    riboflavin: 27
-    vitB6: 26
+    vitB6: 25
     pantothenicAcid: 21
     potassium: 20
   processing:

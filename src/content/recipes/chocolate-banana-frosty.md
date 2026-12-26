@@ -101,18 +101,18 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 2
-    category: general
+    grade: E
+    points: 12
+    category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 20.7
     nr: 32.5
     lim: 11.9
@@ -138,14 +138,16 @@ nutrition:
     riboflavin: 23
     potassium: 15
     thiamin: 14
+    niacin: 14
     phosphorus: 14
     zinc: 12
     vitC: 11
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 61.6
-    ultraProcessedPct: 38.4
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

@@ -79,6 +79,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs flat-leaf parsley, fresh
     quantity: 4
     unit: sprigs
@@ -113,6 +114,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 8 slices whole-wheat baguette
     quantity: 8
     item: slices whole-wheat baguette
@@ -161,8 +163,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12
     nr: 38.8
     lim: 26.8
@@ -194,16 +196,15 @@ nutrition:
     vitE: 15
     folate: 15
     copper: 15
-    niacin: 10
     vitB6: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 28
-    ultraProcessedPct: 0
+    ultraProcessedPct: 3.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

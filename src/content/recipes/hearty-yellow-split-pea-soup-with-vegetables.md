@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84006543
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 carrots
     quantity: 2
     item: carrots
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 potatoes
     quantity: 2
     item: potatoes
@@ -39,6 +41,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     quantity: 1
     item: onion
@@ -72,6 +75,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 pinches ground black pepper
     group: Pantry staples
     quantity: 2
@@ -82,6 +86,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 l water
     quantity: 1
     unit: l
@@ -92,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 326
@@ -114,7 +120,7 @@ nutrition:
     measuredGiPct: 28
   nutriScore:
     grade: A
-    points: -4
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -125,7 +131,7 @@ nutrition:
     aromaticAdjustment: -0.008
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.1
     nr: 52.6
     lim: 1.4

@@ -164,7 +164,7 @@ nutrition:
     satFat_g: 0
     carbs_g: 17.9
     fiber_g: 0.4
-    sugar_g: 12.5
+    sugar_g: 13.1
     sodium_mg: 199
     availableCarb_g: 17.4
   glycemic:
@@ -188,12 +188,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -37.4
+    nrf: -26.1
     nr: 19.7
-    lim: 57.1
+    lim: 45.8
     penalties:
       satFat: 0.1
-      freeSugar: 45.4
+      freeSugar: 34
       sodium: 11.7
     coverage: 1
     energySources:
@@ -206,9 +206,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 19.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 18.9
+    ultraProcessedPct: 77.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "canned tomato sauce"
+      - "Worcestershire sauce"
+      - "orange marmalade"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

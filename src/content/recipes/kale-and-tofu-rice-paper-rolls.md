@@ -120,6 +120,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp rice vinegar
     group: Dipping sauce
     quantity: 1
@@ -162,9 +163,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1067
-    protein_g: 16.9
+    energyKcal: 254
+    energyKj: 1063
+    protein_g: 16.8
     fat_g: 12.4
     satFat_g: 1.8
     carbs_g: 23.3
@@ -182,22 +183,22 @@ nutrition:
     measuredGiPct: 6
   nutriScore:
     grade: A
-    points: -6
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 65
-    nr: 74.4
-    lim: 9.4
+    band: moderate
+    nrf: 65.5
+    nr: 74.7
+    lim: 9.2
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 1
       sodium: 4.6
     coverage: 1
@@ -227,7 +228,7 @@ nutrition:
     folate: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 49.9
+    minimallyProcessedPct: 25.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

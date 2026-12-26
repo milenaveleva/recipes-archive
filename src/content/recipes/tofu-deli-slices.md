@@ -42,6 +42,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp white miso
     quantity: 1
     unit: tsp
@@ -151,7 +152,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -9
+    points: -3
     category: general
     version: "2023"
     coverage: 1

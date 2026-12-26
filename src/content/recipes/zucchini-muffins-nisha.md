@@ -37,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 120 g chickpea flour
     quantity: 120
     unit: g
@@ -93,7 +94,7 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1

@@ -109,6 +109,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tbsp honey
     quantity: 1
     unit: tbsp
@@ -157,7 +158,7 @@ nutrition:
     aromaticAdjustment: -0.019
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50.9
     nr: 60.4
     lim: 9.5

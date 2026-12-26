@@ -82,8 +82,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 84
-    energyKj: 350
-    protein_g: 0.8
+    energyKj: 351
+    protein_g: 1
     fat_g: 3.5
     satFat_g: 0.5
     carbs_g: 12.9
@@ -111,14 +111,14 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 9
-    band: excellent
-    nrf: 94
-    nr: 113.7
-    lim: 19.8
+    score: 8
+    band: high
+    nrf: 96.4
+    nr: 115.1
+    lim: 18.7
     penalties:
       satFat: 3
-      freeSugar: 14
+      freeSugar: 12.9
       sodium: 2.8
     coverage: 1
     energySources:

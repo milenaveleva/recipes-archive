@@ -220,7 +220,7 @@ nutrition:
     choline: 12
   processing:
     minimallyProcessedPct: 65.3
-    ultraProcessedPct: 10.5
+    ultraProcessedPct: 11.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -32,6 +32,7 @@ ingredients:
     fdcId: 168906
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g frozen peas, thawed
     quantity: 60
     unit: g
@@ -138,18 +139,18 @@ nutrition:
     fat_g: 6.6
     satFat_g: 1
     carbs_g: 31.1
-    fiber_g: 2.8
-    sugar_g: 4.7
+    fiber_g: 3.9
+    sugar_g: 4.9
     sodium_mg: 1033
-    availableCarb_g: 28.3
+    availableCarb_g: 27.2
   glycemic:
-    gi: 44
+    gi: 43
     gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 9
+    measuredGiPct: 10
   nutriScore:
     grade: B
     points: 2
@@ -163,15 +164,15 @@ nutrition:
     aromaticAdjustment: -0.003
   balance:
     score: 7
-    band: high
-    nrf: 48.2
-    nr: 71.4
-    lim: 23.2
+    band: moderate
+    nrf: 50.3
+    nr: 73.3
+    lim: 23
     penalties:
       satFat: 2.2
-      freeSugar: 1.7
+      freeSugar: 1.4
       sodium: 19.4
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "soba noodles"
         pct: 42
@@ -200,12 +201,12 @@ nutrition:
     vitA: 11
     folate: 11
   processing:
-    minimallyProcessedPct: 58.5
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 16.8
+    ultraProcessedPct: 4.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
+      - "low-FODMAP vegetable broth"
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:

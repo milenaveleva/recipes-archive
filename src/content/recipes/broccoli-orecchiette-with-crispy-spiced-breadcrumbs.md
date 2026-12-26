@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 500 g broccoli florets
     group: Pasta and sauce
     quantity: 500
@@ -132,7 +133,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50
     nr: 57
     lim: 7
@@ -172,7 +173,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 79.5
     ultraProcessedPct: 10.1
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

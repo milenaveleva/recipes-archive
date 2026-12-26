@@ -127,6 +127,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 455
@@ -148,8 +149,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -160,7 +161,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50.8
     nr: 62.5
     lim: 11.7
@@ -183,6 +184,7 @@ nutrition:
     manganese: 101
     vitC: 85
     copper: 41
+    niacin: 40
     vitE: 38
     vitB6: 37
     pantothenicAcid: 32
@@ -193,7 +195,6 @@ nutrition:
     phosphorus: 27
     riboflavin: 25
     zinc: 25
-    niacin: 24
     iron: 22
     potassium: 20
     choline: 17

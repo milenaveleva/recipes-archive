@@ -96,7 +96,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -105,8 +105,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16.6
     nr: 34.6
     lim: 18
@@ -140,7 +140,7 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 52
-    ultraProcessedPct: 39.9
+    ultraProcessedPct: 39.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -133,8 +133,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23
     nr: 43.4
     lim: 20.4
@@ -175,8 +175,12 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 75
-    ultraProcessedPct: 2.5
-    band: minimally-processed
+    ultraProcessedPct: 25
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

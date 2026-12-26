@@ -43,6 +43,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 g whole-wheat penne, dry
     quantity: 480
     unit: g
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 50 g asparagus, trimmed and cut into 5 cm lengths
     quantity: 50
     unit: g

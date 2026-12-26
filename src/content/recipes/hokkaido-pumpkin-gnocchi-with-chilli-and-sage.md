@@ -29,6 +29,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground nutmeg
     group: For the dough
     quantity: 0.5
@@ -39,6 +40,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground white pepper
     group: For the dough
     quantity: 1
@@ -49,6 +51,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     group: For serving and frying
     quantity: 3

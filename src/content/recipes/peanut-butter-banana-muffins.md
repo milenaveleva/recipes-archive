@@ -115,18 +115,18 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 59
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 8.7
     nr: 25.1
     lim: 16.4
@@ -146,7 +146,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 61
-    niacin: 22
+    niacin: 30
     vitB6: 19
     copper: 19
     pantothenicAcid: 15
@@ -157,12 +157,12 @@ nutrition:
     zinc: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 95.2
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 95.6
+    ultraProcessedPct: 4.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "buttermilk"
+      - "lactose-free buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

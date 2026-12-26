@@ -51,6 +51,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 1 clove garlic, finely chopped
     quantity: 1
     unit: clove

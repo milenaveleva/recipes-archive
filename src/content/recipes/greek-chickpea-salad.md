@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 medium red onion
     quantity: 1
     unit: medium
@@ -111,6 +112,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 pinch freshly ground black pepper
     quantity: 1
     unit: pinch
@@ -152,16 +154,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.8
-    nr: 42.9
+    nr: 43
     lim: 18.2
     penalties:
       satFat: 9.1
       freeSugar: 0.1
       sodium: 8.9
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 31

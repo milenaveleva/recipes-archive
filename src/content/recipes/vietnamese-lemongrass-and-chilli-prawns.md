@@ -35,6 +35,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 lemongrass stalks, inner part finely chopped
     group: Main ingredients
     quantity: 2

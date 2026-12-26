@@ -71,7 +71,7 @@ nutrition:
     energyKj: 5813
     protein_g: 48
     fat_g: 59.3
-    satFat_g: 4
+    satFat_g: 25.3
     carbs_g: 172.5
     fiber_g: 11.2
     sugar_g: 21.6
@@ -98,9 +98,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 22.1
-    nr: 27.5
-    lim: 5.4
+    nrf: 16.4
+    nr: 29.9
+    lim: 13.5
     penalties:
       satFat: 9.1
       freeSugar: 0
@@ -116,12 +116,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 57
+    niacin: 69
+    vitE: 59
     copper: 48
     calcium: 46
     vitK: 42
     vitC: 41
     iron: 41
+    vitA: 36
+    magnesium: 29
     potassium: 26
     manganese: 24
     vitB6: 23
@@ -129,7 +132,7 @@ nutrition:
     pantothenicAcid: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 10.6
+    minimallyProcessedPct: 10.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

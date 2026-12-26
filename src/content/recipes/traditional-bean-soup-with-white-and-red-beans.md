@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g red kidney beans, dry
     quantity: 150
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g onion
     quantity: 100
     unit: g
@@ -59,6 +61,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.2 l vegetable stock
     quantity: 1.2
     unit: l
@@ -68,6 +71,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 clove garlic
     quantity: 1
     unit: clove
@@ -103,6 +107,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -129,6 +134,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 349
@@ -162,7 +168,7 @@ nutrition:
     aromaticAdjustment: -0.007
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.5
     nr: 64.5
     lim: 12
@@ -211,21 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.617
-    estimatedShare: 0.132
+    load: 15.55
+    estimatedShare: 0.113
     ratios:
-      oligos: 13.617
+      oligos: 15.55
       fructose: 1.457
       polyols: 0.103
       lactose: 0
     perServing:
-      fructan_g: 2.417
-      gos_g: 0.933
+      fructan_g: 2.722
+      gos_g: 1.208
       excessFructose_g: 0.218
       lactose_g: 0
       sorbitol_g: 0.021
       mannitol_g: 0
-      total_g: 3.59
+      total_g: 4.17
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

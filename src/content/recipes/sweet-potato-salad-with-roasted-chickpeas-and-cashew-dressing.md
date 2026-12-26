@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 tbsp sweet paprika
     group: Main ingredients
     quantity: 1
@@ -185,7 +186,7 @@ nutrition:
     aromaticAdjustment: -0.003
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.9
     nr: 59
     lim: 6.1
@@ -216,6 +217,7 @@ nutrition:
     pantothenicAcid: 25
     zinc: 23
     vitE: 22
+    niacin: 22
     iron: 22
     phosphorus: 22
     potassium: 16

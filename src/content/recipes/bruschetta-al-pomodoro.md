@@ -123,7 +123,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.015
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.7
     nr: 45.2
@@ -145,6 +145,7 @@ nutrition:
   micronutrients:
     manganese: 60
     vitE: 57
+    niacin: 36
     vitK: 35
     vitC: 31
     selenium: 30
@@ -164,7 +165,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 60.2
     ultraProcessedPct: 26.6
-    band: moderately-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

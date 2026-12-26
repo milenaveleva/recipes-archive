@@ -113,7 +113,7 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -122,8 +122,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.3
     nr: 29.8
     lim: 20.5
@@ -151,11 +151,12 @@ nutrition:
     vitE: 13
     riboflavin: 13
     vitB12: 12
+    niacin: 10
     pantothenicAcid: 10
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 67
+    minimallyProcessedPct: 68.1
     ultraProcessedPct: 31.9
     band: highly-processed
     containsUltraProcessed: true

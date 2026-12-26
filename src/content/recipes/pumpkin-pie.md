@@ -46,6 +46,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 425 g canned pumpkin purée
     group: Filling
     quantity: 425
@@ -141,16 +142,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1257
-    protein_g: 4.1
+    energyKcal: 315
+    energyKj: 1318
+    protein_g: 4
     fat_g: 14.1
     satFat_g: 2.2
     carbs_g: 44.2
     fiber_g: 1.4
-    sugar_g: 25.4
-    sodium_mg: 27
-    availableCarb_g: 39.7
+    sugar_g: 28.3
+    sodium_mg: 30
+    availableCarb_g: 42.8
   glycemic:
     gi: 64
     gl: 27
@@ -166,16 +167,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 2
-    band: poor
-    nrf: 16.5
-    nr: 30.7
-    lim: 14.1
+    score: 4
+    band: low
+    nrf: 14.1
+    nr: 29.5
+    lim: 15.4
     penalties:
       satFat: 3.5
       freeSugar: 11.5
@@ -198,9 +199,12 @@ nutrition:
     copper: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 70.1
+    minimallyProcessedPct: 70.2
     ultraProcessedPct: 15.9
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

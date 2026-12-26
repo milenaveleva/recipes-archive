@@ -125,7 +125,7 @@ nutrition:
     measuredGiPct: 14
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -161,6 +161,7 @@ nutrition:
     manganese: 54
     calcium: 44
     vitE: 41
+    niacin: 37
     selenium: 26
     riboflavin: 22
     magnesium: 22
@@ -175,7 +176,7 @@ nutrition:
     vitB6: 12
   processing:
     minimallyProcessedPct: 43.5
-    ultraProcessedPct: 2
+    ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

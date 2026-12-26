@@ -43,6 +43,7 @@ ingredients:
     fdcId: 169986
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 red bell pepper, chopped
     group: Curry
     quantity: 1
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g sweet potato, cubed
     group: Curry
     quantity: 200
@@ -62,6 +64,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 240 ml vegetable broth
     group: Curry
     quantity: 240
@@ -73,6 +76,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1½ cups reduced-fat coconut milk
     group: Curry
     quantity: 1.5
@@ -83,6 +87,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp peanut butter
     group: Curry
     quantity: 2
@@ -93,6 +98,7 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp ground cardamom
     group: Curry
     quantity: 0.25
@@ -103,6 +109,7 @@ ingredients:
     fdcId: 170919
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp ground cinnamon
     group: Curry
     quantity: 0.25
@@ -113,6 +120,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground cumin
     group: Curry
     quantity: 0.5
@@ -123,6 +131,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground coriander
     group: Curry
     quantity: 0.5
@@ -133,6 +142,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp ground turmeric
     group: Curry
     quantity: 0.25
@@ -143,6 +153,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp raw honey
     group: Curry
     quantity: 1
@@ -153,6 +164,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp coconut aminos (optional)
     group: Curry
     quantity: 2
@@ -164,6 +176,7 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice, freshly squeezed
     group: Curry
     quantity: 15
@@ -205,6 +218,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp coriander seeds
     group: Red curry paste
     quantity: 1

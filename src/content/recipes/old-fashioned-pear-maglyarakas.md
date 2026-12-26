@@ -167,8 +167,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11
     nr: 26.1
     lim: 15.1
@@ -190,6 +190,7 @@ nutrition:
     manganese: 80
     copper: 61
     selenium: 43
+    niacin: 30
     vitE: 23
     thiamin: 23
     riboflavin: 23
@@ -206,8 +207,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 62.7
-    ultraProcessedPct: 26.7
-    band: moderately-processed
+    ultraProcessedPct: 30.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat crescent rolls"
+      - "apricot jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

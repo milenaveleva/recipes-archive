@@ -140,6 +140,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 649
@@ -162,7 +163,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -174,8 +175,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.8
-    nr: 41.7
+    nrf: 33.7
+    nr: 42.6
     lim: 8.9
     penalties:
       satFat: 6.7
@@ -207,10 +208,10 @@ nutrition:
     pantothenicAcid: 28
     vitB6: 21
     vitD: 20
+    vitA: 18
     vitE: 18
     potassium: 18
     vitB12: 15
-    vitA: 12
   processing:
     minimallyProcessedPct: 73.7
     ultraProcessedPct: 3.4

@@ -61,6 +61,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 139
@@ -83,7 +84,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1

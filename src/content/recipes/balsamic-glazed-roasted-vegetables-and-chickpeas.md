@@ -78,6 +78,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 60 ml balsamic vinegar
     group: Balsamic glaze
     quantity: 60
@@ -149,8 +150,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 70.8
     nr: 84.2
     lim: 13.4

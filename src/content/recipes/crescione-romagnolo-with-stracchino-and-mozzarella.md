@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Dough
     quantity: 2
@@ -100,11 +101,11 @@ nutrition:
     energyKj: 2970
     protein_g: 33.7
     fat_g: 32.1
-    satFat_g: 8.2
+    satFat_g: 15.8
     carbs_g: 71.6
     fiber_g: 10.7
     sugar_g: 0.4
-    sodium_mg: 279
+    sodium_mg: 579
     availableCarb_g: 60.9
   glycemic:
     gi: 69
@@ -115,8 +116,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -126,11 +127,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 3
-    band: low
-    nrf: 25
-    nr: 34.9
-    lim: 9.9
+    score: 5
+    band: moderate
+    nrf: 22.3
+    nr: 37
+    lim: 14.6
     penalties:
       satFat: 11.1
       freeSugar: 0
@@ -159,9 +160,8 @@ nutrition:
     riboflavin: 24
     iron: 23
     vitB12: 19
+    vitE: 17
     vitB6: 17
-    vitE: 16
-    vitA: 15
     pantothenicAcid: 11
     folate: 10
     potassium: 10

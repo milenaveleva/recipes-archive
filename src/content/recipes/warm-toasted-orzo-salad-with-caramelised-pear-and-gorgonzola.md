@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 pears
     group: Ingredients
     quantity: 2
@@ -141,8 +142,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.7
     nr: 29.7
     lim: 11.1
@@ -193,18 +194,18 @@ nutrition:
     load: 35.936
     estimatedShare: 0
     ratios:
-      oligos: 1.781
+      oligos: 2.338
       fructose: 25.586
       polyols: 10.35
       lactose: 0
     perServing:
-      fructan_g: 0.362
-      gos_g: 0.071
+      fructan_g: 0.501
+      gos_g: 0.098
       excessFructose_g: 3.838
       lactose_g: 0
       sorbitol_g: 2.07
       mannitol_g: 0
-      total_g: 6.341
+      total_g: 6.508
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

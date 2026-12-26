@@ -27,6 +27,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 250 g cherry tomatoes
     group: For the salad base
     quantity: 250
@@ -220,7 +221,7 @@ nutrition:
     choline: 18
   processing:
     minimallyProcessedPct: 62.8
-    ultraProcessedPct: 22.8
+    ultraProcessedPct: 22.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

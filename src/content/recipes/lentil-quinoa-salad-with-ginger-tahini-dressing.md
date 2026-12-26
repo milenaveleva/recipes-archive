@@ -43,6 +43,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 66 g black lentils, dry
     quantity: 66
     unit: g
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 86001805
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g frozen shelled edamame
     quantity: 150
     unit: g
@@ -113,7 +115,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 20 ml lime juice
     group: For the dressing
     quantity: 20

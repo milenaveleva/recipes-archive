@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 800 g canned peeled tomatoes
     quantity: 800
     unit: g
@@ -159,9 +160,9 @@ nutrition:
     manganese: 129
     selenium: 126
     copper: 91
+    niacin: 71
     vitE: 50
     vitK: 50
-    niacin: 44
     phosphorus: 42
     magnesium: 37
     zinc: 36

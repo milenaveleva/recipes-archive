@@ -23,6 +23,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     quantity: 1
     unit: l
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 shallot
     quantity: 1
     item: shallot
@@ -39,6 +41,7 @@ ingredients:
     fdcId: 170499
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2¾ tbsp extra virgin olive oil
     quantity: 2.75
     unit: tbsp
@@ -64,6 +67,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -73,6 +77,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 214
@@ -104,8 +109,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.6
     nr: 48.3
     lim: 20.8
@@ -138,8 +143,13 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 67.5
-    ultraProcessedPct: 27.1
-    band: moderately-processed
+    ultraProcessedPct: 32.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "slices whole-wheat sandwich bread"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

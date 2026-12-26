@@ -97,8 +97,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12.2
     nr: 30.2
     lim: 17.9
@@ -123,8 +123,8 @@ nutrition:
     iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 40
-    ultraProcessedPct: 60
+    minimallyProcessedPct: 42.2
+    ultraProcessedPct: 57.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

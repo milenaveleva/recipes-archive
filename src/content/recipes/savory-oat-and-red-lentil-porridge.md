@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 80 g steel-cut oats
     quantity: 80
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 2346397
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 16 g nutritional yeast
     quantity: 16
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/2 tsp ground ginger
     quantity: 0.5
     unit: tsp
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170926
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/2 tsp garlic powder
     quantity: 0.5
     unit: tsp
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp ground turmeric
     quantity: 0.25
     unit: tsp
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp coconut aminos
     quantity: 2
     unit: tsp
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp sriracha
     quantity: 1
     unit: tsp
@@ -96,6 +103,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 35 g shiitake mushrooms, sliced
     quantity: 35
     unit: g
@@ -105,6 +113,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml water
     quantity: 480
     unit: ml
@@ -115,6 +124,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -186,24 +196,24 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -7
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.037
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 49.5
+    nrf: 44.4
+    nr: 49.8
     lim: 5.3
     penalties:
-      satFat: 1.1
-      freeSugar: 1.3
+      satFat: 1.3
+      freeSugar: 1.1
       sodium: 2.9
     coverage: 1
     energySources:
@@ -240,24 +250,24 @@ nutrition:
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.66
-    estimatedShare: 0.531
+    load: 6.391
+    estimatedShare: 0.591
     ratios:
-      oligos: 5.66
+      oligos: 6.391
       fructose: 0.394
       polyols: 0.141
       lactose: 0
     perServing:
-      fructan_g: 0.858
-      gos_g: 0.63
+      fructan_g: 0.937
+      gos_g: 0.77
       excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0.028
-      total_g: 1.584
+      total_g: 1.803
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

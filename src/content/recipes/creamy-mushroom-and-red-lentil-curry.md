@@ -34,6 +34,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Curry base and vegetables
     quantity: 400
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Curry base and vegetables
     quantity: 400
@@ -53,6 +55,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Curry base and vegetables
     quantity: 1
@@ -90,6 +93,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and oil
     quantity: 2
@@ -140,6 +144,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g coriander, fresh
     group: To serve
     quantity: 10
@@ -193,8 +198,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.8
     nr: 39
     lim: 8.2
@@ -242,21 +247,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.185
-    estimatedShare: 0.302
+    load: 11.946
+    estimatedShare: 0.36
     ratios:
-      oligos: 11.185
+      oligos: 11.946
       fructose: 2.13
       polyols: 6.297
       lactose: 0
     perServing:
-      fructan_g: 1.924
-      gos_g: 0.586
+      fructan_g: 2.006
+      gos_g: 0.732
       excessFructose_g: 0.319
       lactose_g: 0
       sorbitol_g: 0.069
       mannitol_g: 1.259
-      total_g: 4.158
+      total_g: 4.387
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

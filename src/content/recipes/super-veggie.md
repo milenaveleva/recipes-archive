@@ -56,6 +56,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml
@@ -150,8 +151,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.035
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 101.8
     nr: 108.3
     lim: 6.5
@@ -185,7 +186,6 @@ nutrition:
     riboflavin: 47
     zinc: 44
     vitE: 38
-    niacin: 38
     potassium: 38
     choline: 29
     selenium: 19

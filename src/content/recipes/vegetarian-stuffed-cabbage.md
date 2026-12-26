@@ -93,6 +93,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp low-sodium soy sauce
     group: For the filling
     quantity: 2
@@ -199,6 +200,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: plant-based sour cream (to taste)
     group: For serving
     item: plant-based sour cream

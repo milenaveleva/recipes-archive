@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -131,8 +132,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.9
     nr: 28.3
     lim: 9.4
@@ -166,8 +167,9 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 37.9
-    ultraProcessedPct: 50.6
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

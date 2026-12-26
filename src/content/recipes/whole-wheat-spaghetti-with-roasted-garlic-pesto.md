@@ -28,6 +28,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 10 cloves garlic
     group: Main ingredients
     quantity: 10
@@ -118,8 +119,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.6
     nr: 30.8
     lim: 6.2
@@ -144,7 +145,6 @@ nutrition:
     niacin: 46
     copper: 46
     vitE: 33
-    niacin: 29
     phosphorus: 26
     zinc: 26
     magnesium: 23

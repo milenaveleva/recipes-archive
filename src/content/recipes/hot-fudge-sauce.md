@@ -104,11 +104,11 @@ nutrition:
     protein_g: 2.3
     fat_g: 11.5
     satFat_g: 4.4
-    carbs_g: 21.7
-    fiber_g: 2.1
-    sugar_g: 12.4
-    sodium_mg: 7
-    availableCarb_g: 19.6
+    carbs_g: 26
+    fiber_g: 2
+    sugar_g: 21.8
+    sodium_mg: 11
+    availableCarb_g: 23.9
   glycemic:
     gi: 61
     gl: 15
@@ -119,25 +119,25 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: E
-    points: 19
+    points: 22
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -2.7
-    nr: 25.3
-    lim: 28
+    nrf: -7.9
+    nr: 23.6
+    lim: 31.5
     penalties:
       satFat: 10.6
-      freeSugar: 19.6
+      freeSugar: 20.6
       sodium: 0.2
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "semisweet chocolate"
         pct: 24
@@ -153,8 +153,8 @@ nutrition:
     iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 61.2
-    ultraProcessedPct: 38.8
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 35.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

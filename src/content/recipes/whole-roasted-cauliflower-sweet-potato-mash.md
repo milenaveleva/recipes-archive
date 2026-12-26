@@ -186,8 +186,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 111.3
     nr: 115.2
     lim: 3.9
@@ -221,7 +221,6 @@ nutrition:
     choline: 50
     magnesium: 46
     vitE: 43
-    niacin: 43
     phosphorus: 43
     iron: 41
     zinc: 34

@@ -78,6 +78,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 15 g fresh ginger, peeled
     quantity: 15
     unit: g

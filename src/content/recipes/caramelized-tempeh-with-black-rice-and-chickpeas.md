@@ -35,6 +35,7 @@ ingredients:
     fdcId: 2710825
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 10 tbsp low-sodium soy sauce
     group: Ingredients
     quantity: 10
@@ -135,6 +136,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 tomatoes
     group: Ingredients
     quantity: 2
@@ -245,8 +247,8 @@ nutrition:
   micronutrients:
     manganese: 319
     copper: 170
+    niacin: 138
     vitK: 105
-    niacin: 83
     magnesium: 74
     phosphorus: 74
     riboflavin: 68

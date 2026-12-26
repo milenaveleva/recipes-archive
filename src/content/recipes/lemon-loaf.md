@@ -146,12 +146,12 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
@@ -178,7 +178,7 @@ nutrition:
     manganese: 32
     phosphorus: 15
     vitE: 11
-    niacin: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

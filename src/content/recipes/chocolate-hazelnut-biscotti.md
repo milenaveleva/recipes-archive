@@ -119,12 +119,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.6
     nr: 30.2
     lim: 20.7
@@ -148,7 +148,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 81.4
     ultraProcessedPct: 18.6
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

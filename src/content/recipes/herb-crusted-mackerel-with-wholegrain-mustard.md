@@ -137,15 +137,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 43.3
-    nr: 52.2
+    nrf: 44.3
+    nr: 53.2
     lim: 8.9
     penalties:
       satFat: 5.1
@@ -171,12 +171,11 @@ nutrition:
     vitB6: 60
     copper: 41
     magnesium: 36
+    vitE: 32
     phosphorus: 31
-    vitE: 30
     riboflavin: 30
     potassium: 27
     thiamin: 26
-    vitE: 25
     iron: 25
     pantothenicAcid: 24
     manganese: 22

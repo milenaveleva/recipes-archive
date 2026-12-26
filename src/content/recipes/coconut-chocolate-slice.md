@@ -111,6 +111,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g semi-fat quark
     group: Quark layer
     quantity: 400
@@ -171,7 +172,7 @@ nutrition:
     measuredGiPct: 44
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -180,8 +181,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 8.7
     nr: 26.3
     lim: 17.6

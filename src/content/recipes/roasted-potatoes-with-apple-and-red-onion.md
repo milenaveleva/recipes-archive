@@ -141,7 +141,6 @@ nutrition:
     niacin: 23
     thiamin: 18
     vitE: 17
-    niacin: 17
     pantothenicAcid: 17
     magnesium: 17
     phosphorus: 14

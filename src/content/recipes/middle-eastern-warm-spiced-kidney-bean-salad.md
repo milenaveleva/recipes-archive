@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 250 g cherry tomatoes
     group: Salad base
     quantity: 250
@@ -201,7 +202,6 @@ nutrition:
     magnesium: 25
     selenium: 25
     vitA: 18
-    niacin: 14
   processing:
     minimallyProcessedPct: 63.5
     ultraProcessedPct: 0

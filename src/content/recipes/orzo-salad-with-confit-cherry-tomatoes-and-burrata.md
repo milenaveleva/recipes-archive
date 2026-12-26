@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 300 g cherry tomatoes
     group: Salad
     quantity: 300
@@ -143,8 +144,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.6
     nr: 37.6
     lim: 12
@@ -166,11 +167,11 @@ nutrition:
     manganese: 180
     selenium: 114
     copper: 78
+    niacin: 69
     vitK: 66
     vitC: 50
     vitE: 46
     magnesium: 41
-    niacin: 37
     zinc: 35
     vitA: 33
     phosphorus: 30

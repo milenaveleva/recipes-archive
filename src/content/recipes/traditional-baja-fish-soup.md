@@ -25,6 +25,7 @@ ingredients:
     fdcId: 171952
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g carp roe
     group: Main ingredients
     quantity: 150
@@ -35,6 +36,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 3 onions
     group: Main ingredients
     quantity: 3
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp sweet paprika
     group: Main ingredients
     quantity: 3
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 hot cherry pepper, to taste
     group: Main ingredients
     quantity: 1
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 170497
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: whole-wheat thin noodles, dry
     group: Main ingredients
     item: whole-wheat thin noodles
@@ -70,6 +75,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3.6 l water
     group: Pantry staples
     quantity: 3.6
@@ -81,6 +87,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 852
@@ -103,7 +110,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -5
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -163,21 +170,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.536
-    estimatedShare: 0.047
+    load: 15.093
+    estimatedShare: 0.089
     ratios:
-      oligos: 14.536
+      oligos: 15.093
       fructose: 1.831
       polyols: 0.113
       lactose: 0
     perServing:
-      fructan_g: 2.775
-      gos_g: 0.187
+      fructan_g: 2.915
+      gos_g: 0.215
       excessFructose_g: 0.275
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0
-      total_g: 3.26
+      total_g: 3.427
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

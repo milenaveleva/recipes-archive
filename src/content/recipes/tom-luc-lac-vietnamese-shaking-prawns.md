@@ -112,6 +112,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g mixed salad leaves
     group: Salad bed and sides
     quantity: 150
@@ -195,6 +196,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 138
+    niacin: 77
     vitE: 74
     magnesium: 62
     copper: 46

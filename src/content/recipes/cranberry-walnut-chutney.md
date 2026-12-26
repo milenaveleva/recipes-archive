@@ -51,6 +51,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 160 g light brown sugar
     quantity: 160
     unit: g
@@ -208,17 +209,17 @@ nutrition:
     measuredGiPct: 60
   nutriScore:
     grade: C
-    points: 9
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -1.6
     nr: 24.3

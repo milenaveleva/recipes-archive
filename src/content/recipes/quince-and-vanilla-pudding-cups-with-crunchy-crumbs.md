@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 500 ml oat milk, unsweetened
     group: Ingredients
     quantity: 500
@@ -117,8 +118,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.2
     nr: 24.7
     lim: 9.5

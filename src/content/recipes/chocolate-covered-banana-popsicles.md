@@ -86,7 +86,7 @@ nutrition:
     satFat_g: 3.6
     carbs_g: 13.2
     fiber_g: 1
-    sugar_g: 6.1
+    sugar_g: 9.4
     sodium_mg: 5
     availableCarb_g: 12.2
   glycemic:
@@ -104,20 +104,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -3
-    nr: 22.4
-    lim: 25.4
+    nrf: -7.2
+    nr: 23.6
+    lim: 30.8
     penalties:
       satFat: 17.5
-      freeSugar: 7.3
+      freeSugar: 13.1
       sodium: 0.2
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "semisweet chocolate"
         pct: 32
@@ -128,8 +128,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 42.2
-    ultraProcessedPct: 32.4
+    minimallyProcessedPct: 42.3
+    ultraProcessedPct: 57.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -159,10 +159,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

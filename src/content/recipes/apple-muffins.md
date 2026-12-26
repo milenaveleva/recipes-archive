@@ -205,21 +205,21 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 62
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 7.8
-    nr: 19.5
-    lim: 11.7
+    score: 3
+    band: low
+    nrf: 3.1
+    nr: 17.7
+    lim: 14.6
     penalties:
       satFat: 2.1
       freeSugar: 9.9
@@ -231,17 +231,18 @@ nutrition:
       - name: "canola oil"
         pct: 22
       - name: "light brown sugar"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 55
     vitE: 13
+    niacin: 13
     vitB6: 12
     phosphorus: 12
   processing:
     minimallyProcessedPct: 96.3
-    ultraProcessedPct: 3.7
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

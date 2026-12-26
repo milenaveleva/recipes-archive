@@ -164,7 +164,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -173,8 +173,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6
     nr: 28.9
     lim: 22.8
@@ -205,8 +205,12 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 55.9
-    ultraProcessedPct: 26.3
-    band: moderately-processed
+    ultraProcessedPct: 24.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
+      - "dark chocolate mini eggs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

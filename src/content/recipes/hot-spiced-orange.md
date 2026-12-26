@@ -40,6 +40,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp honey (to taste)
     quantity: 1
     unit: tbsp
@@ -97,8 +98,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: D
-    points: 9
+    grade: E
+    points: 10
     category: beverage
     version: "2023"
     coverage: 1

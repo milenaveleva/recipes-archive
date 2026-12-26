@@ -106,6 +106,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 tsp vanilla extract
     group: Sponge cake
     quantity: 2
@@ -158,8 +159,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1646
+    energyKcal: 403
+    energyKj: 1687
     protein_g: 6
     fat_g: 29.2
     satFat_g: 9.9
@@ -187,11 +188,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 12.1
-    nr: 31.3
-    lim: 19.2
+    score: 4
+    band: low
+    nrf: 10.5
+    nr: 30.5
+    lim: 19.9
     penalties:
       satFat: 12.3
       freeSugar: 7

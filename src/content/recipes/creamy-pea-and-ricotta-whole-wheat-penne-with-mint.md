@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g frozen peas
     group: Main ingredients
     quantity: 300
@@ -174,8 +175,11 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 75.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 16.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

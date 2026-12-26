@@ -215,6 +215,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 8 g cilantro leaves, fresh
     group: To serve
     quantity: 8

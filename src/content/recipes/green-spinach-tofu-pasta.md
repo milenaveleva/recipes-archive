@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 120 ml pasta water
     quantity: 120
     unit: ml
@@ -35,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 142 g baby spinach
     quantity: 142
     unit: g
@@ -146,7 +148,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -157,7 +159,7 @@ nutrition:
     aromaticAdjustment: -0.014
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 59
     nr: 65.3
     lim: 6.3

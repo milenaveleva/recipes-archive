@@ -28,6 +28,7 @@ ingredients:
     fdcId: 175205
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: ½ cup borlotti beans, dry
     quantity: 0.5
     unit: cup
@@ -38,6 +39,7 @@ ingredients:
     fdcId: 175189
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: ⅓ cup chickpeas, dry
     quantity: 0.333
     unit: cup
@@ -48,6 +50,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 7 tbsp extra virgin olive oil
     quantity: 7
     unit: tbsp
@@ -57,6 +60,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium red onion, chopped
     quantity: 1
     unit: medium
@@ -66,6 +70,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 medium carrots, peeled and sliced
     quantity: 2
     unit: medium
@@ -75,6 +80,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 celery stalks, sliced
     quantity: 2
     item: celery stalks
@@ -83,6 +89,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp chopped garlic
     quantity: 2
     unit: tsp
@@ -92,6 +99,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 can (800 g) chopped tomatoes
     quantity: 800
     unit: g
@@ -100,6 +108,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 medium potatoes, peeled and diced
     quantity: 3
     unit: medium
@@ -109,6 +118,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ cups chopped fennel
     quantity: 1.5
     unit: cups
@@ -118,6 +128,7 @@ ingredients:
     fdcId: 169385
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ cup chopped fresh parsley
     quantity: 0.25
     unit: cup
@@ -127,6 +138,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp chopped fresh basil
     quantity: 2
     unit: tbsp
@@ -136,6 +148,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ⅔ cup dry whole-wheat tarhonya (or fregula sarda)
     quantity: 0.667
     unit: cup
@@ -146,6 +159,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: Pecorino Romano cheese, grated (for serving)
     item: Pecorino Romano cheese, grated
     note: for serving
@@ -160,6 +174,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 681
@@ -193,7 +208,7 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.3
     nr: 59.2
     lim: 6.9
@@ -215,6 +230,7 @@ nutrition:
     manganese: 105
     copper: 102
     vitK: 101
+    niacin: 62
     vitE: 57
     vitB6: 54
     folate: 53

@@ -177,8 +177,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.03
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 71.6
     nr: 96.9
     lim: 25.3
@@ -218,7 +218,6 @@ nutrition:
     choline: 65
     iron: 59
     vitE: 58
-    niacin: 51
     vitD: 11
   processing:
     minimallyProcessedPct: 39.4

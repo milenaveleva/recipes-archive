@@ -25,6 +25,7 @@ ingredients:
     eatenFraction: 0.1
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 150 g leek, white part
     quantity: 150
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.2
     cooking: boiled
+    liquid: kept
   - raw: 100 g celery
     quantity: 100
     unit: g
@@ -44,6 +46,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.2
     cooking: boiled
+    liquid: kept
   - raw: 100 g parsley root, peeled
     quantity: 100
     unit: g
@@ -55,6 +58,7 @@ ingredients:
     eatenFraction: 0.2
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 60 g onion, peeled
     quantity: 60
     unit: g
@@ -65,6 +69,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.2
     cooking: boiled
+    liquid: kept
   - raw: 60 g button mushrooms
     quantity: 60
     unit: g
@@ -74,6 +79,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.2
     cooking: boiled
+    liquid: kept
   - raw: 50 g fennel bulb, trimmed
     quantity: 50
     unit: g
@@ -84,6 +90,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.2
     cooking: boiled
+    liquid: kept
   - raw: 1.5 tbsp extra virgin olive oil
     quantity: 1.5
     unit: tbsp
@@ -102,6 +109,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.5 tbsp lemon juice
     quantity: 1.5
     unit: tbsp
@@ -111,6 +119,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 black peppercorns
     group: Pantry staples
     quantity: 5
@@ -130,6 +139,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 62
@@ -152,7 +162,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

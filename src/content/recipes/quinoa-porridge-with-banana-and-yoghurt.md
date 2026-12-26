@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 250 ml oat milk, unsweetened
     quantity: 250
     unit: ml
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g quinoa flakes
     quantity: 50
     unit: g
@@ -45,6 +47,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 35 g banana, sliced
     quantity: 35
     unit: g
@@ -102,18 +105,18 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.3
     nr: 32.3
     lim: 6.1
@@ -139,6 +142,7 @@ nutrition:
     riboflavin: 26
     vitB6: 24
     thiamin: 23
+    niacin: 20
     zinc: 20
     folate: 19
     vitE: 15
@@ -148,8 +152,9 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 69.8
-    ultraProcessedPct: 30.2
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

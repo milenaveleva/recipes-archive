@@ -128,8 +128,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.7
     nr: 29.3
     lim: 15.6
@@ -154,7 +154,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 88.2
     ultraProcessedPct: 11.8
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

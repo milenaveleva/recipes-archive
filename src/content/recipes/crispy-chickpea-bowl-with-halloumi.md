@@ -23,6 +23,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 225 g halloumi
     group: Main ingredients
     quantity: 225
@@ -129,8 +130,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.3
     nr: 43.9
     lim: 22.6

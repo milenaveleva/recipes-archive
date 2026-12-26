@@ -55,6 +55,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp red miso
     group: Gumbo
     quantity: 1
@@ -65,6 +66,7 @@ ingredients:
     fdcId: 81017045
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 64 g chives, chopped
     group: Gumbo
     quantity: 64
@@ -75,6 +77,7 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 104 g green bell pepper, diced
     group: Gumbo
     quantity: 104
@@ -85,6 +88,7 @@ ingredients:
     fdcId: 2258588
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 72 g leek greens, finely chopped
     group: Gumbo
     quantity: 72
@@ -95,6 +99,7 @@ ingredients:
     fdcId: 81006308
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 64 g spring onion greens, chopped
     group: Gumbo
     quantity: 64
@@ -105,6 +110,7 @@ ingredients:
     fdcId: 170006
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 38 g celery, chopped
     group: Gumbo
     quantity: 38
@@ -115,6 +121,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp smoked paprika
     group: Gumbo
     quantity: 3
@@ -125,6 +132,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp dried basil
     group: Gumbo
     quantity: 1
@@ -135,6 +143,7 @@ ingredients:
     fdcId: 171317
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp dried oregano
     group: Gumbo
     quantity: 1
@@ -145,6 +154,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp dried thyme
     group: Gumbo
     quantity: 2
@@ -155,6 +165,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp black pepper
     group: Gumbo
     quantity: 1
@@ -165,6 +176,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp white pepper
     group: Gumbo
     quantity: 1
@@ -175,6 +187,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp cayenne pepper
     group: Gumbo
     quantity: 0.25
@@ -185,6 +198,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 75 g canned young jackfruit, rinsed and shredded
     group: Gumbo
     quantity: 75
@@ -195,6 +209,7 @@ ingredients:
     fdcId: 9000145
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 75 g oyster mushrooms, trimmed and chopped
     group: Gumbo
     quantity: 75
@@ -205,6 +220,7 @@ ingredients:
     fdcId: 168580
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g okra, chopped
     group: Gumbo
     quantity: 200
@@ -215,6 +231,7 @@ ingredients:
     fdcId: 169260
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 720 ml low-FODMAP vegetable stock
     group: Gumbo
     quantity: 720
@@ -225,6 +242,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 411 g canned fire-roasted diced tomatoes
     group: Gumbo
     quantity: 411
@@ -234,6 +252,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp white vinegar
     group: Gumbo
     quantity: 1
@@ -244,6 +263,7 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp sugar
     group: Gumbo
     quantity: 1
@@ -254,6 +274,7 @@ ingredients:
     fdcId: 169655
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Gumbo
     quantity: 2
@@ -273,6 +294,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 10 g flat-leaf parsley, chopped
     group: Gumbo
     quantity: 10
@@ -303,7 +325,7 @@ nutrition:
     satFat_g: 1.6
     carbs_g: 28.2
     fiber_g: 8
-    sugar_g: 8
+    sugar_g: 8.4
     sodium_mg: 668
     availableCarb_g: 20.1
   glycemic:
@@ -315,27 +337,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 45
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 8
-    band: high
-    nrf: 73.6
-    nr: 91.9
-    lim: 18.3
+    score: 7
+    band: moderate
+    nrf: 73.8
+    nr: 92.1
+    lim: 18.2
     penalties:
       satFat: 3.6
       freeSugar: 1.1
       sodium: 13.5
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 37
@@ -365,13 +387,13 @@ nutrition:
     phosphorus: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 80.8
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 82.8
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
-      - "hot sauce, to serve"
+      - "low-FODMAP vegetable stock"
+      - "low-FODMAP hot sauce, to serve"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

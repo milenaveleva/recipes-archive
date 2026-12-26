@@ -59,6 +59,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 455 g red potatoes, scrubbed and cut into large chunks
     quantity: 455
     unit: g
@@ -68,6 +69,7 @@ ingredients:
     fdcId: 170029
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 medium carrots, peeled and sliced on the diagonal
     quantity: 2
     unit: medium
@@ -77,6 +79,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 340 g plum tomatoes, cored and chopped
     quantity: 340
     unit: g
@@ -86,6 +89,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 170 g green beans, trimmed and cut into thirds
     quantity: 170
     unit: g
@@ -95,6 +99,7 @@ ingredients:
     fdcId: 169961
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium zucchini, quartered lengthwise and cut into chunks
     quantity: 1
     unit: medium
@@ -104,6 +109,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 164 g fresh sweetcorn kernels
     quantity: 164
     unit: g
@@ -112,6 +118,7 @@ ingredients:
     fdcId: 83130622
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1/2 large fennel bulb, cut into 12 mm slices
     quantity: 0.5
     unit: large
@@ -121,6 +128,7 @@ ingredients:
     fdcId: 169385
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 55 g kale, stems removed, torn
     quantity: 55
     unit: g
@@ -130,6 +138,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 85 g Parmesan rind
     quantity: 85
     unit: g
@@ -140,6 +149,7 @@ ingredients:
     eatenFraction: 0.3
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -217,7 +227,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
+      - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

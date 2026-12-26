@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 250 g cherry tomatoes
     group: Salad base
     quantity: 250
@@ -224,12 +225,14 @@ nutrition:
     vitE: 24
     calcium: 24
     potassium: 23
-    niacin: 21
     vitA: 12
   processing:
     minimallyProcessedPct: 60
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 25.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

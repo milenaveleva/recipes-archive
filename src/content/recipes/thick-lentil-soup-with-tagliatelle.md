@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g whole-wheat tagliatelle, dry
     quantity: 100
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -49,6 +51,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -67,6 +70,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.2 l water
     quantity: 1.2
     unit: l
@@ -77,6 +81,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 504
@@ -99,7 +104,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -5
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -137,7 +142,6 @@ nutrition:
     thiamin: 44
     zinc: 33
     iron: 29
-    niacin: 26
     pantothenicAcid: 26
     phosphorus: 26
     vitB6: 24
@@ -155,21 +159,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.446
-    estimatedShare: 0.667
+    load: 7.93
+    estimatedShare: 0.729
     ratios:
-      oligos: 6.446
+      oligos: 7.93
       fructose: 1.59
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.984
-      gos_g: 0.681
+      fructan_g: 1.195
+      gos_g: 0.916
       excessFructose_g: 0.239
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.903
+      total_g: 2.349
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

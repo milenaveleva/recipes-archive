@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -180,7 +181,6 @@ nutrition:
     phosphorus: 42
     zinc: 41
     vitE: 40
-    niacin: 33
     magnesium: 32
     riboflavin: 31
     thiamin: 27
@@ -205,21 +205,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.833
-    estimatedShare: 0.17
+    load: 12.389
+    estimatedShare: 0.211
     ratios:
-      oligos: 11.833
+      oligos: 12.389
       fructose: 1.338
       polyols: 1.5
       lactose: 0.203
     perServing:
-      fructan_g: 1.938
-      gos_g: 0.632
+      fructan_g: 2.078
+      gos_g: 0.659
       excessFructose_g: 0.201
       lactose_g: 0.203
       sorbitol_g: 0.3
       mannitol_g: 0
-      total_g: 3.273
+      total_g: 3.44
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

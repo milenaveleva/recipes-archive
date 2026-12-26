@@ -34,6 +34,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g rocket
     group: Salad base
     quantity: 100
@@ -140,8 +141,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.3
     nr: 57.7
     lim: 10.4
@@ -183,8 +184,11 @@ nutrition:
     choline: 15
   processing:
     minimallyProcessedPct: 80.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 19.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

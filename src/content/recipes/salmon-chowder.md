@@ -53,6 +53,7 @@ ingredients:
     fdcId: 84009812
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 ml low-FODMAP fish stock
     quantity: 480
     unit: ml
@@ -62,6 +63,7 @@ ingredients:
     fdcId: 171606
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 455 g celeriac, peeled and cut into large dice
     quantity: 455
     unit: g
@@ -71,6 +73,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 455 g yellow potatoes, peeled and cut into large dice
     quantity: 455
     unit: g
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 medium carrots, peeled and cut into 12 mm rounds
     quantity: 3
     unit: medium
@@ -89,6 +93,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -105,6 +110,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 455 g skinless salmon fillet, cut into large chunks
     quantity: 455
     unit: g
@@ -114,6 +120,7 @@ ingredients:
     fdcId: 175167
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -121,6 +128,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 539

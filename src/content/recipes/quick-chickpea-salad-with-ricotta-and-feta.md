@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 300 g ricotta
     quantity: 300
     unit: g
@@ -97,7 +98,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1

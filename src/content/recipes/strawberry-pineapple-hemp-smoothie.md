@@ -65,6 +65,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 2 ice cubes
     quantity: 2
     item: ice cubes
@@ -72,6 +73,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 294
@@ -93,9 +95,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 65
   nutriScore:
-    grade: A
-    points: 0
-    category: general
+    grade: B
+    points: 1
+    category: beverage
     version: "2023"
     coverage: 1
   inflammation:

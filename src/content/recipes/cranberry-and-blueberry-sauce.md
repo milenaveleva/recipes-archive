@@ -87,6 +87,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 10 ml lime juice
     quantity: 10
     unit: ml
@@ -104,7 +105,7 @@ nutrition:
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 7.4
-    fiber_g: 0.4
+    fiber_g: 0.5
     sugar_g: 5
     sodium_mg: 1
     availableCarb_g: 6.9
@@ -118,7 +119,7 @@ nutrition:
     measuredGiPct: 38
   nutriScore:
     grade: C
-    points: 3
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -127,13 +128,13 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 5
-    nr: 18.9
+    score: 3
+    band: low
+    nrf: 6.7
+    nr: 20.5
     lim: 13.9
     penalties:
-      satFat: 0.2
+      satFat: 0.1
       freeSugar: 13.7
       sodium: 0.1
     coverage: 1

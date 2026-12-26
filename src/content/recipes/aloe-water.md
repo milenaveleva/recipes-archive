@@ -33,6 +33,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 1
@@ -50,7 +51,7 @@ nutrition:
     points: 0
     category: beverage
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: 0
     band: neutral

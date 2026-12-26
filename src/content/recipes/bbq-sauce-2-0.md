@@ -130,7 +130,7 @@ nutrition:
     satFat_g: 0
     carbs_g: 22.2
     fiber_g: 1
-    sugar_g: 15.7
+    sugar_g: 18.5
     sodium_mg: 332
     availableCarb_g: 21.1
   glycemic:
@@ -146,23 +146,23 @@ nutrition:
     points: 10
     category: general
     version: "2023"
-    coverage: 0.43
+    coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 1
     band: poor
-    nrf: -50.1
-    nr: 44.4
-    lim: 94.5
+    nrf: -6.4
+    nr: 44.5
+    lim: 50.8
     penalties:
       satFat: 0.2
-      freeSugar: 78.7
+      freeSugar: 35.1
       sodium: 15.6
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "maple syrup"
         pct: 46
@@ -177,9 +177,13 @@ nutrition:
     riboflavin: 21
     copper: 12
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 73
+    ultraProcessedPct: 25.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "canned tomato sauce"
+      - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

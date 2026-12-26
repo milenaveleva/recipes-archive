@@ -155,8 +155,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.2
     nr: 73.5
     lim: 25.4
@@ -177,7 +177,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 73.3
     ultraProcessedPct: 26.7
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

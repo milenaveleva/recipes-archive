@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001169
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 eggs
     quantity: 2
     item: eggs

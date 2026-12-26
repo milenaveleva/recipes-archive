@@ -94,6 +94,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: black pepper, to taste
     group: Fried rice
     item: black pepper
@@ -154,7 +155,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -208,7 +209,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "hot sauce"
+      - "low-FODMAP hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

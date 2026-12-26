@@ -44,6 +44,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 121
@@ -66,7 +67,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -7
+    points: -3
     category: general
     version: "2023"
     coverage: 1

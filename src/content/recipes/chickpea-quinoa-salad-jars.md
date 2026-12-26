@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1 pinch paprika
     quantity: 1
     unit: pinch
@@ -63,6 +64,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 5 Roma tomatoes, diced
     quantity: 5
     item: Roma tomatoes

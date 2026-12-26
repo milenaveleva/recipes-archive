@@ -87,6 +87,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 15 g coriander, fresh, minced
     group: Peanut cream
     quantity: 15
@@ -174,6 +175,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 121 g quinoa, dry
     group: Bowl
     quantity: 121
@@ -184,6 +186,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 40 g alfalfa sprouts
     group: Bowl
     quantity: 40
@@ -226,7 +229,7 @@ nutrition:
     aromaticAdjustment: -0.009
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.1
     nr: 64.1
     lim: 9
@@ -247,6 +250,7 @@ nutrition:
   micronutrients:
     manganese: 103
     copper: 89
+    niacin: 63
     vitC: 54
     folate: 51
     magnesium: 42

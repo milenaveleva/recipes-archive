@@ -139,8 +139,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.1
     nr: 29.1
     lim: 9
@@ -162,6 +162,7 @@ nutrition:
     manganese: 32
     selenium: 27
     vitE: 25
+    niacin: 21
     copper: 20
     magnesium: 19
     choline: 18

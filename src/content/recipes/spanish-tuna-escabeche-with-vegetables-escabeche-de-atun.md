@@ -162,7 +162,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.4
     nr: 62
     lim: 6.6
@@ -182,7 +182,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 332
-    niacin: 240
+    niacin: 294
     vitK: 237
     vitB12: 156
     vitB6: 118

@@ -50,6 +50,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable stock
     quantity: 600
     unit: ml
@@ -59,6 +60,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 50 g red curry paste
     quantity: 50
     unit: g
@@ -99,7 +101,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.8
     nr: 88.3
     lim: 36.5

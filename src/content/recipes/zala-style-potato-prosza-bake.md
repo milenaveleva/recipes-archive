@@ -134,8 +134,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.7
     nr: 50.8
     lim: 3.1
@@ -165,7 +165,6 @@ nutrition:
     phosphorus: 30
     potassium: 29
     thiamin: 28
-    niacin: 28
     pantothenicAcid: 25
     iron: 25
     zinc: 24

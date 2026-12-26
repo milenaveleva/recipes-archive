@@ -170,7 +170,7 @@ nutrition:
     measuredGiPct: 24
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -181,13 +181,13 @@ nutrition:
     aromaticAdjustment: -0.026
   balance:
     score: 7
-    band: high
-    nrf: 56
+    band: moderate
+    nrf: 54.6
     nr: 75.2
-    lim: 19.2
+    lim: 20.5
     penalties:
       satFat: 4.7
-      freeSugar: 4.4
+      freeSugar: 5.7
       sodium: 10.1
     coverage: 1
     energySources:

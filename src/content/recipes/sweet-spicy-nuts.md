@@ -106,8 +106,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 720
+    energyKcal: 175
+    energyKj: 734
     protein_g: 4.4
     fat_g: 15.2
     satFat_g: 2.3
@@ -125,22 +125,22 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 60
   nutriScore:
-    grade: D
-    points: 14
-    category: general
+    grade: B
+    points: -3
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 3
-    band: low
-    nrf: 23.2
-    nr: 31.7
-    lim: 8.5
+    score: 5
+    band: moderate
+    nrf: 21.8
+    nr: 31.1
+    lim: 9.3
     penalties:
       satFat: 6.5
       freeSugar: 2.5
@@ -159,6 +159,7 @@ nutrition:
     copper: 38
     manganese: 26
     vitE: 15
+    niacin: 13
     magnesium: 12
   processing:
     minimallyProcessedPct: 99.6
@@ -167,7 +168,7 @@ nutrition:
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "Worcestershire sauce"
-      - "hot sauce"
+      - "low-FODMAP hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

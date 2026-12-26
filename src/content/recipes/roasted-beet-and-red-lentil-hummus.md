@@ -42,6 +42,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tahini
     quantity: 2
     unit: tbsp
@@ -78,7 +79,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1 tsp smoked paprika
     quantity: 1
     unit: tsp
@@ -206,32 +208,34 @@ nutrition:
     folate: 15
     phosphorus: 15
     vitE: 11
-    niacin: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 75.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 24.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.778
-    estimatedShare: 0.204
+    load: 10.217
+    estimatedShare: 0.25
     ratios:
-      oligos: 9.778
+      oligos: 10.217
       fructose: 1.222
       polyols: 0.01
       lactose: 0.003
     perServing:
-      fructan_g: 1.758
-      gos_g: 0.409
+      fructan_g: 1.805
+      gos_g: 0.493
       excessFructose_g: 0.183
       lactose_g: 0.003
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.355
+      total_g: 2.487
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

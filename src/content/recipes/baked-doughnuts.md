@@ -176,9 +176,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1119
-    protein_g: 3.9
+    energyKcal: 314
+    energyKj: 1314
+    protein_g: 3.8
     fat_g: 7.9
     satFat_g: 1
     carbs_g: 58.1
@@ -196,20 +196,20 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -3
-    nr: 17.9
-    lim: 20.9
+    nrf: -9.8
+    nr: 14.8
+    lim: 24.6
     penalties:
       satFat: 1.6
       freeSugar: 21.2
@@ -233,7 +233,7 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 96.2
-    ultraProcessedPct: 3.8
+    ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

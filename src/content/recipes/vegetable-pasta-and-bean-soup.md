@@ -53,6 +53,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 794 g canned crushed tomatoes
     quantity: 794
     unit: g
@@ -61,6 +62,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 149 g cannellini beans, dry
     quantity: 149
     unit: g
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 340 g butternut squash, diced
     quantity: 340
     unit: g
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 225 g red potatoes, cut into small pieces
     quantity: 225
     unit: g
@@ -88,6 +92,7 @@ ingredients:
     fdcId: 170029
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 170 g kale, trimmed and finely chopped
     quantity: 170
     unit: g
@@ -97,6 +102,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 medium carrots, cut into thick rounds
     quantity: 3
     unit: medium
@@ -106,6 +112,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g bok choy, sliced
     quantity: 150
     unit: g
@@ -115,6 +122,7 @@ ingredients:
     fdcId: 2685572
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 medium yellow squash, cut into thick rounds
     quantity: 1
     unit: medium
@@ -124,6 +132,7 @@ ingredients:
     fdcId: 168464
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 medium zucchini, cut into small pieces
     quantity: 1
     unit: medium
@@ -133,6 +142,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried basil
     quantity: 1
     unit: tsp
@@ -142,6 +152,7 @@ ingredients:
     fdcId: 171317
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp smoked paprika
     quantity: 1
     unit: tsp
@@ -151,6 +162,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     quantity: 1
     unit: tsp
@@ -160,6 +172,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: black pepper, freshly ground, to taste
     item: black pepper
     note: freshly ground, to taste
@@ -167,6 +180,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g whole-wheat elbow pasta
     quantity: 100
     unit: g
@@ -175,6 +189,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 187
@@ -197,7 +212,7 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: A
-    points: -6
+    points: -1
     category: general
     version: "2023"
     coverage: 1

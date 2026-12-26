@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 red bell pepper
     quantity: 1
     item: red bell pepper
@@ -150,7 +151,7 @@ nutrition:
     aromaticAdjustment: -0.025
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 63.9
     nr: 67.7
     lim: 3.8

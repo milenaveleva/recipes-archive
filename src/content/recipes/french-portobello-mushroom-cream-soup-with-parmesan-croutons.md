@@ -51,6 +51,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth
     group: For the soup
     quantity: 100
@@ -61,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: For the soup
     quantity: 1
@@ -71,6 +73,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: For the soup
     quantity: 150
@@ -81,6 +84,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme, fresh
     group: For the soup
     quantity: 4
@@ -112,6 +116,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 g whole-wheat baguette
     group: Crisp accompaniment
     quantity: 250
@@ -163,8 +168,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.7
     nr: 35.3
     lim: 16.6
@@ -200,7 +205,7 @@ nutrition:
     manganese: 11
   processing:
     minimallyProcessedPct: 33.7
-    ultraProcessedPct: 14.7
+    ultraProcessedPct: 17.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

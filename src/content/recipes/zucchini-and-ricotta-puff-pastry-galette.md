@@ -131,8 +131,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.4
     nr: 31.3
     lim: 17.8
@@ -170,7 +170,7 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 18.3
-    ultraProcessedPct: 56.8
+    ultraProcessedPct: 74.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

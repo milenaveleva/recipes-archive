@@ -156,14 +156,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 10.9
-    nr: 36.4
+    score: 4
+    band: low
+    nrf: 11
+    nr: 36.5
     lim: 25.5
     penalties:
       satFat: 17
@@ -189,7 +189,7 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 24.2
-    ultraProcessedPct: 49.9
+    ultraProcessedPct: 56.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

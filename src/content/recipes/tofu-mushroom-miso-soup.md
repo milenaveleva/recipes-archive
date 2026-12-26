@@ -24,6 +24,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 large cloves garlic, minced
     quantity: 3
     unit: large
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh ginger, minced
     quantity: 10
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 950 ml vegetable broth, low-sodium
     quantity: 950
     unit: ml
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp low-sodium soy sauce
     quantity: 1.5
     unit: tbsp
@@ -61,6 +65,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tsp white miso, dissolved in 1 tbsp water
     quantity: 1.5
     unit: tsp
@@ -80,6 +85,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 110 g napa cabbage, sliced
     quantity: 110
     unit: g
@@ -89,6 +95,7 @@ ingredients:
     fdcId: 169979
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 scallions, sliced
     quantity: 2
     item: scallions
@@ -130,7 +137,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.6
     nr: 90.1
     lim: 27.5

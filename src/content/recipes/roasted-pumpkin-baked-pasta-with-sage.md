@@ -67,6 +67,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g lacinato kale, stemmed and chopped
     quantity: 100
     unit: g
@@ -187,7 +188,7 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "cottage cheese"
+      - "lactose-free cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

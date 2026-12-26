@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: kept
   - raw: 300 g savoy cabbage
     group: Main ingredients
     quantity: 300
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 170388
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Main ingredients
     quantity: 400
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g canned chopped tomatoes
     group: Main ingredients
     quantity: 200
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -130,6 +134,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g coriander, fresh
     group: To garnish and season
     quantity: 10
@@ -180,8 +185,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.3
     nr: 38.8
     lim: 8.5
@@ -219,7 +224,7 @@ nutrition:
     choline: 11
   processing:
     minimallyProcessedPct: 84.6
-    ultraProcessedPct: 12.9
+    ultraProcessedPct: 12.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

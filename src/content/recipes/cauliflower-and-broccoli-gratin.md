@@ -107,14 +107,16 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 1 bowl ice cubes
     quantity: 1
     item: bowl ice cubes
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
     proxyOk: true
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 593
@@ -171,6 +173,7 @@ nutrition:
     vitK: 104
     manganese: 68
     vitE: 58
+    niacin: 33
     copper: 31
     phosphorus: 28
     thiamin: 25
@@ -187,7 +190,7 @@ nutrition:
     iron: 13
   processing:
     minimallyProcessedPct: 70.9
-    ultraProcessedPct: 19.1
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

@@ -43,6 +43,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 medium parsnips, chopped
     quantity: 2
     unit: medium
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 84006328
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 stalk celery, diced
     quantity: 1
     unit: stalk
@@ -61,6 +63,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tsp thyme leaves, fresh
     quantity: 1.5
     unit: tsp
@@ -71,6 +74,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml clam juice
     quantity: 480
     unit: ml
@@ -80,6 +84,7 @@ ingredients:
     fdcId: 171882
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 240 ml water
     quantity: 240
     unit: ml
@@ -90,6 +95,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 445 g russet potatoes, peeled and cut into chunks
     quantity: 445
     unit: g
@@ -99,6 +105,7 @@ ingredients:
     fdcId: 170027
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -114,6 +121,7 @@ ingredients:
     fdcId: 86000582
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 ml plant-based cooking cream
     quantity: 240
     unit: ml
@@ -123,6 +131,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -172,7 +181,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1

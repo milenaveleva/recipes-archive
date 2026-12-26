@@ -59,6 +59,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp curry powder
     quantity: 1
     unit: tsp
@@ -104,6 +105,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp ground cumin
     group: Pantry staples
     quantity: 1
@@ -146,8 +148,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.6
     nr: 36.1
     lim: 12.4
@@ -176,7 +178,6 @@ nutrition:
     phosphorus: 44
     calcium: 43
     vitE: 42
-    niacin: 42
     thiamin: 41
     zinc: 40
     vitB6: 38
@@ -186,7 +187,7 @@ nutrition:
     riboflavin: 16
     folate: 13
   processing:
-    minimallyProcessedPct: 63.4
+    minimallyProcessedPct: 63.5
     ultraProcessedPct: 19
     band: moderately-processed
     containsUltraProcessed: true

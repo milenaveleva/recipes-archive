@@ -129,11 +129,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: -5.9
     nr: 18.3
@@ -142,7 +142,7 @@ nutrition:
       satFat: 9.4
       freeSugar: 13.6
       sodium: 1.1
-    coverage: 0.69
+    coverage: 1
     energySources:
       - name: "bittersweet chocolate (60–70 % cocoa)"
         pct: 36

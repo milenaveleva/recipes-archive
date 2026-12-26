@@ -28,6 +28,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large onion, chopped
     quantity: 1
     unit: large
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic, chopped
     quantity: 3
     unit: cloves
@@ -46,6 +48,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 70 g tomato paste
     quantity: 70
     unit: g
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 medium potatoes, peeled and diced
     quantity: 2
     unit: medium
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g red lentils (rinsed), dry
     quantity: 200
     unit: g
@@ -72,6 +77,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l water or vegetable broth
     quantity: 1
     unit: l
@@ -81,6 +87,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried or fresh parsley (or mint)
     quantity: 1
     unit: tsp
@@ -91,6 +98,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: lemon juice
     group: For serving
     item: lemon juice
@@ -129,6 +137,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 338
@@ -209,21 +218,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.513
-    estimatedShare: 0.386
+    load: 13.275
+    estimatedShare: 0.433
     ratios:
-      oligos: 12.513
+      oligos: 13.275
       fructose: 0.207
       polyols: 0.005
       lactose: 0.443
     perServing:
-      fructan_g: 2.195
-      gos_g: 0.536
+      fructan_g: 2.278
+      gos_g: 0.682
       excessFructose_g: 0.031
       lactose_g: 0.443
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 3.206
+      total_g: 3.435
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

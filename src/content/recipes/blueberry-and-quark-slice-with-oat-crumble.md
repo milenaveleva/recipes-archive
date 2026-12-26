@@ -119,8 +119,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.8
     nr: 28.2
     lim: 12.5
@@ -140,6 +140,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 20
+    niacin: 15
     magnesium: 13
     iron: 11
     calcium: 10

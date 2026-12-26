@@ -65,6 +65,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tomatoes, peeled and roughly chopped
     group: Main ingredients
     quantity: 4
@@ -223,9 +224,9 @@ nutrition:
   micronutrients:
     manganese: 74
     copper: 59
+    niacin: 43
     vitK: 40
     vitE: 38
-    niacin: 31
     potassium: 30
     vitC: 29
     vitB6: 29

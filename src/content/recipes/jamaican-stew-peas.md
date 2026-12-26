@@ -23,6 +23,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1.4 l vegetable broth
     quantity: 1.4
     unit: l
@@ -33,6 +34,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1½ cups reduced-fat coconut milk
     quantity: 1.5
     unit: cups
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 160 g onion, diced
     quantity: 160
     unit: g
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 130 g carrot, sliced
     quantity: 130
     unit: g
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g potato, diced (optional)
     quantity: 150
     unit: g
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic, minced
     quantity: 4
     unit: cloves
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     quantity: 1
     unit: tsp
@@ -87,6 +94,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp ground allspice
     quantity: 0.25
     unit: tsp
@@ -96,6 +104,7 @@ ingredients:
     fdcId: 171315
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp smoked paprika
     quantity: 1
     unit: tsp
@@ -105,6 +114,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -130,6 +140,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: ¼ cup brown rice flour
     group: Dumplings
     quantity: 0.25
@@ -140,6 +151,7 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp potato starch
     group: Dumplings
     quantity: 2
@@ -150,6 +162,7 @@ ingredients:
     fdcId: 92005020
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tapioca flour
     group: Dumplings
     quantity: 2
@@ -160,6 +173,7 @@ ingredients:
     fdcId: 9000149
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp almond flour
     group: Dumplings
     quantity: 2
@@ -170,6 +184,7 @@ ingredients:
     fdcId: 91006087
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 ml water
     group: Dumplings
     quantity: 60
@@ -181,6 +196,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 691

@@ -66,6 +66,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 200 g floury potatoes
     group: Mash
     quantity: 200
@@ -166,8 +167,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 67.3
     nr: 73.7
     lim: 6.4
@@ -191,6 +192,7 @@ nutrition:
     copper: 21
     manganese: 21
     vitK: 19
+    niacin: 18
     pantothenicAcid: 18
     vitE: 16
     folate: 16
@@ -203,7 +205,7 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 80.9
-    ultraProcessedPct: 10.2
+    ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)

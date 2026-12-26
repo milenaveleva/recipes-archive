@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86000582
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 55 g cleaned squid
     group: For the Fish Balls
     quantity: 55
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 174223
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: pinch of ground white pepper
     group: For the Fish Balls
     quantity: 1
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp vegetable broth
     group: For the Fish Balls
     quantity: 1
@@ -55,6 +58,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tbsp lemon juice
     group: For the Fish Balls
     quantity: 0.5
@@ -65,6 +69,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp cornstarch
     group: For the Fish Balls
     quantity: 1
@@ -75,6 +80,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 egg white
     group: For the Fish Balls
     quantity: 1
@@ -83,6 +89,7 @@ ingredients:
     fdcId: 172183
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp oyster sauce
     group: For the Fish Balls
     quantity: 1
@@ -93,6 +100,7 @@ ingredients:
     fdcId: 174529
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp coriander stems, finely sliced
     group: For the Fish Balls
     quantity: 1
@@ -104,6 +112,7 @@ ingredients:
     fdcId: 169997
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.4 l low-FODMAP fish stock
     group: For the Broth
     quantity: 1.4
@@ -114,6 +123,7 @@ ingredients:
     fdcId: 171606
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g Napa cabbage, cut into 2.5 cm slices
     group: For the Broth
     quantity: 150
@@ -124,6 +134,7 @@ ingredients:
     fdcId: 91000358
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 70 g brown rice vermicelli, dry
     group: For the Broth
     quantity: 70
@@ -134,6 +145,7 @@ ingredients:
     fdcId: 81001115
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: pinch of ground white pepper
     group: For the Broth
     quantity: 1
@@ -144,6 +156,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp low-sodium soy sauce
     group: For the Broth
     quantity: 1
@@ -154,6 +167,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp toasted sesame oil
     group: For the Broth
     quantity: 1

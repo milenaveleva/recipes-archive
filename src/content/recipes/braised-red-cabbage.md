@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169977
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g onion
     quantity: 150
     unit: g
@@ -51,6 +52,7 @@ ingredients:
     fdcId: 172237
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g honey
     quantity: 150
     unit: g
@@ -59,6 +61,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp caraway seeds
     group: Pantry staples
     quantity: 1
@@ -101,7 +104,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53
     nr: 71.6
     lim: 18.6

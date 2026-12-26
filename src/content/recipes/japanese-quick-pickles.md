@@ -45,7 +45,8 @@ ingredients:
     milliliters: 60
     fdcId: 174158
     matchConfidence: medium
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 30 ml lime juice
     group: Pickling Liquor
     quantity: 30
@@ -138,7 +139,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1

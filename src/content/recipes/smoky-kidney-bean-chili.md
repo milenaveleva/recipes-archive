@@ -88,6 +88,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 360 ml vegetable broth
     quantity: 360
     unit: ml

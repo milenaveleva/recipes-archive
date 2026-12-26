@@ -105,8 +105,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 33
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -116,7 +116,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.6
     nr: 67.4
     lim: 9.8
@@ -141,6 +141,7 @@ nutrition:
     magnesium: 25
     choline: 24
     copper: 23
+    niacin: 22
     vitE: 20
     vitK: 20
     riboflavin: 20

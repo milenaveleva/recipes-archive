@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp salt
     group: Brine
     quantity: 2
@@ -118,7 +119,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -128,7 +129,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.1
     nr: 74.4
     lim: 19.2
@@ -163,7 +164,7 @@ nutrition:
     vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 25.3
+    minimallyProcessedPct: 26.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

@@ -122,7 +122,7 @@ nutrition:
     measuredGiPct: 45
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -131,8 +131,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.2
     nr: 43
     lim: 11.8
@@ -160,6 +160,7 @@ nutrition:
     zinc: 28
     vitE: 23
     iron: 23
+    niacin: 20
     selenium: 17
     vitC: 12
     vitK: 11

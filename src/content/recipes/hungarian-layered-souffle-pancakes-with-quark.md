@@ -140,8 +140,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12.8
     nr: 27.6
     lim: 14.8
@@ -178,7 +178,7 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 91.3
-    ultraProcessedPct: 8.7
+    ultraProcessedPct: 2.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

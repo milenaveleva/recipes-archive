@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81008031
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g buckwheat groats, dry
     group: Soup base
     quantity: 150
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 170685
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 3 shallots
     group: Soup base
     quantity: 3
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 170499
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     group: Soup base
     quantity: 3
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth (with a squeeze of lemon juice)
     group: Soup base
     quantity: 100
@@ -64,6 +68,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1200 ml vegetable broth
     group: Soup base
     quantity: 1200
@@ -74,6 +79,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: For frying and seasoning
     quantity: 2
@@ -83,6 +89,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: For frying and seasoning
     quantity: 1.5
@@ -92,6 +99,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 g fresh thyme
     group: For frying and seasoning
     quantity: 5
@@ -102,6 +110,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -112,6 +121,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 bunch fresh parsley
     group: For serving
     quantity: 1
@@ -154,8 +164,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.2
     nr: 46.8
     lim: 17.6

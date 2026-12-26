@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 50 g flaked almonds
     group: Main ingredients
     quantity: 50
@@ -113,6 +114,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 578
@@ -124,7 +126,7 @@ nutrition:
     fiber_g: 12.5
     sugar_g: 5.9
     sodium_mg: 193
-    availableCarb_g: 55.6
+    availableCarb_g: 54.8
   glycemic:
     gi: 48
     gl: 27
@@ -145,10 +147,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 7
-    band: high
-    nrf: 46.7
-    nr: 52.5
+    score: 6
+    band: moderate
+    nrf: 47.6
+    nr: 53.5
     lim: 5.9
     penalties:
       satFat: 4.4
@@ -170,6 +172,7 @@ nutrition:
     vitK: 96
     vitC: 77
     copper: 63
+    niacin: 59
     vitE: 44
     phosphorus: 37
     magnesium: 36

@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 115 g fresh ginger, peeled and cut into chunks
     quantity: 115
     unit: g
@@ -101,14 +102,14 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1.1
-    band: pro-inflammatory
+    score: 0.9
+    band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:

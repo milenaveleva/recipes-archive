@@ -94,12 +94,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 461
-    protein_g: 1
+    energyKcal: 116
+    energyKj: 485
+    protein_g: 0.9
     fat_g: 4.9
     satFat_g: 0.8
-    carbs_g: 16.5
+    carbs_g: 17.6
     fiber_g: 0.5
     sugar_g: 9.3
     sodium_mg: 28
@@ -113,8 +113,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 20
     category: general
     version: "2023"
     coverage: 1
@@ -124,11 +124,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -2.3
-    nr: 17.1
-    lim: 19.4
+    nrf: -1.6
+    nr: 18.7
+    lim: 20.4
     penalties:
       satFat: 3.2
       freeSugar: 16.1
@@ -136,11 +136,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "brown rice flour"
         pct: 32
       - name: "white sugar"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

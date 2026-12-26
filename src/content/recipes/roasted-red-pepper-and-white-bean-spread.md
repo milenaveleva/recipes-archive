@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 1½ tbsp extra virgin olive oil
     quantity: 1.5
     unit: tbsp

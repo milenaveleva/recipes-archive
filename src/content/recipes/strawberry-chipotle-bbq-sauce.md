@@ -166,8 +166,12 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 76.2
-    ultraProcessedPct: 6.4
+    ultraProcessedPct: 8.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chipotle chillies in adobo sauce"
+      - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

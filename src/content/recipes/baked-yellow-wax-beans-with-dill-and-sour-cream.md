@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 onion
     group: Ingredients
     quantity: 1
@@ -160,16 +161,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 4
-    band: low
-    nrf: 30.2
-    nr: 41
+    score: 6
+    band: moderate
+    nrf: 30.3
+    nr: 41.2
     lim: 10.9
     penalties:
       satFat: 8.1
       freeSugar: 0.1
       sodium: 2.6
-    coverage: 0.73
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 48

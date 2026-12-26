@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 150 g shallots
     group: Main ingredients
     quantity: 150
@@ -63,6 +64,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml vegetable broth
     group: Main ingredients
     quantity: 150
@@ -73,6 +75,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp lemon juice
     group: Main ingredients
     quantity: 1.5
@@ -83,6 +86,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: Main ingredients
     quantity: 800
@@ -93,6 +97,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1⅓ tbsp extra virgin olive oil
     group: Pantry
     quantity: 1.333
@@ -123,6 +128,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g parsley, fresh
     group: To serve
     quantity: 10
@@ -174,8 +180,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.032
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.4
     nr: 44.8
     lim: 13.5
@@ -197,8 +203,8 @@ nutrition:
     copper: 104
     selenium: 94
     riboflavin: 61
+    niacin: 56
     vitK: 42
-    niacin: 42
     thiamin: 41
     pantothenicAcid: 41
     manganese: 37
@@ -213,8 +219,11 @@ nutrition:
     vitC: 12
   processing:
     minimallyProcessedPct: 61.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 3.3
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

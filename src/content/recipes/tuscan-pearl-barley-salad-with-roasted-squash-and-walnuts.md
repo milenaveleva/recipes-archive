@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 500 g butternut squash
     group: Salad base
     quantity: 500
@@ -123,7 +124,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53.6
     nr: 59.8
     lim: 6.2
@@ -145,7 +146,7 @@ nutrition:
     vitA: 76
     manganese: 54
     copper: 51
-    niacin: 31
+    niacin: 44
     vitE: 30
     vitC: 29
     vitK: 29

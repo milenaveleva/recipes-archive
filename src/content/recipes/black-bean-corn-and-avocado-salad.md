@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 2 red bell peppers, diced
     quantity: 2
     item: red bell peppers

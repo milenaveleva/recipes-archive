@@ -56,6 +56,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 5 ml freshly squeezed lemon juice
     group: Filling
     quantity: 5
@@ -179,7 +180,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -188,8 +189,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 7.4
     nr: 23
     lim: 15.6

@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 270 g smooth natural peanut butter
     quantity: 270
     unit: g
@@ -92,16 +93,16 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: E
-    points: 24
+    points: 23
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -0.2
     nr: 23.5
@@ -124,11 +125,14 @@ nutrition:
     copper: 16
     niacin: 14
     manganese: 14
-    niacin: 10
   processing:
     minimallyProcessedPct: 77.6
-    ultraProcessedPct: 15.9
-    band: minimally-processed
+    ultraProcessedPct: 22.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry jam"
+      - "mini dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

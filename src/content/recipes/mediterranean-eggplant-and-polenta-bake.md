@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 500 ml oat milk, unsweetened
     group: Base and vegetables
     quantity: 500
@@ -45,6 +46,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml water
     quantity: 250
     unit: ml
@@ -55,6 +57,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Base and vegetables
     quantity: 400
@@ -64,6 +67,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g mozzarella
     group: Base and vegetables
     quantity: 200
@@ -100,6 +104,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 1/2 tbsp extra virgin olive oil
     group: Pantry and spices
     quantity: 3.5
@@ -181,8 +186,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.4
     nr: 41.1
     lim: 13.7
@@ -203,6 +208,7 @@ nutrition:
   micronutrients:
     copper: 53
     manganese: 50
+    niacin: 49
     vitE: 43
     phosphorus: 37
     riboflavin: 36
@@ -222,8 +228,9 @@ nutrition:
     folate: 16
   processing:
     minimallyProcessedPct: 58.3
-    ultraProcessedPct: 8.8
-    band: moderately-processed
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

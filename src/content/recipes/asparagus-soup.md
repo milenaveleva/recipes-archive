@@ -26,6 +26,7 @@ ingredients:
     fdcId: 168389
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 34 green asparagus spears
     quantity: 34
     item: green asparagus spears
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 84000155
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml plant-based cooking cream
     quantity: 100
     unit: ml
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
     unit: tbsp
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 197
@@ -82,7 +86,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62
     nr: 68
     lim: 6

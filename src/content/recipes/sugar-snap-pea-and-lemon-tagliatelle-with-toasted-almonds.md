@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 300 g sugar snap peas
     group: Main ingredients
     quantity: 300
@@ -149,7 +150,6 @@ nutrition:
     niacin: 54
     vitC: 46
     vitE: 39
-    niacin: 33
     magnesium: 33
     phosphorus: 33
     zinc: 30

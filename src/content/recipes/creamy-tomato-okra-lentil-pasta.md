@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 320 g whole-wheat pasta, dry
     quantity: 320
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 500 g marinara sauce
     quantity: 500
     unit: g
@@ -62,6 +64,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 4 tbsp hemp seeds, hulled
     group: For the quick nondairy sauce
     quantity: 4
@@ -124,7 +127,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

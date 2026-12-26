@@ -56,12 +56,12 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 11
-    category: general
+    points: 15
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
@@ -84,8 +84,11 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 46.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 53.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

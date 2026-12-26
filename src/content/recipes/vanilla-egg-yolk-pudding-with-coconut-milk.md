@@ -55,6 +55,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 119
@@ -77,8 +78,8 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: D
-    points: 11
-    category: general
+    points: 13
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -124,18 +125,18 @@ nutrition:
     load: 2.883
     estimatedShare: 0
     ratios:
-      oligos: 0.118
+      oligos: 0.126
       fructose: 2.883
       polyols: 0
       lactose: 0.012
     perServing:
-      fructan_g: 0.027
-      gos_g: 0.008
+      fructan_g: 0.028
+      gos_g: 0.01
       excessFructose_g: 0.432
       lactose_g: 0.012
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.48
+      total_g: 0.482
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

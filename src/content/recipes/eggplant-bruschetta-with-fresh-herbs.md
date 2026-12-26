@@ -148,6 +148,7 @@ nutrition:
     vitK: 66
     manganese: 66
     vitE: 35
+    niacin: 29
     copper: 28
     selenium: 25
     thiamin: 22
@@ -162,8 +163,9 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 58.8
-    ultraProcessedPct: 41.2
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

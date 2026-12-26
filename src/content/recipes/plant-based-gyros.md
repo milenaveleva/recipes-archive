@@ -175,8 +175,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.1
     nr: 57.8
     lim: 10.7
@@ -200,7 +200,6 @@ nutrition:
     manganese: 95
     vitK: 73
     copper: 61
-    niacin: 60
     vitE: 28
     thiamin: 28
     vitA: 27
@@ -216,9 +215,14 @@ nutrition:
     riboflavin: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 56.5
-    ultraProcessedPct: 5.1
-    band: moderately-processed
+    minimallyProcessedPct: 23.4
+    ultraProcessedPct: 76.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "seitan gyros strips"
+      - "whole-wheat pitas"
+      - "plant-based yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -144,6 +144,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1½ tsp cornstarch
     group: Strawberry Topping
     quantity: 1.5
@@ -154,6 +155,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 241
@@ -181,12 +183,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 4.6
     nr: 31.9
     lim: 27.4
@@ -212,8 +214,12 @@ nutrition:
     riboflavin: 11
   processing:
     minimallyProcessedPct: 31.3
-    ultraProcessedPct: 1.8
-    band: moderately-processed
+    ultraProcessedPct: 56.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lactose-free cream cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

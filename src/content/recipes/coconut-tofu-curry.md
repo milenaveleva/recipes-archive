@@ -32,6 +32,7 @@ ingredients:
     fdcId: 2685572
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp garlic-infused olive oil, divided
     quantity: 2
     unit: tbsp
@@ -79,6 +80,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 medium carrots, peeled and cut on the diagonal
     quantity: 3
     unit: medium
@@ -88,6 +90,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 403 ml reduced-fat coconut milk
     quantity: 403
     unit: ml
@@ -97,6 +100,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g basil leaves, fresh, torn
     quantity: 15
     unit: g
@@ -106,6 +110,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp fish sauce
     quantity: 1
     unit: tbsp
@@ -115,6 +120,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice
     quantity: 15
     unit: ml
@@ -124,6 +130,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp low-sodium soy sauce
     quantity: 1
     unit: tbsp
@@ -133,6 +140,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp sugar
     quantity: 2
     unit: tsp
@@ -142,6 +150,7 @@ ingredients:
     fdcId: 169655
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 337
@@ -163,8 +172,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -175,7 +184,7 @@ nutrition:
     aromaticAdjustment: -0.007
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.5
     nr: 79.6
     lim: 23.1
@@ -200,6 +209,7 @@ nutrition:
     vitA: 52
     vitK: 35
     selenium: 34
+    niacin: 30
     iron: 27
     magnesium: 26
     phosphorus: 22
@@ -213,8 +223,11 @@ nutrition:
     riboflavin: 12
   processing:
     minimallyProcessedPct: 32.3
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 23.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

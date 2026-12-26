@@ -28,6 +28,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 195 g tomato salsa
     group: For the dip
     quantity: 195

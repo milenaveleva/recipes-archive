@@ -166,6 +166,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp low-FODMAP garlic seasoning
     quantity: 1
     unit: tsp
@@ -201,7 +202,7 @@ nutrition:
     satFat_g: 0.4
     carbs_g: 8.8
     fiber_g: 0.3
-    sugar_g: 6.8
+    sugar_g: 7.3
     sodium_mg: 167
     availableCarb_g: 8.4
   glycemic:
@@ -219,20 +220,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 3.7
+    score: 4
+    band: low
+    nrf: 7.7
     nr: 42.7
-    lim: 39
+    lim: 35.1
     penalties:
       satFat: 3.1
-      freeSugar: 24
+      freeSugar: 20.1
       sodium: 11.9
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 37
@@ -243,9 +244,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 78.9
-    ultraProcessedPct: 0.6
-    band: minimally-processed
+    minimallyProcessedPct: 77.3
+    ultraProcessedPct: 11.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "canned tomato sauce"
+      - "Worcestershire sauce"
+      - "low-FODMAP hot sauce"
+      - "liquid smoke"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

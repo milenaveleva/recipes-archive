@@ -122,11 +122,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: 0.3
     nr: 26.7
@@ -154,7 +154,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 74.6
     ultraProcessedPct: 25.4
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (70 % cocoa)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

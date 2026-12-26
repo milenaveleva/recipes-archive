@@ -25,6 +25,7 @@ ingredients:
     fdcId: 168906
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g firm tofu, cut into thin cubes
     quantity: 200
     unit: g
@@ -146,21 +147,21 @@ nutrition:
     fat_g: 20.4
     satFat_g: 2.9
     carbs_g: 84.3
-    fiber_g: 7.7
-    sugar_g: 11.2
+    fiber_g: 10.9
+    sugar_g: 11.6
     sodium_mg: 1607
-    availableCarb_g: 76.6
+    availableCarb_g: 73.4
   glycemic:
-    gi: 46
-    gl: 35
+    gi: 45
+    gl: 33
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 13
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -172,14 +173,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 57.8
-    lim: 15.2
+    nrf: 45
+    nr: 59.6
+    lim: 14.6
     penalties:
       satFat: 2.3
-      freeSugar: 1.9
+      freeSugar: 1.3
       sodium: 11
-    coverage: 0.67
+    coverage: 1
     energySources:
       - name: "soba noodles"
         pct: 42
@@ -193,6 +194,7 @@ nutrition:
     manganese: 145
     copper: 88
     vitA: 71
+    niacin: 65
     calcium: 61
     thiamin: 48
     folate: 48
@@ -205,12 +207,11 @@ nutrition:
     pantothenicAcid: 29
     vitB6: 29
     vitK: 27
-    niacin: 24
     potassium: 21
     vitE: 14
     vitC: 11
   processing:
-    minimallyProcessedPct: 74.2
+    minimallyProcessedPct: 31.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

@@ -117,20 +117,20 @@ nutrition:
     measuredGiPct: 26
   nutriScore:
     grade: D
-    points: 11
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 11.4
-    nr: 22.5
-    lim: 11.1
+    score: 3
+    band: low
+    nrf: 1.1
+    nr: 22.9
+    lim: 21.8
     penalties:
       satFat: 9.6
       freeSugar: 10.7
@@ -147,9 +147,9 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 13
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 18.6
+    minimallyProcessedPct: 18.7
     ultraProcessedPct: 64.5
     band: highly-processed
     containsUltraProcessed: true

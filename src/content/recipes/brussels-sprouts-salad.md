@@ -128,8 +128,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 573
+    energyKcal: 136
+    energyKj: 571
     protein_g: 4.5
     fat_g: 10.4
     satFat_g: 1.5
@@ -160,17 +160,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.2
-    nr: 92.2
-    lim: 9
+    nrf: 84
+    nr: 92.7
+    lim: 8.7
     penalties:
-      satFat: 5.5
+      satFat: 5.6
       freeSugar: 1.1
       sodium: 2
     coverage: 1
     energySources:
       - name: "smoked almonds"
-        pct: 36
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 33
       - name: "Brussels sprouts"
@@ -187,7 +187,7 @@ nutrition:
     riboflavin: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 56
+    minimallyProcessedPct: 54.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -137,6 +137,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 389
@@ -169,8 +170,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.5
     nr: 40.1
     lim: 12.6
@@ -194,6 +195,7 @@ nutrition:
     selenium: 36
     riboflavin: 27
     vitE: 26
+    niacin: 26
     phosphorus: 24
     copper: 23
     vitA: 20
@@ -210,8 +212,12 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 67.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 32.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
+      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

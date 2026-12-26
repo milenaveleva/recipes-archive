@@ -95,8 +95,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.1
     nr: 27.3
     lim: 13.2
@@ -119,7 +119,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 88.6
     ultraProcessedPct: 11.4
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "mini dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -117,8 +117,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 350
+    energyKcal: 92
+    energyKj: 384
     protein_g: 1.5
     fat_g: 6.1
     satFat_g: 0.7
@@ -142,25 +142,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 16.6
-    nr: 28.5
-    lim: 11.9
+    score: 4
+    band: low
+    nrf: 10.8
+    nr: 25.8
+    lim: 15
     penalties:
       satFat: 3.9
-      freeSugar: 10.9
+      freeSugar: 10.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "hazelnuts"
         pct: 36
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
       - name: "light brown sugar"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

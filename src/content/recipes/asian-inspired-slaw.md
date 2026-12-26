@@ -159,12 +159,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 59.2
     nr: 73.9
     lim: 14.7
@@ -187,7 +187,7 @@ nutrition:
     vitK: 32
     vitA: 13
   processing:
-    minimallyProcessedPct: 99.1
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

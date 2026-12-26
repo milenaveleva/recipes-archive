@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 1/4 tbsp olive oil
     quantity: 2.25
     unit: tbsp

@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 20 g dates, pitted
     group: Main ingredients
     quantity: 20

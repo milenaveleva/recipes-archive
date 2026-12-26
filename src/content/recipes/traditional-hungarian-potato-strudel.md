@@ -110,7 +110,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.3
     nr: 37.6
@@ -134,6 +134,7 @@ nutrition:
     vitC: 47
     copper: 44
     manganese: 41
+    niacin: 32
     vitE: 25
     potassium: 24
     thiamin: 21
@@ -148,8 +149,8 @@ nutrition:
     choline: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 73.5
-    ultraProcessedPct: 26.5
+    minimallyProcessedPct: 73.6
+    ultraProcessedPct: 26.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

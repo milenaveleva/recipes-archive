@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 350 g parsley root
     group: Main ingredients
     quantity: 350
@@ -166,6 +167,7 @@ nutrition:
     selenium: 119
     copper: 66
     vitK: 62
+    niacin: 51
     vitE: 49
     vitC: 42
     magnesium: 35

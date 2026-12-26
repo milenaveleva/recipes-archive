@@ -126,8 +126,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.2
     nr: 29.5
     lim: 6.3
@@ -153,7 +153,7 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 29
-    ultraProcessedPct: 66.6
+    ultraProcessedPct: 42.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

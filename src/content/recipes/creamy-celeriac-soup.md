@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g potatoes
     group: Ingredients
     quantity: 500
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Ingredients
     quantity: 1
@@ -60,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 ml plant-based cooking cream
     group: Ingredients
     quantity: 250
@@ -70,6 +73,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 egg yolks
     group: Ingredients
     quantity: 2
@@ -78,6 +82,7 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp vinegar
     group: Ingredients
     quantity: 1
@@ -115,6 +120,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 443

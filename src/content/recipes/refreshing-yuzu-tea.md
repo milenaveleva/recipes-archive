@@ -51,6 +51,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 95
@@ -73,7 +74,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: E
-    points: 12
+    points: 13
     category: beverage
     version: "2023"
     coverage: 1

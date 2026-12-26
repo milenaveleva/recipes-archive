@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g vine tomatoes
     group: Main ingredients
     quantity: 400
@@ -122,8 +123,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.3
     nr: 36.1
     lim: 8.7
@@ -147,7 +148,6 @@ nutrition:
     vitK: 65
     niacin: 49
     copper: 48
-    niacin: 32
     vitE: 26
     magnesium: 25
     zinc: 24

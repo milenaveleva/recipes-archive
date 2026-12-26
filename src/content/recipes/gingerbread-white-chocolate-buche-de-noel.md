@@ -47,6 +47,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 105 g fresh cranberries
     group: Sugared Cranberries
     quantity: 105

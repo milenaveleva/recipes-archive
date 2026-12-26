@@ -41,6 +41,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: seeds from ½ vanilla pod
     item: seeds from ½ vanilla pod
     matchConfidence: none

@@ -67,6 +67,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 8 g rocket (or cress)
     quantity: 8
     unit: g
@@ -108,7 +109,7 @@ nutrition:
     measuredGiPct: 60
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -117,8 +118,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.7
     nr: 27.7
     lim: 21
@@ -156,8 +157,12 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 16.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 47.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat sandwich bread"
+      - "cranberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -41,6 +41,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 100 g feta cheese
     group: Ingredients
     quantity: 100

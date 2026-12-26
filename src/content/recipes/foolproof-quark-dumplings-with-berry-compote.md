@@ -100,14 +100,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: -1.1
-    nr: 22.1
+    nrf: 0
+    nr: 23.2
     lim: 23.2
     penalties:
       satFat: 10.3
@@ -126,6 +126,7 @@ nutrition:
   micronutrients:
     manganese: 27
     vitE: 17
+    niacin: 15
   processing:
     minimallyProcessedPct: 39.5
     ultraProcessedPct: 60.5

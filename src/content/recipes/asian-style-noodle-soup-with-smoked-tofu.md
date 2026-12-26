@@ -59,6 +59,7 @@ ingredients:
     fdcId: 168436
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable broth
     group: Ingredients
     quantity: 500
@@ -69,6 +70,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g brown rice noodles, dry
     group: Ingredients
     quantity: 100
@@ -79,6 +81,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 5 g coriander, fresh
     group: Ingredients
     quantity: 5
@@ -130,8 +133,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.8
     nr: 39.7
     lim: 11.8
@@ -154,6 +157,7 @@ nutrition:
     manganese: 49
     magnesium: 48
     vitA: 32
+    niacin: 29
     vitE: 28
     vitK: 27
     pantothenicAcid: 24
@@ -163,7 +167,7 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 71.5
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

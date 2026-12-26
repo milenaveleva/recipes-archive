@@ -117,7 +117,7 @@ nutrition:
     satFat_g: 4.7
     carbs_g: 21.7
     fiber_g: 1.3
-    sugar_g: 9.2
+    sugar_g: 17.4
     sodium_mg: 16
     availableCarb_g: 20.3
   glycemic:
@@ -130,25 +130,25 @@ nutrition:
     measuredGiPct: 29
   nutriScore:
     grade: E
-    points: 21
+    points: 28
     category: general
     version: "2023"
-    coverage: 0.55
+    coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -14.7
-    nr: 17.1
-    lim: 31.8
+    nrf: -15
+    nr: 17.5
+    lim: 32.5
     penalties:
       satFat: 12.9
-      freeSugar: 18.5
+      freeSugar: 19.2
       sodium: 0.4
-    coverage: 0.55
+    coverage: 1
     energySources:
       - name: "semisweet chocolate chunks"
         pct: 30

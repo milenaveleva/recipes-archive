@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169745
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 aubergine
     group: Salad base
     quantity: 1
@@ -176,7 +177,6 @@ nutrition:
     vitK: 64
     magnesium: 51
     vitE: 50
-    niacin: 48
     phosphorus: 46
     zinc: 42
     vitB6: 37
@@ -193,8 +193,11 @@ nutrition:
     vitA: 17
   processing:
     minimallyProcessedPct: 84.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 15.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

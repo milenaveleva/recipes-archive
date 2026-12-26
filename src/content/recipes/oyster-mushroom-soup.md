@@ -23,6 +23,7 @@ ingredients:
     fdcId: 168580
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 350 g onions
     quantity: 350
     unit: g
@@ -65,6 +66,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 sprigs parsley, fresh
     quantity: 2
     unit: sprigs
@@ -74,6 +76,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 basil leaves, fresh
     quantity: 4
     item: basil leaves
@@ -82,6 +85,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch hot paprika
     quantity: 1
     unit: pinch
@@ -102,6 +106,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1.5 tbsp sweet paprika
     quantity: 1.5
     unit: tbsp
@@ -120,6 +125,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tsp ground caraway
     group: Pantry staples
     quantity: 3
@@ -141,6 +147,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 254
@@ -163,7 +170,7 @@ nutrition:
     measuredGiPct: 27
   nutriScore:
     grade: A
-    points: -5
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -173,8 +180,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.03
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 46.6
     nr: 51.5
     lim: 5

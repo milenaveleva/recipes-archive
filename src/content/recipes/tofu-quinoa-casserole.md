@@ -148,7 +148,7 @@ nutrition:
     aromaticAdjustment: -0.018
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.9
     nr: 67.4
     lim: 9.5

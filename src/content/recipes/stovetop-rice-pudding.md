@@ -26,6 +26,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g brown rice
     quantity: 100
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sugar
     quantity: 1
     unit: tbsp
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 169655
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground cinnamon, to serve
     quantity: 0.5
     unit: tsp
@@ -93,8 +96,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.1
     nr: 19.9
     lim: 5.8
@@ -121,8 +124,9 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 51.2
-    ultraProcessedPct: 48.8
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

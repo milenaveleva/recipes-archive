@@ -121,19 +121,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 51.5
-    nr: 76.1
-    lim: 24.6
+    band: moderate
+    nrf: 56.5
+    nr: 79.2
+    lim: 22.7
     penalties:
-      satFat: 2.8
-      freeSugar: 10.9
-      sodium: 10.9
+      satFat: 2.9
+      freeSugar: 8.5
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "tempeh"
@@ -150,6 +150,7 @@ nutrition:
     copper: 76
     riboflavin: 61
     vitK: 57
+    niacin: 50
     vitE: 39
     magnesium: 29
     phosphorus: 28
@@ -163,8 +164,8 @@ nutrition:
     pantothenicAcid: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 34.9
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 10.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -33,6 +33,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     canned: true
+    liquid: drained
   - raw: 240 g red peppers, sliced 1 cm thick
     quantity: 240
     unit: g
@@ -99,7 +100,7 @@ nutrition:
     aromaticAdjustment: -0.002
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50.6
     nr: 58.1
     lim: 7.5
@@ -111,7 +112,7 @@ nutrition:
     energySources:
       - name: "chickpeas"
         pct: 37
-      - name: "basil pesto"
+      - name: "low-FODMAP basil pesto"
         pct: 33
       - name: "spaghetti squash"
         pct: 14

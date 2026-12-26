@@ -26,6 +26,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g cauliflower
     group: Main ingredients
     quantity: 400
@@ -197,8 +198,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 46.8
     nr: 56.5
     lim: 9.7
@@ -221,8 +222,8 @@ nutrition:
     vitK: 145
     manganese: 92
     copper: 84
+    niacin: 78
     vitE: 71
-    niacin: 50
     phosphorus: 47
     pantothenicAcid: 39
     magnesium: 39

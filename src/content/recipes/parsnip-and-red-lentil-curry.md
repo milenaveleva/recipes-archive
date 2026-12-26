@@ -24,6 +24,7 @@ ingredients:
     fdcId: 84006328
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 g red lentils, dry
     group: Curry base and vegetables
     quantity: 250
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Curry base and vegetables
     quantity: 1
@@ -69,6 +71,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Curry base and vegetables
     quantity: 400
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 ml water
     group: Curry base and vegetables
     quantity: 300
@@ -90,6 +94,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and oil
     quantity: 2
@@ -140,6 +145,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g coriander, fresh
     group: To serve
     quantity: 20
@@ -243,21 +249,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.091
-    estimatedShare: 0.441
+    load: 12.043
+    estimatedShare: 0.498
     ratios:
-      oligos: 11.091
+      oligos: 12.043
       fructose: 2.132
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.86
-      gos_g: 0.688
+      fructan_g: 1.963
+      gos_g: 0.871
       excessFructose_g: 0.32
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.868
+      total_g: 3.154
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
